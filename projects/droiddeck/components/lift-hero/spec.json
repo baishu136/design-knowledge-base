@@ -23,7 +23,8 @@
     }
   ],
   "related_resources": [
-    "droiddeck.animation.lift-sheet"
+    "droiddeck.animation.lift-sheet",
+    "droiddeck.example.component-lift-hero"
   ],
   "verification": [
     "source-verified"
@@ -37,5 +38,8 @@
     "Android View Animation",
     "Coil 2.6.0"
   ],
-  "license": "GPL-3.0"
+  "license": "GPL-3.0",
+  "example_paths": [
+    "projects/droiddeck/components/lift-hero/examples/demo.html"
+  ]
 }

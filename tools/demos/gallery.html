@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>组件演示 · 设计知识库</title>
+<style>
+*{box-sizing:border-box}body{margin:0;display:grid;grid-template-columns:264px 1fr;height:100dvh;background:#fafafa;color:#202327;font:14px/1.6 "Segoe UI","Microsoft YaHei",sans-serif}
+aside{display:flex;flex-direction:column;background:white;min-height:0;border-right:1px solid #dedfe4}
+h1{display:flex;gap:10px;align-items:center;margin:24px 18px 20px;font-size:18px}h1 svg{color:#13674f}
+input,select,a,button{font:inherit;color:inherit}input,select{border:1px solid #dedfe4;padding:8px 12px;border-radius:9px;background:#f9fafb;min-width:0}
+input{margin:0 16px 12px}button,a{background:none;cursor:pointer;border:none;text-decoration:none;border-radius:8px}
+header button,header a{padding:5px 10px;font-size:13px;border:1px solid #dedfe4;white-space:nowrap}
+a:hover,button:hover{background:#f4f6f7}
+:focus-visible{outline:2px solid #11724d;outline-offset:1px}
+nav{overflow-y:auto;padding:0 12px 24px;scrollbar-width:thin}nav a{display:block;padding:7px 12px;margin:2px 0;color:#484e55}
+nav a[aria-current]{color:#075743;background:#e6f4ee;font-weight:650}
+h2{font-size:12px;color:#666f79;margin:20px 10px 6px}main{display:grid;grid-template-rows:auto 1fr;min-width:0;min-height:0}
+header{display:flex;gap:8px;align-items:center;padding:14px 22px;background:#fff;border-bottom:1px solid #dedfe4}
+#count{color:#68727a;font-size:12px;letter-spacing:.06em;font-variant-numeric:tabular-nums}
+#name{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;margin-right:auto}
+iframe{height:100%;width:100%;border:none}
+select{display:none}#empty{padding-left:10px;color:#646c72}
+@media(max-width:760px){body{grid-template-columns:1fr;grid-template-rows:auto 1fr}aside{padding:10px;display:block;border-right:0}nav,h1,input,#name{display:none}select{display:block;width:100%}header{padding:4px 10px 10px}#count{margin-right:auto}header a,header button{padding:4px 8px}}
+</style>
+<aside><h1><svg width="27" height="27" viewBox="0 0 28 28" fill="currentColor"><rect x="1" y="1" width="12" height="12" rx="3"/><circle cx="21" cy="7" r="6"/><path d="M1 27L7 15L13 27Z"/><rect x="15" y="15" width="12" height="12" rx="3"/></svg>组件演示</h1>
+<input type="search" placeholder="搜索项目或组件" aria-label="搜索项目或组件">
+<nav aria-label="组件列表"></nav><select aria-label="选择组件"></select></aside>
+<main><header><span id="count"></span><strong id="name"></strong>
+<button id="prev" aria-label="上一个组件">←</button><button id="next" aria-label="下一个组件">→</button>
+<a id="doc" target="_blank" rel="noopener">组件说明</a>
+<a id="open" target="_blank" rel="noopener">独立打开 ↗</a></header>
+<iframe title="组件交互演示" sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox"></iframe></main>
+<script>
+const entries=@ENTRIES@;
+const $=s=>document.querySelector(s);
+let index;
+function list(){
+  const match=$('input').value.toLowerCase().trim();
+  $('nav').replaceChildren();
+  for(const brand of new Set(entries.map(r=>r.brand))){
+    const items=entries.filter(r=>r.brand===brand&&[r.id,r.title,r.brand,r.source,r.hint].join(' ').toLowerCase().includes(match));
+    if(!items.length)continue;
+    const title=document.createElement('h2');title.textContent=brand;$('nav').append(title);
+    for(const item of items){
+      const a=document.createElement('a');a.href='#'+item.id;a.textContent=item.title;
+      if(item===entries[index])a.setAttribute('aria-current','page');
+      $('nav').append(a);
+    }
+  }
+  if(!$('nav').children.length)$('nav').textContent='没有找到匹配的组件';
+}
+function update(){
+  index=Math.max(0,entries.findIndex(e=>e.id===location.hash.slice(1)));
+  const item=entries[index];
+  document.title=item.title+' · 组件演示';
+  $('#count').textContent=String(index+1).padStart(2,'0')+' / '+entries.length;
+  $('#name').textContent=item.source;
+  $('iframe').src=item.path;$('#open').href=item.path;$('#doc').href=item.doc;
+  $('select').value=item.id;
+  for(const a of document.querySelectorAll('nav a')){
+    if(a.hash==='#'+item.id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
+  }
+  $('nav [aria-current]')?.scrollIntoView({block:'nearest'});
+}
+entries.forEach(e=>$('select').add(new Option(e.brand+' · '+e.title,e.id)));
+$('select').onchange=e=>location.hash=e.target.value;
+$('#next').onclick=()=>location.hash=entries[(index+1)%entries.length].id;
+$('#prev').onclick=()=>location.hash=entries[(index+entries.length-1)%entries.length].id;
+$('input').oninput=list;window.onhashchange=update;list();update();
+</script>
+</html>

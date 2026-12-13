@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "project": "droiddeck",
+  "component_id": "droiddeck.component.lift-hero",
+  "id": "droiddeck.example.component-lift-hero",
+  "name": "升降详情面板 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+  "upstream_repository": "https://github.com/Droid-Deck/DroidDeck",
+  "upstream_license": "GPL-3.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/LiftSheet.kt",
+      "symbol": "internal fun LiftHero",
+      "line": 176,
+      "commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "sha256": "84a505d67496f5fcb4e45c8eb8faffb5d17bb191a62ed907f26805e31819544a",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/f65e7a3d436bee56f32626dc3536708d12e43162/app/src/main/java/com/droiddeck/launcher/ui/LiftSheet.kt#L176"
+    }
+  ],
+  "scope": "点击或向上拖动把手。试试慢拖、快速下甩和 Esc 返回。",
+  "differences": "用面板进度模拟拖动和释放，保留 12 项错峰、0.3 / 0.7 阈值与 600px/s 方向优先。简化升降轨迹和几何，不启动游戏，也不实现跨面板手势仲裁。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。12 个内容项、Esc、拖动打开与释放后错峰",
+  "runtime_evidence": "component-validation.json"
+}

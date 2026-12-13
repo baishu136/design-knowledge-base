@@ -2,8 +2,8 @@
   "date": "2026-12-13",
   "status": "passed",
   "checks": {
-    "json_files_parsed": 107,
-    "indexed_resources": 174,
+    "json_files_parsed": 129,
+    "indexed_resources": 197,
     "cherry-studio_text_snapshot_files_checked": 9949,
     "cherry-studio-app_text_snapshot_files_checked": 3703,
     "droiddeck_text_snapshot_files_checked": 2112,
@@ -32,6 +32,12 @@
       "mode": "saved capture, hashes verified; no browser rerun",
       "known_issue": "rapid switch hit testing",
       "example_round_trips": 10
+    },
+    "html_demos": {
+      "components": 22,
+      "unique_files": 21,
+      "browser": "156.0.8078.4",
+      "evidence": "verified saved scenario and file hashes"
     }
   },
   "errors": [],
@@ -498,7 +504,7 @@
     }
   ],
   "limits": [
-    "Only switcher reference HTML pages and independent HTML example tested in Chromium. No full app runtime",
+    "HTML component studies and switcher references tested in Chromium. No full app runtime",
     "Rapid upstream switching unreliable",
     "Native examples not compiled",
     "JSON Schema supported-keyword subset only",

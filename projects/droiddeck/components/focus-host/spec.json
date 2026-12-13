@@ -31,7 +31,8 @@
     }
   ],
   "related_resources": [
-    "droiddeck.animation.focus-glide"
+    "droiddeck.animation.focus-glide",
+    "droiddeck.example.component-focus-host"
   ],
   "verification": [
     "source-verified"
@@ -45,5 +46,8 @@
     "Android View Animation",
     "Coil 2.6.0"
   ],
-  "license": "GPL-3.0"
+  "license": "GPL-3.0",
+  "example_paths": [
+    "projects/droiddeck/components/focus-host/examples/demo.html"
+  ]
 }

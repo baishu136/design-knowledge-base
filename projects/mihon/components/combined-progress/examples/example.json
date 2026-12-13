@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "project": "mihon",
+  "component_id": "mihon.component.combined-progress",
+  "id": "mihon.example.component-combined-progress",
+  "name": "复合环形进度 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
+  "upstream_repository": "https://github.com/mihonapp/mihon",
+  "upstream_license": "Apache-2.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "presentation-core/src/main/java/tachiyomi/presentation/core/components/CircularProgressIndicator.kt",
+      "symbol": "fun CombinedCircularProgressIndicator",
+      "line": 40,
+      "commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
+      "sha256": "bf7176815d7c512d790c018c55b22b188dfb40538f4e12daa59f831b2e2db69b",
+      "url": "https://github.com/mihonapp/mihon/blob/4823ba69ca65fa707fb89406f3a4c43c9e0053dd/presentation-core/src/main/java/tachiyomi/presentation/core/components/CircularProgressIndicator.kt#L40"
+    }
+  ],
+  "scope": "拖动进度条。数值为零显示未知进度，达到 100% 后环仍继续旋转。",
+  "differences": "确定分支按 2 秒线性旋转，零值分支以 SVG 模拟 Material 动画。进度插值和未知环的 CSS 时长仅供演示。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。未知分支、进度满值和持续旋转周期",
+  "runtime_evidence": "component-validation.json"
+}

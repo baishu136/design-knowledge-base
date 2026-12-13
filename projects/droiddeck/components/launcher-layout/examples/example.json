@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "project": "droiddeck",
+  "component_id": "droiddeck.component.launcher-layout",
+  "id": "droiddeck.example.component-launcher-layout",
+  "name": "启动器布局与缩放 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+  "upstream_repository": "https://github.com/Droid-Deck/DroidDeck",
+  "upstream_license": "GPL-3.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/Layout.kt",
+      "symbol": "internal fun LauncherLayout",
+      "line": 23,
+      "commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "sha256": "8334a925182b14b4ed11e2664161c3b97055d62200354566c18f7a7dcf80e03c",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/f65e7a3d436bee56f32626dc3536708d12e43162/app/src/main/java/com/droiddeck/launcher/ui/Layout.kt#L23"
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/AppScale.kt",
+      "symbol": "internal fun scaledAppDensity",
+      "line": 8,
+      "commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "sha256": "6888c9a84ac150cda6d680a57e599dc849f427690b86b9ade70b802c6d85ceb9",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/f65e7a3d436bee56f32626dc3536708d12e43162/app/src/main/java/com/droiddeck/launcher/ui/AppScale.kt#L8"
+    }
+  ],
+  "scope": "更改导航方向和界面比例，观察实际可用区域。双屏模式优先使用侧栏。",
+  "differences": "在缩略画布中模拟布局。导航占位、窗口尺寸是本例输入。以 CSS 长度重新排版，未修改 Android Configuration 或字体缩放。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。底部导航、双屏覆盖与缩放后排版",
+  "runtime_evidence": "component-validation.json"
+}

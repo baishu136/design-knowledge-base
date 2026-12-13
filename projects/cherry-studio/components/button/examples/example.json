@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "project": "cherry-studio",
+  "component_id": "cherry-studio.component.button",
+  "id": "cherry-studio.example.component-button",
+  "name": "操作按钮 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "c3263227592ad14313da2b4153bf88502c466454",
+  "upstream_repository": "https://github.com/CherryHQ/cherry-studio",
+  "upstream_license": "AGPL-3.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "packages/ui/src/components/primitives/button.tsx",
+      "symbol": "const buttonVariants",
+      "line": 8,
+      "commit": "c3263227592ad14313da2b4153bf88502c466454",
+      "sha256": "81e7fbfc5bcc4ceb7cb6f07dd6971ced32024f1c3d61412d9ee112e69d0271dd",
+      "url": "https://github.com/CherryHQ/cherry-studio/blob/c3263227592ad14313da2b4153bf88502c466454/packages/ui/src/components/primitives/button.tsx#L8"
+    }
+  ],
+  "scope": "切换按钮样式，提交后再试一次点击。",
+  "differences": "用原生 button 演示忙碌互斥与视觉变体。延迟模拟保存，不实现 Radix Slot 或真实写入。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。按钮样式、忙碌状态防重入、完成和禁用",
+  "runtime_evidence": "component-validation.json"
+}

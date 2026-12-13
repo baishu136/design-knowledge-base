@@ -1,11 +1,14 @@
 """Finalize knowledge documents, examples metadata, schemas and catalog from fixed snapshots."""
 from build import ROOT, WORK, DATE, write, dump
+from demos import publish_demos
 import json, re
 
 def load(p): return json.loads((ROOT/p).read_text(encoding='utf-8'))
 projects={p.name:load(f'projects/{p.name}/manifest.json') for p in (ROOT/'projects').iterdir() if p.is_dir()}
 project_order=[k for k in ['cherry-studio-app','mihon','cherry-studio','droiddeck','smooth-option-switcher'] if k in projects]
 project_order.extend(k for k in projects if k not in project_order)
+demo_entries=publish_demos(projects,project_order,dump)
+demo_count=len({e['path'] for e in demo_entries})
 project_rows='\n'.join(f"| [{k}](projects/{k}/README.md) | {projects[k]['version']} / {projects[k]['commit'][:12]} | {projects[k]['coverage']['components']} | {projects[k]['coverage']['animations']} | {projects[k]['description'].split('：')[0]} |" for k in project_order)
 
 write('README.md',f'''# 多项目设计知识库
@@ -13,6 +16,10 @@ write('README.md',f'''# 多项目设计知识库
 这是基于固定源码快照的设计与动效工程资产。每个项目独立保留规则；跨项目总结不会回写或混合原始Token。当前交付是**核心系统与高价值动画首轮建库**，不是全仓每一个页面/动画的逐项审计完成声明。
 
 ## 入口
+
+**[打开组件演示总览](demos.html)** · {len(demo_entries)} 个组件 / {demo_count} 个独立 HTML 文件。下载或克隆仓库后，在本地双击根目录 demos.html，可搜索项目和组件。每个演示也可单独保存、离线打开。GitHub 文件页只展示源码。
+
+在组件 README 中选「打开 HTML 演示」，或通过 CATALOG 的 example_paths 定位。界面数据均为本地模拟，浏览器测试不代表原生平台验收。[逐项测试记录](component-validation.json)
 
 1. Agent先读 [CATALOG.json](CATALOG.json)，按平台、关键词和资源类型筛选。
 2. 按 [AGENTS.md](AGENTS.md) 按需读取项目概述、组件或动画规格。
@@ -77,7 +84,7 @@ write('AGENTS.md','''# Agent检索与调用协议
 - inferred：代码之外的推断或静态性能风险；不能署为原作者明确意图。
 - unverified：尚未验证；不能因为其他资源通过而继承通过状态。
 - adapted：摘取/修改原行为或实现，保留来源和许可。
-- original-reimplementation：独立依据规格编写，仍需审查衍生关系；中文分段选择器为独立示例，原四项目示例归为 adapted。
+- original-reimplementation：独立依据规格编写，仍需审查衍生关系；中文分段选择器为独立示例，前四个应用的动画移植片段归为 adapted，组件 HTML 演示另行独立实现。
 
 ## 可调用例
 
@@ -88,6 +95,14 @@ write('AGENTS.md','''# Agent检索与调用协议
 需求：桌面可调整侧栏→cherry-studio.component.resource-pane + animation.resource-pane，必须保留拖动0ms与隐藏inert策略。
 
 Web 双层选项可从 `smooth-option-switcher.component.plan-switcher` 进入。看 [运行记录](projects/smooth-option-switcher/references/browser-checks.md)和 [上游授权范围](projects/smooth-option-switcher/LICENSE-NOTES.md)。runtime-verified 说明实际执行的范围，可能同时存在已知失败。O/D/R/A 是上游提供的视频归源标记，P 指无障碍版增量。
+
+## 每个组件必须提供 HTML 演示
+
+1. 新增和更新任何项目的组件时，同步交付可离线打开、能操作的 HTML。默认位置为 `projects/<项目>/components/<组件>/examples/demo.html`，同目录放 `example.json`。不得用截图、空壳或只展示源码的页面替代。只有父子组件需要组合演示完整交互时，才可共用同一项目的页面。每个组件仍需独立索引、直达链接和测试场景。
+2. 页面应覆盖核心输入、关键状态和可观察结果。按组件提供键盘操作、焦点恢复、禁用与取消、快速反向或拖动释放、窄屏与减少动态支持。演示使用本地模拟数据，不访问外部接口，不执行真实删除、支付或启动操作。
+3. 标明来源、固定 Commit、许可、实现分类、演示与原生实现的差异。原项目没写明的时长或数值须标为演示值。HTML 通过只更新演示的验证记录，不能修改原项目的 runtime_verified。
+4. 同步项目及组件 README、组件 spec.json 的 example_paths、CATALOG 的 component 和 example 条目，以及根目录 [demos.html](demos.html)。用 [维护流程](MAINTENANCE.md) 中的生成器维护，禁止只修改生成结果。
+5. 给 tools/check-components.cjs 添加对应组件 ID 的交互检查，核验窄屏和减少动态偏好。留存逐项验证范围和哈希，更新索引并运行 tools/validate.py。未实际运行或证据过期时标为 unverified，列出待验项。
 
 ## 更新约束
 
@@ -108,6 +123,22 @@ write('MAINTENANCE.md','''# 持续更新流程
 author.py为本轮人工分析内容的可重放作者数据；build.py为通用写入与候选扫描；publish.py为索引/文档模板；validate.py为结构、路径、参数证据与来源完整性检查。每次修改生成文件，先核对对应作者入口。未来可将author数据拆为每项目文件，但不得把不同项目的规则合并。
 
 技能源文件位于skills/design-knowledge-base，安装副本位于用户自己的Codex技能目录。更新技能代码后同步安装副本，保留本机config.local.json；它不随Git分发。运行python tools/check-skill.py验证跨目录检索、路径优先级与主题继承，不需要联网或运行上游项目。
+
+## 组件 HTML 演示维护
+
+在 tools/demos 下按项目编写组件内容、样式、交互和差异说明，在 __init__.py 注册。frame.html 生成无外部依赖的单页，gallery.html 生成可按组件 ID 定位的演示总览。同项目父子控件可通过作者数据的 example_paths 复用完整交互页面。不要手改生成页面。组件的 ID 形如 droiddeck.component.focus-host，浏览器示例 ID 形如 droiddeck.example.component-focus-host。
+
+在知识库根目录依次运行以下命令。浏览器检查依赖已有的 Playwright 与 Chromium，可通过 CHROME_BIN 指定可执行文件。测试只打开本地演示，默认不写报告，显式 --record 才保存全部通过的记录。
+
+```text
+python tools/author.py
+python tools/publish.py
+node tools/check-components.cjs --record
+python tools/publish.py
+python tools/validate.py
+```
+
+首次 publish 建立入口。测试后再次 publish，把实测记录关联到 example.json 和索引。常规审计不启动浏览器。改动 HTML 或测试脚本会让旧证据失效。原生与 HTML 运行状态始终分开。
 
 ## Web 参考页
 
@@ -308,10 +339,16 @@ common={'$schema':'https://json-schema.org/draft/2020-12/schema','type':'object'
 dump('schemas/source.schema.json',common)
 dump('schemas/animation.schema.json',{'$schema':common['$schema'],'type':'object','required':['schema_version','id','project','name','category','effect','start_state','end_state','trigger','timing','properties','transform_origin','keyframes_or_sequence','synchronization','interruption','gesture','accessibility','dependencies','sources','performance','verification','runtime_verified','license'],
  'properties':{'id':{'type':'string','pattern':r'^[a-z0-9.-]+\.animation\.[a-z0-9-]+$'},'project':{'type':'string'},'timing':{'type':'object','required':['duration_ms','delay_ms','easing','spring','repeat']},'sources':{'type':'array','minItems':1,'items':{'$ref':'source.schema.json'}},'runtime_verified':{'type':'boolean'},'verification':{'type':'array','items':{'type':'string'}},'performance':{'type':'object','required':['kind','notes','measurements']}}})
-dump('schemas/component.schema.json',{'$schema':common['$schema'],'type':'object','required':['id','name','project','purpose','structure','parameters','states','api','behavior','migration','minimal_usage','not_applicable','sources','verification','runtime_verified','license'], 'properties':{'sources':{'type':'array','minItems':1,'items':{'$ref':'source.schema.json'}},'runtime_verified':{'type':'boolean'}}})
+dump('schemas/component.schema.json',{'$schema':common['$schema'],'type':'object','required':['id','name','project','purpose','structure','parameters','states','api','behavior','migration','minimal_usage','not_applicable','sources','verification','runtime_verified','license','example_paths'], 'properties':{'example_paths':{'type':'array','minItems':1,'items':{'type':'string'}},'sources':{'type':'array','minItems':1,'items':{'$ref':'source.schema.json'}},'runtime_verified':{'type':'boolean'}}})
 dump('schemas/tokens.schema.json',{'$schema':common['$schema'],'type':'object','required':['schema_version','project','commit','tokens'],'properties':{'tokens':{'type':'array','items':{'type':'object','required':['name','value','unit','usage','theme','origin','source','verification'],'properties':{'source':{'$ref':'source.schema.json'},'origin':{'enum':['original-definition','analytical-summary']}}}}}})
 dump('schemas/manifest.schema.json',{'$schema':common['$schema'],'type':'object','required':['id','name','repository','branch','commit','version','platforms','stack','source_directories','source_snapshot','license','coverage','verification'], 'properties':{'commit':{'type':'string','pattern':'^[a-f0-9]{40}$'},'coverage':{'type':'object','required':['status','components','animations','scanned_text_files','discovery_hits','original_app_runtime']}}})
 dump('schemas/example.schema.json',{'$schema':common['$schema'],'type':'object','required':['id','project','name','animation_id','entry_file','files','classification','license','scope','differences','requirements','verification','runtime_scope','visual_runtime_verified'], 'properties':{'classification':{'enum':['adapted','original-reimplementation','original-excerpt']},'files':{'type':'array','items':{'type':'string'}},'visual_runtime_verified':{'type':'boolean'}}})
+component_example=load('schemas/example.schema.json')
+component_example['required'].remove('animation_id')
+component_example['required'].extend(['component_id','upstream_commit','upstream_license','sources'])
+component_example['properties'].update(component_id={'type':'string','pattern':r'^[a-z0-9-]+\.component\.[a-z0-9-]+$'},
+    entry_file={'type':'string','pattern':r'^[a-z0-9-]+\.html$'}, sources={'type':'array','minItems':1,'items':{'$ref':'source.schema.json'}})
+dump('schemas/component-example.schema.json',component_example)
 dump('schemas/catalog.schema.json',{'$schema':common['$schema'],'type':'object','required':['schema_version','generated_on','projects','resources'],'properties':{'resources':{'type':'array','items':{'type':'object','required':['id','project','resource_type','name','description','keywords','platforms','original_stack','doc_path','spec_path','example_paths','related_resource_ids','license','verification','documents'], 'properties':{'resource_type':{'enum':['project','design-language','component','animation','example','architecture','interaction','reference','shared-pattern','guide','schema']},'id':{'type':'string'},'doc_path':{'type':'string'},'spec_path':{'type':['string','null']},'example_paths':{'type':'array'},'related_resource_ids':{'type':'array'},'verification':{'type':'array'}}}}}})
 write('schemas/README.md','''# 结构化协议 v1
 
@@ -319,10 +356,18 @@ JSON Schema使用draft2020-12。source要求固定40位Commit、64位SHA256和1-
 
 validate.py执行这些Schema所使用关键词的标准库子集校验（type/required/properties/items/enum/pattern/minimum/minItems/$ref），并独立检查路径、关联、源码哈希和参数证据。它不是通用JSON Schema实现；后续扩展Schema关键字时须同步校验器，或改用完整合规validator。
 
+组件规格必须有 example_paths。新增的浏览器示例按 component-example.schema.json 存储。共用的动画页面继续使用原 example.schema.json，按组件 ID 分别审计交互。
+
 可信度词可组合，runtime范围另记录；源码确认、改编方式和实际运行是不同维度。不要把它们压成单一confidence分数。
 ''')
 
 write('CHANGELOG.md','''# 变更记录
+
+## 2026-12-13 — v0.5 组件 HTML 演示
+
+- 为 Cherry Studio Mobile、Mihon、Cherry Studio Desktop、DroidDeck 的 20 个组件各新增独立离线 HTML。保留双层选择器共用演示，覆盖 22 个组件。
+- 新增 demos.html 总览，通过组件 README、项目导航、规格与索引都可定位 HTML。
+- AGENTS.md、维护流程、Schema、自动审计和 Chromium 场景检查同步要求组件演示。原生验证范围保持不变。
 
 ## 2026-12-13 — v0.4 Smooth Option Switcher
 
@@ -384,6 +429,17 @@ for pid,p in projects.items():
             resources[-1]['runtime_scope']=spec['runtime_scope']
         if spec['classification']=='original-reimplementation':
             resources[-1]['license']=spec['license']
+    for f in sorted((ROOT/base/'components').glob('*/examples/example.json')):
+        spec=load(f.relative_to(ROOT))
+        rel=f.relative_to(ROOT).as_posix()
+        folder=f.parent.relative_to(ROOT).as_posix()
+        component_doc=f.parent.parent.relative_to(ROOT).as_posix()+'/README.md'
+        add(spec['id'],pid,'example',spec['name'],spec['scope'],component_doc,rel,
+            [folder+'/'+x for x in spec['files']],[spec['component_id'],'knowledge-base.component-gallery'],
+            [component_doc,rel],spec['verification'],[spec['name'],'HTML','Web','demo','演示','交互',spec['component_id']])
+        resources[-1].update(platforms=['Web'],license=spec['license'],upstream_license=spec['upstream_license'])
+        if spec['runtime_scope']:
+            resources[-1]['runtime_scope']=spec['runtime_scope']
     for folder,kind in [('design-language','design-language'),('architecture','architecture'),('interactions','interaction')]:
         for f in sorted((ROOT/base/folder).glob('*.md')):
             rel=f.relative_to(ROOT).as_posix(); spec=base+'/design-language/tokens.json' if f.stem=='overview' and folder=='design-language' else None
@@ -407,6 +463,13 @@ for f in sorted((ROOT/'shared').rglob('*.md')):
 for name in ['README.md','AGENTS.md','MAINTENANCE.md','EXECUTION-REPORT.md','VALIDATION.md','CHANGELOG.md','schemas/README.md']:
     add('knowledge-base.'+name[:-3].replace('/','.'),'shared','guide',name,'知识库使用、维护与验证范围',name,verification=['inferred'])
 add('knowledge-base.skill.design-knowledge-base','shared','guide','design-knowledge-base Skill','按需定位、检索、解析资源和设计Token，按来源规格迁移实现','skills/design-knowledge-base/SKILL.md',examples=['skills/design-knowledge-base/scripts/kb.py','skills/design-knowledge-base/agents/openai.yaml'],verification=['original-reimplementation'],keywords=['skill','技能','检索','动画','design','knowledge','tokens'])
+add('knowledge-base.component-gallery','shared','guide','组件 HTML 演示总览','按项目、名称查找可离线操作的组件示例','demos.html',
+    examples=['demos.html'],related=list(dict.fromkeys(e['example'] for e in demo_entries)),verification=['original-reimplementation'],
+    keywords=['组件','HTML','演示','demo','gallery','离线'])
+resources[-1]['platforms']=['Web']
+if (ROOT/'component-validation.json').is_file():
+    add('knowledge-base.component-validation','shared','reference','组件 HTML 浏览器验证','逐组件交互实测范围、入口和校验值',
+        'component-validation.json','component-validation.json',['tools/check-components.cjs'],['knowledge-base.component-gallery'],verification=['original-reimplementation'])
 for f in sorted((ROOT/'schemas').glob('*.schema.json')):
     rel=f.relative_to(ROOT).as_posix();add('schema.'+f.name.split('.')[0],'shared','schema',f.name,'结构化数据约束',rel,rel,verification=['unverified'])
 for name in ['validation-results.json','references-build-summary.json']:
@@ -438,11 +501,11 @@ Token数量包含主题分项与原始CSS声明，不等于独立语义角色数
 
 ## 示例和验证
 
-当前合计 5 个项目、22 个组件、31 组动画、1070 条 Token、11 组示例。新增的 [Web 独立示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)通过 Chromium 156 的键盘、快速重开、减少动态和窄屏检查。两份上游参考页也实际运行过。上游验证脚本三次运行两次通过，一次在保留年付断言失败。无障碍版仅验证部分键盘与样式行为，未测读屏。
+当前合计 5 个项目、22 个组件、31 组动画、1070 条 Token。原有 11 组动画示例包含 1 个共用的 HTML，另新增 20 个独立组件 HTML，合计 31 组示例。[演示总览](demos.html)覆盖 22 个组件、21 个 HTML 文件。见[浏览器逐项检查](component-validation.json)。浏览器交互验证不改变原生应用运行状态。以下 [Web 独立示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)通过 Chromium 156 的键盘、快速重开、减少动态和窄屏检查。两份上游参考页也实际运行过。上游验证脚本三次运行两次通过，一次在保留年付断言失败。无障碍版仅验证部分键盘与样式行为，未测读屏。
 
 10组adapted示例：Mihon2、Mobile3、Desktop2、DroidDeck3。Node验证Desktop scroll-controller（移动目标/取消/替换/卸载/DOM消失/一帧边界）、Mobile loader-clock（delta上限、停用复位、周期wrap）与DroidDeck focus-spring（多模拟步长收敛、保留速度、重定向、scale0、dt上限和临界阻尼近似）。这是数值/生命周期模型运行，不是UI运行。
 
-其余7组未编译/未运行：4份Compose、2份React Native、1份React/CSS。没有Android/iOS/Electron应用安装、实机截图或录屏，也没有FPS/GPU/内存数据。原四个应用保持 runtime_verified=false。Web 实测范围通过 runtime_scope 限定。
+原有动画示例中还有 7 组未编译/未运行：4份Compose、2份React Native、1份React/CSS。没有Android/iOS/Electron应用安装、实机截图或录屏，也没有FPS/GPU/内存数据。原四个应用保持 runtime_verified=false。Web 实测范围通过 runtime_scope 限定。
 
 ## 可维护资产
 

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "project": "mihon",
+  "component_id": "mihon.component.two-panel",
+  "id": "mihon.example.component-two-panel",
+  "name": "双栏宽度分配 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
+  "upstream_repository": "https://github.com/mihonapp/mihon",
+  "upstream_license": "Apache-2.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "presentation-core/src/main/java/tachiyomi/presentation/core/components/TwoPanelBox.kt",
+      "symbol": "fun TwoPanelBox",
+      "line": 19,
+      "commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
+      "sha256": "07d7e962cae7ab4fef522c8d4bed121af6a858a7521a53b05caf0760ac551b03",
+      "url": "https://github.com/mihonapp/mihon/blob/4823ba69ca65fa707fb89406f3a4c43c9e0053dd/presentation-core/src/main/java/tachiyomi/presentation/core/components/TwoPanelBox.kt#L19"
+    }
+  ],
+  "scope": "改变模拟窗口宽度与安全边距，或切换从右到左的布局方向。",
+  "differences": "按逻辑 dp 计算并等比例缩略显示。宽度超过 900dp 后首列封顶 450dp。滑杆只改变测试窗口，原组件没有分隔条拖拽。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。首列上限、等分与 RTL 镜像",
+  "runtime_evidence": "component-validation.json"
+}

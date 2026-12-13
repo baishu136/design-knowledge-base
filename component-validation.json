@@ -1,0 +1,140 @@
+{
+  "browser": "156.0.8078.4",
+  "probe_sha256": "a35dd0b7349faae719b5eaf2008a53ad99b92f8c2be195171c8651e513c8d3ca",
+  "gallery_sha256": "ddca121ed0901306d89eb49db1cbb72f602996a334bb337c6beab879ffde0cbc",
+  "components": {
+    "cherry-studio-app.component.bottom-sheet": {
+      "path": "projects/cherry-studio-app/components/bottom-sheet/examples/demo.html",
+      "sha256": "a6265c566e561183f5e7146d79551462f76e40a2161e21cef50784625ada94c3",
+      "scope": "档位、把手拖动、禁止隐式关闭、关闭次数",
+      "passed": true
+    },
+    "cherry-studio-app.component.button": {
+      "path": "projects/cherry-studio-app/components/button/examples/demo.html",
+      "sha256": "24af11cfa6b905d0c09ee1e97052081a755f9401a65464db5172bb22b3f49362",
+      "scope": "按钮样式、忙碌状态防重入、完成和禁用",
+      "passed": true
+    },
+    "cherry-studio-app.component.menu": {
+      "path": "projects/cherry-studio-app/components/menu/examples/demo.html",
+      "sha256": "b5a6990ea66ce3c23f07a119beac9424c04b70e16bb3da56a47c30a7aafacb73",
+      "scope": "实测展开宽度、菜单方向键、置顶、退出中重开和 Esc",
+      "passed": true
+    },
+    "cherry-studio-app.component.sidebar-column": {
+      "path": "projects/cherry-studio-app/components/sidebar-column/examples/demo.html",
+      "sha256": "8d66970f470a88b5c715ce18478d1cda46aa4720f1d1a7e6d84a0b313e1d551c",
+      "scope": "收起偏好、铰链、文件占列与窄窗覆盖优先级",
+      "passed": true
+    },
+    "cherry-studio-app.component.switch": {
+      "path": "projects/cherry-studio-app/components/switch/examples/demo.html",
+      "sha256": "5e0882c95a51f9871ba9dae768e961690896b51ee5435f516a2ad95c1418c5eb",
+      "scope": "三档尺寸、空格切换与批量禁用",
+      "passed": true
+    },
+    "mihon.component.adaptive-sheet": {
+      "path": "projects/mihon/components/adaptive-sheet/examples/demo.html",
+      "sha256": "b5542468ad18885e1fff1a631e0b01dc94f52b787ddb8be70d014337238dd55e",
+      "scope": "拖动阈值两侧、手机关闭、平板立即回调和内容选择",
+      "passed": true
+    },
+    "mihon.component.collapsible-box": {
+      "path": "projects/mihon/components/collapsible-box/examples/demo.html",
+      "sha256": "5153651aa543ff805524d616edbff2b54f67857a9589917fe7b0770eed2d24f7",
+      "scope": "键盘展开、点击折叠、隐藏高度与不可交互",
+      "passed": true
+    },
+    "mihon.component.combined-progress": {
+      "path": "projects/mihon/components/combined-progress/examples/demo.html",
+      "sha256": "62a266272fb43512fe2709dd271d1ce08ceed71ccf9d8236299922805e5c3d59",
+      "scope": "未知分支、进度满值和持续旋转周期",
+      "passed": true
+    },
+    "mihon.component.two-panel": {
+      "path": "projects/mihon/components/two-panel/examples/demo.html",
+      "sha256": "b5425e1a3f9b04afb9355fda89d7a2eafca0557a2727d366d2f7932e31f58eb1",
+      "scope": "首列上限、等分与 RTL 镜像",
+      "passed": true
+    },
+    "cherry-studio.component.button": {
+      "path": "projects/cherry-studio/components/button/examples/demo.html",
+      "sha256": "47f060e81915d8c69dc7ceadd12cac527547937dd4e5b45a83839a2b8ad18b17",
+      "scope": "按钮样式、忙碌状态防重入、完成和禁用",
+      "passed": true
+    },
+    "cherry-studio.component.dialog": {
+      "path": "projects/cherry-studio/components/dialog/examples/demo.html",
+      "sha256": "2fc0e2543e856ad1bbcf39906754868cb8bcd16d18e20e77e4e3d625bbc3e1c6",
+      "scope": "焦点恢复、Esc、遮罩开关、确认和退出保留",
+      "passed": true
+    },
+    "cherry-studio.component.resource-pane": {
+      "path": "projects/cherry-studio/components/resource-pane/examples/demo.html",
+      "sha256": "beb975b58aec48c435096819037c02743fbedfb2446740f8a0f009eab129c1c9",
+      "scope": "分隔条键盘和拖动、收起 inert、保留筛选内容与窄窗",
+      "passed": true
+    },
+    "cherry-studio.component.sidebar-width-policy": {
+      "path": "projects/cherry-studio/components/sidebar-width-policy/examples/demo.html",
+      "sha256": "5f812392c92a41797120c0f112a6187e6711ebe427e46a525498de614a15304b",
+      "scope": "20 与 120 宽度边界、连续预览与提交归一",
+      "passed": true
+    },
+    "droiddeck.component.card-detail-host": {
+      "path": "projects/droiddeck/components/card-detail-host/examples/demo.html",
+      "sha256": "01d6dd17259178146c0049f715a185402e128e229c707fb815ff433afcbe3961",
+      "scope": "快速重开取消旧清理、返回保留和焦点恢复",
+      "passed": true
+    },
+    "droiddeck.component.color-picker": {
+      "path": "projects/droiddeck/components/color-picker/examples/demo.html",
+      "sha256": "1adb7885c59bda394c30da2db7b855da1bfb4892f56365fba3572282bbd67d1a",
+      "scope": "色轮、非法输入禁用、短 HEX 展开、确认和取消",
+      "passed": true
+    },
+    "droiddeck.component.focus-host": {
+      "path": "projects/droiddeck/components/focus-host/examples/demo.html",
+      "sha256": "9b2640d72ff94825f83319281841ccdd2b025e6866e4df94ded7804c03261641",
+      "scope": "方向移动、选中独立、焦点环收敛与即时定位",
+      "passed": true
+    },
+    "droiddeck.component.launcher-layout": {
+      "path": "projects/droiddeck/components/launcher-layout/examples/demo.html",
+      "sha256": "64b4c0e453d6363519c3632762ce61f441025249ddfff3f55874935f7417fc1f",
+      "scope": "底部导航、双屏覆盖与缩放后排版",
+      "passed": true
+    },
+    "droiddeck.component.lift-hero": {
+      "path": "projects/droiddeck/components/lift-hero/examples/demo.html",
+      "sha256": "ff4d3213206649dcdbcf3b5941f636ed08c7dcb0513aa8f7778ffbdd8274b7fb",
+      "scope": "12 个内容项、Esc、拖动打开与释放后错峰",
+      "passed": true
+    },
+    "droiddeck.component.primary-button": {
+      "path": "projects/droiddeck/components/primary-button/examples/demo.html",
+      "sha256": "be97add582f513c7e9e62fb9253d73f48bf98b90159bbd445d05e8beb46a23d1",
+      "scope": "紧凑高度、启动位置记录、恢复和禁用",
+      "passed": true
+    },
+    "droiddeck.component.tab-strip": {
+      "path": "projects/droiddeck/components/tab-strip/examples/demo.html",
+      "sha256": "ed6689232fe496883c81706c0172fbf8f9a64654b535c7e68e431c4bd672d8e4",
+      "scope": "肩键环绕、方向键和紧凑模式",
+      "passed": true
+    },
+    "smooth-option-switcher.component.billing-menu": {
+      "path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
+      "sha256": "a45f0ed46247ed27420566661a5e8c52217e33513dcf1cc213a34312cd602e6a",
+      "scope": "共用演示的主方案切换与次组年付记忆",
+      "passed": true
+    },
+    "smooth-option-switcher.component.plan-switcher": {
+      "path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
+      "sha256": "a45f0ed46247ed27420566661a5e8c52217e33513dcf1cc213a34312cd602e6a",
+      "scope": "主方案激活与返回基础版",
+      "passed": true
+    }
+  },
+  "scope": "Offline Chromium. Desktop 1000x800 interactions, 320x700 reduced-motion initial layout, gallery navigation. No original app or physical device verification."
+}

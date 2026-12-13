@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "project": "cherry-studio",
+  "component_id": "cherry-studio.component.dialog",
+  "id": "cherry-studio.example.component-dialog",
+  "name": "模态对话框 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "c3263227592ad14313da2b4153bf88502c466454",
+  "upstream_repository": "https://github.com/CherryHQ/cherry-studio",
+  "upstream_license": "AGPL-3.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "packages/ui/src/components/primitives/dialog.tsx",
+      "symbol": "function DialogContent(",
+      "line": 87,
+      "commit": "c3263227592ad14313da2b4153bf88502c466454",
+      "sha256": "1efc8ddfe817a72a3cc3c895bbdb593a7c1c99bdd3c37b26220e76e7a245245c",
+      "url": "https://github.com/CherryHQ/cherry-studio/blob/c3263227592ad14313da2b4153bf88502c466454/packages/ui/src/components/primitives/dialog.tsx#L87"
+    }
+  ],
+  "scope": "打开对话框，试试 Tab、Esc 和点击遮罩。",
+  "differences": "使用原生 dialog 管理焦点，模拟 Radix 的保留退出。未接入 Electron 键盘层。另一动效模式仅淡入，未额外添加缩放。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。焦点恢复、Esc、遮罩开关、确认和退出保留",
+  "runtime_evidence": "component-validation.json"
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "project": "mihon",
+  "component_id": "mihon.component.collapsible-box",
+  "id": "mihon.example.component-collapsible-box",
+  "name": "折叠说明 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
+  "upstream_repository": "https://github.com/mihonapp/mihon",
+  "upstream_license": "Apache-2.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "presentation-core/src/main/java/tachiyomi/presentation/core/components/CollapsibleBox.kt",
+      "symbol": "fun CollapsibleBox",
+      "line": 26,
+      "commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
+      "sha256": "f5aaba1abd9fe7a9e62937d147f8820b443291018453631ea4f21ec43340a884",
+      "url": "https://github.com/mihonapp/mihon/blob/4823ba69ca65fa707fb89406f3a4c43c9e0053dd/presentation-core/src/main/java/tachiyomi/presentation/core/components/CollapsibleBox.kt#L26"
+    }
+  ],
+  "scope": "点击行标题或用空格展开，再次操作时可反向收起。",
+  "differences": "标题行使用 24 / 12px 内距，箭头即时换向。内容采用网页网格行与淡入近似 AnimatedVisibility，240ms 是演示值。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。键盘展开、点击折叠、隐藏高度与不可交互",
+  "runtime_evidence": "component-validation.json"
+}

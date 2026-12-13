@@ -39,7 +39,8 @@
     }
   ],
   "related_resources": [
-    "cherry-studio-app.animation.menu-panel"
+    "cherry-studio-app.animation.menu-panel",
+    "cherry-studio-app.example.component-menu"
   ],
   "verification": [
     "source-verified"
@@ -54,5 +55,8 @@
     "Skia",
     "Uniwind"
   ],
-  "license": "AGPL-3.0"
+  "license": "AGPL-3.0",
+  "example_paths": [
+    "projects/cherry-studio-app/components/menu/examples/demo.html"
+  ]
 }

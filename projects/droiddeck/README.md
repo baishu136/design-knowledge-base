@@ -13,13 +13,13 @@
 
 ## 组件
 
-- [PrimaryButton](components/primary-button/README.md)
-- [FocusGlideHost与glideBorder](components/focus-host/README.md)
-- [TabStrip与BumperKey](components/tab-strip/README.md)
-- [LiftHero](components/lift-hero/README.md)
-- [CardDetailHost](components/card-detail-host/README.md)
-- [ColorPickerDialog](components/color-picker/README.md)
-- [LauncherLayout与AppScale](components/launcher-layout/README.md)
+- [PrimaryButton](components/primary-button/README.md) · [HTML 演示](components/primary-button/examples/demo.html)
+- [FocusGlideHost与glideBorder](components/focus-host/README.md) · [HTML 演示](components/focus-host/examples/demo.html)
+- [TabStrip与BumperKey](components/tab-strip/README.md) · [HTML 演示](components/tab-strip/examples/demo.html)
+- [LiftHero](components/lift-hero/README.md) · [HTML 演示](components/lift-hero/examples/demo.html)
+- [CardDetailHost](components/card-detail-host/README.md) · [HTML 演示](components/card-detail-host/examples/demo.html)
+- [ColorPickerDialog](components/color-picker/README.md) · [HTML 演示](components/color-picker/examples/demo.html)
+- [LauncherLayout与AppScale](components/launcher-layout/README.md) · [HTML 演示](components/launcher-layout/examples/demo.html)
 
 ## 动画
 

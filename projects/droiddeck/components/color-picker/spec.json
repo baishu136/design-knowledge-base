@@ -30,7 +30,9 @@
       "url": "https://github.com/Droid-Deck/DroidDeck/blob/f65e7a3d436bee56f32626dc3536708d12e43162/app/src/main/java/com/droiddeck/launcher/ui/ThemeColors.kt#L11"
     }
   ],
-  "related_resources": [],
+  "related_resources": [
+    "droiddeck.example.component-color-picker"
+  ],
   "verification": [
     "source-verified"
   ],
@@ -43,5 +45,8 @@
     "Android View Animation",
     "Coil 2.6.0"
   ],
-  "license": "GPL-3.0"
+  "license": "GPL-3.0",
+  "example_paths": [
+    "projects/droiddeck/components/color-picker/examples/demo.html"
+  ]
 }

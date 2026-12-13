@@ -1,0 +1,136 @@
+<!doctype html>
+<!-- original-reimplementation · droiddeck.component.lift-hero · https://github.com/Droid-Deck/DroidDeck f65e7a3d436bee56f32626dc3536708d12e43162 · upstream GPL-3.0
+     Independent web behavior study. See ../../../LICENSE-NOTES.md and example.json. -->
+<html lang="zh-CN" class="droiddeck">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>升降详情面板 · DroidDeck</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#f5f6f8;--card:white;--ink:#19191c;--muted:#686b72;--line:#dedfe4;--soft:#f3f4f6;--accent:#146840;--wash:#e4f5eb;--act:#19191c;--on:white;--round:15px;--shadow:0 12px 42px #2630490a,0 2px 6px #26304906}
+.cherry-studio-app{--bg:#f5f5f5;--round:23px;--accent:#087244;--soft:#f8f8f8;--wash:#e7f7ee}
+.mihon{--bg:#f1f3fb;--card:#fefbff;--ink:#1b1b1f;--muted:#44464f;--line:#d9dce9;--soft:#f3edf7;--wash:#d9e2ff;--accent:#0058ca;--act:#0058ca;--round:26px}
+.droiddeck{color-scheme:dark;--bg:#0a0b0d;--ink:#f2f4f7;--card:#121417;--line:#30353d;--muted:#9aa3af;--soft:#1a1d22;--accent:#52b5ff;--wash:#163249;--act:linear-gradient(120deg,#1a9fff,#1487db);--on:#03111f;--round:18px;--shadow:0 24px 64px #0003}
+body{margin:0;font:14px/1.55 "Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+main{width:min(100% - 40px,840px);margin:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-block:36px}
+header,.row,.tools,.actions{display:flex;align-items:center;gap:12px}
+header,.row{justify-content:space-between}
+header{margin-bottom:22px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--accent);font-size:12px;font-weight:650;letter-spacing:.03em}
+.brand:before,#status:before{content:"";display:inline-block;width:8px;height:8px;background:currentColor;border-radius:50%;flex:none}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(22px,4vw,30px);line-height:1.27;margin:8px 0;font-weight:660;letter-spacing:-.03em}
+h2{font-size:20px;letter-spacing:-.02em}h3{font-size:16px}
+p,small,.muted,summary{color:var(--muted)}small{font-size:12px}strong,b{font-weight:650}
+button,select,input{font:inherit;color:inherit;max-width:100%}
+button,select{cursor:pointer;min-height:36px;display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:7px 13px;font-weight:550;line-height:1.4}
+button:hover:enabled{background:var(--soft)}
+button:disabled,input:disabled{cursor:default;opacity:.4}
+button.action{color:var(--on);background:var(--act);border:0}
+button.action:hover:enabled{background:var(--act);filter:brightness(1.09)}
+button.ghost{background:transparent;border-color:transparent}
+button[aria-pressed=true],button[aria-selected=true]{color:var(--accent);border-color:transparent;background:var(--wash)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+input[type=range],input[type=checkbox],input[type=radio]{accent-color:var(--accent);cursor:pointer}
+input[type=range]{width:min(180px,100%);min-width:60px;flex:1}
+input[type=text],input[type=search]{border:1px solid var(--line);border-radius:9px;padding:9px 12px;background:var(--card);min-width:0}
+label{display:inline-flex;align-items:center;gap:6px}
+.tools,.actions{flex-wrap:wrap;gap:10px}.tools{justify-content:center;margin-top:20px}.actions{justify-content:flex-end}
+.stage{display:grid;place-items:center;min-height:clamp(315px,52svh,560px);padding:24px;isolation:isolate;border-radius:24px;border:1px solid var(--line);background:radial-gradient(color-mix(in srgb,var(--muted) 19%,transparent) .8px,transparent 1px) 0 0/17px 17px}
+.stage>*{min-width:0}.card,dialog{background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:var(--round);width:min(100%,440px);padding:24px;color:var(--ink)}
+dialog{max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);overscroll-behavior:contain}
+dialog::backdrop{background:#0007}
+.card>p,dialog p{margin:6px 0 20px}
+.stack{display:grid;gap:12px}
+.tag{background:var(--wash);color:var(--accent);font-weight:600;font-size:12px;padding:4px 9px;border-radius:7px}
+#reset{align-self:flex-start;flex:none;font-size:13px;background:transparent;padding:6px 10px}
+#status{margin:20px auto 0;color:var(--muted);display:flex;align-items:center;gap:8px;font-size:13px;font-variant-numeric:tabular-nums;min-height:21px}
+#status:before{color:var(--accent);width:6px;height:6px}
+details{border-top:1px solid var(--line);margin-top:24px;padding-top:12px;font-size:12px;overflow-wrap:anywhere}
+summary{cursor:pointer}details p{margin-top:8px}details a{color:var(--accent)}[hidden]{display:none!important}
+svg{flex:none;vertical-align:middle}
+.spin{width:16px;height:16px;border-radius:50%;border:2px solid currentColor;border-right-color:transparent;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:550px){main{width:calc(100% - 24px);padding-block:18px}.stage{padding:12px}.card{padding:16px}header{gap:6px}header p{font-size:13px}.tools{gap:8px}.row{gap:8px}}
+.art{--sky:#7e6de6;--land:#161733;position:relative;isolation:isolate;overflow:hidden;color:white;
+background-image:radial-gradient(circle at 73% 29%,#ffefba 0 7%,#ffcb8230 7.5%,transparent 24%),linear-gradient(164deg,var(--sky),#e9a17f 62%,var(--land))!important}
+.art:before,.art:after{content:"";position:absolute;inset:19% 0 0;background:linear-gradient(150deg,#ffffff45,transparent 60%),var(--land);clip-path:polygon(0 34%,12% 24%,23% 43%,41% 12%,54% 36%,61% 28%,76% 54%,100% 12%,100% 100%,0 100%);z-index:-1}
+.art:after{inset:50% 0 0;background:linear-gradient(transparent,#050c16),var(--land);clip-path:polygon(0 15%,18% 2%,56% 44%,84% 20%,100% 32%,100% 100%,0 100%)}
+.art:nth-child(2){--sky:#19769c;--land:#0a3347}.art:nth-child(3){--sky:#dd693b;--land:#512e32}.art:nth-child(4){--sky:#359085;--land:#093f37}
+
+    #hero{position:relative;width:min(100%,560px);height:400px;overflow:hidden;border-radius:20px;--p:0;--step:55ms;--wait:380ms}
+    #cover{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:end;padding:28px 22px 94px;transform:scale(calc(1 - .05 * var(--p)));border-radius:18px}
+    #cover small{color:white}#cover h2{font-size:32px}#scrim{position:absolute;inset:0;background:black;opacity:calc(.42 * var(--p))}
+    #sheet{position:absolute;inset:auto 12px 0;background:var(--card);height:332px;border-radius:18px 18px 0 0;transform:translateY(calc(270px - 270px * var(--p)))}
+    #hero:not(.drag) :is(#sheet,#cover,#scrim){transition:transform .38s cubic-bezier(.2,.8,.2,1),opacity .26s}
+    #handle{display:flex;flex-direction:column;min-height:62px;cursor:ns-resize;border:0;background:none;width:100%}
+    #handle:before{content:"";width:32px;height:4px;background:#647387;border-radius:3px}
+    #pieces{padding:0 16px 12px;display:grid;grid-template-columns:1fr 1fr;gap:7px 12px;overflow:auto;max-height:268px}
+    #pieces span{border-bottom:1px solid var(--line);padding:5px 0;opacity:0;transform:translateY(10px);transition:opacity 90ms,transform 90ms}
+    #hero.open #pieces span{transform:none;opacity:1;transition:opacity .22s cubic-bezier(.2,.8,.2,1),transform .22s;transition-delay:calc(var(--wait) + var(--i) * var(--step))}
+    #pieces span:nth-child(odd){color:var(--muted)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<main>
+<header><div><div class="brand">DroidDeck</div><h1>升降详情面板</h1><p>点击或向上拖动把手。试试慢拖、快速下甩和 Esc 返回。</p></div>
+<button id="reset" title="重置演示"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6 M3 10a9 9 0 1 1 2 8"/></svg>重置</button></header>
+<div class="stage"><div id="hero">
+      <div class="art" id="cover"><small>探索世界　/　01</small><h2>暮色山谷</h2></div>
+      <div id="scrim"></div>
+      <section id="sheet"><button id="handle" aria-expanded="false" aria-controls="pieces">查看详情</button>
+        <div id="pieces" inert></div>
+      </section>
+    </div></div>
+<output role="status" id="status" aria-live="polite"></output>
+<details><summary>独立 Web 演示 · 实现差异与来源</summary>
+<p>用面板进度模拟拖动和释放，保留 12 项错峰、0.3 / 0.7 阈值与 600px/s 方向优先。简化升降轨迹和几何，不启动游戏，也不实现跨面板手势仲裁。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 GPL-3.0。</p>
+<p><a href="https://github.com/Droid-Deck/DroidDeck/blob/f65e7a3d436bee56f32626dc3536708d12e43162/app/src/main/java/com/droiddeck/launcher/ui/LiftSheet.kt#L176" target="_blank" rel="noopener">droiddeck.component.lift-hero · f65e7a3d436b ↗</a></p></details>
+</main>
+<script>
+'use strict';
+const $=selector=>document.querySelector(selector);
+const all=selector=>Array.from(document.querySelectorAll(selector));
+const say=text=>$('#status').textContent=text;
+const clamp=(n,a,b)=>Math.max(a,Math.min(n,b));
+const motion=matchMedia('(prefers-reduced-motion: reduce)');
+const ms=n=>motion.matches?0:n;
+$('#reset').onclick=()=>location.replace(location.href);
+function backdrop(dialog,close){
+  dialog.addEventListener('cancel',e=>{e.preventDefault();close()});
+  dialog.addEventListener('click',e=>{
+    const b=dialog.getBoundingClientRect();
+    if(e.target===dialog&&(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom))close();
+  });
+}
+function drag(el,start,move,end){
+  let pointer;
+  el.style.touchAction='none';
+  el.addEventListener('pointerdown',e=>{
+    if(e.button!==0||pointer!==undefined)return;
+    pointer=e.pointerId;el.setPointerCapture(pointer);start(e);
+  });
+  el.addEventListener('pointermove',e=>{if(e.pointerId===pointer)move(e)});
+  for(const event of ['pointerup','pointercancel','lostpointercapture'])
+    el.addEventListener(event,e=>{if(e.pointerId===pointer){pointer=undefined;end(e,event!=='pointerup')}});
+}
+const hero=$('#hero'),handle=$('#handle'),pieces=$('#pieces');
+    ['类型','开放探索','时长','12 小时','上次运行','昨天','存档','已同步','成就','16 / 30','支持','手柄'].forEach((text,i)=>{
+      const s=document.createElement('span');s.style.setProperty('--i',i);s.textContent=text;pieces.append(s)
+    });
+    let open=false,y,from,progress=0,vy,prev,time,moved=false;
+    function settle(next,afterDrag=false){
+      open=next;progress=+open;hero.classList.remove('drag');hero.classList.toggle('open',open);
+      hero.style.setProperty('--wait',afterDrag?'0ms':'380ms');hero.style.setProperty('--step',afterDrag?'35ms':'55ms');
+      hero.style.setProperty('--p',progress);pieces.inert=!open;handle.setAttribute('aria-expanded',open);handle.textContent=open?'收起详情':'查看详情';
+      say(open?'展开 · 12 项内容 · 间隔 '+(afterDrag?35:55)+' ms':'收起 · 向上拖动或点击把手');
+    }
+    drag(handle,e=>{from=+open;y=prev=e.clientY;time=e.timeStamp;vy=0;moved=false},
+    e=>{if(Math.abs(e.clientY-y)<4&&!moved)return;moved=true;hero.classList.add('drag');
+      vy=1000*(e.clientY-prev)/Math.max(1,e.timeStamp-time);prev=e.clientY;time=e.timeStamp;
+      progress=clamp(from+(y-e.clientY)/270,0,1.04);hero.style.setProperty('--p',progress);say('拖动进度 '+Math.round(progress*100)+'%')},
+    (e,cancel)=>{if(!moved)return;if(e.timeStamp-time>100)vy=0;settle(cancel?!!from:Math.abs(vy)>600?vy<0:progress>(from ? .7 : .3),true)});
+    handle.onclick=e=>{if(!e.detail||!moved)settle(!open)};
+    $('#scrim').onclick=()=>{if(open)settle(false)};
+    document.onkeydown=e=>{if(e.key==='Escape')settle(false)};
+    settle(false);
+</script>
+</html>

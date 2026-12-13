@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "project": "droiddeck",
+  "component_id": "droiddeck.component.primary-button",
+  "id": "droiddeck.example.component-primary-button",
+  "name": "主按钮与启动原点 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+  "upstream_repository": "https://github.com/Droid-Deck/DroidDeck",
+  "upstream_license": "GPL-3.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/FrontEndWidgets.kt",
+      "symbol": "internal fun PrimaryButton",
+      "line": 176,
+      "commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "sha256": "76290a1f9bcbdf542f9f512550180ec171645b755d1906b2d56f48569a6979b2",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/f65e7a3d436bee56f32626dc3536708d12e43162/app/src/main/java/com/droiddeck/launcher/ui/FrontEndWidgets.kt#L176"
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt",
+      "symbol": "internal object Motion",
+      "line": 329,
+      "commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "sha256": "435db7c2611ff377941eaf2ccc3d8fc8a4c7ff5c80b6818b8b459de486d7751f",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/f65e7a3d436bee56f32626dc3536708d12e43162/app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt#L329"
+    }
+  ],
+  "scope": "悬停、按住再松开。切换尺寸，观察按钮记录的起始矩形。",
+  "differences": "保留按压和聚焦缩放目标、300ms 阴影轨道。CSS 近似弹性，遮盖为局部演示，用矩形记录替代游戏启动与跨窗口交接。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。紧凑高度、启动位置记录、恢复和禁用",
+  "runtime_evidence": "component-validation.json"
+}

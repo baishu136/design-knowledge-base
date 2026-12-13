@@ -13,10 +13,10 @@
 
 ## 组件
 
-- [Shadcn Button](components/button/README.md)
-- [Radix Dialog](components/dialog/README.md)
-- [PageSidebar](components/resource-pane/README.md)
-- [应用Sidebar宽度策略](components/sidebar-width-policy/README.md)
+- [Shadcn Button](components/button/README.md) · [HTML 演示](components/button/examples/demo.html)
+- [Radix Dialog](components/dialog/README.md) · [HTML 演示](components/dialog/examples/demo.html)
+- [PageSidebar](components/resource-pane/README.md) · [HTML 演示](components/resource-pane/examples/demo.html)
+- [应用Sidebar宽度策略](components/sidebar-width-policy/README.md) · [HTML 演示](components/sidebar-width-policy/examples/demo.html)
 
 ## 动画
 

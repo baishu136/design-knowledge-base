@@ -22,11 +22,11 @@ Token数量包含主题分项与原始CSS声明，不等于独立语义角色数
 
 ## 示例和验证
 
-当前合计 5 个项目、22 个组件、31 组动画、1070 条 Token、11 组示例。新增的 [Web 独立示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)通过 Chromium 156 的键盘、快速重开、减少动态和窄屏检查。两份上游参考页也实际运行过。上游验证脚本三次运行两次通过，一次在保留年付断言失败。无障碍版仅验证部分键盘与样式行为，未测读屏。
+当前合计 5 个项目、22 个组件、31 组动画、1070 条 Token。原有 11 组动画示例包含 1 个共用的 HTML，另新增 20 个独立组件 HTML，合计 31 组示例。[演示总览](demos.html)覆盖 22 个组件、21 个 HTML 文件。见[浏览器逐项检查](component-validation.json)。浏览器交互验证不改变原生应用运行状态。以下 [Web 独立示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)通过 Chromium 156 的键盘、快速重开、减少动态和窄屏检查。两份上游参考页也实际运行过。上游验证脚本三次运行两次通过，一次在保留年付断言失败。无障碍版仅验证部分键盘与样式行为，未测读屏。
 
 10组adapted示例：Mihon2、Mobile3、Desktop2、DroidDeck3。Node验证Desktop scroll-controller（移动目标/取消/替换/卸载/DOM消失/一帧边界）、Mobile loader-clock（delta上限、停用复位、周期wrap）与DroidDeck focus-spring（多模拟步长收敛、保留速度、重定向、scale0、dt上限和临界阻尼近似）。这是数值/生命周期模型运行，不是UI运行。
 
-其余7组未编译/未运行：4份Compose、2份React Native、1份React/CSS。没有Android/iOS/Electron应用安装、实机截图或录屏，也没有FPS/GPU/内存数据。原四个应用保持 runtime_verified=false。Web 实测范围通过 runtime_scope 限定。
+原有动画示例中还有 7 组未编译/未运行：4份Compose、2份React Native、1份React/CSS。没有Android/iOS/Electron应用安装、实机截图或录屏，也没有FPS/GPU/内存数据。原四个应用保持 runtime_verified=false。Web 实测范围通过 runtime_scope 限定。
 
 ## 可维护资产
 

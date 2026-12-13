@@ -2,8 +2,8 @@
 
 状态：passed。
 
-- json_files_parsed：`107`
-- indexed_resources：`174`
+- json_files_parsed：`129`
+- indexed_resources：`197`
 - cherry-studio_text_snapshot_files_checked：`9949`
 - cherry-studio-app_text_snapshot_files_checked：`3703`
 - droiddeck_text_snapshot_files_checked：`2112`
@@ -16,6 +16,7 @@
 - droiddeck_example_harness：`{"result": "passed", "scope": "DroidDeck adapted single-edge spring: convergence at multiple simulated timesteps, velocity retention, latest target, disabled motion, dt cap and scale, critical damping reference", "visual_runtime": false}`
 - skill_behavior：`{"result": "passed", "tests_run": 11, "scope": "read-only discovery, filters, bounded output, provenance, inherited dark tokens, path precedence, portable config, path boundary, Web runtime limits and reconstruction labels"}`
 - web_recorded_evidence：`{"browser": "156.0.8078.4", "mode": "saved capture, hashes verified; no browser rerun", "known_issue": "rapid switch hit testing", "example_round_trips": 10}`
+- html_demos：`{"components": 22, "unique_files": 21, "browser": "156.0.8078.4", "evidence": "verified saved scenario and file hashes"}`
 
 ## 审计边界
 
@@ -25,4 +26,6 @@ JSON可解析、声明Schema子集、ID唯一、关联ID、索引路径、Markdo
 
 ## 浏览器专项与已知失败
 
-Smooth Option Switcher 两份参考页和独立示例经无头 Chromium 单独运行。本审计只核对留档哈希和观测值。上游快速往返断言三次有一次失败，收起期间存在点击旧标签的风险。[证据与复现](projects/smooth-option-switcher/references/browser-checks.md)。审计通过不代表该问题消失。其余原生和 React 视觉示例仍未运行。
+[组件 HTML 演示总览](demos.html)覆盖所有组件。逐项操作、窄屏、减少动态和文件哈希见[实测记录](component-validation.json)。这里只验证已保存的记录、关联及文件哈希，不执行原生应用。
+
+Smooth Option Switcher 两份参考页和独立示例经无头 Chromium 单独运行。本审计只核对留档哈希和观测值。上游快速往返断言三次有一次失败，收起期间存在点击旧标签的风险。[证据与复现](projects/smooth-option-switcher/references/browser-checks.md)。审计通过不代表该问题消失。原生和 React 框架片段仍未编译。

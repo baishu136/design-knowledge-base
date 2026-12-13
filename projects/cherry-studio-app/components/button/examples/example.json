@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "project": "cherry-studio-app",
+  "component_id": "cherry-studio-app.component.button",
+  "id": "cherry-studio-app.example.component-button",
+  "name": "移动操作按钮 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+  "upstream_repository": "https://github.com/CherryHQ/cherry-studio-app",
+  "upstream_license": "AGPL-3.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "packages/ui/src/components/button/button.tsx",
+      "symbol": "const rootBaseStyles",
+      "line": 48,
+      "commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "sha256": "3316f1a76b124fe49aa3ab69238655cec28e1352acdf110443710001af05b403",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/packages/ui/src/components/button/button.tsx#L48"
+    }
+  ],
+  "scope": "按住按钮观察透明度，松开启动加载。试试切换外形或禁用。",
+  "differences": "用 CSS 和本地计时器表现按下、忙碌和禁用。未使用 RN Pressable、原生 Spinner 或网络请求。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。按钮样式、忙碌状态防重入、完成和禁用",
+  "runtime_evidence": "component-validation.json"
+}

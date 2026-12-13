@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "project": "cherry-studio-app",
+  "component_id": "cherry-studio-app.component.bottom-sheet",
+  "id": "cherry-studio-app.example.component-bottom-sheet",
+  "name": "多档底部面板 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+  "upstream_repository": "https://github.com/CherryHQ/cherry-studio-app",
+  "upstream_license": "AGPL-3.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "packages/ui/src/components/bottom-sheet/bottom-sheet.tsx",
+      "symbol": "export function BottomSheet(props",
+      "line": 113,
+      "commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "sha256": "8e7b9252db415e9877b1d0c8198d4b56c7c2fbfcbd557034d7cc3ad2ddc917c2",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/packages/ui/src/components/bottom-sheet/bottom-sheet.tsx#L113"
+    }
+  ],
+  "scope": "打开面板，拖动把手或选择高度档位。按 Esc 或点击遮罩退出。",
+  "differences": "用 HTML dialog 与 Pointer Events 模拟原生停靠点。过渡时长与释放阈值为 Web 演示值，不推断原生动画、键盘或安全区行为。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。档位、把手拖动、禁止隐式关闭、关闭次数",
+  "runtime_evidence": "component-validation.json"
+}

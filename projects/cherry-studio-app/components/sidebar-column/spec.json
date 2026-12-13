@@ -38,7 +38,9 @@
       "url": "https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/src/app/(drawer)/_layout.tsx#L40"
     }
   ],
-  "related_resources": [],
+  "related_resources": [
+    "cherry-studio-app.example.component-sidebar-column"
+  ],
   "verification": [
     "source-verified"
   ],
@@ -52,5 +54,8 @@
     "Skia",
     "Uniwind"
   ],
-  "license": "AGPL-3.0"
+  "license": "AGPL-3.0",
+  "example_paths": [
+    "projects/cherry-studio-app/components/sidebar-column/examples/demo.html"
+  ]
 }

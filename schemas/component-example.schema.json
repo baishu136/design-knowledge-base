@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "id",
+    "project",
+    "name",
+    "entry_file",
+    "files",
+    "classification",
+    "license",
+    "scope",
+    "differences",
+    "requirements",
+    "verification",
+    "runtime_scope",
+    "visual_runtime_verified",
+    "component_id",
+    "upstream_commit",
+    "upstream_license",
+    "sources"
+  ],
+  "properties": {
+    "classification": {
+      "enum": [
+        "adapted",
+        "original-reimplementation",
+        "original-excerpt"
+      ]
+    },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "visual_runtime_verified": {
+      "type": "boolean"
+    },
+    "component_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+\\.component\\.[a-z0-9-]+$"
+    },
+    "entry_file": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+\\.html$"
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "source.schema.json"
+      }
+    }
+  }
+}

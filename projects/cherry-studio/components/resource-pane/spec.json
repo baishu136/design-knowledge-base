@@ -31,7 +31,8 @@
     }
   ],
   "related_resources": [
-    "cherry-studio.animation.resource-pane"
+    "cherry-studio.animation.resource-pane",
+    "cherry-studio.example.component-resource-pane"
   ],
   "verification": [
     "source-verified"
@@ -45,5 +46,8 @@
     "Radix UI",
     "Motion React"
   ],
-  "license": "AGPL-3.0"
+  "license": "AGPL-3.0",
+  "example_paths": [
+    "projects/cherry-studio/components/resource-pane/examples/demo.html"
+  ]
 }

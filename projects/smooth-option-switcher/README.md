@@ -13,8 +13,8 @@
 
 ## 组件
 
-- [方案分段选择器](components/plan-switcher/README.md)
-- [计费周期子选择器](components/billing-menu/README.md)
+- [方案分段选择器](components/plan-switcher/README.md) · [HTML 演示](animations/primary-glide/examples/switcher.html)
+- [计费周期子选择器](components/billing-menu/README.md) · [HTML 演示](animations/primary-glide/examples/switcher.html)
 
 ## 动画
 

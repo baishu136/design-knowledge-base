@@ -14,6 +14,22 @@ author.py为本轮人工分析内容的可重放作者数据；build.py为通用
 
 技能源文件位于skills/design-knowledge-base，安装副本位于用户自己的Codex技能目录。更新技能代码后同步安装副本，保留本机config.local.json；它不随Git分发。运行python tools/check-skill.py验证跨目录检索、路径优先级与主题继承，不需要联网或运行上游项目。
 
+## 组件 HTML 演示维护
+
+在 tools/demos 下按项目编写组件内容、样式、交互和差异说明，在 __init__.py 注册。frame.html 生成无外部依赖的单页，gallery.html 生成可按组件 ID 定位的演示总览。同项目父子控件可通过作者数据的 example_paths 复用完整交互页面。不要手改生成页面。组件的 ID 形如 droiddeck.component.focus-host，浏览器示例 ID 形如 droiddeck.example.component-focus-host。
+
+在知识库根目录依次运行以下命令。浏览器检查依赖已有的 Playwright 与 Chromium，可通过 CHROME_BIN 指定可执行文件。测试只打开本地演示，默认不写报告，显式 --record 才保存全部通过的记录。
+
+```text
+python tools/author.py
+python tools/publish.py
+node tools/check-components.cjs --record
+python tools/publish.py
+python tools/validate.py
+```
+
+首次 publish 建立入口。测试后再次 publish，把实测记录关联到 example.json 和索引。常规审计不启动浏览器。改动 HTML 或测试脚本会让旧证据失效。原生与 HTML 运行状态始终分开。
+
 ## Web 参考页
 
 Smooth Option Switcher 的上游是插件仓库。先核对插件版本、许可边界与 references 的 O/D/R/A 注释。新快照使用按提交固定的 codeload ZIP。更新 tools/author_switcher.py 的参数和行绑定时，同时核对动画证据与来源等级。tools/check-switcher.cjs 仅读本地参考 HTML/CSS 和中文示例。用已有 Playwright 和 Chromium 运行 `node tools/check-switcher.cjs`。审阅结果后加 --record 更新记录和示例截图，按实测同步 browser-checks.md、example.json、索引及验证范围。保留已知失败和重现步骤。普通 validate.py 核对这些记录，不能替代重新运行浏览器。

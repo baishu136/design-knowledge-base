@@ -22,7 +22,9 @@
       "url": "https://github.com/CherryHQ/cherry-studio/blob/c3263227592ad14313da2b4153bf88502c466454/src/renderer/components/Sidebar/constants.ts#L9"
     }
   ],
-  "related_resources": [],
+  "related_resources": [
+    "cherry-studio.example.component-sidebar-width-policy"
+  ],
   "verification": [
     "source-verified"
   ],
@@ -35,5 +37,8 @@
     "Radix UI",
     "Motion React"
   ],
-  "license": "AGPL-3.0"
+  "license": "AGPL-3.0",
+  "example_paths": [
+    "projects/cherry-studio/components/sidebar-width-policy/examples/demo.html"
+  ]
 }

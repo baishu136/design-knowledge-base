@@ -23,7 +23,8 @@
     }
   ],
   "related_resources": [
-    "mihon.animation.adaptive-sheet"
+    "mihon.animation.adaptive-sheet",
+    "mihon.example.component-adaptive-sheet"
   ],
   "verification": [
     "source-verified"
@@ -36,5 +37,8 @@
     "Voyager",
     "Android Views"
   ],
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "example_paths": [
+    "projects/mihon/components/adaptive-sheet/examples/demo.html"
+  ]
 }

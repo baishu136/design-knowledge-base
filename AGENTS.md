@@ -21,7 +21,7 @@
 - inferred：代码之外的推断或静态性能风险；不能署为原作者明确意图。
 - unverified：尚未验证；不能因为其他资源通过而继承通过状态。
 - adapted：摘取/修改原行为或实现，保留来源和许可。
-- original-reimplementation：独立依据规格编写，仍需审查衍生关系；中文分段选择器为独立示例，原四项目示例归为 adapted。
+- original-reimplementation：独立依据规格编写，仍需审查衍生关系；中文分段选择器为独立示例，前四个应用的动画移植片段归为 adapted，组件 HTML 演示另行独立实现。
 
 ## 可调用例
 
@@ -32,6 +32,14 @@
 需求：桌面可调整侧栏→cherry-studio.component.resource-pane + animation.resource-pane，必须保留拖动0ms与隐藏inert策略。
 
 Web 双层选项可从 `smooth-option-switcher.component.plan-switcher` 进入。看 [运行记录](projects/smooth-option-switcher/references/browser-checks.md)和 [上游授权范围](projects/smooth-option-switcher/LICENSE-NOTES.md)。runtime-verified 说明实际执行的范围，可能同时存在已知失败。O/D/R/A 是上游提供的视频归源标记，P 指无障碍版增量。
+
+## 每个组件必须提供 HTML 演示
+
+1. 新增和更新任何项目的组件时，同步交付可离线打开、能操作的 HTML。默认位置为 `projects/<项目>/components/<组件>/examples/demo.html`，同目录放 `example.json`。不得用截图、空壳或只展示源码的页面替代。只有父子组件需要组合演示完整交互时，才可共用同一项目的页面。每个组件仍需独立索引、直达链接和测试场景。
+2. 页面应覆盖核心输入、关键状态和可观察结果。按组件提供键盘操作、焦点恢复、禁用与取消、快速反向或拖动释放、窄屏与减少动态支持。演示使用本地模拟数据，不访问外部接口，不执行真实删除、支付或启动操作。
+3. 标明来源、固定 Commit、许可、实现分类、演示与原生实现的差异。原项目没写明的时长或数值须标为演示值。HTML 通过只更新演示的验证记录，不能修改原项目的 runtime_verified。
+4. 同步项目及组件 README、组件 spec.json 的 example_paths、CATALOG 的 component 和 example 条目，以及根目录 [demos.html](demos.html)。用 [维护流程](MAINTENANCE.md) 中的生成器维护，禁止只修改生成结果。
+5. 给 tools/check-components.cjs 添加对应组件 ID 的交互检查，核验窄屏和减少动态偏好。留存逐项验证范围和哈希，更新索引并运行 tools/validate.py。未实际运行或证据过期时标为 unverified，列出待验项。
 
 ## 更新约束
 

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "project": "droiddeck",
+  "component_id": "droiddeck.component.tab-strip",
+  "id": "droiddeck.example.component-tab-strip",
+  "name": "肩键标签栏 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+  "upstream_repository": "https://github.com/Droid-Deck/DroidDeck",
+  "upstream_license": "GPL-3.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/SettingsWidgets.kt",
+      "symbol": "internal fun TabStrip",
+      "line": 167,
+      "commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "sha256": "dd067f150b317c8d37608cec556a3e047e413b0954eae96965b9cad85fe9b107",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/f65e7a3d436bee56f32626dc3536708d12e43162/app/src/main/java/com/droiddeck/launcher/ui/SettingsWidgets.kt#L167"
+    }
+  ],
+  "scope": "使用 LB / RB 或左右方向键环绕选择。缩小窗口，查看选中项自动滚入视野。",
+  "differences": "键盘与按钮模拟手柄肩键。保留选中、聚焦和悬停的区分，未接入真实手柄或跨窗口焦点环。选中背景直接切换。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。肩键环绕、方向键和紧凑模式",
+  "runtime_evidence": "component-validation.json"
+}

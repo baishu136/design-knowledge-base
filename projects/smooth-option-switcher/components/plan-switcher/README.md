@@ -2,6 +2,10 @@
 
 `smooth-option-switcher.component.plan-switcher` · source-verified · 无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。
 
+[打开 HTML 演示](../../animations/primary-glide/examples/switcher.html) · [示例范围与验证](../../animations/primary-glide/examples/example.json) · [组件规格](spec.json)
+
+此页面演示浏览器中的交互，原项目验证状态单独记录。
+
 ## 用途
 
 二选一方案，只有付费档需要周期。包含一个常驻的计费子组件。

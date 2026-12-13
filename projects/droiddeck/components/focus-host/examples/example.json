@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "project": "droiddeck",
+  "component_id": "droiddeck.component.focus-host",
+  "id": "droiddeck.example.component-focus-host",
+  "name": "共享焦点环 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+  "upstream_repository": "https://github.com/Droid-Deck/DroidDeck",
+  "upstream_license": "GPL-3.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/FocusGlide.kt",
+      "symbol": "private fun Modifier.focusGlideOverlay",
+      "line": 189,
+      "commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "sha256": "3f99d37717bb6dceb6cd8006721dc5cf6f1322c99106ea1c4311c00e52aa03d9",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/f65e7a3d436bee56f32626dc3536708d12e43162/app/src/main/java/com/droiddeck/launcher/ui/FocusGlide.kt#L189"
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/FocusGlide.kt",
+      "symbol": "internal fun Modifier.glideBorder",
+      "line": 120,
+      "commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "sha256": "3f99d37717bb6dceb6cd8006721dc5cf6f1322c99106ea1c4311c00e52aa03d9",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/f65e7a3d436bee56f32626dc3536708d12e43162/app/src/main/java/com/droiddeck/launcher/ui/FocusGlide.kt#L120"
+    }
+  ],
+  "scope": "鼠标移过卡片或按方向键切换焦点。按 Enter 选择，比较焦点与选中状态。",
+  "differences": "模拟单窗口四边弹簧的近距移动、30ms 尾边延迟及快速重定向。远距液滴、跨窗口回退、遮罩与 Android 帧时钟未移植。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。方向移动、选中独立、焦点环收敛与即时定位",
+  "runtime_evidence": "component-validation.json"
+}

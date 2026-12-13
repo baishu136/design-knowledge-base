@@ -1,5 +1,6 @@
 """Build authored research data into a traceable, indexed knowledge base. No upstream code runs."""
 from pathlib import Path
+from demos import attach as attach_demo
 import json, hashlib, re, subprocess, shutil
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -130,9 +131,10 @@ def finish_project(p):
         write(folder+'/source-reference.md',f"# 原始实现\n\n仓库：{p['repo']}\n\nCommit：`{p['commit']}`\n\n{link_sources(spec['sources'])}\n\n本目录没有整段复制业务实现。哈希与精确定位保存在 [source-map](../../references/source-map.json)。按源码链接阅读原始层；spec.json 与 implementation.md 为行为分析层；examples 若存在则为第三层。许可证与署名见 [LICENSE-NOTES](../../LICENSE-NOTES.md)。")
     for slug,spec in p['components']:
         folder=base+'/components/'+slug
+        demo=attach_demo(p,spec,folder)
         dump(folder+'/spec.json',spec)
         sections=[('用途',spec['purpose']),('结构',spec['structure']),('参数',spec['parameters']),('交互状态',spec['states']),('输入、输出与状态',spec['api']),('反馈与生命周期',spec['behavior']),('框架无关迁移',spec['migration']),('最小用法（说明性片段，未编译）','```\n'+spec['minimal_usage']+'\n```'),('限制',spec['not_applicable'])]
-        write(folder+'/README.md',f"# {spec['name']}\n\n`{spec['id']}` · source-verified · {spec.get('runtime_scope','runtime unverified')}\n\n"+'\n\n'.join('## '+k+'\n\n'+v for k,v in sections)+'\n\n## 源码\n\n'+link_sources(spec['sources']))
+        write(folder+'/README.md',f"# {spec['name']}\n\n`{spec['id']}` · source-verified · {spec.get('runtime_scope','runtime unverified')}\n\n[打开 HTML 演示]({demo}) · [示例范围与验证]({Path(demo).with_name('example.json').as_posix()}) · [组件规格](spec.json)\n\n此页面演示浏览器中的交互，原项目验证状态单独记录。\n\n"+'\n\n'.join('## '+k+'\n\n'+v for k,v in sections)+'\n\n## 源码\n\n'+link_sources(spec['sources']))
     dump(base+'/references/source-map.json',list(p['sources'].values()))
     manifest=dict(schema_version='1.0',id=p['id'],name=p['id'],description=p['overview'],repository=p['repo'],branch='main',commit=p['commit'],version=p['version'],analysis_date=p.get('analysis_date',PREVIOUS_ANALYSES.get(p['id'],DATE)),platforms=p['platforms'],stack=p['stack'],source_directories=p['dirs'],source_snapshot=p['root'].relative_to(WORK).as_posix(),license=p['license'],coverage=dict(status='core-system-and-selected-high-value-resources',scanned_text_files=files,discovery_hits=hits,components=len(p['components']),animations=len(p['animations']),original_app_runtime=False),design_features=p['overview'],verification=['source-verified'],runtime_verified=False,not_portable=['业务状态容器、私有模块路径与平台导航不能整体复制','第三方组件的未追溯默认动效不能当作项目 Token'],backlog='BACKLOG.md')
     manifest.update(p.get('metadata',{}))
@@ -141,7 +143,7 @@ def finish_project(p):
         manifest['coverage'].update(original_app_runtime=True,status=p['runtime_coverage'])
     dump(base+'/manifest.json',manifest)
     links='\n'.join(f"- [{s['name']}](animations/{slug}/README.md)" for slug,s,_ in p['animations'])
-    comps='\n'.join(f"- [{s['name']}](components/{slug}/README.md)" for slug,s in p['components'])
+    comps='\n'.join(f"- [{s['name']}](components/{slug}/README.md) · [HTML 演示]({Path(s['example_paths'][0]).relative_to(base).as_posix()})" for slug,s in p['components'])
     boundary=p.get('boundary','核心资料可检索；原项目未构建、未运行、未录屏。完整候选清单在 references/animation-discovery.json；业务页面、依赖默认值和设备行为仍需后续深化。不要将“源码确认”理解为“运行效果确认”。')
     write(base+'/README.md',f"# {p['id']}\n\n{p['overview']}\n\n分析版本：{p['version']} / main / `{p['commit']}`。{files} 个文本源文件参与全仓候选扫描；{hits} 条词法命中不等于 {hits} 个动画。\n\n## 阅读导航\n\n1. [设计语言](design-language/overview.md) → [Token](design-language/tokens.json) → [布局](design-language/layout.md)\n2. 按需选组件或动画，然后读取同目录 spec.json。\n3. [架构](architecture/overview.md) · [交互](interactions/overview.md) · [许可证](LICENSE-NOTES.md)\n4. [覆盖范围与待办](BACKLOG.md) · [来源索引](references/source-map.json)\n\n## 组件\n\n{comps}\n\n## 动画\n\n{links}\n\n## 完成边界\n\n{boundary}")
     if 'legal' in p:

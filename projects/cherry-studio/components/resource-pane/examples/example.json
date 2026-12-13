@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "project": "cherry-studio",
+  "component_id": "cherry-studio.component.resource-pane",
+  "id": "cherry-studio.example.component-resource-pane",
+  "name": "可调资源栏 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "c3263227592ad14313da2b4153bf88502c466454",
+  "upstream_repository": "https://github.com/CherryHQ/cherry-studio",
+  "upstream_license": "AGPL-3.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "src/renderer/components/chat/shell/PageSidebar.tsx",
+      "symbol": "export function PageSidebar",
+      "line": 28,
+      "commit": "c3263227592ad14313da2b4153bf88502c466454",
+      "sha256": "c6a11f92c3c78f1140f8d4971c3d2d69d0631f3fc20287ebd3518ae94ab3f77f",
+      "url": "https://github.com/CherryHQ/cherry-studio/blob/c3263227592ad14313da2b4153bf88502c466454/src/renderer/components/chat/shell/PageSidebar.tsx#L28"
+    },
+    {
+      "path": "src/renderer/components/chat/shell/paneLayout.ts",
+      "symbol": "export const CHAT_SHELL_TRANSITION",
+      "line": 5,
+      "commit": "c3263227592ad14313da2b4153bf88502c466454",
+      "sha256": "6a394be7f89217be48144b40d298496a835f62de32e37f26e268ea5135002cdd",
+      "url": "https://github.com/CherryHQ/cherry-studio/blob/c3263227592ad14313da2b4153bf88502c466454/src/renderer/components/chat/shell/paneLayout.ts#L5"
+    }
+  ],
+  "scope": "拖动分隔线或按左右方向键调整宽度。输入筛选词后收起再展开。",
+  "differences": "以可滚动的桌面视口演示 540px 窄窗策略。CSS ease-in-out 近似 Motion，保留筛选和宽度至页面重置。未写入应用缓存。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。分隔条键盘和拖动、收起 inert、保留筛选内容与窄窗",
+  "runtime_evidence": "component-validation.json"
+}

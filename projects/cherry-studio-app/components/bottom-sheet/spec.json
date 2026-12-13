@@ -23,7 +23,8 @@
     }
   ],
   "related_resources": [
-    "cherry-studio-app.animation.native-bottom-sheet"
+    "cherry-studio-app.animation.native-bottom-sheet",
+    "cherry-studio-app.example.component-bottom-sheet"
   ],
   "verification": [
     "source-verified"
@@ -38,5 +39,8 @@
     "Skia",
     "Uniwind"
   ],
-  "license": "AGPL-3.0"
+  "license": "AGPL-3.0",
+  "example_paths": [
+    "projects/cherry-studio-app/components/bottom-sheet/examples/demo.html"
+  ]
 }

@@ -22,7 +22,9 @@
       "url": "https://github.com/mihonapp/mihon/blob/4823ba69ca65fa707fb89406f3a4c43c9e0053dd/presentation-core/src/main/java/tachiyomi/presentation/core/components/CollapsibleBox.kt#L26"
     }
   ],
-  "related_resources": [],
+  "related_resources": [
+    "mihon.example.component-collapsible-box"
+  ],
   "verification": [
     "source-verified"
   ],
@@ -34,5 +36,8 @@
     "Voyager",
     "Android Views"
   ],
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "example_paths": [
+    "projects/mihon/components/collapsible-box/examples/demo.html"
+  ]
 }

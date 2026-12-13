@@ -4,6 +4,10 @@
 
 ## 入口
 
+**[打开组件演示总览](demos.html)** · 22 个组件 / 21 个独立 HTML 文件。下载或克隆仓库后，在本地双击根目录 demos.html，可搜索项目和组件。每个演示也可单独保存、离线打开。GitHub 文件页只展示源码。
+
+在组件 README 中选「打开 HTML 演示」，或通过 CATALOG 的 example_paths 定位。界面数据均为本地模拟，浏览器测试不代表原生平台验收。[逐项测试记录](component-validation.json)
+
 1. Agent先读 [CATALOG.json](CATALOG.json)，按平台、关键词和资源类型筛选。
 2. 按 [AGENTS.md](AGENTS.md) 按需读取项目概述、组件或动画规格。
 3. 人类可从下列项目导航进入；横向选择看 [对比](shared/comparisons/projects.md)。

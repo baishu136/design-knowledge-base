@@ -13,11 +13,11 @@
 
 ## 组件
 
-- [CherryUI Button](components/button/README.md)
-- [SwitchControl（Android/Web）](components/switch/README.md)
-- [MenuContent / MenuPanel](components/menu/README.md)
-- [CherryUI BottomSheet](components/bottom-sheet/README.md)
-- [自适应Sidebar列策略](components/sidebar-column/README.md)
+- [CherryUI Button](components/button/README.md) · [HTML 演示](components/button/examples/demo.html)
+- [SwitchControl（Android/Web）](components/switch/README.md) · [HTML 演示](components/switch/examples/demo.html)
+- [MenuContent / MenuPanel](components/menu/README.md) · [HTML 演示](components/menu/examples/demo.html)
+- [CherryUI BottomSheet](components/bottom-sheet/README.md) · [HTML 演示](components/bottom-sheet/examples/demo.html)
+- [自适应Sidebar列策略](components/sidebar-column/README.md) · [HTML 演示](components/sidebar-column/examples/demo.html)
 
 ## 动画
 

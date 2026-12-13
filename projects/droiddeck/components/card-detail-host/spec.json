@@ -31,7 +31,8 @@
     }
   ],
   "related_resources": [
-    "droiddeck.animation.page-flood"
+    "droiddeck.animation.page-flood",
+    "droiddeck.example.component-card-detail-host"
   ],
   "verification": [
     "source-verified"
@@ -45,5 +46,8 @@
     "Android View Animation",
     "Coil 2.6.0"
   ],
-  "license": "GPL-3.0"
+  "license": "GPL-3.0",
+  "example_paths": [
+    "projects/droiddeck/components/card-detail-host/examples/demo.html"
+  ]
 }

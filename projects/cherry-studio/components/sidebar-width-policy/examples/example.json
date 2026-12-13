@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "project": "cherry-studio",
+  "component_id": "cherry-studio.component.sidebar-width-policy",
+  "id": "cherry-studio.example.component-sidebar-width-policy",
+  "name": "侧栏宽度策略 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "c3263227592ad14313da2b4153bf88502c466454",
+  "upstream_repository": "https://github.com/CherryHQ/cherry-studio",
+  "upstream_license": "AGPL-3.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "src/renderer/components/Sidebar/constants.ts",
+      "symbol": "export function getSidebarLayout",
+      "line": 9,
+      "commit": "c3263227592ad14313da2b4153bf88502c466454",
+      "sha256": "55dae8edb926efc5462755ff5c78e4cd7ad3201fe2b69c47a118ab95948ac679",
+      "url": "https://github.com/CherryHQ/cherry-studio/blob/c3263227592ad14313da2b4153bf88502c466454/src/renderer/components/Sidebar/constants.ts#L9"
+    }
+  ],
+  "scope": "慢慢拖动到 50 与 120 之间，观察松手前后的宽度。",
+  "differences": "滑杆模拟连续拖动，提交值保存在本页。隐藏时布局不绘制列，数值栏仍展示策略返回值。未模拟窗口存储。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。20 与 120 宽度边界、连续预览与提交归一",
+  "runtime_evidence": "component-validation.json"
+}

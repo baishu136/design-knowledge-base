@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "project": "mihon",
+  "component_id": "mihon.component.adaptive-sheet",
+  "id": "mihon.example.component-adaptive-sheet",
+  "name": "自适应面板 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
+  "upstream_repository": "https://github.com/mihonapp/mihon",
+  "upstream_license": "Apache-2.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "presentation-core/src/main/java/tachiyomi/presentation/core/components/AdaptiveSheet.kt",
+      "symbol": "fun AdaptiveSheet",
+      "line": 53,
+      "commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
+      "sha256": "35349c44ce5570d79c6311391069f6b8a39ba187fece72490867d3c08590ad5a",
+      "url": "https://github.com/mihonapp/mihon/blob/4823ba69ca65fa707fb89406f3a4c43c9e0053dd/presentation-core/src/main/java/tachiyomi/presentation/core/components/AdaptiveSheet.kt#L53"
+    }
+  ],
+  "scope": "比较手机底部滑入和平板居中淡入。手机模式可下拖关闭。",
+  "differences": "保留 350ms、56dp 门槛与平板关闭立即回调。CSS 像素模拟 dp，未复现 Android 嵌套滚动、fling 或窗口 Insets。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。拖动阈值两侧、手机关闭、平板立即回调和内容选择",
+  "runtime_evidence": "component-validation.json"
+}

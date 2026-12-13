@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "project": "cherry-studio-app",
+  "component_id": "cherry-studio-app.component.switch",
+  "id": "cherry-studio-app.example.component-switch",
+  "name": "开关与触摸范围 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+  "upstream_repository": "https://github.com/CherryHQ/cherry-studio-app",
+  "upstream_license": "AGPL-3.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "packages/ui/src/components/switch/switch-control/switch-control.tsx",
+      "symbol": "export function SwitchControl",
+      "line": 15,
+      "commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "sha256": "b516cffd8199f2984cef1427decbc160c1adaf80deeb48fcf05c5116bb532d9e",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/packages/ui/src/components/switch/switch-control/switch-control.tsx#L15"
+    }
+  ],
+  "scope": "切换任一选项，观察三种尺寸的开关。打开辅助线可查看额外的点击范围。",
+  "differences": "Android / Web 路径切换对齐方向，无滑动插值。用外侧 8px 内边距模拟 hitSlop，不涉及 iOS 原生控件。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。三档尺寸、空格切换与批量禁用",
+  "runtime_evidence": "component-validation.json"
+}

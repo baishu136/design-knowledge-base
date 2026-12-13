@@ -23,7 +23,8 @@
     }
   ],
   "related_resources": [
-    "cherry-studio.animation.dialog"
+    "cherry-studio.animation.dialog",
+    "cherry-studio.example.component-dialog"
   ],
   "verification": [
     "source-verified"
@@ -37,5 +38,8 @@
     "Radix UI",
     "Motion React"
   ],
-  "license": "AGPL-3.0"
+  "license": "AGPL-3.0",
+  "example_paths": [
+    "projects/cherry-studio/components/dialog/examples/demo.html"
+  ]
 }

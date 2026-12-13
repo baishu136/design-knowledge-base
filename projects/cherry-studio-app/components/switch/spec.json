@@ -22,7 +22,9 @@
       "url": "https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/packages/ui/src/components/switch/switch-control/switch-control.tsx#L15"
     }
   ],
-  "related_resources": [],
+  "related_resources": [
+    "cherry-studio-app.example.component-switch"
+  ],
   "verification": [
     "source-verified"
   ],
@@ -36,5 +38,8 @@
     "Skia",
     "Uniwind"
   ],
-  "license": "AGPL-3.0"
+  "license": "AGPL-3.0",
+  "example_paths": [
+    "projects/cherry-studio-app/components/switch/examples/demo.html"
+  ]
 }

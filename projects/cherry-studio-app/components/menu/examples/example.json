@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "project": "cherry-studio-app",
+  "component_id": "cherry-studio-app.component.menu",
+  "id": "cherry-studio-app.example.component-menu",
+  "name": "锚定操作菜单 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+  "upstream_repository": "https://github.com/CherryHQ/cherry-studio-app",
+  "upstream_license": "AGPL-3.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "packages/ui/src/components/menu/menu-content.tsx",
+      "symbol": "export function MenuContent",
+      "line": 19,
+      "commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "sha256": "44a30a47efd31a48cfa81428c689026e7c1f943c1855a85f6fc1f8de8c7c82c8",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/packages/ui/src/components/menu/menu-content.tsx#L19"
+    },
+    {
+      "path": "packages/ui/src/components/menu/menu-panel.tsx",
+      "symbol": "export function MenuPanel",
+      "line": 16,
+      "commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "sha256": "cd2ba65852f7086ae226df55533f0d0646e04bc8ac103a624036dd6975253920",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/packages/ui/src/components/menu/menu-panel.tsx#L16"
+    },
+    {
+      "path": "packages/ui/src/components/menu/use-menu-motion.ts",
+      "symbol": "export function useMenuMotion",
+      "line": 13,
+      "commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "sha256": "ec677b3115901b63f773e05f4ef0b9394af2406cac0049eebdd5dc8b87a165b2",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/packages/ui/src/components/menu/use-menu-motion.ts#L13"
+    }
+  ],
+  "scope": "点击右侧更多按钮，切换置顶状态。可在展开过程中快速再次点击。",
+  "differences": "CSS 以实测菜单尺寸驱动宽高与模糊。用浏览器焦点、ResizeObserver 和 Esc 替代原生 Overlay 及软键盘事件。未覆盖向上展开。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。实测展开宽度、菜单方向键、置顶、退出中重开和 Esc",
+  "runtime_evidence": "component-validation.json"
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "project": "droiddeck",
+  "component_id": "droiddeck.component.color-picker",
+  "id": "droiddeck.example.component-color-picker",
+  "name": "HSV 取色器 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+  "upstream_repository": "https://github.com/Droid-Deck/DroidDeck",
+  "upstream_license": "GPL-3.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/ColorPickerDialog.kt",
+      "symbol": "internal fun ColorPickerDialog",
+      "line": 62,
+      "commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "sha256": "c88cb80d62f6b49eb40fadcda38dbfd395f82062eab313718e0efffadbd7f6cb",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/f65e7a3d436bee56f32626dc3536708d12e43162/app/src/main/java/com/droiddeck/launcher/ui/ColorPickerDialog.kt#L62"
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/ThemeColors.kt",
+      "symbol": "internal object ThemeColors",
+      "line": 11,
+      "commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "sha256": "8bbc7bda0a90d7141818c4b7df900be5f0c90c32478346472b3f481b4f3a3146",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/f65e7a3d436bee56f32626dc3536708d12e43162/app/src/main/java/com/droiddeck/launcher/ui/ThemeColors.kt#L11"
+    }
+  ],
+  "scope": "点击编辑，拖动色轮或用方向键微调滑杆。试试输入 #fa6 和无效色值。",
+  "differences": "网页色轮采用 CSS 渐变，触控和 HEX 编辑独立于滑杆步长。展示原始颜色，不进行主题渐变对比度修正或系统写入。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。色轮、非法输入禁用、短 HEX 展开、确认和取消",
+  "runtime_evidence": "component-validation.json"
+}

@@ -397,8 +397,12 @@
       ],
       "doc_path": "projects/cherry-studio/components/button/README.md",
       "spec_path": "projects/cherry-studio/components/button/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/cherry-studio/components/button/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio.example.component-button"
+      ],
       "license": "AGPL-3.0",
       "verification": [
         "source-verified"
@@ -437,9 +441,12 @@
       ],
       "doc_path": "projects/cherry-studio/components/dialog/README.md",
       "spec_path": "projects/cherry-studio/components/dialog/spec.json",
-      "example_paths": [],
+      "example_paths": [
+        "projects/cherry-studio/components/dialog/examples/demo.html"
+      ],
       "related_resource_ids": [
-        "cherry-studio.animation.dialog"
+        "cherry-studio.animation.dialog",
+        "cherry-studio.example.component-dialog"
       ],
       "license": "AGPL-3.0",
       "verification": [
@@ -480,9 +487,12 @@
       ],
       "doc_path": "projects/cherry-studio/components/resource-pane/README.md",
       "spec_path": "projects/cherry-studio/components/resource-pane/spec.json",
-      "example_paths": [],
+      "example_paths": [
+        "projects/cherry-studio/components/resource-pane/examples/demo.html"
+      ],
       "related_resource_ids": [
-        "cherry-studio.animation.resource-pane"
+        "cherry-studio.animation.resource-pane",
+        "cherry-studio.example.component-resource-pane"
       ],
       "license": "AGPL-3.0",
       "verification": [
@@ -524,8 +534,12 @@
       ],
       "doc_path": "projects/cherry-studio/components/sidebar-width-policy/README.md",
       "spec_path": "projects/cherry-studio/components/sidebar-width-policy/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/cherry-studio/components/sidebar-width-policy/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio.example.component-sidebar-width-policy"
+      ],
       "license": "AGPL-3.0",
       "verification": [
         "source-verified"
@@ -628,6 +642,194 @@
         "projects/cherry-studio/animations/smooth-scroll/examples/example.json"
       ],
       "runtime_scope": "Node numeric/lifecycle harness only; no visual verification"
+    },
+    {
+      "id": "cherry-studio.example.component-button",
+      "project": "cherry-studio",
+      "resource_type": "example",
+      "name": "操作按钮 · HTML 演示",
+      "description": "切换按钮样式，提交后再试一次点击。",
+      "keywords": [
+        "操作按钮 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "cherry-studio.component.button"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React 19",
+        "Electron 45",
+        "Tailwind CSS 4",
+        "Radix UI",
+        "Motion React"
+      ],
+      "doc_path": "projects/cherry-studio/components/button/README.md",
+      "spec_path": "projects/cherry-studio/components/button/examples/example.json",
+      "example_paths": [
+        "projects/cherry-studio/components/button/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio.component.button",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio/components/button/README.md",
+        "projects/cherry-studio/components/button/examples/example.json"
+      ],
+      "upstream_license": "AGPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。按钮样式、忙碌状态防重入、完成和禁用"
+    },
+    {
+      "id": "cherry-studio.example.component-dialog",
+      "project": "cherry-studio",
+      "resource_type": "example",
+      "name": "模态对话框 · HTML 演示",
+      "description": "打开对话框，试试 Tab、Esc 和点击遮罩。",
+      "keywords": [
+        "模态对话框 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "cherry-studio.component.dialog"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React 19",
+        "Electron 45",
+        "Tailwind CSS 4",
+        "Radix UI",
+        "Motion React"
+      ],
+      "doc_path": "projects/cherry-studio/components/dialog/README.md",
+      "spec_path": "projects/cherry-studio/components/dialog/examples/example.json",
+      "example_paths": [
+        "projects/cherry-studio/components/dialog/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio.component.dialog",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio/components/dialog/README.md",
+        "projects/cherry-studio/components/dialog/examples/example.json"
+      ],
+      "upstream_license": "AGPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。焦点恢复、Esc、遮罩开关、确认和退出保留"
+    },
+    {
+      "id": "cherry-studio.example.component-resource-pane",
+      "project": "cherry-studio",
+      "resource_type": "example",
+      "name": "可调资源栏 · HTML 演示",
+      "description": "拖动分隔线或按左右方向键调整宽度。输入筛选词后收起再展开。",
+      "keywords": [
+        "可调资源栏 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "cherry-studio.component.resource-pane"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React 19",
+        "Electron 45",
+        "Tailwind CSS 4",
+        "Radix UI",
+        "Motion React"
+      ],
+      "doc_path": "projects/cherry-studio/components/resource-pane/README.md",
+      "spec_path": "projects/cherry-studio/components/resource-pane/examples/example.json",
+      "example_paths": [
+        "projects/cherry-studio/components/resource-pane/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio.component.resource-pane",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio/components/resource-pane/README.md",
+        "projects/cherry-studio/components/resource-pane/examples/example.json"
+      ],
+      "upstream_license": "AGPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。分隔条键盘和拖动、收起 inert、保留筛选内容与窄窗"
+    },
+    {
+      "id": "cherry-studio.example.component-sidebar-width-policy",
+      "project": "cherry-studio",
+      "resource_type": "example",
+      "name": "侧栏宽度策略 · HTML 演示",
+      "description": "慢慢拖动到 50 与 120 之间，观察松手前后的宽度。",
+      "keywords": [
+        "侧栏宽度策略 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "cherry-studio.component.sidebar-width-policy"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React 19",
+        "Electron 45",
+        "Tailwind CSS 4",
+        "Radix UI",
+        "Motion React"
+      ],
+      "doc_path": "projects/cherry-studio/components/sidebar-width-policy/README.md",
+      "spec_path": "projects/cherry-studio/components/sidebar-width-policy/examples/example.json",
+      "example_paths": [
+        "projects/cherry-studio/components/sidebar-width-policy/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio.component.sidebar-width-policy",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio/components/sidebar-width-policy/README.md",
+        "projects/cherry-studio/components/sidebar-width-policy/examples/example.json"
+      ],
+      "upstream_license": "AGPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。20 与 120 宽度边界、连续预览与提交归一"
     },
     {
       "id": "cherry-studio.design-language.colors",
@@ -1647,9 +1849,12 @@
       ],
       "doc_path": "projects/cherry-studio-app/components/bottom-sheet/README.md",
       "spec_path": "projects/cherry-studio-app/components/bottom-sheet/spec.json",
-      "example_paths": [],
+      "example_paths": [
+        "projects/cherry-studio-app/components/bottom-sheet/examples/demo.html"
+      ],
       "related_resource_ids": [
-        "cherry-studio-app.animation.native-bottom-sheet"
+        "cherry-studio-app.animation.native-bottom-sheet",
+        "cherry-studio-app.example.component-bottom-sheet"
       ],
       "license": "AGPL-3.0",
       "verification": [
@@ -1690,8 +1895,12 @@
       ],
       "doc_path": "projects/cherry-studio-app/components/button/README.md",
       "spec_path": "projects/cherry-studio-app/components/button/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/cherry-studio-app/components/button/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio-app.example.component-button"
+      ],
       "license": "AGPL-3.0",
       "verification": [
         "source-verified"
@@ -1731,9 +1940,12 @@
       ],
       "doc_path": "projects/cherry-studio-app/components/menu/README.md",
       "spec_path": "projects/cherry-studio-app/components/menu/spec.json",
-      "example_paths": [],
+      "example_paths": [
+        "projects/cherry-studio-app/components/menu/examples/demo.html"
+      ],
       "related_resource_ids": [
-        "cherry-studio-app.animation.menu-panel"
+        "cherry-studio-app.animation.menu-panel",
+        "cherry-studio-app.example.component-menu"
       ],
       "license": "AGPL-3.0",
       "verification": [
@@ -1775,8 +1987,12 @@
       ],
       "doc_path": "projects/cherry-studio-app/components/sidebar-column/README.md",
       "spec_path": "projects/cherry-studio-app/components/sidebar-column/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/cherry-studio-app/components/sidebar-column/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio-app.example.component-sidebar-column"
+      ],
       "license": "AGPL-3.0",
       "verification": [
         "source-verified"
@@ -1816,8 +2032,12 @@
       ],
       "doc_path": "projects/cherry-studio-app/components/switch/README.md",
       "spec_path": "projects/cherry-studio-app/components/switch/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/cherry-studio-app/components/switch/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio-app.example.component-switch"
+      ],
       "license": "AGPL-3.0",
       "verification": [
         "source-verified"
@@ -1968,6 +2188,246 @@
         "projects/cherry-studio-app/animations/menu-panel/examples/README.md",
         "projects/cherry-studio-app/animations/menu-panel/examples/example.json"
       ]
+    },
+    {
+      "id": "cherry-studio-app.example.component-bottom-sheet",
+      "project": "cherry-studio-app",
+      "resource_type": "example",
+      "name": "多档底部面板 · HTML 演示",
+      "description": "打开面板，拖动把手或选择高度档位。按 Esc 或点击遮罩退出。",
+      "keywords": [
+        "多档底部面板 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "cherry-studio-app.component.bottom-sheet"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React Native 0.88.1",
+        "Expo 58",
+        "Reanimated 4.7.1",
+        "Gesture Handler",
+        "Skia",
+        "Uniwind"
+      ],
+      "doc_path": "projects/cherry-studio-app/components/bottom-sheet/README.md",
+      "spec_path": "projects/cherry-studio-app/components/bottom-sheet/examples/example.json",
+      "example_paths": [
+        "projects/cherry-studio-app/components/bottom-sheet/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio-app.component.bottom-sheet",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio-app/components/bottom-sheet/README.md",
+        "projects/cherry-studio-app/components/bottom-sheet/examples/example.json"
+      ],
+      "upstream_license": "AGPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。档位、把手拖动、禁止隐式关闭、关闭次数"
+    },
+    {
+      "id": "cherry-studio-app.example.component-button",
+      "project": "cherry-studio-app",
+      "resource_type": "example",
+      "name": "移动操作按钮 · HTML 演示",
+      "description": "按住按钮观察透明度，松开启动加载。试试切换外形或禁用。",
+      "keywords": [
+        "移动操作按钮 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "cherry-studio-app.component.button"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React Native 0.88.1",
+        "Expo 58",
+        "Reanimated 4.7.1",
+        "Gesture Handler",
+        "Skia",
+        "Uniwind"
+      ],
+      "doc_path": "projects/cherry-studio-app/components/button/README.md",
+      "spec_path": "projects/cherry-studio-app/components/button/examples/example.json",
+      "example_paths": [
+        "projects/cherry-studio-app/components/button/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio-app.component.button",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio-app/components/button/README.md",
+        "projects/cherry-studio-app/components/button/examples/example.json"
+      ],
+      "upstream_license": "AGPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。按钮样式、忙碌状态防重入、完成和禁用"
+    },
+    {
+      "id": "cherry-studio-app.example.component-menu",
+      "project": "cherry-studio-app",
+      "resource_type": "example",
+      "name": "锚定操作菜单 · HTML 演示",
+      "description": "点击右侧更多按钮，切换置顶状态。可在展开过程中快速再次点击。",
+      "keywords": [
+        "锚定操作菜单 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "cherry-studio-app.component.menu"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React Native 0.88.1",
+        "Expo 58",
+        "Reanimated 4.7.1",
+        "Gesture Handler",
+        "Skia",
+        "Uniwind"
+      ],
+      "doc_path": "projects/cherry-studio-app/components/menu/README.md",
+      "spec_path": "projects/cherry-studio-app/components/menu/examples/example.json",
+      "example_paths": [
+        "projects/cherry-studio-app/components/menu/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio-app.component.menu",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio-app/components/menu/README.md",
+        "projects/cherry-studio-app/components/menu/examples/example.json"
+      ],
+      "upstream_license": "AGPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。实测展开宽度、菜单方向键、置顶、退出中重开和 Esc"
+    },
+    {
+      "id": "cherry-studio-app.example.component-sidebar-column",
+      "project": "cherry-studio-app",
+      "resource_type": "example",
+      "name": "自适应侧栏 · HTML 演示",
+      "description": "切换窗口条件，观察文件栏、折叠铰链和收起偏好的优先级。",
+      "keywords": [
+        "自适应侧栏 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "cherry-studio-app.component.sidebar-column"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React Native 0.88.1",
+        "Expo 58",
+        "Reanimated 4.7.1",
+        "Gesture Handler",
+        "Skia",
+        "Uniwind"
+      ],
+      "doc_path": "projects/cherry-studio-app/components/sidebar-column/README.md",
+      "spec_path": "projects/cherry-studio-app/components/sidebar-column/examples/example.json",
+      "example_paths": [
+        "projects/cherry-studio-app/components/sidebar-column/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio-app.component.sidebar-column",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio-app/components/sidebar-column/README.md",
+        "projects/cherry-studio-app/components/sidebar-column/examples/example.json"
+      ],
+      "upstream_license": "AGPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。收起偏好、铰链、文件占列与窄窗覆盖优先级"
+    },
+    {
+      "id": "cherry-studio-app.example.component-switch",
+      "project": "cherry-studio-app",
+      "resource_type": "example",
+      "name": "开关与触摸范围 · HTML 演示",
+      "description": "切换任一选项，观察三种尺寸的开关。打开辅助线可查看额外的点击范围。",
+      "keywords": [
+        "开关与触摸范围 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "cherry-studio-app.component.switch"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React Native 0.88.1",
+        "Expo 58",
+        "Reanimated 4.7.1",
+        "Gesture Handler",
+        "Skia",
+        "Uniwind"
+      ],
+      "doc_path": "projects/cherry-studio-app/components/switch/README.md",
+      "spec_path": "projects/cherry-studio-app/components/switch/examples/example.json",
+      "example_paths": [
+        "projects/cherry-studio-app/components/switch/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio-app.component.switch",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio-app/components/switch/README.md",
+        "projects/cherry-studio-app/components/switch/examples/example.json"
+      ],
+      "upstream_license": "AGPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。三档尺寸、空格切换与批量禁用"
     },
     {
       "id": "cherry-studio-app.design-language.colors",
@@ -3051,9 +3511,12 @@
       ],
       "doc_path": "projects/droiddeck/components/card-detail-host/README.md",
       "spec_path": "projects/droiddeck/components/card-detail-host/spec.json",
-      "example_paths": [],
+      "example_paths": [
+        "projects/droiddeck/components/card-detail-host/examples/demo.html"
+      ],
       "related_resource_ids": [
-        "droiddeck.animation.page-flood"
+        "droiddeck.animation.page-flood",
+        "droiddeck.example.component-card-detail-host"
       ],
       "license": "GPL-3.0",
       "verification": [
@@ -3091,8 +3554,12 @@
       ],
       "doc_path": "projects/droiddeck/components/color-picker/README.md",
       "spec_path": "projects/droiddeck/components/color-picker/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/droiddeck/components/color-picker/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.example.component-color-picker"
+      ],
       "license": "GPL-3.0",
       "verification": [
         "source-verified"
@@ -3129,9 +3596,12 @@
       ],
       "doc_path": "projects/droiddeck/components/focus-host/README.md",
       "spec_path": "projects/droiddeck/components/focus-host/spec.json",
-      "example_paths": [],
+      "example_paths": [
+        "projects/droiddeck/components/focus-host/examples/demo.html"
+      ],
       "related_resource_ids": [
-        "droiddeck.animation.focus-glide"
+        "droiddeck.animation.focus-glide",
+        "droiddeck.example.component-focus-host"
       ],
       "license": "GPL-3.0",
       "verification": [
@@ -3169,8 +3639,12 @@
       ],
       "doc_path": "projects/droiddeck/components/launcher-layout/README.md",
       "spec_path": "projects/droiddeck/components/launcher-layout/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/droiddeck/components/launcher-layout/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.example.component-launcher-layout"
+      ],
       "license": "GPL-3.0",
       "verification": [
         "source-verified"
@@ -3207,9 +3681,12 @@
       ],
       "doc_path": "projects/droiddeck/components/lift-hero/README.md",
       "spec_path": "projects/droiddeck/components/lift-hero/spec.json",
-      "example_paths": [],
+      "example_paths": [
+        "projects/droiddeck/components/lift-hero/examples/demo.html"
+      ],
       "related_resource_ids": [
-        "droiddeck.animation.lift-sheet"
+        "droiddeck.animation.lift-sheet",
+        "droiddeck.example.component-lift-hero"
       ],
       "license": "GPL-3.0",
       "verification": [
@@ -3247,10 +3724,13 @@
       ],
       "doc_path": "projects/droiddeck/components/primary-button/README.md",
       "spec_path": "projects/droiddeck/components/primary-button/spec.json",
-      "example_paths": [],
+      "example_paths": [
+        "projects/droiddeck/components/primary-button/examples/demo.html"
+      ],
       "related_resource_ids": [
         "droiddeck.animation.button-press",
-        "droiddeck.animation.launch-flood"
+        "droiddeck.animation.launch-flood",
+        "droiddeck.example.component-primary-button"
       ],
       "license": "GPL-3.0",
       "verification": [
@@ -3288,8 +3768,12 @@
       ],
       "doc_path": "projects/droiddeck/components/tab-strip/README.md",
       "spec_path": "projects/droiddeck/components/tab-strip/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/droiddeck/components/tab-strip/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.example.component-tab-strip"
+      ],
       "license": "GPL-3.0",
       "verification": [
         "source-verified"
@@ -3428,6 +3912,335 @@
         "projects/droiddeck/animations/launch-flood/examples/README.md",
         "projects/droiddeck/animations/launch-flood/examples/example.json"
       ]
+    },
+    {
+      "id": "droiddeck.example.component-card-detail-host",
+      "project": "droiddeck",
+      "resource_type": "example",
+      "name": "卡片与详情过渡 · HTML 演示",
+      "description": "点击封面进入详情，再返回并立即打开另一张，检查内容是否被旧回调清除。",
+      "keywords": [
+        "卡片与详情过渡 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "droiddeck.component.card-detail-host"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin 2.1.0",
+        "Jetpack Compose BOM 2024.02.00",
+        "Material3",
+        "Compose Canvas",
+        "Android View Animation",
+        "Coil 2.6.0"
+      ],
+      "doc_path": "projects/droiddeck/components/card-detail-host/README.md",
+      "spec_path": "projects/droiddeck/components/card-detail-host/examples/example.json",
+      "example_paths": [
+        "projects/droiddeck/components/card-detail-host/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.component.card-detail-host",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/droiddeck/components/card-detail-host/README.md",
+        "projects/droiddeck/components/card-detail-host/examples/example.json"
+      ],
+      "upstream_license": "GPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。快速重开取消旧清理、返回保留和焦点恢复"
+    },
+    {
+      "id": "droiddeck.example.component-color-picker",
+      "project": "droiddeck",
+      "resource_type": "example",
+      "name": "HSV 取色器 · HTML 演示",
+      "description": "点击编辑，拖动色轮或用方向键微调滑杆。试试输入 #fa6 和无效色值。",
+      "keywords": [
+        "HSV 取色器 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "droiddeck.component.color-picker"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin 2.1.0",
+        "Jetpack Compose BOM 2024.02.00",
+        "Material3",
+        "Compose Canvas",
+        "Android View Animation",
+        "Coil 2.6.0"
+      ],
+      "doc_path": "projects/droiddeck/components/color-picker/README.md",
+      "spec_path": "projects/droiddeck/components/color-picker/examples/example.json",
+      "example_paths": [
+        "projects/droiddeck/components/color-picker/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.component.color-picker",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/droiddeck/components/color-picker/README.md",
+        "projects/droiddeck/components/color-picker/examples/example.json"
+      ],
+      "upstream_license": "GPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。色轮、非法输入禁用、短 HEX 展开、确认和取消"
+    },
+    {
+      "id": "droiddeck.example.component-focus-host",
+      "project": "droiddeck",
+      "resource_type": "example",
+      "name": "共享焦点环 · HTML 演示",
+      "description": "鼠标移过卡片或按方向键切换焦点。按 Enter 选择，比较焦点与选中状态。",
+      "keywords": [
+        "共享焦点环 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "droiddeck.component.focus-host"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin 2.1.0",
+        "Jetpack Compose BOM 2024.02.00",
+        "Material3",
+        "Compose Canvas",
+        "Android View Animation",
+        "Coil 2.6.0"
+      ],
+      "doc_path": "projects/droiddeck/components/focus-host/README.md",
+      "spec_path": "projects/droiddeck/components/focus-host/examples/example.json",
+      "example_paths": [
+        "projects/droiddeck/components/focus-host/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.component.focus-host",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/droiddeck/components/focus-host/README.md",
+        "projects/droiddeck/components/focus-host/examples/example.json"
+      ],
+      "upstream_license": "GPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。方向移动、选中独立、焦点环收敛与即时定位"
+    },
+    {
+      "id": "droiddeck.example.component-launcher-layout",
+      "project": "droiddeck",
+      "resource_type": "example",
+      "name": "启动器布局与缩放 · HTML 演示",
+      "description": "更改导航方向和界面比例，观察实际可用区域。双屏模式优先使用侧栏。",
+      "keywords": [
+        "启动器布局与缩放 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "droiddeck.component.launcher-layout"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin 2.1.0",
+        "Jetpack Compose BOM 2024.02.00",
+        "Material3",
+        "Compose Canvas",
+        "Android View Animation",
+        "Coil 2.6.0"
+      ],
+      "doc_path": "projects/droiddeck/components/launcher-layout/README.md",
+      "spec_path": "projects/droiddeck/components/launcher-layout/examples/example.json",
+      "example_paths": [
+        "projects/droiddeck/components/launcher-layout/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.component.launcher-layout",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/droiddeck/components/launcher-layout/README.md",
+        "projects/droiddeck/components/launcher-layout/examples/example.json"
+      ],
+      "upstream_license": "GPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。底部导航、双屏覆盖与缩放后排版"
+    },
+    {
+      "id": "droiddeck.example.component-lift-hero",
+      "project": "droiddeck",
+      "resource_type": "example",
+      "name": "升降详情面板 · HTML 演示",
+      "description": "点击或向上拖动把手。试试慢拖、快速下甩和 Esc 返回。",
+      "keywords": [
+        "升降详情面板 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "droiddeck.component.lift-hero"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin 2.1.0",
+        "Jetpack Compose BOM 2024.02.00",
+        "Material3",
+        "Compose Canvas",
+        "Android View Animation",
+        "Coil 2.6.0"
+      ],
+      "doc_path": "projects/droiddeck/components/lift-hero/README.md",
+      "spec_path": "projects/droiddeck/components/lift-hero/examples/example.json",
+      "example_paths": [
+        "projects/droiddeck/components/lift-hero/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.component.lift-hero",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/droiddeck/components/lift-hero/README.md",
+        "projects/droiddeck/components/lift-hero/examples/example.json"
+      ],
+      "upstream_license": "GPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。12 个内容项、Esc、拖动打开与释放后错峰"
+    },
+    {
+      "id": "droiddeck.example.component-primary-button",
+      "project": "droiddeck",
+      "resource_type": "example",
+      "name": "主按钮与启动原点 · HTML 演示",
+      "description": "悬停、按住再松开。切换尺寸，观察按钮记录的起始矩形。",
+      "keywords": [
+        "主按钮与启动原点 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "droiddeck.component.primary-button"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin 2.1.0",
+        "Jetpack Compose BOM 2024.02.00",
+        "Material3",
+        "Compose Canvas",
+        "Android View Animation",
+        "Coil 2.6.0"
+      ],
+      "doc_path": "projects/droiddeck/components/primary-button/README.md",
+      "spec_path": "projects/droiddeck/components/primary-button/examples/example.json",
+      "example_paths": [
+        "projects/droiddeck/components/primary-button/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.component.primary-button",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/droiddeck/components/primary-button/README.md",
+        "projects/droiddeck/components/primary-button/examples/example.json"
+      ],
+      "upstream_license": "GPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。紧凑高度、启动位置记录、恢复和禁用"
+    },
+    {
+      "id": "droiddeck.example.component-tab-strip",
+      "project": "droiddeck",
+      "resource_type": "example",
+      "name": "肩键标签栏 · HTML 演示",
+      "description": "使用 LB / RB 或左右方向键环绕选择。缩小窗口，查看选中项自动滚入视野。",
+      "keywords": [
+        "肩键标签栏 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "droiddeck.component.tab-strip"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin 2.1.0",
+        "Jetpack Compose BOM 2024.02.00",
+        "Material3",
+        "Compose Canvas",
+        "Android View Animation",
+        "Coil 2.6.0"
+      ],
+      "doc_path": "projects/droiddeck/components/tab-strip/README.md",
+      "spec_path": "projects/droiddeck/components/tab-strip/examples/example.json",
+      "example_paths": [
+        "projects/droiddeck/components/tab-strip/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.component.tab-strip",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/droiddeck/components/tab-strip/README.md",
+        "projects/droiddeck/components/tab-strip/examples/example.json"
+      ],
+      "upstream_license": "GPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。肩键环绕、方向键和紧凑模式"
     },
     {
       "id": "droiddeck.design-language.colors",
@@ -4354,9 +5167,12 @@
       ],
       "doc_path": "projects/mihon/components/adaptive-sheet/README.md",
       "spec_path": "projects/mihon/components/adaptive-sheet/spec.json",
-      "example_paths": [],
+      "example_paths": [
+        "projects/mihon/components/adaptive-sheet/examples/demo.html"
+      ],
       "related_resource_ids": [
-        "mihon.animation.adaptive-sheet"
+        "mihon.animation.adaptive-sheet",
+        "mihon.example.component-adaptive-sheet"
       ],
       "license": "Apache-2.0",
       "verification": [
@@ -4393,8 +5209,12 @@
       ],
       "doc_path": "projects/mihon/components/collapsible-box/README.md",
       "spec_path": "projects/mihon/components/collapsible-box/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/mihon/components/collapsible-box/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "mihon.example.component-collapsible-box"
+      ],
       "license": "Apache-2.0",
       "verification": [
         "source-verified"
@@ -4430,9 +5250,12 @@
       ],
       "doc_path": "projects/mihon/components/combined-progress/README.md",
       "spec_path": "projects/mihon/components/combined-progress/spec.json",
-      "example_paths": [],
+      "example_paths": [
+        "projects/mihon/components/combined-progress/examples/demo.html"
+      ],
       "related_resource_ids": [
-        "mihon.animation.combined-progress"
+        "mihon.animation.combined-progress",
+        "mihon.example.component-combined-progress"
       ],
       "license": "Apache-2.0",
       "verification": [
@@ -4469,8 +5292,12 @@
       ],
       "doc_path": "projects/mihon/components/two-panel/README.md",
       "spec_path": "projects/mihon/components/two-panel/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/mihon/components/two-panel/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "mihon.example.component-two-panel"
+      ],
       "license": "Apache-2.0",
       "verification": [
         "source-verified"
@@ -4564,6 +5391,190 @@
         "projects/mihon/animations/reader-bars/examples/README.md",
         "projects/mihon/animations/reader-bars/examples/example.json"
       ]
+    },
+    {
+      "id": "mihon.example.component-adaptive-sheet",
+      "project": "mihon",
+      "resource_type": "example",
+      "name": "自适应面板 · HTML 演示",
+      "description": "比较手机底部滑入和平板居中淡入。手机模式可下拖关闭。",
+      "keywords": [
+        "自适应面板 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "mihon.component.adaptive-sheet"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Material3 Expressive",
+        "Voyager",
+        "Android Views"
+      ],
+      "doc_path": "projects/mihon/components/adaptive-sheet/README.md",
+      "spec_path": "projects/mihon/components/adaptive-sheet/examples/example.json",
+      "example_paths": [
+        "projects/mihon/components/adaptive-sheet/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "mihon.component.adaptive-sheet",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/mihon/components/adaptive-sheet/README.md",
+        "projects/mihon/components/adaptive-sheet/examples/example.json"
+      ],
+      "upstream_license": "Apache-2.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。拖动阈值两侧、手机关闭、平板立即回调和内容选择"
+    },
+    {
+      "id": "mihon.example.component-collapsible-box",
+      "project": "mihon",
+      "resource_type": "example",
+      "name": "折叠说明 · HTML 演示",
+      "description": "点击行标题或用空格展开，再次操作时可反向收起。",
+      "keywords": [
+        "折叠说明 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "mihon.component.collapsible-box"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Material3 Expressive",
+        "Voyager",
+        "Android Views"
+      ],
+      "doc_path": "projects/mihon/components/collapsible-box/README.md",
+      "spec_path": "projects/mihon/components/collapsible-box/examples/example.json",
+      "example_paths": [
+        "projects/mihon/components/collapsible-box/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "mihon.component.collapsible-box",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/mihon/components/collapsible-box/README.md",
+        "projects/mihon/components/collapsible-box/examples/example.json"
+      ],
+      "upstream_license": "Apache-2.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。键盘展开、点击折叠、隐藏高度与不可交互"
+    },
+    {
+      "id": "mihon.example.component-combined-progress",
+      "project": "mihon",
+      "resource_type": "example",
+      "name": "复合环形进度 · HTML 演示",
+      "description": "拖动进度条。数值为零显示未知进度，达到 100% 后环仍继续旋转。",
+      "keywords": [
+        "复合环形进度 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "mihon.component.combined-progress"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Material3 Expressive",
+        "Voyager",
+        "Android Views"
+      ],
+      "doc_path": "projects/mihon/components/combined-progress/README.md",
+      "spec_path": "projects/mihon/components/combined-progress/examples/example.json",
+      "example_paths": [
+        "projects/mihon/components/combined-progress/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "mihon.component.combined-progress",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/mihon/components/combined-progress/README.md",
+        "projects/mihon/components/combined-progress/examples/example.json"
+      ],
+      "upstream_license": "Apache-2.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。未知分支、进度满值和持续旋转周期"
+    },
+    {
+      "id": "mihon.example.component-two-panel",
+      "project": "mihon",
+      "resource_type": "example",
+      "name": "双栏宽度分配 · HTML 演示",
+      "description": "改变模拟窗口宽度与安全边距，或切换从右到左的布局方向。",
+      "keywords": [
+        "双栏宽度分配 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "mihon.component.two-panel"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Material3 Expressive",
+        "Voyager",
+        "Android Views"
+      ],
+      "doc_path": "projects/mihon/components/two-panel/README.md",
+      "spec_path": "projects/mihon/components/two-panel/examples/example.json",
+      "example_paths": [
+        "projects/mihon/components/two-panel/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "mihon.component.two-panel",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/mihon/components/two-panel/README.md",
+        "projects/mihon/components/two-panel/examples/example.json"
+      ],
+      "upstream_license": "Apache-2.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。首列上限、等分与 RTL 镜像"
     },
     {
       "id": "mihon.design-language.colors",
@@ -6554,6 +7565,94 @@
       ]
     },
     {
+      "id": "knowledge-base.component-gallery",
+      "project": "shared",
+      "resource_type": "guide",
+      "name": "组件 HTML 演示总览",
+      "description": "按项目、名称查找可离线操作的组件示例",
+      "keywords": [
+        "组件",
+        "HTML",
+        "演示",
+        "demo",
+        "gallery",
+        "离线"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [],
+      "doc_path": "demos.html",
+      "spec_path": null,
+      "example_paths": [
+        "demos.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio-app.example.component-bottom-sheet",
+        "cherry-studio-app.example.component-button",
+        "cherry-studio-app.example.component-menu",
+        "cherry-studio-app.example.component-sidebar-column",
+        "cherry-studio-app.example.component-switch",
+        "mihon.example.component-adaptive-sheet",
+        "mihon.example.component-collapsible-box",
+        "mihon.example.component-combined-progress",
+        "mihon.example.component-two-panel",
+        "cherry-studio.example.component-button",
+        "cherry-studio.example.component-dialog",
+        "cherry-studio.example.component-resource-pane",
+        "cherry-studio.example.component-sidebar-width-policy",
+        "droiddeck.example.component-card-detail-host",
+        "droiddeck.example.component-color-picker",
+        "droiddeck.example.component-focus-host",
+        "droiddeck.example.component-launcher-layout",
+        "droiddeck.example.component-lift-hero",
+        "droiddeck.example.component-primary-button",
+        "droiddeck.example.component-tab-strip",
+        "smooth-option-switcher.example.nested-selector"
+      ],
+      "license": "analysis; see linked upstream licenses",
+      "verification": [
+        "original-reimplementation"
+      ],
+      "documents": [
+        "demos.html"
+      ]
+    },
+    {
+      "id": "knowledge-base.component-validation",
+      "project": "shared",
+      "resource_type": "reference",
+      "name": "组件 HTML 浏览器验证",
+      "description": "逐组件交互实测范围、入口和校验值",
+      "keywords": [
+        "knowledge",
+        "base",
+        "component",
+        "validation",
+        "reference",
+        "组件 HTML 浏览器验证"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "original_stack": [],
+      "doc_path": "component-validation.json",
+      "spec_path": "component-validation.json",
+      "example_paths": [
+        "tools/check-components.cjs"
+      ],
+      "related_resource_ids": [
+        "knowledge-base.component-gallery"
+      ],
+      "license": "analysis; see linked upstream licenses",
+      "verification": [
+        "original-reimplementation"
+      ],
+      "documents": [
+        "component-validation.json"
+      ]
+    },
+    {
       "id": "schema.animation",
       "project": "shared",
       "resource_type": "schema",
@@ -6607,6 +7706,35 @@
       ],
       "documents": [
         "schemas/catalog.schema.json"
+      ]
+    },
+    {
+      "id": "schema.component-example",
+      "project": "shared",
+      "resource_type": "schema",
+      "name": "component-example.schema.json",
+      "description": "结构化数据约束",
+      "keywords": [
+        "schema",
+        "component",
+        "example",
+        "schema",
+        "component-example.schema.json"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "original_stack": [],
+      "doc_path": "schemas/component-example.schema.json",
+      "spec_path": "schemas/component-example.schema.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "analysis; see linked upstream licenses",
+      "verification": [
+        "unverified"
+      ],
+      "documents": [
+        "schemas/component-example.schema.json"
       ]
     },
     {

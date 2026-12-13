@@ -39,7 +39,7 @@ for f in alljson:
     try:load(f)
     except Exception as e:errors.append(f'JSON parse {f}: {e}')
 checks['json_files_parsed']=len(alljson)
-for pattern,sch in [('projects/*/manifest.json','manifest'),('projects/*/animations/*/spec.json','animation'),('projects/*/components/*/spec.json','component'),('projects/*/design-language/tokens.json','tokens'),('projects/*/animations/*/examples/example.json','example'),('CATALOG.json','catalog')]:
+for pattern,sch in [('projects/*/manifest.json','manifest'),('projects/*/animations/*/spec.json','animation'),('projects/*/components/*/spec.json','component'),('projects/*/design-language/tokens.json','tokens'),('projects/*/animations/*/examples/example.json','example'),('projects/*/components/*/examples/example.json','component-example'),('CATALOG.json','catalog')]:
     for f in ROOT.glob(pattern):schema_check(load(f),load(ROOT/'schemas'/f'{sch}.schema.json'),f.relative_to(ROOT).as_posix())
 
 catalog=load(ROOT/'CATALOG.json'); ids=[r['id'] for r in catalog['resources']]
@@ -230,10 +230,51 @@ for f in ROOT.glob('projects/*/animations/*/examples/example.json'):
     ex=load(f);check(ex['visual_runtime_verified']==(f.parent==example_dir),'Unexpected visual runtime claim '+str(f))
     for name in ex['files']:check((f.parent/name).is_file(),'Missing example file '+name)
 
-result=dict(date=DATE,status='passed' if not errors else 'failed',checks=checks,errors=errors,warnings=warnings,parameter_evidence=evidence,limits=['Only switcher reference HTML pages and independent HTML example tested in Chromium. No full app runtime','Rapid upstream switching unreliable','Native examples not compiled','JSON Schema supported-keyword subset only','Static performance analysis only'])
+# Every component must lead to an offline HTML example and a recorded scenario.
+component_report=load(ROOT/'component-validation.json')
+verify_digest(ROOT/'tools/check-components.cjs',component_report['probe_sha256'])
+verify_digest(ROOT/'demos.html',component_report['gallery_sha256'])
+gallery=(ROOT/'demos.html').read_text(encoding='utf-8')
+lookup={r['id']:r for r in catalog['resources']}
+records=component_report['components']
+component_ids=set()
+pages=set()
+for path in ROOT.glob('projects/*/components/*/spec.json'):
+    spec=load(path)
+    cid=spec['id']
+    component_ids.add(cid)
+    record=records.get(cid,{})
+    choices=[v for v in spec.get('example_paths',[]) if v.endswith('.html')]
+    check(bool(choices),'Component without HTML '+cid)
+    if not choices:continue
+    html=choices[0]
+    pages.add(html)
+    check(html.startswith('projects/'+spec['project']+'/') and '..' not in Path(html).parts,'Invalid demo path '+cid)
+    check(html in lookup.get(cid,{}).get('example_paths',[]),'Unindexed HTML '+cid)
+    check(cid in gallery and html in gallery,'Missing from gallery '+cid)
+    check(html in indexed and '打开 HTML 演示' in path.with_name('README.md').read_text(encoding='utf8'),'Missing HTML navigation '+cid)
+    check(record.get('passed') is True and record.get('scope') and record.get('path')==html,'Missing scenario '+cid)
+    page=ROOT/html
+    verify_digest(page,record.get('sha256'))
+    if not page.is_file():continue
+    check(not re.search(r'<(?:script|img|link|iframe)\b[^>]*?(?:src|href)\s*=\s*["\x27](?:https?:)?//',page.read_text(encoding='utf8'),re.I),'External demo dependency '+cid)
+    metadata=page.with_name('example.json')
+    check(metadata.is_file(),'Missing metadata '+cid)
+    if not metadata.is_file():continue
+    example=load(metadata)
+    check(example['entry_file']==page.name and example['project']==spec['project'],'Wrong example scope '+cid)
+    check(example['upstream_commit']==manifests[spec['project']]['commit'],'Stale demo source '+cid)
+    check(example['id'] in spec['related_resources'] and html in lookup.get(example['id'],{}).get('example_paths',[]),'Missing linked example '+cid)
+    check(example['visual_runtime_verified'] and example['runtime_scope'] and 'runtime-verified' in example['verification'],'Unverified demo '+cid)
+    if 'component_id' in example:
+        check(example['component_id']==cid and example['sources']==spec['sources'],'Component demo source mismatch '+cid)
+check(component_ids==set(records),'Stale component tests')
+check(component_ids=={r['id'] for r in catalog['resources'] if r['resource_type']=='component'},'Component index differs from files')
+checks['html_demos']=dict(components=len(component_ids),unique_files=len(pages),browser=component_report['browser'],evidence='verified saved scenario and file hashes')
+result=dict(date=DATE,status='passed' if not errors else 'failed',checks=checks,errors=errors,warnings=warnings,parameter_evidence=evidence,limits=['HTML component studies and switcher references tested in Chromium. No full app runtime','Rapid upstream switching unreliable','Native examples not compiled','JSON Schema supported-keyword subset only','Static performance analysis only'])
 (ROOT/'validation-results.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 report='# 最终审计与验证\n\n状态：'+result['status']+'。\n\n'+ '\n'.join(f'- {k}：`{json.dumps(v,ensure_ascii=False)}`' for k,v in checks.items())
-report+='\n\n## 审计边界\n\nJSON可解析、声明Schema子集、ID唯一、关联ID、索引路径、Markdown链接、来源Commit/行范围/SHA256、全部支持文本文件快照哈希、Mihon干净工作树、组件/动画数量、参数证据绑定与未知值防猜测均被检查。源码参数证据记录于validation-results.json。\n\n前四个应用未运行。Node 运行 3 个移植内核（scroll controller、loader clock、DroidDeck单边spring），模拟多刷新步长不是实际设备FPS测试。未进行原生编译、GPU 或 FPS 测量。对性能和设计意图的解释是静态分析，不是实测或官方承诺。\n\n## 浏览器专项与已知失败\n\nSmooth Option Switcher 两份参考页和独立示例经无头 Chromium 单独运行。本审计只核对留档哈希和观测值。上游快速往返断言三次有一次失败，收起期间存在点击旧标签的风险。[证据与复现](projects/smooth-option-switcher/references/browser-checks.md)。审计通过不代表该问题消失。其余原生和 React 视觉示例仍未运行。\n'
+report+='\n\n## 审计边界\n\nJSON可解析、声明Schema子集、ID唯一、关联ID、索引路径、Markdown链接、来源Commit/行范围/SHA256、全部支持文本文件快照哈希、Mihon干净工作树、组件/动画数量、参数证据绑定与未知值防猜测均被检查。源码参数证据记录于validation-results.json。\n\n前四个应用未运行。Node 运行 3 个移植内核（scroll controller、loader clock、DroidDeck单边spring），模拟多刷新步长不是实际设备FPS测试。未进行原生编译、GPU 或 FPS 测量。对性能和设计意图的解释是静态分析，不是实测或官方承诺。\n\n## 浏览器专项与已知失败\n\n[组件 HTML 演示总览](demos.html)覆盖所有组件。逐项操作、窄屏、减少动态和文件哈希见[实测记录](component-validation.json)。这里只验证已保存的记录、关联及文件哈希，不执行原生应用。\n\nSmooth Option Switcher 两份参考页和独立示例经无头 Chromium 单独运行。本审计只核对留档哈希和观测值。上游快速往返断言三次有一次失败，收起期间存在点击旧标签的风险。[证据与复现](projects/smooth-option-switcher/references/browser-checks.md)。审计通过不代表该问题消失。原生和 React 框架片段仍未编译。\n'
 if errors:report+='\n## 失败\n\n'+'\n'.join('- '+e for e in errors)
 (ROOT/'VALIDATION.md').write_text(report,encoding='utf-8')
 print(json.dumps({'status':result['status'],'checks':checks,'errors':errors[:30]},ensure_ascii=False))

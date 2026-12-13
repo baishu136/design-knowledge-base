@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>组件演示 · 设计知识库</title>
+<style>
+*{box-sizing:border-box}body{margin:0;display:grid;grid-template-columns:264px 1fr;height:100dvh;background:#fafafa;color:#202327;font:14px/1.6 "Segoe UI","Microsoft YaHei",sans-serif}
+aside{display:flex;flex-direction:column;background:white;min-height:0;border-right:1px solid #dedfe4}
+h1{display:flex;gap:10px;align-items:center;margin:24px 18px 20px;font-size:18px}h1 svg{color:#13674f}
+input,select,a,button{font:inherit;color:inherit}input,select{border:1px solid #dedfe4;padding:8px 12px;border-radius:9px;background:#f9fafb;min-width:0}
+input{margin:0 16px 12px}button,a{background:none;cursor:pointer;border:none;text-decoration:none;border-radius:8px}
+header button,header a{padding:5px 10px;font-size:13px;border:1px solid #dedfe4;white-space:nowrap}
+a:hover,button:hover{background:#f4f6f7}
+:focus-visible{outline:2px solid #11724d;outline-offset:1px}
+nav{overflow-y:auto;padding:0 12px 24px;scrollbar-width:thin}nav a{display:block;padding:7px 12px;margin:2px 0;color:#484e55}
+nav a[aria-current]{color:#075743;background:#e6f4ee;font-weight:650}
+h2{font-size:12px;color:#666f79;margin:20px 10px 6px}main{display:grid;grid-template-rows:auto 1fr;min-width:0;min-height:0}
+header{display:flex;gap:8px;align-items:center;padding:14px 22px;background:#fff;border-bottom:1px solid #dedfe4}
+#count{color:#68727a;font-size:12px;letter-spacing:.06em;font-variant-numeric:tabular-nums}
+#name{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;margin-right:auto}
+iframe{height:100%;width:100%;border:none}
+select{display:none}#empty{padding-left:10px;color:#646c72}
+@media(max-width:760px){body{grid-template-columns:1fr;grid-template-rows:auto 1fr}aside{padding:10px;display:block;border-right:0}nav,h1,input,#name{display:none}select{display:block;width:100%}header{padding:4px 10px 10px}#count{margin-right:auto}header a,header button{padding:4px 8px}}
+</style>
+<aside><h1><svg width="27" height="27" viewBox="0 0 28 28" fill="currentColor"><rect x="1" y="1" width="12" height="12" rx="3"/><circle cx="21" cy="7" r="6"/><path d="M1 27L7 15L13 27Z"/><rect x="15" y="15" width="12" height="12" rx="3"/></svg>组件演示</h1>
+<input type="search" placeholder="搜索项目或组件" aria-label="搜索项目或组件">
+<nav aria-label="组件列表"></nav><select aria-label="选择组件"></select></aside>
+<main><header><span id="count"></span><strong id="name"></strong>
+<button id="prev" aria-label="上一个组件">←</button><button id="next" aria-label="下一个组件">→</button>
+<a id="doc" target="_blank" rel="noopener">组件说明</a>
+<a id="open" target="_blank" rel="noopener">独立打开 ↗</a></header>
+<iframe title="组件交互演示" sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox"></iframe></main>
+<script>
+const entries=[
+  {
+    "id": "cherry-studio-app.component.bottom-sheet",
+    "brand": "Cherry Studio Mobile",
+    "project": "cherry-studio-app",
+    "path": "projects/cherry-studio-app/components/bottom-sheet/examples/demo.html",
+    "source": "CherryUI BottomSheet",
+    "title": "多档底部面板",
+    "doc": "projects/cherry-studio-app/components/bottom-sheet/README.md",
+    "hint": "打开面板，拖动把手或选择高度档位。按 Esc 或点击遮罩退出。",
+    "example": "cherry-studio-app.example.component-bottom-sheet"
+  },
+  {
+    "id": "cherry-studio-app.component.button",
+    "brand": "Cherry Studio Mobile",
+    "project": "cherry-studio-app",
+    "path": "projects/cherry-studio-app/components/button/examples/demo.html",
+    "source": "CherryUI Button",
+    "title": "移动操作按钮",
+    "doc": "projects/cherry-studio-app/components/button/README.md",
+    "hint": "按住按钮观察透明度，松开启动加载。试试切换外形或禁用。",
+    "example": "cherry-studio-app.example.component-button"
+  },
+  {
+    "id": "cherry-studio-app.component.menu",
+    "brand": "Cherry Studio Mobile",
+    "project": "cherry-studio-app",
+    "path": "projects/cherry-studio-app/components/menu/examples/demo.html",
+    "source": "MenuContent / MenuPanel",
+    "title": "锚定操作菜单",
+    "doc": "projects/cherry-studio-app/components/menu/README.md",
+    "hint": "点击右侧更多按钮，切换置顶状态。可在展开过程中快速再次点击。",
+    "example": "cherry-studio-app.example.component-menu"
+  },
+  {
+    "id": "cherry-studio-app.component.sidebar-column",
+    "brand": "Cherry Studio Mobile",
+    "project": "cherry-studio-app",
+    "path": "projects/cherry-studio-app/components/sidebar-column/examples/demo.html",
+    "source": "自适应Sidebar列策略",
+    "title": "自适应侧栏",
+    "doc": "projects/cherry-studio-app/components/sidebar-column/README.md",
+    "hint": "切换窗口条件，观察文件栏、折叠铰链和收起偏好的优先级。",
+    "example": "cherry-studio-app.example.component-sidebar-column"
+  },
+  {
+    "id": "cherry-studio-app.component.switch",
+    "brand": "Cherry Studio Mobile",
+    "project": "cherry-studio-app",
+    "path": "projects/cherry-studio-app/components/switch/examples/demo.html",
+    "source": "SwitchControl（Android/Web）",
+    "title": "开关与触摸范围",
+    "doc": "projects/cherry-studio-app/components/switch/README.md",
+    "hint": "切换任一选项，观察三种尺寸的开关。打开辅助线可查看额外的点击范围。",
+    "example": "cherry-studio-app.example.component-switch"
+  },
+  {
+    "id": "mihon.component.adaptive-sheet",
+    "brand": "Mihon",
+    "project": "mihon",
+    "path": "projects/mihon/components/adaptive-sheet/examples/demo.html",
+    "source": "AdaptiveSheet",
+    "title": "自适应面板",
+    "doc": "projects/mihon/components/adaptive-sheet/README.md",
+    "hint": "比较手机底部滑入和平板居中淡入。手机模式可下拖关闭。",
+    "example": "mihon.example.component-adaptive-sheet"
+  },
+  {
+    "id": "mihon.component.collapsible-box",
+    "brand": "Mihon",
+    "project": "mihon",
+    "path": "projects/mihon/components/collapsible-box/examples/demo.html",
+    "source": "CollapsibleBox",
+    "title": "折叠说明",
+    "doc": "projects/mihon/components/collapsible-box/README.md",
+    "hint": "点击行标题或用空格展开，再次操作时可反向收起。",
+    "example": "mihon.example.component-collapsible-box"
+  },
+  {
+    "id": "mihon.component.combined-progress",
+    "brand": "Mihon",
+    "project": "mihon",
+    "path": "projects/mihon/components/combined-progress/examples/demo.html",
+    "source": "CombinedCircularProgressIndicator",
+    "title": "复合环形进度",
+    "doc": "projects/mihon/components/combined-progress/README.md",
+    "hint": "拖动进度条。数值为零显示未知进度，达到 100% 后环仍继续旋转。",
+    "example": "mihon.example.component-combined-progress"
+  },
+  {
+    "id": "mihon.component.two-panel",
+    "brand": "Mihon",
+    "project": "mihon",
+    "path": "projects/mihon/components/two-panel/examples/demo.html",
+    "source": "TwoPanelBox",
+    "title": "双栏宽度分配",
+    "doc": "projects/mihon/components/two-panel/README.md",
+    "hint": "改变模拟窗口宽度与安全边距，或切换从右到左的布局方向。",
+    "example": "mihon.example.component-two-panel"
+  },
+  {
+    "id": "cherry-studio.component.button",
+    "brand": "Cherry Studio Desktop",
+    "project": "cherry-studio",
+    "path": "projects/cherry-studio/components/button/examples/demo.html",
+    "source": "Shadcn Button",
+    "title": "操作按钮",
+    "doc": "projects/cherry-studio/components/button/README.md",
+    "hint": "切换按钮样式，提交后再试一次点击。",
+    "example": "cherry-studio.example.component-button"
+  },
+  {
+    "id": "cherry-studio.component.dialog",
+    "brand": "Cherry Studio Desktop",
+    "project": "cherry-studio",
+    "path": "projects/cherry-studio/components/dialog/examples/demo.html",
+    "source": "Radix Dialog",
+    "title": "模态对话框",
+    "doc": "projects/cherry-studio/components/dialog/README.md",
+    "hint": "打开对话框，试试 Tab、Esc 和点击遮罩。",
+    "example": "cherry-studio.example.component-dialog"
+  },
+  {
+    "id": "cherry-studio.component.resource-pane",
+    "brand": "Cherry Studio Desktop",
+    "project": "cherry-studio",
+    "path": "projects/cherry-studio/components/resource-pane/examples/demo.html",
+    "source": "PageSidebar",
+    "title": "可调资源栏",
+    "doc": "projects/cherry-studio/components/resource-pane/README.md",
+    "hint": "拖动分隔线或按左右方向键调整宽度。输入筛选词后收起再展开。",
+    "example": "cherry-studio.example.component-resource-pane"
+  },
+  {
+    "id": "cherry-studio.component.sidebar-width-policy",
+    "brand": "Cherry Studio Desktop",
+    "project": "cherry-studio",
+    "path": "projects/cherry-studio/components/sidebar-width-policy/examples/demo.html",
+    "source": "应用Sidebar宽度策略",
+    "title": "侧栏宽度策略",
+    "doc": "projects/cherry-studio/components/sidebar-width-policy/README.md",
+    "hint": "慢慢拖动到 50 与 120 之间，观察松手前后的宽度。",
+    "example": "cherry-studio.example.component-sidebar-width-policy"
+  },
+  {
+    "id": "droiddeck.component.card-detail-host",
+    "brand": "DroidDeck",
+    "project": "droiddeck",
+    "path": "projects/droiddeck/components/card-detail-host/examples/demo.html",
+    "source": "CardDetailHost",
+    "title": "卡片与详情过渡",
+    "doc": "projects/droiddeck/components/card-detail-host/README.md",
+    "hint": "点击封面进入详情，再返回并立即打开另一张，检查内容是否被旧回调清除。",
+    "example": "droiddeck.example.component-card-detail-host"
+  },
+  {
+    "id": "droiddeck.component.color-picker",
+    "brand": "DroidDeck",
+    "project": "droiddeck",
+    "path": "projects/droiddeck/components/color-picker/examples/demo.html",
+    "source": "ColorPickerDialog",
+    "title": "HSV 取色器",
+    "doc": "projects/droiddeck/components/color-picker/README.md",
+    "hint": "点击编辑，拖动色轮或用方向键微调滑杆。试试输入 #fa6 和无效色值。",
+    "example": "droiddeck.example.component-color-picker"
+  },
+  {
+    "id": "droiddeck.component.focus-host",
+    "brand": "DroidDeck",
+    "project": "droiddeck",
+    "path": "projects/droiddeck/components/focus-host/examples/demo.html",
+    "source": "FocusGlideHost与glideBorder",
+    "title": "共享焦点环",
+    "doc": "projects/droiddeck/components/focus-host/README.md",
+    "hint": "鼠标移过卡片或按方向键切换焦点。按 Enter 选择，比较焦点与选中状态。",
+    "example": "droiddeck.example.component-focus-host"
+  },
+  {
+    "id": "droiddeck.component.launcher-layout",
+    "brand": "DroidDeck",
+    "project": "droiddeck",
+    "path": "projects/droiddeck/components/launcher-layout/examples/demo.html",
+    "source": "LauncherLayout与AppScale",
+    "title": "启动器布局与缩放",
+    "doc": "projects/droiddeck/components/launcher-layout/README.md",
+    "hint": "更改导航方向和界面比例，观察实际可用区域。双屏模式优先使用侧栏。",
+    "example": "droiddeck.example.component-launcher-layout"
+  },
+  {
+    "id": "droiddeck.component.lift-hero",
+    "brand": "DroidDeck",
+    "project": "droiddeck",
+    "path": "projects/droiddeck/components/lift-hero/examples/demo.html",
+    "source": "LiftHero",
+    "title": "升降详情面板",
+    "doc": "projects/droiddeck/components/lift-hero/README.md",
+    "hint": "点击或向上拖动把手。试试慢拖、快速下甩和 Esc 返回。",
+    "example": "droiddeck.example.component-lift-hero"
+  },
+  {
+    "id": "droiddeck.component.primary-button",
+    "brand": "DroidDeck",
+    "project": "droiddeck",
+    "path": "projects/droiddeck/components/primary-button/examples/demo.html",
+    "source": "PrimaryButton",
+    "title": "主按钮与启动原点",
+    "doc": "projects/droiddeck/components/primary-button/README.md",
+    "hint": "悬停、按住再松开。切换尺寸，观察按钮记录的起始矩形。",
+    "example": "droiddeck.example.component-primary-button"
+  },
+  {
+    "id": "droiddeck.component.tab-strip",
+    "brand": "DroidDeck",
+    "project": "droiddeck",
+    "path": "projects/droiddeck/components/tab-strip/examples/demo.html",
+    "source": "TabStrip与BumperKey",
+    "title": "肩键标签栏",
+    "doc": "projects/droiddeck/components/tab-strip/README.md",
+    "hint": "使用 LB / RB 或左右方向键环绕选择。缩小窗口，查看选中项自动滚入视野。",
+    "example": "droiddeck.example.component-tab-strip"
+  },
+  {
+    "id": "smooth-option-switcher.component.billing-menu",
+    "brand": "Smooth Option Switcher",
+    "project": "smooth-option-switcher",
+    "path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
+    "source": "计费周期子选择器",
+    "title": "计费周期子选择器",
+    "doc": "projects/smooth-option-switcher/components/billing-menu/README.md",
+    "hint": "依附于 Premium 的月付和年付选择，收起时保留当前值并作为预览。",
+    "example": "smooth-option-switcher.example.nested-selector"
+  },
+  {
+    "id": "smooth-option-switcher.component.plan-switcher",
+    "brand": "Smooth Option Switcher",
+    "project": "smooth-option-switcher",
+    "path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
+    "source": "方案分段选择器",
+    "title": "方案分段选择器",
+    "doc": "projects/smooth-option-switcher/components/plan-switcher/README.md",
+    "hint": "二选一方案，只有付费档需要周期。包含一个常驻的计费子组件。",
+    "example": "smooth-option-switcher.example.nested-selector"
+  }
+];
+const $=s=>document.querySelector(s);
+let index;
+function list(){
+  const match=$('input').value.toLowerCase().trim();
+  $('nav').replaceChildren();
+  for(const brand of new Set(entries.map(r=>r.brand))){
+    const items=entries.filter(r=>r.brand===brand&&[r.id,r.title,r.brand,r.source,r.hint].join(' ').toLowerCase().includes(match));
+    if(!items.length)continue;
+    const title=document.createElement('h2');title.textContent=brand;$('nav').append(title);
+    for(const item of items){
+      const a=document.createElement('a');a.href='#'+item.id;a.textContent=item.title;
+      if(item===entries[index])a.setAttribute('aria-current','page');
+      $('nav').append(a);
+    }
+  }
+  if(!$('nav').children.length)$('nav').textContent='没有找到匹配的组件';
+}
+function update(){
+  index=Math.max(0,entries.findIndex(e=>e.id===location.hash.slice(1)));
+  const item=entries[index];
+  document.title=item.title+' · 组件演示';
+  $('#count').textContent=String(index+1).padStart(2,'0')+' / '+entries.length;
+  $('#name').textContent=item.source;
+  $('iframe').src=item.path;$('#open').href=item.path;$('#doc').href=item.doc;
+  $('select').value=item.id;
+  for(const a of document.querySelectorAll('nav a')){
+    if(a.hash==='#'+item.id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
+  }
+  $('nav [aria-current]')?.scrollIntoView({block:'nearest'});
+}
+entries.forEach(e=>$('select').add(new Option(e.brand+' · '+e.title,e.id)));
+$('select').onchange=e=>location.hash=e.target.value;
+$('#next').onclick=()=>location.hash=entries[(index+1)%entries.length].id;
+$('#prev').onclick=()=>location.hash=entries[(index+entries.length-1)%entries.length].id;
+$('input').oninput=list;window.onhashchange=update;list();update();
+</script>
+</html>

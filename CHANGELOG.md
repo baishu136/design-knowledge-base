@@ -1,5 +1,11 @@
 # 变更记录
 
+## 2026-12-13 — v0.5 组件 HTML 演示
+
+- 为 Cherry Studio Mobile、Mihon、Cherry Studio Desktop、DroidDeck 的 20 个组件各新增独立离线 HTML。保留双层选择器共用演示，覆盖 22 个组件。
+- 新增 demos.html 总览，通过组件 README、项目导航、规格与索引都可定位 HTML。
+- AGENTS.md、维护流程、Schema、自动审计和 Chromium 场景检查同步要求组件演示。原生验证范围保持不变。
+
 ## 2026-12-13 — v0.4 Smooth Option Switcher
 
 - 加入 1.0.0 / 190a9fca0dca 的 Web 参考页，收录 2 个组件、3 组动画和 54 条 Token，区分上游观察、图解、还原、页面补充与无障碍覆盖。

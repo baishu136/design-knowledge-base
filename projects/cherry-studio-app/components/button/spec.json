@@ -22,7 +22,9 @@
       "url": "https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/packages/ui/src/components/button/button.tsx#L48"
     }
   ],
-  "related_resources": [],
+  "related_resources": [
+    "cherry-studio-app.example.component-button"
+  ],
   "verification": [
     "source-verified"
   ],
@@ -36,5 +38,8 @@
     "Skia",
     "Uniwind"
   ],
-  "license": "AGPL-3.0"
+  "license": "AGPL-3.0",
+  "example_paths": [
+    "projects/cherry-studio-app/components/button/examples/demo.html"
+  ]
 }
