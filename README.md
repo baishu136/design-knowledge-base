@@ -1,10 +1,12 @@
 # 多项目设计知识库
 
-这是基于固定源码快照的设计与动效工程资产。每个项目独立保留规则；跨项目总结不会回写或混合原始Token。当前交付是**核心系统与高价值动画首轮建库**，不是全仓每一个页面/动画的逐项审计完成声明。
+这是基于固定源码快照的设计与动效工程资产。每个项目独立保留规则；跨项目总结不会回写或混合原始Token。当前覆盖核心设计系统和选定的高价值动画。各项目保留未深入分析的候选清单。
 
 ## 入口
 
 **[在线体验全部组件和动画](https://baishu136.github.io/design-knowledge-base/)** · [按项目看动图](previews/README.md) · [下载 ZIP](https://github.com/baishu136/design-knowledge-base/archive/refs/heads/main.zip) · [离线交互预览](previews/index.html) · [数字代号表](previews/codes.json)
+
+**[本轮动画复核与新增演示](shared/comparisons/motion-review-20261214.md)** · [预测返回（2617）](https://baishu136.github.io/design-knowledge-base/previews/#2617) · [阶梯菜单（4620）](https://baishu136.github.io/design-knowledge-base/previews/#4620) · [焦点跳跃（6624）](https://baishu136.github.io/design-knowledge-base/previews/#6624)
 
 点击下方动图即可在线操作。项目表中的“预览”在 GitHub 内展示动图与操作说明，“在线”进入项目交互目录。可按四位代号搜索，例如 [4615](https://baishu136.github.io/design-knowledge-base/previews/#4615)。
 
@@ -22,12 +24,14 @@
 
 | 项目 | 预览 | 分析版本 | 组件 | 动画 | 核心特征 |
 |---|---|---|---:|---:|---|
-| [cherry-studio-app](projects/cherry-studio-app/README.md) | [预览](previews/cherry-studio-app/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#cherry-studio-app) | 0.5.5 / e6d157d2ea60 | 5 | 6 | 移动端中性优先、绿色动作强调、红色仅作品牌；移动自有Vercel/Geist Token，并不继续镜像桌面数值。CherryUI统一跨平台组件外壳，局部原生适配和可中断动效。 |
-| [mihon](projects/mihon/README.md) | [预览](previews/mihon/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#mihon) | 0.21.3 / 4823ba69ca65 | 4 | 6 | 以书库与沉浸阅读为中心 |
-| [cherry-studio](projects/cherry-studio/README.md) | [预览](previews/cherry-studio/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#cherry-studio) | 2.2.2 / c3263227592a | 4 | 7 | 内容优先的多栏AI工作台 |
-| [droiddeck](projects/droiddeck/README.md) | [预览](previews/droiddeck/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#droiddeck) | 0.7.1 / f65e7a3d436b | 7 | 9 | 面向触摸、鼠标与手柄焦点的游戏启动器 |
+| [cherry-studio-app](projects/cherry-studio-app/README.md) | [预览](previews/cherry-studio-app/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#cherry-studio-app) | 0.5.5 / e6d157d2ea60 | 5 | 8 | 移动端中性优先、绿色动作强调、红色仅作品牌；移动自有Vercel/Geist Token，并不继续镜像桌面数值。CherryUI统一跨平台组件外壳，局部原生适配和可中断动效。 |
+| [mihon](projects/mihon/README.md) | [预览](previews/mihon/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#mihon) | 0.21.3 / 4823ba69ca65 | 4 | 8 | 以书库与沉浸阅读为中心 |
+| [cherry-studio](projects/cherry-studio/README.md) | [预览](previews/cherry-studio/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#cherry-studio) | 2.2.2 / c3263227592a | 4 | 8 | 内容优先的多栏AI工作台 |
+| [droiddeck](projects/droiddeck/README.md) | [预览](previews/droiddeck/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#droiddeck) | 0.7.1 / f65e7a3d436b | 7 | 10 | 面向触摸、鼠标与手柄焦点的游戏启动器 |
 | [smooth-option-switcher](projects/smooth-option-switcher/README.md) | [预览](previews/smooth-option-switcher/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#smooth-option-switcher) | 1.0.0 / 190a9fca0dca | 2 | 3 | 双层互斥选项与常驻滑块 |
-| [lilt](projects/lilt/README.md) | [预览](previews/lilt/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#lilt) | v0.2.0 / 3dbdc3fa3826 | 16 | 13 | 面向微控制器与桌面模拟器的 Go GUI 框架。以 128×64 为逻辑基准，位图字形、单个反色焦点框与可重定向的弹簧共同表达导航和操作结果。 |
+| [lilt](projects/lilt/README.md) | [预览](previews/lilt/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#lilt) | v0.2.0 / 3dbdc3fa3826 | 16 | 14 | 面向微控制器与桌面模拟器的 Go GUI 框架。以 128×64 为逻辑基准，位图字形、单个反色焦点框与可重定向的弹簧共同表达导航和操作结果。 |
+
+分析版本列为设计系统基线。补充动画的实际提交见单项规格和各项目的[动画复核](shared/comparisons/motion-review-20261214.md)。
 
 [Smooth Option Switcher 浏览器记录](projects/smooth-option-switcher/references/browser-checks.md)包含参考页快速切换的已知问题。可直接打开[独立中文示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)。其余四个应用及 [Lilt 框架](projects/lilt/README.md)尚未实机验证。Node 数值测试未测量视觉效果或设备性能。详见 [执行报告](EXECUTION-REPORT.md) 和 [验证报告](VALIDATION.md)。
 

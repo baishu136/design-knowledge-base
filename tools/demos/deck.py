@@ -194,41 +194,80 @@ def register(add):
     $('#cancel').onclick=()=>{dialog.close();say('保留原色 '+saved)};
     backdrop(dialog,()=>$('#cancel').click());say('当前强调色 '+saved);""")
 
-    add('card-detail-host','卡片与详情过渡','点击封面进入详情，再返回并立即打开另一张，检查内容是否被旧回调清除。','覆盖普通卡片扩张路径。使用测得矩形和 CSS 变换近似 PageFlood，未复现 Painter、离屏遮罩、目标封面等待和四边弹簧。',
+    add('card-detail-host','卡片与详情过渡','点击封面进入详情，再返回并立即打开另一张，检查内容是否被旧回调清除。','普通分支按四边距离延时，进入使用欠阻尼、退出使用临界阻尼。示例取固定 900 ms 回收窗口，封面用 CSS 图形，未模拟 Painter 解码和另一个目标分支。',
     """
     <div class="stage"><div id="host">
       <div id="library"><h3>最近打开</h3><div id="tiles"><button class="art">暮色山谷</button><button class="art">云端信笺</button><button class="art">夏日旅途</button></div></div>
-      <section hidden id="detail" class="art" aria-labelledby="title"><div><button id="back">← 返回</button><small>收藏库　 /　 已安装</small><h2 id="title"></h2><p>单人探索　·　云端存档</p></div></section>
+      <section hidden id="detail" class="art" aria-labelledby="title"><div><button id="back">← 返回</button><small>收藏库　 /　 已安装</small><h2 id="title"></h2><p>单人探索　·　云端存档</p></div></section><i id="skin" class="art" hidden></i>
     </div></div>""",
     ART+"""
     #host{width:100%;position:relative;overflow:hidden;border-radius:18px;background:var(--card)}
     #library{padding:20px;transition:transform .48s,opacity .32s .08s;min-height:310px}
     #library[inert]{transform:scale(.95);opacity:.2}#tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
     #tiles button{border-radius:12px;min-height:220px;align-items:end;padding:10px 4px}
-    #detail{position:absolute;inset:0;transform-origin:left top;display:flex;align-items:end;padding:24px;transition:transform .48s cubic-bezier(.2,.8,.2,1),opacity .2s}
-    #detail div{transition:opacity .32s .32s,transform .32s .32s}
+    #detail,#skin{position:absolute;inset:0;pointer-events:none}
+    #detail{display:flex;align-items:end;padding:24px}
+    #detail:not([inert]){pointer-events:auto}
     #detail h2{font-size:30px}#detail p,#detail small{color:white}#back{position:absolute;top:20px;left:20px}
-    #detail.small div{opacity:0;transition:opacity .14s}
-    #detail[inert]{pointer-events:none;opacity:0;transition:transform .48s,opacity .24s .22s}""",
+    #skin{z-index:2}""",
     """
-    const page=$('#detail'),library=$('#library'),back=$('#back');let source,cleanup;
-    function tileTransform(){
-      const a=source.getBoundingClientRect(),b=$('#host').getBoundingClientRect();
-      return 'translate('+(a.x-b.x)+'px,'+(a.y-b.y)+'px) scale('+a.width/b.width+','+a.height/b.height+')';
+    const page=$('#detail'),skin=$('#skin'),library=$('#library'),back=$('#back'),host=$('#host');
+    let source,cleanup,task,margins,edges=[0,0,0,0],alpha=0,tileAlpha=0;
+    function measure(){
+      const a=source.getBoundingClientRect(),b=host.getBoundingClientRect();
+      const k=new DOMMatrix(getComputedStyle(library).transform==='none'?'matrix(1,0,0,1,0,0)':getComputedStyle(library).transform).a;
+      margins=[a.left-b.left,a.top-b.top,b.right-a.right,b.bottom-a.bottom].map((d,i)=>{
+        const mid=(i%2?b.height:b.width)/2;return Math.max(0,mid+(d-mid)/k)
+      });
+    }
+    function animateCard(enter){
+      cancelAnimationFrame(task);clearTimeout(cleanup);
+      const W=host.clientWidth,H=host.clientHeight,far=Math.max(...margins,1),start=performance.now();
+      const initial=edges.slice(),a0=alpha,b0=tileAlpha;
+      let cross=null;
+      function ease(t){
+        if(t<=0||t>=1)return clamp(t,0,1);
+        let lo=0,hi=1;
+        for(let i=0;i<16;i++){const u=(lo+hi)/2;if(.6*u*(1-u)+u**3<t)lo=u;else hi=u}
+        return 2.4*lo*(1-lo)**2+3*lo**2*(1-lo)+lo**3;
+      }
+      function paint(now){
+        const t=motion.matches?2000:Math.max(0,now-start);
+        edges=margins.map((d,i)=>{
+          const r=d/far,lag=Math.trunc((enter?150:120)*(1-r))+(enter?0:140);
+          const u=Math.max(0,t-lag)/1000*Math.sqrt(enter?150+110*r:170+90*r);
+          const b=Math.sqrt(.75)*u;
+          return enter?1-(1-initial[i])*Math.exp(-u/2)*(Math.cos(b)+Math.sin(b)/Math.sqrt(3)):initial[i]*(1+u)*Math.exp(-u);
+        });
+        const mean=edges.reduce((s,x)=>s+clamp(x,0,1),0)/4;
+        const [l,y,r,b]=edges.map((v,i)=>(margins[i]*(1-.05*mean)+(i%2?H:W)*.025*mean)*(1-v));
+        const blob=Math.sin(Math.PI*mean);
+        skin.style.inset=[y,r,b,l].map(n=>n+'px').join(' ');
+        skin.style.borderRadius=12*(1-mean)*(1-blob)+Math.min(W-l-r,H-y-b)*.42*blob+'px';
+        if(enter){
+          if(cross===null&&edges.every(v=>v>=.995))cross=motion.matches?0:t;
+          const passed=cross===null?0:t-cross;
+          alpha=a0+(1-a0)*ease(passed/320);tileAlpha=1-ease((passed-60)/360);
+        }else{
+          alpha=a0*(1-ease(t/140));tileAlpha=(b0+(1-b0)*ease(t/140))*(1-ease((t-780)/120));
+        }
+        skin.style.opacity=tileAlpha;page.style.opacity=alpha;page.style.transform='translateY('+(14*(1-alpha))+'px)';
+        if(t<900)task=requestAnimationFrame(paint);else skin.hidden=true;
+      }
+      skin.hidden=false;paint(start);
     }
     all('#tiles button').forEach(tile=>tile.onclick=()=>{
-      clearTimeout(cleanup);source=tile;
+      source=tile;measure();edges=[0,0,0,0];alpha=0;tileAlpha=1;
       $('#title').textContent=tile.textContent;
-      for(const prop of ['--sky','--land'])page.style.setProperty(prop,getComputedStyle(tile).getPropertyValue(prop));
-      page.hidden=false;page.inert=false;page.style.transition='none';page.classList.add('small');
-      page.style.transform=tileTransform();page.offsetWidth;page.style.transition='';page.style.transform='none';page.classList.remove('small');
-      library.inert=true;back.focus({preventScroll:true});say('详情 · '+tile.textContent+' · 网格已暂停输入');
+      for(const prop of ['--sky','--land'])for(const node of [page,skin])node.style.setProperty(prop,getComputedStyle(tile).getPropertyValue(prop));
+      page.hidden=false;page.inert=false;library.inert=true;animateCard(true);
+      back.focus({preventScroll:true});say('详情 · '+tile.textContent+' · 网格已暂停输入');
     });
     function close(){
       if(page.inert||page.hidden)return;
-      page.classList.add('small');page.style.transform=tileTransform();page.inert=true;library.inert=false;
+      measure();page.inert=true;library.inert=false;animateCard(false);
       source.focus({preventScroll:true});say('返回中 · 暂时保留详情');
-      cleanup=setTimeout(()=>{page.hidden=true;$('#title').textContent='';say('详情已释放 · 焦点回到卡片')},ms(900));
+      cleanup=setTimeout(()=>{cancelAnimationFrame(task);skin.hidden=true;page.hidden=true;$('#title').textContent='';say('详情已释放 · 焦点回到卡片')},ms(900));
     }
     document.onkeydown=e=>{if(e.key==='Escape')close()};back.onclick=close;
     say('卡片网格 · 选择一个封面');""")

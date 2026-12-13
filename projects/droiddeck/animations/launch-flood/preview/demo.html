@@ -57,7 +57,7 @@ svg{flex:none;vertical-align:middle}
 #act{min-width:112px}
 
 #scene{position:relative;overflow:hidden;border-radius:22px;width:min(100%,440px);height:252px;background:linear-gradient(145deg,#143d67,#111923 80%)}
-#scene article{position:absolute;inset:0;padding:32px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:12px;transition:transform .3s}
+#scene article{position:absolute;inset:0;padding:32px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:12px}
 #launch,#flood{background:linear-gradient(115deg,#42cbb8,#52b5ff);color:#06151c;font-weight:650;border:0}
 #flood{position:absolute;display:grid;place-items:center;pointer-events:none;overflow:hidden;white-space:nowrap}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -68,7 +68,7 @@ svg{flex:none;vertical-align:middle}
 <div class="stage"><div id="scene"><article><small>本地游戏库</small><h2>星际远航</h2><button id="launch">开始体验</button></article><div id="flood"></div></div></div><div class="tools"><button class="action" id="act">播放交接</button></div>
 <output role="status" id="status" aria-live="polite"></output>
 <details><summary>独立 Web 演示 · 实现差异与来源</summary>
-<p>独立 Web 重写。使用独立解析阻尼模型和矩形覆盖标记，圆角与配色为示意。不启动任何应用。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 GPL-3.0。</p>
+<p>独立 Web 重写。四边根据距离分别延时，以解析弹簧重建扩张。按平均进度计算背景、圆角与渐变合并。色值为示例，首次覆盖后隐藏越界部分。不启动任何应用。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 GPL-3.0。</p>
 <p><a href="https://github.com/Droid-Deck/DroidDeck/blob/f65e7a3d436bee56f32626dc3536708d12e43162/app/src/main/java/com/droiddeck/launcher/ui/LaunchFlood.kt#L108" target="_blank" rel="noopener">droiddeck.animation.launch-flood · f65e7a3d436b ↗</a></p></details>
 </main>
 <script>
@@ -109,20 +109,27 @@ say('可开始体验');
 const box=$('#scene'),start=$('#launch'),fill=$('#flood');
 let job,epoch=0;
 act.onclick=start.onclick=()=>{
-  const id=++epoch;cancelAnimationFrame(job);start.disabled=true;act.disabled=true;
+  const id=++epoch;cancelAnimationFrame(job);start.disabled=true;start.style.visibility='hidden';act.disabled=true;
   const travel=[start.offsetLeft,start.offsetTop,box.clientWidth-start.offsetLeft-start.offsetWidth,box.clientHeight-start.offsetTop-start.offsetHeight];
-  const t0=performance.now(),far=Math.max(...travel),hit=travel.map(n=>n===0);
-  fill.textContent='';$('article').style.transform='scale(.96)';say('交接中');
+  const t0=performance.now(),far=Math.max(...travel),hit=travel.map(()=>false);
+  const W=box.clientWidth,H=box.clientHeight;
+  fill.textContent='';say('交接中');
   function frame(now){
     if(id!==epoch)return;
-    const rest=travel.map((d,i)=>{
-      const ratio=d/far,w=Math.sqrt(110+80*ratio),t=Math.max(0,(now-t0-Math.round(180*(1-ratio)))/1000);
-      const a=.48*w,b=Math.sqrt(w*w-a*a),remaining=Math.exp(-a*t)*(Math.cos(b*t)+a/b*Math.sin(b*t));
-      if(remaining<=0||motion.matches)hit[i]=true;
-      return motion.matches?0:Math.max(0,remaining*d);
+    const progress=travel.map((d,i)=>{
+      const ratio=d/Math.max(1,far),w=Math.sqrt(110+80*ratio),t=Math.max(0,(now-t0-Math.trunc(180*(1-ratio)))/1000);
+      const a=.48*w,b=Math.sqrt(w*w-a*a),value=1-Math.exp(-a*t)*(Math.cos(b*t)+a/b*Math.sin(b*t));
+      if(value>=1||motion.matches)hit[i]=true;
+      return hit[i]?Math.max(1,value):value;
     });
-    const [left,top,right,bottom]=rest;
-    fill.style.inset=[top,right,bottom,left].map(n=>n+'px').join(' ');fill.style.borderRadius='12px';
+    const mean=progress.reduce((a,v)=>a+clamp(v,0,1),0)/4,k=1-.04*mean;
+    $('article').style.transform='scale('+k+')';
+    const [left,top,right,bottom]=progress.map((v,i)=>((i%2?H:W)*(1-k)/2+k*travel[i])*(1-v));
+    const arc=Math.sin(Math.PI*mean),mix=Math.min(mean*2,1)*100;
+    fill.style.inset=[top,right,bottom,left].map(n=>n+'px').join(' ');
+    fill.style.borderRadius=12*(1-mean)*(1-arc)+Math.min(W-left-right,H-top-bottom)*.42*arc+'px';
+    const color=c=>'color-mix(in srgb,#52b5ff '+mix+'%,'+c+')';
+    fill.style.background='linear-gradient(115deg,'+color('#42cbb8')+','+color('#52b5ff')+')';
     if(!hit.every(Boolean)){job=requestAnimationFrame(frame);return}
     fill.style.inset='0';fill.style.borderRadius='0';fill.textContent='已覆盖';say('四边已触达 · 仅模拟');act.disabled=false;act.textContent='重新播放';
   }

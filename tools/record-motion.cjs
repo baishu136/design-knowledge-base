@@ -11,6 +11,9 @@ const selected=process.argv.slice(2);
 const all=selected.length===0;
 const prior=!all&&fs.existsSync(file(manifest))?JSON.parse(fs.readFileSync(file(manifest))).clips:{};
 const timeline={
+  1617:['#act',710,'#act',630],1618:['#act',1470,'#unknown',480],
+  2617:['#abort',925,'#act',900],2618:['#act',825,'#act',610],
+  3618:['#act',685,'esc',550],4620:['#act',1150,'esc',520],6624:['#act',1000,'#act',960],
   1611:['#act',420,'#act',430],1612:[2400],1613:['#act',560,'#act',400],
   1614:['#anchor',650,'esc',340],1615:['#open',480,'#stops button:last-child',510,'esc',300],
   1616:['#act',600,'#act',600],
@@ -23,7 +26,7 @@ const timeline={
   4614:[3150],4615:['#act',720],4616:['#handle',1160,'esc',460],4617:[1900],
   4618:['#tiles button:first-child',980,'#back',900],4619:['#act',820,'#act',440],
   5611:['.period label:last-child',650,'.period label:first-child',500],
-  5612:['.plus',760,'.basic',490],5613:['.plus',650,'.period label:last-child',480,'.basic',520],
+  5612:['.plus',760,'.basic',600],5613:['.plus',650,'.period label:last-child',610,'.basic',520],
   6611:['#hold','#fail','down:#save',120,'up',2420],6612:['#chips button:nth-child(2)',520,'#chips button:nth-child(3)',520,'#chips button:first-child',500],
   6613:['#down',380,'#down',370,'#up',430,'#up',480],6614:['#hold','down:#save',280,'esc','up',730],
   6615:['#open',740,'esc',470],6616:['drag',680,'#home',500],
@@ -44,6 +47,7 @@ async function capture(context,e){
     await p.setViewportSize(viewport);
     await p.goto(pathToFileURL(file(e.path)).href);
     if(code===5611){await p.click('.plus');await p.waitForTimeout(520)}
+    if(code===2615)await p.selectOption('#axis','right');
     if(code===4614)await p.locator('#speed').evaluate(n=>{n.value=10;n.dispatchEvent(new Event('input'))});
     if(code===4613)await p.focus('#grid button:first-child');
     if(code===6622)await p.waitForTimeout(180);

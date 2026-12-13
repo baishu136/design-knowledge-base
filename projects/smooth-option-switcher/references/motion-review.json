@@ -1,0 +1,121 @@
+{
+  "project": "smooth-option-switcher",
+  "version": {
+    "date": "2026-12-14",
+    "branch": "main",
+    "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+    "commit_date": "2026-09-22T04:16:59Z",
+    "baseline": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+    "source_snapshot": null,
+    "verified_blobs": null,
+    "archive_sha256": null
+  },
+  "method": "复核提交与基线一致，直接核对原快照。",
+  "animations": [
+    {
+      "code": "5611",
+      "id": "smooth-option-switcher.animation.billing-glide",
+      "source_commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+      "added": false,
+      "files": [
+        {
+          "path": "skills/smooth-option-switcher/references/styles.css",
+          "source_sha256": "332676c500f645ef4467ffdef7add9ffb24d787521a782b4c9b6ad495c1e5845",
+          "review_sha256": "332676c500f645ef4467ffdef7add9ffb24d787521a782b4c9b6ad495c1e5845",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/styles.css"
+        },
+        {
+          "path": "skills/smooth-option-switcher/references/README.md",
+          "source_sha256": "e19d23410cd9c7d3ae8594bbe76b46e0742a648b25c52b83445891fb517512e5",
+          "review_sha256": "e19d23410cd9c7d3ae8594bbe76b46e0742a648b25c52b83445891fb517512e5",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/README.md"
+        },
+        {
+          "path": "skills/smooth-option-switcher/references/production.css",
+          "source_sha256": "13298b10c7ca041174fe8739259d410d55ff0d5bfa7ffafd7f99a228e71e58f5",
+          "review_sha256": "13298b10c7ca041174fe8739259d410d55ff0d5bfa7ffafd7f99a228e71e58f5",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/production.css"
+        }
+      ],
+      "review": "内块按 48% 宽、2% 与 50% 两个端点插值，文字换色统一为 500 ms。"
+    },
+    {
+      "code": "5612",
+      "id": "smooth-option-switcher.animation.primary-glide",
+      "source_commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+      "added": false,
+      "files": [
+        {
+          "path": "skills/smooth-option-switcher/references/example.html",
+          "source_sha256": "fea0832ac38c2f1fbf786ebd24f4f5a537cc9013e28244ea42fe64cf349824c2",
+          "review_sha256": "fea0832ac38c2f1fbf786ebd24f4f5a537cc9013e28244ea42fe64cf349824c2",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/example.html"
+        },
+        {
+          "path": "skills/smooth-option-switcher/references/styles.css",
+          "source_sha256": "332676c500f645ef4467ffdef7add9ffb24d787521a782b4c9b6ad495c1e5845",
+          "review_sha256": "332676c500f645ef4467ffdef7add9ffb24d787521a782b4c9b6ad495c1e5845",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/styles.css"
+        },
+        {
+          "path": "skills/smooth-option-switcher/references/README.md",
+          "source_sha256": "e19d23410cd9c7d3ae8594bbe76b46e0742a648b25c52b83445891fb517512e5",
+          "review_sha256": "e19d23410cd9c7d3ae8594bbe76b46e0742a648b25c52b83445891fb517512e5",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/README.md"
+        },
+        {
+          "path": "skills/smooth-option-switcher/references/production.css",
+          "source_sha256": "13298b10c7ca041174fe8739259d410d55ff0d5bfa7ffafd7f99a228e71e58f5",
+          "review_sha256": "13298b10c7ca041174fe8739259d410d55ff0d5bfa7ffafd7f99a228e71e58f5",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/production.css"
+        }
+      ],
+      "review": "主轨从示例 360 ms 校至 500 ms，恢复上游贝塞尔曲线与 100 ms 文字轨。"
+    },
+    {
+      "code": "5613",
+      "id": "smooth-option-switcher.animation.submenu-expand",
+      "source_commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+      "added": false,
+      "files": [
+        {
+          "path": "skills/smooth-option-switcher/references/styles.css",
+          "source_sha256": "332676c500f645ef4467ffdef7add9ffb24d787521a782b4c9b6ad495c1e5845",
+          "review_sha256": "332676c500f645ef4467ffdef7add9ffb24d787521a782b4c9b6ad495c1e5845",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/styles.css"
+        },
+        {
+          "path": "skills/smooth-option-switcher/references/README.md",
+          "source_sha256": "e19d23410cd9c7d3ae8594bbe76b46e0742a648b25c52b83445891fb517512e5",
+          "review_sha256": "e19d23410cd9c7d3ae8594bbe76b46e0742a648b25c52b83445891fb517512e5",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/README.md"
+        },
+        {
+          "path": "skills/smooth-option-switcher/references/production.css",
+          "source_sha256": "13298b10c7ca041174fe8739259d410d55ff0d5bfa7ffafd7f99a228e71e58f5",
+          "review_sha256": "13298b10c7ca041174fe8739259d410d55ff0d5bfa7ffafd7f99a228e71e58f5",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/production.css"
+        },
+        {
+          "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+          "source_sha256": "205f516aae35a185d340e429f993a0248186302d97d56e33f703103890685ee4",
+          "review_sha256": "205f516aae35a185d340e429f993a0248186302d97d56e33f703103890685ee4",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/scripts/verify.cjs"
+        }
+      ],
+      "review": "标题 300 ms 退场，圆点和间隙 500 ms 合拢。保留即时命中切换，防止快速重开误击。"
+    }
+  ],
+  "candidates": []
+}

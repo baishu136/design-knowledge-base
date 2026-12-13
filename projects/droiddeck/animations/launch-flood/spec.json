@@ -29,7 +29,7 @@
   "timing": {
     "duration_ms": null,
     "delay_ms": {
-      "per_edge": "round(180*(1-travel/far))*Motion.scale"
+      "per_edge": "round(trunc(180*(1-travel/far))*Motion.scale)"
     },
     "easing": null,
     "spring": {

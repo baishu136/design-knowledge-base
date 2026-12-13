@@ -44,7 +44,7 @@
     "scanned_text_files": 3703,
     "discovery_hits": 534,
     "components": 5,
-    "animations": 6,
+    "animations": 8,
     "original_app_runtime": false
   },
   "design_features": "移动端中性优先、绿色动作强调、红色仅作品牌；移动自有Vercel/Geist Token，并不继续镜像桌面数值。CherryUI统一跨平台组件外壳，局部原生适配和可中断动效。",
@@ -56,5 +56,17 @@
     "业务状态容器、私有模块路径与平台导航不能整体复制",
     "第三方组件的未追溯默认动效不能当作项目 Token"
   ],
-  "backlog": "BACKLOG.md"
+  "backlog": "BACKLOG.md",
+  "motion_review": {
+    "date": "2026-12-14",
+    "branch": "main",
+    "commit": "905e795884ae816040b55c0031b11c92b4407d87",
+    "commit_date": "2026-12-12T11:31:33Z",
+    "baseline": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+    "source_snapshot": "source-repositories/review-20261214/cherry-studio-app-905e795884ae",
+    "verified_blobs": 6378,
+    "archive_sha256": "7ee38255fe89e6530e14cb72823ca00b2ebbf864c9f24d9be845bfc28e107323",
+    "package_version": "0.7.1",
+    "version_url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/package.json"
+  }
 }

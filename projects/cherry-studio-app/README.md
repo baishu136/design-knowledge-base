@@ -11,7 +11,7 @@
 1. [设计语言](design-language/overview.md) → [Token](design-language/tokens.json) → [布局](design-language/layout.md)
 2. 按需选组件或动画，然后读取同目录 spec.json。
 3. [架构](architecture/overview.md) · [交互](interactions/overview.md) · [许可证](LICENSE-NOTES.md)
-4. [覆盖范围与待办](BACKLOG.md) · [来源索引](references/source-map.json)
+4. [版本复核与还原边界](references/motion-review.md) · [覆盖范围与待办](BACKLOG.md) · [来源索引](references/source-map.json)
 
 ## 组件
 
@@ -29,6 +29,8 @@
 - [图片捏合/双击缩放（1613）](animations/image-zoom/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#1613) · [HTML 演示](animations/image-zoom/preview/demo.html)
 - [原生底部面板高度跟随（1615）](animations/native-bottom-sheet/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#1615) · [HTML 演示](components/bottom-sheet/examples/demo.html)
 - [图片生成珠光 Shader（1612）](animations/foil-loader/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#1612) · [HTML 演示](animations/foil-loader/preview/demo.html)
+- [固定槽位的图标替换弹簧（1617）](animations/icon-swap/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#1617) · [HTML 演示](animations/icon-swap/preview/demo.html)
+- [头像描边闪光与额度弧交接（1618）](animations/avatar-quota/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#1618) · [HTML 演示](animations/avatar-quota/preview/demo.html)
 
 ## 完成边界
 

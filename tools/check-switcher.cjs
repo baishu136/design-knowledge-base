@@ -128,6 +128,28 @@ async function run(browser) {
     assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
     demoWidths.push(width);
   }
+  // Match each upstream CSS track at equal times, independent of wall clock and video sampling.
+  const calibrated=async outer=>page.evaluate(outer=>{
+    const tracks=document.getAnimations();tracks.forEach(a=>a.pause());
+    return [0,100,250,490].map(ms=>{
+      tracks.forEach(a=>a.currentTime=ms);
+      const style=(s,p)=>getComputedStyle(document.querySelector(s),p);
+      return outer?{ms,x:new DOMMatrix(style('.rail','::before').transform).m41,
+        scale:new DOMMatrix(style('.period').transform).m11,dot:parseFloat(style('.period i').width)}
+        :{ms,left:parseFloat(style('.period','::before').left)};
+    });
+  },outer);
+  await page.click('.plus');
+  const outer=await calibrated(true);await settle();
+  await page.click('.period label:last-child');
+  const inner=await calibrated(false);await settle();
+  for(let i=0;i<4;i++){
+    near(outer[i].x,primary[i].x);
+    assert(Math.abs(outer[i].scale-primary[i].scale)<.002);
+    near(inner[i].left,secondary[i].left);
+  }
+  assert(outer[0].dot===4 && outer[3].dot<.05);
+  await open(demo);
   await key('Tab'); assert.equal(await focus(),'basic');
   await key('ArrowRight'); await settle(); assert.equal(await focus(),'plus');
   assert.equal(await css('.tier','outlineStyle'),'solid');
@@ -158,7 +180,7 @@ async function run(browser) {
   assert.deepEqual(await state(),['plus','year']);
   const shot=await page.screenshot();
   if (record) fs.writeFileSync(join(project,'animations/primary-glide/examples/annual.png'),shot);
-  report.observations.reimplementation={viewports_without_page_overflow:demoWidths,keyboard:true,early_reopen:reopened,
+  report.observations.reimplementation={outer,inner,viewports_without_page_overflow:demoWidths,keyboard:true,early_reopen:reopened,
     rapid_round_trips:10,reduced_motion:true,screenshot_sha256:createHash('sha256').update(shot).digest('hex')};
   assert.deepEqual(errors,[]);
   report.scope='Isolated CSS state, hit tests and paused transitions. A probe records upstream behavior, including unexpected hits. No FPS, screen reader or device testing.';

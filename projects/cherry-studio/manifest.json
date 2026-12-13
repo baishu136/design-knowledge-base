@@ -44,7 +44,7 @@
     "scanned_text_files": 9949,
     "discovery_hits": 1130,
     "components": 4,
-    "animations": 7,
+    "animations": 8,
     "original_app_runtime": false
   },
   "design_features": "内容优先的多栏AI工作台：中性应用外壳、表面色分层、可调整导航与资源栏；共享Shadcn语义桥接内部cs-* providers，支持运行时主题输入。",
@@ -56,5 +56,17 @@
     "业务状态容器、私有模块路径与平台导航不能整体复制",
     "第三方组件的未追溯默认动效不能当作项目 Token"
   ],
-  "backlog": "BACKLOG.md"
+  "backlog": "BACKLOG.md",
+  "motion_review": {
+    "date": "2026-12-14",
+    "branch": "main",
+    "commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+    "commit_date": "2026-12-13T10:01:03Z",
+    "baseline": "c3263227592ad14313da2b4153bf88502c466454",
+    "source_snapshot": "source-repositories/review-20261214/cherry-studio-1fa4611dbb5a",
+    "verified_blobs": 15592,
+    "archive_sha256": "eaed58c463e6f793ab76b5b7c6f811c471cf0241bf220e615eccb1e19f4f0d29",
+    "package_version": "2.2.8",
+    "version_url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/package.json"
+  }
 }

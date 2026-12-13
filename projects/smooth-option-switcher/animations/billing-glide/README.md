@@ -20,4 +20,6 @@ ID：`smooth-option-switcher.animation.billing-glide` · source-verified · 无�
 
 [运行证据](../../references/browser-checks.md) · [独立示例](../primary-glide/examples/README.md)
 
+[版本复核与还原边界](../../references/motion-review.md) · 规格取自 `190a9fca0dca`。
+
 [交互 HTML 演示](../primary-glide/examples/switcher.html) · [范围与验证](../primary-glide/examples/example.json)

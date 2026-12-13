@@ -32,13 +32,13 @@
     }
   ],
   "scope": "点击封面进入详情，再返回并立即打开另一张，检查内容是否被旧回调清除。",
-  "differences": "覆盖普通卡片扩张路径。使用测得矩形和 CSS 变换近似 PageFlood，未复现 Painter、离屏遮罩、目标封面等待和四边弹簧。",
+  "differences": "普通分支按四边距离延时，进入使用欠阻尼、退出使用临界阻尼。示例取固定 900 ms 回收窗口，封面用 CSS 图形，未模拟 Painter 解码和另一个目标分支。",
   "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
   "verification": [
     "original-reimplementation",
     "runtime-verified"
   ],
   "visual_runtime_verified": true,
-  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。快速重开取消旧清理、返回保留和焦点恢复",
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。弧形扩张、覆盖后内容显现、快速重开取消旧清理和焦点恢复",
   "runtime_evidence": "component-validation.json"
 }

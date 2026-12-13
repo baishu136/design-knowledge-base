@@ -140,7 +140,7 @@ Motion.refresh读取应用animationsEnabled和Android ANIMATOR_DURATION_SCALE；
         interrupt='LaunchedEffect键改变取消旧协程；初次/同index/无上次或scale0直接snap。看不见或shown<.5先把几何移到目标以避免看见穿越。',
         accessibility='Keyboard输入模式时此ChipGlide本身不显示，交给其他焦点反馈；不能把胶囊背景当唯一可访问选中语义。',performance='Canvas绘制替代每个tab独立布局动画；Rect测量与Compose状态仍需布局消费者配合。',use='短tab/选项chip的触摸选择反馈',avoid='将其直接当键盘焦点环使用')
     anim('launch-flood','按钮四边扩张到启动场景','container-transform',[flood,motion],effect='按钮渐变圆角框按四边距离不同节奏铺满屏幕，背景缩至.96。',trigger='LaunchOrigin取到有效按钮bounds；Canvas测量完成',start={'edge_progress':[0,0,0,0],'from':'button rect'},end={'edge_progress':[1,1,1,1],'covered':True},
-        timing={'duration_ms':None,'delay_ms':{'per_edge':'round(180*(1-travel/far))*Motion.scale'},'easing':None,'spring':{'dampingRatio':.48,'stiffness':'lerp(110,190,travel/far)'}},
+        timing={'duration_ms':None,'delay_ms':{'per_edge':'round(trunc(180*(1-travel/far))*Motion.scale)'},'easing':None,'spring':{'dampingRatio':.48,'stiffness':'lerp(110,190,travel/far)'}},
         properties={'behind_scale':[1,.96],'corner_rest_dp':12,'blob_corner_factor':.42,'origin_ttl_ms':1500,'edge_delay_max_ms':180},
         mechanism='每条边计算到屏幕对应边的travel与lead=travel/far，距离越远延迟越少且stiffness越高。边首次>=1后reached保持covered判定不随回弹反复变化；四边均触达即回调onCovered，不等待所有spring settle。圆角以sin(pi*mean)中间鼓起、渐变两端以mix=min(mean*2,1)向signal合并。',
         interrupt='LaunchedEffect/page生命周期取消；rememberUpdatedState保持回调新鲜。四边reached只在本次记忆状态中保留；重新启动业务需新实例。scale0立即覆盖并通知。',accessibility='VeilRing暂时遮去焦点；覆盖Canvas消费触摸，必须限定在真实启动交接；scale0走snap。',

@@ -56,19 +56,19 @@ svg{flex:none;vertical-align:middle}
 .sample h2{margin:4px 0 16px}.sample p{margin-block:8px}
 #act{min-width:112px}
 
-#picture{width:min(100%,360px);aspect-ratio:1.45;overflow:hidden;border-radius:23px;cursor:zoom-in}
+#picture{touch-action:none;user-select:none;width:min(100%,360px);aspect-ratio:1.45;overflow:hidden;border-radius:23px;cursor:zoom-in}
 #picture div{height:100%;background:linear-gradient(#96bbd0,#ffdbb0 70%);position:relative;transition:transform .24s}
 #picture i{position:absolute;top:17%;right:20%;background:#fff6d0;width:20%;aspect-ratio:1;border-radius:50%}
 #picture div:after{content:'';position:absolute;inset:20% 0 0;background:linear-gradient(145deg,#497987,#153346);clip-path:polygon(0 65%,32% 25%,67% 72%,82% 57%,100% 79%,100% 100%,0 100%)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 <main>
-<header><div><div class="brand">Cherry Studio Mobile</div><h1>图片捏合/双击缩放（1613）</h1><p>双击图案的任意位置放大或复位，也可以点下方按钮。</p></div>
+<header><div><div class="brand">Cherry Studio Mobile</div><h1>图片捏合/双击缩放（1613）</h1><p>双击指定位置放大或复位。双指捏合调整倍率，放大后可拖动。</p></div>
 <button id="reset" title="重置演示"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6 M3 10a9 9 0 1 1 2 8"/></svg>重置</button></header>
 <div class="stage"><div id="picture" role="img" aria-label="山与落日"><div><i></i></div></div></div><div class="tools"><button class="action" id="act">切换缩放</button></div>
 <output role="status" id="status" aria-live="polite"></output>
 <details><summary>独立 Web 演示 · 实现差异与来源</summary>
-<p>独立 Web 重写。仅演示双击和触点偏移。240 ms 为示例值，未实现完整捏合与图片解码。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 AGPL-3.0。</p>
+<p>独立 Web 重写。基线未指定时长，浏览器选用 240 ms。松开双指后按最终倍率限制平移，避免越界。未模拟分页手势竞争及解码。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 AGPL-3.0。</p>
 <p><a href="https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/src/frontend/components/ArtifactPreview/components/ArtifactImageViewer/ZoomableImage.tsx#L17" target="_blank" rel="noopener">cherry-studio-app.animation.image-zoom · e6d157d2ea60 ↗</a></p></details>
 </main>
 <script>
@@ -106,12 +106,36 @@ const animate=(node,frames,duration,easing='ease',delay=0)=>{
 motion.addEventListener('change',()=>{if(motion.matches)document.getAnimations().forEach(a=>a.cancel())});
 say('可开始体验');
 
-const box=$('#picture');let zoom=false;
-function flip(e){
-  const r=box.getBoundingClientRect(),x=e?r.width/2+r.left-e.clientX:0,y=e?r.height/2+r.top-e.clientY:0;
-  zoom=!zoom;box.firstElementChild.style.transform=zoom?'translate('+x*1.5+'px,'+y*1.5+'px) scale(2.5)':'none';
-  box.style.cursor=zoom?'zoom-out':'zoom-in';say(zoom?'已放大 · 2.5 倍':'已复位 · 1 倍');
+const box=$('#picture'),photo=box.firstElementChild,points=new Map();
+let scale=1,x=0,y=0,anchor,base,distance;
+function renderZoom(immediate){
+  const dx=box.clientWidth*(scale-1)/2,dy=box.clientHeight*(scale-1)/2;
+  x=clamp(x,-dx,dx);y=clamp(y,-dy,dy);
+  photo.style.transitionDuration=ms(immediate?0:240)+'ms';
+  photo.style.transform='translate('+x+'px,'+y+'px) scale('+scale+')';
+  box.style.cursor=scale>1?'grab':'zoom-in';
+  say((scale>1?'已放大':'已复位')+' · '+Number(scale.toFixed(2))+' 倍');
 }
+function flip(e){
+  const r=box.getBoundingClientRect();scale=scale>1?1:2.5;
+  x=e?(r.width/2+r.left-e.clientX)*(scale-1):0;y=e?(r.height/2+r.top-e.clientY)*(scale-1):0;
+  renderZoom(false);
+}
+function span(){const [a,b]=points.values();return Math.max(1,Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY))}
+function snapshot(){
+  base=scale;if(points.size>1)distance=span();else anchor=points.values().next().value;
+}
+box.onpointerdown=e=>{if(points.size>=2)return;box.setPointerCapture(e.pointerId);points.set(e.pointerId,e);snapshot()};
+box.onpointermove=e=>{
+  if(!points.has(e.pointerId))return;
+  points.set(e.pointerId,e);
+  if(points.size===2)scale=Math.max(1,base*span()/distance);
+  else{x+=e.clientX-anchor.clientX;y+=e.clientY-anchor.clientY;anchor=e}
+  renderZoom(true);
+};
+box.onpointerup=box.onpointercancel=box.onlostpointercapture=e=>{
+  if(!points.delete(e.pointerId))return;scale=clamp(scale,1,4);renderZoom(false);snapshot();
+};
 act.onclick=()=>flip();box.ondblclick=flip;
 </script>
 </html>

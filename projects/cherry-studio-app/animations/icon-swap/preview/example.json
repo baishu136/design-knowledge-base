@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "project": "cherry-studio-app",
+  "animation_id": "cherry-studio-app.animation.icon-swap",
+  "id": "cherry-studio-app.example.motion-icon-swap",
+  "name": "固定槽位的图标替换弹簧（1617）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+  "upstream_license": "AGPL-3.0",
+  "scope": "点击消息旁的复制图标，再点一次切回。观察按钮的边框是否移动。",
+  "differences": "独立 Web 重写。以零初速度欠阻尼解析解采样，取 650 ms 展示窗口，原生弹簧没有固定时长。图标为独立线稿，不访问剪贴板。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 确认越冲不改变命中尺寸，透明度封顶",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "src/frontend/features/chat/components/ChatWorkspace/components/ActionIconMorph.tsx",
+      "symbol": "ActionIconMorph",
+      "line": 14,
+      "commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "sha256": "7748ad3767a23c6ada68d4c948ee5d183acc7e128197a9175a9028366c94e566",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/src/frontend/features/chat/components/ChatWorkspace/components/ActionIconMorph.tsx#L14"
+    },
+    {
+      "path": "src/frontend/features/chat/components/ChatWorkspace/components/ActionIconMorph.tsx",
+      "symbol": "ActionIconGlyph",
+      "line": 34,
+      "commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "sha256": "7748ad3767a23c6ada68d4c948ee5d183acc7e128197a9175a9028366c94e566",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/src/frontend/features/chat/components/ChatWorkspace/components/ActionIconMorph.tsx#L34"
+    },
+    {
+      "path": "packages/ui/src/motion.ts",
+      "symbol": "spring.morph",
+      "line": 44,
+      "commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "sha256": "71ecd52f4fa69243d338d98e83cc01e0971ce154b3795e73971d85bbe6a78e9f",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/motion.ts#L44"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

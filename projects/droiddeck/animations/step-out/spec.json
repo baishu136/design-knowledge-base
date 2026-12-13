@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "id": "droiddeck.animation.step-out",
+  "name": "胶囊按钮延展为阶梯菜单",
+  "project": "droiddeck",
+  "category": "container-transform",
+  "effect": "保留按钮顶边，侧边和底边拉出一块带内凹圆角的面板，选项逐行上移浮现。",
+  "applicable": "贴合手柄焦点的少量操作。",
+  "not_applicable": "没有稳定锚点的全屏表单。",
+  "trigger": "open 改变，且已测得锚点与内容",
+  "start_state": {
+    "edge": "按钮侧边",
+    "bottom": "按钮底部",
+    "pieces": 0
+  },
+  "end_state": {
+    "edge": "容纳目标宽度",
+    "bottom": "按钮底部 + 6dp + 内容高度（向下时）",
+    "pieces": 1
+  },
+  "timing": {
+    "spring": {
+      "damping_ratio": 0.8,
+      "stiffness": 380,
+      "mass": null
+    },
+    "easing": {
+      "tween": [
+        0.2,
+        0.8,
+        0.2,
+        1
+      ]
+    },
+    "duration_ms": {
+      "dim": 260,
+      "tint": 200,
+      "item": 220,
+      "item_out": 90,
+      "dim_out": 300,
+      "edge_out": 240,
+      "with_page": 160,
+      "tint_out": 200
+    },
+    "delay_ms": {
+      "first": 260,
+      "step": 55,
+      "retract": 60,
+      "untint": 200
+    },
+    "repeat": null
+  },
+  "properties": {
+    "pull_dp": 6,
+    "box_corner_dp": 16,
+    "fillet_dp": 10,
+    "stroke_dp": 1.4,
+    "item_y_dp": 6,
+    "scrim_argb": "59000000"
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": [
+    "并发推动两条边，遮罩与填充采用 tween",
+    "第 i 项等 260+55i ms 后从 6dp 到 0，alpha 从 0 到 1",
+    "普通退出先撤项目，60 ms 后收边与退遮罩，200 ms 后恢复颜色",
+    "随页面退出只做 160 ms 整体消隐"
+  ],
+  "synchronization": "根据宿主剩余空间选择左右侧，必要时向上绘制。路径由锚点与两条运动边构成，扩展宽度很小时限制凹角，避免反折。分析上，展开用弹性定位，关闭用定长曲线交还原位。可用单条 SVG 路径加分层列表移植，避免拼接两个独立圆角矩形。",
+  "interruption": "LaunchedEffect 的键含 open、测量结果和位置。未长出就关闭可直接回调，进行中翻边先校正侧边。键盘模式退出尝试归还入口焦点。",
+  "gesture": null,
+  "accessibility": "项目关闭动画或系统比例为 0 时 Motion.tw/sp 使用 snap，显式延时由 Motion.ms 缩放。键盘模式会重试首项聚焦。",
+  "dependencies": [
+    "Kotlin",
+    "Jetpack Compose BOM 2024.02.00",
+    "Compose Canvas",
+    "Material3"
+  ],
+  "sources": [
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/StepOut.kt",
+      "symbol": "StepOutPanel",
+      "line": 175,
+      "commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "sha256": "e6218bd949a4055683cf6726fb5e7ccc25a6dafae9a75aee360967dddbc4cd8a",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/StepOut.kt#L175"
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/StepOut.kt",
+      "symbol": "stepPath",
+      "line": 75,
+      "commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "sha256": "e6218bd949a4055683cf6726fb5e7ccc25a6dafae9a75aee360967dddbc4cd8a",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/StepOut.kt#L75"
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/StepOut.kt",
+      "symbol": "stepItem",
+      "line": 141,
+      "commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "sha256": "e6218bd949a4055683cf6726fb5e7ccc25a6dafae9a75aee360967dddbc4cd8a",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/StepOut.kt#L141"
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt",
+      "symbol": "Motion.Ease",
+      "line": 360,
+      "commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "sha256": "5814235b7ed0db4a1ef31f5d63e0cc4b8692f6aeb82a5774d10a772b7e18abbd",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt#L360"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "Canvas 路径和描边逐帧更新，内容测量是额外成本。复用路径并限制每行独立动画对象数量，跟页面离开时直接整体淡出。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "GPL-3.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "source_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+  "review_date": "2026-12-14",
+  "related_resources": [
+    "droiddeck.animation.lift-sheet",
+    "droiddeck.example.motion-step-out"
+  ],
+  "code": "4620",
+  "display_name": "胶囊按钮延展为阶梯菜单（4620）",
+  "example_paths": [
+    "projects/droiddeck/animations/step-out/preview/demo.html"
+  ],
+  "preview_path": "projects/droiddeck/animations/step-out/preview/demo.html"
+}

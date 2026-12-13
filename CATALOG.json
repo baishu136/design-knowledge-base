@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_on": "2026-12-13",
+  "generated_on": "2026-12-14",
   "projects": [
     {
       "id": "cherry-studio",
@@ -102,7 +102,8 @@
         "projects/cherry-studio/animations/composer-dock/preview/demo.html"
       ],
       "related_resource_ids": [
-        "cherry-studio.example.motion-composer-dock"
+        "cherry-studio.example.motion-composer-dock",
+        "cherry-studio.reference.motion-review"
       ],
       "license": "AGPL-3.0",
       "verification": [
@@ -118,6 +119,7 @@
       "code": "3611",
       "preview_path": "projects/cherry-studio/animations/composer-dock/preview/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#3611",
+      "source_commit": "c3263227592ad14313da2b4153bf88502c466454",
       "recording_path": "previews/cherry-studio/3611.gif"
     },
     {
@@ -155,7 +157,8 @@
       ],
       "related_resource_ids": [
         "cherry-studio.component.dialog",
-        "cherry-studio.example.component-dialog"
+        "cherry-studio.example.component-dialog",
+        "cherry-studio.reference.motion-review"
       ],
       "license": "AGPL-3.0",
       "verification": [
@@ -171,6 +174,7 @@
       "code": "3612",
       "preview_path": "projects/cherry-studio/components/dialog/examples/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#3612",
+      "source_commit": "c3263227592ad14313da2b4153bf88502c466454",
       "recording_path": "previews/cherry-studio/3612.gif"
     },
     {
@@ -208,7 +212,8 @@
         "projects/cherry-studio/animations/heatmap-entry/preview/demo.html"
       ],
       "related_resource_ids": [
-        "cherry-studio.example.motion-heatmap-entry"
+        "cherry-studio.example.motion-heatmap-entry",
+        "cherry-studio.reference.motion-review"
       ],
       "license": "AGPL-3.0",
       "verification": [
@@ -224,6 +229,7 @@
       "code": "3613",
       "preview_path": "projects/cherry-studio/animations/heatmap-entry/preview/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#3613",
+      "source_commit": "c3263227592ad14313da2b4153bf88502c466454",
       "recording_path": "previews/cherry-studio/3613.gif"
     },
     {
@@ -262,7 +268,8 @@
       ],
       "related_resource_ids": [
         "cherry-studio.component.resource-pane",
-        "cherry-studio.example.component-resource-pane"
+        "cherry-studio.example.component-resource-pane",
+        "cherry-studio.reference.motion-review"
       ],
       "license": "AGPL-3.0",
       "verification": [
@@ -278,7 +285,61 @@
       "code": "3614",
       "preview_path": "projects/cherry-studio/components/resource-pane/examples/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#3614",
+      "source_commit": "c3263227592ad14313da2b4153bf88502c466454",
       "recording_path": "previews/cherry-studio/3614.gif"
+    },
+    {
+      "id": "cherry-studio.animation.search-reveal",
+      "project": "cherry-studio",
+      "resource_type": "animation",
+      "name": "搜索框展开与延后交还入口（3618）",
+      "description": "按钮隐去，容器横向伸展，输入区同时增宽和显现。收回到按钮大小后图标才淡入。",
+      "keywords": [
+        "搜索框展开与延后交还入口",
+        "layout",
+        "cherry",
+        "studio",
+        "animation",
+        "search",
+        "reveal",
+        "3618"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "original_stack": [
+        "React ^19.3.1",
+        "motion ^12.42.0",
+        "CSS container units"
+      ],
+      "doc_path": "projects/cherry-studio/animations/search-reveal/README.md",
+      "spec_path": "projects/cherry-studio/animations/search-reveal/spec.json",
+      "example_paths": [
+        "projects/cherry-studio/animations/search-reveal/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio.animation.resource-pane",
+        "cherry-studio.example.motion-search-reveal",
+        "cherry-studio.reference.motion-review"
+      ],
+      "license": "AGPL-3.0",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio/animations/search-reveal/implementation.md",
+        "projects/cherry-studio/animations/search-reveal/README.md",
+        "projects/cherry-studio/animations/search-reveal/source-reference.md",
+        "projects/cherry-studio/animations/search-reveal/spec.json",
+        "previews/cherry-studio/3618.gif"
+      ],
+      "code": "3618",
+      "preview_path": "projects/cherry-studio/animations/search-reveal/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#3618",
+      "source_commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+      "recording_path": "previews/cherry-studio/3618.gif"
     },
     {
       "id": "cherry-studio.animation.selector-shell",
@@ -317,7 +378,8 @@
         "projects/cherry-studio/animations/selector-shell/preview/demo.html"
       ],
       "related_resource_ids": [
-        "cherry-studio.example.motion-selector-shell"
+        "cherry-studio.example.motion-selector-shell",
+        "cherry-studio.reference.motion-review"
       ],
       "license": "AGPL-3.0",
       "verification": [
@@ -333,6 +395,7 @@
       "code": "3615",
       "preview_path": "projects/cherry-studio/animations/selector-shell/preview/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#3615",
+      "source_commit": "c3263227592ad14313da2b4153bf88502c466454",
       "recording_path": "previews/cherry-studio/3615.gif"
     },
     {
@@ -371,7 +434,8 @@
         "projects/cherry-studio/animations/smooth-scroll/preview/demo.html"
       ],
       "related_resource_ids": [
-        "cherry-studio.example.motion-smooth-scroll"
+        "cherry-studio.example.motion-smooth-scroll",
+        "cherry-studio.reference.motion-review"
       ],
       "license": "AGPL-3.0",
       "verification": [
@@ -387,6 +451,7 @@
       "code": "3616",
       "preview_path": "projects/cherry-studio/animations/smooth-scroll/preview/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#3616",
+      "source_commit": "c3263227592ad14313da2b4153bf88502c466454",
       "recording_path": "previews/cherry-studio/3616.gif"
     },
     {
@@ -424,7 +489,8 @@
         "projects/cherry-studio/animations/text-shimmer/preview/demo.html"
       ],
       "related_resource_ids": [
-        "cherry-studio.example.motion-text-shimmer"
+        "cherry-studio.example.motion-text-shimmer",
+        "cherry-studio.reference.motion-review"
       ],
       "license": "AGPL-3.0",
       "verification": [
@@ -440,6 +506,7 @@
       "code": "3617",
       "preview_path": "projects/cherry-studio/animations/text-shimmer/preview/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#3617",
+      "source_commit": "c3263227592ad14313da2b4153bf88502c466454",
       "recording_path": "previews/cherry-studio/3617.gif"
     },
     {
@@ -1359,6 +1426,56 @@
       ]
     },
     {
+      "id": "cherry-studio.reference.motion-review",
+      "project": "cherry-studio",
+      "resource_type": "reference",
+      "name": "动画版本复核与演示边界",
+      "description": "cherry-studio 对照基线与复核提交，含逐项差异和候选路径",
+      "keywords": [
+        "cherry",
+        "studio",
+        "reference",
+        "motion",
+        "review",
+        "reference",
+        "动画版本复核与演示边界"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React 19",
+        "Electron 45",
+        "Tailwind CSS 4",
+        "Radix UI",
+        "Motion React"
+      ],
+      "doc_path": "projects/cherry-studio/references/motion-review.md",
+      "spec_path": "projects/cherry-studio/references/motion-review.json",
+      "example_paths": [],
+      "related_resource_ids": [
+        "cherry-studio.animation.composer-dock",
+        "cherry-studio.animation.dialog",
+        "cherry-studio.animation.heatmap-entry",
+        "cherry-studio.animation.resource-pane",
+        "cherry-studio.animation.selector-shell",
+        "cherry-studio.animation.smooth-scroll",
+        "cherry-studio.animation.text-shimmer",
+        "cherry-studio.animation.search-reveal"
+      ],
+      "license": "AGPL-3.0",
+      "verification": [
+        "source-verified",
+        "inferred"
+      ],
+      "documents": [
+        "projects/cherry-studio/references/motion-review.md"
+      ]
+    },
+    {
       "id": "cherry-studio.reference.source-map",
       "project": "cherry-studio",
       "resource_type": "reference",
@@ -1638,6 +1755,59 @@
       ]
     },
     {
+      "id": "cherry-studio-app.animation.avatar-quota",
+      "project": "cherry-studio-app",
+      "resource_type": "animation",
+      "name": "头像描边闪光与额度弧交接（1618）",
+      "description": "装饰环上短高光只掠过一次。数据到达后装饰层淡去，同一圈线退到剩余额度。",
+      "keywords": [
+        "头像描边闪光与额度弧交接",
+        "progress",
+        "cherry",
+        "studio",
+        "app",
+        "animation",
+        "avatar",
+        "quota",
+        "1618"
+      ],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "original_stack": [
+        "React Native 0.88.1",
+        "Reanimated 4.7.1",
+        "react-native-svg 15.16.0"
+      ],
+      "doc_path": "projects/cherry-studio-app/animations/avatar-quota/README.md",
+      "spec_path": "projects/cherry-studio-app/animations/avatar-quota/spec.json",
+      "example_paths": [
+        "projects/cherry-studio-app/animations/avatar-quota/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio-app.animation.foil-loader",
+        "cherry-studio-app.example.motion-avatar-quota",
+        "cherry-studio-app.reference.motion-review"
+      ],
+      "license": "AGPL-3.0",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio-app/animations/avatar-quota/implementation.md",
+        "projects/cherry-studio-app/animations/avatar-quota/README.md",
+        "projects/cherry-studio-app/animations/avatar-quota/source-reference.md",
+        "projects/cherry-studio-app/animations/avatar-quota/spec.json",
+        "previews/cherry-studio-app/1618.gif"
+      ],
+      "code": "1618",
+      "preview_path": "projects/cherry-studio-app/animations/avatar-quota/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#1618",
+      "source_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "recording_path": "previews/cherry-studio-app/1618.gif"
+    },
+    {
       "id": "cherry-studio-app.animation.effort-slider",
       "project": "cherry-studio-app",
       "resource_type": "animation",
@@ -1674,7 +1844,8 @@
         "projects/cherry-studio-app/animations/effort-slider/preview/demo.html"
       ],
       "related_resource_ids": [
-        "cherry-studio-app.example.motion-effort-slider"
+        "cherry-studio-app.example.motion-effort-slider",
+        "cherry-studio-app.reference.motion-review"
       ],
       "license": "AGPL-3.0",
       "verification": [
@@ -1690,6 +1861,7 @@
       "code": "1611",
       "preview_path": "projects/cherry-studio-app/animations/effort-slider/preview/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#1611",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
       "recording_path": "previews/cherry-studio-app/1611.gif"
     },
     {
@@ -1729,7 +1901,8 @@
         "projects/cherry-studio-app/animations/foil-loader/preview/demo.html"
       ],
       "related_resource_ids": [
-        "cherry-studio-app.example.motion-foil-loader"
+        "cherry-studio-app.example.motion-foil-loader",
+        "cherry-studio-app.reference.motion-review"
       ],
       "license": "AGPL-3.0",
       "verification": [
@@ -1745,7 +1918,65 @@
       "code": "1612",
       "preview_path": "projects/cherry-studio-app/animations/foil-loader/preview/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#1612",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
       "recording_path": "previews/cherry-studio-app/1612.gif"
+    },
+    {
+      "id": "cherry-studio-app.animation.icon-swap",
+      "project": "cherry-studio-app",
+      "resource_type": "animation",
+      "name": "固定槽位的图标替换弹簧（1617）",
+      "description": "外框与命中区固定，替换字形从 85% 弹入。透明度封顶后，大小仍可越过 100%。",
+      "keywords": [
+        "固定槽位的图标替换弹簧",
+        "spring",
+        "cherry",
+        "studio",
+        "app",
+        "animation",
+        "icon",
+        "swap",
+        "1617"
+      ],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React Native 0.88.1",
+        "Expo 58",
+        "Reanimated 4.7.1",
+        "Gesture Handler",
+        "Skia",
+        "Uniwind"
+      ],
+      "doc_path": "projects/cherry-studio-app/animations/icon-swap/README.md",
+      "spec_path": "projects/cherry-studio-app/animations/icon-swap/spec.json",
+      "example_paths": [
+        "projects/cherry-studio-app/animations/icon-swap/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio-app.animation.rotating-text",
+        "cherry-studio-app.example.motion-icon-swap",
+        "cherry-studio-app.reference.motion-review"
+      ],
+      "license": "AGPL-3.0",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio-app/animations/icon-swap/implementation.md",
+        "projects/cherry-studio-app/animations/icon-swap/README.md",
+        "projects/cherry-studio-app/animations/icon-swap/source-reference.md",
+        "projects/cherry-studio-app/animations/icon-swap/spec.json",
+        "previews/cherry-studio-app/1617.gif"
+      ],
+      "code": "1617",
+      "preview_path": "projects/cherry-studio-app/animations/icon-swap/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#1617",
+      "source_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "recording_path": "previews/cherry-studio-app/1617.gif"
     },
     {
       "id": "cherry-studio-app.animation.image-zoom",
@@ -1783,7 +2014,8 @@
         "projects/cherry-studio-app/animations/image-zoom/preview/demo.html"
       ],
       "related_resource_ids": [
-        "cherry-studio-app.example.motion-image-zoom"
+        "cherry-studio-app.example.motion-image-zoom",
+        "cherry-studio-app.reference.motion-review"
       ],
       "license": "AGPL-3.0",
       "verification": [
@@ -1799,6 +2031,7 @@
       "code": "1613",
       "preview_path": "projects/cherry-studio-app/animations/image-zoom/preview/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#1613",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
       "recording_path": "previews/cherry-studio-app/1613.gif"
     },
     {
@@ -1839,7 +2072,8 @@
       ],
       "related_resource_ids": [
         "cherry-studio-app.component.menu",
-        "cherry-studio-app.example.component-menu"
+        "cherry-studio-app.example.component-menu",
+        "cherry-studio-app.reference.motion-review"
       ],
       "license": "AGPL-3.0",
       "verification": [
@@ -1855,6 +2089,7 @@
       "code": "1614",
       "preview_path": "projects/cherry-studio-app/components/menu/examples/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#1614",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
       "recording_path": "previews/cherry-studio-app/1614.gif"
     },
     {
@@ -1895,7 +2130,8 @@
       ],
       "related_resource_ids": [
         "cherry-studio-app.component.bottom-sheet",
-        "cherry-studio-app.example.component-bottom-sheet"
+        "cherry-studio-app.example.component-bottom-sheet",
+        "cherry-studio-app.reference.motion-review"
       ],
       "license": "AGPL-3.0",
       "verification": [
@@ -1911,6 +2147,7 @@
       "code": "1615",
       "preview_path": "projects/cherry-studio-app/components/bottom-sheet/examples/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#1615",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
       "recording_path": "previews/cherry-studio-app/1615.gif"
     },
     {
@@ -1949,7 +2186,8 @@
         "projects/cherry-studio-app/animations/rotating-text/preview/demo.html"
       ],
       "related_resource_ids": [
-        "cherry-studio-app.example.motion-rotating-text"
+        "cherry-studio-app.example.motion-rotating-text",
+        "cherry-studio-app.reference.motion-review"
       ],
       "license": "AGPL-3.0",
       "verification": [
@@ -1965,6 +2203,7 @@
       "code": "1616",
       "preview_path": "projects/cherry-studio-app/animations/rotating-text/preview/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#1616",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
       "recording_path": "previews/cherry-studio-app/1616.gif"
     },
     {
@@ -3047,6 +3286,57 @@
       ]
     },
     {
+      "id": "cherry-studio-app.reference.motion-review",
+      "project": "cherry-studio-app",
+      "resource_type": "reference",
+      "name": "动画版本复核与演示边界",
+      "description": "cherry-studio-app 对照基线与复核提交，含逐项差异和候选路径",
+      "keywords": [
+        "cherry",
+        "studio",
+        "app",
+        "reference",
+        "motion",
+        "review",
+        "reference",
+        "动画版本复核与演示边界"
+      ],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React Native 0.88.1",
+        "Expo 58",
+        "Reanimated 4.7.1",
+        "Gesture Handler",
+        "Skia",
+        "Uniwind"
+      ],
+      "doc_path": "projects/cherry-studio-app/references/motion-review.md",
+      "spec_path": "projects/cherry-studio-app/references/motion-review.json",
+      "example_paths": [],
+      "related_resource_ids": [
+        "cherry-studio-app.animation.effort-slider",
+        "cherry-studio-app.animation.foil-loader",
+        "cherry-studio-app.animation.image-zoom",
+        "cherry-studio-app.animation.menu-panel",
+        "cherry-studio-app.animation.native-bottom-sheet",
+        "cherry-studio-app.animation.rotating-text",
+        "cherry-studio-app.animation.icon-swap",
+        "cherry-studio-app.animation.avatar-quota"
+      ],
+      "license": "AGPL-3.0",
+      "verification": [
+        "source-verified",
+        "inferred"
+      ],
+      "documents": [
+        "projects/cherry-studio-app/references/motion-review.md"
+      ]
+    },
+    {
       "id": "cherry-studio-app.reference.source-map",
       "project": "cherry-studio-app",
       "resource_type": "reference",
@@ -3319,7 +3609,8 @@
       ],
       "related_resource_ids": [
         "droiddeck.component.primary-button",
-        "droiddeck.example.component-primary-button"
+        "droiddeck.example.component-primary-button",
+        "droiddeck.reference.motion-review"
       ],
       "license": "GPL-3.0",
       "verification": [
@@ -3335,6 +3626,7 @@
       "code": "4611",
       "preview_path": "projects/droiddeck/components/primary-button/examples/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#4611",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
       "recording_path": "previews/droiddeck/4611.gif"
     },
     {
@@ -3369,7 +3661,8 @@
         "projects/droiddeck/animations/chip-glide/preview/demo.html"
       ],
       "related_resource_ids": [
-        "droiddeck.example.motion-chip-glide"
+        "droiddeck.example.motion-chip-glide",
+        "droiddeck.reference.motion-review"
       ],
       "license": "GPL-3.0",
       "verification": [
@@ -3385,6 +3678,7 @@
       "code": "4612",
       "preview_path": "projects/droiddeck/animations/chip-glide/preview/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#4612",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
       "recording_path": "previews/droiddeck/4612.gif"
     },
     {
@@ -3421,7 +3715,8 @@
       ],
       "related_resource_ids": [
         "droiddeck.component.focus-host",
-        "droiddeck.example.component-focus-host"
+        "droiddeck.example.component-focus-host",
+        "droiddeck.reference.motion-review"
       ],
       "license": "GPL-3.0",
       "verification": [
@@ -3437,6 +3732,7 @@
       "code": "4613",
       "preview_path": "projects/droiddeck/components/focus-host/examples/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#4613",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
       "recording_path": "previews/droiddeck/4613.gif"
     },
     {
@@ -3472,7 +3768,8 @@
         "projects/droiddeck/animations/inner-gamer/preview/demo.html"
       ],
       "related_resource_ids": [
-        "droiddeck.example.motion-inner-gamer"
+        "droiddeck.example.motion-inner-gamer",
+        "droiddeck.reference.motion-review"
       ],
       "license": "GPL-3.0",
       "verification": [
@@ -3488,6 +3785,7 @@
       "code": "4614",
       "preview_path": "projects/droiddeck/animations/inner-gamer/preview/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#4614",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
       "recording_path": "previews/droiddeck/4614.gif"
     },
     {
@@ -3523,7 +3821,8 @@
         "projects/droiddeck/animations/launch-flood/preview/demo.html"
       ],
       "related_resource_ids": [
-        "droiddeck.example.motion-launch-flood"
+        "droiddeck.example.motion-launch-flood",
+        "droiddeck.reference.motion-review"
       ],
       "license": "GPL-3.0",
       "verification": [
@@ -3539,6 +3838,7 @@
       "code": "4615",
       "preview_path": "projects/droiddeck/animations/launch-flood/preview/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#4615",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
       "recording_path": "previews/droiddeck/4615.gif"
     },
     {
@@ -3574,7 +3874,8 @@
       ],
       "related_resource_ids": [
         "droiddeck.component.lift-hero",
-        "droiddeck.example.component-lift-hero"
+        "droiddeck.example.component-lift-hero",
+        "droiddeck.reference.motion-review"
       ],
       "license": "GPL-3.0",
       "verification": [
@@ -3590,6 +3891,7 @@
       "code": "4616",
       "preview_path": "projects/droiddeck/components/lift-hero/examples/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#4616",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
       "recording_path": "previews/droiddeck/4616.gif"
     },
     {
@@ -3624,7 +3926,8 @@
         "projects/droiddeck/animations/logo-throbber/preview/demo.html"
       ],
       "related_resource_ids": [
-        "droiddeck.example.motion-logo-throbber"
+        "droiddeck.example.motion-logo-throbber",
+        "droiddeck.reference.motion-review"
       ],
       "license": "GPL-3.0",
       "verification": [
@@ -3640,6 +3943,7 @@
       "code": "4617",
       "preview_path": "projects/droiddeck/animations/logo-throbber/preview/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#4617",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
       "recording_path": "previews/droiddeck/4617.gif"
     },
     {
@@ -3675,7 +3979,8 @@
       ],
       "related_resource_ids": [
         "droiddeck.component.card-detail-host",
-        "droiddeck.example.component-card-detail-host"
+        "droiddeck.example.component-card-detail-host",
+        "droiddeck.reference.motion-review"
       ],
       "license": "GPL-3.0",
       "verification": [
@@ -3691,6 +3996,7 @@
       "code": "4618",
       "preview_path": "projects/droiddeck/components/card-detail-host/examples/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#4618",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
       "recording_path": "previews/droiddeck/4618.gif"
     },
     {
@@ -3725,7 +4031,8 @@
         "projects/droiddeck/animations/session-activity/preview/demo.html"
       ],
       "related_resource_ids": [
-        "droiddeck.example.motion-session-activity"
+        "droiddeck.example.motion-session-activity",
+        "droiddeck.reference.motion-review"
       ],
       "license": "GPL-3.0",
       "verification": [
@@ -3741,7 +4048,59 @@
       "code": "4619",
       "preview_path": "projects/droiddeck/animations/session-activity/preview/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#4619",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
       "recording_path": "previews/droiddeck/4619.gif"
+    },
+    {
+      "id": "droiddeck.animation.step-out",
+      "project": "droiddeck",
+      "resource_type": "animation",
+      "name": "胶囊按钮延展为阶梯菜单（4620）",
+      "description": "保留按钮顶边，侧边和底边拉出一块带内凹圆角的面板，选项逐行上移浮现。",
+      "keywords": [
+        "胶囊按钮延展为阶梯菜单",
+        "container-transform",
+        "droiddeck",
+        "animation",
+        "step",
+        "out",
+        "4620"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Jetpack Compose BOM 2024.02.00",
+        "Compose Canvas",
+        "Material3"
+      ],
+      "doc_path": "projects/droiddeck/animations/step-out/README.md",
+      "spec_path": "projects/droiddeck/animations/step-out/spec.json",
+      "example_paths": [
+        "projects/droiddeck/animations/step-out/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.animation.lift-sheet",
+        "droiddeck.example.motion-step-out",
+        "droiddeck.reference.motion-review"
+      ],
+      "license": "GPL-3.0",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/droiddeck/animations/step-out/implementation.md",
+        "projects/droiddeck/animations/step-out/README.md",
+        "projects/droiddeck/animations/step-out/source-reference.md",
+        "projects/droiddeck/animations/step-out/spec.json",
+        "previews/droiddeck/4620.gif"
+      ],
+      "code": "4620",
+      "preview_path": "projects/droiddeck/animations/step-out/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#4620",
+      "source_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "recording_path": "previews/droiddeck/4620.gif"
     },
     {
       "id": "droiddeck.component.card-detail-host",
@@ -4246,7 +4605,7 @@
         "projects/droiddeck/components/card-detail-host/examples/example.json"
       ],
       "upstream_license": "GPL-3.0",
-      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。快速重开取消旧清理、返回保留和焦点恢复"
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。弧形扩张、覆盖后内容显现、快速重开取消旧清理和焦点恢复"
     },
     {
       "id": "droiddeck.example.component-color-picker",
@@ -4935,6 +5294,55 @@
       ]
     },
     {
+      "id": "droiddeck.reference.motion-review",
+      "project": "droiddeck",
+      "resource_type": "reference",
+      "name": "动画版本复核与演示边界",
+      "description": "droiddeck 对照基线与复核提交，含逐项差异和候选路径",
+      "keywords": [
+        "droiddeck",
+        "reference",
+        "motion",
+        "review",
+        "reference",
+        "动画版本复核与演示边界"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin 2.1.0",
+        "Jetpack Compose BOM 2024.02.00",
+        "Material3",
+        "Compose Canvas",
+        "Android View Animation",
+        "Coil 2.6.0"
+      ],
+      "doc_path": "projects/droiddeck/references/motion-review.md",
+      "spec_path": "projects/droiddeck/references/motion-review.json",
+      "example_paths": [],
+      "related_resource_ids": [
+        "droiddeck.animation.button-press",
+        "droiddeck.animation.chip-glide",
+        "droiddeck.animation.focus-glide",
+        "droiddeck.animation.inner-gamer",
+        "droiddeck.animation.launch-flood",
+        "droiddeck.animation.lift-sheet",
+        "droiddeck.animation.logo-throbber",
+        "droiddeck.animation.page-flood",
+        "droiddeck.animation.session-activity",
+        "droiddeck.animation.step-out"
+      ],
+      "license": "GPL-3.0",
+      "verification": [
+        "source-verified",
+        "inferred"
+      ],
+      "documents": [
+        "projects/droiddeck/references/motion-review.md"
+      ]
+    },
+    {
       "id": "droiddeck.reference.source-map",
       "project": "droiddeck",
       "resource_type": "reference",
@@ -5239,7 +5647,8 @@
       "related_resource_ids": [
         "lilt.component.button",
         "lilt.example.component-button",
-        "lilt.architecture.overview"
+        "lilt.architecture.overview",
+        "lilt.reference.motion-review"
       ],
       "license": "MIT",
       "verification": [
@@ -5255,6 +5664,7 @@
       "code": "6611",
       "preview_path": "projects/lilt/components/button/examples/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#6611",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "recording_path": "previews/lilt/6611.gif"
     },
     {
@@ -5300,7 +5710,8 @@
       "related_resource_ids": [
         "lilt.component.choice",
         "lilt.example.component-choice",
-        "lilt.architecture.overview"
+        "lilt.architecture.overview",
+        "lilt.reference.motion-review"
       ],
       "license": "MIT",
       "verification": [
@@ -5316,6 +5727,7 @@
       "code": "6612",
       "preview_path": "projects/lilt/components/choice/examples/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#6612",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "recording_path": "previews/lilt/6612.gif"
     },
     {
@@ -5362,7 +5774,8 @@
         "lilt.component.list",
         "lilt.example.component-list",
         "lilt.architecture.overview",
-        "lilt.example.edges"
+        "lilt.example.edges",
+        "lilt.reference.motion-review"
       ],
       "license": "MIT",
       "verification": [
@@ -5378,7 +5791,65 @@
       "code": "6613",
       "preview_path": "projects/lilt/components/list/examples/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#6613",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "recording_path": "previews/lilt/6613.gif"
+    },
+    {
+      "id": "lilt.animation.cursor-leap",
+      "project": "lilt",
+      "resource_type": "animation",
+      "name": "跨层焦点起跳与落地压缩（6624）",
+      "description": "焦点框随换层脉冲升起并略微变宽，落地后短暂压扁再回到目标框。",
+      "keywords": [
+        "跨层焦点起跳与落地压缩",
+        "spring",
+        "lilt",
+        "animation",
+        "cursor",
+        "leap",
+        "6624"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/animations/cursor-leap/README.md",
+      "spec_path": "projects/lilt/animations/cursor-leap/spec.json",
+      "example_paths": [
+        "projects/lilt/animations/cursor-leap/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.animation.page-stack",
+        "lilt.example.motion-cursor-leap",
+        "lilt.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/animations/cursor-leap/implementation.md",
+        "projects/lilt/animations/cursor-leap/README.md",
+        "projects/lilt/animations/cursor-leap/source-reference.md",
+        "projects/lilt/animations/cursor-leap/spec.json",
+        "previews/lilt/6624.gif"
+      ],
+      "code": "6624",
+      "preview_path": "projects/lilt/animations/cursor-leap/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#6624",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "recording_path": "previews/lilt/6624.gif"
     },
     {
       "id": "lilt.animation.cursor-press",
@@ -5426,7 +5897,8 @@
       "related_resource_ids": [
         "lilt.component.button",
         "lilt.example.component-button",
-        "lilt.architecture.overview"
+        "lilt.architecture.overview",
+        "lilt.reference.motion-review"
       ],
       "license": "MIT",
       "verification": [
@@ -5442,6 +5914,7 @@
       "code": "6614",
       "preview_path": "projects/lilt/components/button/examples/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#6614",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "recording_path": "previews/lilt/6614.gif"
     },
     {
@@ -5487,7 +5960,8 @@
       "related_resource_ids": [
         "lilt.component.dialog",
         "lilt.example.component-dialog",
-        "lilt.architecture.overview"
+        "lilt.architecture.overview",
+        "lilt.reference.motion-review"
       ],
       "license": "MIT",
       "verification": [
@@ -5503,6 +5977,7 @@
       "code": "6615",
       "preview_path": "projects/lilt/components/dialog/examples/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#6615",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "recording_path": "previews/lilt/6615.gif"
     },
     {
@@ -5549,7 +6024,8 @@
       "related_resource_ids": [
         "lilt.component.scroll",
         "lilt.example.component-scroll",
-        "lilt.architecture.overview"
+        "lilt.architecture.overview",
+        "lilt.reference.motion-review"
       ],
       "license": "MIT",
       "verification": [
@@ -5565,6 +6041,7 @@
       "code": "6616",
       "preview_path": "projects/lilt/components/scroll/examples/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#6616",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "recording_path": "previews/lilt/6616.gif"
     },
     {
@@ -5610,7 +6087,8 @@
       "related_resource_ids": [
         "lilt.component.drawer",
         "lilt.example.component-drawer",
-        "lilt.architecture.overview"
+        "lilt.architecture.overview",
+        "lilt.reference.motion-review"
       ],
       "license": "MIT",
       "verification": [
@@ -5626,6 +6104,7 @@
       "code": "6617",
       "preview_path": "projects/lilt/components/drawer/examples/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#6617",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "recording_path": "previews/lilt/6617.gif"
     },
     {
@@ -5671,7 +6150,8 @@
       "related_resource_ids": [
         "lilt.component.button",
         "lilt.example.component-button",
-        "lilt.architecture.overview"
+        "lilt.architecture.overview",
+        "lilt.reference.motion-review"
       ],
       "license": "MIT",
       "verification": [
@@ -5687,6 +6167,7 @@
       "code": "6618",
       "preview_path": "projects/lilt/components/button/examples/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#6618",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "recording_path": "previews/lilt/6618.gif"
     },
     {
@@ -5734,7 +6215,8 @@
       "related_resource_ids": [
         "lilt.component.checkbox",
         "lilt.example.component-checkbox",
-        "lilt.architecture.overview"
+        "lilt.architecture.overview",
+        "lilt.reference.motion-review"
       ],
       "license": "MIT",
       "verification": [
@@ -5750,6 +6232,7 @@
       "code": "6619",
       "preview_path": "projects/lilt/components/checkbox/examples/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#6619",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "recording_path": "previews/lilt/6619.gif"
     },
     {
@@ -5794,7 +6277,8 @@
       "related_resource_ids": [
         "lilt.component.label",
         "lilt.example.component-label",
-        "lilt.architecture.overview"
+        "lilt.architecture.overview",
+        "lilt.reference.motion-review"
       ],
       "license": "MIT",
       "verification": [
@@ -5810,6 +6294,7 @@
       "code": "6620",
       "preview_path": "projects/lilt/components/label/examples/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#6620",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "recording_path": "previews/lilt/6620.gif"
     },
     {
@@ -5856,7 +6341,8 @@
       "related_resource_ids": [
         "lilt.component.list",
         "lilt.example.component-list",
-        "lilt.architecture.overview"
+        "lilt.architecture.overview",
+        "lilt.reference.motion-review"
       ],
       "license": "MIT",
       "verification": [
@@ -5872,6 +6358,7 @@
       "code": "6621",
       "preview_path": "projects/lilt/components/list/examples/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#6621",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "recording_path": "previews/lilt/6621.gif"
     },
     {
@@ -5918,7 +6405,8 @@
       "related_resource_ids": [
         "lilt.component.list",
         "lilt.example.component-list",
-        "lilt.architecture.overview"
+        "lilt.architecture.overview",
+        "lilt.reference.motion-review"
       ],
       "license": "MIT",
       "verification": [
@@ -5934,6 +6422,7 @@
       "code": "6622",
       "preview_path": "projects/lilt/components/list/examples/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#6622",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "recording_path": "previews/lilt/6622.gif"
     },
     {
@@ -5979,7 +6468,8 @@
       "related_resource_ids": [
         "lilt.component.toast",
         "lilt.example.component-toast",
-        "lilt.architecture.overview"
+        "lilt.architecture.overview",
+        "lilt.reference.motion-review"
       ],
       "license": "MIT",
       "verification": [
@@ -5995,6 +6485,7 @@
       "code": "6623",
       "preview_path": "projects/lilt/components/toast/examples/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#6623",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "recording_path": "previews/lilt/6623.gif"
     },
     {
@@ -8142,6 +8633,63 @@
       ]
     },
     {
+      "id": "lilt.reference.motion-review",
+      "project": "lilt",
+      "resource_type": "reference",
+      "name": "动画版本复核与演示边界",
+      "description": "lilt 对照基线与复核提交，含逐项差异和候选路径",
+      "keywords": [
+        "lilt",
+        "reference",
+        "motion",
+        "review",
+        "reference",
+        "动画版本复核与演示边界"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/references/motion-review.md",
+      "spec_path": "projects/lilt/references/motion-review.json",
+      "example_paths": [],
+      "related_resource_ids": [
+        "lilt.animation.busy-result",
+        "lilt.animation.chip-fill",
+        "lilt.animation.cursor-glide",
+        "lilt.animation.cursor-press",
+        "lilt.animation.dialog-drop",
+        "lilt.animation.drag-fling",
+        "lilt.animation.drawer-slide",
+        "lilt.animation.hold-confirm",
+        "lilt.animation.mark-fill",
+        "lilt.animation.marquee",
+        "lilt.animation.page-stack",
+        "lilt.animation.scroll-wave",
+        "lilt.animation.toast-slide",
+        "lilt.animation.cursor-leap"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified",
+        "inferred"
+      ],
+      "documents": [
+        "projects/lilt/references/motion-review.md"
+      ]
+    },
+    {
       "id": "lilt.reference.source-map",
       "project": "lilt",
       "resource_type": "reference",
@@ -8412,7 +8960,8 @@
       ],
       "related_resource_ids": [
         "mihon.component.adaptive-sheet",
-        "mihon.example.component-adaptive-sheet"
+        "mihon.example.component-adaptive-sheet",
+        "mihon.reference.motion-review"
       ],
       "license": "Apache-2.0",
       "verification": [
@@ -8428,6 +8977,7 @@
       "code": "2611",
       "preview_path": "projects/mihon/components/adaptive-sheet/examples/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#2611",
+      "source_commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
       "recording_path": "previews/mihon/2611.gif"
     },
     {
@@ -8461,7 +9011,8 @@
         "projects/mihon/animations/button-elevation/preview/demo.html"
       ],
       "related_resource_ids": [
-        "mihon.example.motion-button-elevation"
+        "mihon.example.motion-button-elevation",
+        "mihon.reference.motion-review"
       ],
       "license": "Apache-2.0",
       "verification": [
@@ -8477,6 +9028,7 @@
       "code": "2612",
       "preview_path": "projects/mihon/animations/button-elevation/preview/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#2612",
+      "source_commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
       "recording_path": "previews/mihon/2612.gif"
     },
     {
@@ -8512,7 +9064,8 @@
       ],
       "related_resource_ids": [
         "mihon.component.combined-progress",
-        "mihon.example.component-combined-progress"
+        "mihon.example.component-combined-progress",
+        "mihon.reference.motion-review"
       ],
       "license": "Apache-2.0",
       "verification": [
@@ -8528,6 +9081,7 @@
       "code": "2613",
       "preview_path": "projects/mihon/components/combined-progress/examples/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#2613",
+      "source_commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
       "recording_path": "previews/mihon/2613.gif"
     },
     {
@@ -8561,7 +9115,8 @@
         "projects/mihon/animations/fast-scroller/preview/demo.html"
       ],
       "related_resource_ids": [
-        "mihon.example.motion-fast-scroller"
+        "mihon.example.motion-fast-scroller",
+        "mihon.reference.motion-review"
       ],
       "license": "Apache-2.0",
       "verification": [
@@ -8577,7 +9132,110 @@
       "code": "2614",
       "preview_path": "projects/mihon/animations/fast-scroller/preview/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#2614",
+      "source_commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
       "recording_path": "previews/mihon/2614.gif"
+    },
+    {
+      "id": "mihon.animation.notes-reflow",
+      "project": "mihon",
+      "resource_type": "animation",
+      "name": "笔记更新时淡入与自适应高度（2618）",
+      "description": "初次显示没有淡入。更新时先换内容再从透明淡入，同时改变占位高度。",
+      "keywords": [
+        "笔记更新时淡入与自适应高度",
+        "content-change",
+        "mihon",
+        "animation",
+        "notes",
+        "reflow",
+        "2618"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Jetpack Compose",
+        "RichText",
+        "Animatable"
+      ],
+      "doc_path": "projects/mihon/animations/notes-reflow/README.md",
+      "spec_path": "projects/mihon/animations/notes-reflow/spec.json",
+      "example_paths": [
+        "projects/mihon/animations/notes-reflow/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "mihon.animation.reader-bars",
+        "mihon.example.motion-notes-reflow",
+        "mihon.reference.motion-review"
+      ],
+      "license": "Apache-2.0",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/mihon/animations/notes-reflow/implementation.md",
+        "projects/mihon/animations/notes-reflow/README.md",
+        "projects/mihon/animations/notes-reflow/source-reference.md",
+        "projects/mihon/animations/notes-reflow/spec.json",
+        "previews/mihon/2618.gif"
+      ],
+      "code": "2618",
+      "preview_path": "projects/mihon/animations/notes-reflow/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#2618",
+      "source_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "recording_path": "previews/mihon/2618.gif"
+    },
+    {
+      "id": "mihon.animation.predictive-back",
+      "project": "mihon",
+      "resource_type": "animation",
+      "name": "双边预测返回与取消回落（2617）",
+      "description": "离场页缩到手势对侧，随手指上下跟随。取消回满屏，提交则下落淡出并揭开背页。",
+      "keywords": [
+        "双边预测返回与取消回落",
+        "gesture-navigation",
+        "mihon",
+        "animation",
+        "predictive",
+        "back",
+        "2617"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Jetpack Compose",
+        "AndroidX Navigation 3",
+        "NavigationEvent"
+      ],
+      "doc_path": "projects/mihon/animations/predictive-back/README.md",
+      "spec_path": "projects/mihon/animations/predictive-back/spec.json",
+      "example_paths": [
+        "projects/mihon/animations/predictive-back/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "mihon.animation.shared-axis-navigation",
+        "mihon.example.motion-predictive-back",
+        "mihon.reference.motion-review"
+      ],
+      "license": "Apache-2.0",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/mihon/animations/predictive-back/implementation.md",
+        "projects/mihon/animations/predictive-back/README.md",
+        "projects/mihon/animations/predictive-back/source-reference.md",
+        "projects/mihon/animations/predictive-back/spec.json",
+        "previews/mihon/2617.gif"
+      ],
+      "code": "2617",
+      "preview_path": "projects/mihon/animations/predictive-back/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#2617",
+      "source_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "recording_path": "previews/mihon/2617.gif"
     },
     {
       "id": "mihon.animation.reader-bars",
@@ -8611,7 +9269,8 @@
         "projects/mihon/animations/reader-bars/preview/demo.html"
       ],
       "related_resource_ids": [
-        "mihon.example.motion-reader-bars"
+        "mihon.example.motion-reader-bars",
+        "mihon.reference.motion-review"
       ],
       "license": "Apache-2.0",
       "verification": [
@@ -8627,6 +9286,7 @@
       "code": "2615",
       "preview_path": "projects/mihon/animations/reader-bars/preview/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#2615",
+      "source_commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
       "recording_path": "previews/mihon/2615.gif"
     },
     {
@@ -8661,7 +9321,8 @@
         "projects/mihon/animations/shared-axis-navigation/preview/demo.html"
       ],
       "related_resource_ids": [
-        "mihon.example.motion-shared-axis-navigation"
+        "mihon.example.motion-shared-axis-navigation",
+        "mihon.reference.motion-review"
       ],
       "license": "Apache-2.0",
       "verification": [
@@ -8677,6 +9338,7 @@
       "code": "2616",
       "preview_path": "projects/mihon/animations/shared-axis-navigation/preview/demo.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#2616",
+      "source_commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
       "recording_path": "previews/mihon/2616.gif"
     },
     {
@@ -9524,6 +10186,52 @@
       ]
     },
     {
+      "id": "mihon.reference.motion-review",
+      "project": "mihon",
+      "resource_type": "reference",
+      "name": "动画版本复核与演示边界",
+      "description": "mihon 对照基线与复核提交，含逐项差异和候选路径",
+      "keywords": [
+        "mihon",
+        "reference",
+        "motion",
+        "review",
+        "reference",
+        "动画版本复核与演示边界"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Material3 Expressive",
+        "Voyager",
+        "Android Views"
+      ],
+      "doc_path": "projects/mihon/references/motion-review.md",
+      "spec_path": "projects/mihon/references/motion-review.json",
+      "example_paths": [],
+      "related_resource_ids": [
+        "mihon.animation.adaptive-sheet",
+        "mihon.animation.button-elevation",
+        "mihon.animation.combined-progress",
+        "mihon.animation.fast-scroller",
+        "mihon.animation.reader-bars",
+        "mihon.animation.shared-axis-navigation",
+        "mihon.animation.predictive-back",
+        "mihon.animation.notes-reflow"
+      ],
+      "license": "Apache-2.0",
+      "verification": [
+        "source-verified",
+        "inferred"
+      ],
+      "documents": [
+        "projects/mihon/references/motion-review.md"
+      ]
+    },
+    {
       "id": "mihon.reference.source-map",
       "project": "mihon",
       "resource_type": "reference",
@@ -9789,7 +10497,8 @@
         "smooth-option-switcher.example.nested-selector",
         "smooth-option-switcher.reference.browser-checks",
         "smooth-option-switcher.animation.primary-glide",
-        "smooth-option-switcher.animation.submenu-expand"
+        "smooth-option-switcher.animation.submenu-expand",
+        "smooth-option-switcher.reference.motion-review"
       ],
       "license": "MIT (upstream original contributions only; video excerpts excluded)",
       "verification": [
@@ -9807,6 +10516,7 @@
       "code": "5611",
       "preview_path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#5611",
+      "source_commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
       "recording_path": "previews/smooth-option-switcher/5611.gif"
     },
     {
@@ -9858,7 +10568,8 @@
         "smooth-option-switcher.example.nested-selector",
         "smooth-option-switcher.reference.browser-checks",
         "smooth-option-switcher.animation.submenu-expand",
-        "smooth-option-switcher.animation.billing-glide"
+        "smooth-option-switcher.animation.billing-glide",
+        "smooth-option-switcher.reference.motion-review"
       ],
       "license": "MIT (upstream original contributions only; video excerpts excluded)",
       "verification": [
@@ -9876,6 +10587,7 @@
       "code": "5612",
       "preview_path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#5612",
+      "source_commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
       "recording_path": "previews/smooth-option-switcher/5612.gif"
     },
     {
@@ -9927,7 +10639,8 @@
         "smooth-option-switcher.example.nested-selector",
         "smooth-option-switcher.reference.browser-checks",
         "smooth-option-switcher.animation.primary-glide",
-        "smooth-option-switcher.animation.billing-glide"
+        "smooth-option-switcher.animation.billing-glide",
+        "smooth-option-switcher.reference.motion-review"
       ],
       "license": "MIT (upstream original contributions only; video excerpts excluded)",
       "verification": [
@@ -9945,6 +10658,7 @@
       "code": "5613",
       "preview_path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#5613",
+      "source_commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
       "recording_path": "previews/smooth-option-switcher/5613.gif"
     },
     {
@@ -10080,7 +10794,7 @@
       "project": "smooth-option-switcher",
       "resource_type": "example",
       "name": "双层分段选择器中文示例",
-      "description": "Grid、:has()、两个伪元素和 transform，立即切换点击权限，独立配色与时长，省略分隔点。",
+      "description": "中文标签以 Grid、:has() 与伪元素实现。保留 500/300/100 ms 分轨和分隔点，点击权限立即跟随 checked，窄屏缩宽。",
       "keywords": [
         "smooth",
         "option",
@@ -10528,6 +11242,48 @@
       ]
     },
     {
+      "id": "smooth-option-switcher.reference.motion-review",
+      "project": "smooth-option-switcher",
+      "resource_type": "reference",
+      "name": "动画版本复核与演示边界",
+      "description": "smooth-option-switcher 对照基线与复核提交，含逐项差异和候选路径",
+      "keywords": [
+        "smooth",
+        "option",
+        "switcher",
+        "reference",
+        "motion",
+        "review",
+        "reference",
+        "动画版本复核与演示边界"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML radio / label",
+        "CSS nesting",
+        ":checked ~",
+        "CSS Transitions"
+      ],
+      "doc_path": "projects/smooth-option-switcher/references/motion-review.md",
+      "spec_path": "projects/smooth-option-switcher/references/motion-review.json",
+      "example_paths": [],
+      "related_resource_ids": [
+        "smooth-option-switcher.animation.billing-glide",
+        "smooth-option-switcher.animation.primary-glide",
+        "smooth-option-switcher.animation.submenu-expand"
+      ],
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "verification": [
+        "source-verified",
+        "inferred"
+      ],
+      "documents": [
+        "projects/smooth-option-switcher/references/motion-review.md"
+      ]
+    },
+    {
       "id": "smooth-option-switcher.reference.source-map",
       "project": "smooth-option-switcher",
       "resource_type": "reference",
@@ -10850,6 +11606,53 @@
       "runtime_scope": "Chromium 156.0.8078.4 · 方格数量与入场动画"
     },
     {
+      "id": "cherry-studio.example.motion-search-reveal",
+      "project": "cherry-studio",
+      "resource_type": "example",
+      "name": "搜索框展开与延后交还入口（3618） · HTML",
+      "description": "点放大镜或展开按钮，输入文字后按两次 Esc。第一次清空，第二次收起并返回焦点。",
+      "keywords": [
+        "cherry",
+        "studio",
+        "example",
+        "motion",
+        "search",
+        "reveal",
+        "example",
+        "搜索框展开与延后交还入口（3618） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React 19",
+        "Electron 45",
+        "Tailwind CSS 4",
+        "Radix UI",
+        "Motion React"
+      ],
+      "doc_path": "projects/cherry-studio/animations/search-reveal/README.md",
+      "spec_path": "projects/cherry-studio/animations/search-reveal/preview/example.json",
+      "example_paths": [
+        "projects/cherry-studio/animations/search-reveal/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio.animation.search-reveal"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio/animations/search-reveal/README.md",
+        "projects/cherry-studio/animations/search-reveal/preview/example.json"
+      ],
+      "upstream_license": "AGPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 非空与空值两次 Esc、焦点恢复与收起宽度"
+    },
+    {
       "id": "cherry-studio.example.motion-selector-shell",
       "project": "cherry-studio",
       "resource_type": "example",
@@ -10894,7 +11697,7 @@
         "projects/cherry-studio/animations/selector-shell/preview/example.json"
       ],
       "upstream_license": "AGPL-3.0",
-      "runtime_scope": "Chromium 156.0.8078.4 · 打开和 Esc 退出"
+      "runtime_scope": "Chromium 156.0.8078.4 · 上下左右与两层动画、Esc 退出"
     },
     {
       "id": "cherry-studio.example.motion-smooth-scroll",
@@ -10991,6 +11794,55 @@
       "runtime_scope": "Chromium 156.0.8078.4 · 暂停保持与恢复后的绘制变化"
     },
     {
+      "id": "cherry-studio-app.example.motion-avatar-quota",
+      "project": "cherry-studio-app",
+      "resource_type": "example",
+      "name": "头像描边闪光与额度弧交接（1618） · HTML",
+      "description": "先播放高光，再调节额度或暂时隐藏数据。观察圆弧从正上方开始退让。",
+      "keywords": [
+        "cherry",
+        "studio",
+        "app",
+        "example",
+        "motion",
+        "avatar",
+        "quota",
+        "example",
+        "头像描边闪光与额度弧交接（1618） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React Native 0.88.1",
+        "Expo 58",
+        "Reanimated 4.7.1",
+        "Gesture Handler",
+        "Skia",
+        "Uniwind"
+      ],
+      "doc_path": "projects/cherry-studio-app/animations/avatar-quota/README.md",
+      "spec_path": "projects/cherry-studio-app/animations/avatar-quota/preview/example.json",
+      "example_paths": [
+        "projects/cherry-studio-app/animations/avatar-quota/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio-app.animation.avatar-quota"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio-app/animations/avatar-quota/README.md",
+        "projects/cherry-studio-app/animations/avatar-quota/preview/example.json"
+      ],
+      "upstream_license": "AGPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 高光启动、额度弧终点、退回未知状态"
+    },
+    {
       "id": "cherry-studio-app.example.motion-effort-slider",
       "project": "cherry-studio-app",
       "resource_type": "example",
@@ -11037,14 +11889,14 @@
         "projects/cherry-studio-app/animations/effort-slider/preview/example.json"
       ],
       "upstream_license": "AGPL-3.0",
-      "runtime_scope": "Chromium 156.0.8078.4 · 切换档位、键盘回退和吸附目标"
+      "runtime_scope": "Chromium 156.0.8078.4 · 半档 smoothstep、中途取消回退与键盘选档"
     },
     {
       "id": "cherry-studio-app.example.motion-foil-loader",
       "project": "cherry-studio-app",
       "resource_type": "example",
       "name": "图片生成珠光 Shader（1612） · HTML",
-      "description": "暂停或继续珠光扫过，观察高光的位置。",
+      "description": "暂停高光或切换深浅底色，比较珠光、光谱条纹与闪点。",
       "keywords": [
         "cherry",
         "studio",
@@ -11089,11 +11941,60 @@
       "runtime_scope": "Chromium 156.0.8078.4 · 暂停保持与恢复后的绘制变化"
     },
     {
+      "id": "cherry-studio-app.example.motion-icon-swap",
+      "project": "cherry-studio-app",
+      "resource_type": "example",
+      "name": "固定槽位的图标替换弹簧（1617） · HTML",
+      "description": "点击消息旁的复制图标，再点一次切回。观察按钮的边框是否移动。",
+      "keywords": [
+        "cherry",
+        "studio",
+        "app",
+        "example",
+        "motion",
+        "icon",
+        "swap",
+        "example",
+        "固定槽位的图标替换弹簧（1617） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React Native 0.88.1",
+        "Expo 58",
+        "Reanimated 4.7.1",
+        "Gesture Handler",
+        "Skia",
+        "Uniwind"
+      ],
+      "doc_path": "projects/cherry-studio-app/animations/icon-swap/README.md",
+      "spec_path": "projects/cherry-studio-app/animations/icon-swap/preview/example.json",
+      "example_paths": [
+        "projects/cherry-studio-app/animations/icon-swap/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio-app.animation.icon-swap"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio-app/animations/icon-swap/README.md",
+        "projects/cherry-studio-app/animations/icon-swap/preview/example.json"
+      ],
+      "upstream_license": "AGPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 确认越冲不改变命中尺寸，透明度封顶"
+    },
+    {
       "id": "cherry-studio-app.example.motion-image-zoom",
       "project": "cherry-studio-app",
       "resource_type": "example",
       "name": "图片捏合/双击缩放（1613） · HTML",
-      "description": "双击图案的任意位置放大或复位，也可以点下方按钮。",
+      "description": "双击指定位置放大或复位。双指捏合调整倍率，放大后可拖动。",
       "keywords": [
         "cherry",
         "studio",
@@ -11135,7 +12036,7 @@
         "projects/cherry-studio-app/animations/image-zoom/preview/example.json"
       ],
       "upstream_license": "AGPL-3.0",
-      "runtime_scope": "Chromium 156.0.8078.4 · 放大与双击复位"
+      "runtime_scope": "Chromium 156.0.8078.4 · 双击复位、合成双指事件松手封顶、平移边界（未测硬件捕获）"
     },
     {
       "id": "cherry-studio-app.example.motion-rotating-text",
@@ -11417,6 +12318,97 @@
       "runtime_scope": "Chromium 156.0.8078.4 · 会话进入与退出"
     },
     {
+      "id": "droiddeck.example.motion-step-out",
+      "project": "droiddeck",
+      "resource_type": "example",
+      "name": "胶囊按钮延展为阶梯菜单（4620） · HTML",
+      "description": "点击右上角的选项，观察胶囊下沿连成菜单。可快速反向或按 Esc 关闭。",
+      "keywords": [
+        "droiddeck",
+        "example",
+        "motion",
+        "step",
+        "out",
+        "example",
+        "胶囊按钮延展为阶梯菜单（4620） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin 2.1.0",
+        "Jetpack Compose BOM 2024.02.00",
+        "Material3",
+        "Compose Canvas",
+        "Android View Animation",
+        "Coil 2.6.0"
+      ],
+      "doc_path": "projects/droiddeck/animations/step-out/README.md",
+      "spec_path": "projects/droiddeck/animations/step-out/preview/example.json",
+      "example_paths": [
+        "projects/droiddeck/animations/step-out/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.animation.step-out"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/droiddeck/animations/step-out/README.md",
+        "projects/droiddeck/animations/step-out/preview/example.json"
+      ],
+      "upstream_license": "GPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 逐行错峰、中途重开与焦点归还"
+    },
+    {
+      "id": "lilt.example.motion-cursor-leap",
+      "project": "lilt",
+      "resource_type": "example",
+      "name": "跨层焦点起跳与落地压缩（6624） · HTML",
+      "description": "切换两层菜单，观察反色焦点框的上下沿。快速连续切换可叠加起跳速度。",
+      "keywords": [
+        "lilt",
+        "example",
+        "motion",
+        "cursor",
+        "leap",
+        "example",
+        "跨层焦点起跳与落地压缩（6624） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/animations/cursor-leap/README.md",
+      "spec_path": "projects/lilt/animations/cursor-leap/preview/example.json",
+      "example_paths": [
+        "projects/lilt/animations/cursor-leap/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.animation.cursor-leap"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/lilt/animations/cursor-leap/README.md",
+        "projects/lilt/animations/cursor-leap/preview/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 脉冲峰值、负向落地与连续换层"
+    },
+    {
       "id": "mihon.example.motion-button-elevation",
       "project": "mihon",
       "resource_type": "example",
@@ -11507,6 +12499,96 @@
       "runtime_scope": "Chromium 156.0.8078.4 · 滚动位置与延迟淡出"
     },
     {
+      "id": "mihon.example.motion-notes-reflow",
+      "project": "mihon",
+      "resource_type": "example",
+      "name": "笔记更新时淡入与自适应高度（2618） · HTML",
+      "description": "反复切换长短笔记。留意第一屏直接显示，更新后只有新文字淡入。",
+      "keywords": [
+        "mihon",
+        "example",
+        "motion",
+        "notes",
+        "reflow",
+        "example",
+        "笔记更新时淡入与自适应高度（2618） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Material3 Expressive",
+        "Voyager",
+        "Android Views"
+      ],
+      "doc_path": "projects/mihon/animations/notes-reflow/README.md",
+      "spec_path": "projects/mihon/animations/notes-reflow/preview/example.json",
+      "example_paths": [
+        "projects/mihon/animations/notes-reflow/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "mihon.animation.notes-reflow"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/mihon/animations/notes-reflow/README.md",
+        "projects/mihon/animations/notes-reflow/preview/example.json"
+      ],
+      "upstream_license": "Apache-2.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 文字淡入、长短内容测量变化"
+    },
+    {
+      "id": "mihon.example.motion-predictive-back",
+      "project": "mihon",
+      "resource_type": "example",
+      "name": "双边预测返回与取消回落（2617） · HTML",
+      "description": "从画面左侧或右侧向内拖，可上下偏移。短拖回弹，长拖返回。也可用下方按钮重播。",
+      "keywords": [
+        "mihon",
+        "example",
+        "motion",
+        "predictive",
+        "back",
+        "example",
+        "双边预测返回与取消回落（2617） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Material3 Expressive",
+        "Voyager",
+        "Android Views"
+      ],
+      "doc_path": "projects/mihon/animations/predictive-back/README.md",
+      "spec_path": "projects/mihon/animations/predictive-back/preview/example.json",
+      "example_paths": [
+        "projects/mihon/animations/predictive-back/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "mihon.animation.predictive-back"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/mihon/animations/predictive-back/README.md",
+        "projects/mihon/animations/predictive-back/preview/example.json"
+      ],
+      "upstream_license": "Apache-2.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 左右手势方向、提交下落、取消回满屏"
+    },
+    {
       "id": "mihon.example.motion-reader-bars",
       "project": "mihon",
       "resource_type": "example",
@@ -11549,7 +12631,7 @@
         "projects/mihon/animations/reader-bars/preview/example.json"
       ],
       "upstream_license": "Apache-2.0",
-      "runtime_scope": "Chromium 156.0.8078.4 · 隐藏和恢复上下栏"
+      "runtime_scope": "Chromium 156.0.8078.4 · 上下栏与左右章节导航方向"
     },
     {
       "id": "mihon.example.motion-shared-axis-navigation",
@@ -11639,7 +12721,9 @@
         "cherry-studio-app.animation.image-zoom",
         "cherry-studio-app.animation.menu-panel",
         "cherry-studio-app.animation.native-bottom-sheet",
-        "cherry-studio-app.animation.rotating-text"
+        "cherry-studio-app.animation.rotating-text",
+        "cherry-studio-app.animation.icon-swap",
+        "cherry-studio-app.animation.avatar-quota"
       ],
       "license": "AGPL-3.0",
       "verification": [
@@ -11685,7 +12769,9 @@
         "mihon.animation.combined-progress",
         "mihon.animation.fast-scroller",
         "mihon.animation.reader-bars",
-        "mihon.animation.shared-axis-navigation"
+        "mihon.animation.shared-axis-navigation",
+        "mihon.animation.predictive-back",
+        "mihon.animation.notes-reflow"
       ],
       "license": "Apache-2.0",
       "verification": [
@@ -11736,7 +12822,8 @@
         "cherry-studio.animation.resource-pane",
         "cherry-studio.animation.selector-shell",
         "cherry-studio.animation.smooth-scroll",
-        "cherry-studio.animation.text-shimmer"
+        "cherry-studio.animation.text-shimmer",
+        "cherry-studio.animation.search-reveal"
       ],
       "license": "AGPL-3.0",
       "verification": [
@@ -11789,7 +12876,8 @@
         "droiddeck.animation.lift-sheet",
         "droiddeck.animation.logo-throbber",
         "droiddeck.animation.page-flood",
-        "droiddeck.animation.session-activity"
+        "droiddeck.animation.session-activity",
+        "droiddeck.animation.step-out"
       ],
       "license": "GPL-3.0",
       "verification": [
@@ -11901,7 +12989,8 @@
         "lilt.animation.marquee",
         "lilt.animation.page-stack",
         "lilt.animation.scroll-wave",
-        "lilt.animation.toast-slide"
+        "lilt.animation.toast-slide",
+        "lilt.animation.cursor-leap"
       ],
       "license": "MIT",
       "verification": [
@@ -12049,6 +13138,37 @@
       ],
       "documents": [
         "shared/animation-patterns/patterns.md"
+      ]
+    },
+    {
+      "id": "shared.comparisons.motion-review-20261214",
+      "project": "shared",
+      "resource_type": "shared-pattern",
+      "name": "motion-review-20261214",
+      "description": "跨项目分析；参数仍归原项目",
+      "keywords": [
+        "shared",
+        "comparisons",
+        "motion",
+        "review",
+        "20261214",
+        "shared-pattern",
+        "motion-review-20261214"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "original_stack": [],
+      "doc_path": "shared/comparisons/motion-review-20261214.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "analysis; see linked upstream licenses",
+      "verification": [
+        "inferred"
+      ],
+      "documents": [
+        "shared/comparisons/motion-review-20261214.md"
       ]
     },
     {

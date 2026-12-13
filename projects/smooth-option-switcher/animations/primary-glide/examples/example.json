@@ -18,7 +18,7 @@
   "license": "Independent example. No separate license grant. See LICENSE-NOTES.md for upstream scope.",
   "upstream_commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
   "scope": "主次双滑块、原位展开、原生单选、独立点击区域和周期记忆",
-  "differences": "Grid、:has()、两个伪元素和 transform，立即切换点击权限，独立配色与时长，省略分隔点。",
+  "differences": "中文标签以 Grid、:has() 与伪元素实现。保留 500/300/100 ms 分轨和分隔点，点击权限立即跟随 checked，窄屏缩宽。",
   "requirements": "现代浏览器支持 CSS Grid、:has() 与 :focus-visible。直接打开 HTML。",
   "verification": [
     "original-reimplementation",

@@ -11,7 +11,7 @@
 1. [设计语言](design-language/overview.md) → [Token](design-language/tokens.json) → [布局](design-language/layout.md)
 2. 按需选组件或动画，然后读取同目录 spec.json。
 3. [架构](architecture/overview.md) · [交互](interactions/overview.md) · [许可证](LICENSE-NOTES.md)
-4. [覆盖范围与待办](BACKLOG.md) · [来源索引](references/source-map.json)
+4. [版本复核与还原边界](references/motion-review.md) · [覆盖范围与待办](BACKLOG.md) · [来源索引](references/source-map.json)
 
 ## 组件
 
@@ -29,6 +29,7 @@
 - [可取消的阅读定位滚动（3616）](animations/smooth-scroll/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#3616) · [HTML 演示](animations/smooth-scroll/preview/demo.html)
 - [文字流光等待态（3617）](animations/text-shimmer/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#3617) · [HTML 演示](animations/text-shimmer/preview/demo.html)
 - [用量格子入场（3613）](animations/heatmap-entry/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#3613) · [HTML 演示](animations/heatmap-entry/preview/demo.html)
+- [搜索框展开与延后交还入口（3618）](animations/search-reveal/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#3618) · [HTML 演示](animations/search-reveal/preview/demo.html)
 
 ## 完成边界
 

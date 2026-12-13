@@ -42,7 +42,7 @@
       "scanned_text_files": 1188,
       "discovery_hits": 202,
       "components": 4,
-      "animations": 6,
+      "animations": 8,
       "original_app_runtime": false
     },
     "design_features": "以书库与沉浸阅读为中心：Material 语义配色、多套主题和 AMOLED 覆盖；内容密集的列表/网格与可隐藏阅读工具栏共存。阅读器仍包含 Android View 路径，不能将项目整体视为纯 Compose。",
@@ -54,7 +54,19 @@
       "业务状态容器、私有模块路径与平台导航不能整体复制",
       "第三方组件的未追溯默认动效不能当作项目 Token"
     ],
-    "backlog": "BACKLOG.md"
+    "backlog": "BACKLOG.md",
+    "motion_review": {
+      "date": "2026-12-14",
+      "branch": "main",
+      "commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "commit_date": "2026-12-11T20:05:53Z",
+      "baseline": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
+      "source_snapshot": "source-repositories/review-20261214/mihon-2cf5477dd036",
+      "verified_blobs": 1505,
+      "archive_sha256": "6e21c92a32fb6b9ff4cb7e9e1525852aa7143a07cfdc837569a73fc579916756",
+      "package_version": "0.21.3",
+      "version_url": "https://github.com/mihonapp/mihon/blob/2cf5477dd03632af1ba30b5a1a5da0dfaedb8637/app/build.gradle.kts"
+    }
   },
   {
     "schema_version": "1.0",
@@ -102,7 +114,7 @@
       "scanned_text_files": 3703,
       "discovery_hits": 534,
       "components": 5,
-      "animations": 6,
+      "animations": 8,
       "original_app_runtime": false
     },
     "design_features": "移动端中性优先、绿色动作强调、红色仅作品牌；移动自有Vercel/Geist Token，并不继续镜像桌面数值。CherryUI统一跨平台组件外壳，局部原生适配和可中断动效。",
@@ -114,7 +126,19 @@
       "业务状态容器、私有模块路径与平台导航不能整体复制",
       "第三方组件的未追溯默认动效不能当作项目 Token"
     ],
-    "backlog": "BACKLOG.md"
+    "backlog": "BACKLOG.md",
+    "motion_review": {
+      "date": "2026-12-14",
+      "branch": "main",
+      "commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "commit_date": "2026-12-12T11:31:33Z",
+      "baseline": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "source_snapshot": "source-repositories/review-20261214/cherry-studio-app-905e795884ae",
+      "verified_blobs": 6378,
+      "archive_sha256": "7ee38255fe89e6530e14cb72823ca00b2ebbf864c9f24d9be845bfc28e107323",
+      "package_version": "0.7.1",
+      "version_url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/package.json"
+    }
   },
   {
     "schema_version": "1.0",
@@ -162,7 +186,7 @@
       "scanned_text_files": 9949,
       "discovery_hits": 1130,
       "components": 4,
-      "animations": 7,
+      "animations": 8,
       "original_app_runtime": false
     },
     "design_features": "内容优先的多栏AI工作台：中性应用外壳、表面色分层、可调整导航与资源栏；共享Shadcn语义桥接内部cs-* providers，支持运行时主题输入。",
@@ -174,7 +198,19 @@
       "业务状态容器、私有模块路径与平台导航不能整体复制",
       "第三方组件的未追溯默认动效不能当作项目 Token"
     ],
-    "backlog": "BACKLOG.md"
+    "backlog": "BACKLOG.md",
+    "motion_review": {
+      "date": "2026-12-14",
+      "branch": "main",
+      "commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+      "commit_date": "2026-12-13T10:01:03Z",
+      "baseline": "c3263227592ad14313da2b4153bf88502c466454",
+      "source_snapshot": "source-repositories/review-20261214/cherry-studio-1fa4611dbb5a",
+      "verified_blobs": 15592,
+      "archive_sha256": "eaed58c463e6f793ab76b5b7c6f811c471cf0241bf220e615eccb1e19f4f0d29",
+      "package_version": "2.2.8",
+      "version_url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/package.json"
+    }
   },
   {
     "schema_version": "1.0",
@@ -224,7 +260,7 @@
       "scanned_text_files": 2112,
       "discovery_hits": 1458,
       "components": 7,
-      "animations": 9,
+      "animations": 10,
       "original_app_runtime": false
     },
     "design_features": "面向触摸、鼠标与手柄焦点的游戏启动器：深色分层底、双强调色渐变、可滑移焦点环、按钮原点扩张与场景升降面板；另有White Red浅色、True Black和动态RGB主题。分析对象为Android启动器UI，不将所承载的Steam/KDE桌面认作自身组件。",
@@ -236,7 +272,19 @@
       "业务状态容器、私有模块路径与平台导航不能整体复制",
       "第三方组件的未追溯默认动效不能当作项目 Token"
     ],
-    "backlog": "BACKLOG.md"
+    "backlog": "BACKLOG.md",
+    "motion_review": {
+      "date": "2026-12-14",
+      "branch": "main",
+      "commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "commit_date": "2026-12-13T13:34:21Z",
+      "baseline": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "source_snapshot": "source-repositories/review-20261214/droiddeck-bbb058a675f9",
+      "verified_blobs": 4655,
+      "archive_sha256": "2e9e83a0a7aa0259194e4f50fb402609723cc2f5deb82b8d090f22fff52f35a1",
+      "package_version": "0.8.0085",
+      "version_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/build.gradle"
+    }
   },
   {
     "schema_version": "1.0",
@@ -247,7 +295,7 @@
     "branch": "main",
     "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
     "version": "1.0.0",
-    "analysis_date": "2026-12-13",
+    "analysis_date": "2026-12-14",
     "platforms": [
       "Web"
     ],
@@ -308,6 +356,16 @@
       "submenu-expand",
       "billing-glide"
     ],
+    "motion_review": {
+      "date": "2026-12-14",
+      "branch": "main",
+      "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+      "commit_date": "2026-09-22T04:16:59Z",
+      "baseline": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+      "source_snapshot": null,
+      "verified_blobs": null,
+      "archive_sha256": null
+    },
     "runtime_scope": "无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。"
   },
   {
@@ -319,7 +377,7 @@
     "branch": "main",
     "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
     "version": "v0.2.0",
-    "analysis_date": "2026-12-13",
+    "analysis_date": "2026-12-14",
     "platforms": [
       "TinyGo",
       "embedded",
@@ -368,7 +426,7 @@
       "scanned_text_files": 126,
       "discovery_hits": 1413,
       "components": 16,
-      "animations": 13,
+      "animations": 14,
       "original_app_runtime": false
     },
     "design_features": "面向微控制器与桌面模拟器的 Go GUI 框架。以 128×64 为逻辑基准，位图字形、单个反色焦点框与可重定向的弹簧共同表达导航和操作结果。",
@@ -390,6 +448,16 @@
       "widget/control.go",
       "ui/layers.go",
       "anim/value.go"
-    ]
+    ],
+    "motion_review": {
+      "date": "2026-12-14",
+      "branch": "dev",
+      "commit": "18201d7f7afc7e713a04abd423c9406fbe20911b",
+      "commit_date": "2026-11-12T08:03:29Z",
+      "baseline": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "source_snapshot": null,
+      "verified_blobs": null,
+      "archive_sha256": null
+    }
   }
 ]

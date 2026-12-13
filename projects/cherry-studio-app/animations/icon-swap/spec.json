@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "id": "cherry-studio-app.animation.icon-swap",
+  "name": "固定槽位的图标替换弹簧",
+  "project": "cherry-studio-app",
+  "category": "spring",
+  "effect": "外框与命中区固定，替换字形从 85% 弹入。透明度封顶后，大小仍可越过 100%。",
+  "applicable": "复制成功、收藏或发送状态在同一个操作位切换。",
+  "not_applicable": "需要两幅图形路径逐点变形，或首次加载就必须播放。",
+  "trigger": "首次挂载之后 iconKey 改变",
+  "start_state": {
+    "scale": 0.85,
+    "alpha": 0
+  },
+  "end_state": {
+    "scale": 1,
+    "alpha": 1
+  },
+  "timing": {
+    "spring": {
+      "stiffness": 320,
+      "damping": 24,
+      "mass": 0.85
+    },
+    "duration_ms": null,
+    "delay_ms": null,
+    "easing": null,
+    "repeat": null
+  },
+  "properties": {
+    "scale_base": 0.85,
+    "scale_gain": 0.15,
+    "alpha": "clamp(progress,0,1)"
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": [
+    "同 key 只更新子节点",
+    "新 key 替换整枚 glyph，进度归零",
+    "一次弹簧同步透明度和缩放"
+  ],
+  "synchronization": "图标槽常驻，子节点以 key 为生命周期边界。第一次呈现直接显示。分析上，欠阻尼让确认态有轻微越冲，而 clamp 保护透明度的合法域。迁移时用一个进度同时写两条绘制属性，避免按钮重新量宽。",
+  "interruption": "useLayoutEffect 清理时取消旧动画。连续换 key 重新开始，新图标无需等待旧图标退出。",
+  "gesture": null,
+  "accessibility": "useReducedMotion 与 ReduceMotion.System 两层检查。保留按钮本身的可访问名称。",
+  "dependencies": [
+    "TypeScript",
+    "React Native 0.88.1",
+    "Expo 58",
+    "Reanimated 4.7.1",
+    "Gesture Handler",
+    "Skia",
+    "Uniwind"
+  ],
+  "sources": [
+    {
+      "path": "src/frontend/features/chat/components/ChatWorkspace/components/ActionIconMorph.tsx",
+      "symbol": "ActionIconMorph",
+      "line": 14,
+      "commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "sha256": "7748ad3767a23c6ada68d4c948ee5d183acc7e128197a9175a9028366c94e566",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/src/frontend/features/chat/components/ChatWorkspace/components/ActionIconMorph.tsx#L14"
+    },
+    {
+      "path": "src/frontend/features/chat/components/ChatWorkspace/components/ActionIconMorph.tsx",
+      "symbol": "ActionIconGlyph",
+      "line": 34,
+      "commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "sha256": "7748ad3767a23c6ada68d4c948ee5d183acc7e128197a9175a9028366c94e566",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/src/frontend/features/chat/components/ChatWorkspace/components/ActionIconMorph.tsx#L34"
+    },
+    {
+      "path": "packages/ui/src/motion.ts",
+      "symbol": "spring.morph",
+      "line": 44,
+      "commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "sha256": "71ecd52f4fa69243d338d98e83cc01e0971ce154b3795e73971d85bbe6a78e9f",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/motion.ts#L44"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "UI 线程共享值驱动变换，无逐帧改布局的需求。高频 key 抖动仍会反复挂载图标。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "AGPL-3.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "source_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+  "review_date": "2026-12-14",
+  "related_resources": [
+    "cherry-studio-app.animation.rotating-text",
+    "cherry-studio-app.example.motion-icon-swap"
+  ],
+  "code": "1617",
+  "display_name": "固定槽位的图标替换弹簧（1617）",
+  "example_paths": [
+    "projects/cherry-studio-app/animations/icon-swap/preview/demo.html"
+  ],
+  "preview_path": "projects/cherry-studio-app/animations/icon-swap/preview/demo.html"
+}

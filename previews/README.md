@@ -8,9 +8,9 @@
 
 | 项目 | 在线体验 | 组件代号 | 动画代号 | 演示入口数 |
 |---|---|---|---|---:|
-| [Cherry Studio Mobile](cherry-studio-app/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#cherry-studio-app) | 1101–1105 | 1611–1616 | 11 |
-| [Mihon](mihon/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#mihon) | 2101–2104 | 2611–2616 | 10 |
-| [Cherry Studio Desktop](cherry-studio/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#cherry-studio) | 3101–3104 | 3611–3617 | 11 |
-| [DroidDeck](droiddeck/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#droiddeck) | 4101–4107 | 4611–4619 | 16 |
+| [Cherry Studio Mobile](cherry-studio-app/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#cherry-studio-app) | 1101–1105 | 1611–1618 | 13 |
+| [Mihon](mihon/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#mihon) | 2101–2104 | 2611–2618 | 12 |
+| [Cherry Studio Desktop](cherry-studio/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#cherry-studio) | 3101–3104 | 3611–3618 | 12 |
+| [DroidDeck](droiddeck/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#droiddeck) | 4101–4107 | 4611–4620 | 17 |
 | [Smooth Option Switcher](smooth-option-switcher/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#smooth-option-switcher) | 5101–5102 | 5611–5613 | 5 |
-| [Lilt](lilt/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#lilt) | 6101–6116 | 6611–6623 | 29 |
+| [Lilt](lilt/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#lilt) | 6101–6116 | 6611–6624 | 30 |

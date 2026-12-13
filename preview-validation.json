@@ -1,8 +1,8 @@
 {
   "browser": "156.0.8078.4",
-  "probe_sha256": "42bf89dc97f406208c99b8431c29d2930cd93ed05141e2ffb7197370676fa0e1",
-  "guide_sha256": "1a1552fd29d5eb5e467bb94e5189399e35fe7341a0fbe13865efa53a9d15b286",
-  "index_sha256": "19cd7b9d6f038b4a841b7cf67583371c0d5970df36b79d2aa286544194ae9dca",
+  "probe_sha256": "5c2625dbe071bf6ab9db4e1337b9014f9a1bef9034a53bdbe642407bcb87c263",
+  "guide_sha256": "ec13ac7e90f455305374123d6f60bbd653743ac04b21ecd9dadb343c10c489f2",
+  "index_sha256": "9afa7e45d46930de822a342fb4cfe44e61d25431fd680f3d96fd852ef2328da1",
   "scope": "Project and resource links, code lookup, offline page loading. Dedicated motion cases on desktop and 320px reduced initial layout. Shared component interactions recorded separately.",
   "checks": {
     "cherry-studio-app.component.bottom-sheet": {
@@ -43,22 +43,22 @@
     "cherry-studio-app.animation.effort-slider": {
       "code": "1611",
       "path": "projects/cherry-studio-app/animations/effort-slider/preview/demo.html",
-      "sha256": "ed6845c1e0befaf4b6a411b69e15509109fc8f2ea020f66c9805d973f6e817c8",
-      "scope": "切换档位、键盘回退和吸附目标",
+      "sha256": "74066f8c19942930c28f27ae6424d70e0f4ea53f469627e09e26c7e801d19ee6",
+      "scope": "半档 smoothstep、中途取消回退与键盘选档",
       "passed": true
     },
     "cherry-studio-app.animation.foil-loader": {
       "code": "1612",
       "path": "projects/cherry-studio-app/animations/foil-loader/preview/demo.html",
-      "sha256": "451792f02f1b2c9c6a1ec9f8280667853edb272f919f38f09348c97add311f89",
+      "sha256": "bc1c44d567eba537be1022777ee5d2cc98bef388d188805c8a17085641c95e6a",
       "scope": "暂停保持与恢复后的绘制变化",
       "passed": true
     },
     "cherry-studio-app.animation.image-zoom": {
       "code": "1613",
       "path": "projects/cherry-studio-app/animations/image-zoom/preview/demo.html",
-      "sha256": "b4f5ad5105bc11eb4b67898a232677581413ddc1a53d847f2faaf7fd0c3eee5f",
-      "scope": "放大与双击复位",
+      "sha256": "9058b6c1bd0e91b7341773e8e99a34b0d424567f9c083516fbd32c0e587e86c4",
+      "scope": "双击复位、合成双指事件松手封顶、平移边界（未测硬件捕获）",
       "passed": true
     },
     "cherry-studio-app.animation.menu-panel": {
@@ -78,8 +78,22 @@
     "cherry-studio-app.animation.rotating-text": {
       "code": "1616",
       "path": "projects/cherry-studio-app/animations/rotating-text/preview/demo.html",
-      "sha256": "91011ec61aa96522cffb22c6a433cb485fa76e075096caf7928b2f88bfa3f257",
+      "sha256": "e24e9a972a05ebf4bfcd19d8b4ddc0ac13d679077745e57168973c1be90d5339",
       "scope": "切换短语与反向进入",
+      "passed": true
+    },
+    "cherry-studio-app.animation.icon-swap": {
+      "code": "1617",
+      "path": "projects/cherry-studio-app/animations/icon-swap/preview/demo.html",
+      "sha256": "0bf3a91372e3676e92f0e7a7ed23baa768808ceed13b05d52c1bfc11c9122e3d",
+      "scope": "确认越冲不改变命中尺寸，透明度封顶",
+      "passed": true
+    },
+    "cherry-studio-app.animation.avatar-quota": {
+      "code": "1618",
+      "path": "projects/cherry-studio-app/animations/avatar-quota/preview/demo.html",
+      "sha256": "9c7521be4caaed61611abf0db15b288985aafe54c25638b5c61a5a39f3cdafa8",
+      "scope": "高光启动、额度弧终点、退回未知状态",
       "passed": true
     },
     "mihon.component.adaptive-sheet": {
@@ -134,15 +148,15 @@
     "mihon.animation.fast-scroller": {
       "code": "2614",
       "path": "projects/mihon/animations/fast-scroller/preview/demo.html",
-      "sha256": "6d2eca09233807c97f9c06d7e7272102b00d542ab79dcbf69519db7eb4cd6dca",
+      "sha256": "908ce24eee45a7d0f154f60b0daed5ffd50d19afa3fe4990ef1cd5c9722f5da7",
       "scope": "滚动位置与延迟淡出",
       "passed": true
     },
     "mihon.animation.reader-bars": {
       "code": "2615",
       "path": "projects/mihon/animations/reader-bars/preview/demo.html",
-      "sha256": "38d1c28148fdb2951cb0c26ff0b353df5e5b078b73de5ad1876137dd33201a9a",
-      "scope": "隐藏和恢复上下栏",
+      "sha256": "0e9d9e534c84ed39fbafd5b94aa8ddfd32fa5e357792588a431cf814dc330c6d",
+      "scope": "上下栏与左右章节导航方向",
       "passed": true
     },
     "mihon.animation.shared-axis-navigation": {
@@ -150,6 +164,20 @@
       "path": "projects/mihon/animations/shared-axis-navigation/preview/demo.html",
       "sha256": "16ce10543ee277295a6504cb36a3bacbc0e764bc2546ad381ce6f36cfa2f1361",
       "scope": "下一页和立即返回",
+      "passed": true
+    },
+    "mihon.animation.predictive-back": {
+      "code": "2617",
+      "path": "projects/mihon/animations/predictive-back/preview/demo.html",
+      "sha256": "16f224f44b49a4fa572f82f86c3c77a53b80588d74b313bcfc4ef6ba504250b3",
+      "scope": "左右手势方向、提交下落、取消回满屏",
+      "passed": true
+    },
+    "mihon.animation.notes-reflow": {
+      "code": "2618",
+      "path": "projects/mihon/animations/notes-reflow/preview/demo.html",
+      "sha256": "0774602023bb426860d56c3673f9e1092be5d1d2b4856fb5f372b0a3c6ff0ceb",
+      "scope": "文字淡入、长短内容测量变化",
       "passed": true
     },
     "cherry-studio.component.button": {
@@ -211,8 +239,8 @@
     "cherry-studio.animation.selector-shell": {
       "code": "3615",
       "path": "projects/cherry-studio/animations/selector-shell/preview/demo.html",
-      "sha256": "dec290d4831428198d421052c8df66d647b9ce624e50c57474c01e68b14b6aa4",
-      "scope": "打开和 Esc 退出",
+      "sha256": "28299293588b37951c8ce357226ce8ac0f0829bac7089757c4dc96597678f648",
+      "scope": "上下左右与两层动画、Esc 退出",
       "passed": true
     },
     "cherry-studio.animation.smooth-scroll": {
@@ -229,10 +257,17 @@
       "scope": "暂停保持与恢复后的绘制变化",
       "passed": true
     },
+    "cherry-studio.animation.search-reveal": {
+      "code": "3618",
+      "path": "projects/cherry-studio/animations/search-reveal/preview/demo.html",
+      "sha256": "e1d76c3c230f6c4ac5100225c9854eb3011a0792e9b0142848d134a399971b69",
+      "scope": "非空与空值两次 Esc、焦点恢复与收起宽度",
+      "passed": true
+    },
     "droiddeck.component.card-detail-host": {
       "code": "4101",
       "path": "projects/droiddeck/components/card-detail-host/examples/demo.html",
-      "sha256": "e4e61f75ec30fac03ee84505ca402e9402efbcba47a8b689e82e783656302e0d",
+      "sha256": "9b39ec68b95fec18df10795675b5426380ba8a53c6454c93ebd29cb1bfa7f40c",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
@@ -302,14 +337,14 @@
     "droiddeck.animation.inner-gamer": {
       "code": "4614",
       "path": "projects/droiddeck/animations/inner-gamer/preview/demo.html",
-      "sha256": "16ae18fa3b5bf3e2144f98242e938792b14c6a7287fec0e245b0a3e5ab680979",
+      "sha256": "045ed6d6cc8658c8d701890728a49ccaf07013f7aa8863c5208e8dc4d806bac4",
       "scope": "暂停保持与恢复后的绘制变化",
       "passed": true
     },
     "droiddeck.animation.launch-flood": {
       "code": "4615",
       "path": "projects/droiddeck/animations/launch-flood/preview/demo.html",
-      "sha256": "0a68d44306e5836ed04de3d569ebc4930af4fc338a4e3d4a5ce4d88e6a97cf32",
+      "sha256": "0e1760fea2e0e3b70651996f65bdbade6b6434d049db0dc559981d9ed7e8e8b1",
       "scope": "四边覆盖信号与最终宽高",
       "passed": true
     },
@@ -330,7 +365,7 @@
     "droiddeck.animation.page-flood": {
       "code": "4618",
       "path": "projects/droiddeck/components/card-detail-host/examples/demo.html",
-      "sha256": "e4e61f75ec30fac03ee84505ca402e9402efbcba47a8b689e82e783656302e0d",
+      "sha256": "9b39ec68b95fec18df10795675b5426380ba8a53c6454c93ebd29cb1bfa7f40c",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
@@ -341,38 +376,45 @@
       "scope": "会话进入与退出",
       "passed": true
     },
+    "droiddeck.animation.step-out": {
+      "code": "4620",
+      "path": "projects/droiddeck/animations/step-out/preview/demo.html",
+      "sha256": "33322bb47c275d41d11cb55d722198fc91e4dee12d4a4fff29a0650526c30c39",
+      "scope": "逐行错峰、中途重开与焦点归还",
+      "passed": true
+    },
     "smooth-option-switcher.component.billing-menu": {
       "code": "5101",
       "path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
-      "sha256": "a45f0ed46247ed27420566661a5e8c52217e33513dcf1cc213a34312cd602e6a",
+      "sha256": "43c6a03662ca16dc342d888fddce3df70b87a11860727561ba6787760da2704a",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "smooth-option-switcher.component.plan-switcher": {
       "code": "5102",
       "path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
-      "sha256": "a45f0ed46247ed27420566661a5e8c52217e33513dcf1cc213a34312cd602e6a",
+      "sha256": "43c6a03662ca16dc342d888fddce3df70b87a11860727561ba6787760da2704a",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "smooth-option-switcher.animation.billing-glide": {
       "code": "5611",
       "path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
-      "sha256": "a45f0ed46247ed27420566661a5e8c52217e33513dcf1cc213a34312cd602e6a",
+      "sha256": "43c6a03662ca16dc342d888fddce3df70b87a11860727561ba6787760da2704a",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "smooth-option-switcher.animation.primary-glide": {
       "code": "5612",
       "path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
-      "sha256": "a45f0ed46247ed27420566661a5e8c52217e33513dcf1cc213a34312cd602e6a",
+      "sha256": "43c6a03662ca16dc342d888fddce3df70b87a11860727561ba6787760da2704a",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "smooth-option-switcher.animation.submenu-expand": {
       "code": "5613",
       "path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
-      "sha256": "a45f0ed46247ed27420566661a5e8c52217e33513dcf1cc213a34312cd602e6a",
+      "sha256": "43c6a03662ca16dc342d888fddce3df70b87a11860727561ba6787760da2704a",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
@@ -578,11 +620,18 @@
       "sha256": "2a866c8ac0d3e06c4a9cd1ab0158818a29e758fb484bb944cc24f4409a609e51",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
+    },
+    "lilt.animation.cursor-leap": {
+      "code": "6624",
+      "path": "projects/lilt/animations/cursor-leap/preview/demo.html",
+      "sha256": "2e5d1192c29240601d1d90f3eb67c4fab20b464fef57a8ad9c207d6597d299b0",
+      "scope": "脉冲峰值、负向落地与连续换层",
+      "passed": true
     }
   },
   "pages_routes": {
     "mode": "Offline Playwright route fixture for GitHub Pages project subpath",
-    "codes": 82,
+    "codes": 89,
     "interactions": [
       "4615",
       "6613",

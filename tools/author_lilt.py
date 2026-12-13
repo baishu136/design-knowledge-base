@@ -30,7 +30,7 @@ def build_project():
             priority_modules=['ui/cursor.go','widget/scroll.go','widget/control.go','ui/layers.go','anim/value.go'],
             not_portable=['依赖面板能力的逐像素反色与字体度量','按采样步长外推的 fling','包级可变主题、键盘、波形弹簧池与单一 UI 帧锁']),
         boundary='选取 main 的 v0.2.0，扫描时默认分支 dev 只多出 README 变化，见[获取记录](references/acquisition.json)。覆盖 widget 层 16 个控件或组合、焦点、层栈和数值求解。RadioGroup 随 Radio 说明，Control 是行为基类。未运行上游、未测设备性能。HTML 均为独立行为演示，具体差异与测试范围见各自 example.json。')
-    dump(BASE+'references/acquisition.json', dict(repository=REPO, date=DATE, commit=SHA, branch='main', tag='v0.2.0',
+    dump(BASE+'references/acquisition.json', dict(repository=REPO, date='2026-12-13', commit=SHA, branch='main', tag='v0.2.0',
         default_branch='dev', dev_at_scan='18201d7f7afc7e713a04abd423c9406fbe20911b',
         compare_at_scan=dict(ahead_by=2,behind_by=0,files=['README.md']),
         tree='1b5e6a9c35b616acfdbe46a60348c5d42d6e672e', tree_truncated=False,

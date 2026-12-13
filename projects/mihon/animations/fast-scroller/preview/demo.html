@@ -64,7 +64,7 @@ svg{flex:none;vertical-align:middle}
 <div class="stage"><section class="sample"><div id="chapters" tabindex="0" aria-label="章节"></div><button id="thumb" aria-label="快速滚动"></button></section></div><div class="tools"><button class="action" id="act">跳到下一段</button></div>
 <output role="status" id="status" aria-live="polite"></output>
 <details><summary>独立 Web 演示 · 实现差异与来源</summary>
-<p>独立 Web 重写。淡出时长 250 ms 为示意，使用浏览器滚动事件，不模拟平台 100 ms 采样。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 Apache-2.0。</p>
+<p>独立 Web 重写。滑块位置逐次更新，显隐通知按 100 ms 窗口合并。淡出时长 250 ms 为示意。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 Apache-2.0。</p>
 <p><a href="https://github.com/mihonapp/mihon/blob/4823ba69ca65fa707fb89406f3a4c43c9e0053dd/presentation-core/src/main/java/tachiyomi/presentation/core/components/VerticalFastScroller.kt#L189" target="_blank" rel="noopener">mihon.animation.fast-scroller · 4823ba69ca65 ↗</a></p></details>
 </main>
 <script>
@@ -106,9 +106,15 @@ const view=$('#chapters'),thumb=$('#thumb');let timer,down=false,start,base;
 for(let i=1;i<41;i++){const p=document.createElement('p');p.textContent='第 '+i+' 话';view.append(p)}
 const limit=()=>view.scrollHeight-view.clientHeight;
 function sync(){
-  thumb.style.top=200*view.scrollTop/limit()+'px';thumb.style.opacity=1;
-  say('当前位置 · '+Math.round(100*view.scrollTop/limit())+'%');clearTimeout(timer);
-  if(!down)timer=setTimeout(()=>thumb.style.opacity=0,2000);
+  thumb.style.top=200*view.scrollTop/limit()+'px';
+  say('当前位置 · '+Math.round(100*view.scrollTop/limit())+'%');
+  if(down){clearTimeout(timer);reveal();return}
+  if(!pending)pending=setTimeout(()=>{pending=0;reveal()},100);
+}
+let pending=0;
+function reveal(){
+  clearTimeout(timer);thumb.style.transitionDuration='0s';thumb.style.opacity=1;
+  if(!down)timer=setTimeout(()=>{thumb.style.transitionDuration=ms(250)+'ms';thumb.style.opacity=0},2000);
 }
 drag(thumb,e=>{down=true;base=view.scrollTop;start=e.clientY;sync()},e=>view.scrollTop=base+(e.clientY-start)/200*limit(),()=>{down=false;sync()});
 view.onscroll=sync;act.onclick=()=>view.scrollTop=view.scrollTop>=limit()-1?0:view.scrollTop+350;

@@ -68,6 +68,13 @@ for f in ROOT.rglob('*.md'):
         check((f.parent/local).resolve().is_file(),'Broken Markdown link '+str(f.relative_to(ROOT))+' -> '+local)
 
 manifests={f.parent.name:load(f) for f in ROOT.glob('projects/*/manifest.json')}
+def snapshot(pid,commit):
+    base=manifests[pid]
+    if commit==base['commit']:return WORK/base['source_snapshot']
+    rev=base['motion_review']
+    assert commit==rev['commit'] and rev['source_snapshot'], (pid,commit)
+    return WORK/rev['source_snapshot']
+
 source_count=0;file_count=0
 for pid,manifest in manifests.items():
     print(json.dumps({'auditing_project':pid},ensure_ascii=False),flush=True)
@@ -77,17 +84,28 @@ for pid,manifest in manifests.items():
     cache={}
     for ref in sources:
         schema_check(ref,load(ROOT/'schemas/source.schema.json'),pid+' source')
-        f=upstream/ref['path']
+        f=snapshot(pid,ref['commit'])/ref['path']
         check(f.is_file(),'Missing upstream '+pid+'/'+ref['path'])
         if not f.exists():continue
-        if ref['path'] not in cache:cache[ref['path']]=f.read_bytes()
-        content=cache[ref['path']]
+        if f not in cache:cache[f]=f.read_bytes()
+        content=cache[f]
         check(hashlib.sha256(content).hexdigest()==ref['sha256'],'Source drift '+pid+'/'+ref['path'])
-        check(ref['commit']==manifest['commit'],'Commit mismatch '+pid+'/'+ref['path'])
         check(1<=ref['line']<=len(content.decode('utf-8-sig').splitlines()),'Source line out of bounds '+ref['path'])
-        check(f'/blob/{manifest["commit"]}/' in ref['url'],'Non-pinned source URL '+ref['url'])
+        check(f'/blob/{ref["commit"]}/' in ref['url'],'Non-pinned source URL '+ref['url'])
         source_count+=1
     file_count+=len(cache)
+    review=load(ROOT/f'projects/{pid}/references/motion-review.json')
+    assert review['version']==manifest['motion_review']
+    assert {r['id'] for r in review['animations']}=={r['id'] for r in catalog['resources'] if r['project']==pid and r['resource_type']=='animation'}
+    reviewed=review['version']['source_snapshot']
+    for row in review['animations']:
+        spec=load(ROOT/f"projects/{pid}/animations/{row['id'].split('.')[-1]}/spec.json")
+        assert spec['code']==row['code'] and {s['commit'] for s in spec['sources']}=={row['source_commit']}
+        assert {s['path']:s['sha256'] for s in spec['sources']}=={s['path']:s['source_sha256'] for s in row['files']}
+        for item in row['files']:
+            f=(WORK/reviewed if reviewed else upstream)/item['path']
+            assert (hashlib.sha256(f.read_bytes()).hexdigest() if f.is_file() else None)==item['review_sha256'],f
+    checks[pid+'_reviewed_animations']=len(review['animations'])
     # The entire supported-text inventory is hashed, so unchanged source is independently checked.
     inventory=load(ROOT/f'projects/{pid}/references/file-inventory.json')['files']
     for item in inventory:
@@ -173,6 +191,53 @@ for slug,path,pattern,pointer,*factor in [
     ('toast-slide','widget/dialog.go',r'toastHold = (\d+)','timing.hold_ms',1000),
 ]:
     bindings.append(('lilt',slug,path,pattern,pointer,*factor))
+# Each rule uses a specific file in the motion's pinned source tree.
+from author_review import PHONE, M, DESK, D, TOKENS, RING, ICON, GESTURE, NOTES, SEARCH, UI
+def bind(pid,slug,path,rows):
+    for row in rows:bindings.append((pid,slug,path,*row))
+bind(PHONE,'effort-slider','src/frontend/features/chat/components/ChatInput/effortSlider/utils/constants.ts',
+    [(r'effortSliderMagnetRadius = (0\.5)','properties.radius_stops')])
+bind(PHONE,'effort-slider','src/frontend/features/chat/components/ChatInput/effortSlider/utils/effortSliderMath.ts',
+    [(r'distance < (0\.001)','properties.bypass_below_stops')])
+bind(PHONE,'foil-loader','packages/ui/src/components/loading/image-generation-loader-effect.ts',[
+    (r'CYCLE_SECONDS = (2\.4)','timing.duration_ms',1000),(r'normalize\(float2\(1\.0, (0\.55)','properties.axis_before_normalization.1'),
+    (r'float wash = exp\(-x \* x \* (5\.0)','properties.beam_decay.0'),(r'float band = exp\(-x \* x \* (30\.0)','properties.beam_decay.1'),
+    (r'float core = exp\(-x \* x \* (260\.0)','properties.beam_decay.2'),(r'presence = smoothstep\(0.0, (0\.12)','properties.phase_ramp'),
+    (r'sparkle = smoothstep\((0\.985)','properties.sparkle_threshold')])
+bind(PHONE,'image-zoom','src/frontend/components/ArtifactPreview/components/ArtifactImageViewer/ZoomableImage.tsx',[(r'MAX_SCALE = (4)','end_state.releaseScaleRange.1')])
+bind(PHONE,'rotating-text',TOKENS,[(r'stiffness: (248)','timing.spring.stiffness')])
+bind(M,'fast-scroller','presentation-core/src/main/java/tachiyomi/presentation/core/components/VerticalFastScroller.kt',[(r'\.sample\((0\.1)\.seconds','timing.sample_ms',1000)])
+bind(D,'page-flood',UI+'PageFlood.kt',[(r'it.value >= (0\.995)','properties.ordinary_edges_ready'),(r'it.value >= (0\.9)f','properties.target_edges_ready'),
+    (r'tile.animateTo\(0f, Motion.tw\((360), 60','timing.duration_ms.ordinary_tile_out'),(r'shown.animateTo\(1f, Motion.tw\((320)','timing.duration_ms.ordinary_content_in')])
+bind(D,'launch-flood',UI+'LaunchFlood.kt',[(r'minOf\(w, h\) \* (0\.42)','properties.blob_corner_factor')])
+bind(PHONE,'icon-swap',TOKENS,[
+    (r'morph: \{ damping: (24),','timing.spring.damping'),
+    (r'morph: .*?mass: (0\.85),','timing.spring.mass'),
+    (r'morph: .*?stiffness: (320) ','timing.spring.stiffness')])
+bind(PHONE,'icon-swap',ICON,[(r'scale: (0\.85)','properties.scale_base'),(r'\+ (0\.15) \* value','properties.scale_gain')])
+bind(PHONE,'avatar-quota',TOKENS,[(r'slow: (350)','timing.duration_ms.morph'),(r'slow: (350)','timing.duration_ms.glint',2)])
+bind(PHONE,'avatar-quota',RING,[(r'size = (44)','properties.size_default'),(r'strokeWidth = (2)','properties.stroke_width'),
+    (r'center - (1\.5)','properties.radius_inset'),(r'strokeOpacity: (0\.9)','properties.glint_alpha_gain'),
+    (r'circumference \* \((0\.6)','properties.glint_start'),(r'\+ (0\.56) \* glint','properties.glint_travel'),
+    (r'strokeDasharray=\{\[(3),','properties.glint_length')])
+bind(M,'notes-reflow',NOTES,[(r'FADE_TIME = tween<Float>\((500)','timing.duration_ms.fade')])
+for name,prop in [('MIN_SCALE','properties.min_scale'),('CLOSING_DURATION_MILLIS','timing.duration_ms.commit'),
+    ('CLOSING_FADE_START_MILLIS','timing.delay_ms.fade'),('CLOSING_FADE_END_MILLIS','timing.duration_ms.fade_end'),
+    ('SETTLE_DURATION_MILLIS','timing.duration_ms.cancel_base'),('SCRIM_FADE_DURATION_MILLIS','timing.duration_ms.scrim'),
+    ('MAX_SCRIM_ALPHA_DARK','properties.dark_scrim'),('MAX_SCRIM_ALPHA_LIGHT','properties.light_scrim')]:
+    bind(M,'predictive-back',GESTURE,[(name+r' = ([\d.]+)',prop)])
+bind(M,'predictive-back',GESTURE,[(r'ClosingTranslationY = (\d+)\.dp','properties.drop_dp'),(r'WindowMargin = (\d+)\.dp','properties.margin_dp'),(r'pow\((3\.4)f','properties.drop_power')])
+bind(DESK,'search-reveal',SEARCH,[(r'collapsedSize = (32)','properties.default_size_px'),(r'Search size=\{(14)','properties.default_icon_px'),
+    (r'width: maxWidth, transition: \{ duration: animated \? (0\.3)','timing.duration_ms.width',1000),
+    (r'delay: animated \? (0\.3)','timing.delay_ms.button_return',1000),(r'duration: animated \? (0\.1)','timing.duration_ms.button',1000)])
+bind(D,'step-out',UI+'StepOut.kt',[
+    (r'OutPull = (\d+)\.dp','properties.pull_dp'),(r'OutBoxCorner = (\d+)\.dp','properties.box_corner_dp'),
+    (r'OutFillet = (\d+)\.dp','properties.fillet_dp'),(r'rim = with\(density\) \{ (1\.4)','properties.stroke_dp'),
+    (r'Motion.sp\((0\.8)f, 380f','timing.spring.damping_ratio'),(r'Motion.sp\(0\.8f, (380)f','timing.spring.stiffness'),
+    (r'Motion.ms\((260) \+ i','timing.delay_ms.first'),(r'260 \+ i \* (55)','timing.delay_ms.step'),
+    (r'a.animateTo\(1f, Motion.tw\((220)','timing.duration_ms.item'),(r'edge.animateTo\(rest, Motion.tw\((240)','timing.duration_ms.edge_out'),
+    (r'presence.animateTo\(0f, Motion.tw\((160)','timing.duration_ms.with_page')])
+bind('lilt','cursor-leap','ui/cursor.go',[(r'leapHeight = (3)','properties.bump'),(r'leapGrow\s+= (2)','properties.grow')])
 for f in ROOT.glob('projects/lilt/animations/*/spec.json'):
     spec=load(f)
     slug=f.parent.name
@@ -210,7 +275,8 @@ for slug,pattern,pointer,scale in [
 evidence=[]
 for binding in bindings:
     pid,slug,path,pattern,pointer,*factor=binding
-    source=(WORK/manifests[pid]['source_snapshot']/path).read_text(encoding='utf-8-sig')
+    owner=load(ROOT/f'projects/{pid}/animations/{slug}/spec.json')['sources'][0]['commit']
+    source=(snapshot(pid,owner)/path).read_text(encoding='utf-8-sig')
     match=re.search(pattern,source)
     check(match is not None,'Missing numeric evidence '+pid+'/'+slug+': '+pattern)
     if not match:continue
@@ -218,7 +284,7 @@ for binding in bindings:
     for k in pointer.split('.'):actual=actual[int(k)] if isinstance(actual,list) else actual[k]
     expected=float(match.group(1))*(factor[0] if factor else 1)
     check(actual==expected,'Parameter differs '+pid+'/'+slug+'/'+pointer)
-    evidence.append(dict(project=pid,animation=slug,source_path=path,line=source[:match.start(1)].count('\n')+1,pattern=pattern,spec_pointer=pointer,value=actual))
+    evidence.append(dict(project=pid,animation=slug,source_commit=owner,source_path=path,line=source[:match.start(1)].count('\n')+1,pattern=pattern,spec_pointer=pointer,value=actual))
 # Check delegated values were not filled with guessed numbers.
 for pid,slug in [('mihon','shared-axis-navigation'),('cherry-studio-app','image-zoom'),('cherry-studio-app','native-bottom-sheet'),('cherry-studio','smooth-scroll')]:
     spec=load(ROOT/f'projects/{pid}/animations/{slug}/spec.json')
@@ -311,6 +377,7 @@ for row in preview:
     url=ONLINE+code
     check(r.get('preview_url')==url and f'[{label}]({url})' in md and f'[文件](../../{path})' in md and label in article and url in article,'Missing numbered link '+key)
     if row['type']=='animation':
+        check(r['source_commit']==spec['sources'][0]['commit'],'Wrong motion commit '+key)
         clip=clips[code]
         gif=clip['path']
         check(gif==f'previews/{pid}/{code}.gif' and gif==r['recording_path'] and gif in r['documents'],'GIF missing from catalog '+key)
@@ -325,7 +392,7 @@ for row in preview:
     verify_digest(ROOT/path,test['sha256'])
     if '/preview/' in path:
         ex=load((ROOT/path).with_name('example.json'))
-        check(ex['animation_id']==key and ex['sources']==spec['sources'] and ex['upstream_commit']==manifests[pid]['commit'],'Wrong motion study source '+key)
+        check(ex['animation_id']==key and ex['sources']==spec['sources'] and ex['upstream_commit']==spec['sources'][0]['commit'],'Wrong motion study source '+key)
         check(ex['id'] in r['related_resource_ids'] and ex['visual_runtime_verified'] and ex['runtime_scope'],'Missing motion study verification '+key)
 checks['numbered_previews']=dict(projects=len(manifests),animated_gifs=len(clips),pages_routes=captures['pages_routes'],codes=len(registry),unique_html_files=len({r['path'] for r in preview}),
     dedicated_animation_pages=sum('/preview/' in r['path'] for r in preview),scope='local index, paths, aliases, SHA-256 and recorded Chromium interaction checks')

@@ -28,6 +28,17 @@
   "properties": {
     "default_size": 208,
     "frame_delta_cap_ms": 64,
+    "axis_before_normalization": [
+      1,
+      0.55
+    ],
+    "beam_decay": [
+      5,
+      30,
+      260
+    ],
+    "phase_ramp": 0.12,
+    "sparkle_threshold": 0.985,
     "clock_wrap_seconds": 1200,
     "shader_uniforms": [
       "uResolution",

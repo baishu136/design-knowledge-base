@@ -56,17 +56,17 @@ svg{flex:none;vertical-align:middle}
 .sample h2{margin:4px 0 16px}.sample p{margin-block:8px}
 #act{min-width:112px}
 
-#foil{width:min(208px,86%);aspect-ratio:1;border-radius:22%;position:relative;overflow:hidden;background:repeating-linear-gradient(130deg,#ffffff36 0 1px,transparent 1px 4px),conic-gradient(from 140deg,#afd4ed,#ffdab6,#fad0fa,#bfedff,#c9f6d9,#afd4ed);box-shadow:0 14px 28px #32405b24}
-#foil i{position:absolute;inset:0;background:linear-gradient(116deg,transparent 22%,#fff9 44%,white 49%,#ffffff9c 56%,transparent 78%)}
+#foil{width:min(208px,86%);aspect-ratio:1;border-radius:18px;overflow:hidden;background:#ededed;border:1px solid var(--line)}
+#foil.dark{background:#202020}#foil canvas{display:block;width:100%;height:100%}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 <main>
-<header><div><div class="brand">Cherry Studio Mobile</div><h1>图片生成珠光 Shader（1612）</h1><p>暂停或继续珠光扫过，观察高光的位置。</p></div>
+<header><div><div class="brand">Cherry Studio Mobile</div><h1>图片生成珠光 Shader（1612）</h1><p>暂停高光或切换深浅底色，比较珠光、光谱条纹与闪点。</p></div>
 <button id="reset" title="重置演示"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6 M3 10a9 9 0 1 1 2 8"/></svg>重置</button></header>
-<div class="stage"><div id="foil"><i></i></div></div><div class="tools"><button class="action" id="act">暂停</button></div>
+<div class="stage"><div id="foil" role="progressbar" aria-label="生成图像"><canvas width="208" height="208"></canvas></div></div><div class="tools"><label><input type="checkbox" id="night">深色底</label><button class="action" id="act">暂停</button></div>
 <output role="status" id="status" aria-live="polite"></output>
 <details><summary>独立 Web 演示 · 实现差异与来源</summary>
-<p>独立 Web 重写。用 CSS 细纹和渐变近似 Shader，不包含 Skia 噪声、纹理和设备负载。保留周期和 delta 上限。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 AGPL-3.0。</p>
+<p>独立 Web 重写。按固定规格用 Canvas 2D 重建光场。独立噪声种子、208 方形采样和 sRGB 色彩近似，未运行 Skia。暂停用于检查当前帧，减少动态时不绘制光层。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 AGPL-3.0。</p>
 <p><a href="https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/packages/ui/src/components/loading/image-generation-loader.tsx#L106" target="_blank" rel="noopener">cherry-studio-app.animation.foil-loader · e6d157d2ea60 ↗</a></p></details>
 </main>
 <script>
@@ -108,14 +108,40 @@ let running=true;
 act.onclick=()=>{running=!running;stage.classList.toggle('paused',!running);act.textContent=running?'暂停':'继续';say(running?'继续播放':'已暂停')};
 say(motion.matches?'减少动态 · 静态显示':'循环播放');
 
+const canvas=$('#foil canvas'),ctx=canvas.getContext('2d'),N=208,buf=ctx.createImageData(N,N);
 let time=0,last=0,job;
-function frame(t){
-  time=(time+Math.min(t-last,64))%1200000;last=t;
-  const x=time%2400/2400,p=(x+x*x*(3-2*x))/2;
-  $('#foil i').style.transform='translateX('+(p*200-100)+'%)';
-  job=requestAnimationFrame(frame);
+const smooth=v=>{const u=clamp(v,0,1);return u*u*(3-2*u)};
+const lightAxis=1/Math.hypot(1,.55),span=lightAxis*.775+.35;
+const fields=Array.from({length:5},()=>new Float32Array(N*N));
+const [across,along,grain,base,lines]=fields;
+for(let i=0;i<N*N;i++){
+  const x=(i%N+.5)/N-.5,y=(Math.floor(i/N)+.5)/N-.5;
+  along[i]=(y-.55*x)*lightAxis;across[i]=(x+.55*y)*lightAxis+.06*along[i]**2;
+  base[i]=x*.45+y*.3;lines[i]=14*(.9*x-.42*y);
+  const rnd=(Math.imul(i+91,2654435761)>>>0)/4294967296;grain[i]=smooth((rnd-.985)/.015);
 }
-function restart(){cancelAnimationFrame(job);last=performance.now();if(running&&!motion.matches&&!document.hidden)job=requestAnimationFrame(frame)}
+const spectrum=Array.from([0,.33,.67],phase=>Float32Array.from({length:2048},(_,i)=>127.5*(1+Math.cos(2*Math.PI*(i/2048+phase)))));
+function draw(){
+  if(motion.matches){ctx.clearRect(0,0,N,N);return}
+  const t=time%2400/2400,e=(t+smooth(t))/2,pos=span*(2*e-1),gate=smooth(t/.12)*smooth((1-t)/.12);
+  const dark=$('#night').checked,bg=dark?32:237,drift=.08*Math.sin(2*Math.PI*t);
+  for(let i=0;i<N*N;i++){
+    const r=(across[i]-pos)**2,spot=Math.exp(-2.5*(along[i]+.4*(e-.5))**2);
+    const wash=gate*Math.exp(-5*r),band=gate*Math.exp(-30*r),core=gate*Math.exp(-260*r);
+    const pearl=(dark?.1:.2)*(.4+.6*wash),line=(dark?.32:.5)*band*(.5+.5*spot);
+    const bright=Math.min(1,core*(dark?.65:.8)*(.3+.7*spot)+wash*(dark?.06:.1)+.7*grain[i]*band);
+    const a=Math.floor(2048*(base[i]+drift))&2047,b=Math.floor(2048*(lines[i]+2*pos))&2047;
+    for(let j=0;j<3;j++){
+      const p=bg+(spectrum[j][a]-bg)*pearl,f=p+(spectrum[j][b]-p)*line;
+      buf.data[i*4+j]=f+(255-f)*bright;
+    }
+    buf.data[i*4+3]=255;
+  }
+  ctx.putImageData(buf,0,0);
+}
+function frame(t){time=(time+clamp(t-last,0,64))%1200000;last=t;draw();job=requestAnimationFrame(frame)}
+function restart(){cancelAnimationFrame(job);last=performance.now();draw();if(running&&!motion.matches&&!document.hidden)job=requestAnimationFrame(frame)}
+$('#night').onchange=e=>{$('#foil').classList.toggle('dark',e.target.checked);draw()};
 act.addEventListener('click',restart);motion.addEventListener('change',restart);document.addEventListener('visibilitychange',restart);restart();
 </script>
 </html>

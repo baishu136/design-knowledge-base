@@ -13,7 +13,7 @@
   "upstream_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
   "upstream_license": "GPL-3.0",
   "scope": "拖动速度滑杆或暂停主题色变化。",
-  "differences": "独立 Web 重写。按 3 度量化和 60 度偏移绘制局部色样，HSL 代替上游配色生成与对比度修正。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "differences": "独立 Web 重写。按 3 度量化和 60 度偏移绘制局部色样，使用 HSV 原始色对，未加入调色板的可读性修正。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
   "requirements": "本地打开 demo.html，使用现代浏览器。",
   "verification": [
     "original-reimplementation",

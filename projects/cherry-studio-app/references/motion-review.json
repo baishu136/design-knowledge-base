@@ -1,0 +1,790 @@
+{
+  "project": "cherry-studio-app",
+  "version": {
+    "date": "2026-12-14",
+    "branch": "main",
+    "commit": "905e795884ae816040b55c0031b11c92b4407d87",
+    "commit_date": "2026-12-12T11:31:33Z",
+    "baseline": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+    "source_snapshot": "source-repositories/review-20261214/cherry-studio-app-905e795884ae",
+    "verified_blobs": 6378,
+    "archive_sha256": "7ee38255fe89e6530e14cb72823ca00b2ebbf864c9f24d9be845bfc28e107323",
+    "package_version": "0.7.1",
+    "version_url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/package.json"
+  },
+  "method": "新快照按 Git 树校验 6378 个文件，复核所引文件的 SHA-256，根许可文本与基线一致。",
+  "animations": [
+    {
+      "code": "1611",
+      "id": "cherry-studio-app.animation.effort-slider",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "added": false,
+      "files": [
+        {
+          "path": "src/frontend/features/chat/components/ChatInput/effortSlider/hooks/useEffortSliderGesture.ts",
+          "source_sha256": "43e9b3720615684b68f4d18d62bc3806109b07919f1ff21b73de81892009684a",
+          "review_sha256": "c279a4414af88f02b79638ad9b9a9983f729893819f326d13f5e1e8214909f1b",
+          "status": "changed",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/src/frontend/features/chat/components/ChatInput/effortSlider/hooks/useEffortSliderGesture.ts"
+        },
+        {
+          "path": "src/frontend/features/chat/components/ChatInput/effortSlider/utils/constants.ts",
+          "source_sha256": "0f1bbfe3e73e54b0838d47b8620d4e4b43b300400547fc01121be4d9d490843a",
+          "review_sha256": "0f1bbfe3e73e54b0838d47b8620d4e4b43b300400547fc01121be4d9d490843a",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/src/frontend/features/chat/components/ChatInput/effortSlider/utils/constants.ts"
+        },
+        {
+          "path": "src/frontend/features/chat/components/ChatInput/effortSlider/utils/effortSliderMath.ts",
+          "source_sha256": "6318e54e6addb11d5ec7a39c45c397b4c34ca056c1c19fbac03a7dd796067f89",
+          "review_sha256": "6318e54e6addb11d5ec7a39c45c397b4c34ca056c1c19fbac03a7dd796067f89",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/src/frontend/features/chat/components/ChatInput/effortSlider/utils/effortSliderMath.ts"
+        }
+      ],
+      "review": "磁吸按半档半径的 smoothstep 重写。基线跨档即提交，新版 seek 只通知档位，finish 在成功释放后提交。演示可切换提交策略。"
+    },
+    {
+      "code": "1612",
+      "id": "cherry-studio-app.animation.foil-loader",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "added": false,
+      "files": [
+        {
+          "path": "packages/ui/src/components/loading/image-generation-loader.tsx",
+          "source_sha256": "ada8e3ba691520f1585da2c89499cb1f52d22d947b38589bca2ee172fee63654",
+          "review_sha256": "45d4f720da4a85d528f11126e9c181e4f38df906184e7fa11535370d0c3b6724",
+          "status": "changed",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/components/loading/image-generation-loader.tsx"
+        },
+        {
+          "path": "packages/ui/src/components/loading/image-generation-loader-effect.ts",
+          "source_sha256": "ebc9fbaef0070792382ab6b207af2b15af275f834ef9de59aab520fa08741465",
+          "review_sha256": "ebc9fbaef0070792382ab6b207af2b15af275f834ef9de59aab520fa08741465",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/components/loading/image-generation-loader-effect.ts"
+        }
+      ],
+      "review": "保留 2400 ms 周期与时间步上限。重建方向、三段光场、条纹与闪点，噪声和色域由 Canvas 近似。"
+    },
+    {
+      "code": "1613",
+      "id": "cherry-studio-app.animation.image-zoom",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "added": false,
+      "files": [
+        {
+          "path": "src/frontend/components/ArtifactPreview/components/ArtifactImageViewer/ZoomableImage.tsx",
+          "source_sha256": "7c64f671a314517ddb7ec38917c85eb22b877a040505d4f042b006e6483ff016",
+          "review_sha256": "e6ee885cacf01b0e5b048da6278419bf3d8eef671bf5598e65e92f9dfd8d145a",
+          "status": "changed",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/src/frontend/components/ArtifactPreview/components/ArtifactImageViewer/ZoomableImage.tsx"
+        }
+      ],
+      "review": "补充双指及平移边界。基线 withTiming 未声明时长。新版 useImageZoom 拆出 240 ms timing 和 300 ms 回弹，示例按基线交互。"
+    },
+    {
+      "code": "1614",
+      "id": "cherry-studio-app.animation.menu-panel",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "added": false,
+      "files": [
+        {
+          "path": "packages/ui/src/motion.ts",
+          "source_sha256": "9cc56aafbd4d19addf5cfb02c994772a64bfec82005bb2cc20f5c151dd4d71e5",
+          "review_sha256": "71ecd52f4fa69243d338d98e83cc01e0971ce154b3795e73971d85bbe6a78e9f",
+          "status": "changed",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/motion.ts"
+        },
+        {
+          "path": "packages/ui/src/components/menu/menu-motion.ts",
+          "source_sha256": "bbb8f939624241d81370e80d59034841d172f0d8c3faff02dafbfd0d020d8406",
+          "review_sha256": "bbb8f939624241d81370e80d59034841d172f0d8c3faff02dafbfd0d020d8406",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/components/menu/menu-motion.ts"
+        },
+        {
+          "path": "packages/ui/src/components/menu/use-menu-motion.ts",
+          "source_sha256": "ec677b3115901b63f773e05f4ef0b9394af2406cac0049eebdd5dc8b87a165b2",
+          "review_sha256": "7c348bb2a9c6d8a54768b95372dcfe25f1e44cca33d43fbefc76c18a1f1ff0b8",
+          "status": "changed",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/components/menu/use-menu-motion.ts"
+        },
+        {
+          "path": "packages/ui/src/components/menu/menu-panel.tsx",
+          "source_sha256": "cd2ba65852f7086ae226df55533f0d0646e04bc8ac103a624036dd6975253920",
+          "review_sha256": "7a458d76aaaddcaff2d324aad668bec79be50ad8f9a1b1821f1ef818a4f406c0",
+          "status": "changed",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/components/menu/menu-panel.tsx"
+        },
+        {
+          "path": "packages/ui/src/components/menu/menu-content.tsx",
+          "source_sha256": "44a30a47efd31a48cfa81428c689026e7c1f943c1855a85f6fc1f8de8c7c82c8",
+          "review_sha256": "c2a110fb6cdda34b28fd4cae7f9e26fbc8abf0644c0517b46ae2c6cfec2c1b37",
+          "status": "changed",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/components/menu/menu-content.tsx"
+        }
+      ],
+      "review": "核对展开与收回使用不同缓动，面板定位及系统触觉仍由宿主决定。"
+    },
+    {
+      "code": "1615",
+      "id": "cherry-studio-app.animation.native-bottom-sheet",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "added": false,
+      "files": [
+        {
+          "path": "packages/ui/src/components/bottom-sheet/bottom-sheet.tsx",
+          "source_sha256": "8e7b9252db415e9877b1d0c8198d4b56c7c2fbfcbd557034d7cc3ad2ddc917c2",
+          "review_sha256": "6637781ab76708c78840364790df39d042f1090e93ba1d63084e0f15952b8dc7",
+          "status": "changed",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/components/bottom-sheet/bottom-sheet.tsx"
+        }
+      ],
+      "review": "底部吸附的真实结算时长由依赖决定。浏览器不能覆盖原生嵌套滚动争用。"
+    },
+    {
+      "code": "1616",
+      "id": "cherry-studio-app.animation.rotating-text",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "added": false,
+      "files": [
+        {
+          "path": "packages/ui/src/motion.ts",
+          "source_sha256": "9cc56aafbd4d19addf5cfb02c994772a64bfec82005bb2cc20f5c151dd4d71e5",
+          "review_sha256": "71ecd52f4fa69243d338d98e83cc01e0971ce154b3795e73971d85bbe6a78e9f",
+          "status": "changed",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/motion.ts"
+        },
+        {
+          "path": "packages/ui/src/components/text-animation/text-animation.tsx",
+          "source_sha256": "7ccb490cfe0205252f5b7dd4ed46e68fbeab9cee12da2d8d0bb0f9bd2cc22fa2",
+          "review_sha256": "7ccb490cfe0205252f5b7dd4ed46e68fbeab9cee12da2d8d0bb0f9bd2cc22fa2",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/components/text-animation/text-animation.tsx"
+        }
+      ],
+      "review": "由临界阻尼近似改为 k=248、c=31.5、m=1 的双实根解。600 ms 只限定采样窗口。"
+    },
+    {
+      "code": "1617",
+      "id": "cherry-studio-app.animation.icon-swap",
+      "source_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "added": true,
+      "files": [
+        {
+          "path": "src/frontend/features/chat/components/ChatWorkspace/components/ActionIconMorph.tsx",
+          "source_sha256": "7748ad3767a23c6ada68d4c948ee5d183acc7e128197a9175a9028366c94e566",
+          "review_sha256": "7748ad3767a23c6ada68d4c948ee5d183acc7e128197a9175a9028366c94e566",
+          "status": "supplement",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/src/frontend/features/chat/components/ChatWorkspace/components/ActionIconMorph.tsx"
+        },
+        {
+          "path": "packages/ui/src/motion.ts",
+          "source_sha256": "71ecd52f4fa69243d338d98e83cc01e0971ce154b3795e73971d85bbe6a78e9f",
+          "review_sha256": "71ecd52f4fa69243d338d98e83cc01e0971ce154b3795e73971d85bbe6a78e9f",
+          "status": "supplement",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/motion.ts"
+        }
+      ],
+      "review": "外框与命中区固定，替换字形从 85% 弹入。透明度封顶后，大小仍可越过 100%。"
+    },
+    {
+      "code": "1618",
+      "id": "cherry-studio-app.animation.avatar-quota",
+      "source_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "added": true,
+      "files": [
+        {
+          "path": "src/frontend/appShell/cloud/CloudAvatarRing.tsx",
+          "source_sha256": "86aa3ed7067c77e4130900769f2bf1e93936936d000701afe8ac3f678269b79d",
+          "review_sha256": "86aa3ed7067c77e4130900769f2bf1e93936936d000701afe8ac3f678269b79d",
+          "status": "supplement",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/src/frontend/appShell/cloud/CloudAvatarRing.tsx"
+        },
+        {
+          "path": "packages/ui/src/motion.ts",
+          "source_sha256": "71ecd52f4fa69243d338d98e83cc01e0971ce154b3795e73971d85bbe6a78e9f",
+          "review_sha256": "71ecd52f4fa69243d338d98e83cc01e0971ce154b3795e73971d85bbe6a78e9f",
+          "status": "supplement",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/motion.ts"
+        }
+      ],
+      "review": "装饰环上短高光只掠过一次。数据到达后装饰层淡去，同一圈线退到剩余额度。"
+    }
+  ],
+  "candidates": [
+    {
+      "path": "packages/ui/src/components/bottom-tab-bar/bottom-tab-bar.ios.tsx",
+      "hits": 43
+    },
+    {
+      "path": "packages/ui/src/components/composer/components/composer-editor.tsx",
+      "hits": 28
+    },
+    {
+      "path": "packages/ui/src/components/composer/components/composer-dock.tsx",
+      "hits": 26
+    },
+    {
+      "path": "packages/ui/src/components/bottom-sheet/bottom-sheet.tsx",
+      "hits": 25
+    },
+    {
+      "path": "src/frontend/appShell/navigationShell/MainTabsNavigator/MainTabsNavigator.ios.tsx",
+      "hits": 25
+    },
+    {
+      "path": "src/frontend/features/chat/components/ChatWorkspace/components/ChatArtifactsDrawer/ChatArtifactsDrawer.tsx",
+      "hits": 25
+    },
+    {
+      "path": "src/frontend/features/chat/components/ChatWorkspace/components/ChatTurnDirectory.tsx",
+      "hits": 25
+    },
+    {
+      "path": "src/frontend/appShell/navigationShell/NavTabStrip.tsx",
+      "hits": 24
+    },
+    {
+      "path": "src/frontend/appShell/cloud/CloudAvatarRing.tsx",
+      "hits": 23
+    },
+    {
+      "path": "src/frontend/features/chat/components/ChatWorkspace/components/ExpandedAnswer.tsx",
+      "hits": 23
+    },
+    {
+      "path": "packages/ui/src/components/composer/components/morph-menu/morph-menu.tsx",
+      "hits": 21
+    },
+    {
+      "path": "packages/ui/src/components/sortable/sortable-root.tsx",
+      "hits": 21
+    },
+    {
+      "path": "packages/ui/src/components/scroll-to-bottom-button/components/scroll-to-bottom-button.tsx",
+      "hits": 17
+    },
+    {
+      "path": "src/frontend/components/Message/list/useMessageListScrollController.ts",
+      "hits": 16
+    },
+    {
+      "path": "src/frontend/components/PaintingInput/PaintingSettingsBottomSheet.tsx",
+      "hits": 16
+    },
+    {
+      "path": "src/frontend/features/chat/components/ChatInput/components/ChatInputEffortOverlay.tsx",
+      "hits": 16
+    },
+    {
+      "path": "src/frontend/features/chat/components/ChatWorkspace/components/ActionIconMorph.tsx",
+      "hits": 16
+    },
+    {
+      "path": "src/frontend/features/paintings/components/PaintingBoardWorkspace.tsx",
+      "hits": 16
+    },
+    {
+      "path": "src/frontend/components/Message/parts/tools/DesktopTaskPipPart.tsx",
+      "hits": 15
+    },
+    {
+      "path": "src/frontend/components/ModelPicker/components/ModelPickerFastScroller.tsx",
+      "hits": 15
+    },
+    {
+      "path": "src/frontend/hooks/useCanvasCamera.ts",
+      "hits": 15
+    },
+    {
+      "path": "src/frontend/hooks/useImageZoom.ts",
+      "hits": 15
+    },
+    {
+      "path": "packages/ui/src/components/disclosure/disclosure-content.tsx",
+      "hits": 14
+    },
+    {
+      "path": "packages/ui/src/components/image-editor/image-crop-canvas.tsx",
+      "hits": 14
+    },
+    {
+      "path": "packages/ui/src/components/selection-indicator/selection-indicator.tsx",
+      "hits": 14
+    },
+    {
+      "path": "src/frontend/features/onboarding/components/OnboardingPage/OnboardingPage.tsx",
+      "hits": 14
+    },
+    {
+      "path": "packages/ui/src/components/loading/dot-matrix-base.tsx",
+      "hits": 13
+    },
+    {
+      "path": "src/backend/data/services/utils/orderKey.ts",
+      "hits": 13
+    },
+    {
+      "path": "src/frontend/appShell/sidebar/components/SidebarBranchScrollView.tsx",
+      "hits": 13
+    },
+    {
+      "path": "src/frontend/appShell/sidebar/components/SidebarConversationList.tsx",
+      "hits": 13
+    },
+    {
+      "path": "packages/ui/src/components/button/use-tactile-press.ts",
+      "hits": 12
+    },
+    {
+      "path": "packages/ui/src/components/input/input.tsx",
+      "hits": 12
+    },
+    {
+      "path": "packages/ui/src/components/sortable/sortable-item.tsx",
+      "hits": 12
+    },
+    {
+      "path": "src/frontend/appShell/navigationShell/FloatingDragOverlay.tsx",
+      "hits": 12
+    },
+    {
+      "path": "src/frontend/appShell/recovery/StartupMigrationScreen.tsx",
+      "hits": 12
+    },
+    {
+      "path": "src/frontend/appShell/speechPlayback/SpeechPlaybackOverlay.tsx",
+      "hits": 12
+    },
+    {
+      "path": "src/frontend/appShell/speechPlayback/SpeechWaveform.tsx",
+      "hits": 12
+    },
+    {
+      "path": "packages/ui/src/components/chip/chip.tsx",
+      "hits": 11
+    },
+    {
+      "path": "packages/ui/src/components/disclosure/disclosure-chevron.tsx",
+      "hits": 11
+    },
+    {
+      "path": "src/frontend/appShell/sidebar/components/Sidebar.tsx",
+      "hits": 11
+    },
+    {
+      "path": "src/frontend/appShell/sidebar/components/SidebarSessionBranch.tsx",
+      "hits": 11
+    },
+    {
+      "path": "src/frontend/features/chat/components/ChatInput/effortSlider/components/EffortSliderTrack.tsx",
+      "hits": 11
+    },
+    {
+      "path": "src/frontend/features/chat/voice/ChatInputPrimaryAction.tsx",
+      "hits": 11
+    },
+    {
+      "path": "src/frontend/features/settings/provider/detail/components/ProviderDetailHeaderTitle.tsx",
+      "hits": 11
+    },
+    {
+      "path": "packages/ui/src/components/button/button.tsx",
+      "hits": 10
+    },
+    {
+      "path": "packages/ui/src/components/composer/components/composer-expansion.tsx",
+      "hits": 10
+    },
+    {
+      "path": "src/frontend/appShell/navigationShell/FloatingNavDock.tsx",
+      "hits": 10
+    },
+    {
+      "path": "src/frontend/appShell/navigationShell/VerticalNavRail.tsx",
+      "hits": 10
+    },
+    {
+      "path": "src/frontend/features/paintings/components/PaintingFocusCanvas.tsx",
+      "hits": 10
+    },
+    {
+      "path": "src/frontend/features/settings/provider/detail/components/ProviderDetailConfigPanel.tsx",
+      "hits": 10
+    },
+    {
+      "path": "packages/ui/src/components/composer/components/composer-send.tsx",
+      "hits": 9
+    },
+    {
+      "path": "packages/ui/src/components/menu/anchored-menu-surface.tsx",
+      "hits": 9
+    },
+    {
+      "path": "packages/ui/src/components/shimmer-text/shimmer-text.tsx",
+      "hits": 9
+    },
+    {
+      "path": "src/backend/services/file/modelImageProcessor.ts",
+      "hits": 9
+    },
+    {
+      "path": "src/frontend/appShell/sidebar/components/SidebarFooter.tsx",
+      "hits": 9
+    },
+    {
+      "path": "src/frontend/features/chat/components/ConversationInteractionDock/InteractionDockPrimitives.tsx",
+      "hits": 9
+    },
+    {
+      "path": "src/frontend/components/Message/MessageList.tsx",
+      "hits": 8
+    },
+    {
+      "path": "src/frontend/features/chat/components/ChatWorkspace/components/ChatComposerClearance.tsx",
+      "hits": 8
+    },
+    {
+      "path": "packages/ui/src/components/composer/components/composer-action.tsx",
+      "hits": 7
+    },
+    {
+      "path": "packages/ui/src/components/composer/components/composer-pill.tsx",
+      "hits": 7
+    },
+    {
+      "path": "packages/ui/src/components/menu/menu-panel.tsx",
+      "hits": 7
+    },
+    {
+      "path": "packages/ui/src/components/tabs/tabs.ios.tsx",
+      "hits": 7
+    },
+    {
+      "path": "src/frontend/features/chat/components/ChatWorkspace/components/ChatMessage.tsx",
+      "hits": 7
+    },
+    {
+      "path": "src/frontend/hooks/useBreathingOpacity.ts",
+      "hits": 7
+    },
+    {
+      "path": "packages/ui/src/components/icon-picker-bottom-sheet/icon-picker-grid-row.tsx",
+      "hits": 6
+    },
+    {
+      "path": "packages/ui/src/components/info-popover/info-popover.tsx",
+      "hits": 6
+    },
+    {
+      "path": "packages/ui/src/components/switch/switch-control/switch-control.tsx",
+      "hits": 6
+    },
+    {
+      "path": "src/frontend/appShell/sidebar/components/SidebarBody.tsx",
+      "hits": 6
+    },
+    {
+      "path": "src/frontend/components/ArtifactPreview/components/ArtifactImageViewer/ZoomableImage.tsx",
+      "hits": 6
+    },
+    {
+      "path": "src/frontend/components/Composer/hooks/useComposerPresentation.ts",
+      "hits": 6
+    },
+    {
+      "path": "src/frontend/features/chat/components/ChatInput/effortSlider/hooks/useEffortSliderGesture.ts",
+      "hits": 6
+    },
+    {
+      "path": "src/frontend/features/chat/components/ChatScreenFrame.tsx",
+      "hits": 6
+    },
+    {
+      "path": "src/frontend/features/chat/components/ChatWorkspace/components/ChatTranscriptEdgeScrims.tsx",
+      "hits": 6
+    },
+    {
+      "path": "src/frontend/features/chat/components/ChatWorkspace/translation/MessageTranslation.tsx",
+      "hits": 6
+    },
+    {
+      "path": "src/frontend/features/chat/voice/DictationStatus.tsx",
+      "hits": 6
+    },
+    {
+      "path": "src/frontend/features/onboarding/components/LogoDraw/hooks/useLogoDrawProgress.ts",
+      "hits": 6
+    },
+    {
+      "path": "packages/ui/src/components/sortable/use-sortable-scroll-controller.ts",
+      "hits": 5
+    },
+    {
+      "path": "src/frontend/features/chat/components/ChatWorkspace/components/ChatInitialRenderCover.tsx",
+      "hits": 5
+    },
+    {
+      "path": "src/frontend/features/settings/provider/ProviderListScreen.tsx",
+      "hits": 5
+    },
+    {
+      "path": "src/frontend/features/settings/provider/detail/ProviderDetailScreen.tsx",
+      "hits": 5
+    },
+    {
+      "path": "jest.setup.ts",
+      "hits": 4
+    },
+    {
+      "path": "packages/ui/src/components/loading/image-generation-loader.tsx",
+      "hits": 4
+    },
+    {
+      "path": "packages/ui/src/components/menu/use-menu-motion.ts",
+      "hits": 4
+    },
+    {
+      "path": "packages/ui/src/components/message-part/components/message-part-text-body.tsx",
+      "hits": 4
+    },
+    {
+      "path": "src/frontend/appShell/sidebar/SidebarSelectionProvider.tsx",
+      "hits": 4
+    },
+    {
+      "path": "src/frontend/components/ModelPicker/components/ModelPickerList.tsx",
+      "hits": 4
+    },
+    {
+      "path": "src/frontend/components/Selection/SelectionToolbar/InlineSelectionToolbar.tsx",
+      "hits": 4
+    },
+    {
+      "path": "src/frontend/features/chat/quotes/MessageQuoteHighlight.tsx",
+      "hits": 4
+    },
+    {
+      "path": "src/frontend/features/chat/remote/RemoteSessionSheet.tsx",
+      "hits": 4
+    },
+    {
+      "path": "src/frontend/features/chat/voice/DictationCancelAction.tsx",
+      "hits": 4
+    },
+    {
+      "path": "src/frontend/features/chat/voice/slotMotion.ts",
+      "hits": 4
+    },
+    {
+      "path": "src/frontend/features/paintings/components/PaintingBoardOverview.tsx",
+      "hits": 4
+    },
+    {
+      "path": "eslint.config.js",
+      "hits": 3
+    },
+    {
+      "path": "src/frontend/appShell/sharing/preview/utils/htmlCaptureScript.ts",
+      "hits": 3
+    },
+    {
+      "path": "src/frontend/appShell/sidebar/hooks/useCloseDrawerForNavigation.ts",
+      "hits": 3
+    },
+    {
+      "path": "src/frontend/features/chat/components/ChatWorkspace/components/MessageAnswerCards.tsx",
+      "hits": 3
+    },
+    {
+      "path": "packages/ui/src/components/input/use-auto-focus.ts",
+      "hits": 2
+    },
+    {
+      "path": "packages/ui/src/motion-preferences.ts",
+      "hits": 2
+    },
+    {
+      "path": "packages/ui/src/motion.ts",
+      "hits": 2
+    },
+    {
+      "path": "src/frontend/appShell/observability/StartupInteractiveMarker.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/frontend/appShell/sharing/preview/utils/imageCaptureScripts.ts",
+      "hits": 2
+    },
+    {
+      "path": "src/frontend/features/onboarding/components/LogoDraw/components/LogoDrawAnimation.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/frontend/hooks/useNextFrame.ts",
+      "hits": 2
+    },
+    {
+      "path": "src/frontend/hooks/useResetScrollOnChange.ts",
+      "hits": 2
+    },
+    {
+      "path": "jest.config.js",
+      "hits": 1
+    },
+    {
+      "path": "packages/ui/src/components/bottom-tab-bar/bottom-tab-bar-lens-frame/bottom-tab-bar-lens-frame.ios.tsx",
+      "hits": 1
+    },
+    {
+      "path": "packages/ui/src/components/bottom-tab-bar/bottom-tab-bar-lens-frame/bottom-tab-bar-lens-frame.types.ts",
+      "hits": 1
+    },
+    {
+      "path": "packages/ui/src/components/image-editor/image-editor.tsx",
+      "hits": 1
+    },
+    {
+      "path": "packages/ui/src/components/menu/use-menu-state.ts",
+      "hits": 1
+    },
+    {
+      "path": "packages/ui/src/components/sortable/sortable-context.tsx",
+      "hits": 1
+    },
+    {
+      "path": "packages/ui/src/components/sortable/sortable.types.ts",
+      "hits": 1
+    },
+    {
+      "path": "src/backend/data/services/MobileRegistryLoader.ts",
+      "hits": 1
+    },
+    {
+      "path": "src/backend/services/file/importedImageNormalization.ts",
+      "hits": 1
+    },
+    {
+      "path": "src/bootstrap/runtime/AppBootstrapProvider.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/appShell/appUpdate/AppUpdateDialog.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/appShell/cloud/AccountAvatarMenu.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/appShell/feedback/useConversationFeedbackHint.ts",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/appShell/navigationShell/BackgroundKeyboardDismissBridge.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/appShell/navigationShell/NavigationShellProvider.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/appShell/navigationShell/state.ts",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/appShell/navigationShell/usePinDragGesture.ts",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/appShell/speechPlayback/useLiveReducedMotion.ts",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/appShell/startup/StartupRouteReadyReporter.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/appShell/startup/useStartupReadyAfterFrames.ts",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/components/Composer/components/ComposerAttachments.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/components/Message/types.ts",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/features/chat/ChatScreen.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/features/chat/components/ChatInput/components/ChatInputQueue.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/features/chat/components/ChatInput/effortSlider/components/EffortSlider.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/features/chat/components/ChatWorkspace/ChatTranscript.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/features/chat/components/ChatWorkspace/ChatWorkspace.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/features/chat/components/ConversationInteractionDock/RemoteInteractionDock.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/features/chat/components/FullScreenLayer.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/features/chat/remote/RemoteConversationBody.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/features/chat/team/TeamChatScreen.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/features/chat/voice/useDictation.ts",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/features/files/components/FileImageViewer.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/features/paintings/utils/paintingAnnotations.ts",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/features/settings/provider/components/ProviderConfiguration/hooks/useProviderApiKeySheet.ts",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/features/settings/provider/detail/components/ProviderStaleModelsBanner.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/features/skill/SkillDocumentPage.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/utils/constants.ts",
+      "hits": 1
+    },
+    {
+      "path": "src/frontend/utils/scheduling.ts",
+      "hits": 1
+    }
+  ]
+}

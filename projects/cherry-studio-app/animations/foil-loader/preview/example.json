@@ -12,8 +12,8 @@
   "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
   "upstream_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
   "upstream_license": "AGPL-3.0",
-  "scope": "暂停或继续珠光扫过，观察高光的位置。",
-  "differences": "独立 Web 重写。用 CSS 细纹和渐变近似 Shader，不包含 Skia 噪声、纹理和设备负载。保留周期和 delta 上限。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "scope": "暂停高光或切换深浅底色，比较珠光、光谱条纹与闪点。",
+  "differences": "独立 Web 重写。按固定规格用 Canvas 2D 重建光场。独立噪声种子、208 方形采样和 sRGB 色彩近似，未运行 Skia。暂停用于检查当前帧，减少动态时不绘制光层。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
   "requirements": "本地打开 demo.html，使用现代浏览器。",
   "verification": [
     "original-reimplementation",

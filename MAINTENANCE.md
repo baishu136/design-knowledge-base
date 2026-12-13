@@ -8,6 +8,12 @@
 6. 重建项目资料，运行check-examples与validate。原生平台示例要在独立宿主工程验证，禁止把源码静态验证提升为runtime。
 7. 更新示例example.json、CHANGELOG、EXECUTION-REPORT和BACKLOG；重新生成CATALOG。检查所有关联ID、路径和出处。
 
+## 补充版本
+
+本轮逐项来源见[复核表](shared/comparisons/motion-review-20261214.md)。tools/author_review.py 管理增量来源、差异和候选，tools/demos/review.py 编写新增交互。除基线快照外，还需在知识库的同级目录还原各 manifest.motion_review.source_snapshot 指向的四个只读快照。按仓库与完整提交下载，使用 motion_review.archive_sha256 及 Git 树核对文件内容，保留目录层级和行尾。元数据可直接从各项目 references/motion-review.json 读取。Lilt 和 Smooth Option Switcher 沿用基线树。
+
+复核新版本时保留旧报告与固定提交。逐条确认实际使用的来源，维护 validate.py 的数值证据，更新受影响的手势与中断用例。示例或录制工具变化后重新生成相应动图。切勿仅更新哈希来绕过校验。
+
 ## 当前结构
 
 author.py为本轮人工分析内容的可重放作者数据；build.py为通用写入与候选扫描；publish.py为索引/文档模板；validate.py为结构、路径、参数证据与来源完整性检查。每次修改生成文件，先核对对应作者入口。未来可将author数据拆为每项目文件，但不得把不同项目的规则合并。

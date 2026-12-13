@@ -13,7 +13,7 @@
   "upstream_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
   "upstream_license": "GPL-3.0",
   "scope": "从按钮位置展开到整个模拟屏。四边首次覆盖后显示完成，重置可再次体验。",
-  "differences": "独立 Web 重写。使用独立解析阻尼模型和矩形覆盖标记，圆角与配色为示意。不启动任何应用。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "differences": "独立 Web 重写。四边根据距离分别延时，以解析弹簧重建扩张。按平均进度计算背景、圆角与渐变合并。色值为示例，首次覆盖后隐藏越界部分。不启动任何应用。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
   "requirements": "本地打开 demo.html，使用现代浏览器。",
   "verification": [
     "original-reimplementation",

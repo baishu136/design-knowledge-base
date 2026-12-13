@@ -1,0 +1,766 @@
+{
+  "project": "lilt",
+  "version": {
+    "date": "2026-12-14",
+    "branch": "dev",
+    "commit": "18201d7f7afc7e713a04abd423c9406fbe20911b",
+    "commit_date": "2026-11-12T08:03:29Z",
+    "baseline": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "source_snapshot": null,
+    "verified_blobs": null,
+    "archive_sha256": null
+  },
+  "method": "GitHub 比较显示 dev 仅有 README 变化，代码哈希沿用 main。",
+  "animations": [
+    {
+      "code": "6611",
+      "id": "lilt.animation.busy-result",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "added": false,
+      "files": [
+        {
+          "path": "widget/control.go",
+          "source_sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a",
+          "review_sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/widget/control.go"
+        },
+        {
+          "path": "widget/button.go",
+          "source_sha256": "c261fc27991f6b85951d04bb10108553308b03046737b65bb656e0aaeab44158",
+          "review_sha256": "c261fc27991f6b85951d04bb10108553308b03046737b65bb656e0aaeab44158",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/widget/button.go"
+        },
+        {
+          "path": "widget/list.go",
+          "source_sha256": "b257d71b93f3c2b3c989d388dc97c508400879f85b4450a0155c14e2d3398446",
+          "review_sha256": "b257d71b93f3c2b3c989d388dc97c508400879f85b4450a0155c14e2d3398446",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/widget/list.go"
+        },
+        {
+          "path": "widget/input.go",
+          "source_sha256": "bfbf380102c48a7b8a7c9dd2a9f23a562e5058146455e3609c6f2a6f92ee56f9",
+          "review_sha256": "bfbf380102c48a7b8a7c9dd2a9f23a562e5058146455e3609c6f2a6f92ee56f9",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/widget/input.go"
+        },
+        {
+          "path": "anim/spring.go",
+          "source_sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+          "review_sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/spring.go"
+        },
+        {
+          "path": "anim/value.go",
+          "source_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "review_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/value.go"
+        },
+        {
+          "path": "anim/scheduler.go",
+          "source_sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+          "review_sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/scheduler.go"
+        },
+        {
+          "path": "ui/app.go",
+          "source_sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+          "review_sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/app.go"
+        }
+      ],
+      "review": "忙碌延迟与结果保持分开。网络响应时间为模拟输入。"
+    },
+    {
+      "code": "6612",
+      "id": "lilt.animation.chip-fill",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "added": false,
+      "files": [
+        {
+          "path": "widget/chip.go",
+          "source_sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+          "review_sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/widget/chip.go"
+        },
+        {
+          "path": "anim/spring.go",
+          "source_sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+          "review_sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/spring.go"
+        },
+        {
+          "path": "anim/value.go",
+          "source_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "review_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/value.go"
+        },
+        {
+          "path": "anim/scheduler.go",
+          "source_sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+          "review_sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/scheduler.go"
+        },
+        {
+          "path": "ui/app.go",
+          "source_sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+          "review_sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/app.go"
+        }
+      ],
+      "review": "填充进度使用 ChipSpring，Response 不作为结束时间。"
+    },
+    {
+      "code": "6613",
+      "id": "lilt.animation.cursor-glide",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "added": false,
+      "files": [
+        {
+          "path": "ui/cursor.go",
+          "source_sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+          "review_sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/cursor.go"
+        },
+        {
+          "path": "ui/theme.go",
+          "source_sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+          "review_sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/theme.go"
+        },
+        {
+          "path": "ui/focus.go",
+          "source_sha256": "08214f324c627d72c418a5acd4b8868ae8c9200ebc1a8533eaed1e32b266f3a4",
+          "review_sha256": "08214f324c627d72c418a5acd4b8868ae8c9200ebc1a8533eaed1e32b266f3a4",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/focus.go"
+        },
+        {
+          "path": "anim/spring.go",
+          "source_sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+          "review_sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/spring.go"
+        },
+        {
+          "path": "anim/value.go",
+          "source_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "review_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/value.go"
+        },
+        {
+          "path": "anim/scheduler.go",
+          "source_sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+          "review_sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/scheduler.go"
+        },
+        {
+          "path": "ui/app.go",
+          "source_sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+          "review_sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/app.go"
+        }
+      ],
+      "review": "保留前后缘各自时间常数。跨层附加位移见 6624。"
+    },
+    {
+      "code": "6614",
+      "id": "lilt.animation.cursor-press",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "added": false,
+      "files": [
+        {
+          "path": "ui/cursor.go",
+          "source_sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+          "review_sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/cursor.go"
+        },
+        {
+          "path": "ui/theme.go",
+          "source_sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+          "review_sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/theme.go"
+        },
+        {
+          "path": "ui/focus.go",
+          "source_sha256": "08214f324c627d72c418a5acd4b8868ae8c9200ebc1a8533eaed1e32b266f3a4",
+          "review_sha256": "08214f324c627d72c418a5acd4b8868ae8c9200ebc1a8533eaed1e32b266f3a4",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/focus.go"
+        },
+        {
+          "path": "ui/layers.go",
+          "source_sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+          "review_sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/layers.go"
+        },
+        {
+          "path": "anim/spring.go",
+          "source_sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+          "review_sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/spring.go"
+        },
+        {
+          "path": "anim/value.go",
+          "source_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "review_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/value.go"
+        },
+        {
+          "path": "anim/scheduler.go",
+          "source_sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+          "review_sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/scheduler.go"
+        },
+        {
+          "path": "ui/app.go",
+          "source_sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+          "review_sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/app.go"
+        }
+      ],
+      "review": "按下与回弹分开。压缩量叠加于焦点边框，不能当按钮整体缩放。"
+    },
+    {
+      "code": "6615",
+      "id": "lilt.animation.dialog-drop",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "added": false,
+      "files": [
+        {
+          "path": "widget/dialog.go",
+          "source_sha256": "25b96cb7f5e150bf15d2e9f471ae672aeef0741737301dabf83178a27bd2e9e6",
+          "review_sha256": "25b96cb7f5e150bf15d2e9f471ae672aeef0741737301dabf83178a27bd2e9e6",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/widget/dialog.go"
+        },
+        {
+          "path": "widget/button.go",
+          "source_sha256": "c261fc27991f6b85951d04bb10108553308b03046737b65bb656e0aaeab44158",
+          "review_sha256": "c261fc27991f6b85951d04bb10108553308b03046737b65bb656e0aaeab44158",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/widget/button.go"
+        },
+        {
+          "path": "ui/layers.go",
+          "source_sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+          "review_sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/layers.go"
+        },
+        {
+          "path": "anim/spring.go",
+          "source_sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+          "review_sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/spring.go"
+        },
+        {
+          "path": "anim/value.go",
+          "source_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "review_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/value.go"
+        },
+        {
+          "path": "anim/scheduler.go",
+          "source_sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+          "review_sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/scheduler.go"
+        },
+        {
+          "path": "ui/app.go",
+          "source_sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+          "review_sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/app.go"
+        }
+      ],
+      "review": "检查弹出与返回目标位置，浏览器无法验证原生合成层。"
+    },
+    {
+      "code": "6616",
+      "id": "lilt.animation.drag-fling",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "added": false,
+      "files": [
+        {
+          "path": "ui/input.go",
+          "source_sha256": "6d146a375c868c33256712d649769580ff9a3fad27ddb9f8182d200fb4696da7",
+          "review_sha256": "6d146a375c868c33256712d649769580ff9a3fad27ddb9f8182d200fb4696da7",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/input.go"
+        },
+        {
+          "path": "widget/scroll.go",
+          "source_sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+          "review_sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/widget/scroll.go"
+        },
+        {
+          "path": "anim/spring.go",
+          "source_sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+          "review_sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/spring.go"
+        },
+        {
+          "path": "anim/value.go",
+          "source_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "review_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/value.go"
+        },
+        {
+          "path": "anim/scheduler.go",
+          "source_sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+          "review_sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/scheduler.go"
+        },
+        {
+          "path": "ui/app.go",
+          "source_sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+          "review_sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/app.go"
+        }
+      ],
+      "review": "跟手阶段与释放后的回弹分开。触摸惯性需在设备复核。"
+    },
+    {
+      "code": "6617",
+      "id": "lilt.animation.drawer-slide",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "added": false,
+      "files": [
+        {
+          "path": "widget/drawer.go",
+          "source_sha256": "889c48dd6a094364043bf055be2d7ee571ccf2d016fe7629e9791a4b9cae3763",
+          "review_sha256": "889c48dd6a094364043bf055be2d7ee571ccf2d016fe7629e9791a4b9cae3763",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/widget/drawer.go"
+        },
+        {
+          "path": "widget/select.go",
+          "source_sha256": "55f98fc808294a10cf33513a0f175714120e7bdde63884a902fa750691585f30",
+          "review_sha256": "55f98fc808294a10cf33513a0f175714120e7bdde63884a902fa750691585f30",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/widget/select.go"
+        },
+        {
+          "path": "ui/layers.go",
+          "source_sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+          "review_sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/layers.go"
+        },
+        {
+          "path": "anim/spring.go",
+          "source_sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+          "review_sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/spring.go"
+        },
+        {
+          "path": "anim/value.go",
+          "source_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "review_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/value.go"
+        },
+        {
+          "path": "anim/scheduler.go",
+          "source_sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+          "review_sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/scheduler.go"
+        },
+        {
+          "path": "ui/app.go",
+          "source_sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+          "review_sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/app.go"
+        }
+      ],
+      "review": "检查抽屉侧向进退。叠层焦点与上层消失边界仍需设备测试。"
+    },
+    {
+      "code": "6618",
+      "id": "lilt.animation.hold-confirm",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "added": false,
+      "files": [
+        {
+          "path": "widget/button.go",
+          "source_sha256": "c261fc27991f6b85951d04bb10108553308b03046737b65bb656e0aaeab44158",
+          "review_sha256": "c261fc27991f6b85951d04bb10108553308b03046737b65bb656e0aaeab44158",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/widget/button.go"
+        },
+        {
+          "path": "widget/options.go",
+          "source_sha256": "62a96a8f8e7284aee72f1ef9fabfb24beb415173c418b5c82630ddca0478aa71",
+          "review_sha256": "62a96a8f8e7284aee72f1ef9fabfb24beb415173c418b5c82630ddca0478aa71",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/widget/options.go"
+        },
+        {
+          "path": "ui/cursor.go",
+          "source_sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+          "review_sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/cursor.go"
+        },
+        {
+          "path": "anim/spring.go",
+          "source_sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+          "review_sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/spring.go"
+        },
+        {
+          "path": "anim/value.go",
+          "source_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "review_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/value.go"
+        },
+        {
+          "path": "anim/scheduler.go",
+          "source_sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+          "review_sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/scheduler.go"
+        },
+        {
+          "path": "ui/app.go",
+          "source_sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+          "review_sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/app.go"
+        }
+      ],
+      "review": "按住确认与提前释放分别验证，700 ms 为示例传入的阈值。"
+    },
+    {
+      "code": "6619",
+      "id": "lilt.animation.mark-fill",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "added": false,
+      "files": [
+        {
+          "path": "widget/toggle.go",
+          "source_sha256": "d4ebf63cc9d0fbea9f188eba91ab346069099b421a93295364568da6c17afef6",
+          "review_sha256": "d4ebf63cc9d0fbea9f188eba91ab346069099b421a93295364568da6c17afef6",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/widget/toggle.go"
+        },
+        {
+          "path": "widget/control.go",
+          "source_sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a",
+          "review_sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/widget/control.go"
+        },
+        {
+          "path": "anim/spring.go",
+          "source_sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+          "review_sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/spring.go"
+        },
+        {
+          "path": "anim/value.go",
+          "source_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "review_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/value.go"
+        },
+        {
+          "path": "anim/scheduler.go",
+          "source_sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+          "review_sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/scheduler.go"
+        },
+        {
+          "path": "ui/app.go",
+          "source_sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+          "review_sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/app.go"
+        }
+      ],
+      "review": "勾选与填充共享进度，图标栅格化仅在浏览器观察。"
+    },
+    {
+      "code": "6620",
+      "id": "lilt.animation.marquee",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "added": false,
+      "files": [
+        {
+          "path": "widget/label.go",
+          "source_sha256": "04bb234d6e7caccebafb0ba2e9ee47b00194121c363c4d15807b7248053e4069",
+          "review_sha256": "04bb234d6e7caccebafb0ba2e9ee47b00194121c363c4d15807b7248053e4069",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/widget/label.go"
+        },
+        {
+          "path": "ui/geom.go",
+          "source_sha256": "fe0a7f079a6162ef54de8429f7a9c7733ae5105fdccd8837534f2b9a0addd19e",
+          "review_sha256": "fe0a7f079a6162ef54de8429f7a9c7733ae5105fdccd8837534f2b9a0addd19e",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/geom.go"
+        },
+        {
+          "path": "anim/spring.go",
+          "source_sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+          "review_sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/spring.go"
+        },
+        {
+          "path": "anim/value.go",
+          "source_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "review_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/value.go"
+        },
+        {
+          "path": "anim/scheduler.go",
+          "source_sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+          "review_sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/scheduler.go"
+        },
+        {
+          "path": "ui/app.go",
+          "source_sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+          "review_sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/app.go"
+        }
+      ],
+      "review": "起始等待和终端驻留分开，文本宽度由本地字体决定。"
+    },
+    {
+      "code": "6621",
+      "id": "lilt.animation.page-stack",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "added": false,
+      "files": [
+        {
+          "path": "ui/layers.go",
+          "source_sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+          "review_sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/layers.go"
+        },
+        {
+          "path": "ui/theme.go",
+          "source_sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+          "review_sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/theme.go"
+        },
+        {
+          "path": "anim/spring.go",
+          "source_sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+          "review_sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/spring.go"
+        },
+        {
+          "path": "anim/value.go",
+          "source_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "review_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/value.go"
+        },
+        {
+          "path": "anim/scheduler.go",
+          "source_sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+          "review_sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/scheduler.go"
+        },
+        {
+          "path": "ui/app.go",
+          "source_sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+          "review_sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/app.go"
+        }
+      ],
+      "review": "核对页面宽度三分之一的视差，跨层焦点冲量另见 6624。"
+    },
+    {
+      "code": "6622",
+      "id": "lilt.animation.scroll-wave",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "added": false,
+      "files": [
+        {
+          "path": "widget/scroll.go",
+          "source_sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+          "review_sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/widget/scroll.go"
+        },
+        {
+          "path": "widget/chip.go",
+          "source_sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+          "review_sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/widget/chip.go"
+        },
+        {
+          "path": "anim/spring.go",
+          "source_sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+          "review_sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/spring.go"
+        },
+        {
+          "path": "anim/value.go",
+          "source_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "review_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/value.go"
+        },
+        {
+          "path": "anim/scheduler.go",
+          "source_sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+          "review_sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/scheduler.go"
+        },
+        {
+          "path": "ui/app.go",
+          "source_sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+          "review_sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/app.go"
+        }
+      ],
+      "review": "各行响应随距离变化。父子滚动值与设备像素取整仍需原生对比。"
+    },
+    {
+      "code": "6623",
+      "id": "lilt.animation.toast-slide",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "added": false,
+      "files": [
+        {
+          "path": "widget/dialog.go",
+          "source_sha256": "25b96cb7f5e150bf15d2e9f471ae672aeef0741737301dabf83178a27bd2e9e6",
+          "review_sha256": "25b96cb7f5e150bf15d2e9f471ae672aeef0741737301dabf83178a27bd2e9e6",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/widget/dialog.go"
+        },
+        {
+          "path": "ui/layers.go",
+          "source_sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+          "review_sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/layers.go"
+        },
+        {
+          "path": "anim/spring.go",
+          "source_sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+          "review_sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/spring.go"
+        },
+        {
+          "path": "anim/value.go",
+          "source_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "review_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/value.go"
+        },
+        {
+          "path": "anim/scheduler.go",
+          "source_sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+          "review_sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/scheduler.go"
+        },
+        {
+          "path": "ui/app.go",
+          "source_sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+          "review_sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/app.go"
+        }
+      ],
+      "review": "停留时间与进出弹簧分开，超长文本换行待验证。"
+    },
+    {
+      "code": "6624",
+      "id": "lilt.animation.cursor-leap",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "added": true,
+      "files": [
+        {
+          "path": "ui/cursor.go",
+          "source_sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+          "review_sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+          "status": "supplement",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/cursor.go"
+        },
+        {
+          "path": "ui/layers.go",
+          "source_sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+          "review_sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+          "status": "supplement",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/layers.go"
+        },
+        {
+          "path": "anim/value.go",
+          "source_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "review_sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+          "status": "supplement",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/anim/value.go"
+        },
+        {
+          "path": "ui/theme.go",
+          "source_sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+          "review_sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+          "status": "supplement",
+          "reviewed_url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/ui/theme.go"
+        }
+      ],
+      "review": "焦点框随换层脉冲升起并略微变宽，落地后短暂压扁再回到目标框。"
+    }
+  ],
+  "candidates": []
+}

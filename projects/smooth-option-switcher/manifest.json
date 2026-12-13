@@ -7,7 +7,7 @@
   "branch": "main",
   "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
   "version": "1.0.0",
-  "analysis_date": "2026-12-13",
+  "analysis_date": "2026-12-14",
   "platforms": [
     "Web"
   ],
@@ -68,5 +68,15 @@
     "submenu-expand",
     "billing-glide"
   ],
+  "motion_review": {
+    "date": "2026-12-14",
+    "branch": "main",
+    "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+    "commit_date": "2026-09-22T04:16:59Z",
+    "baseline": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+    "source_snapshot": null,
+    "verified_blobs": null,
+    "archive_sha256": null
+  },
   "runtime_scope": "无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。"
 }

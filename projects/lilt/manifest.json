@@ -7,7 +7,7 @@
   "branch": "main",
   "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
   "version": "v0.2.0",
-  "analysis_date": "2026-12-13",
+  "analysis_date": "2026-12-14",
   "platforms": [
     "TinyGo",
     "embedded",
@@ -56,7 +56,7 @@
     "scanned_text_files": 126,
     "discovery_hits": 1413,
     "components": 16,
-    "animations": 13,
+    "animations": 14,
     "original_app_runtime": false
   },
   "design_features": "面向微控制器与桌面模拟器的 Go GUI 框架。以 128×64 为逻辑基准，位图字形、单个反色焦点框与可重定向的弹簧共同表达导航和操作结果。",
@@ -78,5 +78,15 @@
     "widget/control.go",
     "ui/layers.go",
     "anim/value.go"
-  ]
+  ],
+  "motion_review": {
+    "date": "2026-12-14",
+    "branch": "dev",
+    "commit": "18201d7f7afc7e713a04abd423c9406fbe20911b",
+    "commit_date": "2026-11-12T08:03:29Z",
+    "baseline": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "source_snapshot": null,
+    "verified_blobs": null,
+    "archive_sha256": null
+  }
 }

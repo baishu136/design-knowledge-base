@@ -16,6 +16,8 @@ Logo左侧形变、双侧绕中心旋转，中央球缩到.8后恢复。
 - [原理、状态机与迁移](implementation.md)
 - [固定版本源码](source-reference.md)
 
-参数为 null 的字段不可补成框架默认数值。没有实录预览。
+参数为 null 的字段不可补成框架默认数值。未录制原生应用。
+
+[版本复核与还原边界](../../references/motion-review.md) · 规格取自 `f65e7a3d436b`。
 
 [交互 HTML 演示](preview/demo.html) · [范围与验证](preview/example.json)

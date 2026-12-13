@@ -14,11 +14,13 @@ project_rows='\n'.join(f"| [{k}](projects/{k}/README.md) | [预览](previews/{k}
 
 write('README.md',f'''# 多项目设计知识库
 
-这是基于固定源码快照的设计与动效工程资产。每个项目独立保留规则；跨项目总结不会回写或混合原始Token。当前交付是**核心系统与高价值动画首轮建库**，不是全仓每一个页面/动画的逐项审计完成声明。
+这是基于固定源码快照的设计与动效工程资产。每个项目独立保留规则；跨项目总结不会回写或混合原始Token。当前覆盖核心设计系统和选定的高价值动画。各项目保留未深入分析的候选清单。
 
 ## 入口
 
 **[在线体验全部组件和动画]({SITE})** · [按项目看动图](previews/README.md) · [下载 ZIP](https://github.com/baishu136/design-knowledge-base/archive/refs/heads/main.zip) · [离线交互预览](previews/index.html) · [数字代号表](previews/codes.json)
+
+**[本轮动画复核与新增演示](shared/comparisons/motion-review-20261214.md)** · [预测返回（2617）]({ONLINE}2617) · [阶梯菜单（4620）]({ONLINE}4620) · [焦点跳跃（6624）]({ONLINE}6624)
 
 点击下方动图即可在线操作。项目表中的“预览”在 GitHub 内展示动图与操作说明，“在线”进入项目交互目录。可按四位代号搜索，例如 [4615]({ONLINE}4615)。
 
@@ -37,6 +39,8 @@ write('README.md',f'''# 多项目设计知识库
 | 项目 | 预览 | 分析版本 | 组件 | 动画 | 核心特征 |
 |---|---|---|---:|---:|---|
 {project_rows}
+
+分析版本列为设计系统基线。补充动画的实际提交见单项规格和各项目的[动画复核](shared/comparisons/motion-review-20261214.md)。
 
 [Smooth Option Switcher 浏览器记录](projects/smooth-option-switcher/references/browser-checks.md)包含参考页快速切换的已知问题。可直接打开[独立中文示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)。其余四个应用及 [Lilt 框架](projects/lilt/README.md)尚未实机验证。Node 数值测试未测量视觉效果或设备性能。详见 [执行报告](EXECUTION-REPORT.md) 和 [验证报告](VALIDATION.md)。
 
@@ -125,6 +129,10 @@ Web 双层选项可从 `smooth-option-switcher.component.plan-switcher` 进入�
 
 使用 previews/README.md → 项目清单 → HTML 或规格，也可以用 Skill 的 resolve 直接输入代号。每组动画都要有可操作的 HTML，复用同项目控件页时要写明触发办法。演示独立实现的差异和验证范围必须可追溯。通过 tools/check-previews.cjs 核验全部路径、编号和专项交互。
 
+## 多版本动画
+
+项目 manifest.commit 标记基线。动画以 CATALOG 中的 source_commit 和规格 sources[].commit 为准。若与基线不同，先查项目 references/motion-review.md 和 manifest.motion_review，再按对应提交复核依赖、数值和授权。文件有变化只说明字节不同。不可把新提交的默认行为套给旧版本，也不可将 Web 独立演示或录制结果标为原生已验证。
+
 ## 更新约束
 
 保持资源ID稳定；更新Commit后重新核对受影响文件和依赖。生成的CATALOG与报告通过工具更新；作者数据及示例注释必须同步。不要仅更新manifest hash便宣称其余资料已复核。不得修改source-repositories中的原始代码。
@@ -138,6 +146,12 @@ write('MAINTENANCE.md','''# 持续更新流程
 5. 当前scan缓存以manifest.commit命中；切换Commit必须用全新manifest或删除**知识库生成缓存**后重扫，不能只手改manifest骗过缓存。原始文件不删。
 6. 重建项目资料，运行check-examples与validate。原生平台示例要在独立宿主工程验证，禁止把源码静态验证提升为runtime。
 7. 更新示例example.json、CHANGELOG、EXECUTION-REPORT和BACKLOG；重新生成CATALOG。检查所有关联ID、路径和出处。
+
+## 补充版本
+
+本轮逐项来源见[复核表](shared/comparisons/motion-review-20261214.md)。tools/author_review.py 管理增量来源、差异和候选，tools/demos/review.py 编写新增交互。除基线快照外，还需在知识库的同级目录还原各 manifest.motion_review.source_snapshot 指向的四个只读快照。按仓库与完整提交下载，使用 motion_review.archive_sha256 及 Git 树核对文件内容，保留目录层级和行尾。元数据可直接从各项目 references/motion-review.json 读取。Lilt 和 Smooth Option Switcher 沿用基线树。
+
+复核新版本时保留旧报告与固定提交。逐条确认实际使用的来源，维护 validate.py 的数值证据，更新受影响的手势与中断用例。示例或录制工具变化后重新生成相应动图。切勿仅更新哈希来绕过校验。
 
 ## 当前结构
 
@@ -430,6 +444,12 @@ validate.py执行这些Schema所使用关键词的标准库子集校验（type/r
 
 write('CHANGELOG.md','''# 变更记录
 
+## 2026-12-14 — v0.9 动画复核与校准
+
+- [六个项目逐项复核](shared/comparisons/motion-review-20261214.md)，保留 44 个原编号。加入图标替换、额度弧、预测返回、笔记更新、搜索展开、阶梯菜单和焦点起跳。
+- 校准 13 组已有演示，增加手势、采样、显隐、弹簧与中间帧验证。共 51 组动画、38 个组件，89 个代号可直接访问。
+- 每组动画按实际提交追踪证据，保留项目基线、对照版本和变动候选，重新录制独立 Web 动图。
+
 ## 2026-12-13 — v0.8 GitHub 在线预览
 
 - 启用 GitHub Pages，提供按项目与四位代号进入的交互页面，保留离线 HTML。
@@ -530,6 +550,9 @@ for pid,p in projects.items():
             add(pid+'.'+folder+'.'+f.stem,pid,kind,f.stem,f'{pid} / {folder} / {f.stem}',rel,spec)
     for name in ['LICENSE-NOTES.md','BACKLOG.md']:
         add(pid+'.reference.'+name.split('.')[0].lower(),pid,'reference',name,pid+' '+name,base+'/'+name)
+    review=base+'/references/motion-review'
+    add(pid+'.reference.motion-review',pid,'reference','动画版本复核与演示边界',pid+' 对照基线与复核提交，含逐项差异和候选路径',
+        review+'.md',review+'.json',related=[row['id'] for row in load(review+'.json')['animations']],verification=['source-verified','inferred'])
     for name in ['source-map.json','animation-discovery.json','file-inventory.json']:
         add(pid+'.reference.'+name[:-5],pid,'reference',name,'固定来源或未逐项复核的候选清单',base+'/references/'+name,base+'/references/'+name,verification=['source-verified'] if name!='animation-discovery.json' else ['unverified'])
     if pid=='smooth-option-switcher':
@@ -543,6 +566,42 @@ for pid,p in projects.items():
         if (ROOT/path).exists():
             add(pid+'.reference.'+name.split('.')[0],pid,'reference',name,'来源获取与许可原文',path,path)
 publish_previews(project_order,resources,add,dump,write,DATE)
+review_links=[]
+for k in project_order:
+    report=load(f'projects/{k}/references/motion-review.json')
+    ver=report['version']
+    added='、'.join(f"[{r['code']}]({ONLINE}{r['code']})" for r in report['animations'] if r['added']) or '校准现有轨道'
+    package=ver.get('package_version','dev' if k=='lilt' else projects[k]['version'])
+    review_links.append(f"| [{k}](../../projects/{k}/references/motion-review.md) | {projects[k]['commit'][:12]} | [{package} · {ver['commit'][:12]}]({projects[k]['repository']}/tree/{ver['commit']}) | {len(report['candidates'])} | {added} |")
+write('shared/comparisons/motion-review-20261214.md',f"""# 六个项目的动画复核 · 2026-12-14
+
+本轮检查已有 44 组动画的引用与演示，校准 13 组，新增 7 组。点击项目名查看每个编号的来源变化与还原边界。项目主页的版本列沿用原设计系统基线，新增条目各自锁定来源。
+
+| 项目与逐项复核 | 基线提交 | 复核版本与提交 | 变动候选文件 | 本轮新增 |
+|---|---|---|---:|---|
+{chr(10).join(review_links)}
+
+对四个应用按新提交取快照，核对 28,130 个 Git 文件，再从有变化的源码中筛选候选。词法命中涉及依赖、引用和注释，436 个候选文件尚未逐个深读。Lilt 默认分支对 main 仅有 README 差异，Smooth Option Switcher 提交未变。
+
+## 按需求选演示
+
+| 要解决的问题 | 操作和观察点 | 移植边界 |
+|---|---|---|
+| 提交和取消怎样共存 | [预测返回（2617）]({ONLINE}2617) 从两侧短拖、长拖或中途取消，注意先淡出再结束位移 | 生产实现按导航栈决定提交。浏览器用 32% 代替系统事件 |
+| 一颗按钮如何变成菜单 | [阶梯菜单（4620）]({ONLINE}4620) 展开后立刻按 Esc 再打开，观察凹角、行错峰和焦点 | 示例固定向左下展开，原生会根据剩余空间翻边 |
+| 弹簧进度有什么不同 | [图标替换（1617）]({ONLINE}1617) 看缩放越冲，[焦点跳跃（6624）]({ONLINE}6624) 看落地反向压缩 | 一种用目标位置驱动，另一种叠加速度。都没有原生固定持续时间 |
+| 异步数据到达时如何过渡 | [额度弧（1618）]({ONLINE}1618) 隐藏数据再拖到零，[笔记换文（2618）]({ONLINE}2618) 反复切换长短内容 | 前者复用同一圆周，后者需要重新测量文字 |
+| 有输入值时如何关闭 | [搜索展开（3618）]({ONLINE}3618) 输入文字再连按两次 Esc，观察回焦顺序 | 容器和内部字段分别插值，注意工具栏挤压 |
+
+## 校准与验证边界
+
+- Cherry 移动端 [1611]({ONLINE}1611) 复现半档内的磁吸权重，允许对照两种提交策略。[1612]({ONLINE}1612) 重建定向光带与闪点，Canvas 噪声和原生 Skia 的像素仍会不同。[1613]({ONLINE}1613) 增加双指与放大后平移，[1616]({ONLINE}1616) 修正阻尼解。
+- Mihon [2614]({ONLINE}2614) 将 100 ms 采样用于显隐通知，位置仍逐次更新。[2615]({ONLINE}2615) 补齐左右章节条。旧版导航与新装饰器分开收录。
+- Cherry 桌面 [3615]({ONLINE}3615) 将透明度与四向偏移分层。DroidDeck [4614]({ONLINE}4614) 修正原始色对，[4615]({ONLINE}4615) 和 [4618]({ONLINE}4618) 分别处理首次覆盖与显现阈值。
+- Smooth Option Switcher [5611]({ONLINE}5611) 至 [5613]({ONLINE}5613) 校准 100、300、500 ms 轨道。见[原页与演示采样](../../projects/smooth-option-switcher/references/browser-checks.md)。点击归属仍即时切换，避免复制参考页快速重开时的误触。
+
+[交互检查](../../preview-validation.json)和[动图记录](../../previews/recordings.json)只覆盖本库演示。录制有抽帧和停留，不能从 GIF 反推原作时长。原生设备、读屏、GPU 与高刷新率表现待验证。优先补测真实多指与系统返回、阶梯菜单自动翻边、卡片目标分支和整屏离屏合成。
+""")
 for f in sorted((ROOT/'shared').rglob('*.md')):
     rel=f.relative_to(ROOT).as_posix();add(rel[:-3].replace('/','.'),'shared','shared-pattern',f.stem,'跨项目分析；参数仍归原项目',rel)
 for name in ['README.md','AGENTS.md','MAINTENANCE.md','EXECUTION-REPORT.md','VALIDATION.md','CHANGELOG.md','schemas/README.md']:
@@ -570,6 +629,10 @@ write('EXECUTION-REPORT.md','''# 执行报告
 
 完成A扫描、B核心设计系统、C代表组件/动画、E跨项目总结、F索引与调用协议。D 验证包括源码、路径、参数、三个数值内核、Web 参考页专项与逐组件离线浏览器操作，原生视觉验证未完成。G自动审计结果见VALIDATION.md。全仓扫描不是全仓逐项细读，未提取范围保留BACKLOG。
 
+## 动画复核
+
+[2026-12-14 逐项复核和演示清单](shared/comparisons/motion-review-20261214.md)记录复核版本、已有动画偏差、7 个新增入口和设备待验项。下表按初始项目基线汇总，增量资源以各自的来源提交为准。
+
 ## 分析快照与数量
 
 '''+ '\n'.join(f"- {k}：{p['version']} / `{p['commit']}`；组件{counts[k]['components']}、动画{counts[k]['animations']}、Token记录{counts[k]['tokens']}、扫描文本源文件{counts[k]['scanned_text_files']}、候选命中{counts[k]['discovery_hits']}。" for k,p in projects.items())+'''
@@ -588,7 +651,7 @@ Token数量包含主题分项与原始CSS声明，不等于独立语义角色数
 
 ## 示例和验证
 
-'''+f"""当前合计 {len(counts)} 个项目、{len(demo_entries)} 个组件、{sum(v['animations'] for v in counts.values())} 组动画、{sum(v['tokens'] for v in counts.values())} 条 Token。共 {sum(r['resource_type']=='example' for r in resources)} 组示例。[组件总览](demos.html)覆盖 {len(demo_entries)} 个组件、{demo_count} 个 HTML 文件。[两级预览](previews/README.md)合计 {len(load("previews/index.json")["entries"])} 个独立代号与 {len({e["path"] for e in load("previews/index.json")["entries"]})} 份演示文件。各动画的触发和复用入口见项目清单。[预览验证记录](preview-validation.json) · [44 组 Web 动图的来源与哈希](previews/recordings.json)。"""+'''见[浏览器逐项检查](component-validation.json)。浏览器交互验证不改变原生应用运行状态。以下 [Web 独立示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)通过 Chromium 156 的键盘、快速重开、减少动态和窄屏检查。两份上游参考页也实际运行过。上游验证脚本三次运行两次通过，一次在保留年付断言失败。无障碍版仅验证部分键盘与样式行为，未测读屏。
+'''+f"""当前合计 {len(counts)} 个项目、{len(demo_entries)} 个组件、{sum(v['animations'] for v in counts.values())} 组动画、{sum(v['tokens'] for v in counts.values())} 条 Token。共 {sum(r['resource_type']=='example' for r in resources)} 组示例。[组件总览](demos.html)覆盖 {len(demo_entries)} 个组件、{demo_count} 个 HTML 文件。[两级预览](previews/README.md)合计 {len(load("previews/index.json")["entries"])} 个独立代号与 {len({e["path"] for e in load("previews/index.json")["entries"]})} 份演示文件。各动画的触发和复用入口见项目清单。[预览验证记录](preview-validation.json) · [{sum(v['animations'] for v in counts.values())} 组 Web 动图的来源与哈希](previews/recordings.json)。"""+'''见[浏览器逐项检查](component-validation.json)。浏览器交互验证不改变原生应用运行状态。以下 [Web 独立示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)通过 Chromium 156 的键盘、快速重开、减少动态和窄屏检查。两份上游参考页也实际运行过。上游验证脚本三次运行两次通过，一次在保留年付断言失败。无障碍版仅验证部分键盘与样式行为，未测读屏。
 
 10组adapted示例：Mihon2、Mobile3、Desktop2、DroidDeck3。Node验证Desktop scroll-controller（移动目标/取消/替换/卸载/DOM消失/一帧边界）、Mobile loader-clock（delta上限、停用复位、周期wrap）与DroidDeck focus-spring（多模拟步长收敛、保留速度、重定向、scale0、dt上限和临界阻尼近似）。这是数值/生命周期模型运行，不是UI运行。
 

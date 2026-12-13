@@ -17,25 +17,27 @@
   legend { padding: 0; font-size: 1.25rem; font-weight: 700 }
   p { color: #415b60; font-size: .875rem }
   .choice {
-    --ink: #105954; --paper: #fff; --time: 360ms; --ease: cubic-bezier(.25,.85,.32,1);
-    background: var(--paper); border-radius: 1.25rem; padding: .375rem;
-    box-shadow: 0 7px 24px #17444714, 0 0 0 1px #17444722;
-    margin-block: 1.25rem; font-weight: 650; user-select: none;
+    --time: 500ms; --ease: cubic-bezier(.34,.96,.6,.99);
+    border: 1.5px solid #e4e4e4; padding: 3px; border-radius: 100px; background: #fafafa;
+    width: min(395px,100%); height: 52px; margin: 1.25rem auto; font-weight: 600; user-select: none;
   }
   .rail, .period {
-    position: relative; display: grid; grid-template-columns: repeat(2,minmax(0,1fr));
-    isolation: isolate; border-radius: .95rem;
+    position: relative; display: grid; grid-template-columns: 1fr 1fr;
+    height: 100%; isolation: isolate; border-radius: inherit;
   }
-  .rail { min-height: 4.25rem }
   .rail::before, .period::before {
     content: ""; position: absolute; inset: 0 50% 0 0; z-index: -1;
-    background: var(--ink); border-radius: inherit; pointer-events: none;
+    background: black; border-radius: inherit; pointer-events: none;
     transition: transform var(--time) var(--ease);
   }
-  .period::before { background: var(--paper); opacity: 0; transition-property: transform, opacity }
-  .rail:has([value=plus]:checked)::before, .period:has([value=year]:checked)::before {
-    transform: translateX(100%);
+  .rail { margin:-3px; height:calc(100% + 6px) }
+  .rail::before { inset:3px 50% 3px 3px }
+  .period::before {
+    inset: 10% auto 10% 2%; width: 48%; background: #fafafa; opacity: 0;
+    transition-property: left,opacity;
   }
+  .rail:has([value=plus]:checked)::before { transform: translateX(100%) }
+  .period:has([value=year]:checked)::before { left: 50% }
   label { display: grid; place-items: center; cursor: pointer; border-radius: inherit }
   input {
     position: absolute; inline-size: 1px; block-size: 1px; margin: 0;
@@ -44,23 +46,27 @@
   label:has(:focus-visible), .tier:has([value=plus]:focus-visible) {
     outline: 3px solid #c34810; outline-offset: 2px;
   }
-  .basic { transition: color 140ms }
-  .basic:has(:checked) { color: white }
-  .tier { display: grid; border-radius: inherit }
-  .plus, .period { grid-area: 1 / 1 }
-  .plus { align-items: start; padding-top: .45rem; transition: opacity 180ms, transform 180ms }
+  .basic { color: #acacac; transition: color 100ms var(--ease) }
+  .basic:has(:checked) { color: #efefef }
+  .tier { position: relative; border-radius: inherit }
+  .plus { position:absolute; inset:0; align-items:start; padding-top: 8px; color:#acacac;
+          line-height:1; transition: opacity 300ms var(--ease), transform 300ms var(--ease) }
   .period {
-    margin: .375rem; color: #355c61; transform: translateY(24%) scale(.65);
-    transition: transform var(--time) var(--ease), color 160ms;
-    pointer-events: none; border-radius: .7rem;
+    position:absolute; width:100%; left:50%; top:66%; transform:translate(-50%,-50%) scale(.6);
+    grid-template-columns:1fr auto 1fr; gap:8px; color:#b8b8b8; pointer-events:none;
+    transition: transform var(--time) var(--ease), top var(--time) var(--ease),
+                left var(--time) var(--ease), gap var(--time) var(--ease);
   }
-  /* Switch hit targets on checked state. Animated properties never gate input. */
+  .period i { align-self:center; width:4px; height:4px; background:currentColor; border-radius:100%;
+              transition: width var(--time) var(--ease), opacity var(--time) var(--ease) }
+  /* Checked state changes hit ownership independently of the paint timeline. */
   .tier:not(:has([value=plus]:checked)) .period input { display: none }
-  .tier:has([value=plus]:checked) .plus { pointer-events: none; opacity: 0; transform: translateY(12%) }
-  .tier:has([value=plus]:checked) .period { pointer-events: auto; transform: none; color: white }
-  .tier:has([value=plus]:checked) .period::before { opacity: 1 }
-  .tier:has([value=plus]:checked) .period label:has(:checked) { color: var(--ink) }
-  .period label { transition: color 160ms }
+  .tier:has([value=plus]:checked) .plus { pointer-events:none; opacity:0; transform:translateY(10px) scale(.7) }
+  .tier:has([value=plus]:checked) .period { pointer-events:auto; top:0; left:0; transform:none; gap:0 }
+  .tier:has([value=plus]:checked) .period i { width:0; opacity:0 }
+  .tier:has([value=plus]:checked) .period::before { opacity:1 }
+  .tier:has([value=plus]:checked) .period label:has(:checked) { color:#000 }
+  .period label { transition:color var(--time) var(--ease) }
   .period label:has(:focus-visible) { outline-color: #ffbf62 }
   @media (prefers-reduced-motion: reduce) {
     .choice *, .choice *::before { transition: none }
@@ -76,6 +82,7 @@
           <label class="plus"><input type="radio" name="plan" value="plus">进阶版</label>
           <div class="period" role="group" aria-label="进阶版计费周期">
             <label><input type="radio" name="cycle" value="month" aria-label="进阶版月付" checked>月付</label>
+            <i aria-hidden="true"></i>
             <label><input type="radio" name="cycle" value="year" aria-label="进阶版年付">年付</label>
           </div>
         </div>

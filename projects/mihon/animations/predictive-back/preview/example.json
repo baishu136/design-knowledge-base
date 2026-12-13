@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "project": "mihon",
+  "animation_id": "mihon.animation.predictive-back",
+  "id": "mihon.example.motion-predictive-back",
+  "name": "双边预测返回与取消回落（2617）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+  "upstream_license": "Apache-2.0",
+  "scope": "从画面左侧或右侧向内拖，可上下偏移。短拖回弹，长拖返回。也可用下方按钮重播。",
+  "differences": "独立 Web 重写。浏览器以拖过宽度 32% 模拟路由变化，24 px 模拟设备圆角，1 dp 映射为 1 px。系统本身按导航栈决定结果。取消使用近似缓动，未接入 Android 返回栈。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 左右手势方向、提交下落、取消回满屏",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt",
+      "symbol": "predictiveBackPop",
+      "line": 109,
+      "commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "sha256": "2f79f4e2da422d050e46537ccb2986899b0bdc47ecff39fe6f4fd9f5d83664ef",
+      "url": "https://github.com/mihonapp/mihon/blob/2cf5477dd03632af1ba30b5a1a5da0dfaedb8637/core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt#L109"
+    },
+    {
+      "path": "core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt",
+      "symbol": "settle",
+      "line": 149,
+      "commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "sha256": "2f79f4e2da422d050e46537ccb2986899b0bdc47ecff39fe6f4fd9f5d83664ef",
+      "url": "https://github.com/mihonapp/mihon/blob/2cf5477dd03632af1ba30b5a1a5da0dfaedb8637/core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt#L149"
+    },
+    {
+      "path": "core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt",
+      "symbol": "applyClosingMotion",
+      "line": 233,
+      "commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "sha256": "2f79f4e2da422d050e46537ccb2986899b0bdc47ecff39fe6f4fd9f5d83664ef",
+      "url": "https://github.com/mihonapp/mihon/blob/2cf5477dd03632af1ba30b5a1a5da0dfaedb8637/core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt#L233"
+    },
+    {
+      "path": "core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt",
+      "symbol": "PredictiveBack",
+      "line": 161,
+      "commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "sha256": "2f79f4e2da422d050e46537ccb2986899b0bdc47ecff39fe6f4fd9f5d83664ef",
+      "url": "https://github.com/mihonapp/mihon/blob/2cf5477dd03632af1ba30b5a1a5da0dfaedb8637/core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt#L161"
+    },
+    {
+      "path": "core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt",
+      "symbol": "drawScrim",
+      "line": 227,
+      "commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "sha256": "2f79f4e2da422d050e46537ccb2986899b0bdc47ecff39fe6f4fd9f5d83664ef",
+      "url": "https://github.com/mihonapp/mihon/blob/2cf5477dd03632af1ba30b5a1a5da0dfaedb8637/core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt#L227"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

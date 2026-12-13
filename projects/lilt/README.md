@@ -11,7 +11,7 @@
 1. [设计语言](design-language/overview.md) → [Token](design-language/tokens.json) → [布局](design-language/layout.md)
 2. 按需选组件或动画，然后读取同目录 spec.json。
 3. [架构](architecture/overview.md) · [交互](interactions/overview.md) · [许可证](LICENSE-NOTES.md)
-4. [覆盖范围与待办](BACKLOG.md) · [来源索引](references/source-map.json)
+4. [版本复核与还原边界](references/motion-review.md) · [覆盖范围与待办](BACKLOG.md) · [来源索引](references/source-map.json)
 
 ## 组件
 
@@ -47,6 +47,7 @@
 - [Drawer 贴边滑入（6617）](animations/drawer-slide/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#6617) · [HTML 演示](components/drawer/examples/demo.html)
 - [Dialog 上方落入（6615）](animations/dialog-drop/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#6615) · [HTML 演示](components/dialog/examples/demo.html)
 - [Toast 底部提示替换（6623）](animations/toast-slide/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#6623) · [HTML 演示](components/toast/examples/demo.html)
+- [跨层焦点起跳与落地压缩（6624）](animations/cursor-leap/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#6624) · [HTML 演示](animations/cursor-leap/preview/demo.html)
 
 ## 完成边界
 

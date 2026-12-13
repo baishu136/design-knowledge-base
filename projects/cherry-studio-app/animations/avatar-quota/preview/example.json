@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "project": "cherry-studio-app",
+  "animation_id": "cherry-studio-app.animation.avatar-quota",
+  "id": "cherry-studio-app.example.motion-avatar-quota",
+  "name": "头像描边闪光与额度弧交接（1618）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+  "upstream_license": "AGPL-3.0",
+  "scope": "先播放高光，再调节额度或暂时隐藏数据。观察圆弧从正上方开始退让。",
+  "differences": "独立 Web 重写。以 44 单位为视图，放大显示圆环细节，装饰为独立渐变。自动在 760 ms 后提供示例读数，可中途操作。减动时跳过高光。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 高光启动、额度弧终点、退回未知状态",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "src/frontend/appShell/cloud/CloudAvatarRing.tsx",
+      "symbol": "CloudAvatarRing",
+      "line": 23,
+      "commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "sha256": "86aa3ed7067c77e4130900769f2bf1e93936936d000701afe8ac3f678269b79d",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/src/frontend/appShell/cloud/CloudAvatarRing.tsx#L23"
+    },
+    {
+      "path": "src/frontend/appShell/cloud/CloudAvatarRing.tsx",
+      "symbol": "glintProps",
+      "line": 57,
+      "commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "sha256": "86aa3ed7067c77e4130900769f2bf1e93936936d000701afe8ac3f678269b79d",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/src/frontend/appShell/cloud/CloudAvatarRing.tsx#L57"
+    },
+    {
+      "path": "packages/ui/src/motion.ts",
+      "symbol": "duration.slow",
+      "line": 66,
+      "commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "sha256": "71ecd52f4fa69243d338d98e83cc01e0971ce154b3795e73971d85bbe6a78e9f",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/motion.ts#L66"
+    },
+    {
+      "path": "packages/ui/src/motion.ts",
+      "symbol": "easing.inOut",
+      "line": 25,
+      "commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "sha256": "71ecd52f4fa69243d338d98e83cc01e0971ce154b3795e73971d85bbe6a78e9f",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/motion.ts#L25"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

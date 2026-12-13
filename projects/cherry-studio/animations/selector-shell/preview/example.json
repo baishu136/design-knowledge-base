@@ -13,13 +13,13 @@
   "upstream_commit": "c3263227592ad14313da2b4153bf88502c466454",
   "upstream_license": "AGPL-3.0",
   "scope": "选择展开方向，点开浮层。再次点击或按 Esc 收起。",
-  "differences": "独立 Web 重写。只演示上下两个方向，浏览器焦点与卸载由示例管理。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "differences": "独立 Web 重写。保留四侧入场、两层时序，变换原点按触发器位置近似。浏览器不模拟自动避让和缓存挂载。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
   "requirements": "本地打开 demo.html，使用现代浏览器。",
   "verification": [
     "original-reimplementation",
     "runtime-verified"
   ],
-  "runtime_scope": "Chromium 156.0.8078.4 · 打开和 Esc 退出",
+  "runtime_scope": "Chromium 156.0.8078.4 · 上下左右与两层动画、Esc 退出",
   "visual_runtime_verified": true,
   "sources": [
     {

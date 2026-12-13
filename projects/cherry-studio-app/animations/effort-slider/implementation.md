@@ -1,6 +1,6 @@
 # 实现原理
 
-trackXToFraction先归一化；magnetize改变视觉position；nearestStopIndex变化时才runOnJS(onCommit)。onFinalize选最近档位，按reducedMotion立即赋值或withTiming。
+trackXToFraction先归一化；将进度换算成档位序号 v，令 d=v−round(v)。在 0.001≤|d|≤0.5 时取 u=1−2|d|，显示位置为 (v−d×u²×(3−2u))/(档数−1)，区间外保持原进度。nearestStopIndex变化时才runOnJS(onCommit)。onFinalize选最近档位，按reducedMotion立即赋值或withTiming。
 
 ## 生命周期与快速触发
 
@@ -30,3 +30,4 @@ UI worklet负责每帧，JS仅跨档commit。大量档位或昂贵onCommit仍需
 
 - [`src/frontend/features/chat/components/ChatInput/effortSlider/hooks/useEffortSliderGesture.ts:38` — `export function useEffortSliderGesture`](https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/src/frontend/features/chat/components/ChatInput/effortSlider/hooks/useEffortSliderGesture.ts#L38)
 - [`src/frontend/features/chat/components/ChatInput/effortSlider/utils/constants.ts:9` — `export const effortSliderSnapTiming`](https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/src/frontend/features/chat/components/ChatInput/effortSlider/utils/constants.ts#L9)
+- [`src/frontend/features/chat/components/ChatInput/effortSlider/utils/effortSliderMath.ts:71` — `export function magnetize`](https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/src/frontend/features/chat/components/ChatInput/effortSlider/utils/effortSliderMath.ts#L71)

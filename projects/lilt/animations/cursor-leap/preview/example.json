@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "project": "lilt",
+  "animation_id": "lilt.animation.cursor-leap",
+  "id": "lilt.example.motion-cursor-leap",
+  "name": "跨层焦点起跳与落地压缩（6624）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+  "upstream_license": "MIT",
+  "scope": "切换两层菜单，观察反色焦点框的上下沿。快速连续切换可叠加起跳速度。",
+  "differences": "独立 Web 重写。隔离跨层脉冲，保持前后焦点同位。按 128 × 64 逻辑屏幕等比放大，连续解析解替代 Go 步进及像素取整。未模拟完整层栈。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 脉冲峰值、负向落地与连续换层",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.Leap",
+      "line": 69,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L69"
+    },
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.draw",
+      "line": 153,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L153"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layerStack.close",
+      "line": 226,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L226"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "cursor.Leap",
+      "line": 216,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L216"
+    },
+    {
+      "path": "anim/value.go",
+      "symbol": "Value.Bump",
+      "line": 77,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/value.go#L77"
+    },
+    {
+      "path": "ui/theme.go",
+      "symbol": "CursorLeap",
+      "line": 60,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L60"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

@@ -1,6 +1,6 @@
 {
   "browser": "156.0.8078.4",
-  "probe_sha256": "5e252aa5312a15359f09da61b4cbaa1045a059414aebb37ee9455f5d0846cebf",
+  "probe_sha256": "d1066caedd35bc69db92c8a4a919a673d892e1e5100c1d96af04c28a0a99c2af",
   "gallery_sha256": "4522063773aa6626e345b3fef85ab8e6ec947fdf7b2f868e05f0b6f4337cd654",
   "components": {
     "cherry-studio-app.component.bottom-sheet": {
@@ -83,8 +83,8 @@
     },
     "droiddeck.component.card-detail-host": {
       "path": "projects/droiddeck/components/card-detail-host/examples/demo.html",
-      "sha256": "e4e61f75ec30fac03ee84505ca402e9402efbcba47a8b689e82e783656302e0d",
-      "scope": "快速重开取消旧清理、返回保留和焦点恢复",
+      "sha256": "9b39ec68b95fec18df10795675b5426380ba8a53c6454c93ebd29cb1bfa7f40c",
+      "scope": "弧形扩张、覆盖后内容显现、快速重开取消旧清理和焦点恢复",
       "passed": true
     },
     "droiddeck.component.color-picker": {
@@ -125,13 +125,13 @@
     },
     "smooth-option-switcher.component.billing-menu": {
       "path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
-      "sha256": "a45f0ed46247ed27420566661a5e8c52217e33513dcf1cc213a34312cd602e6a",
+      "sha256": "43c6a03662ca16dc342d888fddce3df70b87a11860727561ba6787760da2704a",
       "scope": "共用演示的主方案切换与次组年付记忆",
       "passed": true
     },
     "smooth-option-switcher.component.plan-switcher": {
       "path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
-      "sha256": "a45f0ed46247ed27420566661a5e8c52217e33513dcf1cc213a34312cd602e6a",
+      "sha256": "43c6a03662ca16dc342d888fddce3df70b87a11860727561ba6787760da2704a",
       "scope": "主方案激活与返回基础版",
       "passed": true
     },

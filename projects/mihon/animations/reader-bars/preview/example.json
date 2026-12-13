@@ -13,13 +13,13 @@
   "upstream_commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
   "upstream_license": "Apache-2.0",
   "scope": "点按阅读区或下方按钮隐藏工具栏，再次点按恢复。",
-  "differences": "独立 Web 重写。只展示上下栏。缓动选用示例值，纵向章节导航和系统栏未复现。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "differences": "独立 Web 重写。可切换横向与左右侧章节栏。默认缓动由浏览器近似，未模拟系统栏及漫画内容。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
   "requirements": "本地打开 demo.html，使用现代浏览器。",
   "verification": [
     "original-reimplementation",
     "runtime-verified"
   ],
-  "runtime_scope": "Chromium 156.0.8078.4 · 隐藏和恢复上下栏",
+  "runtime_scope": "Chromium 156.0.8078.4 · 上下栏与左右章节导航方向",
   "visual_runtime_verified": true,
   "sources": [
     {

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "project": "cherry-studio",
+  "animation_id": "cherry-studio.animation.search-reveal",
+  "id": "cherry-studio.example.motion-search-reveal",
+  "name": "搜索框展开与延后交还入口（3618）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+  "upstream_license": "AGPL-3.0",
+  "scope": "点放大镜或展开按钮，输入文字后按两次 Esc。第一次清空，第二次收起并返回焦点。",
+  "differences": "独立 Web 重写。采用默认 32 px 与 100% 宽度，浏览器 ease-in-out 为近似。未模拟设置页容器单位与远程搜索。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 非空与空值两次 Esc、焦点恢复与收起宽度",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "src/renderer/components/CollapsibleSearchBar.tsx",
+      "symbol": "CollapsibleSearchBar",
+      "line": 26,
+      "commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+      "sha256": "e9cac4eda03fd131e7b3e29663aded7debebe155c75f2a17effc6b3280ddfa09",
+      "url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/src/renderer/components/CollapsibleSearchBar.tsx#L26"
+    },
+    {
+      "path": "src/renderer/components/CollapsibleSearchBar.tsx",
+      "symbol": "handleClear",
+      "line": 56,
+      "commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+      "sha256": "e9cac4eda03fd131e7b3e29663aded7debebe155c75f2a17effc6b3280ddfa09",
+      "url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/src/renderer/components/CollapsibleSearchBar.tsx#L56"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

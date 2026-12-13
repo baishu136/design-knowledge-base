@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "id": "lilt.animation.cursor-leap",
+  "name": "跨层焦点起跳与落地压缩",
+  "project": "lilt",
+  "category": "spring",
+  "effect": "焦点框随换层脉冲升起并略微变宽，落地后短暂压扁再回到目标框。",
+  "applicable": "遥控器或掌机在同一焦点位置跨层交接。",
+  "not_applicable": "连续滚动每一行都跳起，或把响应参数当固定时长。",
+  "trigger": "已有顶层时压入非 Toast 层，或成功关闭顶层",
+  "start_state": {
+    "lift": 0,
+    "press": 0
+  },
+  "end_state": {
+    "lift": 0,
+    "focus": "新层或恢复的焦点"
+  },
+  "timing": {
+    "spring": {
+      "CursorLeap": {
+        "response_s": 0.63,
+        "damping_ratio": 0.45,
+        "mass": null
+      }
+    },
+    "duration_ms": null,
+    "delay_ms": null,
+    "easing": null,
+    "repeat": null
+  },
+  "properties": {
+    "bump": 3,
+    "grow": 2,
+    "kick": "bump × (2π/response) × e",
+    "inset": "3 × press − 2 × lift / 3"
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": [
+    "切换触发速度脉冲",
+    "四边追踪和 lift 分别更新",
+    "叠加按压与 lift 后像素化绘制"
+  ],
+  "synchronization": "Bump(3) 施加速度而非把目标抬高 3。自然角频率 ω=2π/0.63。当前 lift 为 h 时，中心上移 h，左右各扩大 2h/3，上下各扩大 h/3。欠阻尼会产生负 h，直接产生落地压缩。迁移时将屏幕坐标焦点框与层内滚动分开计算。",
+  "interruption": "后续 Kick 叠加到现有速度，根页关闭被拒不会触发起跳。失焦收至中心，clear 会重置所有位移。",
+  "gesture": null,
+  "accessibility": "可反色时绘制反色圆角，否则退回描边。未确认全局减动开关，移植建议禁用脉冲但保持焦点可见。",
+  "dependencies": [
+    "Go 1.27",
+    "TinyGo",
+    "Lilt ui/widget",
+    "tinyfont v0.7.0",
+    "Ebitengine v2.10.5 (desktop)"
+  ],
+  "sources": [
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.Leap",
+      "line": 69,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L69"
+    },
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.draw",
+      "line": 153,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L153"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layerStack.close",
+      "line": 226,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L226"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "cursor.Leap",
+      "line": 216,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L216"
+    },
+    {
+      "path": "anim/value.go",
+      "symbol": "Value.Bump",
+      "line": 77,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/value.go#L77"
+    },
+    {
+      "path": "ui/theme.go",
+      "symbol": "CursorLeap",
+      "line": 60,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L60"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "单标量叠加到四边后像素对齐，无需给每行加弹簧。检查小尺寸下收缩到不足一个像素的消失条件。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+  "review_date": "2026-12-14",
+  "related_resources": [
+    "lilt.animation.page-stack",
+    "lilt.example.motion-cursor-leap"
+  ],
+  "code": "6624",
+  "display_name": "跨层焦点起跳与落地压缩（6624）",
+  "example_paths": [
+    "projects/lilt/animations/cursor-leap/preview/demo.html"
+  ],
+  "preview_path": "projects/lilt/animations/cursor-leap/preview/demo.html"
+}

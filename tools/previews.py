@@ -57,7 +57,7 @@ def animation_preview(p, spec, folder):
         path=folder+'/preview/demo.html'
         page=render('frame.html',dict(id=key,title=spec['display_name'],hint=hint,diff=diff,html=html,css=css,js=js,
             project=pid,brand=BRANDS[pid],source=escape(spec['sources'][0]['url']),repo=p['repo'],
-            sha=p['commit'],short=p['commit'][:12],license=p['license']))
+            sha=spec['sources'][0]['commit'],short=spec['sources'][0]['commit'][:12],license=p['license']))
         (ROOT/path).parent.mkdir(parents=True,exist_ok=True)
         (ROOT/path).write_bytes(page.encode('utf8'))
         related.append(pid+'.example.motion-'+slug)
@@ -92,6 +92,8 @@ def publish_previews(order, resources, add, dump, write, date):
         name=spec['display_name']
         r.update(name=name,code=code,preview_path=path,preview_url=ONLINE+code)
         if kind=='animation':
+            r.update(source_commit=spec['sources'][0]['commit'],original_stack=spec['dependencies'])
+            r['related_resource_ids'].append(pid+'.reference.motion-review')
             gif=f'previews/{pid}/{code}.gif'
             if (ROOT/gif).is_file():
                 r['recording_path']=gif

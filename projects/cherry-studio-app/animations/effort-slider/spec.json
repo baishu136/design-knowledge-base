@@ -29,7 +29,10 @@
       0,
       1
     ],
-    "magnet_radius": "0.5 × adjacent stop gap"
+    "magnet_radius": "0.5 × adjacent stop gap",
+    "radius_stops": 0.5,
+    "bypass_below_stops": 0.001,
+    "pull": "u²(3−2u), u=1−|delta|/radius"
   },
   "transform_origin": null,
   "keyframes_or_sequence": {
@@ -41,7 +44,7 @@
       "position": "nearest stop fraction"
     }
   },
-  "synchronization": "trackXToFraction先归一化；magnetize改变视觉position；nearestStopIndex变化时才runOnJS(onCommit)。onFinalize选最近档位，按reducedMotion立即赋值或withTiming。",
+  "synchronization": "trackXToFraction先归一化；将进度换算成档位序号 v，令 d=v−round(v)。在 0.001≤|d|≤0.5 时取 u=1−2|d|，显示位置为 (v−d×u²×(3−2u))/(档数−1)，区间外保持原进度。nearestStopIndex变化时才runOnJS(onCommit)。onFinalize选最近档位，按reducedMotion立即赋值或withTiming。",
   "interruption": "onFinalize包括取消路径；disabled禁用gesture。连续拖动用shared values更新，不为每帧建立JS状态；外部值同步仍需组件协作。",
   "gesture": "begin/update seek；finalize吸附；跨档commit去重。",
   "accessibility": "reducedMotion参数直接跳最终值；手势hook本身不提供屏幕阅读器adjustable action，不能单独用作完整可访问slider。",
@@ -70,6 +73,14 @@
       "commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
       "sha256": "0f1bbfe3e73e54b0838d47b8620d4e4b43b300400547fc01121be4d9d490843a",
       "url": "https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/src/frontend/features/chat/components/ChatInput/effortSlider/utils/constants.ts#L9"
+    },
+    {
+      "path": "src/frontend/features/chat/components/ChatInput/effortSlider/utils/effortSliderMath.ts",
+      "symbol": "export function magnetize",
+      "line": 71,
+      "commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "sha256": "6318e54e6addb11d5ec7a39c45c397b4c34ca056c1c19fbac03a7dd796067f89",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/src/frontend/features/chat/components/ChatInput/effortSlider/utils/effortSliderMath.ts#L71"
     }
   ],
   "performance": {

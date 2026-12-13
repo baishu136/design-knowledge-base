@@ -55,16 +55,25 @@ svg{flex:none;vertical-align:middle}
 .sample{width:min(100%,400px);padding:24px;border-radius:var(--round);background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow)}
 .sample h2{margin:4px 0 16px}.sample p{margin-block:8px}
 #act{min-width:112px}
-#holder{position:relative;text-align:center}.sample{position:absolute;width:170px;left:50%;translate:-50%;padding:6px}.sample button{width:100%;justify-content:start;border:0}
+
+#holder{position:relative;text-align:center}
+#pop{position:absolute;width:152px;z-index:1}
+.sample{width:100%;padding:6px}
+.sample button{width:100%;justify-content:start;border:0}
+#pop[data-side=bottom],#pop[data-side=top]{left:50%;translate:-50%}
+#pop[data-side=bottom]{top:calc(100% + 8px)}#pop[data-side=top]{bottom:calc(100% + 8px)}
+#pop[data-side=left],#pop[data-side=right]{top:50%;translate:0 -50%}
+#pop[data-side=left]{right:calc(100% + 8px)}#pop[data-side=right]{left:calc(100% + 8px)}
+@media(max-width:500px){#holder:has([data-side=left]){translate:24vw}#holder:has([data-side=right]){translate:-24vw}#pop{width:min(42vw,152px)}#pop button{padding-inline:3px}#trigger{padding-inline:5px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 <main>
 <header><div><div class="brand">Cherry Studio Desktop</div><h1>方向感知选择浮层（3615）</h1><p>选择展开方向，点开浮层。再次点击或按 Esc 收起。</p></div>
 <button id="reset" title="重置演示"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6 M3 10a9 9 0 1 1 2 8"/></svg>重置</button></header>
-<div class="stage"><div id="holder"><button id="trigger" aria-expanded="false">选择模型 ⌄</button><div class="sample" hidden><button>轻量模式</button><button>深度模式</button></div></div></div><div class="tools"><select aria-label="方向" id="side"><option value="bottom">向下</option><option value="top">向上</option></select><button class="action" id="act">切换浮层</button></div>
+<div class="stage"><div id="holder"><button id="trigger" aria-expanded="false">选择模型 ⌄</button><div id="pop" hidden><div class="sample"><button>轻量模式</button><button>深度模式</button></div></div></div></div><div class="tools"><select aria-label="方向" id="side"><option value="bottom">向下</option><option value="top">向上</option><option value="left">向左</option><option value="right">向右</option></select><button class="action" id="act">切换浮层</button></div>
 <output role="status" id="status" aria-live="polite"></output>
 <details><summary>独立 Web 演示 · 实现差异与来源</summary>
-<p>独立 Web 重写。只演示上下两个方向，浏览器焦点与卸载由示例管理。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 AGPL-3.0。</p>
+<p>独立 Web 重写。保留四侧入场、两层时序，变换原点按触发器位置近似。浏览器不模拟自动避让和缓存挂载。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 AGPL-3.0。</p>
 <p><a href="https://github.com/CherryHQ/cherry-studio/blob/c3263227592ad14313da2b4153bf88502c466454/src/renderer/assets/styles/animation.css#L170" target="_blank" rel="noopener">cherry-studio.animation.selector-shell · c3263227592a ↗</a></p></details>
 </main>
 <script>
@@ -102,14 +111,19 @@ const animate=(node,frames,duration,easing='ease',delay=0)=>{
 motion.addEventListener('change',()=>{if(motion.matches)document.getAnimations().forEach(a=>a.cancel())});
 say('可开始体验');
 
-const trigger=$('#trigger'),panel=$('.sample'),side=$('#side');let on=false,stamp=0;
+const trigger=$('#trigger'),panel=$('.sample'),pop=$('#pop'),side=$('#side');let on=false,stamp=0;
 function flip(){
-  const id=++stamp;on=!on;const below=side.value==='bottom';
-  trigger.setAttribute('aria-expanded',on);panel.inert=!on;panel.hidden=false;panel.style[below?'bottom':'top']='auto';panel.style[below?'top':'bottom']='calc(100% + 8px)';
-  const a=animate(panel,on?[{opacity:0,transform:'translateY('+(below?'-.5':'.5')+'rem) scale(.95)'},{opacity:1,transform:'none'}]:[{opacity:1},{opacity:0,transform:'scale(.95)'}],on?150:120,on?'cubic-bezier(.16,1,.3,1)':'ease-in');
-  if(!on){trigger.focus();const hide=()=>{if(stamp===id)panel.hidden=true};if(a)a.onfinish=hide;else hide()}
+  const id=++stamp;on=!on;
+  const [inset,origin]={top:['Y(.5rem)','bottom'],bottom:['Y(-.5rem)','top'],left:['X(.5rem)','right'],right:['X(-.5rem)','left']}[side.value];
+  pop.dataset.side=side.value;panel.style.transformOrigin=origin;
+  trigger.setAttribute('aria-expanded',on);pop.inert=!on;pop.hidden=false;
+  const time=on?150:120;
+  const fade=animate(pop,[{opacity:on?0:1},{opacity:on?1:0}],time,on?'ease-out':'ease-in');
+  animate(panel,on?[{transform:'translate'+inset+' scale(.95)'},{transform:'none'}]:[{transform:'none'},{transform:'scale(.95)'}],time,on?'cubic-bezier(.16,1,.3,1)':'ease-in');
+  if(!on){trigger.focus();const hide=()=>{if(stamp===id)pop.hidden=true};if(fade)fade.onfinish=hide;else hide()}
   say(on?'浮层打开 · '+side.value:'收起');
 }
+side.onchange=()=>{if(on){on=false;flip()}else pop.dataset.side=side.value};
 act.onclick=trigger.onclick=flip;for(const b of all('.sample button'))b.onclick=()=>{trigger.textContent=b.textContent+' ⌄';flip()};
 document.onkeydown=e=>{if(e.key==='Escape'&&on)flip()};
 </script>

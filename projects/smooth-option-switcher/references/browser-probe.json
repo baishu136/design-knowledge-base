@@ -8,8 +8,8 @@
     "styles.css": "332676c500f645ef4467ffdef7add9ffb24d787521a782b4c9b6ad495c1e5845",
     "production.css": "13298b10c7ca041174fe8739259d410d55ff0d5bfa7ffafd7f99a228e71e58f5"
   },
-  "example_sha256": "a45f0ed46247ed27420566661a5e8c52217e33513dcf1cc213a34312cd602e6a",
-  "probe_sha256": "538f6123d74411b11e308b408021f3ab5799cfd5307641fba797f839d29a1180",
+  "example_sha256": "43c6a03662ca16dc342d888fddce3df70b87a11860727561ba6787760da2704a",
+  "probe_sha256": "ee499f6ac511ac612301e887a7c389d6259d5680e281ca67e9f2be11d5b6306a",
   "observations": {
     "canonical": {
       "primary": [
@@ -104,6 +104,50 @@
       "midflight_reduce": true
     },
     "reimplementation": {
+      "outer": [
+        {
+          "ms": 0,
+          "x": 0,
+          "scale": 0.6,
+          "dot": 4
+        },
+        {
+          "ms": 100,
+          "x": 92.7282,
+          "scale": 0.791686,
+          "dot": 2.07812
+        },
+        {
+          "ms": 250,
+          "x": 169.082,
+          "scale": 0.949523,
+          "dot": 0.5
+        },
+        {
+          "ms": 490,
+          "x": 193.399,
+          "scale": 0.99979,
+          "dot": 0
+        }
+      ],
+      "inner": [
+        {
+          "ms": 0,
+          "left": 3.92188
+        },
+        {
+          "ms": 100,
+          "left": 49.125
+        },
+        {
+          "ms": 250,
+          "left": 86.3438
+        },
+        {
+          "ms": 490,
+          "left": 98.1875
+        }
+      ],
       "viewports_without_page_overflow": [
         280,
         320,
@@ -117,7 +161,7 @@
       ],
       "rapid_round_trips": 10,
       "reduced_motion": true,
-      "screenshot_sha256": "1c54f61ffaa6dbaaf5322c989373dcfcb08eeb9f6ac5874a2850ad7269c37a8c"
+      "screenshot_sha256": "a50be896feb4427170803d573a8b544514da4a600b3750c825863d09d4c057ac"
     }
   },
   "chromium": "156.0.8078.4",

@@ -64,7 +64,7 @@ svg{flex:none;vertical-align:middle}
 <div class="stage"><div class="sample"><small>动态主题</small><h2>浮光</h2><div id="swatch"></div></div></div><div class="tools"><label>速度<input type="range" min="1" max="10" value="3" id="speed"></label><button class="action" id="act">暂停</button></div>
 <output role="status" id="status" aria-live="polite"></output>
 <details><summary>独立 Web 演示 · 实现差异与来源</summary>
-<p>独立 Web 重写。按 3 度量化和 60 度偏移绘制局部色样，HSL 代替上游配色生成与对比度修正。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 GPL-3.0。</p>
+<p>独立 Web 重写。按 3 度量化和 60 度偏移绘制局部色样，使用 HSV 原始色对，未加入调色板的可读性修正。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 GPL-3.0。</p>
 <p><a href="https://github.com/Droid-Deck/DroidDeck/blob/f65e7a3d436bee56f32626dc3536708d12e43162/app/src/main/java/com/droiddeck/launcher/ui/Theme.kt#L211" target="_blank" rel="noopener">droiddeck.animation.inner-gamer · f65e7a3d436b ↗</a></p></details>
 </main>
 <script>
@@ -108,8 +108,12 @@ say(motion.matches?'减少动态 · 静态显示':'循环播放');
 
 let hue=0,task,last;
 function paint(){
-  const h=Math.floor(hue/3)*3;$('.sample').style.setProperty('--tone','hsl('+h+' 90% 70%)');
-  $('#swatch').style.background='linear-gradient(115deg,var(--tone),hsl('+(h+60)+' 80% 55%))';
+  const h=Math.floor(hue/3)*3;
+  function hsv(angle){
+    const channel=n=>{const k=(n+angle/60)%6;return Math.round(255*(1-.9*clamp(Math.min(k,4-k),0,1)))};
+    return 'rgb('+[5,3,1].map(channel).join(',')+')';
+  }
+  $('.sample').style.setProperty('--tone',hsv(h));$('#swatch').style.background='linear-gradient(115deg,var(--tone),'+hsv(h+60)+')';
 }
 function frame(now){hue=(hue+(now-last)*360*Number($('#speed').value)/30000)%360;last=now;paint();task=requestAnimationFrame(frame)}
 function resume(){cancelAnimationFrame(task);last=performance.now();if(running&&!motion.matches&&!document.hidden)task=requestAnimationFrame(frame)}

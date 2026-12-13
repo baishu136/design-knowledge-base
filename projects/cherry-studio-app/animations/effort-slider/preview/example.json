@@ -13,13 +13,13 @@
   "upstream_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
   "upstream_license": "AGPL-3.0",
   "scope": "拖动滑杆后释放，或点击下一档。左右键也能切换。",
-  "differences": "独立 Web 重写。五档与磁吸权重为示意，释放曲线按三次缓出重写。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "differences": "独立 Web 重写。五档为示例。半档范围内按 smoothstep 磁吸。默认跨档提交，可勾选新版策略比较成功释放与取消。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
   "requirements": "本地打开 demo.html，使用现代浏览器。",
   "verification": [
     "original-reimplementation",
     "runtime-verified"
   ],
-  "runtime_scope": "Chromium 156.0.8078.4 · 切换档位、键盘回退和吸附目标",
+  "runtime_scope": "Chromium 156.0.8078.4 · 半档 smoothstep、中途取消回退与键盘选档",
   "visual_runtime_verified": true,
   "sources": [
     {
@@ -37,6 +37,14 @@
       "commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
       "sha256": "0f1bbfe3e73e54b0838d47b8620d4e4b43b300400547fc01121be4d9d490843a",
       "url": "https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/src/frontend/features/chat/components/ChatInput/effortSlider/utils/constants.ts#L9"
+    },
+    {
+      "path": "src/frontend/features/chat/components/ChatInput/effortSlider/utils/effortSliderMath.ts",
+      "symbol": "export function magnetize",
+      "line": 71,
+      "commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "sha256": "6318e54e6addb11d5ec7a39c45c397b4c34ca056c1c19fbac03a7dd796067f89",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/src/frontend/features/chat/components/ChatInput/effortSlider/utils/effortSliderMath.ts#L71"
     }
   ],
   "runtime_evidence": "preview-validation.json"

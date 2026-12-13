@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "cherry-studio.animation.search-reveal",
+  "name": "搜索框展开与延后交还入口",
+  "project": "cherry-studio",
+  "category": "layout",
+  "effect": "按钮隐去，容器横向伸展，输入区同时增宽和显现。收回到按钮大小后图标才淡入。",
+  "applicable": "设置页、有限宽度的列表工具栏。",
+  "not_applicable": "一直依赖多条件搜索的工作区。",
+  "trigger": "激活触发器、清除、空值失焦或 Esc",
+  "start_state": {
+    "width_px": 32,
+    "input_width": "0",
+    "input_alpha": 0,
+    "trigger_alpha": 1
+  },
+  "end_state": {
+    "width": "100% 或设置变体 min(13.75rem,28cqw)",
+    "input_width": "100%",
+    "input_alpha": 1,
+    "trigger_alpha": 0
+  },
+  "timing": {
+    "duration_ms": {
+      "width": 300,
+      "input": 300,
+      "button": 100
+    },
+    "delay_ms": {
+      "button_return": 300
+    },
+    "easing": "Motion easeInOut，控制点未在组件中配置",
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "default_size_px": 32,
+    "default_icon_px": 14,
+    "animated_false_ms": 0
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": [
+    "0–100 ms 入口消隐",
+    "0–300 ms 容器和输入区伸展",
+    "关闭后第 300–400 ms 图标回归"
+  ],
+  "synchronization": "外框和输入区各自插值宽度，内层百分比相对正在变化的父宽。状态切换即转焦点，无需等图标淡入。分析上，延迟可避免两个搜索图标重叠。迁移时固定收起锚点，显式区分占位宽度与透明度。",
+  "interruption": "非空 Esc 仅清空，再次 Esc 才收起并回焦。清除按钮一次清空并收起。空值失焦自动收起，不强夺焦点。受控模式由父级回传新值。",
+  "gesture": null,
+  "accessibility": "aria-hidden 按可见性切换。animated=false 时延迟与时长都归零。",
+  "dependencies": [
+    "React ^19.3.1",
+    "motion ^12.42.0",
+    "CSS container units"
+  ],
+  "sources": [
+    {
+      "path": "src/renderer/components/CollapsibleSearchBar.tsx",
+      "symbol": "CollapsibleSearchBar",
+      "line": 26,
+      "commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+      "sha256": "e9cac4eda03fd131e7b3e29663aded7debebe155c75f2a17effc6b3280ddfa09",
+      "url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/src/renderer/components/CollapsibleSearchBar.tsx#L26"
+    },
+    {
+      "path": "src/renderer/components/CollapsibleSearchBar.tsx",
+      "symbol": "handleClear",
+      "line": 56,
+      "commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+      "sha256": "e9cac4eda03fd131e7b3e29663aded7debebe155c75f2a17effc6b3280ddfa09",
+      "url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/src/renderer/components/CollapsibleSearchBar.tsx#L56"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "两层 width 会引发布局，工具栏中检查兄弟节点挤压。避免把搜索请求绑定到宽度帧。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "AGPL-3.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "source_commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+  "review_date": "2026-12-14",
+  "related_resources": [
+    "cherry-studio.animation.resource-pane",
+    "cherry-studio.example.motion-search-reveal"
+  ],
+  "code": "3618",
+  "display_name": "搜索框展开与延后交还入口（3618）",
+  "example_paths": [
+    "projects/cherry-studio/animations/search-reveal/preview/demo.html"
+  ],
+  "preview_path": "projects/cherry-studio/animations/search-reveal/preview/demo.html"
+}

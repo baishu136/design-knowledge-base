@@ -11,7 +11,7 @@
 1. [设计语言](design-language/overview.md) → [Token](design-language/tokens.json) → [布局](design-language/layout.md)
 2. 按需选组件或动画，然后读取同目录 spec.json。
 3. [架构](architecture/overview.md) · [交互](interactions/overview.md) · [许可证](LICENSE-NOTES.md)
-4. [覆盖范围与待办](BACKLOG.md) · [来源索引](references/source-map.json)
+4. [版本复核与还原边界](references/motion-review.md) · [覆盖范围与待办](BACKLOG.md) · [来源索引](references/source-map.json)
 
 ## 组件
 
@@ -28,6 +28,8 @@
 - [持续旋转的确定进度（2613）](animations/combined-progress/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#2613) · [HTML 演示](components/combined-progress/examples/demo.html)
 - [交互驱动的按钮高度过渡（2612）](animations/button-elevation/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#2612) · [HTML 演示](animations/button-elevation/preview/demo.html)
 - [页面共享轴过渡（2616）](animations/shared-axis-navigation/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#2616) · [HTML 演示](animations/shared-axis-navigation/preview/demo.html)
+- [双边预测返回与取消回落（2617）](animations/predictive-back/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#2617) · [HTML 演示](animations/predictive-back/preview/demo.html)
+- [笔记更新时淡入与自适应高度（2618）](animations/notes-reflow/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#2618) · [HTML 演示](animations/notes-reflow/preview/demo.html)
 
 ## 完成边界
 

@@ -1,0 +1,932 @@
+{
+  "project": "cherry-studio",
+  "version": {
+    "date": "2026-12-14",
+    "branch": "main",
+    "commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+    "commit_date": "2026-12-13T10:01:03Z",
+    "baseline": "c3263227592ad14313da2b4153bf88502c466454",
+    "source_snapshot": "source-repositories/review-20261214/cherry-studio-1fa4611dbb5a",
+    "verified_blobs": 15592,
+    "archive_sha256": "eaed58c463e6f793ab76b5b7c6f811c471cf0241bf220e615eccb1e19f4f0d29",
+    "package_version": "2.2.8",
+    "version_url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/package.json"
+  },
+  "method": "新快照按 Git 树校验 15592 个文件，复核所引文件的 SHA-256，根许可文本与基线一致。",
+  "animations": [
+    {
+      "code": "3611",
+      "id": "cherry-studio.animation.composer-dock",
+      "source_commit": "c3263227592ad14313da2b4153bf88502c466454",
+      "added": false,
+      "files": [
+        {
+          "path": "src/renderer/assets/styles/animation.css",
+          "source_sha256": "a961f2f4d0a048c53c2d546d0f65e3d9e5063b6eafcc5f8aadfa622f9b66ff10",
+          "review_sha256": "1c30e7997eac8dfc0ae97ba8a0a70ff6341b3287e7cdb456d907e2cfa778e592",
+          "status": "changed",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/src/renderer/assets/styles/animation.css"
+        },
+        {
+          "path": "src/renderer/components/chat/motion/composerDockMotion.ts",
+          "source_sha256": "9a541f7847205ce5bcb28a5d66af39dce080fec09c1d7db3def3352ed4abff35",
+          "review_sha256": "9a541f7847205ce5bcb28a5d66af39dce080fec09c1d7db3def3352ed4abff35",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/src/renderer/components/chat/motion/composerDockMotion.ts"
+        }
+      ],
+      "review": "对照动画与清理的不同时间点，独立页仅刻画归位轨道。"
+    },
+    {
+      "code": "3612",
+      "id": "cherry-studio.animation.dialog",
+      "source_commit": "c3263227592ad14313da2b4153bf88502c466454",
+      "added": false,
+      "files": [
+        {
+          "path": "packages/ui/src/components/primitives/dialog.tsx",
+          "source_sha256": "1efc8ddfe817a72a3cc3c895bbdb593a7c1c99bdd3c37b26220e76e7a245245c",
+          "review_sha256": "fef0bdf1315378e3f465d7338edcd3fd05580b5b8f6b31308fefa0dc96a027a6",
+          "status": "changed",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/packages/ui/src/components/primitives/dialog.tsx"
+        }
+      ],
+      "review": "核对遮罩先结束而内容继续入场。原生 HTML dialog 的焦点机制与 React 组件分开。"
+    },
+    {
+      "code": "3613",
+      "id": "cherry-studio.animation.heatmap-entry",
+      "source_commit": "c3263227592ad14313da2b4153bf88502c466454",
+      "added": false,
+      "files": [
+        {
+          "path": "src/renderer/assets/styles/animation.css",
+          "source_sha256": "a961f2f4d0a048c53c2d546d0f65e3d9e5063b6eafcc5f8aadfa622f9b66ff10",
+          "review_sha256": "1c30e7997eac8dfc0ae97ba8a0a70ff6341b3287e7cdb456d907e2cfa778e592",
+          "status": "changed",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/src/renderer/assets/styles/animation.css"
+        }
+      ],
+      "review": "确认关键帧时间，未给全部色块补造错峰。格数与数据为样本。"
+    },
+    {
+      "code": "3614",
+      "id": "cherry-studio.animation.resource-pane",
+      "source_commit": "c3263227592ad14313da2b4153bf88502c466454",
+      "added": false,
+      "files": [
+        {
+          "path": "src/renderer/components/chat/shell/PageSidebar.tsx",
+          "source_sha256": "c6a11f92c3c78f1140f8d4971c3d2d69d0631f3fc20287ebd3518ae94ab3f77f",
+          "review_sha256": "182857098626757088de6e282d485d077b08967f89fd504046c2f40f2fc99e81",
+          "status": "changed",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/src/renderer/components/chat/shell/PageSidebar.tsx"
+        },
+        {
+          "path": "src/renderer/components/chat/shell/paneLayout.ts",
+          "source_sha256": "6a394be7f89217be48144b40d298496a835f62de32e37f26e268ea5135002cdd",
+          "review_sha256": "e79f44bc7ba7a1da660a6462cc77660d666f8e247ca3301c24e00bdb390bc460",
+          "status": "changed",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/src/renderer/components/chat/shell/paneLayout.ts"
+        }
+      ],
+      "review": "拖动即时更新，程序化宽度改变才使用动画。浏览器未包含完整应用布局。"
+    },
+    {
+      "code": "3615",
+      "id": "cherry-studio.animation.selector-shell",
+      "source_commit": "c3263227592ad14313da2b4153bf88502c466454",
+      "added": false,
+      "files": [
+        {
+          "path": "src/renderer/assets/styles/animation.css",
+          "source_sha256": "a961f2f4d0a048c53c2d546d0f65e3d9e5063b6eafcc5f8aadfa622f9b66ff10",
+          "review_sha256": "1c30e7997eac8dfc0ae97ba8a0a70ff6341b3287e7cdb456d907e2cfa778e592",
+          "status": "changed",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/src/renderer/assets/styles/animation.css"
+        },
+        {
+          "path": "src/renderer/components/SelectorShell.tsx",
+          "source_sha256": "194ca590020e2773db664903eb5990adfc93fdcefa61e287f19b66634b821c64",
+          "review_sha256": "aa0b26efc690b0f94b39734883eac20d207608c304911bb085ea72dfd6a92bf6",
+          "status": "changed",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/src/renderer/components/SelectorShell.tsx"
+        }
+      ],
+      "review": "外层透明度与内层缩放分离，补齐四侧各半 rem 入场。定位避让与挂载池未模拟。"
+    },
+    {
+      "code": "3616",
+      "id": "cherry-studio.animation.smooth-scroll",
+      "source_commit": "c3263227592ad14313da2b4153bf88502c466454",
+      "added": false,
+      "files": [
+        {
+          "path": "src/renderer/components/chat/messages/list/useSmoothScrollAnimation.ts",
+          "source_sha256": "da8a9cde9cc6739cd0504d291d3e63a287958eb4929740a2de5ab437820911f1",
+          "review_sha256": "da8a9cde9cc6739cd0504d291d3e63a287958eb4929740a2de5ab437820911f1",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/src/renderer/components/chat/messages/list/useSmoothScrollAnimation.ts"
+        }
+      ],
+      "review": "保留逐帧目标与 50 帧时钟，不能推算为固定时长。"
+    },
+    {
+      "code": "3617",
+      "id": "cherry-studio.animation.text-shimmer",
+      "source_commit": "c3263227592ad14313da2b4153bf88502c466454",
+      "added": false,
+      "files": [
+        {
+          "path": "src/renderer/assets/styles/animation.css",
+          "source_sha256": "a961f2f4d0a048c53c2d546d0f65e3d9e5063b6eafcc5f8aadfa622f9b66ff10",
+          "review_sha256": "1c30e7997eac8dfc0ae97ba8a0a70ff6341b3287e7cdb456d907e2cfa778e592",
+          "status": "changed",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/src/renderer/assets/styles/animation.css"
+        },
+        {
+          "path": "src/renderer/components/chat/messages/blocks/PlaceholderShimmerText.tsx",
+          "source_sha256": "b60bbf296a1e5a8f32f16bd43e7a2dd37421783d8dbbeed8c5f5ca8929df5bfe",
+          "review_sha256": "b60bbf296a1e5a8f32f16bd43e7a2dd37421783d8dbbeed8c5f5ca8929df5bfe",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/src/renderer/components/chat/messages/blocks/PlaceholderShimmerText.tsx"
+        }
+      ],
+      "review": "仅对文字施加裁切渐变，保留线性循环。字体与颜色由示例环境提供。"
+    },
+    {
+      "code": "3618",
+      "id": "cherry-studio.animation.search-reveal",
+      "source_commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+      "added": true,
+      "files": [
+        {
+          "path": "src/renderer/components/CollapsibleSearchBar.tsx",
+          "source_sha256": "e9cac4eda03fd131e7b3e29663aded7debebe155c75f2a17effc6b3280ddfa09",
+          "review_sha256": "e9cac4eda03fd131e7b3e29663aded7debebe155c75f2a17effc6b3280ddfa09",
+          "status": "supplement",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/src/renderer/components/CollapsibleSearchBar.tsx"
+        }
+      ],
+      "review": "按钮隐去，容器横向伸展，输入区同时增宽和显现。收回到按钮大小后图标才淡入。"
+    }
+  ],
+  "candidates": [
+    {
+      "path": "src/renderer/components/chat/messages/blocks/MessagePartsRenderer.tsx",
+      "hits": 35
+    },
+    {
+      "path": "src/renderer/components/composer/useComposerEditorFrameSizing.ts",
+      "hits": 20
+    },
+    {
+      "path": "src/renderer/components/CollapsibleSearchBar.tsx",
+      "hits": 18
+    },
+    {
+      "path": "src/renderer/components/chat/shell/RightPaneHost.tsx",
+      "hits": 12
+    },
+    {
+      "path": "src/renderer/components/RichEditor/styles.ts",
+      "hits": 8
+    },
+    {
+      "path": "src/renderer/components/layout/AppShellTabBar.tsx",
+      "hits": 8
+    },
+    {
+      "path": "src/renderer/components/resourceCatalog/dialogs/create/ResourceCreateResult.tsx",
+      "hits": 8
+    },
+    {
+      "path": "packages/ui/src/components/primitives/dialog.tsx",
+      "hits": 6
+    },
+    {
+      "path": "src/main/services/selection/SelectionAgentWindowService.ts",
+      "hits": 6
+    },
+    {
+      "path": "src/renderer/components/GlobalSearch/GlobalSearchPanel.tsx",
+      "hits": 6
+    },
+    {
+      "path": "src/renderer/components/Preview/PlantUmlPreview.tsx",
+      "hits": 6
+    },
+    {
+      "path": "src/renderer/components/resourceCatalog/dialogs/import/ImportAssistantDialog.tsx",
+      "hits": 6
+    },
+    {
+      "path": "src/renderer/pages/settings/DependenciesSettings/EnvironmentDependencies.tsx",
+      "hits": 6
+    },
+    {
+      "path": "src/renderer/windows/databaseUpgrade/databaseUpgrade.css",
+      "hits": 6
+    },
+    {
+      "path": "packages/ui/src/components/primitives/drawer.tsx",
+      "hits": 5
+    },
+    {
+      "path": "src/renderer/pages/knowledge/components/navigator/BaseNavigatorGroupSection.tsx",
+      "hits": 5
+    },
+    {
+      "path": "src/renderer/pages/localAgents/components/LocalAgentDirectory.tsx",
+      "hits": 5
+    },
+    {
+      "path": "packages/ui/scripts/build-theme-css.ts",
+      "hits": 4
+    },
+    {
+      "path": "packages/ui/src/hooks/use-sliding-indicator.ts",
+      "hits": 4
+    },
+    {
+      "path": "packages/ui/src/styles/theme.css",
+      "hits": 4
+    },
+    {
+      "path": "src/renderer/components/ModelSelector/ModelSelectorDetailCard.tsx",
+      "hits": 4
+    },
+    {
+      "path": "src/renderer/components/RichEditor/RichEditor.tsx",
+      "hits": 4
+    },
+    {
+      "path": "src/renderer/components/chat/messages/MessageList.tsx",
+      "hits": 4
+    },
+    {
+      "path": "src/renderer/components/markdown/MarkdownRenderers.tsx",
+      "hits": 4
+    },
+    {
+      "path": "src/renderer/hooks/useSmoothStream.ts",
+      "hits": 4
+    },
+    {
+      "path": "src/renderer/pages/agents/AgentPage.tsx",
+      "hits": 4
+    },
+    {
+      "path": "src/renderer/pages/notes/NotesPage.tsx",
+      "hits": 4
+    },
+    {
+      "path": "packages/ui/src/components/primitives/checkbox.tsx",
+      "hits": 3
+    },
+    {
+      "path": "packages/ui/src/components/primitives/floating-surface.tsx",
+      "hits": 3
+    },
+    {
+      "path": "scripts/fix-tailwind-canonical-classes.ts",
+      "hits": 3
+    },
+    {
+      "path": "src/main/ai/messages/fileProcessor.ts",
+      "hits": 3
+    },
+    {
+      "path": "src/renderer/components/CodeViewer.tsx",
+      "hits": 3
+    },
+    {
+      "path": "src/renderer/components/FileEditor.tsx",
+      "hits": 3
+    },
+    {
+      "path": "src/renderer/components/ModelSelector/ModelSelector.tsx",
+      "hits": 3
+    },
+    {
+      "path": "src/renderer/components/SessionBrowserView.tsx",
+      "hits": 3
+    },
+    {
+      "path": "src/renderer/components/VirtualList/DynamicVirtualList.tsx",
+      "hits": 3
+    },
+    {
+      "path": "src/renderer/components/chat/messages/list/MessageListSearch.tsx",
+      "hits": 3
+    },
+    {
+      "path": "src/renderer/components/chat/panes/profile/ProfileOutputs.tsx",
+      "hits": 3
+    },
+    {
+      "path": "src/renderer/components/layout/ShellNavigation.css",
+      "hits": 3
+    },
+    {
+      "path": "src/renderer/pages/localAgents/components/LocalAgentLogin.tsx",
+      "hits": 3
+    },
+    {
+      "path": "src/renderer/pages/paintings/components/PaintingStrip.tsx",
+      "hits": 3
+    },
+    {
+      "path": "src/renderer/pages/translate/components/TranslateInputPane.tsx",
+      "hits": 3
+    },
+    {
+      "path": "src/renderer/utils/image.ts",
+      "hits": 3
+    },
+    {
+      "path": "packages/ui/src/components/composites/page-side-panel/index.tsx",
+      "hits": 2
+    },
+    {
+      "path": "packages/ui/src/components/primitives/accordion.tsx",
+      "hits": 2
+    },
+    {
+      "path": "packages/ui/src/components/primitives/scroll-area.tsx",
+      "hits": 2
+    },
+    {
+      "path": "packages/ui/src/components/primitives/segmented-control.tsx",
+      "hits": 2
+    },
+    {
+      "path": "packages/ui/src/components/primitives/select.tsx",
+      "hits": 2
+    },
+    {
+      "path": "packages/ui/src/components/primitives/switch.tsx",
+      "hits": 2
+    },
+    {
+      "path": "packages/ui/src/components/primitives/toast.tsx",
+      "hits": 2
+    },
+    {
+      "path": "packages/ui/src/components/primitives/tooltip.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/main/services/PrintService.ts",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/components/BrowserImportDialog.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/components/GlobalSearch/GlobalSearchMessagePreviewPanel.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/components/GlobalSearch/GlobalSearchPopup.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/components/ModelSelector/ModelSelectorGroupRail.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/components/RichEditor/CommandListPopover.css",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/components/SelectorShell.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/components/Sidebar/SidebarList.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/components/TextSelectionToolbar.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/components/chat/contextUsage/ContextUsageSummary.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/components/chat/messages/blocks/CompactionAnchorBlock.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/components/chat/messages/list/MessageAnchorLine.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/components/chat/messages/markdown/CodeBlock.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/components/chat/messages/utils/dispatchLocateMessage.ts",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/components/chat/panes/Shell/RightPanel.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/components/chat/resourceList/base/ConversationListOptionsMenu.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/components/command/CommandMenus.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/components/composer/ComposerDockTransitionFrame.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/components/composer/ComposerSurfaceRuntime.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/components/composer/tools/definitions/mcpStatusTool.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/components/composer/variants/AgentComposer.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/components/resourceCatalog/dialogs/edit/AgentMemoryPanel.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/components/resourceCatalog/dialogs/workspace/WorkspaceDeleteConfirmDialog.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/pages/agents/components/AgentRightPane/AgentRightPane.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/pages/home/HomePage.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/pages/home/messages/homeMessageListAdapter.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/pages/localAgents/components/LocalAgentAdvancedSettings.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/pages/localAgents/components/configEditPanel/AdvancedConfigToggle.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/pages/settings/BrowserSettings/BrowserHistoryDialog.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/pages/settings/DataSettings/NutstoreSettings.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/pages/settings/ProviderSettings/ProviderSpecific/LoginOauthPanel.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/pages/settings/SkillDetails/SkillFileBrowser.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/services/fileEdit/FileEditSessionManager.ts",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/windows/main/MainApp.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/windows/selection/action/components/ActionGeneral.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/windows/selection/action/components/ActionTranslate.tsx",
+      "hits": 2
+    },
+    {
+      "path": "src/renderer/windows/selection/agent/SelectionAgentWindow.tsx",
+      "hits": 2
+    },
+    {
+      "path": "packages/file-preview/src/Preview.tsx",
+      "hits": 1
+    },
+    {
+      "path": "packages/file-preview/src/plugins/pptd/PptdFilePreview.tsx",
+      "hits": 1
+    },
+    {
+      "path": "packages/file-preview/src/styles.css",
+      "hits": 1
+    },
+    {
+      "path": "packages/ui/src/components/composites/select-dropdown/index.tsx",
+      "hits": 1
+    },
+    {
+      "path": "packages/ui/src/components/primitives/button.tsx",
+      "hits": 1
+    },
+    {
+      "path": "scripts/publishRegistryCatalog.js",
+      "hits": 1
+    },
+    {
+      "path": "src/main/ai/agentSession/agentSessionRuntimeState.ts",
+      "hits": 1
+    },
+    {
+      "path": "src/main/data/db/seeding/seeders/miniAppSeeder.ts",
+      "hits": 1
+    },
+    {
+      "path": "src/main/data/db/seeding/seeders/presetProviderSeeder.ts",
+      "hits": 1
+    },
+    {
+      "path": "src/main/data/services/AssistantService.ts",
+      "hits": 1
+    },
+    {
+      "path": "src/main/services/diagnostics/doctor/DoctorAgentService.ts",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/CodeBlockView/HtmlArtifactsCard.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/EmojiPicker/EmojiPicker.css",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/FilePreview/FilePreview.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/FilePreview/plugins/html/HtmlFilePreview.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/FilePreview/plugins/markdown/MarkdownFilePreview.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/FilePreview/plugins/mermaid/MermaidFilePreview.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/FilePreview/plugins/text/TextFilePreview.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/HorizontalScrollContainer.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/MiniApp/MiniApp.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/MiniApp/MiniAppDetailPanel.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/NotificationCenter.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/Preview/utils.ts",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/RichEditor/components/ImageUploader.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/RichEditor/extensions/enhancedMath.ts",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/ScheduledTask/TaskRunSummaryLine.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/Selector.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/SendMessageButton.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/UpgradeReleaseNotes.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/UserAccountPanel.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/VirtualList/GroupedSortableVirtualList.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/WebviewAnnotationControls/WebviewAnnotationControls.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/WebviewNavigation.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/WebviewSearch.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/app/Sidebar.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/channel/ChannelConfigDialog.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/chat/messages/blocks/MainTextBlock.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/chat/messages/blocks/MessageProcessGroup.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/chat/messages/blocks/ToolBlockGroup.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/chat/messages/frame/MessageFrame.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/chat/messages/list/chatVirtualizerRuntime.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/chat/messages/markdown/ChatMarkdownRenderers.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/chat/messages/tools/agent/SubagentTaskRow.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/chat/panes/ArtifactPane.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/chat/panes/ArtifactPaneRefreshButton.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/chat/resourceList/SessionHoverPreview.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/chat/shell/PageSidebar.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/composer/ComposerTokenNode.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/composer/composerPaste.ts",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/composer/tools/components/QuickPhrasesButton.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/composer/tools/definitions/mcpPromptTool.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/composer/tools/definitions/mcpResourceTool.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/composer/variants/AgentConfigChangePreview.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/composer/variants/PermissionRequestComposer.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/composer/variants/agent/LocalAgentModelControl.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/composer/variants/agent/agentComposerControls.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/composer/variants/chat/chatComposerControls.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/history/components/HistoryTableParts.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/localAgent/AgentWebUiControl.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/localAgent/LocalAgentModelList.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/markdown/AppMarkdown.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/quickAssistant/chat/components/Messages.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/quickAssistant/home/components/Footer.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/quickAssistant/home/components/InputBar.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/resourceCatalog/dialogs/components/CapabilityList.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/resourceCatalog/dialogs/components/PromptPolishActions.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/resourceCatalog/dialogs/create/ResourceCreateWizard.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/resourceCatalog/dialogs/skill/SkillMarketplaceDialog.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/resourceCatalog/dialogs/skill/SystemSkillDialog.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/components/resourceCatalog/selectors/ResourceSelectorShell.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/agents/AgentChat.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/agents/ScheduledTasksPage.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/agents/components/AgentRightPane/AgentSessionDetailsSections.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/agents/messages/AgentErrorUpgrade.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/home/useChatRuntimeState.ts",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/knowledge/components/navigator/SortableKnowledgeBaseRow.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/knowledge/panels/dataSource/KnowledgeItemList.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/knowledge/panels/dataSource/KnowledgeItemRow.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/marketplace/MarketplaceMcpProvider.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/marketplace/SkillSubscriptionBar.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/notes/NotesSidebar.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/notes/hooks/useNotesMenu.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/paintings/components/PaintingComposer.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/paintings/form/imageGenerationToFields.ts",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/settings/ArchiveSettings/ArchiveSection.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/settings/BrowserSettings/BrowserClearDialog.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/settings/DataSettings/ClearCachePopup.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/settings/DataSettings/LocalBackupSettings.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/settings/DataSettings/S3Settings.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/settings/DataSettings/WebDavSettings.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/settings/DeviceConnectionsSettings/DeviceConnectionsSettings.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/settings/McpSettings/McpServersList.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/settings/ModelSettings/ModelSettings.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/settings/ProviderSettings/ModelList/ModelListSyncDrawer.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/settings/ProviderSettings/ProviderSpecific/CherryInOauth.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/settings/ProviderSettings/primitives/classNames.ts",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/settings/SkillDetails/SkillDetails.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/settings/WebSearchSettings/components/WebSearchProviderSetting.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/settings/settingsSearch/SettingsSearchBox.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/translate/TranslatePage.tsx",
+      "hits": 1
+    },
+    {
+      "path": "src/renderer/pages/translate/components/TranslateOutputPane.tsx",
+      "hits": 1
+    }
+  ]
+}

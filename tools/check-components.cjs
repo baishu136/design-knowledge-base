@@ -194,9 +194,12 @@ async function exercise(page,key){
       await click('#play');await contains('#status','已记录');await wait(950);assert(await el('#veil').isHidden());await click('#disable');assert(await el('#play').isDisabled());
       return '紧凑高度、启动位置记录、恢复和禁用';
     case 'droiddeck.component.card-detail-host':
-      await click('#tiles button:first-child');await wait(550);await press('Escape');await click('#tiles button:last-child');await wait(980);
+      await click('#tiles button:first-child');await wait(135);
+      assert(await el('#skin').evaluate(n=>n.offsetWidth>0 && parseFloat(n.style.borderRadius)>12));
+      assert.equal(await el('#detail').evaluate(n=>n.style.opacity),'0');
+      await wait(430);assert(await el('#detail').evaluate(n=>Number(n.style.opacity)>.5));await press('Escape');await click('#tiles button:last-child');await wait(980);
       assert(await el('#detail').isVisible());await contains('#title','夏日旅途');await click('#back');await wait(960);
-      assert(await el('#detail').isHidden());assert(await focused('#tiles button:last-child'));return '快速重开取消旧清理、返回保留和焦点恢复';
+      assert(await el('#detail').isHidden());assert(await focused('#tiles button:last-child'));return '弧形扩张、覆盖后内容显现、快速重开取消旧清理和焦点恢复';
     case 'droiddeck.component.lift-hero':
       await click('#handle');assert.equal(await el('#pieces span').count(),12);await wait(450);await press('Escape');await wait(420);
       await move('#handle',0,-140);assert.equal(await attr('#handle','aria-expanded'),'true');await contains('#status','35 ms');return '12 个内容项、Esc、拖动打开与释放后错峰';

@@ -1,0 +1,550 @@
+{
+  "project": "droiddeck",
+  "version": {
+    "date": "2026-12-14",
+    "branch": "main",
+    "commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+    "commit_date": "2026-12-13T13:34:21Z",
+    "baseline": "f65e7a3d436bee56f32626dc3536708d12e43162",
+    "source_snapshot": "source-repositories/review-20261214/droiddeck-bbb058a675f9",
+    "verified_blobs": 4655,
+    "archive_sha256": "2e9e83a0a7aa0259194e4f50fb402609723cc2f5deb82b8d090f22fff52f35a1",
+    "package_version": "0.8.0085",
+    "version_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/build.gradle"
+  },
+  "method": "新快照按 Git 树校验 4655 个文件，复核所引文件的 SHA-256，根许可文本与基线一致。",
+  "animations": [
+    {
+      "code": "4611",
+      "id": "droiddeck.animation.button-press",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "added": false,
+      "files": [
+        {
+          "path": "app/src/main/java/com/droiddeck/launcher/ui/FrontEndWidgets.kt",
+          "source_sha256": "76290a1f9bcbdf542f9f512550180ec171645b755d1906b2d56f48569a6979b2",
+          "review_sha256": "3eb71bcde044d4042802894d740a9bce101bed0f90f86bbb097821bfe93447a8",
+          "status": "changed",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/FrontEndWidgets.kt"
+        },
+        {
+          "path": "app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt",
+          "source_sha256": "435db7c2611ff377941eaf2ccc3d8fc8a4c7ff5c80b6818b8b459de486d7751f",
+          "review_sha256": "5814235b7ed0db4a1ef31f5d63e0cc4b8692f6aeb82a5774d10a772b7e18abbd",
+          "status": "changed",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt"
+        }
+      ],
+      "review": "按下缩小与阴影分轨。手柄按键映射与真机触觉待验证。"
+    },
+    {
+      "code": "4612",
+      "id": "droiddeck.animation.chip-glide",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "added": false,
+      "files": [
+        {
+          "path": "app/src/main/java/com/droiddeck/launcher/ui/SharedMotion.kt",
+          "source_sha256": "fa7c9a3deff81b6cb7dd1f8c1c9f9609029ba7f9d8b937e91d6587d9ed2a7795",
+          "review_sha256": "fa7c9a3deff81b6cb7dd1f8c1c9f9609029ba7f9d8b937e91d6587d9ed2a7795",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/SharedMotion.kt"
+        },
+        {
+          "path": "app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt",
+          "source_sha256": "435db7c2611ff377941eaf2ccc3d8fc8a4c7ff5c80b6818b8b459de486d7751f",
+          "review_sha256": "5814235b7ed0db4a1ef31f5d63e0cc4b8692f6aeb82a5774d10a772b7e18abbd",
+          "status": "changed",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt"
+        }
+      ],
+      "review": "检查双边追赶和尾缘延迟。示例仅覆盖横向标签，不含跨行转向。"
+    },
+    {
+      "code": "4613",
+      "id": "droiddeck.animation.focus-glide",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "added": false,
+      "files": [
+        {
+          "path": "app/src/main/java/com/droiddeck/launcher/ui/FocusGlide.kt",
+          "source_sha256": "3f99d37717bb6dceb6cd8006721dc5cf6f1322c99106ea1c4311c00e52aa03d9",
+          "review_sha256": "5e4bae9504c820579130fa415807b36a4c0481accb22561b715ad7d624ef1228",
+          "status": "changed",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/FocusGlide.kt"
+        },
+        {
+          "path": "app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt",
+          "source_sha256": "435db7c2611ff377941eaf2ccc3d8fc8a4c7ff5c80b6818b8b459de486d7751f",
+          "review_sha256": "5814235b7ed0db4a1ef31f5d63e0cc4b8692f6aeb82a5774d10a772b7e18abbd",
+          "status": "changed",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt"
+        }
+      ],
+      "review": "核对快速切换期间独立的两边延迟，浏览器焦点不能验证 Compose 焦点组。"
+    },
+    {
+      "code": "4614",
+      "id": "droiddeck.animation.inner-gamer",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "added": false,
+      "files": [
+        {
+          "path": "app/src/main/java/com/droiddeck/launcher/ui/Theme.kt",
+          "source_sha256": "60c2db768dcfcd239685ccf2a96c15cd559e6d3ff5f26f0386da698cf85938c1",
+          "review_sha256": "699e3c807652cfcf5e252d9db827c22b98bd976a8b269ebddb5c185878199b4f",
+          "status": "changed",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/Theme.kt"
+        },
+        {
+          "path": "app/src/main/java/com/droiddeck/launcher/ui/ThemeColors.kt",
+          "source_sha256": "8bbc7bda0a90d7141818c4b7df900be5f0c90c32478346472b3f481b4f3a3146",
+          "review_sha256": "11d7e61583e5a20815095ad675b228538c011046a15b5528601d958c551ab829",
+          "status": "changed",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/ThemeColors.kt"
+        },
+        {
+          "path": "app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt",
+          "source_sha256": "435db7c2611ff377941eaf2ccc3d8fc8a4c7ff5c80b6818b8b459de486d7751f",
+          "review_sha256": "5814235b7ed0db4a1ef31f5d63e0cc4b8692f6aeb82a5774d10a772b7e18abbd",
+          "status": "changed",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt"
+        }
+      ],
+      "review": "改用 HSV 饱和度 0.9、亮度 1 的原始色相对。未叠加主题最终可读性修正。"
+    },
+    {
+      "code": "4615",
+      "id": "droiddeck.animation.launch-flood",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "added": false,
+      "files": [
+        {
+          "path": "app/src/main/java/com/droiddeck/launcher/ui/LaunchFlood.kt",
+          "source_sha256": "621ccde16894ed35c2230662a53566038b55671ae78b0241ff43c12751a1527d",
+          "review_sha256": "621ccde16894ed35c2230662a53566038b55671ae78b0241ff43c12751a1527d",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/LaunchFlood.kt"
+        },
+        {
+          "path": "app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt",
+          "source_sha256": "435db7c2611ff377941eaf2ccc3d8fc8a4c7ff5c80b6818b8b459de486d7751f",
+          "review_sha256": "5814235b7ed0db4a1ef31f5d63e0cc4b8692f6aeb82a5774d10a772b7e18abbd",
+          "status": "changed",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt"
+        }
+      ],
+      "review": "延迟先截断再按动效比例取整，补齐中心缩放、正弦圆角、渐变合并和单次覆盖信号。"
+    },
+    {
+      "code": "4616",
+      "id": "droiddeck.animation.lift-sheet",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "added": false,
+      "files": [
+        {
+          "path": "app/src/main/java/com/droiddeck/launcher/ui/LiftSheet.kt",
+          "source_sha256": "84a505d67496f5fcb4e45c8eb8faffb5d17bb191a62ed907f26805e31819544a",
+          "review_sha256": "fe2e5661b75118c0a6337a369e913f0e061e7a7b183ae7c353adc05da73173fb",
+          "status": "changed",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/LiftSheet.kt"
+        },
+        {
+          "path": "app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt",
+          "source_sha256": "435db7c2611ff377941eaf2ccc3d8fc8a4c7ff5c80b6818b8b459de486d7751f",
+          "review_sha256": "5814235b7ed0db4a1ef31f5d63e0cc4b8692f6aeb82a5774d10a772b7e18abbd",
+          "status": "changed",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt"
+        }
+      ],
+      "review": "上拉和错峰分开核对。新版 LiftSheet 还修改了漂移时钟，当前示例未模拟图片纹理。"
+    },
+    {
+      "code": "4617",
+      "id": "droiddeck.animation.logo-throbber",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "added": false,
+      "files": [
+        {
+          "path": "app/src/main/java/com/droiddeck/launcher/ui/Throbber.kt",
+          "source_sha256": "07fde46bf4d2226d7c9ee3fed17b5f10aadf3c28f3dc169fe48838a39b889441",
+          "review_sha256": "07fde46bf4d2226d7c9ee3fed17b5f10aadf3c28f3dc169fe48838a39b889441",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/Throbber.kt"
+        },
+        {
+          "path": "app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt",
+          "source_sha256": "435db7c2611ff377941eaf2ccc3d8fc8a4c7ff5c80b6818b8b459de486d7751f",
+          "review_sha256": "5814235b7ed0db4a1ef31f5d63e0cc4b8692f6aeb82a5774d10a772b7e18abbd",
+          "status": "changed",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt"
+        }
+      ],
+      "review": "保持分段相位，图形为独立弧线，不能替代品牌轮廓。"
+    },
+    {
+      "code": "4618",
+      "id": "droiddeck.animation.page-flood",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "added": false,
+      "files": [
+        {
+          "path": "app/src/main/java/com/droiddeck/launcher/ui/PageFlood.kt",
+          "source_sha256": "8ad5c571cbe6b2379a8e92f6518074779d70c777ff3d8ed134c3edbf062405e4",
+          "review_sha256": "58b95d0dfb85112e95dc4fabf43aeb45f5a4e3e8c241c326c36dfa3097e08c24",
+          "status": "changed",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/PageFlood.kt"
+        },
+        {
+          "path": "app/src/main/java/com/droiddeck/launcher/ui/CardDetailHost.kt",
+          "source_sha256": "e4a297140e65bd921c6997c3c13d9fdefdacaee3b8425543eedb4428e02085b7",
+          "review_sha256": "4b2fb3e9a654a0dd8a482064c0c7e00092de511e76b91efa9b26a239a9166e58",
+          "status": "changed",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/CardDetailHost.kt"
+        },
+        {
+          "path": "app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt",
+          "source_sha256": "435db7c2611ff377941eaf2ccc3d8fc8a4c7ff5c80b6818b8b459de486d7751f",
+          "review_sha256": "5814235b7ed0db4a1ef31f5d63e0cc4b8692f6aeb82a5774d10a772b7e18abbd",
+          "status": "changed",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt"
+        }
+      ],
+      "review": "新版目标分支内容淡入由 240 降至 220 ms，图块延迟由 140 降至 120 ms，淡出由 220 降至 200 ms。示例保留基线普通分支。"
+    },
+    {
+      "code": "4619",
+      "id": "droiddeck.animation.session-activity",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "added": false,
+      "files": [
+        {
+          "path": "app/src/main/res/anim/session_rise.xml",
+          "source_sha256": "97b9eb9a99a8d7ffbf55a712a5c32629668fd153db05aabe7d9629b4cd8b9bab",
+          "review_sha256": "97b9eb9a99a8d7ffbf55a712a5c32629668fd153db05aabe7d9629b4cd8b9bab",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/res/anim/session_rise.xml"
+        },
+        {
+          "path": "app/src/main/res/anim/session_sink.xml",
+          "source_sha256": "1c658275441b5c84d86aeb95b325881496e56fc3a2412bd6934f630ea8f05ee6",
+          "review_sha256": "1c658275441b5c84d86aeb95b325881496e56fc3a2412bd6934f630ea8f05ee6",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/res/anim/session_sink.xml"
+        },
+        {
+          "path": "app/src/main/java/com/droiddeck/launcher/SessionActivity.kt",
+          "source_sha256": "f03e476fe488927b2f1ad38533cef14ae6f11ac2b7a2a9b08f2d0b5391f20f56",
+          "review_sha256": "3385f377260dfd4d85a024ef19302e6f379539a71831c005c705f40e963f2fec",
+          "status": "changed",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/SessionActivity.kt"
+        },
+        {
+          "path": "app/src/main/java/com/droiddeck/launcher/FrontEndActivity.kt",
+          "source_sha256": "51cbb4f6ba87d697394d9df97354dee9e81c558db355f6e64d3d2a166db17ab6",
+          "review_sha256": "1ab342f370dbdd84cd0182cd53b3e086548b59f9a4849dbec69cdb362fc403b0",
+          "status": "changed",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/FrontEndActivity.kt"
+        }
+      ],
+      "review": "Android 会话切换仅做容器内位移对照，未执行跨进程窗口交接。"
+    },
+    {
+      "code": "4620",
+      "id": "droiddeck.animation.step-out",
+      "source_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "added": true,
+      "files": [
+        {
+          "path": "app/src/main/java/com/droiddeck/launcher/ui/StepOut.kt",
+          "source_sha256": "e6218bd949a4055683cf6726fb5e7ccc25a6dafae9a75aee360967dddbc4cd8a",
+          "review_sha256": "e6218bd949a4055683cf6726fb5e7ccc25a6dafae9a75aee360967dddbc4cd8a",
+          "status": "supplement",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/StepOut.kt"
+        },
+        {
+          "path": "app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt",
+          "source_sha256": "5814235b7ed0db4a1ef31f5d63e0cc4b8692f6aeb82a5774d10a772b7e18abbd",
+          "review_sha256": "5814235b7ed0db4a1ef31f5d63e0cc4b8692f6aeb82a5774d10a772b7e18abbd",
+          "status": "supplement",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt"
+        }
+      ],
+      "review": "保留按钮顶边，侧边和底边拉出一块带内凹圆角的面板，选项逐行上移浮现。"
+    }
+  ],
+  "candidates": [
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/LiftSheet.kt",
+      "hits": 83
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/DropSheet.kt",
+      "hits": 70
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/StoresDownloads.kt",
+      "hits": 58
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/FocusGlide.kt",
+      "hits": 56
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/SessionOverlay.kt",
+      "hits": 54
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/StoresPage.kt",
+      "hits": 39
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/PageFlood.kt",
+      "hits": 37
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/StepOut.kt",
+      "hits": 35
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/SettingsWidgets.kt",
+      "hits": 33
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/StoresMotion.kt",
+      "hits": 33
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/StorePage.kt",
+      "hits": 30
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/AddAppDialog.kt",
+      "hits": 27
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/FrontEndContent.kt",
+      "hits": 26
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/hud/DroidDeckHudHost.kt",
+      "hits": 22
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/FrontEndRail.kt",
+      "hits": 22
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/LibraryPage.kt",
+      "hits": 22
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/SessionFrost.kt",
+      "hits": 22
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/AndroidAppsPage.kt",
+      "hits": 21
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/ComponentsPage.kt",
+      "hits": 18
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/FrontEndWidgets.kt",
+      "hits": 18
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt",
+      "hits": 15
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/FrontEndSetup.kt",
+      "hits": 15
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/GameDetail.kt",
+      "hits": 15
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/Theme.kt",
+      "hits": 13
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/SessionActivity.kt",
+      "hits": 12
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/AgentPetWindows.kt",
+      "hits": 12
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/CardDetailHost.kt",
+      "hits": 12
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/UpdatesPage.kt",
+      "hits": 11
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/DownloadsPage.kt",
+      "hits": 10
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/FrozenHandoff.kt",
+      "hits": 10
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/AgentPage.kt",
+      "hits": 9
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/DesktopPage.kt",
+      "hits": 9
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/DrawerSections.kt",
+      "hits": 9
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/GameGlass.kt",
+      "hits": 8
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/stores/xbox/XboxLaunchArt.kt",
+      "hits": 7
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/FrontEndActivity.kt",
+      "hits": 6
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/session/xr/XrKeyboard.kt",
+      "hits": 6
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/ManageStores.kt",
+      "hits": 6
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/PcKeyboard.kt",
+      "hits": 6
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/SteamHome.kt",
+      "hits": 6
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/FrozenPage.kt",
+      "hits": 5
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/InputSurfaceDialog.kt",
+      "hits": 5
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/SteamIntegrationGroup.kt",
+      "hits": 5
+    },
+    {
+      "path": "tools/snapshot/wlrelay/protocols/wayland.xml",
+      "hits": 5
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/SessionLoading.kt",
+      "hits": 4
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/SettingsJump.kt",
+      "hits": 4
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/StoreAchievementsUi.kt",
+      "hits": 4
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/PairingGuideActivity.kt",
+      "hits": 3
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/AgentEntries.kt",
+      "hits": 3
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/BottomArtPanel.kt",
+      "hits": 3
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/EmptyLibrary.kt",
+      "hits": 3
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/SettingsSearch.kt",
+      "hits": 3
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/StoragePage.kt",
+      "hits": 3
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/UpscalerNpuPrep.kt",
+      "hits": 3
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/input/LegacyGamepadLayout.kt",
+      "hits": 2
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/session/xr/XrPanels.kt",
+      "hits": 2
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/DrawerEntryHint.kt",
+      "hits": 2
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/hud/DroidDeckHudView.kt",
+      "hits": 1
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/input/PadMotion.kt",
+      "hits": 1
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/input/RedMagicAirTriggers.kt",
+      "hits": 1
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/input/XrGamepadInput.kt",
+      "hits": 1
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/stores/StoreLoginActivity.kt",
+      "hits": 1
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/stores/xbox/XboxCatalog.kt",
+      "hits": 1
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/ColorPickerDialog.kt",
+      "hits": 1
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/DualScreenPanel.kt",
+      "hits": 1
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/GpuDriversPanel.kt",
+      "hits": 1
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/RailSettingsPages.kt",
+      "hits": 1
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/SecondScreenPresentation.kt",
+      "hits": 1
+    }
+  ]
+}

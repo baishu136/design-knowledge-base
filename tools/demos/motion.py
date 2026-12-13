@@ -39,20 +39,35 @@ for(let i=0;i<84;i++){
 }
 let count=0;act.onclick=()=>{for(const c of all('#grid i'))animate(c,[{opacity:0,transform:'scale(.7)'},{opacity:1,transform:'scale(1)'}],520,'cubic-bezier(.22,1,.36,1)');say('已播放 · '+(++count)+' 次')};
 """)
-demo(DESK,'selector-shell','选择展开方向，点开浮层。再次点击或按 Esc 收起。','只演示上下两个方向，浏览器焦点与卸载由示例管理。',
-    '<div id="holder"><button id="trigger" aria-expanded="false">选择模型 ⌄</button><div class="sample" hidden><button>轻量模式</button><button>深度模式</button></div></div>',
-    '切换浮层','#holder{position:relative;text-align:center}.sample{position:absolute;width:170px;left:50%;translate:-50%;padding:6px}.sample button{width:100%;justify-content:start;border:0}',"""
-const trigger=$('#trigger'),panel=$('.sample'),side=$('#side');let on=false,stamp=0;
+demo(DESK,'selector-shell','选择展开方向，点开浮层。再次点击或按 Esc 收起。','保留四侧入场、两层时序，变换原点按触发器位置近似。浏览器不模拟自动避让和缓存挂载。',
+    '<div id="holder"><button id="trigger" aria-expanded="false">选择模型 ⌄</button><div id="pop" hidden><div class="sample"><button>轻量模式</button><button>深度模式</button></div></div></div>',
+    '切换浮层',"""
+#holder{position:relative;text-align:center}
+#pop{position:absolute;width:152px;z-index:1}
+.sample{width:100%;padding:6px}
+.sample button{width:100%;justify-content:start;border:0}
+#pop[data-side=bottom],#pop[data-side=top]{left:50%;translate:-50%}
+#pop[data-side=bottom]{top:calc(100% + 8px)}#pop[data-side=top]{bottom:calc(100% + 8px)}
+#pop[data-side=left],#pop[data-side=right]{top:50%;translate:0 -50%}
+#pop[data-side=left]{right:calc(100% + 8px)}#pop[data-side=right]{left:calc(100% + 8px)}
+@media(max-width:500px){#holder:has([data-side=left]){translate:24vw}#holder:has([data-side=right]){translate:-24vw}#pop{width:min(42vw,152px)}#pop button{padding-inline:3px}#trigger{padding-inline:5px}}
+""","""
+const trigger=$('#trigger'),panel=$('.sample'),pop=$('#pop'),side=$('#side');let on=false,stamp=0;
 function flip(){
-  const id=++stamp;on=!on;const below=side.value==='bottom';
-  trigger.setAttribute('aria-expanded',on);panel.inert=!on;panel.hidden=false;panel.style[below?'bottom':'top']='auto';panel.style[below?'top':'bottom']='calc(100% + 8px)';
-  const a=animate(panel,on?[{opacity:0,transform:'translateY('+(below?'-.5':'.5')+'rem) scale(.95)'},{opacity:1,transform:'none'}]:[{opacity:1},{opacity:0,transform:'scale(.95)'}],on?150:120,on?'cubic-bezier(.16,1,.3,1)':'ease-in');
-  if(!on){trigger.focus();const hide=()=>{if(stamp===id)panel.hidden=true};if(a)a.onfinish=hide;else hide()}
+  const id=++stamp;on=!on;
+  const [inset,origin]={top:['Y(.5rem)','bottom'],bottom:['Y(-.5rem)','top'],left:['X(.5rem)','right'],right:['X(-.5rem)','left']}[side.value];
+  pop.dataset.side=side.value;panel.style.transformOrigin=origin;
+  trigger.setAttribute('aria-expanded',on);pop.inert=!on;pop.hidden=false;
+  const time=on?150:120;
+  const fade=animate(pop,[{opacity:on?0:1},{opacity:on?1:0}],time,on?'ease-out':'ease-in');
+  animate(panel,on?[{transform:'translate'+inset+' scale(.95)'},{transform:'none'}]:[{transform:'none'},{transform:'scale(.95)'}],time,on?'cubic-bezier(.16,1,.3,1)':'ease-in');
+  if(!on){trigger.focus();const hide=()=>{if(stamp===id)pop.hidden=true};if(fade)fade.onfinish=hide;else hide()}
   say(on?'浮层打开 · '+side.value:'收起');
 }
+side.onchange=()=>{if(on){on=false;flip()}else pop.dataset.side=side.value};
 act.onclick=trigger.onclick=flip;for(const b of all('.sample button'))b.onclick=()=>{trigger.textContent=b.textContent+' ⌄';flip()};
 document.onkeydown=e=>{if(e.key==='Escape'&&on)flip()};
-""",'<select aria-label="方向" id="side"><option value="bottom">向下</option><option value="top">向上</option></select>')
+""",'<select aria-label="方向" id="side"><option value="bottom">向下</option><option value="top">向上</option><option value="left">向左</option><option value="right">向右</option></select>')
 demo(DESK,'smooth-scroll','跳到另一端，途中反向点击或用滚轮打断。','保留逐帧目标采样与 50 帧时钟，示例增加滚轮和触摸取消。',
     '<div class="sample" id="log" tabindex="0" aria-label="笔记列表"></div>','切换定位',
     '#log{height:235px;overflow:auto;padding:10px}#log p{padding:8px 14px;background:var(--soft);border-radius:10px;color:var(--ink)}',"""
@@ -79,7 +94,7 @@ demo(DESK,'text-shimmer','暂停和继续文字流光，观察文字区域以外
 .stage strong{font-size:clamp(18px,4vw,30px);background:linear-gradient(100deg,#696f79 35%,#d9e1e8 50%,#696f79 65%) 200% 0/200% 100%;background-clip:text;color:transparent;animation:glint 3s linear infinite}
 .paused strong{animation-play-state:paused}@keyframes glint{to{background-position:-200% 0}}""",PAUSE)
 
-demo(PHONE,'effort-slider','拖动滑杆后释放，或点击下一档。左右键也能切换。','五档与磁吸权重为示意，释放曲线按三次缓出重写。',
+demo(PHONE,'effort-slider','拖动滑杆后释放，或点击下一档。左右键也能切换。','五档为示例。半档范围内按 smoothstep 磁吸。默认跨档提交，可勾选新版策略比较成功释放与取消。',
     '<section class="sample"><small>推理强度</small><h2 id="level">标准</h2><div id="rail"><i></i><input type="range" aria-label="推理强度" min="0" max="100" value="50"></div></section>',
     '下一档',"""
 #rail{position:relative;height:40px;background:linear-gradient(#e0e4e2,#e0e4e2) center/100% 5px no-repeat}
@@ -90,44 +105,102 @@ demo(PHONE,'effort-slider','拖动滑杆后释放，或点击下一档。左右�
 const slider=$('#rail input'),dot=$('#rail i'),names=['极低','低','标准','高','极高'];
 function set(x,snap){
   const stop=clamp(Math.round(x/25),0,4),dest=stop*25,dx=x-dest;
-  const y=snap||motion.matches?dest:x-dx*(1-Math.abs(dx)/12.5);
+  const distance=Math.abs(dx)/25,t=1-2*distance,pull=distance<.001||distance>.5?0:t*t*(3-2*t);
+  const y=snap?dest:x-dx*pull;
+  if(snap||!$('#latest').checked)committed=stop;
   slider.value=snap?dest:x;slider.setAttribute('aria-valuetext',names[stop]);
-  dot.style.transition=snap?'left 200ms cubic-bezier(.33333,1,.66667,1)':'none';
-  dot.style.left=y+'%';$('#level').textContent=names[stop];say((snap?'吸附':'跟随')+' · '+names[stop]);
+  dot.style.transition=snap&&!motion.matches?'left 200ms cubic-bezier(.33333,1,.66667,1)':'none';
+  dot.style.left=y+'%';$('#level').textContent=names[stop];say((snap?'吸附':'跟随')+' · '+names[stop]+' / 已提交 '+names[committed]);
 }
-slider.oninput=()=>set(+slider.value,false);slider.onchange=slider.onpointercancel=()=>set(+slider.value,true);
+let committed=2;
+slider.oninput=()=>set(+slider.value,false);slider.onchange=()=>set(+slider.value,true);
+slider.onpointercancel=()=>set($('#latest').checked?committed*25:+slider.value,true);
 slider.onkeydown=e=>{if(e.key.startsWith('Arrow')){e.preventDefault();set(+slider.value+(['ArrowRight','ArrowUp'].includes(e.key)?25:-25),true)}};
 act.onclick=()=>set((+slider.value+25)%125,true);
-""")
-demo(PHONE,'foil-loader','暂停或继续珠光扫过，观察高光的位置。','用 CSS 细纹和渐变近似 Shader，不包含 Skia 噪声、纹理和设备负载。保留周期和 delta 上限。',
-    '<div id="foil"><i></i></div>','暂停',"""
-#foil{width:min(208px,86%);aspect-ratio:1;border-radius:22%;position:relative;overflow:hidden;background:repeating-linear-gradient(130deg,#ffffff36 0 1px,transparent 1px 4px),conic-gradient(from 140deg,#afd4ed,#ffdab6,#fad0fa,#bfedff,#c9f6d9,#afd4ed);box-shadow:0 14px 28px #32405b24}
-#foil i{position:absolute;inset:0;background:linear-gradient(116deg,transparent 22%,#fff9 44%,white 49%,#ffffff9c 56%,transparent 78%)}""",PAUSE+"""
+""",'<label><input type="checkbox" id="latest">新版 · 松手提交</label>')
+
+demo(PHONE,'foil-loader','暂停高光或切换深浅底色，比较珠光、光谱条纹与闪点。',
+    '按固定规格用 Canvas 2D 重建光场。独立噪声种子、208 方形采样和 sRGB 色彩近似，未运行 Skia。暂停用于检查当前帧，减少动态时不绘制光层。',
+    '<div id="foil" role="progressbar" aria-label="生成图像"><canvas width="208" height="208"></canvas></div>','暂停',"""
+#foil{width:min(208px,86%);aspect-ratio:1;border-radius:18px;overflow:hidden;background:#ededed;border:1px solid var(--line)}
+#foil.dark{background:#202020}#foil canvas{display:block;width:100%;height:100%}
+""",PAUSE+"""
+const canvas=$('#foil canvas'),ctx=canvas.getContext('2d'),N=208,buf=ctx.createImageData(N,N);
 let time=0,last=0,job;
-function frame(t){
-  time=(time+Math.min(t-last,64))%1200000;last=t;
-  const x=time%2400/2400,p=(x+x*x*(3-2*x))/2;
-  $('#foil i').style.transform='translateX('+(p*200-100)+'%)';
-  job=requestAnimationFrame(frame);
+const smooth=v=>{const u=clamp(v,0,1);return u*u*(3-2*u)};
+const lightAxis=1/Math.hypot(1,.55),span=lightAxis*.775+.35;
+const fields=Array.from({length:5},()=>new Float32Array(N*N));
+const [across,along,grain,base,lines]=fields;
+for(let i=0;i<N*N;i++){
+  const x=(i%N+.5)/N-.5,y=(Math.floor(i/N)+.5)/N-.5;
+  along[i]=(y-.55*x)*lightAxis;across[i]=(x+.55*y)*lightAxis+.06*along[i]**2;
+  base[i]=x*.45+y*.3;lines[i]=14*(.9*x-.42*y);
+  const rnd=(Math.imul(i+91,2654435761)>>>0)/4294967296;grain[i]=smooth((rnd-.985)/.015);
 }
-function restart(){cancelAnimationFrame(job);last=performance.now();if(running&&!motion.matches&&!document.hidden)job=requestAnimationFrame(frame)}
+const spectrum=Array.from([0,.33,.67],phase=>Float32Array.from({length:2048},(_,i)=>127.5*(1+Math.cos(2*Math.PI*(i/2048+phase)))));
+function draw(){
+  if(motion.matches){ctx.clearRect(0,0,N,N);return}
+  const t=time%2400/2400,e=(t+smooth(t))/2,pos=span*(2*e-1),gate=smooth(t/.12)*smooth((1-t)/.12);
+  const dark=$('#night').checked,bg=dark?32:237,drift=.08*Math.sin(2*Math.PI*t);
+  for(let i=0;i<N*N;i++){
+    const r=(across[i]-pos)**2,spot=Math.exp(-2.5*(along[i]+.4*(e-.5))**2);
+    const wash=gate*Math.exp(-5*r),band=gate*Math.exp(-30*r),core=gate*Math.exp(-260*r);
+    const pearl=(dark?.1:.2)*(.4+.6*wash),line=(dark?.32:.5)*band*(.5+.5*spot);
+    const bright=Math.min(1,core*(dark?.65:.8)*(.3+.7*spot)+wash*(dark?.06:.1)+.7*grain[i]*band);
+    const a=Math.floor(2048*(base[i]+drift))&2047,b=Math.floor(2048*(lines[i]+2*pos))&2047;
+    for(let j=0;j<3;j++){
+      const p=bg+(spectrum[j][a]-bg)*pearl,f=p+(spectrum[j][b]-p)*line;
+      buf.data[i*4+j]=f+(255-f)*bright;
+    }
+    buf.data[i*4+3]=255;
+  }
+  ctx.putImageData(buf,0,0);
+}
+function frame(t){time=(time+clamp(t-last,0,64))%1200000;last=t;draw();job=requestAnimationFrame(frame)}
+function restart(){cancelAnimationFrame(job);last=performance.now();draw();if(running&&!motion.matches&&!document.hidden)job=requestAnimationFrame(frame)}
+$('#night').onchange=e=>{$('#foil').classList.toggle('dark',e.target.checked);draw()};
 act.addEventListener('click',restart);motion.addEventListener('change',restart);document.addEventListener('visibilitychange',restart);restart();
-""")
-demo(PHONE,'image-zoom','双击图案的任意位置放大或复位，也可以点下方按钮。','仅演示双击和触点偏移。240 ms 为示例值，未实现完整捏合与图片解码。',
+""",'<label><input type="checkbox" id="night">深色底</label>')
+
+demo(PHONE,'image-zoom','双击指定位置放大或复位。双指捏合调整倍率，放大后可拖动。','基线未指定时长，浏览器选用 240 ms。松开双指后按最终倍率限制平移，避免越界。未模拟分页手势竞争及解码。',
     '<div id="picture" role="img" aria-label="山与落日"><div><i></i></div></div>','切换缩放',"""
-#picture{width:min(100%,360px);aspect-ratio:1.45;overflow:hidden;border-radius:23px;cursor:zoom-in}
+#picture{touch-action:none;user-select:none;width:min(100%,360px);aspect-ratio:1.45;overflow:hidden;border-radius:23px;cursor:zoom-in}
 #picture div{height:100%;background:linear-gradient(#96bbd0,#ffdbb0 70%);position:relative;transition:transform .24s}
 #picture i{position:absolute;top:17%;right:20%;background:#fff6d0;width:20%;aspect-ratio:1;border-radius:50%}
 #picture div:after{content:'';position:absolute;inset:20% 0 0;background:linear-gradient(145deg,#497987,#153346);clip-path:polygon(0 65%,32% 25%,67% 72%,82% 57%,100% 79%,100% 100%,0 100%)}""","""
-const box=$('#picture');let zoom=false;
-function flip(e){
-  const r=box.getBoundingClientRect(),x=e?r.width/2+r.left-e.clientX:0,y=e?r.height/2+r.top-e.clientY:0;
-  zoom=!zoom;box.firstElementChild.style.transform=zoom?'translate('+x*1.5+'px,'+y*1.5+'px) scale(2.5)':'none';
-  box.style.cursor=zoom?'zoom-out':'zoom-in';say(zoom?'已放大 · 2.5 倍':'已复位 · 1 倍');
+const box=$('#picture'),photo=box.firstElementChild,points=new Map();
+let scale=1,x=0,y=0,anchor,base,distance;
+function renderZoom(immediate){
+  const dx=box.clientWidth*(scale-1)/2,dy=box.clientHeight*(scale-1)/2;
+  x=clamp(x,-dx,dx);y=clamp(y,-dy,dy);
+  photo.style.transitionDuration=ms(immediate?0:240)+'ms';
+  photo.style.transform='translate('+x+'px,'+y+'px) scale('+scale+')';
+  box.style.cursor=scale>1?'grab':'zoom-in';
+  say((scale>1?'已放大':'已复位')+' · '+Number(scale.toFixed(2))+' 倍');
 }
+function flip(e){
+  const r=box.getBoundingClientRect();scale=scale>1?1:2.5;
+  x=e?(r.width/2+r.left-e.clientX)*(scale-1):0;y=e?(r.height/2+r.top-e.clientY)*(scale-1):0;
+  renderZoom(false);
+}
+function span(){const [a,b]=points.values();return Math.max(1,Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY))}
+function snapshot(){
+  base=scale;if(points.size>1)distance=span();else anchor=points.values().next().value;
+}
+box.onpointerdown=e=>{if(points.size>=2)return;box.setPointerCapture(e.pointerId);points.set(e.pointerId,e);snapshot()};
+box.onpointermove=e=>{
+  if(!points.has(e.pointerId))return;
+  points.set(e.pointerId,e);
+  if(points.size===2)scale=Math.max(1,base*span()/distance);
+  else{x+=e.clientX-anchor.clientX;y+=e.clientY-anchor.clientY;anchor=e}
+  renderZoom(true);
+};
+box.onpointerup=box.onpointercancel=box.onlostpointercapture=e=>{
+  if(!points.delete(e.pointerId))return;scale=clamp(scale,1,4);renderZoom(false);snapshot();
+};
 act.onclick=()=>flip();box.ondblclick=flip;
 """)
-demo(PHONE,'rotating-text','切换短语，反向播放比较进入和离开轨道。','用临界阻尼解析近似原位移，采样 600 ms 为示例窗口。保留淡入延迟和淡出。',
+demo(PHONE,'rotating-text','切换短语，反向播放比较进入和离开轨道。','按质量 1、刚度 248、阻尼 31.5 取双实根解，采样 600 ms 为示例窗口。保留淡入延迟和淡出。',
     '<div class="sample"><small>今天想做什么？</small><div id="phrase"><b>整理笔记</b></div></div>','下一句',
     '#phrase{position:relative;height:46px;font-size:24px}#phrase b{position:absolute;left:0;top:4px}',"""
 const words=['整理笔记','写个提纲','翻译一段话'],phrase=$('#phrase');let i=0;
@@ -138,7 +211,7 @@ act.onclick=()=>{
   const curve='cubic-bezier(.22,1,.36,1)';
   if(!motion.matches){
     for(const [node,enter] of [[n,true],[old,false]]){
-      const frames=Array.from({length:37},(_,k)=>{const t=k/60*Math.sqrt(248),v=(1+t)*Math.exp(-t);return {transform:'translateY('+(v-(enter?0:1))*8*d+'px)'}});
+      const frames=Array.from({length:37},(_,k)=>{const t=k/60,v=32*Math.exp(-15.5*t)-31*Math.exp(-16*t);return {transform:'translateY('+(v-(enter?0:1))*8*d+'px)'}});
       node.animate(frames,600);node.animate([{opacity:enter?0:1},{opacity:enter?1:0}],{duration:enter?200:120,delay:enter?60:0,easing:curve,fill:'both'});
     }
     setTimeout(()=>old.remove(),125);
@@ -157,28 +230,41 @@ b.onfocus=()=>elevate(4,120,'聚焦');b.onblur=()=>elevate(0,150,'失焦');
 b.onpointerdown=()=>elevate(1,120,'按下');b.onpointerup=b.onpointercancel=()=>elevate(0,150,'释放');
 act.onclick=()=>{raised=!raised;elevate(raised?5:0,120,raised?'悬停':'离开')};
 """)
-demo(M,'fast-scroller','滚动章节，拖动右侧滑块，停下两秒观察淡出。','淡出时长 250 ms 为示意，使用浏览器滚动事件，不模拟平台 100 ms 采样。',
+demo(M,'fast-scroller','滚动章节，拖动右侧滑块，停下两秒观察淡出。','滑块位置逐次更新，显隐通知按 100 ms 窗口合并。淡出时长 250 ms 为示意。',
     '<section class="sample"><div id="chapters" tabindex="0" aria-label="章节"></div><button id="thumb" aria-label="快速滚动"></button></section>','跳到下一段',
     '.sample{position:relative;padding:0;overflow:hidden}#chapters{height:248px;overflow:auto;scrollbar-width:none}#chapters p{padding:12px 24px;margin:0;border-bottom:1px solid var(--line)}#thumb{position:absolute;top:0;right:3px;width:12px;height:48px;border-radius:6px;background:var(--accent);border:0;padding:0;transition:opacity .25s}#thumb:focus-visible{opacity:1!important}',"""
 const view=$('#chapters'),thumb=$('#thumb');let timer,down=false,start,base;
 for(let i=1;i<41;i++){const p=document.createElement('p');p.textContent='第 '+i+' 话';view.append(p)}
 const limit=()=>view.scrollHeight-view.clientHeight;
 function sync(){
-  thumb.style.top=200*view.scrollTop/limit()+'px';thumb.style.opacity=1;
-  say('当前位置 · '+Math.round(100*view.scrollTop/limit())+'%');clearTimeout(timer);
-  if(!down)timer=setTimeout(()=>thumb.style.opacity=0,2000);
+  thumb.style.top=200*view.scrollTop/limit()+'px';
+  say('当前位置 · '+Math.round(100*view.scrollTop/limit())+'%');
+  if(down){clearTimeout(timer);reveal();return}
+  if(!pending)pending=setTimeout(()=>{pending=0;reveal()},100);
+}
+let pending=0;
+function reveal(){
+  clearTimeout(timer);thumb.style.transitionDuration='0s';thumb.style.opacity=1;
+  if(!down)timer=setTimeout(()=>{thumb.style.transitionDuration=ms(250)+'ms';thumb.style.opacity=0},2000);
 }
 drag(thumb,e=>{down=true;base=view.scrollTop;start=e.clientY;sync()},e=>view.scrollTop=base+(e.clientY-start)/200*limit(),()=>{down=false;sync()});
 view.onscroll=sync;act.onclick=()=>view.scrollTop=view.scrollTop>=limit()-1?0:view.scrollTop+350;
 thumb.onkeydown=e=>{if(['ArrowDown','ArrowUp'].includes(e.key)){e.preventDefault();view.scrollTop+=e.key==='ArrowDown'?100:-100}};sync();
 """)
-demo(M,'reader-bars','点按阅读区或下方按钮隐藏工具栏，再次点按恢复。','只展示上下栏。缓动选用示例值，纵向章节导航和系统栏未复现。',
-    '<button id="reader"><span>第 07 话</span><i>山间来信</i><span>←　 12 / 32　 →</span></button>','切换工具栏',"""
+demo(M,'reader-bars','点按阅读区或下方按钮隐藏工具栏，再次点按恢复。','可切换横向与左右侧章节栏。默认缓动由浏览器近似，未模拟系统栏及漫画内容。',
+    '<button id="reader"><span>第 07 话</span><i>山间来信</i><em>12 │ 32</em><span>←　 12 / 32　 →</span></button>','切换工具栏',"""
 #reader{background:repeating-linear-gradient(130deg,#dde1f0 0 12px,#e9ecf5 12px 28px);width:min(100%,342px);height:290px;flex-flow:column;overflow:hidden;justify-content:space-between;padding:0}
+#reader{position:relative}
+#reader em{position:absolute;top:26%;height:48%;padding:12px;background:#1b1b1fef;color:white;writing-mode:vertical-rl;border-radius:14px;font-style:normal;display:none;transition:transform .2s,opacity .15s}
+#reader[data-dir=left] em{display:block;left:0}#reader[data-dir=right] em{display:block;right:0}
+#reader.hide em{opacity:0;transform:translateX(-100%)}#reader.hide[data-dir=right] em{transform:translateX(100%)}
 #reader span{width:100%;background:#1b1b1fef;color:white;padding:14px;transition:transform .2s,opacity .15s}
 #reader i{font:600 25px serif;letter-spacing:.12em;color:#282e48}#reader.hide span{opacity:0;transform:translateY(-100%)}#reader.hide span:last-child{transform:translateY(100%)}""","""
+$('#axis').onchange=e=>{
+  $('#reader').dataset.dir=e.target.value;$('#reader span:last-child').textContent=e.target.value==='bottom'?'←　 12 / 32　 →':'目录　　　　设置';
+};
 act.onclick=$('#reader').onclick=()=>say($('#reader').classList.toggle('hide')?'沉浸阅读':'工具栏已恢复');
-""")
+""",'<select id="axis" aria-label="章节条方向"><option value="bottom">横向</option><option value="left">左侧</option><option value="right">右侧</option></select>')
 demo(M,'shared-axis-navigation','进入下一页，再返回。比较同一水平轴上的运动方向。','方向性示意。24 px、260 ms 和缓动均为演示值，依赖默认值尚未追溯。',
     '<div class="sample"><small>我的书库</small><h2>最近阅读</h2><p>山间来信　→</p></div>','进入章节',
     '.stage{position:relative}',"""
@@ -223,13 +309,17 @@ function choose(i,init=false){
 list.forEach((b,i)=>b.onclick=()=>choose(i));act.onclick=()=>choose((active+1)%3);
 window.onresize=()=>choose(active,true);choose(0,true);
 """)
-demo(DECK,'inner-gamer','拖动速度滑杆或暂停主题色变化。','按 3 度量化和 60 度偏移绘制局部色样，HSL 代替上游配色生成与对比度修正。',
+demo(DECK,'inner-gamer','拖动速度滑杆或暂停主题色变化。','按 3 度量化和 60 度偏移绘制局部色样，使用 HSV 原始色对，未加入调色板的可读性修正。',
     '<div class="sample"><small>动态主题</small><h2>浮光</h2><div id="swatch"></div></div>','暂停',
     '#swatch{height:110px;border-radius:14px}.sample h2{color:var(--tone)}',PAUSE+"""
 let hue=0,task,last;
 function paint(){
-  const h=Math.floor(hue/3)*3;$('.sample').style.setProperty('--tone','hsl('+h+' 90% 70%)');
-  $('#swatch').style.background='linear-gradient(115deg,var(--tone),hsl('+(h+60)+' 80% 55%))';
+  const h=Math.floor(hue/3)*3;
+  function hsv(angle){
+    const channel=n=>{const k=(n+angle/60)%6;return Math.round(255*(1-.9*clamp(Math.min(k,4-k),0,1)))};
+    return 'rgb('+[5,3,1].map(channel).join(',')+')';
+  }
+  $('.sample').style.setProperty('--tone',hsv(h));$('#swatch').style.background='linear-gradient(115deg,var(--tone),'+hsv(h+60)+')';
 }
 function frame(now){hue=(hue+(now-last)*360*Number($('#speed').value)/30000)%360;last=now;paint();task=requestAnimationFrame(frame)}
 function resume(){cancelAnimationFrame(task);last=performance.now();if(running&&!motion.matches&&!document.hidden)task=requestAnimationFrame(frame)}
@@ -254,34 +344,44 @@ demo(DECK,'session-activity','切换进入和退出，观察整屏的垂直交�
 act.onclick=()=>{const on=$('#session').classList.toggle('active');act.textContent=on?'退出会话':'进入会话';say(on?'已进入':'已退出')};
 """)
 demo(DECK,'launch-flood','从按钮位置展开到整个模拟屏。四边首次覆盖后显示完成，重置可再次体验。',
-    '使用独立解析阻尼模型和矩形覆盖标记，圆角与配色为示意。不启动任何应用。',
+    '四边根据距离分别延时，以解析弹簧重建扩张。按平均进度计算背景、圆角与渐变合并。色值为示例，首次覆盖后隐藏越界部分。不启动任何应用。',
     '<div id="scene"><article><small>本地游戏库</small><h2>星际远航</h2><button id="launch">开始体验</button></article><div id="flood"></div></div>',
     '播放交接',"""
 #scene{position:relative;overflow:hidden;border-radius:22px;width:min(100%,440px);height:252px;background:linear-gradient(145deg,#143d67,#111923 80%)}
-#scene article{position:absolute;inset:0;padding:32px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:12px;transition:transform .3s}
+#scene article{position:absolute;inset:0;padding:32px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:12px}
 #launch,#flood{background:linear-gradient(115deg,#42cbb8,#52b5ff);color:#06151c;font-weight:650;border:0}
 #flood{position:absolute;display:grid;place-items:center;pointer-events:none;overflow:hidden;white-space:nowrap}
 ""","""
 const box=$('#scene'),start=$('#launch'),fill=$('#flood');
 let job,epoch=0;
 act.onclick=start.onclick=()=>{
-  const id=++epoch;cancelAnimationFrame(job);start.disabled=true;act.disabled=true;
+  const id=++epoch;cancelAnimationFrame(job);start.disabled=true;start.style.visibility='hidden';act.disabled=true;
   const travel=[start.offsetLeft,start.offsetTop,box.clientWidth-start.offsetLeft-start.offsetWidth,box.clientHeight-start.offsetTop-start.offsetHeight];
-  const t0=performance.now(),far=Math.max(...travel),hit=travel.map(n=>n===0);
-  fill.textContent='';$('article').style.transform='scale(.96)';say('交接中');
+  const t0=performance.now(),far=Math.max(...travel),hit=travel.map(()=>false);
+  const W=box.clientWidth,H=box.clientHeight;
+  fill.textContent='';say('交接中');
   function frame(now){
     if(id!==epoch)return;
-    const rest=travel.map((d,i)=>{
-      const ratio=d/far,w=Math.sqrt(110+80*ratio),t=Math.max(0,(now-t0-Math.round(180*(1-ratio)))/1000);
-      const a=.48*w,b=Math.sqrt(w*w-a*a),remaining=Math.exp(-a*t)*(Math.cos(b*t)+a/b*Math.sin(b*t));
-      if(remaining<=0||motion.matches)hit[i]=true;
-      return motion.matches?0:Math.max(0,remaining*d);
+    const progress=travel.map((d,i)=>{
+      const ratio=d/Math.max(1,far),w=Math.sqrt(110+80*ratio),t=Math.max(0,(now-t0-Math.trunc(180*(1-ratio)))/1000);
+      const a=.48*w,b=Math.sqrt(w*w-a*a),value=1-Math.exp(-a*t)*(Math.cos(b*t)+a/b*Math.sin(b*t));
+      if(value>=1||motion.matches)hit[i]=true;
+      return hit[i]?Math.max(1,value):value;
     });
-    const [left,top,right,bottom]=rest;
-    fill.style.inset=[top,right,bottom,left].map(n=>n+'px').join(' ');fill.style.borderRadius='12px';
+    const mean=progress.reduce((a,v)=>a+clamp(v,0,1),0)/4,k=1-.04*mean;
+    $('article').style.transform='scale('+k+')';
+    const [left,top,right,bottom]=progress.map((v,i)=>((i%2?H:W)*(1-k)/2+k*travel[i])*(1-v));
+    const arc=Math.sin(Math.PI*mean),mix=Math.min(mean*2,1)*100;
+    fill.style.inset=[top,right,bottom,left].map(n=>n+'px').join(' ');
+    fill.style.borderRadius=12*(1-mean)*(1-arc)+Math.min(W-left-right,H-top-bottom)*.42*arc+'px';
+    const color=c=>'color-mix(in srgb,#52b5ff '+mix+'%,'+c+')';
+    fill.style.background='linear-gradient(115deg,'+color('#42cbb8')+','+color('#52b5ff')+')';
     if(!hit.every(Boolean)){job=requestAnimationFrame(frame);return}
     fill.style.inset='0';fill.style.borderRadius='0';fill.textContent='已覆盖';say('四边已触达 · 仅模拟');act.disabled=false;act.textContent='重新播放';
   }
   frame(t0);
 };
 """)
+
+from .review import register
+register(demo,PHONE,M,DESK,DECK)

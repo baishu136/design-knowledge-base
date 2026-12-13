@@ -1,18 +1,24 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "status": "passed",
   "checks": {
-    "json_files_parsed": 203,
-    "indexed_resources": 287,
+    "json_files_parsed": 223,
+    "indexed_resources": 308,
+    "cherry-studio_reviewed_animations": 8,
     "cherry-studio_text_snapshot_files_checked": 9949,
+    "cherry-studio-app_reviewed_animations": 8,
     "cherry-studio-app_text_snapshot_files_checked": 3703,
+    "droiddeck_reviewed_animations": 10,
     "droiddeck_text_snapshot_files_checked": 2112,
+    "lilt_reviewed_animations": 14,
     "lilt_text_snapshot_files_checked": 126,
+    "mihon_reviewed_animations": 8,
     "mihon_text_snapshot_files_checked": 1188,
+    "smooth-option-switcher_reviewed_animations": 3,
     "smooth-option-switcher_text_snapshot_files_checked": 15,
-    "source_records_checked": 1284,
-    "unique_cited_source_files": 136,
-    "parameter_evidence_bindings": 118,
+    "source_records_checked": 1309,
+    "unique_cited_source_files": 145,
+    "parameter_evidence_bindings": 181,
     "example_harness": {
       "result": "passed",
       "scope": "scroll controller cancellation, replacement, disposal, missing DOM, moving target and one-frame boundary; loader clock cap, reset, wrap and phase",
@@ -36,19 +42,19 @@
     },
     "numbered_previews": {
       "projects": 6,
-      "animated_gifs": 44,
+      "animated_gifs": 51,
       "pages_routes": {
         "mode": "Offline Playwright route fixture for GitHub Pages project subpath",
-        "codes": 82,
+        "codes": 89,
         "interactions": [
           "4615",
           "6613",
           "6612"
         ]
       },
-      "codes": 82,
-      "unique_html_files": 55,
-      "dedicated_animation_pages": 18,
+      "codes": 89,
+      "unique_html_files": 62,
+      "dedicated_animation_pages": 25,
       "scope": "local index, paths, aliases, SHA-256 and recorded Chromium interaction checks"
     },
     "html_demos": {
@@ -66,6 +72,7 @@
     {
       "project": "mihon",
       "animation": "adaptive-sheet",
+      "source_commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
       "source_path": "presentation-core/src/main/java/tachiyomi/presentation/core/components/AdaptiveSheet.kt",
       "line": 260,
       "pattern": "durationMillis = (350)",
@@ -75,6 +82,7 @@
     {
       "project": "mihon",
       "animation": "reader-bars",
+      "source_commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
       "source_path": "app/src/main/java/eu/kanade/presentation/reader/appbars/ReaderAppBars.kt",
       "line": 42,
       "pattern": "tween<IntOffset>\\((200)\\)",
@@ -84,6 +92,7 @@
     {
       "project": "mihon",
       "animation": "reader-bars",
+      "source_commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
       "source_path": "app/src/main/java/eu/kanade/presentation/reader/appbars/ReaderAppBars.kt",
       "line": 43,
       "pattern": "tween<Float>\\((150)\\)",
@@ -93,6 +102,7 @@
     {
       "project": "mihon",
       "animation": "fast-scroller",
+      "source_commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
       "source_path": "presentation-core/src/main/java/tachiyomi/presentation/core/components/VerticalFastScroller.kt",
       "line": 481,
       "pattern": "ThumbLength = (48)\\.dp",
@@ -102,6 +112,7 @@
     {
       "project": "mihon",
       "animation": "combined-progress",
+      "source_commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
       "source_path": "presentation-core/src/main/java/tachiyomi/presentation/core/components/CircularProgressIndicator.kt",
       "line": 60,
       "pattern": "tween\\((2000), easing = LinearEasing\\)",
@@ -111,6 +122,7 @@
     {
       "project": "mihon",
       "animation": "button-elevation",
+      "source_commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
       "source_path": "presentation-core/src/main/java/tachiyomi/presentation/core/util/Elevation.kt",
       "line": 113,
       "pattern": "durationMillis = (120)",
@@ -120,6 +132,7 @@
     {
       "project": "cherry-studio-app",
       "animation": "menu-panel",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
       "source_path": "packages/ui/src/motion.ts",
       "line": 48,
       "pattern": "slow: (350)",
@@ -129,6 +142,7 @@
     {
       "project": "cherry-studio-app",
       "animation": "menu-panel",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
       "source_path": "packages/ui/src/motion.ts",
       "line": 46,
       "pattern": "base: (250)",
@@ -138,6 +152,7 @@
     {
       "project": "cherry-studio-app",
       "animation": "menu-panel",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
       "source_path": "packages/ui/src/components/menu/menu-motion.ts",
       "line": 10,
       "pattern": "menuRestingScale = (0\\.97)",
@@ -147,6 +162,7 @@
     {
       "project": "cherry-studio-app",
       "animation": "rotating-text",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
       "source_path": "packages/ui/src/motion.ts",
       "line": 39,
       "pattern": "damping: (31\\.5)",
@@ -156,6 +172,7 @@
     {
       "project": "cherry-studio-app",
       "animation": "rotating-text",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
       "source_path": "packages/ui/src/components/text-animation/text-animation.tsx",
       "line": 21,
       "pattern": "ENTER_FADE_DELAY = (60)",
@@ -165,6 +182,7 @@
     {
       "project": "cherry-studio-app",
       "animation": "effort-slider",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
       "source_path": "src/frontend/features/chat/components/ChatInput/effortSlider/utils/constants.ts",
       "line": 10,
       "pattern": "duration: (200)",
@@ -174,6 +192,7 @@
     {
       "project": "cherry-studio-app",
       "animation": "image-zoom",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
       "source_path": "src/frontend/components/ArtifactPreview/components/ArtifactImageViewer/ZoomableImage.tsx",
       "line": 13,
       "pattern": "DOUBLE_TAP_SCALE = (2\\.5)",
@@ -183,6 +202,7 @@
     {
       "project": "cherry-studio-app",
       "animation": "native-bottom-sheet",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
       "source_path": "packages/ui/src/components/bottom-sheet/bottom-sheet.tsx",
       "line": 39,
       "pattern": "MAX_CARD_WIDTH = (720)",
@@ -192,6 +212,7 @@
     {
       "project": "cherry-studio-app",
       "animation": "foil-loader",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
       "source_path": "packages/ui/src/components/loading/image-generation-loader.tsx",
       "line": 17,
       "pattern": "CLOCK_WRAP_SECONDS = (1200)",
@@ -201,6 +222,7 @@
     {
       "project": "cherry-studio",
       "animation": "resource-pane",
+      "source_commit": "c3263227592ad14313da2b4153bf88502c466454",
       "source_path": "src/renderer/components/chat/shell/paneLayout.ts",
       "line": 6,
       "pattern": "duration: (0\\.3)",
@@ -210,6 +232,7 @@
     {
       "project": "cherry-studio",
       "animation": "dialog",
+      "source_commit": "c3263227592ad14313da2b4153bf88502c466454",
       "source_path": "packages/ui/src/components/primitives/dialog.tsx",
       "line": 157,
       "pattern": "animation-duration-\\[(260)ms\\]",
@@ -219,6 +242,7 @@
     {
       "project": "cherry-studio",
       "animation": "selector-shell",
+      "source_commit": "c3263227592ad14313da2b4153bf88502c466454",
       "source_path": "src/renderer/assets/styles/animation.css",
       "line": 219,
       "pattern": "animation-selector-shell-panel-enter (150)ms",
@@ -228,6 +252,7 @@
     {
       "project": "cherry-studio",
       "animation": "composer-dock",
+      "source_commit": "c3263227592ad14313da2b4153bf88502c466454",
       "source_path": "src/renderer/assets/styles/animation.css",
       "line": 94,
       "pattern": "animation-chat-composer-dock-down (220)ms",
@@ -237,6 +262,7 @@
     {
       "project": "cherry-studio",
       "animation": "smooth-scroll",
+      "source_commit": "c3263227592ad14313da2b4153bf88502c466454",
       "source_path": "src/renderer/components/chat/messages/list/useSmoothScrollAnimation.ts",
       "line": 40,
       "pattern": "DEFAULT_FRAMES = (50)",
@@ -246,6 +272,7 @@
     {
       "project": "cherry-studio",
       "animation": "text-shimmer",
+      "source_commit": "c3263227592ad14313da2b4153bf88502c466454",
       "source_path": "src/renderer/assets/styles/animation.css",
       "line": 258,
       "pattern": "animation-shimmer (3)s linear",
@@ -255,6 +282,7 @@
     {
       "project": "cherry-studio",
       "animation": "heatmap-entry",
+      "source_commit": "c3263227592ad14313da2b4153bf88502c466454",
       "source_path": "src/renderer/assets/styles/animation.css",
       "line": 109,
       "pattern": "animation-usage-heatmap-cell-enter (520)ms",
@@ -264,6 +292,7 @@
     {
       "project": "droiddeck",
       "animation": "focus-glide",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
       "source_path": "app/src/main/java/com/droiddeck/launcher/ui/FocusGlide.kt",
       "line": 246,
       "pattern": "minOf\\(left, (0\\.004)f\\)",
@@ -273,6 +302,7 @@
     {
       "project": "droiddeck",
       "animation": "focus-glide",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
       "source_path": "app/src/main/java/com/droiddeck/launcher/ui/FocusGlide.kt",
       "line": 148,
       "pattern": "lead\\(\\) = Edge\\(0\\.62f, (700)f\\)",
@@ -282,6 +312,7 @@
     {
       "project": "droiddeck",
       "animation": "chip-glide",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
       "source_path": "app/src/main/java/com/droiddeck/launcher/ui/SharedMotion.kt",
       "line": 93,
       "pattern": "delay\\(Motion.ms\\((40)\\)",
@@ -291,6 +322,7 @@
     {
       "project": "droiddeck",
       "animation": "launch-flood",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
       "source_path": "app/src/main/java/com/droiddeck/launcher/ui/LaunchFlood.kt",
       "line": 141,
       "pattern": "dampingRatio = (0\\.48)f",
@@ -300,6 +332,7 @@
     {
       "project": "droiddeck",
       "animation": "page-flood",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
       "source_path": "app/src/main/java/com/droiddeck/launcher/ui/PageFlood.kt",
       "line": 77,
       "pattern": "PAGE_RETURN_MS = (900)",
@@ -309,6 +342,7 @@
     {
       "project": "droiddeck",
       "animation": "button-press",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
       "source_path": "app/src/main/java/com/droiddeck/launcher/ui/FrontEndWidgets.kt",
       "line": 200,
       "pattern": "if \\(pressed\\) (0\\.955)f",
@@ -318,6 +352,7 @@
     {
       "project": "droiddeck",
       "animation": "lift-sheet",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
       "source_path": "app/src/main/java/com/droiddeck/launcher/ui/LiftSheet.kt",
       "line": 172,
       "pattern": "PIECES = (12)",
@@ -327,6 +362,7 @@
     {
       "project": "droiddeck",
       "animation": "lift-sheet",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
       "source_path": "app/src/main/java/com/droiddeck/launcher/ui/LiftSheet.kt",
       "line": 362,
       "pattern": "val flick = with\\(density\\) \\{ (600)\\.dp",
@@ -336,6 +372,7 @@
     {
       "project": "droiddeck",
       "animation": "inner-gamer",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
       "source_path": "app/src/main/java/com/droiddeck/launcher/ui/Theme.kt",
       "line": 60,
       "pattern": "RGB_HUE_STEP = (3)f",
@@ -345,6 +382,7 @@
     {
       "project": "droiddeck",
       "animation": "logo-throbber",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
       "source_path": "app/src/main/java/com/droiddeck/launcher/ui/Throbber.kt",
       "line": 67,
       "pattern": "LOOP_MS = (1900)",
@@ -354,6 +392,7 @@
     {
       "project": "droiddeck",
       "animation": "session-activity",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
       "source_path": "app/src/main/res/anim/session_rise.xml",
       "line": 3,
       "pattern": "android:duration=\"(380)\"",
@@ -363,6 +402,7 @@
     {
       "project": "droiddeck",
       "animation": "session-activity",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
       "source_path": "app/src/main/res/anim/session_sink.xml",
       "line": 3,
       "pattern": "android:duration=\"(320)\"",
@@ -372,6 +412,7 @@
     {
       "project": "lilt",
       "animation": "cursor-glide",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "ui/theme.go",
       "line": 54,
       "pattern": "CursorLead\\s+= .*Response: ([\\d.]+), Ease: true",
@@ -381,6 +422,7 @@
     {
       "project": "lilt",
       "animation": "cursor-glide",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "ui/theme.go",
       "line": 55,
       "pattern": "CursorTrail\\s+= .*Response: ([\\d.]+), Ease: true",
@@ -390,6 +432,7 @@
     {
       "project": "lilt",
       "animation": "cursor-press",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "ui/cursor.go",
       "line": 14,
       "pattern": "pressDepth = (\\d+)",
@@ -399,6 +442,7 @@
     {
       "project": "lilt",
       "animation": "cursor-press",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "ui/cursor.go",
       "line": 19,
       "pattern": "leanFactor = ([\\d.]+)",
@@ -408,6 +452,7 @@
     {
       "project": "lilt",
       "animation": "cursor-press",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "ui/focus.go",
       "line": 269,
       "pattern": "leanDist = (\\d+)",
@@ -417,6 +462,7 @@
     {
       "project": "lilt",
       "animation": "hold-confirm",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "widget/button.go",
       "line": 62,
       "pattern": "progress.SetPrecision\\(([\\d.]+)\\)",
@@ -426,6 +472,7 @@
     {
       "project": "lilt",
       "animation": "busy-result",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "widget/control.go",
       "line": 27,
       "pattern": "loadingDelay = ([\\d.]+)",
@@ -435,6 +482,7 @@
     {
       "project": "lilt",
       "animation": "busy-result",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "widget/button.go",
       "line": 22,
       "pattern": "resultHold = ([\\d.]+)",
@@ -444,6 +492,7 @@
     {
       "project": "lilt",
       "animation": "busy-result",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "widget/control.go",
       "line": 171,
       "pattern": "OffsetX\\(\\).Kick\\((-\\d+)\\)",
@@ -453,6 +502,7 @@
     {
       "project": "lilt",
       "animation": "busy-result",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "widget/control.go",
       "line": 187,
       "pattern": "float64\\(i\\)\\*([\\d.]+)",
@@ -462,6 +512,7 @@
     {
       "project": "lilt",
       "animation": "scroll-wave",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "widget/scroll.go",
       "line": 24,
       "pattern": "waveSteps = (\\d+)",
@@ -471,6 +522,7 @@
     {
       "project": "lilt",
       "animation": "scroll-wave",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "widget/scroll.go",
       "line": 68,
       "pattern": "s.stagger = ([\\d.]+)",
@@ -480,6 +532,7 @@
     {
       "project": "lilt",
       "animation": "scroll-wave",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "widget/chip.go",
       "line": 15,
       "pattern": "chipStagger = ([\\d.]+)",
@@ -489,6 +542,7 @@
     {
       "project": "lilt",
       "animation": "drag-fling",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "widget/scroll.go",
       "line": 22,
       "pattern": "flingFactor = (\\d+)",
@@ -498,6 +552,7 @@
     {
       "project": "lilt",
       "animation": "drag-fling",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "ui/input.go",
       "line": 82,
       "pattern": "dragSlop = (\\d+)",
@@ -507,6 +562,7 @@
     {
       "project": "lilt",
       "animation": "drag-fling",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 47,
       "pattern": "RubberBandCoefficient float32 = ([\\d.]+)",
@@ -516,6 +572,7 @@
     {
       "project": "lilt",
       "animation": "marquee",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "widget/label.go",
       "line": 22,
       "pattern": "marqueeSpeed = (\\d+)",
@@ -525,6 +582,7 @@
     {
       "project": "lilt",
       "animation": "marquee",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "widget/label.go",
       "line": 23,
       "pattern": "marqueePause = (\\d+)",
@@ -534,6 +592,7 @@
     {
       "project": "lilt",
       "animation": "marquee",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "widget/label.go",
       "line": 23,
       "pattern": "marqueePause = (\\d+)",
@@ -543,6 +602,7 @@
     {
       "project": "lilt",
       "animation": "mark-fill",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "widget/toggle.go",
       "line": 9,
       "pattern": "markSize = (\\d+)",
@@ -552,6 +612,7 @@
     {
       "project": "lilt",
       "animation": "mark-fill",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "widget/toggle.go",
       "line": 45,
       "pattern": "float32\\(size\\) \\* ([\\d.]+)",
@@ -561,6 +622,7 @@
     {
       "project": "lilt",
       "animation": "chip-fill",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "widget/chip.go",
       "line": 10,
       "pattern": "chipBarH = (\\d+)",
@@ -570,6 +632,7 @@
     {
       "project": "lilt",
       "animation": "chip-fill",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "widget/chip.go",
       "line": 12,
       "pattern": "chipGrow = ([\\d.]+)",
@@ -579,6 +642,7 @@
     {
       "project": "lilt",
       "animation": "page-stack",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "ui/layers.go",
       "line": 208,
       "pattern": "-scrW / (\\d+)",
@@ -588,6 +652,7 @@
     {
       "project": "lilt",
       "animation": "page-stack",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "ui/layers.go",
       "line": 31,
       "pattern": "backPeek = (\\d+)",
@@ -597,6 +662,7 @@
     {
       "project": "lilt",
       "animation": "page-stack",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "ui/layers.go",
       "line": 33,
       "pattern": "backNudge = (\\d+)",
@@ -606,6 +672,7 @@
     {
       "project": "lilt",
       "animation": "drawer-slide",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "ui/layers.go",
       "line": 161,
       "pattern": "rad \\*= (\\d+)",
@@ -615,6 +682,7 @@
     {
       "project": "lilt",
       "animation": "dialog-drop",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "ui/layers.go",
       "line": 28,
       "pattern": "popupMargin = (\\d+)",
@@ -624,6 +692,7 @@
     {
       "project": "lilt",
       "animation": "toast-slide",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "widget/dialog.go",
       "line": 53,
       "pattern": "toastHold = (\\d+)",
@@ -631,8 +700,619 @@
       "value": 2000
     },
     {
+      "project": "cherry-studio-app",
+      "animation": "effort-slider",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "source_path": "src/frontend/features/chat/components/ChatInput/effortSlider/utils/constants.ts",
+      "line": 18,
+      "pattern": "effortSliderMagnetRadius = (0\\.5)",
+      "spec_pointer": "properties.radius_stops",
+      "value": 0.5
+    },
+    {
+      "project": "cherry-studio-app",
+      "animation": "effort-slider",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "source_path": "src/frontend/features/chat/components/ChatInput/effortSlider/utils/effortSliderMath.ts",
+      "line": 80,
+      "pattern": "distance < (0\\.001)",
+      "spec_pointer": "properties.bypass_below_stops",
+      "value": 0.001
+    },
+    {
+      "project": "cherry-studio-app",
+      "animation": "foil-loader",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "source_path": "packages/ui/src/components/loading/image-generation-loader-effect.ts",
+      "line": 9,
+      "pattern": "CYCLE_SECONDS = (2\\.4)",
+      "spec_pointer": "timing.duration_ms",
+      "value": 2400
+    },
+    {
+      "project": "cherry-studio-app",
+      "animation": "foil-loader",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "source_path": "packages/ui/src/components/loading/image-generation-loader-effect.ts",
+      "line": 22,
+      "pattern": "normalize\\(float2\\(1\\.0, (0\\.55)",
+      "spec_pointer": "properties.axis_before_normalization.1",
+      "value": 0.55
+    },
+    {
+      "project": "cherry-studio-app",
+      "animation": "foil-loader",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "source_path": "packages/ui/src/components/loading/image-generation-loader-effect.ts",
+      "line": 37,
+      "pattern": "float wash = exp\\(-x \\* x \\* (5\\.0)",
+      "spec_pointer": "properties.beam_decay.0",
+      "value": 5
+    },
+    {
+      "project": "cherry-studio-app",
+      "animation": "foil-loader",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "source_path": "packages/ui/src/components/loading/image-generation-loader-effect.ts",
+      "line": 38,
+      "pattern": "float band = exp\\(-x \\* x \\* (30\\.0)",
+      "spec_pointer": "properties.beam_decay.1",
+      "value": 30
+    },
+    {
+      "project": "cherry-studio-app",
+      "animation": "foil-loader",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "source_path": "packages/ui/src/components/loading/image-generation-loader-effect.ts",
+      "line": 39,
+      "pattern": "float core = exp\\(-x \\* x \\* (260\\.0)",
+      "spec_pointer": "properties.beam_decay.2",
+      "value": 260
+    },
+    {
+      "project": "cherry-studio-app",
+      "animation": "foil-loader",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "source_path": "packages/ui/src/components/loading/image-generation-loader-effect.ts",
+      "line": 33,
+      "pattern": "presence = smoothstep\\(0.0, (0\\.12)",
+      "spec_pointer": "properties.phase_ramp",
+      "value": 0.12
+    },
+    {
+      "project": "cherry-studio-app",
+      "animation": "foil-loader",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "source_path": "packages/ui/src/components/loading/image-generation-loader-effect.ts",
+      "line": 47,
+      "pattern": "sparkle = smoothstep\\((0\\.985)",
+      "spec_pointer": "properties.sparkle_threshold",
+      "value": 0.985
+    },
+    {
+      "project": "cherry-studio-app",
+      "animation": "image-zoom",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "source_path": "src/frontend/components/ArtifactPreview/components/ArtifactImageViewer/ZoomableImage.tsx",
+      "line": 12,
+      "pattern": "MAX_SCALE = (4)",
+      "spec_pointer": "end_state.releaseScaleRange.1",
+      "value": 4
+    },
+    {
+      "project": "cherry-studio-app",
+      "animation": "rotating-text",
+      "source_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "source_path": "packages/ui/src/motion.ts",
+      "line": 39,
+      "pattern": "stiffness: (248)",
+      "spec_pointer": "timing.spring.stiffness",
+      "value": 248
+    },
+    {
+      "project": "mihon",
+      "animation": "fast-scroller",
+      "source_commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
+      "source_path": "presentation-core/src/main/java/tachiyomi/presentation/core/components/VerticalFastScroller.kt",
+      "line": 193,
+      "pattern": "\\.sample\\((0\\.1)\\.seconds",
+      "spec_pointer": "timing.sample_ms",
+      "value": 100
+    },
+    {
+      "project": "droiddeck",
+      "animation": "page-flood",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "source_path": "app/src/main/java/com/droiddeck/launcher/ui/PageFlood.kt",
+      "line": 140,
+      "pattern": "it.value >= (0\\.995)",
+      "spec_pointer": "properties.ordinary_edges_ready",
+      "value": 0.995
+    },
+    {
+      "project": "droiddeck",
+      "animation": "page-flood",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "source_path": "app/src/main/java/com/droiddeck/launcher/ui/PageFlood.kt",
+      "line": 114,
+      "pattern": "it.value >= (0\\.9)f",
+      "spec_pointer": "properties.target_edges_ready",
+      "value": 0.9
+    },
+    {
+      "project": "droiddeck",
+      "animation": "page-flood",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "source_path": "app/src/main/java/com/droiddeck/launcher/ui/PageFlood.kt",
+      "line": 141,
+      "pattern": "tile.animateTo\\(0f, Motion.tw\\((360), 60",
+      "spec_pointer": "timing.duration_ms.ordinary_tile_out",
+      "value": 360
+    },
+    {
+      "project": "droiddeck",
+      "animation": "page-flood",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "source_path": "app/src/main/java/com/droiddeck/launcher/ui/PageFlood.kt",
+      "line": 142,
+      "pattern": "shown.animateTo\\(1f, Motion.tw\\((320)",
+      "spec_pointer": "timing.duration_ms.ordinary_content_in",
+      "value": 320
+    },
+    {
+      "project": "droiddeck",
+      "animation": "launch-flood",
+      "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "source_path": "app/src/main/java/com/droiddeck/launcher/ui/LaunchFlood.kt",
+      "line": 170,
+      "pattern": "minOf\\(w, h\\) \\* (0\\.42)",
+      "spec_pointer": "properties.blob_corner_factor",
+      "value": 0.42
+    },
+    {
+      "project": "cherry-studio-app",
+      "animation": "icon-swap",
+      "source_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "source_path": "packages/ui/src/motion.ts",
+      "line": 44,
+      "pattern": "morph: \\{ damping: (24),",
+      "spec_pointer": "timing.spring.damping",
+      "value": 24
+    },
+    {
+      "project": "cherry-studio-app",
+      "animation": "icon-swap",
+      "source_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "source_path": "packages/ui/src/motion.ts",
+      "line": 44,
+      "pattern": "morph: .*?mass: (0\\.85),",
+      "spec_pointer": "timing.spring.mass",
+      "value": 0.85
+    },
+    {
+      "project": "cherry-studio-app",
+      "animation": "icon-swap",
+      "source_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "source_path": "packages/ui/src/motion.ts",
+      "line": 44,
+      "pattern": "morph: .*?stiffness: (320) ",
+      "spec_pointer": "timing.spring.stiffness",
+      "value": 320
+    },
+    {
+      "project": "cherry-studio-app",
+      "animation": "icon-swap",
+      "source_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "source_path": "src/frontend/features/chat/components/ChatWorkspace/components/ActionIconMorph.tsx",
+      "line": 55,
+      "pattern": "scale: (0\\.85)",
+      "spec_pointer": "properties.scale_base",
+      "value": 0.85
+    },
+    {
+      "project": "cherry-studio-app",
+      "animation": "icon-swap",
+      "source_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "source_path": "src/frontend/features/chat/components/ChatWorkspace/components/ActionIconMorph.tsx",
+      "line": 55,
+      "pattern": "\\+ (0\\.15) \\* value",
+      "spec_pointer": "properties.scale_gain",
+      "value": 0.15
+    },
+    {
+      "project": "cherry-studio-app",
+      "animation": "avatar-quota",
+      "source_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "source_path": "packages/ui/src/motion.ts",
+      "line": 66,
+      "pattern": "slow: (350)",
+      "spec_pointer": "timing.duration_ms.morph",
+      "value": 350
+    },
+    {
+      "project": "cherry-studio-app",
+      "animation": "avatar-quota",
+      "source_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "source_path": "packages/ui/src/motion.ts",
+      "line": 66,
+      "pattern": "slow: (350)",
+      "spec_pointer": "timing.duration_ms.glint",
+      "value": 700
+    },
+    {
+      "project": "cherry-studio-app",
+      "animation": "avatar-quota",
+      "source_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "source_path": "src/frontend/appShell/cloud/CloudAvatarRing.tsx",
+      "line": 27,
+      "pattern": "size = (44)",
+      "spec_pointer": "properties.size_default",
+      "value": 44
+    },
+    {
+      "project": "cherry-studio-app",
+      "animation": "avatar-quota",
+      "source_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "source_path": "src/frontend/appShell/cloud/CloudAvatarRing.tsx",
+      "line": 30,
+      "pattern": "strokeWidth = (2)",
+      "spec_pointer": "properties.stroke_width",
+      "value": 2
+    },
+    {
+      "project": "cherry-studio-app",
+      "animation": "avatar-quota",
+      "source_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "source_path": "src/frontend/appShell/cloud/CloudAvatarRing.tsx",
+      "line": 31,
+      "pattern": "center - (1\\.5)",
+      "spec_pointer": "properties.radius_inset",
+      "value": 1.5
+    },
+    {
+      "project": "cherry-studio-app",
+      "animation": "avatar-quota",
+      "source_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "source_path": "src/frontend/appShell/cloud/CloudAvatarRing.tsx",
+      "line": 59,
+      "pattern": "strokeOpacity: (0\\.9)",
+      "spec_pointer": "properties.glint_alpha_gain",
+      "value": 0.9
+    },
+    {
+      "project": "cherry-studio-app",
+      "animation": "avatar-quota",
+      "source_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "source_path": "src/frontend/appShell/cloud/CloudAvatarRing.tsx",
+      "line": 58,
+      "pattern": "circumference \\* \\((0\\.6)",
+      "spec_pointer": "properties.glint_start",
+      "value": 0.6
+    },
+    {
+      "project": "cherry-studio-app",
+      "animation": "avatar-quota",
+      "source_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "source_path": "src/frontend/appShell/cloud/CloudAvatarRing.tsx",
+      "line": 58,
+      "pattern": "\\+ (0\\.56) \\* glint",
+      "spec_pointer": "properties.glint_travel",
+      "value": 0.56
+    },
+    {
+      "project": "cherry-studio-app",
+      "animation": "avatar-quota",
+      "source_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "source_path": "src/frontend/appShell/cloud/CloudAvatarRing.tsx",
+      "line": 79,
+      "pattern": "strokeDasharray=\\{\\[(3),",
+      "spec_pointer": "properties.glint_length",
+      "value": 3
+    },
+    {
+      "project": "mihon",
+      "animation": "notes-reflow",
+      "source_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "source_path": "app/src/main/java/eu/kanade/presentation/manga/components/MangaNotesDisplay.kt",
+      "line": 20,
+      "pattern": "FADE_TIME = tween<Float>\\((500)",
+      "spec_pointer": "timing.duration_ms.fade",
+      "value": 500
+    },
+    {
+      "project": "mihon",
+      "animation": "predictive-back",
+      "source_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "source_path": "core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt",
+      "line": 85,
+      "pattern": "MIN_SCALE = ([\\d.]+)",
+      "spec_pointer": "properties.min_scale",
+      "value": 0.85
+    },
+    {
+      "project": "mihon",
+      "animation": "predictive-back",
+      "source_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "source_path": "core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt",
+      "line": 90,
+      "pattern": "CLOSING_DURATION_MILLIS = ([\\d.]+)",
+      "spec_pointer": "timing.duration_ms.commit",
+      "value": 250
+    },
+    {
+      "project": "mihon",
+      "animation": "predictive-back",
+      "source_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "source_path": "core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt",
+      "line": 91,
+      "pattern": "CLOSING_FADE_START_MILLIS = ([\\d.]+)",
+      "spec_pointer": "timing.delay_ms.fade",
+      "value": 25
+    },
+    {
+      "project": "mihon",
+      "animation": "predictive-back",
+      "source_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "source_path": "core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt",
+      "line": 92,
+      "pattern": "CLOSING_FADE_END_MILLIS = ([\\d.]+)",
+      "spec_pointer": "timing.duration_ms.fade_end",
+      "value": 125
+    },
+    {
+      "project": "mihon",
+      "animation": "predictive-back",
+      "source_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "source_path": "core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt",
+      "line": 104,
+      "pattern": "SETTLE_DURATION_MILLIS = ([\\d.]+)",
+      "spec_pointer": "timing.duration_ms.cancel_base",
+      "value": 1000
+    },
+    {
+      "project": "mihon",
+      "animation": "predictive-back",
+      "source_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "source_path": "core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt",
+      "line": 86,
+      "pattern": "SCRIM_FADE_DURATION_MILLIS = ([\\d.]+)",
+      "spec_pointer": "timing.duration_ms.scrim",
+      "value": 233
+    },
+    {
+      "project": "mihon",
+      "animation": "predictive-back",
+      "source_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "source_path": "core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt",
+      "line": 87,
+      "pattern": "MAX_SCRIM_ALPHA_DARK = ([\\d.]+)",
+      "spec_pointer": "properties.dark_scrim",
+      "value": 0.8
+    },
+    {
+      "project": "mihon",
+      "animation": "predictive-back",
+      "source_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "source_path": "core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt",
+      "line": 88,
+      "pattern": "MAX_SCRIM_ALPHA_LIGHT = ([\\d.]+)",
+      "spec_pointer": "properties.light_scrim",
+      "value": 0.2
+    },
+    {
+      "project": "mihon",
+      "animation": "predictive-back",
+      "source_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "source_path": "core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt",
+      "line": 93,
+      "pattern": "ClosingTranslationY = (\\d+)\\.dp",
+      "spec_pointer": "properties.drop_dp",
+      "value": 115
+    },
+    {
+      "project": "mihon",
+      "animation": "predictive-back",
+      "source_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "source_path": "core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt",
+      "line": 96,
+      "pattern": "WindowMargin = (\\d+)\\.dp",
+      "spec_pointer": "properties.margin_dp",
+      "value": 8
+    },
+    {
+      "project": "mihon",
+      "animation": "predictive-back",
+      "source_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "source_path": "core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt",
+      "line": 99,
+      "pattern": "pow\\((3\\.4)f",
+      "spec_pointer": "properties.drop_power",
+      "value": 3.4
+    },
+    {
+      "project": "cherry-studio",
+      "animation": "search-reveal",
+      "source_commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+      "source_path": "src/renderer/components/CollapsibleSearchBar.tsx",
+      "line": 35,
+      "pattern": "collapsedSize = (32)",
+      "spec_pointer": "properties.default_size_px",
+      "value": 32
+    },
+    {
+      "project": "cherry-studio",
+      "animation": "search-reveal",
+      "source_commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+      "source_path": "src/renderer/components/CollapsibleSearchBar.tsx",
+      "line": 32,
+      "pattern": "Search size=\\{(14)",
+      "spec_pointer": "properties.default_icon_px",
+      "value": 14
+    },
+    {
+      "project": "cherry-studio",
+      "animation": "search-reveal",
+      "source_commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+      "source_path": "src/renderer/components/CollapsibleSearchBar.tsx",
+      "line": 77,
+      "pattern": "width: maxWidth, transition: \\{ duration: animated \\? (0\\.3)",
+      "spec_pointer": "timing.duration_ms.width",
+      "value": 300
+    },
+    {
+      "project": "cherry-studio",
+      "animation": "search-reveal",
+      "source_commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+      "source_path": "src/renderer/components/CollapsibleSearchBar.tsx",
+      "line": 154,
+      "pattern": "delay: animated \\? (0\\.3)",
+      "spec_pointer": "timing.delay_ms.button_return",
+      "value": 300
+    },
+    {
+      "project": "cherry-studio",
+      "animation": "search-reveal",
+      "source_commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+      "source_path": "src/renderer/components/CollapsibleSearchBar.tsx",
+      "line": 154,
+      "pattern": "duration: animated \\? (0\\.1)",
+      "spec_pointer": "timing.duration_ms.button",
+      "value": 100
+    },
+    {
+      "project": "droiddeck",
+      "animation": "step-out",
+      "source_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "source_path": "app/src/main/java/com/droiddeck/launcher/ui/StepOut.kt",
+      "line": 154,
+      "pattern": "OutPull = (\\d+)\\.dp",
+      "spec_pointer": "properties.pull_dp",
+      "value": 6
+    },
+    {
+      "project": "droiddeck",
+      "animation": "step-out",
+      "source_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "source_path": "app/src/main/java/com/droiddeck/launcher/ui/StepOut.kt",
+      "line": 155,
+      "pattern": "OutBoxCorner = (\\d+)\\.dp",
+      "spec_pointer": "properties.box_corner_dp",
+      "value": 16
+    },
+    {
+      "project": "droiddeck",
+      "animation": "step-out",
+      "source_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "source_path": "app/src/main/java/com/droiddeck/launcher/ui/StepOut.kt",
+      "line": 156,
+      "pattern": "OutFillet = (\\d+)\\.dp",
+      "spec_pointer": "properties.fillet_dp",
+      "value": 10
+    },
+    {
+      "project": "droiddeck",
+      "animation": "step-out",
+      "source_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "source_path": "app/src/main/java/com/droiddeck/launcher/ui/StepOut.kt",
+      "line": 303,
+      "pattern": "rim = with\\(density\\) \\{ (1\\.4)",
+      "spec_pointer": "properties.stroke_dp",
+      "value": 1.4
+    },
+    {
+      "project": "droiddeck",
+      "animation": "step-out",
+      "source_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "source_path": "app/src/main/java/com/droiddeck/launcher/ui/StepOut.kt",
+      "line": 254,
+      "pattern": "Motion.sp\\((0\\.8)f, 380f",
+      "spec_pointer": "timing.spring.damping_ratio",
+      "value": 0.8
+    },
+    {
+      "project": "droiddeck",
+      "animation": "step-out",
+      "source_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "source_path": "app/src/main/java/com/droiddeck/launcher/ui/StepOut.kt",
+      "line": 254,
+      "pattern": "Motion.sp\\(0\\.8f, (380)f",
+      "spec_pointer": "timing.spring.stiffness",
+      "value": 380
+    },
+    {
+      "project": "droiddeck",
+      "animation": "step-out",
+      "source_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "source_path": "app/src/main/java/com/droiddeck/launcher/ui/StepOut.kt",
+      "line": 258,
+      "pattern": "Motion.ms\\((260) \\+ i",
+      "spec_pointer": "timing.delay_ms.first",
+      "value": 260
+    },
+    {
+      "project": "droiddeck",
+      "animation": "step-out",
+      "source_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "source_path": "app/src/main/java/com/droiddeck/launcher/ui/StepOut.kt",
+      "line": 258,
+      "pattern": "260 \\+ i \\* (55)",
+      "spec_pointer": "timing.delay_ms.step",
+      "value": 55
+    },
+    {
+      "project": "droiddeck",
+      "animation": "step-out",
+      "source_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "source_path": "app/src/main/java/com/droiddeck/launcher/ui/StepOut.kt",
+      "line": 258,
+      "pattern": "a.animateTo\\(1f, Motion.tw\\((220)",
+      "spec_pointer": "timing.duration_ms.item",
+      "value": 220
+    },
+    {
+      "project": "droiddeck",
+      "animation": "step-out",
+      "source_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "source_path": "app/src/main/java/com/droiddeck/launcher/ui/StepOut.kt",
+      "line": 271,
+      "pattern": "edge.animateTo\\(rest, Motion.tw\\((240)",
+      "spec_pointer": "timing.duration_ms.edge_out",
+      "value": 240
+    },
+    {
+      "project": "droiddeck",
+      "animation": "step-out",
+      "source_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "source_path": "app/src/main/java/com/droiddeck/launcher/ui/StepOut.kt",
+      "line": 266,
+      "pattern": "presence.animateTo\\(0f, Motion.tw\\((160)",
+      "spec_pointer": "timing.duration_ms.with_page",
+      "value": 160
+    },
+    {
+      "project": "lilt",
+      "animation": "cursor-leap",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "source_path": "ui/cursor.go",
+      "line": 16,
+      "pattern": "leapHeight = (3)",
+      "spec_pointer": "properties.bump",
+      "value": 3
+    },
+    {
+      "project": "lilt",
+      "animation": "cursor-leap",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "source_path": "ui/cursor.go",
+      "line": 17,
+      "pattern": "leapGrow\\s+= (2)",
+      "spec_pointer": "properties.grow",
+      "value": 2
+    },
+    {
       "project": "lilt",
       "animation": "busy-result",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 36,
       "pattern": "\\bSnappy\\s+= [^}\\n]*?Response: ([\\d.]+)",
@@ -642,6 +1322,7 @@
     {
       "project": "lilt",
       "animation": "busy-result",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 36,
       "pattern": "\\bSnappy\\s+= [^}\\n]*?Damping: ([\\d.]+)",
@@ -651,6 +1332,7 @@
     {
       "project": "lilt",
       "animation": "busy-result",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 38,
       "pattern": "\\bBouncy\\s+= [^}\\n]*?Response: ([\\d.]+)",
@@ -660,6 +1342,7 @@
     {
       "project": "lilt",
       "animation": "busy-result",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 38,
       "pattern": "\\bBouncy\\s+= [^}\\n]*?Damping: ([\\d.]+)",
@@ -669,6 +1352,7 @@
     {
       "project": "lilt",
       "animation": "chip-fill",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "widget/chip.go",
       "line": 20,
       "pattern": "\\bChipSpring\\s+= [^}\\n]*?Response: ([\\d.]+)",
@@ -678,6 +1362,7 @@
     {
       "project": "lilt",
       "animation": "chip-fill",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "widget/chip.go",
       "line": 20,
       "pattern": "\\bChipSpring\\s+= [^}\\n]*?Damping: ([\\d.]+)",
@@ -686,7 +1371,28 @@
     },
     {
       "project": "lilt",
+      "animation": "cursor-leap",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "source_path": "ui/theme.go",
+      "line": 60,
+      "pattern": "\\bCursorLeap\\s+= [^}\\n]*?Response: ([\\d.]+)",
+      "spec_pointer": "timing.spring.CursorLeap.response_s",
+      "value": 0.63
+    },
+    {
+      "project": "lilt",
+      "animation": "cursor-leap",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "source_path": "ui/theme.go",
+      "line": 60,
+      "pattern": "\\bCursorLeap\\s+= [^}\\n]*?Damping: ([\\d.]+)",
+      "spec_pointer": "timing.spring.CursorLeap.damping_ratio",
+      "value": 0.45
+    },
+    {
+      "project": "lilt",
       "animation": "cursor-press",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 40,
       "pattern": "\\bInteractive\\s+= [^}\\n]*?Response: ([\\d.]+)",
@@ -696,6 +1402,7 @@
     {
       "project": "lilt",
       "animation": "cursor-press",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 40,
       "pattern": "\\bInteractive\\s+= [^}\\n]*?Damping: ([\\d.]+)",
@@ -705,6 +1412,7 @@
     {
       "project": "lilt",
       "animation": "cursor-press",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "ui/theme.go",
       "line": 58,
       "pattern": "\\bCursorRelease\\s+= [^}\\n]*?Response: ([\\d.]+)",
@@ -714,6 +1422,7 @@
     {
       "project": "lilt",
       "animation": "cursor-press",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "ui/theme.go",
       "line": 58,
       "pattern": "\\bCursorRelease\\s+= [^}\\n]*?Damping: ([\\d.]+)",
@@ -723,6 +1432,7 @@
     {
       "project": "lilt",
       "animation": "cursor-press",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "ui/theme.go",
       "line": 60,
       "pattern": "\\bCursorLeap\\s+= [^}\\n]*?Response: ([\\d.]+)",
@@ -732,6 +1442,7 @@
     {
       "project": "lilt",
       "animation": "cursor-press",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "ui/theme.go",
       "line": 60,
       "pattern": "\\bCursorLeap\\s+= [^}\\n]*?Damping: ([\\d.]+)",
@@ -741,6 +1452,7 @@
     {
       "project": "lilt",
       "animation": "cursor-press",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "ui/theme.go",
       "line": 62,
       "pattern": "\\bCursorLean\\s+= [^}\\n]*?Response: ([\\d.]+)",
@@ -750,6 +1462,7 @@
     {
       "project": "lilt",
       "animation": "cursor-press",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "ui/theme.go",
       "line": 62,
       "pattern": "\\bCursorLean\\s+= [^}\\n]*?Damping: ([\\d.]+)",
@@ -759,6 +1472,7 @@
     {
       "project": "lilt",
       "animation": "dialog-drop",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 32,
       "pattern": "\\bDefault\\s+= [^}\\n]*?Response: ([\\d.]+)",
@@ -768,6 +1482,7 @@
     {
       "project": "lilt",
       "animation": "dialog-drop",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 32,
       "pattern": "\\bDefault\\s+= [^}\\n]*?Damping: ([\\d.]+)",
@@ -777,6 +1492,7 @@
     {
       "project": "lilt",
       "animation": "drag-fling",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 32,
       "pattern": "\\bDefault\\s+= [^}\\n]*?Response: ([\\d.]+)",
@@ -786,6 +1502,7 @@
     {
       "project": "lilt",
       "animation": "drag-fling",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 32,
       "pattern": "\\bDefault\\s+= [^}\\n]*?Damping: ([\\d.]+)",
@@ -795,6 +1512,7 @@
     {
       "project": "lilt",
       "animation": "drag-fling",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 36,
       "pattern": "\\bSnappy\\s+= [^}\\n]*?Response: ([\\d.]+)",
@@ -804,6 +1522,7 @@
     {
       "project": "lilt",
       "animation": "drag-fling",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 36,
       "pattern": "\\bSnappy\\s+= [^}\\n]*?Damping: ([\\d.]+)",
@@ -813,6 +1532,7 @@
     {
       "project": "lilt",
       "animation": "drawer-slide",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 34,
       "pattern": "\\bSmooth\\s+= [^}\\n]*?Response: ([\\d.]+)",
@@ -822,6 +1542,7 @@
     {
       "project": "lilt",
       "animation": "drawer-slide",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 34,
       "pattern": "\\bSmooth\\s+= [^}\\n]*?Damping: ([\\d.]+)",
@@ -831,6 +1552,7 @@
     {
       "project": "lilt",
       "animation": "hold-confirm",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 36,
       "pattern": "\\bSnappy\\s+= [^}\\n]*?Response: ([\\d.]+)",
@@ -840,6 +1562,7 @@
     {
       "project": "lilt",
       "animation": "hold-confirm",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 36,
       "pattern": "\\bSnappy\\s+= [^}\\n]*?Damping: ([\\d.]+)",
@@ -849,6 +1572,7 @@
     {
       "project": "lilt",
       "animation": "mark-fill",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 38,
       "pattern": "\\bBouncy\\s+= [^}\\n]*?Response: ([\\d.]+)",
@@ -858,6 +1582,7 @@
     {
       "project": "lilt",
       "animation": "mark-fill",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 38,
       "pattern": "\\bBouncy\\s+= [^}\\n]*?Damping: ([\\d.]+)",
@@ -867,6 +1592,7 @@
     {
       "project": "lilt",
       "animation": "marquee",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 32,
       "pattern": "\\bDefault\\s+= [^}\\n]*?Response: ([\\d.]+)",
@@ -876,6 +1602,7 @@
     {
       "project": "lilt",
       "animation": "marquee",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 32,
       "pattern": "\\bDefault\\s+= [^}\\n]*?Damping: ([\\d.]+)",
@@ -885,6 +1612,7 @@
     {
       "project": "lilt",
       "animation": "page-stack",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 34,
       "pattern": "\\bSmooth\\s+= [^}\\n]*?Response: ([\\d.]+)",
@@ -894,6 +1622,7 @@
     {
       "project": "lilt",
       "animation": "page-stack",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 34,
       "pattern": "\\bSmooth\\s+= [^}\\n]*?Damping: ([\\d.]+)",
@@ -903,6 +1632,7 @@
     {
       "project": "lilt",
       "animation": "page-stack",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "ui/theme.go",
       "line": 60,
       "pattern": "\\bCursorLeap\\s+= [^}\\n]*?Response: ([\\d.]+)",
@@ -912,6 +1642,7 @@
     {
       "project": "lilt",
       "animation": "page-stack",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "ui/theme.go",
       "line": 60,
       "pattern": "\\bCursorLeap\\s+= [^}\\n]*?Damping: ([\\d.]+)",
@@ -921,6 +1652,7 @@
     {
       "project": "lilt",
       "animation": "scroll-wave",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 32,
       "pattern": "\\bDefault\\s+= [^}\\n]*?Response: ([\\d.]+)",
@@ -930,6 +1662,7 @@
     {
       "project": "lilt",
       "animation": "scroll-wave",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 32,
       "pattern": "\\bDefault\\s+= [^}\\n]*?Damping: ([\\d.]+)",
@@ -939,6 +1672,7 @@
     {
       "project": "lilt",
       "animation": "scroll-wave",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 36,
       "pattern": "\\bSnappy\\s+= [^}\\n]*?Response: ([\\d.]+)",
@@ -948,6 +1682,7 @@
     {
       "project": "lilt",
       "animation": "scroll-wave",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 36,
       "pattern": "\\bSnappy\\s+= [^}\\n]*?Damping: ([\\d.]+)",
@@ -957,6 +1692,7 @@
     {
       "project": "lilt",
       "animation": "toast-slide",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 34,
       "pattern": "\\bSmooth\\s+= [^}\\n]*?Response: ([\\d.]+)",
@@ -966,6 +1702,7 @@
     {
       "project": "lilt",
       "animation": "toast-slide",
+      "source_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
       "source_path": "anim/spring.go",
       "line": 34,
       "pattern": "\\bSmooth\\s+= [^}\\n]*?Damping: ([\\d.]+)",
@@ -975,6 +1712,7 @@
     {
       "project": "smooth-option-switcher",
       "animation": "primary-glide",
+      "source_commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
       "source_path": "skills/smooth-option-switcher/references/styles.css",
       "line": 133,
       "pattern": "(?s)\\.slider \\{.*?width: (50)%",
@@ -984,6 +1722,7 @@
     {
       "project": "smooth-option-switcher",
       "animation": "primary-glide",
+      "source_commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
       "source_path": "skills/smooth-option-switcher/references/styles.css",
       "line": 165,
       "pattern": "\\.slider \\{ transform: translateX\\((100)%",
@@ -993,6 +1732,7 @@
     {
       "project": "smooth-option-switcher",
       "animation": "primary-glide",
+      "source_commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
       "source_path": "skills/smooth-option-switcher/references/styles.css",
       "line": 139,
       "pattern": "(?s)\\.slider \\{.*?transition: (0\\.5)s",
@@ -1002,6 +1742,7 @@
     {
       "project": "smooth-option-switcher",
       "animation": "primary-glide",
+      "source_commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
       "source_path": "skills/smooth-option-switcher/references/styles.css",
       "line": 54,
       "pattern": "(?s)\\.free-wrapper \\{.*?transition: (0\\.1)s",
@@ -1011,6 +1752,7 @@
     {
       "project": "smooth-option-switcher",
       "animation": "submenu-expand",
+      "source_commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
       "source_path": "skills/smooth-option-switcher/references/styles.css",
       "line": 74,
       "pattern": "(?s)\\.premium \\{.*?transition: (0\\.3)s",
@@ -1020,6 +1762,7 @@
     {
       "project": "smooth-option-switcher",
       "animation": "submenu-expand",
+      "source_commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
       "source_path": "skills/smooth-option-switcher/references/styles.css",
       "line": 91,
       "pattern": "(?s)\\.version-menu \\{.*?transition: (0\\.5)s",
@@ -1029,6 +1772,7 @@
     {
       "project": "smooth-option-switcher",
       "animation": "submenu-expand",
+      "source_commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
       "source_path": "skills/smooth-option-switcher/references/styles.css",
       "line": 80,
       "pattern": "(?s)\\.version-menu \\{.*?z-index: (150);",
@@ -1038,6 +1782,7 @@
     {
       "project": "smooth-option-switcher",
       "animation": "submenu-expand",
+      "source_commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
       "source_path": "skills/smooth-option-switcher/references/styles.css",
       "line": 67,
       "pattern": "(?s)\\.premium \\{.*?z-index: (200);",
@@ -1047,6 +1792,7 @@
     {
       "project": "smooth-option-switcher",
       "animation": "submenu-expand",
+      "source_commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
       "source_path": "skills/smooth-option-switcher/references/styles.css",
       "line": 151,
       "pattern": "translateY\\((10)px\\)",
@@ -1056,6 +1802,7 @@
     {
       "project": "smooth-option-switcher",
       "animation": "submenu-expand",
+      "source_commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
       "source_path": "skills/smooth-option-switcher/references/styles.css",
       "line": 90,
       "pattern": "gap: (8)px;",
@@ -1065,6 +1812,7 @@
     {
       "project": "smooth-option-switcher",
       "animation": "submenu-expand",
+      "source_commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
       "source_path": "skills/smooth-option-switcher/references/styles.css",
       "line": 88,
       "pattern": "scale\\((0\\.6)\\)",
@@ -1074,6 +1822,7 @@
     {
       "project": "smooth-option-switcher",
       "animation": "billing-glide",
+      "source_commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
       "source_path": "skills/smooth-option-switcher/references/styles.css",
       "line": 125,
       "pattern": "(?s)\\.menu-slider \\{.*?transition: (0\\.5)s",
@@ -1083,6 +1832,7 @@
     {
       "project": "smooth-option-switcher",
       "animation": "billing-glide",
+      "source_commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
       "source_path": "skills/smooth-option-switcher/references/styles.css",
       "line": 117,
       "pattern": "(?s)\\.menu-slider \\{.*?width: (48)%",
@@ -1092,6 +1842,7 @@
     {
       "project": "smooth-option-switcher",
       "animation": "billing-glide",
+      "source_commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
       "source_path": "skills/smooth-option-switcher/references/styles.css",
       "line": 120,
       "pattern": "(?s)\\.menu-slider \\{.*?left: (2)%",
@@ -1101,6 +1852,7 @@
     {
       "project": "smooth-option-switcher",
       "animation": "billing-glide",
+      "source_commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
       "source_path": "skills/smooth-option-switcher/references/styles.css",
       "line": 181,
       "pattern": "\\.menu-slider \\{ left: (50)%",
@@ -1110,6 +1862,7 @@
     {
       "project": "smooth-option-switcher",
       "animation": "billing-glide",
+      "source_commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
       "source_path": "skills/smooth-option-switcher/references/styles.css",
       "line": 170,
       "pattern": "(?s)#monthly:checked.*?transition: (0\\.5)s",

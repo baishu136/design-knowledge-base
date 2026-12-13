@@ -14,7 +14,7 @@
 
 分类为 original-reimplementation。交互参考 [上游固定版本](https://github.com/zhoulinhua0-star/smooth-option-switcher/tree/190a9fca0dcaed44767b723cfc2edb179d6dfdc8)，[许可与视频署名](../../../LICENSE-NOTES.md)单独记录。
 
-本例以 Grid 同格叠放、嵌套 label 和 :has() 驱动两个伪元素。主次滑块均使用 transform，独立选择了绿色、360ms 和本例的缓动。收起时不再动画化分隔点。上游[次滑块](../../billing-glide/spec.json)修改 left，[标题与预览](../../submenu-expand/spec.json)通过层叠变化交接。为避免过渡中还可点击旧周期，本例让 pointer-events 立即跟随方案，收起时隐藏次组 input。原生 checked 保留记忆。
+本例以 Grid 同格叠放、嵌套 label 和 :has() 驱动两个伪元素。主轨 transform 和内轨 left 使用 500 ms 的 cubic-bezier(.34,.96,.6,.99)，分隔点和间隙随菜单一起收拢。标题在 300 ms 内隐去，基础版文字在 100 ms 内换色。外框上限 395 × 52 px，窄屏按容器缩小。上游[次滑块](../../billing-glide/spec.json)修改 left，[标题与预览](../../submenu-expand/spec.json)通过层叠变化交接。为避免过渡中还可点击旧周期，本例让 pointer-events 立即跟随方案，收起时隐藏次组 input。原生 checked 保留记忆。
 
 示例只演示选择状态。接入表单时，plan 为 basic 应忽略 cycle。一个 form 内多个实例需要独立组名。由应用主动收起时需处理焦点恢复。长文本、读屏与强制颜色仍需宿主验证。
 

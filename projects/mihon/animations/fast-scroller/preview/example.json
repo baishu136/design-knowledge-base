@@ -13,7 +13,7 @@
   "upstream_commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
   "upstream_license": "Apache-2.0",
   "scope": "滚动章节，拖动右侧滑块，停下两秒观察淡出。",
-  "differences": "独立 Web 重写。淡出时长 250 ms 为示意，使用浏览器滚动事件，不模拟平台 100 ms 采样。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "differences": "独立 Web 重写。滑块位置逐次更新，显隐通知按 100 ms 窗口合并。淡出时长 250 ms 为示意。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
   "requirements": "本地打开 demo.html，使用现代浏览器。",
   "verification": [
     "original-reimplementation",

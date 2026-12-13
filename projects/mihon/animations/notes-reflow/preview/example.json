@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "project": "mihon",
+  "animation_id": "mihon.animation.notes-reflow",
+  "id": "mihon.example.motion-notes-reflow",
+  "name": "笔记更新时淡入与自适应高度（2618）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+  "upstream_license": "Apache-2.0",
+  "scope": "反复切换长短笔记。留意第一屏直接显示，更新后只有新文字淡入。",
+  "differences": "独立 Web 重写。网页测量段落高度，以 320 ms 示例过渡替代 Compose 默认尺寸动画。500 ms 淡入使用近似缓动。未引入 Markdown 库。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 文字淡入、长短内容测量变化",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "app/src/main/java/eu/kanade/presentation/manga/components/MangaNotesDisplay.kt",
+      "symbol": "MangaNotesDisplay",
+      "line": 24,
+      "commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "sha256": "9259f2d89c6551269d84bfd8dd175da8df07db90e591613637616d8acfb67250",
+      "url": "https://github.com/mihonapp/mihon/blob/2cf5477dd03632af1ba30b5a1a5da0dfaedb8637/app/src/main/java/eu/kanade/presentation/manga/components/MangaNotesDisplay.kt#L24"
+    },
+    {
+      "path": "app/src/main/java/eu/kanade/presentation/manga/components/MangaNotesDisplay.kt",
+      "symbol": "FADE_TIME",
+      "line": 20,
+      "commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "sha256": "9259f2d89c6551269d84bfd8dd175da8df07db90e591613637616d8acfb67250",
+      "url": "https://github.com/mihonapp/mihon/blob/2cf5477dd03632af1ba30b5a1a5da0dfaedb8637/app/src/main/java/eu/kanade/presentation/manga/components/MangaNotesDisplay.kt#L20"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "id": "mihon.animation.notes-reflow",
+  "name": "笔记更新时淡入与自适应高度",
+  "project": "mihon",
+  "category": "content-change",
+  "effect": "初次显示没有淡入。更新时先换内容再从透明淡入，同时改变占位高度。",
+  "applicable": "手动保存后的说明、备注替换。",
+  "not_applicable": "逐字流式输出或旧内容必须保留可读的对比视图。",
+  "trigger": "LaunchedEffect(content) 的内容键变化",
+  "start_state": {
+    "first_alpha": 1,
+    "update_alpha": 0
+  },
+  "end_state": {
+    "alpha": 1,
+    "size": "新内容测量值"
+  },
+  "timing": {
+    "duration_ms": {
+      "fade": 500,
+      "size": null
+    },
+    "easing": {
+      "fade": "tween 默认，未展开",
+      "size": null
+    },
+    "delay_ms": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "animate_size_after_first": true
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "first_alpha": 1,
+      "update_alpha": 0
+    },
+    "to": {
+      "alpha": 1,
+      "size": "新内容测量值"
+    }
+  },
+  "synchronization": "setMarkdown 先于首帧门控。第一次只设置 contentUpdatedOnce，之后使用 snapTo(0) 与 animateTo(1)。animateContentSize 作用于 RichText，尺寸与透明度并行。分析上，只有新内容淡入，没有旧文与新文叠字。移植时保留父容器，由新排版决定目标高度。",
+  "interruption": "相同内容键不重启。新内容取消上一个 LaunchedEffect，透明度再次从 0 起，尺寸跟新测量值。",
+  "gesture": null,
+  "accessibility": "保留 SelectionContainer，未见局部减动分支。建议减动时直达终值，不打断读屏焦点。",
+  "dependencies": [
+    "Kotlin",
+    "Jetpack Compose",
+    "RichText",
+    "Animatable"
+  ],
+  "sources": [
+    {
+      "path": "app/src/main/java/eu/kanade/presentation/manga/components/MangaNotesDisplay.kt",
+      "symbol": "MangaNotesDisplay",
+      "line": 24,
+      "commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "sha256": "9259f2d89c6551269d84bfd8dd175da8df07db90e591613637616d8acfb67250",
+      "url": "https://github.com/mihonapp/mihon/blob/2cf5477dd03632af1ba30b5a1a5da0dfaedb8637/app/src/main/java/eu/kanade/presentation/manga/components/MangaNotesDisplay.kt#L24"
+    },
+    {
+      "path": "app/src/main/java/eu/kanade/presentation/manga/components/MangaNotesDisplay.kt",
+      "symbol": "FADE_TIME",
+      "line": 20,
+      "commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "sha256": "9259f2d89c6551269d84bfd8dd175da8df07db90e591613637616d8acfb67250",
+      "url": "https://github.com/mihonapp/mihon/blob/2cf5477dd03632af1ba30b5a1a5da0dfaedb8637/app/src/main/java/eu/kanade/presentation/manga/components/MangaNotesDisplay.kt#L20"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "改变高度会重新布局相邻项，解析 Markdown 也有开销。避免把每个流式字符当一轮完整更新。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "Apache-2.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "source_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+  "review_date": "2026-12-14",
+  "related_resources": [
+    "mihon.animation.reader-bars",
+    "mihon.example.motion-notes-reflow"
+  ],
+  "code": "2618",
+  "display_name": "笔记更新时淡入与自适应高度（2618）",
+  "example_paths": [
+    "projects/mihon/animations/notes-reflow/preview/demo.html"
+  ],
+  "preview_path": "projects/mihon/animations/notes-reflow/preview/demo.html"
+}

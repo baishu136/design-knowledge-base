@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0",
+  "id": "mihon.animation.predictive-back",
+  "name": "双边预测返回与取消回落",
+  "project": "mihon",
+  "category": "gesture-navigation",
+  "effect": "离场页缩到手势对侧，随手指上下跟随。取消回满屏，提交则下落淡出并揭开背页。",
+  "applicable": "有真实返回栈、可提前绘制上一页的阅读界面。",
+  "not_applicable": "根页面、上页含敏感内容或双页合成代价过高。",
+  "trigger": "导航进入 InProgress 且当前页面是进入或退出目标。结束按 navigator.current 是否变化分流。",
+  "start_state": {
+    "scale": 1,
+    "offset_y_dp": 0,
+    "alpha": 1
+  },
+  "end_state": {
+    "commit": "alpha=0，转场卸载",
+    "cancel": "进度归零，清空事件"
+  },
+  "timing": {
+    "duration_ms": {
+      "commit": 250,
+      "scrim": 233,
+      "cancel_base": 1000,
+      "fade_end": 125
+    },
+    "delay_ms": {
+      "fade": 25
+    },
+    "easing": {
+      "gesture": [
+        0.1,
+        0.1,
+        0,
+        1
+      ],
+      "commit": "linear clock, drop=1−(1−t)^3.4",
+      "scrim": "(1−cos(πt))/2",
+      "cancel": null
+    },
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "min_scale": 0.85,
+    "margin_dp": 8,
+    "drop_dp": 115,
+    "drop_power": 3.4,
+    "dark_scrim": 0.8,
+    "light_scrim": 0.2,
+    "corner": "系统左上圆角，API <31 或无数据取 0"
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": [
+    "双页留存，只有离场页变形",
+    "取消按截断后的 p×1000 ms 回零，可提前结束",
+    "提交后 25–125 ms 透明度下降，233 ms 遮罩清空，250 ms 位移结束"
+  ],
+  "synchronization": "令 q 为进度 p 经手势曲线的结果，s=1−0.15q。以中心缩放，左缘手势向右平移 W(1−s)/2−8dp×q，右缘取反。局部圆角取系统半径×q/s，抵消缩放。背页最大遮罩按背景亮度 <0.5 分档。分析上，先减小前景再移走可在松手前预告目的地，取消时无需重载背页。",
+  "interruption": "新手势取消 ending Job 并 reset。提交后退出页停在不可见状态直到被移除，取消时受 NavDisplay 实际结束约束。",
+  "gesture": "竖向取 r=min(2|dy|/H,1)，偏移为 sign(dy)×(1−(1−r)²)×max(0,H(1−s)/2−8dp)。上游使用系统进度和路由结果，无本地提交阈值。",
+  "accessibility": "该装饰器未单列减动分支。建议保留系统返回与按钮替代，减动下直接换页。",
+  "dependencies": [
+    "Kotlin",
+    "Jetpack Compose",
+    "AndroidX Navigation 3",
+    "NavigationEvent"
+  ],
+  "sources": [
+    {
+      "path": "core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt",
+      "symbol": "predictiveBackPop",
+      "line": 109,
+      "commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "sha256": "2f79f4e2da422d050e46537ccb2986899b0bdc47ecff39fe6f4fd9f5d83664ef",
+      "url": "https://github.com/mihonapp/mihon/blob/2cf5477dd03632af1ba30b5a1a5da0dfaedb8637/core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt#L109"
+    },
+    {
+      "path": "core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt",
+      "symbol": "settle",
+      "line": 149,
+      "commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "sha256": "2f79f4e2da422d050e46537ccb2986899b0bdc47ecff39fe6f4fd9f5d83664ef",
+      "url": "https://github.com/mihonapp/mihon/blob/2cf5477dd03632af1ba30b5a1a5da0dfaedb8637/core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt#L149"
+    },
+    {
+      "path": "core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt",
+      "symbol": "applyClosingMotion",
+      "line": 233,
+      "commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "sha256": "2f79f4e2da422d050e46537ccb2986899b0bdc47ecff39fe6f4fd9f5d83664ef",
+      "url": "https://github.com/mihonapp/mihon/blob/2cf5477dd03632af1ba30b5a1a5da0dfaedb8637/core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt#L233"
+    },
+    {
+      "path": "core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt",
+      "symbol": "PredictiveBack",
+      "line": 161,
+      "commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "sha256": "2f79f4e2da422d050e46537ccb2986899b0bdc47ecff39fe6f4fd9f5d83664ef",
+      "url": "https://github.com/mihonapp/mihon/blob/2cf5477dd03632af1ba30b5a1a5da0dfaedb8637/core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt#L161"
+    },
+    {
+      "path": "core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt",
+      "symbol": "drawScrim",
+      "line": 227,
+      "commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "sha256": "2f79f4e2da422d050e46537ccb2986899b0bdc47ecff39fe6f4fd9f5d83664ef",
+      "url": "https://github.com/mihonapp/mihon/blob/2cf5477dd03632af1ba30b5a1a5da0dfaedb8637/core/navigation/src/main/kotlin/mihon/core/navigation/PredictiveBackNavEntryDecorator.kt#L227"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "graphicsLayer 明确使用 Offscreen 将整页作为一张图合成，可能增加全屏纹理和双页内存。优先检查长列表与大图，取消后释放离场层。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "Apache-2.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "source_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+  "review_date": "2026-12-14",
+  "related_resources": [
+    "mihon.animation.shared-axis-navigation",
+    "mihon.example.motion-predictive-back"
+  ],
+  "code": "2617",
+  "display_name": "双边预测返回与取消回落（2617）",
+  "example_paths": [
+    "projects/mihon/animations/predictive-back/preview/demo.html"
+  ],
+  "preview_path": "projects/mihon/animations/predictive-back/preview/demo.html"
+}

@@ -65,10 +65,10 @@ svg{flex:none;vertical-align:middle}
 <main>
 <header><div><div class="brand">Cherry Studio Mobile</div><h1>离散滑杆磁吸（1611）</h1><p>拖动滑杆后释放，或点击下一档。左右键也能切换。</p></div>
 <button id="reset" title="重置演示"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6 M3 10a9 9 0 1 1 2 8"/></svg>重置</button></header>
-<div class="stage"><section class="sample"><small>推理强度</small><h2 id="level">标准</h2><div id="rail"><i></i><input type="range" aria-label="推理强度" min="0" max="100" value="50"></div></section></div><div class="tools"><button class="action" id="act">下一档</button></div>
+<div class="stage"><section class="sample"><small>推理强度</small><h2 id="level">标准</h2><div id="rail"><i></i><input type="range" aria-label="推理强度" min="0" max="100" value="50"></div></section></div><div class="tools"><label><input type="checkbox" id="latest">新版 · 松手提交</label><button class="action" id="act">下一档</button></div>
 <output role="status" id="status" aria-live="polite"></output>
 <details><summary>独立 Web 演示 · 实现差异与来源</summary>
-<p>独立 Web 重写。五档与磁吸权重为示意，释放曲线按三次缓出重写。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 AGPL-3.0。</p>
+<p>独立 Web 重写。五档为示例。半档范围内按 smoothstep 磁吸。默认跨档提交，可勾选新版策略比较成功释放与取消。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 AGPL-3.0。</p>
 <p><a href="https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/src/frontend/features/chat/components/ChatInput/effortSlider/hooks/useEffortSliderGesture.ts#L38" target="_blank" rel="noopener">cherry-studio-app.animation.effort-slider · e6d157d2ea60 ↗</a></p></details>
 </main>
 <script>
@@ -109,12 +109,16 @@ say('可开始体验');
 const slider=$('#rail input'),dot=$('#rail i'),names=['极低','低','标准','高','极高'];
 function set(x,snap){
   const stop=clamp(Math.round(x/25),0,4),dest=stop*25,dx=x-dest;
-  const y=snap||motion.matches?dest:x-dx*(1-Math.abs(dx)/12.5);
+  const distance=Math.abs(dx)/25,t=1-2*distance,pull=distance<.001||distance>.5?0:t*t*(3-2*t);
+  const y=snap?dest:x-dx*pull;
+  if(snap||!$('#latest').checked)committed=stop;
   slider.value=snap?dest:x;slider.setAttribute('aria-valuetext',names[stop]);
-  dot.style.transition=snap?'left 200ms cubic-bezier(.33333,1,.66667,1)':'none';
-  dot.style.left=y+'%';$('#level').textContent=names[stop];say((snap?'吸附':'跟随')+' · '+names[stop]);
+  dot.style.transition=snap&&!motion.matches?'left 200ms cubic-bezier(.33333,1,.66667,1)':'none';
+  dot.style.left=y+'%';$('#level').textContent=names[stop];say((snap?'吸附':'跟随')+' · '+names[stop]+' / 已提交 '+names[committed]);
 }
-slider.oninput=()=>set(+slider.value,false);slider.onchange=slider.onpointercancel=()=>set(+slider.value,true);
+let committed=2;
+slider.oninput=()=>set(+slider.value,false);slider.onchange=()=>set(+slider.value,true);
+slider.onpointercancel=()=>set($('#latest').checked?committed*25:+slider.value,true);
 slider.onkeydown=e=>{if(e.key.startsWith('Arrow')){e.preventDefault();set(+slider.value+(['ArrowRight','ArrowUp'].includes(e.key)?25:-25),true)}};
 act.onclick=()=>set((+slider.value+25)%125,true);
 </script>

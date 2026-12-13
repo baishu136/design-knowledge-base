@@ -16,27 +16,96 @@ async function exercise(page,id){
   const name=id.split('.')[2];
   await act();
   switch(name){
+    case 'icon-swap':{
+      await has('已复制');
+      const width=await page.locator('#copy').evaluate(n=>n.offsetWidth);
+      const frames=await page.locator('#copy svg').evaluate(n=>n.getAnimations()[0].effect.getKeyframes().map(f=>[new DOMMatrix(f.transform).a,Number(f.opacity)]));
+      const peak=Math.max(...frames.map(([s])=>s));
+      const ratio=24/(2*Math.sqrt(320*.85));
+      const expected=1+.15*Math.exp(-Math.PI*ratio/Math.sqrt(1-ratio**2));
+      assert(Math.abs(peak-expected)<.0001);
+      assert(frames.every(([scale,opacity])=>scale<=1||opacity===1));await act();
+      assert.equal(await page.locator('#copy').evaluate(n=>n.offsetWidth),width);await has('复制文字');return '确认越冲不改变命中尺寸，透明度封顶';
+    }
+    case 'avatar-quota':{
+      await running('#glow');await pause(1200);await has('63%');
+      const offset=()=>page.locator('#arc').evaluate(n=>parseFloat(getComputedStyle(n).strokeDashoffset));
+      assert(Math.abs(await offset()-41*Math.PI*.37)<.01);
+      await page.click('#unknown');await pause(410);assert.equal(await offset(),0);return '高光启动、额度弧终点、退回未知状态';
+    }
+    case 'notes-reflow':{
+      await running('#entry');await pause(370);const heights=()=>page.locator('#notebox').evaluate(n=>n.clientHeight);
+      const tall=await heights();await act();await pause(370);assert(tall>await heights());return '文字淡入、长短内容测量变化';
+    }
+    case 'predictive-back':{
+      await pause(310);const value=()=>page.locator('#sheet').evaluate(n=>{const s=getComputedStyle(n),m=new DOMMatrix(s.transform);return [m.a,m.e,+s.opacity]});
+      const [scale,x]=await value();assert(scale<1&&scale>=.85&&x>0);
+      await pause(580);await has('已返回');assert.equal((await value())[2],0);
+      await page.check('#right');await page.click('#abort');await pause(320);assert((await value())[1]<0);
+      await pause(565);await has('已取消');assert.deepEqual(await value(),[1,0,1]);return '左右手势方向、提交下落、取消回满屏';
+    }
+    case 'search-reveal':{
+      const input=page.locator('#field input');await input.fill('十二');await input.press('Escape');assert.equal(await input.inputValue(),'');
+      assert(await input.evaluate(n=>document.activeElement===n));await input.press('Escape');await pause(445);
+      assert(await page.locator('#lens').evaluate(n=>n===document.activeElement && getComputedStyle(n).opacity==='1'));
+      assert.equal(await page.locator('#slot').evaluate(n=>n.offsetWidth),32);return '非空与空值两次 Esc、焦点恢复与收起宽度';
+    }
+    case 'step-out':{
+      await pause(325);
+      const alpha=await page.locator('#list button').evaluateAll(nodes=>nodes.map(n=>+getComputedStyle(n).opacity));
+      assert(alpha[0]>alpha[2]);await page.keyboard.press('Escape');await pause(110);await act();await pause(810);
+      assert(await page.locator('#list button').first().evaluate(n=>n===document.activeElement));
+      await act();await pause(420);assert(await page.locator('#list').evaluate(n=>n.inert));return '逐行错峰、中途重开与焦点归还';
+    }
+    case 'cursor-leap':{
+      const top=()=>page.locator('#cursor').evaluate(n=>parseFloat(n.style.top));
+      await pause(110);assert(await top() < -12);await pause(360);assert(await top()>0);await act();await has('回到');return '脉冲峰值、负向落地与连续换层';
+    }
     case 'composer-dock':await running('.sample');await act();await has('2 次');return '归位轨道与重播';
     case 'heatmap-entry':await running('#grid i');assert.equal(await page.locator('#grid i').count(),84);return '方格数量与入场动画';
-    case 'selector-shell':assert(await visible('.sample'));await page.keyboard.press('Escape');await pause(200);assert(!await visible('.sample'));return '打开和 Esc 退出';
+    case 'selector-shell':assert(await visible('.sample'));
+      for(const side of ['top','left','right','bottom']){
+        await page.selectOption('#side',side);
+        assert.equal(await page.locator('#pop').getAttribute('data-side'),side);
+        await running('#pop');await running('.sample');
+      }await page.keyboard.press('Escape');await pause(200);assert(!await visible('.sample'));return '上下左右与两层动画、Esc 退出';
     case 'smooth-scroll':await page.waitForFunction(()=>document.querySelector('#status').textContent.includes('已到末尾'));
       await act();await pause(90);await page.dispatchEvent('#log','wheel');await has('已中断');return '末尾定位和反向中断';
     case 'text-shimmer':case 'logo-throbber':case 'inner-gamer':case 'foil-loader':{
       await has('已暂停');
       const value=()=>page.evaluate(n=>{
         const elem=document.querySelector(n);
+        if(elem.tagName==='CANVAS')return elem.toDataURL();
         const s=getComputedStyle(elem);return [s.backgroundPosition,s.backgroundImage,s.transform].join('/');
-      },{'text-shimmer':'.stage strong','logo-throbber':'#orbit','inner-gamer':'#swatch','foil-loader':'#foil i'}[name]);
+      },{'text-shimmer':'.stage strong','logo-throbber':'#orbit','inner-gamer':'#swatch','foil-loader':'#foil canvas'}[name]);
       await pause(80);const before=await value();await pause(120);assert.equal(await value(),before);
       await act();await pause(620);assert.notEqual(await value(),before);return '暂停保持与恢复后的绘制变化';
     }
-    case 'effort-slider':await has('高');await page.focus('#rail input');await page.keyboard.press('ArrowLeft');await has('标准');return '切换档位、键盘回退和吸附目标';
-    case 'image-zoom':await has('2.5');await page.dblclick('#picture');await has('复位');return '放大与双击复位';
+    case 'effort-slider':await has('高');await page.focus('#rail input');await page.keyboard.press('ArrowLeft');await has('标准');await page.check('#latest');
+      const magnet=await page.locator('#rail input').evaluate(n=>{
+        n.value=78;n.dispatchEvent(new Event('input'));return parseFloat(document.querySelector('#rail i').style.left);
+      });
+      assert(Math.abs(magnet-75.435456)<.001);await has('已提交 标准');
+      await page.dispatchEvent('#rail input','pointercancel');await has('吸附 · 标准');
+      return '半档 smoothstep、中途取消回退与键盘选档';
+    case 'image-zoom':await has('2.5');await page.dblclick('#picture');await has('复位');const image=page.locator('#picture');
+      const send=(type,pointerId,clientX)=>image.dispatchEvent('pointer'+type,{pointerId,clientX,clientY:40,pointerType:'touch'});
+      await image.evaluate(n=>n.setPointerCapture=()=>{});
+      await send('down',1,10);await send('down',2,40);await send('move',2,160);await has('5 倍');
+      await send('up',2,160);await has('4 倍');await send('move',1,1000);await send('up',1,1000);
+      assert(await image.evaluate(n=>Math.abs(new DOMMatrix(n.firstChild.style.transform).e-n.clientWidth*1.5)<1));
+      return '双击复位、合成双指事件松手封顶、平移边界（未测硬件捕获）';
     case 'rotating-text':await has('写个提纲');await page.check('#reverse');await act();await has('整理笔记');return '切换短语与反向进入';
     case 'button-elevation':await has('悬停');await act();await has('离开');return '悬停、退出状态';
     case 'fast-scroller':assert(await page.locator('#chapters').evaluate(n=>n.scrollTop>0));await pause(2440);
       assert.equal(await page.locator('#thumb').evaluate(n=>getComputedStyle(n).opacity),'0');return '滚动位置与延迟淡出';
-    case 'reader-bars':assert(await visible('#reader.hide'));await page.click('#reader');await has('恢复');return '隐藏和恢复上下栏';
+    case 'reader-bars':assert(await visible('#reader.hide'));await page.click('#reader');await has('恢复');
+      for(const side of ['left','right']){
+        await page.selectOption('#axis',side);await act();await pause(240);
+        const dx=await page.locator('#reader em').evaluate(n=>new DOMMatrix(getComputedStyle(n).transform).e);
+        assert(side==='left'?dx<0:dx>0);await act();await pause(230);
+      }
+      return '上下栏与左右章节导航方向';
     case 'shared-axis-navigation':await has('前进');await act();await has('返回');return '下一页和立即返回';
     case 'chip-glide':await has('收藏');await pause(470);assert(await page.locator('#chips i').evaluate(n=>n.offsetLeft>0));await page.click('#chips button:first-of-type');await has('最近');return '前后缘位移与反选';
     case 'launch-flood':await page.waitForFunction(()=>document.querySelector('#flood').textContent==='已覆盖');

@@ -53,6 +53,10 @@ Web 双层选项可从 `smooth-option-switcher.component.plan-switcher` 进入�
 
 使用 previews/README.md → 项目清单 → HTML 或规格，也可以用 Skill 的 resolve 直接输入代号。每组动画都要有可操作的 HTML，复用同项目控件页时要写明触发办法。演示独立实现的差异和验证范围必须可追溯。通过 tools/check-previews.cjs 核验全部路径、编号和专项交互。
 
+## 多版本动画
+
+项目 manifest.commit 标记基线。动画以 CATALOG 中的 source_commit 和规格 sources[].commit 为准。若与基线不同，先查项目 references/motion-review.md 和 manifest.motion_review，再按对应提交复核依赖、数值和授权。文件有变化只说明字节不同。不可把新提交的默认行为套给旧版本，也不可将 Web 独立演示或录制结果标为原生已验证。
+
 ## 更新约束
 
 保持资源ID稳定；更新Commit后重新核对受影响文件和依赖。生成的CATALOG与报告通过工具更新；作者数据及示例注释必须同步。不要仅更新manifest hash便宣称其余资料已复核。不得修改source-repositories中的原始代码。

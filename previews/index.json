@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "entries": [
     {
       "code": "1101",
@@ -75,7 +75,7 @@
       "brand": "Cherry Studio Mobile",
       "type": "animation",
       "name": "图片生成珠光 Shader（1612）",
-      "hint": "暂停或继续珠光扫过，观察高光的位置。",
+      "hint": "暂停高光或切换深浅底色，比较珠光、光谱条纹与闪点。",
       "path": "projects/cherry-studio-app/animations/foil-loader/preview/demo.html",
       "doc": "projects/cherry-studio-app/animations/foil-loader/README.md"
     },
@@ -86,7 +86,7 @@
       "brand": "Cherry Studio Mobile",
       "type": "animation",
       "name": "图片捏合/双击缩放（1613）",
-      "hint": "双击图案的任意位置放大或复位，也可以点下方按钮。",
+      "hint": "双击指定位置放大或复位。双指捏合调整倍率，放大后可拖动。",
       "path": "projects/cherry-studio-app/animations/image-zoom/preview/demo.html",
       "doc": "projects/cherry-studio-app/animations/image-zoom/README.md"
     },
@@ -122,6 +122,28 @@
       "hint": "切换短语，反向播放比较进入和离开轨道。",
       "path": "projects/cherry-studio-app/animations/rotating-text/preview/demo.html",
       "doc": "projects/cherry-studio-app/animations/rotating-text/README.md"
+    },
+    {
+      "code": "1617",
+      "id": "cherry-studio-app.animation.icon-swap",
+      "project": "cherry-studio-app",
+      "brand": "Cherry Studio Mobile",
+      "type": "animation",
+      "name": "固定槽位的图标替换弹簧（1617）",
+      "hint": "点击消息旁的复制图标，再点一次切回。观察按钮的边框是否移动。",
+      "path": "projects/cherry-studio-app/animations/icon-swap/preview/demo.html",
+      "doc": "projects/cherry-studio-app/animations/icon-swap/README.md"
+    },
+    {
+      "code": "1618",
+      "id": "cherry-studio-app.animation.avatar-quota",
+      "project": "cherry-studio-app",
+      "brand": "Cherry Studio Mobile",
+      "type": "animation",
+      "name": "头像描边闪光与额度弧交接（1618）",
+      "hint": "先播放高光，再调节额度或暂时隐藏数据。观察圆弧从正上方开始退让。",
+      "path": "projects/cherry-studio-app/animations/avatar-quota/preview/demo.html",
+      "doc": "projects/cherry-studio-app/animations/avatar-quota/README.md"
     },
     {
       "code": "2101",
@@ -232,6 +254,28 @@
       "hint": "进入下一页，再返回。比较同一水平轴上的运动方向。",
       "path": "projects/mihon/animations/shared-axis-navigation/preview/demo.html",
       "doc": "projects/mihon/animations/shared-axis-navigation/README.md"
+    },
+    {
+      "code": "2617",
+      "id": "mihon.animation.predictive-back",
+      "project": "mihon",
+      "brand": "Mihon",
+      "type": "animation",
+      "name": "双边预测返回与取消回落（2617）",
+      "hint": "从画面左侧或右侧向内拖，可上下偏移。短拖回弹，长拖返回。也可用下方按钮重播。",
+      "path": "projects/mihon/animations/predictive-back/preview/demo.html",
+      "doc": "projects/mihon/animations/predictive-back/README.md"
+    },
+    {
+      "code": "2618",
+      "id": "mihon.animation.notes-reflow",
+      "project": "mihon",
+      "brand": "Mihon",
+      "type": "animation",
+      "name": "笔记更新时淡入与自适应高度（2618）",
+      "hint": "反复切换长短笔记。留意第一屏直接显示，更新后只有新文字淡入。",
+      "path": "projects/mihon/animations/notes-reflow/preview/demo.html",
+      "doc": "projects/mihon/animations/notes-reflow/README.md"
     },
     {
       "code": "3101",
@@ -353,6 +397,17 @@
       "hint": "暂停和继续文字流光，观察文字区域以外的背景。",
       "path": "projects/cherry-studio/animations/text-shimmer/preview/demo.html",
       "doc": "projects/cherry-studio/animations/text-shimmer/README.md"
+    },
+    {
+      "code": "3618",
+      "id": "cherry-studio.animation.search-reveal",
+      "project": "cherry-studio",
+      "brand": "Cherry Studio Desktop",
+      "type": "animation",
+      "name": "搜索框展开与延后交还入口（3618）",
+      "hint": "点放大镜或展开按钮，输入文字后按两次 Esc。第一次清空，第二次收起并返回焦点。",
+      "path": "projects/cherry-studio/animations/search-reveal/preview/demo.html",
+      "doc": "projects/cherry-studio/animations/search-reveal/README.md"
     },
     {
       "code": "4101",
@@ -529,6 +584,17 @@
       "hint": "切换进入和退出，观察整屏的垂直交接。",
       "path": "projects/droiddeck/animations/session-activity/preview/demo.html",
       "doc": "projects/droiddeck/animations/session-activity/README.md"
+    },
+    {
+      "code": "4620",
+      "id": "droiddeck.animation.step-out",
+      "project": "droiddeck",
+      "brand": "DroidDeck",
+      "type": "animation",
+      "name": "胶囊按钮延展为阶梯菜单（4620）",
+      "hint": "点击右上角的选项，观察胶囊下沿连成菜单。可快速反向或按 Esc 关闭。",
+      "path": "projects/droiddeck/animations/step-out/preview/demo.html",
+      "doc": "projects/droiddeck/animations/step-out/README.md"
     },
     {
       "code": "5101",
@@ -903,6 +969,17 @@
       "hint": "连续按 Save 或 Copy。提示在底部替换，底层按钮保持可操作。",
       "path": "projects/lilt/components/toast/examples/demo.html",
       "doc": "projects/lilt/animations/toast-slide/README.md"
+    },
+    {
+      "code": "6624",
+      "id": "lilt.animation.cursor-leap",
+      "project": "lilt",
+      "brand": "Lilt",
+      "type": "animation",
+      "name": "跨层焦点起跳与落地压缩（6624）",
+      "hint": "切换两层菜单，观察反色焦点框的上下沿。快速连续切换可叠加起跳速度。",
+      "path": "projects/lilt/animations/cursor-leap/preview/demo.html",
+      "doc": "projects/lilt/animations/cursor-leap/README.md"
     }
   ]
 }

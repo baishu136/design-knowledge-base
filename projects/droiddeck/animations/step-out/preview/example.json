@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "project": "droiddeck",
+  "animation_id": "droiddeck.animation.step-out",
+  "id": "droiddeck.example.motion-step-out",
+  "name": "胶囊按钮延展为阶梯菜单（4620）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+  "upstream_license": "GPL-3.0",
+  "scope": "点击右上角的选项，观察胶囊下沿连成菜单。可快速反向或按 Esc 关闭。",
+  "differences": "独立 Web 重写。示例取向左下展开和三行固定菜单，SVG 按动态宽高约束凹角。弹簧用零初速解析解，快速反向保留位置。未模拟自动翻边、随页退出与手柄焦点重试。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 逐行错峰、中途重开与焦点归还",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/StepOut.kt",
+      "symbol": "StepOutPanel",
+      "line": 175,
+      "commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "sha256": "e6218bd949a4055683cf6726fb5e7ccc25a6dafae9a75aee360967dddbc4cd8a",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/StepOut.kt#L175"
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/StepOut.kt",
+      "symbol": "stepPath",
+      "line": 75,
+      "commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "sha256": "e6218bd949a4055683cf6726fb5e7ccc25a6dafae9a75aee360967dddbc4cd8a",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/StepOut.kt#L75"
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/StepOut.kt",
+      "symbol": "stepItem",
+      "line": 141,
+      "commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "sha256": "e6218bd949a4055683cf6726fb5e7ccc25a6dafae9a75aee360967dddbc4cd8a",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/StepOut.kt#L141"
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt",
+      "symbol": "Motion.Ease",
+      "line": 360,
+      "commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "sha256": "5814235b7ed0db4a1ef31f5d63e0cc4b8692f6aeb82a5774d10a772b7e18abbd",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt#L360"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}
