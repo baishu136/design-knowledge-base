@@ -6,7 +6,7 @@
 
 ## 阅读导航
 
-[本项目预览清单](../../previews/smooth-option-switcher/README.md) · [全部项目](../../previews/README.md)
+[在线体验](https://baishu136.github.io/design-knowledge-base/previews/#smooth-option-switcher) · [本项目预览清单](../../previews/smooth-option-switcher/README.md) · [全部项目](../../previews/README.md)
 
 1. [设计语言](design-language/overview.md) → [Token](design-language/tokens.json) → [布局](design-language/layout.md)
 2. 按需选组件或动画，然后读取同目录 spec.json。
@@ -15,14 +15,14 @@
 
 ## 组件
 
-- [方案分段选择器（5102）](components/plan-switcher/README.md) · [HTML 演示](animations/primary-glide/examples/switcher.html)
-- [计费周期子选择器（5101）](components/billing-menu/README.md) · [HTML 演示](animations/primary-glide/examples/switcher.html)
+- [方案分段选择器（5102）](components/plan-switcher/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#5102) · [HTML 演示](animations/primary-glide/examples/switcher.html)
+- [计费周期子选择器（5101）](components/billing-menu/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#5101) · [HTML 演示](animations/primary-glide/examples/switcher.html)
 
 ## 动画
 
-- [主滑块平移与 Free 文字变色（5612）](animations/primary-glide/README.md) · [HTML 演示](animations/primary-glide/examples/switcher.html)
-- [计费子菜单原位展开与标题退场（5613）](animations/submenu-expand/README.md) · [HTML 演示](animations/primary-glide/examples/switcher.html)
-- [月付与年付次滑块切换（5611）](animations/billing-glide/README.md) · [HTML 演示](animations/primary-glide/examples/switcher.html)
+- [主滑块平移与 Free 文字变色（5612）](animations/primary-glide/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#5612) · [HTML 演示](animations/primary-glide/examples/switcher.html)
+- [计费子菜单原位展开与标题退场（5613）](animations/submenu-expand/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#5613) · [HTML 演示](animations/primary-glide/examples/switcher.html)
+- [月付与年付次滑块切换（5611）](animations/billing-glide/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#5611) · [HTML 演示](animations/primary-glide/examples/switcher.html)
 
 ## 完成边界
 

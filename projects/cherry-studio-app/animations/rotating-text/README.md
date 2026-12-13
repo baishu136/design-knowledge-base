@@ -1,5 +1,9 @@
 # 短语弹簧切换（1616）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#1616) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![短语弹簧切换（1616）](../../../../previews/cherry-studio-app/1616.gif)](https://baishu136.github.io/design-knowledge-base/previews/#1616)
+
 ID：`cherry-studio-app.animation.rotating-text` · source-verified · 原项目未运行
 
 短语上下8点位移和淡入淡出；方向可反转。

@@ -1,5 +1,9 @@
 # Button 长按裁切确认（6618）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#6618) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![Button 长按裁切确认（6618）](../../../../previews/lilt/6618.gif)](https://baishu136.github.io/design-knowledge-base/previews/#6618)
+
 ID：`lilt.animation.hold-confirm` · source-verified · 原项目未运行
 
 保持按住时从左到右消耗焦点框。

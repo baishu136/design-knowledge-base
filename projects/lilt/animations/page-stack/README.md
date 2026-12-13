@@ -1,5 +1,9 @@
 # Push 页面视差与返回预移（6621）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#6621) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![Push 页面视差与返回预移（6621）](../../../../previews/lilt/6621.gif)](https://baishu136.github.io/design-knowledge-base/previews/#6621)
+
 ID：`lilt.animation.page-stack` · source-verified · 原项目未运行
 
 新页从右进入，旧页退到负三分之一屏宽。按返回先预移再决定离场。

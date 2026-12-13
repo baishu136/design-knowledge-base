@@ -1,5 +1,9 @@
 # Label 端点停留与弹性回读（6620）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#6620) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![Label 端点停留与弹性回读（6620）](../../../../previews/lilt/6620.gif)](https://baishu136.github.io/design-knowledge-base/previews/#6620)
+
 ID：`lilt.animation.marquee` · source-verified · 原项目未运行
 
 文字停一下，匀速移到末尾，停留后弹回。

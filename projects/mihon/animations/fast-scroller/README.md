@@ -1,5 +1,9 @@
 # 快滚条显隐与拖动（2614）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#2614) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![快滚条显隐与拖动（2614）](../../../../previews/mihon/2614.gif)](https://baishu136.github.io/design-knowledge-base/previews/#2614)
+
 ID：`mihon.animation.fast-scroller` · source-verified · 原项目未运行
 
 滚动显现、停留2秒、按平台时长淡出。

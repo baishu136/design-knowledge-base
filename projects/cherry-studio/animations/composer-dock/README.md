@@ -1,5 +1,9 @@
 # 输入框归位反馈（3611）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#3611) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![输入框归位反馈（3611）](../../../../previews/cherry-studio/3611.gif)](https://baishu136.github.io/design-knowledge-base/previews/#3611)
+
 ID：`cherry-studio.animation.composer-dock` · source-verified · 原项目未运行
 
 home→docked输入框向下18px、scale.985→1、opacity.98→1。

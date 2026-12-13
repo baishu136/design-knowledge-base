@@ -1,5 +1,9 @@
 # 量化更新的动态RGB主题（4614）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#4614) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![量化更新的动态RGB主题（4614）](../../../../previews/droiddeck/4614.gif)](https://baishu136.github.io/design-knowledge-base/previews/#4614)
+
 ID：`droiddeck.animation.inner-gamer` · source-verified · 原项目未运行
 
 primary和secondary沿相差60度色环变化，整应用配色随之更新。

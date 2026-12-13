@@ -1,5 +1,9 @@
 # Cursor 四边反色焦点（6613）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#6613) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![Cursor 四边反色焦点（6613）](../../../../previews/lilt/6613.gif)](https://baishu136.github.io/design-knowledge-base/previews/#6613)
+
 ID：`lilt.animation.cursor-glide` · source-verified · 原项目未运行
 
 光标朝移动方向伸展，再由较慢的后缘收拢。

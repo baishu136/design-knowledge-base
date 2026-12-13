@@ -1,5 +1,9 @@
 # 按钮四边扩张到启动场景（4615）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#4615) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![按钮四边扩张到启动场景（4615）](../../../../previews/droiddeck/4615.gif)](https://baishu136.github.io/design-knowledge-base/previews/#4615)
+
 ID：`droiddeck.animation.launch-flood` · source-verified · 原项目未运行
 
 按钮渐变圆角框按四边距离不同节奏铺满屏幕，背景缩至.96。

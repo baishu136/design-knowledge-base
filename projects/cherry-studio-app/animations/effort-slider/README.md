@@ -1,5 +1,9 @@
 # 离散滑杆磁吸（1611）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#1611) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![离散滑杆磁吸（1611）](../../../../previews/cherry-studio-app/1611.gif)](https://baishu136.github.io/design-knowledge-base/previews/#1611)
+
 ID：`cherry-studio-app.animation.effort-slider` · source-verified · 原项目未运行
 
 拖动跟手并靠近档位磁吸；释放200ms无回弹吸附。

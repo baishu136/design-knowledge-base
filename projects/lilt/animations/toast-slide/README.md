@@ -1,5 +1,9 @@
 # Toast 底部提示替换（6623）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#6623) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![Toast 底部提示替换（6623）](../../../../previews/lilt/6623.gif)](https://baishu136.github.io/design-knowledge-base/previews/#6623)
+
 ID：`lilt.animation.toast-slide` · source-verified · 原项目未运行
 
 底部非模态提示从下方进入，绘制顺序高于反色框。

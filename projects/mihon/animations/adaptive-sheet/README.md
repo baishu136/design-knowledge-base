@@ -1,5 +1,9 @@
 # 自适应面板锚点进出（2611）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#2611) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![自适应面板锚点进出（2611）](../../../../previews/mihon/2611.gif)](https://baishu136.github.io/design-knowledge-base/previews/#2611)
+
 ID：`mihon.animation.adaptive-sheet` · source-verified · 原项目未运行
 
 手机从全高隐藏锚点滑至0；平板透明度0→1。

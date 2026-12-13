@@ -1,5 +1,9 @@
 # 场景升降面板与内容错峰（4616）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#4616) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![场景升降面板与内容错峰（4616）](../../../../previews/droiddeck/4616.gif)](https://baishu136.github.io/design-knowledge-base/previews/#4616)
+
 ID：`droiddeck.animation.lift-sheet` · source-verified · 原项目未运行
 
 背景缩至.95，面板升起，启动按钮随动，12段内容分批显现。

@@ -1,5 +1,9 @@
 # Control 延迟等待与结果换位（6611）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#6611) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![Control 延迟等待与结果换位（6611）](../../../../previews/lilt/6611.gif)](https://baishu136.github.io/design-knowledge-base/previews/#6611)
+
 ID：`lilt.animation.busy-result` · source-verified · 原项目未运行
 
 短成功不显示结果。慢请求进入三点等待，按钮完成后勾或叉从下方换入。

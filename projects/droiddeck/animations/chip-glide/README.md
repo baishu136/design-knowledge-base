@@ -1,5 +1,9 @@
 # 标签选中背景的先后缘弹性（4612）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#4612) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![标签选中背景的先后缘弹性（4612）](../../../../previews/droiddeck/4612.gif)](https://baishu136.github.io/design-knowledge-base/previews/#4612)
+
 ID：`droiddeck.animation.chip-glide` · source-verified · 原项目未运行
 
 胶囊选中底沿索引方向拉长再收拢；纵横轴可切。

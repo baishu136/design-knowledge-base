@@ -25,7 +25,7 @@ Token数量包含主题分项与原始CSS声明，不等于独立语义角色数
 
 ## 示例和验证
 
-当前合计 6 个项目、38 个组件、44 组动画、1127 条 Token。共 66 组示例。[组件总览](demos.html)覆盖 38 个组件、37 个 HTML 文件。[两级预览](previews/README.md)合计 82 个独立代号与 55 份演示文件。各动画的触发和复用入口见项目清单。[预览验证记录](preview-validation.json)。见[浏览器逐项检查](component-validation.json)。浏览器交互验证不改变原生应用运行状态。以下 [Web 独立示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)通过 Chromium 156 的键盘、快速重开、减少动态和窄屏检查。两份上游参考页也实际运行过。上游验证脚本三次运行两次通过，一次在保留年付断言失败。无障碍版仅验证部分键盘与样式行为，未测读屏。
+当前合计 6 个项目、38 个组件、44 组动画、1127 条 Token。共 66 组示例。[组件总览](demos.html)覆盖 38 个组件、37 个 HTML 文件。[两级预览](previews/README.md)合计 82 个独立代号与 55 份演示文件。各动画的触发和复用入口见项目清单。[预览验证记录](preview-validation.json) · [44 组 Web 动图的来源与哈希](previews/recordings.json)。见[浏览器逐项检查](component-validation.json)。浏览器交互验证不改变原生应用运行状态。以下 [Web 独立示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)通过 Chromium 156 的键盘、快速重开、减少动态和窄屏检查。两份上游参考页也实际运行过。上游验证脚本三次运行两次通过，一次在保留年付断言失败。无障碍版仅验证部分键盘与样式行为，未测读屏。
 
 10组adapted示例：Mihon2、Mobile3、Desktop2、DroidDeck3。Node验证Desktop scroll-controller（移动目标/取消/替换/卸载/DOM消失/一帧边界）、Mobile loader-clock（delta上限、停用复位、周期wrap）与DroidDeck focus-spring（多模拟步长收敛、保留速度、重定向、scale0、dt上限和临界阻尼近似）。这是数值/生命周期模型运行，不是UI运行。
 

@@ -1,5 +1,9 @@
 # 交互驱动的按钮高度过渡（2612）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#2612) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![交互驱动的按钮高度过渡（2612）](../../../../previews/mihon/2612.gif)](https://baishu136.github.io/design-knowledge-base/previews/#2612)
+
 ID：`mihon.animation.button-elevation` · source-verified · 原项目未运行
 
 根据press/hover/focus/drag改变 elevation；并非缩放。

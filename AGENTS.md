@@ -43,6 +43,10 @@ Web 双层选项可从 `smooth-option-switcher.component.plan-switcher` 进入�
 4. 同步项目及组件 README、组件 spec.json 的 example_paths、CATALOG 的 component 和 example 条目，以及根目录 [demos.html](demos.html)。用 [维护流程](MAINTENANCE.md) 中的生成器维护，禁止只修改生成结果。
 5. 给 tools/check-components.cjs 添加对应组件 ID 的交互检查，核验窄屏和减少动态偏好。留存逐项验证范围和哈希，更新索引并运行 tools/validate.py。未实际运行或证据过期时标为 unverified，列出待验项。
 
+## 在线展示与动图
+
+保持 README 的 GitHub 动图和 GitHub Pages 在线入口并存。按代号将在线链接指向 previews/# 加四位代号。不要将 HTML 的 GitHub 文件页链接误称为可播放的演示。动画改动时从已审核的本地示例重新录制 GIF，记录来源与哈希，保留离线文件路径。禁止将 Web 动图标为原生录屏或从 GIF 推断精确时长。
+
 ## 数字代号与预览
 
 组件和动画都要在 previews/codes.json 单独登记全库唯一的四位数字字符串。保留已有资源 ID 和代号，改名、重排或重新生成时不得重编号。名称显示为“名称（4615）”。已停用的代号不可分配给其他资源。

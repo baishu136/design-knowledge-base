@@ -1,5 +1,9 @@
 # Chip 居中弹性下划线（6612）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#6612) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![Chip 居中弹性下划线（6612）](../../../../previews/lilt/6612.gif)](https://baishu136.github.io/design-knowledge-base/previews/#6612)
+
 ID：`lilt.animation.chip-fill` · source-verified · 原项目未运行
 
 下划线从文字中点向两侧长出，允许有限超调。

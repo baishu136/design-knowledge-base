@@ -1,5 +1,9 @@
 # 用量格子入场（3613）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#3613) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![用量格子入场（3613）](../../../../previews/cherry-studio/3613.gif)](https://baishu136.github.io/design-knowledge-base/previews/#3613)
+
 ID：`cherry-studio.animation.heatmap-entry` · source-verified · 原项目未运行
 
 格子从.7倍透明进入至正常尺寸。

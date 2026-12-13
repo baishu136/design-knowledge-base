@@ -101,6 +101,39 @@ async function exercise(page,id){
       await fits(page);
     }
     await page.click('.demo');assert.equal(page.url(),url(data.at(-1).path));
+    // Simulate Pages under its project subpath without sending requests off the machine.
+    const site='https://baishu136.github.io/design-knowledge-base/';
+    const known=new Set(['index.html','previews/index.html',...data.map(e=>e.path)]);
+    const web=await context.newPage();web.setDefaultTimeout(4500);
+    web.on('pageerror',err=>errors.push(err.message));
+    await web.route('**/*',route=>{
+      const request=route.request().url();
+      const relative=request.slice(site.length).split(/[?#]/)[0];
+      const entry=relative.endsWith('/')||!relative?relative+'index.html':relative;
+      if(!request.startsWith(site)||!known.has(entry)){
+        errors.push('Unexpected online dependency '+request);return route.abort();
+      }
+      return route.fulfill({path:file(entry),contentType:'text/html; charset=utf-8'});
+    });
+    await web.goto(site);await web.waitForSelector('.project');
+    await web.click('.project[href="#droiddeck"]');
+    await web.click('[data-code="4615"]');await web.waitForSelector('#player iframe');
+    const frame=web.frameLocator('#player iframe');
+    await frame.locator('#act').click();
+    await frame.locator('#flood').filter({hasText:'已覆盖'}).waitFor();
+    await web.click('#bar a:first-child');await web.waitForSelector('[data-code="4615"]');
+    await web.setViewportSize({width:320,height:700});
+    for(const e of data){
+      await web.goto(site+'previews/#'+e.code);
+      await web.waitForFunction(name=>document.querySelector('#bar strong')?.textContent===name,e.name);
+      assert.equal(await web.getAttribute('#player iframe','src'),'../'+e.path);
+      assert.equal(await web.getAttribute('#bar a:nth-last-of-type(2)','href'),'https://github.com/baishu136/design-knowledge-base/blob/main/'+e.doc);
+      await fits(web);
+    }
+    await web.goto(site+'previews/#6613');await frame.locator('#down').click();
+    await frame.locator('#status').filter({hasText:'Display'}).waitFor();
+    await web.click('#previous');await frame.locator('#chips').waitFor();
+    report.pages_routes={mode:'Offline Playwright route fixture for GitHub Pages project subpath',codes:data.length,interactions:['4615','6613','6612']};
     assert.deepEqual(errors,[]);
     if(process.argv.includes('--record'))fs.writeFileSync(file('preview-validation.json'),JSON.stringify(report,null,2)+'\n');
     console.log('Verified',data.length,'codes,',projects.length,'projects and',new Set(data.map(e=>e.path)).size,'HTML demos.');

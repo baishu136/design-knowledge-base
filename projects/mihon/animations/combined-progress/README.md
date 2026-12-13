@@ -1,5 +1,9 @@
 # 持续旋转的确定进度（2613）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#2613) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![持续旋转的确定进度（2613）](../../../../previews/mihon/2613.gif)](https://baishu136.github.io/design-knowledge-base/previews/#2613)
+
 ID：`mihon.animation.combined-progress` · source-verified · 原项目未运行
 
 未知进度与确定进度交叉淡入；确定进度圆环也持续旋转。

@@ -1,5 +1,9 @@
 # 页面共享轴过渡（2616）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#2616) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![页面共享轴过渡（2616）](../../../../previews/mihon/2616.gif)](https://baishu136.github.io/design-knowledge-base/previews/#2616)
+
 ID：`mihon.animation.shared-axis-navigation` · source-verified · 原项目未运行
 
 Material shared axis X 表达向前/返回；不是共享元素封面过渡。

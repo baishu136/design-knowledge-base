@@ -1,5 +1,9 @@
 # CheckBox 与 Radio 中心填充（6619）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#6619) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![CheckBox 与 Radio 中心填充（6619）](../../../../previews/lilt/6619.gif)](https://baishu136.github.io/design-knowledge-base/previews/#6619)
+
 ID：`lilt.animation.mark-fill` · source-verified · 原项目未运行
 
 边框保持原位，中心方块或圆点弹出。

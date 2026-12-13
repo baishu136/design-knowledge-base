@@ -1,7 +1,7 @@
 """Finalize knowledge documents, examples metadata, schemas and catalog from fixed snapshots."""
 from build import ROOT, WORK, DATE, write, dump
 from demos import publish_demos
-from previews import publish_previews
+from previews import publish_previews, SITE, ONLINE
 import json, re
 
 def load(p): return json.loads((ROOT/p).read_text(encoding='utf-8'))
@@ -10,7 +10,7 @@ project_order=[k for k in ['cherry-studio-app','mihon','cherry-studio','droiddec
 project_order.extend(k for k in projects if k not in project_order)
 demo_entries=publish_demos(projects,project_order,dump)
 demo_count=len({e['path'] for e in demo_entries})
-project_rows='\n'.join(f"| [{k}](projects/{k}/README.md) | [预览](previews/{k}/README.md) | {projects[k]['version']} / {projects[k]['commit'][:12]} | {projects[k]['coverage']['components']} | {projects[k]['coverage']['animations']} | {projects[k]['description'].split('：')[0]} |" for k in project_order)
+project_rows='\n'.join(f"| [{k}](projects/{k}/README.md) | [预览](previews/{k}/README.md) · [在线]({ONLINE}{k}) | {projects[k]['version']} / {projects[k]['commit'][:12]} | {projects[k]['coverage']['components']} | {projects[k]['coverage']['animations']} | {projects[k]['description'].split('：')[0]} |" for k in project_order)
 
 write('README.md',f'''# 多项目设计知识库
 
@@ -18,13 +18,17 @@ write('README.md',f'''# 多项目设计知识库
 
 ## 入口
 
-**[预览引导清单](previews/README.md)** · [下载 ZIP](https://github.com/baishu136/design-knowledge-base/archive/refs/heads/main.zip) · [离线交互预览](previews/index.html) · [数字代号表](previews/codes.json)
+**[在线体验全部组件和动画]({SITE})** · [按项目看动图](previews/README.md) · [下载 ZIP](https://github.com/baishu136/design-knowledge-base/archive/refs/heads/main.zip) · [离线交互预览](previews/index.html) · [数字代号表](previews/codes.json)
 
-先选项目，再点组件或动画名称进入演示文件。下表的“预览”可直接进入该项目的二级清单。下载仓库后打开 previews/index.html，可按四位代号反查，例如 4615。
+点击下方动图即可在线操作。项目表中的“预览”在 GitHub 内展示动图与操作说明，“在线”进入项目交互目录。可按四位代号搜索，例如 [4615]({ONLINE}4615)。
 
-**[打开组件演示总览](demos.html)** · {len(demo_entries)} 个组件 / {demo_count} 个独立 HTML 文件。下载或克隆仓库后，在本地双击根目录 demos.html，可搜索项目和组件。每个演示也可单独保存、离线打开。GitHub 文件页只展示源码。
+| [图片生成珠光（1612）]({ONLINE}1612) | [沉浸阅读控制层（2615）]({ONLINE}2615) | [焦点环追随（4613）]({ONLINE}4613) |
+|:---:|:---:|:---:|
+| [![珠光扫过](previews/cherry-studio-app/1612.gif)]({ONLINE}1612) | [![阅读工具栏进退](previews/mihon/2615.gif)]({ONLINE}2615) | [![方向键切换焦点](previews/droiddeck/4613.gif)]({ONLINE}4613) |
 
-在组件 README 中选「打开 HTML 演示」，或通过 CATALOG 的 example_paths 定位。界面数据均为本地模拟，浏览器测试不代表原生平台验收。[逐项测试记录](component-validation.json)
+动图录自本库独立 Web 演示，经过采样和停帧。原生行为以各项目规格和验证范围为准。[录制记录](previews/recordings.json) · [交互测试](component-validation.json)
+
+[逐个体验组件]({SITE}demos.html) · {len(demo_entries)} 个组件 / {demo_count} 个独立 HTML 文件。下载 ZIP 并解压后，双击 previews/index.html 或 [demos.html](demos.html) 即可离线使用。
 
 1. Agent先读 [CATALOG.json](CATALOG.json)，按平台、关键词和资源类型筛选。
 2. 按 [AGENTS.md](AGENTS.md) 按需读取项目概述、组件或动画规格。
@@ -111,6 +115,10 @@ Web 双层选项可从 `smooth-option-switcher.component.plan-switcher` 进入�
 4. 同步项目及组件 README、组件 spec.json 的 example_paths、CATALOG 的 component 和 example 条目，以及根目录 [demos.html](demos.html)。用 [维护流程](MAINTENANCE.md) 中的生成器维护，禁止只修改生成结果。
 5. 给 tools/check-components.cjs 添加对应组件 ID 的交互检查，核验窄屏和减少动态偏好。留存逐项验证范围和哈希，更新索引并运行 tools/validate.py。未实际运行或证据过期时标为 unverified，列出待验项。
 
+## 在线展示与动图
+
+保持 README 的 GitHub 动图和 GitHub Pages 在线入口并存。按代号将在线链接指向 previews/# 加四位代号。不要将 HTML 的 GitHub 文件页链接误称为可播放的演示。动画改动时从已审核的本地示例重新录制 GIF，记录来源与哈希，保留离线文件路径。禁止将 Web 动图标为原生录屏或从 GIF 推断精确时长。
+
 ## 数字代号与预览
 
 组件和动画都要在 previews/codes.json 单独登记全库唯一的四位数字字符串。保留已有资源 ID 和代号，改名、重排或重新生成时不得重编号。名称显示为“名称（4615）”。已停用的代号不可分配给其他资源。
@@ -156,6 +164,14 @@ python tools/validate.py
 ## Web 参考页
 
 Smooth Option Switcher 的上游是插件仓库。先核对插件版本、许可边界与 references 的 O/D/R/A 注释。新快照使用按提交固定的 codeload ZIP。更新 tools/author_switcher.py 的参数和行绑定时，同时核对动画证据与来源等级。tools/check-switcher.cjs 仅读本地参考 HTML/CSS 和中文示例。用已有 Playwright 和 Chromium 运行 `node tools/check-switcher.cjs`。审阅结果后加 --record 更新记录和示例截图，按实测同步 browser-checks.md、example.json、索引及验证范围。保留已知失败和重现步骤。普通 validate.py 核对这些记录，不能替代重新运行浏览器。
+
+## GitHub 在线展示
+
+GitHub Pages 从公开仓库 main 分支根目录发布。保留 .nojekyll 和 index.html，根入口跳转至 previews/index.html。tools/previews.py 中的 SITE 和 ONLINE 定义站点与代号链接，换仓库时同步检查 HTML 模板中的 GitHub 说明链接。提交前排除本机配置、未授权资产和私有资料。
+
+本库的 GIF 来自独立 HTML 演示。在确认演示代码和依赖后，使用已有的 Node、Playwright、Chromium 与 sharp 0.35.6 运行 `node tools/record-motion.cjs`，或将要更新的四位代号列在命令末尾。新动画先给脚本补录制动作。脚本只打开本地页面，录制前先生成 HTML 与 previews/index.json。每次改动录制脚本后应重录全部。录制只作为可视预览，源 HTML、脚本和 GIF 的哈希保存在 previews/recordings.json。
+
+录制后重新运行 author.py、publish.py 并按下节复测。在线部署完成后检查站点、代号直达、嵌入演示、返回项目和说明链接。GitHub 上的项目清单与动画 README 均应可直接看图并点击进入交互页。
 
 ## 两级预览
 
@@ -414,6 +430,11 @@ validate.py执行这些Schema所使用关键词的标准库子集校验（type/r
 
 write('CHANGELOG.md','''# 变更记录
 
+## 2026-12-13 — v0.8 GitHub 在线预览
+
+- 启用 GitHub Pages，提供按项目与四位代号进入的交互页面，保留离线 HTML。
+- 为 44 组动画录制独立 Web 演示动图，在项目清单和动画 README 中内嵌。录制脚本、原 HTML 和 GIF 通过哈希关联。
+
 ## 2026-12-13 — v0.7 数字代号与两级预览
 
 - 为 38 个组件与 44 组动画分别分配固定四位代号。新增项目清单、逐项 HTML 入口和离线检索页。README 的预览列直达对应项目。
@@ -567,7 +588,7 @@ Token数量包含主题分项与原始CSS声明，不等于独立语义角色数
 
 ## 示例和验证
 
-'''+f"""当前合计 {len(counts)} 个项目、{len(demo_entries)} 个组件、{sum(v['animations'] for v in counts.values())} 组动画、{sum(v['tokens'] for v in counts.values())} 条 Token。共 {sum(r['resource_type']=='example' for r in resources)} 组示例。[组件总览](demos.html)覆盖 {len(demo_entries)} 个组件、{demo_count} 个 HTML 文件。[两级预览](previews/README.md)合计 {len(load("previews/index.json")["entries"])} 个独立代号与 {len({e["path"] for e in load("previews/index.json")["entries"]})} 份演示文件。各动画的触发和复用入口见项目清单。[预览验证记录](preview-validation.json)。"""+'''见[浏览器逐项检查](component-validation.json)。浏览器交互验证不改变原生应用运行状态。以下 [Web 独立示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)通过 Chromium 156 的键盘、快速重开、减少动态和窄屏检查。两份上游参考页也实际运行过。上游验证脚本三次运行两次通过，一次在保留年付断言失败。无障碍版仅验证部分键盘与样式行为，未测读屏。
+'''+f"""当前合计 {len(counts)} 个项目、{len(demo_entries)} 个组件、{sum(v['animations'] for v in counts.values())} 组动画、{sum(v['tokens'] for v in counts.values())} 条 Token。共 {sum(r['resource_type']=='example' for r in resources)} 组示例。[组件总览](demos.html)覆盖 {len(demo_entries)} 个组件、{demo_count} 个 HTML 文件。[两级预览](previews/README.md)合计 {len(load("previews/index.json")["entries"])} 个独立代号与 {len({e["path"] for e in load("previews/index.json")["entries"]})} 份演示文件。各动画的触发和复用入口见项目清单。[预览验证记录](preview-validation.json) · [44 组 Web 动图的来源与哈希](previews/recordings.json)。"""+'''见[浏览器逐项检查](component-validation.json)。浏览器交互验证不改变原生应用运行状态。以下 [Web 独立示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)通过 Chromium 156 的键盘、快速重开、减少动态和窄屏检查。两份上游参考页也实际运行过。上游验证脚本三次运行两次通过，一次在保留年付断言失败。无障碍版仅验证部分键盘与样式行为，未测读屏。
 
 10组adapted示例：Mihon2、Mobile3、Desktop2、DroidDeck3。Node验证Desktop scroll-controller（移动目标/取消/替换/卸载/DOM消失/一帧边界）、Mobile loader-clock（delta上限、停用复位、周期wrap）与DroidDeck focus-spring（多模拟步长收敛、保留速度、重定向、scale0、dt上限和临界阻尼近似）。这是数值/生命周期模型运行，不是UI运行。
 

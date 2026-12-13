@@ -1,5 +1,9 @@
 # 文字流光等待态（3617）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#3617) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![文字流光等待态（3617）](../../../../previews/cherry-studio/3617.gif)](https://baishu136.github.io/design-knowledge-base/previews/#3617)
+
 ID：`cherry-studio.animation.text-shimmer` · source-verified · 原项目未运行
 
 前景色渐变背景在裁成文字的区域移动，连续3秒循环。

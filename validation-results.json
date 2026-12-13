@@ -2,8 +2,8 @@
   "date": "2026-12-13",
   "status": "passed",
   "checks": {
-    "json_files_parsed": 202,
-    "indexed_resources": 286,
+    "json_files_parsed": 203,
+    "indexed_resources": 287,
     "cherry-studio_text_snapshot_files_checked": 9949,
     "cherry-studio-app_text_snapshot_files_checked": 3703,
     "droiddeck_text_snapshot_files_checked": 2112,
@@ -36,6 +36,16 @@
     },
     "numbered_previews": {
       "projects": 6,
+      "animated_gifs": 44,
+      "pages_routes": {
+        "mode": "Offline Playwright route fixture for GitHub Pages project subpath",
+        "codes": 82,
+        "interactions": [
+          "4615",
+          "6613",
+          "6612"
+        ]
+      },
       "codes": 82,
       "unique_html_files": 55,
       "dedicated_animation_pages": 18,

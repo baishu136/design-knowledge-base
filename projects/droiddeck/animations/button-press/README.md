@@ -1,5 +1,9 @@
 # 主按钮按压与高亮光晕（4611）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#4611) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![主按钮按压与高亮光晕（4611）](../../../../previews/droiddeck/4611.gif)](https://baishu136.github.io/design-knowledge-base/previews/#4611)
+
 ID：`droiddeck.animation.button-press` · source-verified · 原项目未运行
 
 按下缩至.955，hover/focus扩至1.02，阴影rest6→hot14dp。

@@ -2,8 +2,8 @@
 
 状态：passed。
 
-- json_files_parsed：`202`
-- indexed_resources：`286`
+- json_files_parsed：`203`
+- indexed_resources：`287`
 - cherry-studio_text_snapshot_files_checked：`9949`
 - cherry-studio-app_text_snapshot_files_checked：`3703`
 - droiddeck_text_snapshot_files_checked：`2112`
@@ -17,7 +17,7 @@
 - droiddeck_example_harness：`{"result": "passed", "scope": "DroidDeck adapted single-edge spring: convergence at multiple simulated timesteps, velocity retention, latest target, disabled motion, dt cap and scale, critical damping reference", "visual_runtime": false}`
 - skill_behavior：`{"result": "passed", "tests_run": 13, "scope": "read-only discovery, filters, bounded output, provenance, inherited dark tokens, path precedence, portable config, path boundary, Web runtime limits, Lilt sources, numeric aliases, HTML entry paths and reconstruction labels"}`
 - web_recorded_evidence：`{"browser": "156.0.8078.4", "mode": "saved capture, hashes verified; no browser rerun", "known_issue": "rapid switch hit testing", "example_round_trips": 10}`
-- numbered_previews：`{"projects": 6, "codes": 82, "unique_html_files": 55, "dedicated_animation_pages": 18, "scope": "local index, paths, aliases, SHA-256 and recorded Chromium interaction checks"}`
+- numbered_previews：`{"projects": 6, "animated_gifs": 44, "pages_routes": {"mode": "Offline Playwright route fixture for GitHub Pages project subpath", "codes": 82, "interactions": ["4615", "6613", "6612"]}, "codes": 82, "unique_html_files": 55, "dedicated_animation_pages": 18, "scope": "local index, paths, aliases, SHA-256 and recorded Chromium interaction checks"}`
 - html_demos：`{"components": 38, "unique_files": 37, "browser": "156.0.8078.4", "evidence": "verified saved scenario and file hashes"}`
 
 ## 审计边界

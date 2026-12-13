@@ -1,5 +1,9 @@
 # Dialog 上方落入（6615）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#6615) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![Dialog 上方落入（6615）](../../../../previews/lilt/6615.gif)](https://baishu136.github.io/design-knowledge-base/previews/#6615)
+
 ID：`lilt.animation.dialog-drop` · source-verified · 原项目未运行
 
 居中对话框从上方落下，竖向用 Default 代替 Smooth。

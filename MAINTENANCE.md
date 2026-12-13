@@ -34,6 +34,14 @@ python tools/validate.py
 
 Smooth Option Switcher 的上游是插件仓库。先核对插件版本、许可边界与 references 的 O/D/R/A 注释。新快照使用按提交固定的 codeload ZIP。更新 tools/author_switcher.py 的参数和行绑定时，同时核对动画证据与来源等级。tools/check-switcher.cjs 仅读本地参考 HTML/CSS 和中文示例。用已有 Playwright 和 Chromium 运行 `node tools/check-switcher.cjs`。审阅结果后加 --record 更新记录和示例截图，按实测同步 browser-checks.md、example.json、索引及验证范围。保留已知失败和重现步骤。普通 validate.py 核对这些记录，不能替代重新运行浏览器。
 
+## GitHub 在线展示
+
+GitHub Pages 从公开仓库 main 分支根目录发布。保留 .nojekyll 和 index.html，根入口跳转至 previews/index.html。tools/previews.py 中的 SITE 和 ONLINE 定义站点与代号链接，换仓库时同步检查 HTML 模板中的 GitHub 说明链接。提交前排除本机配置、未授权资产和私有资料。
+
+本库的 GIF 来自独立 HTML 演示。在确认演示代码和依赖后，使用已有的 Node、Playwright、Chromium 与 sharp 0.35.6 运行 `node tools/record-motion.cjs`，或将要更新的四位代号列在命令末尾。新动画先给脚本补录制动作。脚本只打开本地页面，录制前先生成 HTML 与 previews/index.json。每次改动录制脚本后应重录全部。录制只作为可视预览，源 HTML、脚本和 GIF 的哈希保存在 previews/recordings.json。
+
+录制后重新运行 author.py、publish.py 并按下节复测。在线部署完成后检查站点、代号直达、嵌入演示、返回项目和说明链接。GitHub 上的项目清单与动画 README 均应可直接看图并点击进入交互页。
+
 ## 两级预览
 
 先在 previews/codes.json 明确分配代号，所有代号永久绑定原 ID。tools/previews.py 维护项目清单、跨页链接和演示复用关系。独立动画 HTML 来自 tools/demos/motion.py，分析资料与移植代码仍在各自项目目录。不要覆盖原有框架示例。

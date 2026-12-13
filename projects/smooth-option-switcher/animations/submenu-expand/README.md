@@ -1,5 +1,9 @@
 # 计费子菜单原位展开与标题退场（5613）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#5613) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![计费子菜单原位展开与标题退场（5613）](../../../../previews/smooth-option-switcher/5613.gif)](https://baishu136.github.io/design-knowledge-base/previews/#5613)
+
 ID：`smooth-option-switcher.animation.submenu-expand` · source-verified · 无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。
 
 Premium 标题向下缩小并淡出，紧凑预览扩成可选的月付与年付，分隔点消失，浅色次滑块出现。

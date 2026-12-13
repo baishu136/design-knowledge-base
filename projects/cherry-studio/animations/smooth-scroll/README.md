@@ -1,5 +1,9 @@
 # 可取消的阅读定位滚动（3616）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#3616) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![可取消的阅读定位滚动（3616）](../../../../previews/cherry-studio/3616.gif)](https://baishu136.github.io/design-knowledge-base/previews/#3616)
+
 ID：`cherry-studio.animation.smooth-scroll` · source-verified · 原项目未运行
 
 显式导航平滑追近每帧重新采样的目标偏移，最后吸附准确位置。

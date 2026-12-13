@@ -1,5 +1,9 @@
 # 卡片至详情容器过渡（4618）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#4618) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![卡片至详情容器过渡（4618）](../../../../previews/droiddeck/4618.gif)](https://baishu136.github.io/design-knowledge-base/previews/#4618)
+
 ID：`droiddeck.animation.page-flood` · source-verified · 原项目未运行
 
 卡片原点手绘扩张到页面或目标Rect，内容在边缘完成后显现。

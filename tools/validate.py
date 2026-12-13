@@ -5,6 +5,7 @@ from pathlib import Path
 from urllib.parse import unquote
 import json, re, hashlib, subprocess, sys
 from build import DATE
+from previews import ONLINE, SITE
 
 ROOT=Path(__file__).resolve().parents[1]
 WORK=ROOT.parent
@@ -289,6 +290,11 @@ check(len(coded)==len(set(registry.values()))==len(preview),'Duplicate resource 
 guide=(ROOT/'previews/README.md').read_text(encoding='utf8')
 home=(ROOT/'README.md').read_text(encoding='utf8')
 check('| 项目 | 预览 | 分析版本 |' in home,'Missing project preview column')
+clips=load(ROOT/'previews/recordings.json')['clips']
+check(set(clips)=={e['code'] for e in preview if e['type']=='animation'},'Missing or stale GIFs')
+check(captures.get('pages_routes',{}).get('codes')==len(preview),'Missing Pages routing checks')
+check((ROOT/'.nojekyll').is_file() and 'previews/index.html' in (ROOT/'index.html').read_text(encoding='utf8'),'Missing static site entry point')
+check(SITE in home,'Missing live site')
 for pid in manifests:
     check(f'[预览](previews/{pid}/README.md)' in home and f']({pid}/README.md)' in guide,'Missing project preview '+pid)
 for row in preview:
@@ -301,7 +307,19 @@ for row in preview:
     check(path==r['preview_path']==spec['preview_path'] and path in r['example_paths'] and path in spec['example_paths'],'Missing preview link '+key)
     check(path.startswith('projects/'+pid+'/') and path.endswith('.html'),'Cross-project preview '+key)
     md=(ROOT/'previews'/pid/'README.md').read_text(encoding='utf8')
-    check(f'[{label}](../../{path})' in md and label in (ROOT/r['doc_path']).read_text(encoding='utf8'),'Missing numbered link '+key)
+    article=(ROOT/r['doc_path']).read_text(encoding='utf8')
+    url=ONLINE+code
+    check(r.get('preview_url')==url and f'[{label}]({url})' in md and f'[文件](../../{path})' in md and label in article and url in article,'Missing numbered link '+key)
+    if row['type']=='animation':
+        clip=clips[code]
+        gif=clip['path']
+        check(gif==f'previews/{pid}/{code}.gif' and gif==r['recording_path'] and gif in r['documents'],'GIF missing from catalog '+key)
+        check(clip['id']==key and clip['demo']==path and clip['frames']>=3,'Wrong clip source '+key)
+        verify_digest(ROOT/path,clip['source_sha256'])
+        verify_digest(ROOT/gif,clip['sha256'])
+        verify_digest(ROOT/'tools/record-motion.cjs',clip['recorder_sha256'])
+        check(f']({code}.gif)]({url})' in md and f'](../../../../{gif})]({url})' in article,'Missing embedded capture '+key)
+        check((ROOT/gif).read_bytes()[:6] in (b'GIF89a',b'GIF87a'),'Bad GIF '+key)
     test=captures['checks'][key]
     check(test['code']==code and test['path']==path and test['passed'] and test['scope'],'Missing browser observation '+key)
     verify_digest(ROOT/path,test['sha256'])
@@ -309,7 +327,7 @@ for row in preview:
         ex=load((ROOT/path).with_name('example.json'))
         check(ex['animation_id']==key and ex['sources']==spec['sources'] and ex['upstream_commit']==manifests[pid]['commit'],'Wrong motion study source '+key)
         check(ex['id'] in r['related_resource_ids'] and ex['visual_runtime_verified'] and ex['runtime_scope'],'Missing motion study verification '+key)
-checks['numbered_previews']=dict(projects=len(manifests),codes=len(registry),unique_html_files=len({r['path'] for r in preview}),
+checks['numbered_previews']=dict(projects=len(manifests),animated_gifs=len(clips),pages_routes=captures['pages_routes'],codes=len(registry),unique_html_files=len({r['path'] for r in preview}),
     dedicated_animation_pages=sum('/preview/' in r['path'] for r in preview),scope='local index, paths, aliases, SHA-256 and recorded Chromium interaction checks')
 
 # Every component must lead to an offline HTML example and a recorded scenario.

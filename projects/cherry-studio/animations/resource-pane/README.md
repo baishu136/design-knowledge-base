@@ -1,5 +1,9 @@
 # 资源栏宽度展开（3614）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#3614) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![资源栏宽度展开（3614）](../../../../previews/cherry-studio/3614.gif)](https://baishu136.github.io/design-knowledge-base/previews/#3614)
+
 ID：`cherry-studio.animation.resource-pane` · source-verified · 原项目未运行
 
 侧栏width0→目标宽并淡入，拖动时即时跟随。

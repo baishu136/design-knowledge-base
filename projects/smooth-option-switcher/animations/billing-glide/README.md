@@ -1,5 +1,9 @@
 # 月付与年付次滑块切换（5611）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#5611) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![月付与年付次滑块切换（5611）](../../../../previews/smooth-option-switcher/5611.gif)](https://baishu136.github.io/design-knowledge-base/previews/#5611)
+
 ID：`smooth-option-switcher.animation.billing-glide` · source-verified · 无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。
 
 月付切到年付时浅色底块沿右半区横移，选中文字变黑，另一项转灰。主滑块保持不动。

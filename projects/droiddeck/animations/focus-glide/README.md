@@ -1,5 +1,9 @@
 # 保留速度的焦点环追随（4613）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#4613) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![保留速度的焦点环追随（4613）](../../../../previews/droiddeck/4613.gif)](https://baishu136.github.io/design-knowledge-base/previews/#4613)
+
 ID：`droiddeck.animation.focus-glide` · source-verified · 原项目未运行
 
 四边分别追逐新控件，前缘先走、尾缘延后；远距离可收成圆点再展开。

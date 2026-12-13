@@ -1,5 +1,9 @@
 # 会话Activity上下交接（4619）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#4619) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![会话Activity上下交接（4619）](../../../../previews/droiddeck/4619.gif)](https://baishu136.github.io/design-knowledge-base/previews/#4619)
+
 ID：`droiddeck.animation.session-activity` · source-verified · 原项目未运行
 
 进入从父高100%向上到0并alpha.6→1；退出向父高100%下移。

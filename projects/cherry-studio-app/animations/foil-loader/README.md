@@ -1,5 +1,9 @@
 # 图片生成珠光 Shader（1612）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#1612) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![图片生成珠光 Shader（1612）](../../../../previews/cherry-studio-app/1612.gif)](https://baishu136.github.io/design-knowledge-base/previews/#1612)
+
 ID：`cherry-studio-app.animation.foil-loader` · source-verified · 原项目未运行
 
 珠光底上白色光带斜向扫过，显露光谱细纹与闪点，每2.4秒循环。

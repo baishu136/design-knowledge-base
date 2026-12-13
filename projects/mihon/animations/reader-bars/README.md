@@ -1,5 +1,9 @@
 # 沉浸阅读控制层（2615）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#2615) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![沉浸阅读控制层（2615）](../../../../previews/mihon/2615.gif)](https://baishu136.github.io/design-knowledge-base/previews/#2615)
+
 ID：`mihon.animation.reader-bars` · source-verified · 原项目未运行
 
 顶栏上滑、底栏下滑、纵向导航向所在侧滑出，同时透明度变化。

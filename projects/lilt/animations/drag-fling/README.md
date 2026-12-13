@@ -1,5 +1,9 @@
 # Scroll 拖动、橡皮筋与外推（6616）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#6616) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![Scroll 拖动、橡皮筋与外推（6616）](../../../../previews/lilt/6616.gif)](https://baishu136.github.io/design-knowledge-base/previews/#6616)
+
 ID：`lilt.animation.drag-fling` · source-verified · 原项目未运行
 
 滚动边缘压缩越界距离并缩短滑块，释放按最后位移外推。

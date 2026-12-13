@@ -1,5 +1,9 @@
 # 主滑块平移与 Free 文字变色（5612）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#5612) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![主滑块平移与 Free 文字变色（5612）](../../../../previews/smooth-option-switcher/5612.gif)](https://baishu136.github.io/design-knowledge-base/previews/#5612)
+
 ID：`smooth-option-switcher.animation.primary-glide` · source-verified · 无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。
 
 选中 Premium 时，主滑块向右移动自身宽度，Free 文字先变灰。返回时反向移动。

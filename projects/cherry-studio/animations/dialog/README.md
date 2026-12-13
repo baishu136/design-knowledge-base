@@ -1,5 +1,9 @@
 # Dialog内容与遮罩（3612）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#3612) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![Dialog内容与遮罩（3612）](../../../../previews/cherry-studio/3612.gif)](https://baishu136.github.io/design-knowledge-base/previews/#3612)
+
 ID：`cherry-studio.animation.dialog` · source-verified · 原项目未运行
 
 遮罩淡入220ms，内容淡入并自下方进入260ms；两者退出200ms。

@@ -18,9 +18,19 @@ small,#info,footer{font-size:13px;color:#55646f}.sig{font:600 12px/1.5 Consolas,
 .row{display:flex;align-items:center;gap:12px;margin:9px 0;padding:0 18px;justify-content:space-between}
 .demo{display:grid;gap:3px;flex:1;padding:14px 0}.demo b{font-size:16px}.demo b:before{content:'▸ ';color:#177a60;font-weight:400}
 .doc{color:#17634e;flex:none;font-size:13px;padding:8px}footer{margin-top:30px;border-top:1px solid #d5dce0;padding-top:16px}
+#player{display:none}
+.playing main{width:100%;padding:0}
+.playing nav,.playing .heading,.playing footer,.playing #items,.playing #projects{display:none}
+.playing #player{height:100dvh;display:grid;grid-template-rows:auto 1fr}
+#player iframe{width:100%;height:100%;border:0;min-height:0}
+#bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding:12px 4vw;border-bottom:1px solid #d9e2de;background:white;font-size:14px}
+#bar a{color:#116650;font-weight:600}#bar strong{flex:1 1 auto}#bar .step{border:1px solid #d1dcda;padding:3px 10px;border-radius:8px}
+#bar .step:hover{background:#e1f3eb}#bar small{flex-basis:100%}
+@media(max-width:660px){#bar{gap:6px 14px;font-size:13px}#bar strong{order:2;flex-basis:100%}#bar small{order:3}#previous{margin-left:auto}}
 @media(max-width:600px){.heading{margin:20px 0}input{width:100%}.row{padding:0 10px;gap:4px}.demo b{font-size:14px}}
 </style>
 <main>
+<section id="player" aria-label="在线演示"></section>
 <nav><a href="#" id="home">设计知识库 / 全部项目</a><a href="../demos.html">逐个浏览组件 ↗</a></nav>
 <section class="heading"><div><h1>交互预览</h1><div id="info" aria-live="polite"></div></div>
 <input type="search" placeholder="名称、项目或四位代号" aria-label="搜索全部项目"></section>
@@ -35,10 +45,35 @@ function add(parent,tag,cls,text,href){
   if(href)el.href=href;
   parent.append(el);return el;
 }
+const online=location.protocol==='https:'||location.protocol==='http:';
+const docUrl=path=>online?'https://github.com/baishu136/design-knowledge-base/blob/main/'+path:'../'+path;
+$('footer a').href=docUrl('previews/README.md');
+function play(item){
+  const group=entries.filter(e=>e.project===item.project);
+  const at=group.indexOf(item);
+  const bar=add($('#player'),'div','','');bar.id='bar';
+  add(bar,'a','','← '+item.brand,'#'+item.project);
+  add(bar,'strong','',item.name);
+  const prev=add(bar,'a','step','←','#'+group[(at+group.length-1)%group.length].code);
+  prev.id='previous';prev.setAttribute('aria-label','上一个演示');
+  add(bar,'a','step','→','#'+group[(at+1)%group.length].code).setAttribute('aria-label','下一个演示');
+  add(bar,'a','','说明',docUrl(item.doc));
+  add(bar,'a','','全屏打开 ↗','../'+item.path);
+  add(bar,'small','',item.hint);
+  const frame=add($('#player'),'iframe','','');
+  frame.title=item.name;
+  frame.setAttribute('sandbox','allow-scripts allow-popups allow-popups-to-escape-sandbox');
+  frame.src='../'+item.path;
+  document.title=item.name+' · '+item.brand;
+}
 function render(){
   const query=$('input').value.trim().toLowerCase().replace(/[（）()]/g,'');
   const hash=location.hash.slice(1);
   const current=entries.find(e=>e.project===hash||e.code===hash);
+  $('#player').replaceChildren();
+  const viewing=!query&&current?.code===hash;
+  document.body.classList.toggle('playing',viewing);
+  if(viewing){play(current);return}
   const rows=query?entries.filter(e=>[e.name,e.id,e.brand,e.code].join(' ').toLowerCase().includes(query)):
     current?entries.filter(e=>e.project===hash||e.code===hash):entries;
   const projects=$('#projects'),items=$('#items');
@@ -60,10 +95,10 @@ function render(){
     const group=rows.filter(e=>e.type===k);if(!group.length)continue;
     add(items,'h2','',(k==='component'?'组件':'动画')+' · '+group.length);
     for(const item of group){
-      const row=add(items,'div','row',''),link=add(row,'a','demo','','../'+item.path);
+      const row=add(items,'div','row',''),link=add(row,'a','demo','',online?'#'+item.code:'../'+item.path);
       link.dataset.code=item.code;
       add(link,'b','',item.name);add(link,'small','',(query?item.brand+' · ':'')+item.hint);
-      const doc=add(row,'a','doc','说明','../'+item.doc);doc.setAttribute('aria-label',item.name+'说明');
+      const doc=add(row,'a','doc','说明',docUrl(item.doc));doc.setAttribute('aria-label',item.name+'说明');
     }
   }
   if(!rows.length)add(items,'p','','没有找到对应的名称或代号。');

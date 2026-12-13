@@ -1,7 +1,7 @@
 {
   "browser": "156.0.8078.4",
-  "probe_sha256": "03fd4b0016964b7bf502b1fa22f4c77ee77a78ec12bcaeab8a9bc9d238e1455c",
-  "guide_sha256": "f3310593deac11b4e0021d0151148e54170c1145c4aa9f26700e82d463658190",
+  "probe_sha256": "42bf89dc97f406208c99b8431c29d2930cd93ed05141e2ffb7197370676fa0e1",
+  "guide_sha256": "1a1552fd29d5eb5e467bb94e5189399e35fe7341a0fbe13865efa53a9d15b286",
   "index_sha256": "19cd7b9d6f038b4a841b7cf67583371c0d5970df36b79d2aa286544194ae9dca",
   "scope": "Project and resource links, code lookup, offline page loading. Dedicated motion cases on desktop and 320px reduced initial layout. Shared component interactions recorded separately.",
   "checks": {
@@ -579,5 +579,14 @@
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     }
+  },
+  "pages_routes": {
+    "mode": "Offline Playwright route fixture for GitHub Pages project subpath",
+    "codes": 82,
+    "interactions": [
+      "4615",
+      "6613",
+      "6612"
+    ]
   }
 }

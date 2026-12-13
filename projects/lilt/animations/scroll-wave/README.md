@@ -1,5 +1,9 @@
 # Scroll 焦点距离错峰（6622）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#6622) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![Scroll 焦点距离错峰（6622）](../../../../previews/lilt/6622.gif)](https://baishu136.github.io/design-knowledge-base/previews/#6622)
+
 ID：`lilt.animation.scroll-wave` · source-verified · 原项目未运行
 
 父容器先到新位置，离焦点越远的行越晚收拢。

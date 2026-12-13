@@ -1,5 +1,9 @@
 # Drawer 贴边滑入（6617）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#6617) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![Drawer 贴边滑入（6617）](../../../../previews/lilt/6617.gif)](https://baishu136.github.io/design-knowledge-base/previews/#6617)
+
 ID：`lilt.animation.drawer-slide` · source-verified · 原项目未运行
 
 四边抽屉沿对应法线进入，贴边圆角延伸到屏外。

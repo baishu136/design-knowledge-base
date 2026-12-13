@@ -1,5 +1,9 @@
 # Cursor 压缩、倾斜与跃迁（6614）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#6614) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![Cursor 压缩、倾斜与跃迁（6614）](../../../../previews/lilt/6614.gif)](https://baishu136.github.io/design-knowledge-base/previews/#6614)
+
 ID：`lilt.animation.cursor-press` · source-verified · 原项目未运行
 
 OK 先压缩，释放有回摆。切层时上抬并横向扩张。

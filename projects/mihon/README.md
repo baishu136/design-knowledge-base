@@ -6,7 +6,7 @@
 
 ## 阅读导航
 
-[本项目预览清单](../../previews/mihon/README.md) · [全部项目](../../previews/README.md)
+[在线体验](https://baishu136.github.io/design-knowledge-base/previews/#mihon) · [本项目预览清单](../../previews/mihon/README.md) · [全部项目](../../previews/README.md)
 
 1. [设计语言](design-language/overview.md) → [Token](design-language/tokens.json) → [布局](design-language/layout.md)
 2. 按需选组件或动画，然后读取同目录 spec.json。
@@ -15,19 +15,19 @@
 
 ## 组件
 
-- [AdaptiveSheet（2101）](components/adaptive-sheet/README.md) · [HTML 演示](components/adaptive-sheet/examples/demo.html)
-- [CollapsibleBox（2102）](components/collapsible-box/README.md) · [HTML 演示](components/collapsible-box/examples/demo.html)
-- [TwoPanelBox（2104）](components/two-panel/README.md) · [HTML 演示](components/two-panel/examples/demo.html)
-- [CombinedCircularProgressIndicator（2103）](components/combined-progress/README.md) · [HTML 演示](components/combined-progress/examples/demo.html)
+- [AdaptiveSheet（2101）](components/adaptive-sheet/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#2101) · [HTML 演示](components/adaptive-sheet/examples/demo.html)
+- [CollapsibleBox（2102）](components/collapsible-box/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#2102) · [HTML 演示](components/collapsible-box/examples/demo.html)
+- [TwoPanelBox（2104）](components/two-panel/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#2104) · [HTML 演示](components/two-panel/examples/demo.html)
+- [CombinedCircularProgressIndicator（2103）](components/combined-progress/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#2103) · [HTML 演示](components/combined-progress/examples/demo.html)
 
 ## 动画
 
-- [自适应面板锚点进出（2611）](animations/adaptive-sheet/README.md) · [HTML 演示](components/adaptive-sheet/examples/demo.html)
-- [沉浸阅读控制层（2615）](animations/reader-bars/README.md) · [HTML 演示](animations/reader-bars/preview/demo.html)
-- [快滚条显隐与拖动（2614）](animations/fast-scroller/README.md) · [HTML 演示](animations/fast-scroller/preview/demo.html)
-- [持续旋转的确定进度（2613）](animations/combined-progress/README.md) · [HTML 演示](components/combined-progress/examples/demo.html)
-- [交互驱动的按钮高度过渡（2612）](animations/button-elevation/README.md) · [HTML 演示](animations/button-elevation/preview/demo.html)
-- [页面共享轴过渡（2616）](animations/shared-axis-navigation/README.md) · [HTML 演示](animations/shared-axis-navigation/preview/demo.html)
+- [自适应面板锚点进出（2611）](animations/adaptive-sheet/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#2611) · [HTML 演示](components/adaptive-sheet/examples/demo.html)
+- [沉浸阅读控制层（2615）](animations/reader-bars/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#2615) · [HTML 演示](animations/reader-bars/preview/demo.html)
+- [快滚条显隐与拖动（2614）](animations/fast-scroller/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#2614) · [HTML 演示](animations/fast-scroller/preview/demo.html)
+- [持续旋转的确定进度（2613）](animations/combined-progress/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#2613) · [HTML 演示](components/combined-progress/examples/demo.html)
+- [交互驱动的按钮高度过渡（2612）](animations/button-elevation/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#2612) · [HTML 演示](animations/button-elevation/preview/demo.html)
+- [页面共享轴过渡（2616）](animations/shared-axis-navigation/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#2616) · [HTML 演示](animations/shared-axis-navigation/preview/demo.html)
 
 ## 完成边界
 

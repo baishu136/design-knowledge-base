@@ -1,5 +1,9 @@
 # 可中断展开菜单（1614）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#1614) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![可中断展开菜单（1614）](../../../../previews/cherry-studio-app/1614.gif)](https://baishu136.github.io/design-knowledge-base/previews/#1614)
+
 ID：`cherry-studio-app.animation.menu-panel` · source-verified · 原项目未运行
 
 32点外壳展开至测量尺寸；内容右移40→0、.97→1、blur2→0，并淡入。

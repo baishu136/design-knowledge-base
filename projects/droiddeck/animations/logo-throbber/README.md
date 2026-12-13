@@ -1,5 +1,9 @@
 # 品牌形变旋转加载器（4617）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#4617) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![品牌形变旋转加载器（4617）](../../../../previews/droiddeck/4617.gif)](https://baishu136.github.io/design-knowledge-base/previews/#4617)
+
 ID：`droiddeck.animation.logo-throbber` · source-verified · 原项目未运行
 
 Logo左侧形变、双侧绕中心旋转，中央球缩到.8后恢复。

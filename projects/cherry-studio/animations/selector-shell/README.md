@@ -1,5 +1,9 @@
 # 方向感知选择浮层（3615）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#3615) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![方向感知选择浮层（3615）](../../../../previews/cherry-studio/3615.gif)](https://baishu136.github.io/design-knowledge-base/previews/#3615)
+
 ID：`cherry-studio.animation.selector-shell` · source-verified · 原项目未运行
 
 按浮层所在侧偏移半rem并从.95放大，外层同步fade；关闭缩小。

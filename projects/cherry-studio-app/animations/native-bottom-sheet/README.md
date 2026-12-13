@@ -1,5 +1,9 @@
 # 原生底部面板高度跟随（1615）
 
+[在线操作](https://baishu136.github.io/design-knowledge-base/previews/#1615) · 独立 Web 演示录制，动图经过采样和停帧。
+
+[![原生底部面板高度跟随（1615）](../../../../previews/cherry-studio-app/1615.gif)](https://baishu136.github.io/design-knowledge-base/previews/#1615)
+
 ID：`cherry-studio-app.animation.native-bottom-sheet` · source-verified · 原项目未运行
 
 原生面板在detent之间移动，JS外壳跟随native position更新可见高度。

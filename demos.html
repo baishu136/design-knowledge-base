@@ -512,7 +512,7 @@ function update(){
   document.title=item.title+' · 组件演示';
   $('#count').textContent=String(index+1).padStart(2,'0')+' / '+entries.length;
   $('#name').textContent=item.source;
-  $('iframe').src=item.path;$('#open').href=item.path;$('#doc').href=item.doc;
+  $('iframe').src=item.path;$('#open').href=item.path;$('#doc').href=location.protocol==='file:'?item.doc:'https://github.com/baishu136/design-knowledge-base/blob/main/'+item.doc;
   $('select').value=item.id;
   for(const a of document.querySelectorAll('nav a')){
     if(a.hash==='#'+item.id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
