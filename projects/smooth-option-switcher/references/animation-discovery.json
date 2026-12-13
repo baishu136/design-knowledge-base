@@ -1,0 +1,813 @@
+{
+  "scope": "full snapshot supported text extensions; lexical hits are candidates, not confirmed animations",
+  "patterns": {
+    "timing-spring": "withTiming|withSpring|tween\\(|spring\\(|TweenSpec|animateTo\\(|withDecay",
+    "presence-layout": "AnimatedVisibility|AnimatedContent|Crossfade|animateContentSize|AnimatePresence|motion\\.|layoutId|LayoutAnimation|FadeIn|FadeOut",
+    "gesture-scroll": "Gesture\\.|anchoredDraggable|pointerInput|requestAnimationFrame|scrollTo\\(|useAnimatedScrollHandler|useMotionValue|withFrameNanos",
+    "css-rendering": "@keyframes|transition:|animation:|animate-|RuntimeShader|Shader|Canvas|Skia|BlurView|backdrop-filter|graphicsLayer|ValueAnimator|ObjectAnimator|TransitionManager",
+    "accessibility-motion": "useReducedMotion|ReduceMotion|prefers-reduced-motion|MotionDurationScale|ANIMATOR_DURATION_SCALE",
+    "selector-motion": ":checked|focus-visible|translate|scale\\(|cubic-bezier|z-index|\\.menu-slider|\\.slider|opacity:|getAnimations|currentTime|reducedMotion"
+  },
+  "hits": [
+    {
+      "path": "skills/smooth-option-switcher/references/production.css",
+      "line": 26,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/production.css",
+      "line": 27,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/production.css",
+      "line": 31,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/production.css",
+      "line": 35,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/production.css",
+      "line": 36,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/production.css",
+      "line": 37,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/production.css",
+      "line": 38,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/production.css",
+      "line": 44,
+      "categories": [
+        "accessibility-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/production.css",
+      "line": 47,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/production.md",
+      "line": 17,
+      "categories": [
+        "accessibility-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/production.md",
+      "line": 23,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/production.md",
+      "line": 41,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/README.md",
+      "line": 5,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/README.md",
+      "line": 23,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/README.md",
+      "line": 24,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/README.md",
+      "line": 26,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/README.md",
+      "line": 27,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/README.md",
+      "line": 30,
+      "categories": [
+        "css-rendering",
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/README.md",
+      "line": 32,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/README.md",
+      "line": 44,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 36,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 39,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 54,
+      "categories": [
+        "css-rendering",
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 67,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 74,
+      "categories": [
+        "css-rendering",
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 80,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 88,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 91,
+      "categories": [
+        "css-rendering",
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 102,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 104,
+      "categories": [
+        "css-rendering",
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 111,
+      "categories": [
+        "css-rendering",
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 114,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 124,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 125,
+      "categories": [
+        "css-rendering",
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 131,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 135,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 139,
+      "categories": [
+        "css-rendering",
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 144,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 149,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 150,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 151,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 157,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 160,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 161,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 165,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 169,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 170,
+      "categories": [
+        "css-rendering",
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 175,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 176,
+      "categories": [
+        "css-rendering",
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 181,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+      "line": 26,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+      "line": 38,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+      "line": 44,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+      "line": 50,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+      "line": 55,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+      "line": 61,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+      "line": 69,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+      "line": 72,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+      "line": 73,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+      "line": 77,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+      "line": 84,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+      "line": 89,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+      "line": 92,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+      "line": 93,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+      "line": 95,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+      "line": 100,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+      "line": 113,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+      "line": 122,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+      "line": 124,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+      "line": 127,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+      "line": 128,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+      "line": 162,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+      "line": 163,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+      "line": 164,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+      "line": 170,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/SKILL.md",
+      "line": 26,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/SKILL.md",
+      "line": 28,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/SKILL.md",
+      "line": 30,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "skills/smooth-option-switcher/SKILL.md",
+      "line": 32,
+      "categories": [
+        "selector-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    }
+  ]
+}

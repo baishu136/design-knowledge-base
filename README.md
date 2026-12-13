@@ -14,14 +14,15 @@
 | [mihon](projects/mihon/README.md) | 0.21.3 / 4823ba69ca65 | 4 | 6 | 以书库与沉浸阅读为中心 |
 | [cherry-studio](projects/cherry-studio/README.md) | 2.2.2 / c3263227592a | 4 | 7 | 内容优先的多栏AI工作台 |
 | [droiddeck](projects/droiddeck/README.md) | 0.7.1 / f65e7a3d436b | 7 | 9 | 面向触摸、鼠标与手柄焦点的游戏启动器 |
+| [smooth-option-switcher](projects/smooth-option-switcher/README.md) | 1.0.0 / 190a9fca0dca | 2 | 3 | 双层互斥选项与常驻滑块 |
 
-移植示例分别声明验证范围；框架无关内核的Node测试不等于原生视觉验证。没有原项目实机预览、FPS、GPU耗时或内存数据。详见 [执行报告](EXECUTION-REPORT.md) 和 [验证报告](VALIDATION.md)。
+[Smooth Option Switcher 浏览器记录](projects/smooth-option-switcher/references/browser-checks.md)包含参考页快速切换的已知问题。可直接打开[独立中文示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)。其余四个应用没有实机验证。Node 数值测试未测量视觉效果或设备性能。详见 [执行报告](EXECUTION-REPORT.md) 和 [验证报告](VALIDATION.md)。
 
 ## 资料层次与可信度
 
 - 原始层：外部source-repositories的固定源码快照、完整许可证、每条资源的source-reference与SHA256。
 - 规格层：设计语言、tokens.json、组件与动画spec.json；事实source-verified，意图解释标“分析”。
-- 移植层：examples明确标adapted、覆盖子集和差异；通过数值内核验证不等于视觉验证。
+- 移植层：examples 标明 adapted 或 original-reimplementation、覆盖子集和差异；通过数值内核验证不等于视觉验证。
 
 tokens.json保留CSS变量表达式及静态别名替换，不伪称浏览器computed style；Material依赖默认值没有追溯时保留未知。
 
@@ -29,7 +30,7 @@ tokens.json保留CSS变量表达式及静态别名替换，不伪称浏览器com
 
 数据作者入口是tools/author.py；tools/build.py只写本知识库，绝不执行上游构建/安装。修改生成文档前先修改作者数据，避免下次重建覆盖手工改动。新增资源的来源与状态在结构化文件中保存。更新版本按 [维护流程](MAINTENANCE.md)。
 
-DroidDeck作者数据独立在tools/author_droiddeck.py，由author.py统一调用。各项目共享生成器，不共享原始设计规则。
+DroidDeck 与 Smooth Option Switcher 分别在 tools/author_droiddeck.py 和 tools/author_switcher.py 维护，由 author.py 统一调用。各项目共享生成器，不共享原始设计规则。
 
 ```powershell
 python design-knowledge-base/tools/author.py

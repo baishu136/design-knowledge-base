@@ -1,0 +1,125 @@
+{
+  "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+  "playwright": "1.62.1",
+  "javascript_enabled": false,
+  "input_sha256": {
+    "example.html": "fea0832ac38c2f1fbf786ebd24f4f5a537cc9013e28244ea42fe64cf349824c2",
+    "accessible.html": "969f599c5e65218a3604c852b1ac760786a38e84f3cd0c085e7304e245482dd4",
+    "styles.css": "332676c500f645ef4467ffdef7add9ffb24d787521a782b4c9b6ad495c1e5845",
+    "production.css": "13298b10c7ca041174fe8739259d410d55ff0d5bfa7ffafd7f99a228e71e58f5"
+  },
+  "example_sha256": "a45f0ed46247ed27420566661a5e8c52217e33513dcf1cc213a34312cd602e6a",
+  "probe_sha256": "538f6123d74411b11e308b408021f3ab5799cfd5307641fba797f839d29a1180",
+  "observations": {
+    "canonical": {
+      "primary": [
+        {
+          "ms": 0,
+          "x": 0,
+          "scale": 0.6,
+          "premiumZ": 200
+        },
+        {
+          "ms": 100,
+          "x": 92.7282,
+          "scale": 0.791686,
+          "premiumZ": 61
+        },
+        {
+          "ms": 250,
+          "x": 169.082,
+          "scale": 0.949523,
+          "premiumZ": 3
+        },
+        {
+          "ms": 490,
+          "x": 193.399,
+          "scale": 0.99979,
+          "premiumZ": 1
+        }
+      ],
+      "secondary": [
+        {
+          "ms": 0,
+          "left": 3.92188
+        },
+        {
+          "ms": 100,
+          "left": 49.125
+        },
+        {
+          "ms": 250,
+          "left": 86.3438
+        },
+        {
+          "ms": 490,
+          "left": 98.1875
+        }
+      ],
+      "normal_reopen": [
+        "premium",
+        "annual"
+      ]
+    },
+    "collapse": {
+      "probe": "x=track.left + 0.75*width - 25 CSS px, y=center",
+      "hits": [
+        {
+          "ms": 0,
+          "target": "monthly",
+          "premiumZ": 1
+        },
+        {
+          "ms": 25,
+          "target": "monthly",
+          "premiumZ": 45
+        },
+        {
+          "ms": 100,
+          "target": "monthly",
+          "premiumZ": 140
+        },
+        {
+          "ms": 150,
+          "target": "premium",
+          "premiumZ": 175
+        },
+        {
+          "ms": 300,
+          "target": "premium",
+          "premiumZ": 200
+        }
+      ],
+      "frozenTarget": "monthly",
+      "at_25ms": [
+        "free",
+        "monthly"
+      ]
+    },
+    "accessible": {
+      "viewport": 320,
+      "width": 288,
+      "keyboard": true,
+      "focus_outline": true,
+      "midflight_reduce": true
+    },
+    "reimplementation": {
+      "viewports_without_page_overflow": [
+        280,
+        320,
+        395,
+        560
+      ],
+      "keyboard": true,
+      "early_reopen": [
+        "plus",
+        "year"
+      ],
+      "rapid_round_trips": 10,
+      "reduced_motion": true,
+      "screenshot_sha256": "1c54f61ffaa6dbaaf5322c989373dcfcb08eeb9f6ac5874a2850ad7269c37a8c"
+    }
+  },
+  "chromium": "156.0.8078.4",
+  "scope": "Isolated CSS state, hit tests and paused transitions. A probe records upstream behavior, including unexpected hits. No FPS, screen reader or device testing."
+}

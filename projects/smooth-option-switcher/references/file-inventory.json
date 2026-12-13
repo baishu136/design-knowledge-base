@@ -1,0 +1,64 @@
+{
+  "files": [
+    {
+      "path": ".claude-plugin/marketplace.json",
+      "sha256": "5e056e7c8730e2a75b1a42cf9566e4e6b0cdce64a44c67c5f59eb2afd1e67716"
+    },
+    {
+      "path": ".claude-plugin/plugin.json",
+      "sha256": "28d20ea1fc6972894abebf9112915cb953ba238c0e107fee8b5a7c675c191b56"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "125f1b2dea708d1b0b80f7be53a442112c40826450719dfb199858cc3bd33cd3"
+    },
+    {
+      "path": "README.md",
+      "sha256": "b8f10f3bde9d2e24dce0f828215262d8064d0e634124203d6e45a9b1fb002584"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "5836c3c62cf7ecdfdae92ac3e5633f307a6a8da6a55ec4eeb01f79e10dc0e24f"
+    },
+    {
+      "path": "skills/smooth-option-switcher/agents/openai.yaml",
+      "sha256": "ffc3dbe34e1515932e08abc5fc55dace5c680a32ac532deecac57d9a1daad065"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/accessible.html",
+      "sha256": "969f599c5e65218a3604c852b1ac760786a38e84f3cd0c085e7304e245482dd4"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/example.html",
+      "sha256": "fea0832ac38c2f1fbf786ebd24f4f5a537cc9013e28244ea42fe64cf349824c2"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/production.css",
+      "sha256": "13298b10c7ca041174fe8739259d410d55ff0d5bfa7ffafd7f99a228e71e58f5"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/production.md",
+      "sha256": "b0c273e65b399952329f249b5131d9b19a9daa00cf0d727cff32b1faf43d17a7"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/README.md",
+      "sha256": "e19d23410cd9c7d3ae8594bbe76b46e0742a648b25c52b83445891fb517512e5"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "sha256": "332676c500f645ef4467ffdef7add9ffb24d787521a782b4c9b6ad495c1e5845"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/verification.md",
+      "sha256": "c28d6cfb88dc881d706a55ebe6fd6831e686a8888ecc2b1acf9f15f28e4b0dcb"
+    },
+    {
+      "path": "skills/smooth-option-switcher/scripts/verify.cjs",
+      "sha256": "205f516aae35a185d340e429f993a0248186302d97d56e33f703103890685ee4"
+    },
+    {
+      "path": "skills/smooth-option-switcher/SKILL.md",
+      "sha256": "58e3c0869f150661c7f17fad934db990370d1c13d358062afe64643a10184317"
+    }
+  ]
+}

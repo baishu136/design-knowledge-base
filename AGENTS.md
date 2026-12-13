@@ -21,7 +21,7 @@
 - inferred：代码之外的推断或静态性能风险；不能署为原作者明确意图。
 - unverified：尚未验证；不能因为其他资源通过而继承通过状态。
 - adapted：摘取/修改原行为或实现，保留来源和许可。
-- original-reimplementation：独立依据规格编写，仍需审查衍生关系；本轮示例均保守归为adapted。
+- original-reimplementation：独立依据规格编写，仍需审查衍生关系；中文分段选择器为独立示例，原四项目示例归为 adapted。
 
 ## 可调用例
 
@@ -30,6 +30,8 @@
 需求：沉浸阅读工具栏→mihon.animation.reader-bars，采用200ms slide+150ms fade；不得套用Mihon350ms面板时长。
 
 需求：桌面可调整侧栏→cherry-studio.component.resource-pane + animation.resource-pane，必须保留拖动0ms与隐藏inert策略。
+
+Web 双层选项可从 `smooth-option-switcher.component.plan-switcher` 进入。看 [运行记录](projects/smooth-option-switcher/references/browser-checks.md)和 [上游授权范围](projects/smooth-option-switcher/LICENSE-NOTES.md)。runtime-verified 说明实际执行的范围，可能同时存在已知失败。O/D/R/A 是上游提供的视频归源标记，P 指无障碍版增量。
 
 ## 更新约束
 

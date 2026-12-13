@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "id": "smooth-option-switcher.component.plan-switcher",
+  "name": "方案分段选择器",
+  "project": "smooth-option-switcher",
+  "purpose": "二选一方案，只有付费档需要周期。包含一个常驻的计费子组件。",
+  "structure": "两个原生单选组在前，外轨包含文字层与普通流滑块。左右各占一半，右侧叠放父标签与子组件。",
+  "parameters": "外框 395×52px，内距 3px，描边 1.5px，圆角 999px，主底黑、轨道近白。无障碍版视口左右合计预留 32px。",
+  "states": "默认 Free 和 Monthly。悬停仅显示指针，按下无独立缩放或选中逻辑，标签激活才改值。选 Premium 后主底向右。未定义禁用皮肤。参考版 hidden 无键盘焦点，无障碍版在 Free 或右容器显示蓝色焦点环。",
+  "api": "输入为 mode 和 version 两组 checked。输出是浏览器原生 change 和当前选中项，没有上游 JS 回调接口。示例无提交处理。",
+  "behavior": "Free 文色与主滑块同步起动。右侧标题消失，保留节点与周期。进入和退出均可重触发，层叠交接有短时误命中风险。",
+  "migration": "实现 selectPlan(plan) 并保持 rememberedCycle。主控应在子项消失前恢复焦点。每个实例隔离 radio 名和 label 引用。",
+  "minimal_usage": "初始 (free, monthly) → 激活右半区 → (premium, monthly) → 选择年付 → (premium, annual)",
+  "not_applicable": "不适合独立多选、网页链接导航、可换行选项集。禁用和错误态需由宿主实现。",
+  "sources": [
+    {
+      "path": "skills/smooth-option-switcher/references/example.html",
+      "symbol": "mode + version",
+      "line": 14,
+      "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+      "sha256": "fea0832ac38c2f1fbf786ebd24f4f5a537cc9013e28244ea42fe64cf349824c2",
+      "url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/example.html#L14"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/example.html",
+      "symbol": "visual wrapper",
+      "line": 19,
+      "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+      "sha256": "fea0832ac38c2f1fbf786ebd24f4f5a537cc9013e28244ea42fe64cf349824c2",
+      "url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/example.html#L19"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "symbol": ".btn-wrapper {",
+      "line": 19,
+      "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+      "sha256": "332676c500f645ef4467ffdef7add9ffb24d787521a782b4c9b6ad495c1e5845",
+      "url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/styles.css#L19"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "symbol": ".main-content {",
+      "line": 33,
+      "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+      "sha256": "332676c500f645ef4467ffdef7add9ffb24d787521a782b4c9b6ad495c1e5845",
+      "url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/styles.css#L33"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "symbol": "#premium:checked ~ .btn-wrapper {",
+      "line": 144,
+      "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+      "sha256": "332676c500f645ef4467ffdef7add9ffb24d787521a782b4c9b6ad495c1e5845",
+      "url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/styles.css#L144"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/accessible.html",
+      "symbol": "fieldset.switcher-field",
+      "line": 13,
+      "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+      "sha256": "969f599c5e65218a3604c852b1ac760786a38e84f3cd0c085e7304e245482dd4",
+      "url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/accessible.html#L13"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/production.css",
+      "symbol": "#free:focus-visible",
+      "line": 35,
+      "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+      "sha256": "13298b10c7ca041174fe8739259d410d55ff0d5bfa7ffafd7f99a228e71e58f5",
+      "url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/production.css#L35"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/production.css",
+      "symbol": "#free:checked ~ #monthly",
+      "line": 26,
+      "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+      "sha256": "13298b10c7ca041174fe8739259d410d55ff0d5bfa7ffafd7f99a228e71e58f5",
+      "url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/production.css#L26"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/production.md",
+      "symbol": "## Native controls and focus",
+      "line": 5,
+      "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+      "sha256": "b0c273e65b399952329f249b5131d9b19a9daa00cf0d727cff32b1faf43d17a7",
+      "url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/production.md#L5"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/production.md",
+      "symbol": "## Scoped instances and framework integration",
+      "line": 29,
+      "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+      "sha256": "b0c273e65b399952329f249b5131d9b19a9daa00cf0d727cff32b1faf43d17a7",
+      "url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/production.md#L29"
+    }
+  ],
+  "related_resources": [
+    "smooth-option-switcher.component.billing-menu",
+    "smooth-option-switcher.animation.primary-glide",
+    "smooth-option-switcher.animation.submenu-expand",
+    "smooth-option-switcher.example.nested-selector",
+    "smooth-option-switcher.reference.browser-checks"
+  ],
+  "verification": [
+    "source-verified",
+    "runtime-verified"
+  ],
+  "runtime_verified": true,
+  "dependencies": [
+    "HTML radio / label",
+    "CSS nesting",
+    ":checked ~",
+    "CSS Transitions"
+  ],
+  "license": "MIT (upstream original contributions only; video excerpts excluded)",
+  "runtime_scope": "无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。",
+  "runtime_evidence": "projects/smooth-option-switcher/references/browser-probe.json",
+  "runtime_result": "partial-with-known-hit-test-risk",
+  "keywords": [
+    "分段选择",
+    "选项切换",
+    "双层",
+    "计费",
+    "radio",
+    "segmented control",
+    "pricing",
+    "billing",
+    "toggle",
+    "selector",
+    "keyboard",
+    "reduced motion"
+  ],
+  "example_paths": [
+    "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html"
+  ]
+}

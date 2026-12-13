@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_on": "2026-11-16",
+  "generated_on": "2026-12-13",
   "projects": [
     {
       "id": "cherry-studio",
@@ -17,6 +17,10 @@
     {
       "id": "mihon",
       "manifest_path": "projects/mihon/manifest.json"
+    },
+    {
+      "id": "smooth-option-switcher",
+      "manifest_path": "projects/smooth-option-switcher/manifest.json"
     }
   ],
   "resources": [
@@ -622,7 +626,8 @@
       "documents": [
         "projects/cherry-studio/animations/smooth-scroll/examples/README.md",
         "projects/cherry-studio/animations/smooth-scroll/examples/example.json"
-      ]
+      ],
+      "runtime_scope": "Node numeric/lifecycle harness only; no visual verification"
     },
     {
       "id": "cherry-studio.design-language.colors",
@@ -1914,7 +1919,8 @@
       "documents": [
         "projects/cherry-studio-app/animations/foil-loader/examples/README.md",
         "projects/cherry-studio-app/animations/foil-loader/examples/example.json"
-      ]
+      ],
+      "runtime_scope": "Node numeric/lifecycle harness only; no visual verification"
     },
     {
       "id": "cherry-studio-app.example.menu-surface",
@@ -3334,7 +3340,8 @@
       "documents": [
         "projects/droiddeck/animations/focus-glide/examples/README.md",
         "projects/droiddeck/animations/focus-glide/examples/example.json"
-      ]
+      ],
+      "runtime_scope": "Node numeric/lifecycle harness only; no visual verification"
     },
     {
       "id": "droiddeck.example.hue-cycle",
@@ -5128,6 +5135,1033 @@
       ],
       "documents": [
         "projects/mihon/references/UPSTREAM-LICENSE.txt"
+      ]
+    },
+    {
+      "id": "smooth-option-switcher.project",
+      "project": "smooth-option-switcher",
+      "resource_type": "project",
+      "name": "smooth-option-switcher",
+      "description": "双层互斥选项与常驻滑块：方案切换时，右侧说明原位展开成计费周期。分析对象是 Agent Skill 随附的两份 Web 参考页。",
+      "keywords": [
+        "smooth",
+        "option",
+        "switcher",
+        "project",
+        "project",
+        "smooth-option-switcher"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML radio / label",
+        "CSS nesting",
+        ":checked ~",
+        "CSS Transitions"
+      ],
+      "doc_path": "projects/smooth-option-switcher/README.md",
+      "spec_path": "projects/smooth-option-switcher/manifest.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "verification": [
+        "source-verified",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/smooth-option-switcher/README.md",
+        "projects/smooth-option-switcher/manifest.json"
+      ],
+      "runtime_scope": "无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。"
+    },
+    {
+      "id": "smooth-option-switcher.animation.billing-glide",
+      "project": "smooth-option-switcher",
+      "resource_type": "animation",
+      "name": "月付与年付次滑块切换",
+      "description": "月付切到年付时浅色底块沿右半区横移，选中文字变黑，另一项转灰。主滑块保持不动。",
+      "keywords": [
+        "月付与年付次滑块切换",
+        "nested-indicator",
+        "smooth",
+        "option",
+        "switcher",
+        "animation",
+        "billing",
+        "glide",
+        "分段选择",
+        "选项切换",
+        "双层",
+        "计费",
+        "radio",
+        "segmented control",
+        "pricing",
+        "billing",
+        "toggle",
+        "selector",
+        "keyboard",
+        "reduced motion"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML radio / label",
+        "CSS nesting",
+        ":checked ~",
+        "CSS Transitions"
+      ],
+      "doc_path": "projects/smooth-option-switcher/animations/billing-glide/README.md",
+      "spec_path": "projects/smooth-option-switcher/animations/billing-glide/spec.json",
+      "example_paths": [
+        "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html"
+      ],
+      "related_resource_ids": [
+        "smooth-option-switcher.component.plan-switcher",
+        "smooth-option-switcher.component.billing-menu",
+        "smooth-option-switcher.example.nested-selector",
+        "smooth-option-switcher.reference.browser-checks",
+        "smooth-option-switcher.animation.primary-glide",
+        "smooth-option-switcher.animation.submenu-expand"
+      ],
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "verification": [
+        "source-verified",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/smooth-option-switcher/animations/billing-glide/implementation.md",
+        "projects/smooth-option-switcher/animations/billing-glide/README.md",
+        "projects/smooth-option-switcher/animations/billing-glide/source-reference.md",
+        "projects/smooth-option-switcher/animations/billing-glide/spec.json"
+      ],
+      "runtime_scope": "无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。"
+    },
+    {
+      "id": "smooth-option-switcher.animation.primary-glide",
+      "project": "smooth-option-switcher",
+      "resource_type": "animation",
+      "name": "主滑块平移与 Free 文字变色",
+      "description": "选中 Premium 时，主滑块向右移动自身宽度，Free 文字先变灰。返回时反向移动。",
+      "keywords": [
+        "主滑块平移与 Free 文字变色",
+        "selection-indicator",
+        "smooth",
+        "option",
+        "switcher",
+        "animation",
+        "primary",
+        "glide",
+        "分段选择",
+        "选项切换",
+        "双层",
+        "计费",
+        "radio",
+        "segmented control",
+        "pricing",
+        "billing",
+        "toggle",
+        "selector",
+        "keyboard",
+        "reduced motion"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML radio / label",
+        "CSS nesting",
+        ":checked ~",
+        "CSS Transitions"
+      ],
+      "doc_path": "projects/smooth-option-switcher/animations/primary-glide/README.md",
+      "spec_path": "projects/smooth-option-switcher/animations/primary-glide/spec.json",
+      "example_paths": [
+        "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html"
+      ],
+      "related_resource_ids": [
+        "smooth-option-switcher.component.plan-switcher",
+        "smooth-option-switcher.component.billing-menu",
+        "smooth-option-switcher.example.nested-selector",
+        "smooth-option-switcher.reference.browser-checks",
+        "smooth-option-switcher.animation.submenu-expand",
+        "smooth-option-switcher.animation.billing-glide"
+      ],
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "verification": [
+        "source-verified",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/smooth-option-switcher/animations/primary-glide/implementation.md",
+        "projects/smooth-option-switcher/animations/primary-glide/README.md",
+        "projects/smooth-option-switcher/animations/primary-glide/source-reference.md",
+        "projects/smooth-option-switcher/animations/primary-glide/spec.json"
+      ],
+      "runtime_scope": "无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。"
+    },
+    {
+      "id": "smooth-option-switcher.animation.submenu-expand",
+      "project": "smooth-option-switcher",
+      "resource_type": "animation",
+      "name": "计费子菜单原位展开与标题退场",
+      "description": "Premium 标题向下缩小并淡出，紧凑预览扩成可选的月付与年付，分隔点消失，浅色次滑块出现。",
+      "keywords": [
+        "计费子菜单原位展开与标题退场",
+        "nested-reveal",
+        "smooth",
+        "option",
+        "switcher",
+        "animation",
+        "submenu",
+        "expand",
+        "分段选择",
+        "选项切换",
+        "双层",
+        "计费",
+        "radio",
+        "segmented control",
+        "pricing",
+        "billing",
+        "toggle",
+        "selector",
+        "keyboard",
+        "reduced motion"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML radio / label",
+        "CSS nesting",
+        ":checked ~",
+        "CSS Transitions"
+      ],
+      "doc_path": "projects/smooth-option-switcher/animations/submenu-expand/README.md",
+      "spec_path": "projects/smooth-option-switcher/animations/submenu-expand/spec.json",
+      "example_paths": [
+        "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html"
+      ],
+      "related_resource_ids": [
+        "smooth-option-switcher.component.plan-switcher",
+        "smooth-option-switcher.component.billing-menu",
+        "smooth-option-switcher.example.nested-selector",
+        "smooth-option-switcher.reference.browser-checks",
+        "smooth-option-switcher.animation.primary-glide",
+        "smooth-option-switcher.animation.billing-glide"
+      ],
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "verification": [
+        "source-verified",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/smooth-option-switcher/animations/submenu-expand/implementation.md",
+        "projects/smooth-option-switcher/animations/submenu-expand/README.md",
+        "projects/smooth-option-switcher/animations/submenu-expand/source-reference.md",
+        "projects/smooth-option-switcher/animations/submenu-expand/spec.json"
+      ],
+      "runtime_scope": "无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。"
+    },
+    {
+      "id": "smooth-option-switcher.component.billing-menu",
+      "project": "smooth-option-switcher",
+      "resource_type": "component",
+      "name": "计费周期子选择器",
+      "description": "依附于 Premium 的月付和年付选择，收起时保留当前值并作为预览。",
+      "keywords": [
+        "计费周期子选择器",
+        "component",
+        "smooth",
+        "option",
+        "switcher",
+        "component",
+        "billing",
+        "menu",
+        "分段选择",
+        "选项切换",
+        "双层",
+        "计费",
+        "radio",
+        "segmented control",
+        "pricing",
+        "billing",
+        "toggle",
+        "selector",
+        "keyboard",
+        "reduced motion"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML radio / label",
+        "CSS nesting",
+        ":checked ~",
+        "CSS Transitions"
+      ],
+      "doc_path": "projects/smooth-option-switcher/components/billing-menu/README.md",
+      "spec_path": "projects/smooth-option-switcher/components/billing-menu/spec.json",
+      "example_paths": [
+        "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html"
+      ],
+      "related_resource_ids": [
+        "smooth-option-switcher.component.plan-switcher",
+        "smooth-option-switcher.animation.billing-glide",
+        "smooth-option-switcher.animation.submenu-expand",
+        "smooth-option-switcher.example.nested-selector",
+        "smooth-option-switcher.reference.browser-checks"
+      ],
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "verification": [
+        "source-verified",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/smooth-option-switcher/components/billing-menu/README.md",
+        "projects/smooth-option-switcher/components/billing-menu/spec.json"
+      ],
+      "runtime_scope": "无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。"
+    },
+    {
+      "id": "smooth-option-switcher.component.plan-switcher",
+      "project": "smooth-option-switcher",
+      "resource_type": "component",
+      "name": "方案分段选择器",
+      "description": "二选一方案，只有付费档需要周期。包含一个常驻的计费子组件。",
+      "keywords": [
+        "方案分段选择器",
+        "component",
+        "smooth",
+        "option",
+        "switcher",
+        "component",
+        "plan",
+        "switcher",
+        "分段选择",
+        "选项切换",
+        "双层",
+        "计费",
+        "radio",
+        "segmented control",
+        "pricing",
+        "billing",
+        "toggle",
+        "selector",
+        "keyboard",
+        "reduced motion"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML radio / label",
+        "CSS nesting",
+        ":checked ~",
+        "CSS Transitions"
+      ],
+      "doc_path": "projects/smooth-option-switcher/components/plan-switcher/README.md",
+      "spec_path": "projects/smooth-option-switcher/components/plan-switcher/spec.json",
+      "example_paths": [
+        "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html"
+      ],
+      "related_resource_ids": [
+        "smooth-option-switcher.component.billing-menu",
+        "smooth-option-switcher.animation.primary-glide",
+        "smooth-option-switcher.animation.submenu-expand",
+        "smooth-option-switcher.example.nested-selector",
+        "smooth-option-switcher.reference.browser-checks"
+      ],
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "verification": [
+        "source-verified",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/smooth-option-switcher/components/plan-switcher/README.md",
+        "projects/smooth-option-switcher/components/plan-switcher/spec.json"
+      ],
+      "runtime_scope": "无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。"
+    },
+    {
+      "id": "smooth-option-switcher.example.nested-selector",
+      "project": "smooth-option-switcher",
+      "resource_type": "example",
+      "name": "双层分段选择器中文示例",
+      "description": "Grid、:has()、两个伪元素和 transform，立即切换点击权限，独立配色与时长，省略分隔点。",
+      "keywords": [
+        "smooth",
+        "option",
+        "switcher",
+        "example",
+        "nested",
+        "selector",
+        "example",
+        "双层分段选择器中文示例"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML radio / label",
+        "CSS nesting",
+        ":checked ~",
+        "CSS Transitions"
+      ],
+      "doc_path": "projects/smooth-option-switcher/animations/primary-glide/examples/README.md",
+      "spec_path": "projects/smooth-option-switcher/animations/primary-glide/examples/example.json",
+      "example_paths": [
+        "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html"
+      ],
+      "related_resource_ids": [
+        "smooth-option-switcher.animation.primary-glide",
+        "smooth-option-switcher.animation.submenu-expand",
+        "smooth-option-switcher.animation.billing-glide",
+        "smooth-option-switcher.reference.browser-checks"
+      ],
+      "license": "Independent example. No separate license grant. See LICENSE-NOTES.md for upstream scope.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/smooth-option-switcher/animations/primary-glide/examples/README.md",
+        "projects/smooth-option-switcher/animations/primary-glide/examples/example.json",
+        "projects/smooth-option-switcher/animations/primary-glide/examples/annual.png"
+      ],
+      "runtime_scope": "无头 Chromium 156，四种视口横向溢出、键盘、焦点、快速反向、偏好减少动态和终态截图。未做多浏览器或真机测量。"
+    },
+    {
+      "id": "smooth-option-switcher.design-language.colors",
+      "project": "smooth-option-switcher",
+      "resource_type": "design-language",
+      "name": "colors",
+      "description": "smooth-option-switcher / design-language / colors",
+      "keywords": [
+        "smooth",
+        "option",
+        "switcher",
+        "design",
+        "language",
+        "colors",
+        "design-language",
+        "colors"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML radio / label",
+        "CSS nesting",
+        ":checked ~",
+        "CSS Transitions"
+      ],
+      "doc_path": "projects/smooth-option-switcher/design-language/colors.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/smooth-option-switcher/design-language/colors.md"
+      ]
+    },
+    {
+      "id": "smooth-option-switcher.design-language.icons",
+      "project": "smooth-option-switcher",
+      "resource_type": "design-language",
+      "name": "icons",
+      "description": "smooth-option-switcher / design-language / icons",
+      "keywords": [
+        "smooth",
+        "option",
+        "switcher",
+        "design",
+        "language",
+        "icons",
+        "design-language",
+        "icons"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML radio / label",
+        "CSS nesting",
+        ":checked ~",
+        "CSS Transitions"
+      ],
+      "doc_path": "projects/smooth-option-switcher/design-language/icons.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/smooth-option-switcher/design-language/icons.md"
+      ]
+    },
+    {
+      "id": "smooth-option-switcher.design-language.layout",
+      "project": "smooth-option-switcher",
+      "resource_type": "design-language",
+      "name": "layout",
+      "description": "smooth-option-switcher / design-language / layout",
+      "keywords": [
+        "smooth",
+        "option",
+        "switcher",
+        "design",
+        "language",
+        "layout",
+        "design-language",
+        "layout"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML radio / label",
+        "CSS nesting",
+        ":checked ~",
+        "CSS Transitions"
+      ],
+      "doc_path": "projects/smooth-option-switcher/design-language/layout.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/smooth-option-switcher/design-language/layout.md"
+      ]
+    },
+    {
+      "id": "smooth-option-switcher.design-language.materials",
+      "project": "smooth-option-switcher",
+      "resource_type": "design-language",
+      "name": "materials",
+      "description": "smooth-option-switcher / design-language / materials",
+      "keywords": [
+        "smooth",
+        "option",
+        "switcher",
+        "design",
+        "language",
+        "materials",
+        "design-language",
+        "materials"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML radio / label",
+        "CSS nesting",
+        ":checked ~",
+        "CSS Transitions"
+      ],
+      "doc_path": "projects/smooth-option-switcher/design-language/materials.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/smooth-option-switcher/design-language/materials.md"
+      ]
+    },
+    {
+      "id": "smooth-option-switcher.design-language.overview",
+      "project": "smooth-option-switcher",
+      "resource_type": "design-language",
+      "name": "overview",
+      "description": "smooth-option-switcher / design-language / overview",
+      "keywords": [
+        "smooth",
+        "option",
+        "switcher",
+        "design",
+        "language",
+        "overview",
+        "design-language",
+        "overview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML radio / label",
+        "CSS nesting",
+        ":checked ~",
+        "CSS Transitions"
+      ],
+      "doc_path": "projects/smooth-option-switcher/design-language/overview.md",
+      "spec_path": "projects/smooth-option-switcher/design-language/tokens.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/smooth-option-switcher/design-language/overview.md"
+      ]
+    },
+    {
+      "id": "smooth-option-switcher.design-language.spacing",
+      "project": "smooth-option-switcher",
+      "resource_type": "design-language",
+      "name": "spacing",
+      "description": "smooth-option-switcher / design-language / spacing",
+      "keywords": [
+        "smooth",
+        "option",
+        "switcher",
+        "design",
+        "language",
+        "spacing",
+        "design-language",
+        "spacing"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML radio / label",
+        "CSS nesting",
+        ":checked ~",
+        "CSS Transitions"
+      ],
+      "doc_path": "projects/smooth-option-switcher/design-language/spacing.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/smooth-option-switcher/design-language/spacing.md"
+      ]
+    },
+    {
+      "id": "smooth-option-switcher.design-language.typography",
+      "project": "smooth-option-switcher",
+      "resource_type": "design-language",
+      "name": "typography",
+      "description": "smooth-option-switcher / design-language / typography",
+      "keywords": [
+        "smooth",
+        "option",
+        "switcher",
+        "design",
+        "language",
+        "typography",
+        "design-language",
+        "typography"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML radio / label",
+        "CSS nesting",
+        ":checked ~",
+        "CSS Transitions"
+      ],
+      "doc_path": "projects/smooth-option-switcher/design-language/typography.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/smooth-option-switcher/design-language/typography.md"
+      ]
+    },
+    {
+      "id": "smooth-option-switcher.architecture.overview",
+      "project": "smooth-option-switcher",
+      "resource_type": "architecture",
+      "name": "overview",
+      "description": "smooth-option-switcher / architecture / overview",
+      "keywords": [
+        "smooth",
+        "option",
+        "switcher",
+        "architecture",
+        "overview",
+        "architecture",
+        "overview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML radio / label",
+        "CSS nesting",
+        ":checked ~",
+        "CSS Transitions"
+      ],
+      "doc_path": "projects/smooth-option-switcher/architecture/overview.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/smooth-option-switcher/architecture/overview.md"
+      ]
+    },
+    {
+      "id": "smooth-option-switcher.interactions.overview",
+      "project": "smooth-option-switcher",
+      "resource_type": "interaction",
+      "name": "overview",
+      "description": "smooth-option-switcher / interactions / overview",
+      "keywords": [
+        "smooth",
+        "option",
+        "switcher",
+        "interactions",
+        "overview",
+        "interaction",
+        "overview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML radio / label",
+        "CSS nesting",
+        ":checked ~",
+        "CSS Transitions"
+      ],
+      "doc_path": "projects/smooth-option-switcher/interactions/overview.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/smooth-option-switcher/interactions/overview.md"
+      ]
+    },
+    {
+      "id": "smooth-option-switcher.reference.license-notes",
+      "project": "smooth-option-switcher",
+      "resource_type": "reference",
+      "name": "LICENSE-NOTES.md",
+      "description": "smooth-option-switcher LICENSE-NOTES.md",
+      "keywords": [
+        "smooth",
+        "option",
+        "switcher",
+        "reference",
+        "license",
+        "notes",
+        "reference",
+        "LICENSE-NOTES.md"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML radio / label",
+        "CSS nesting",
+        ":checked ~",
+        "CSS Transitions"
+      ],
+      "doc_path": "projects/smooth-option-switcher/LICENSE-NOTES.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/smooth-option-switcher/LICENSE-NOTES.md"
+      ]
+    },
+    {
+      "id": "smooth-option-switcher.reference.backlog",
+      "project": "smooth-option-switcher",
+      "resource_type": "reference",
+      "name": "BACKLOG.md",
+      "description": "smooth-option-switcher BACKLOG.md",
+      "keywords": [
+        "smooth",
+        "option",
+        "switcher",
+        "reference",
+        "backlog",
+        "reference",
+        "BACKLOG.md"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML radio / label",
+        "CSS nesting",
+        ":checked ~",
+        "CSS Transitions"
+      ],
+      "doc_path": "projects/smooth-option-switcher/BACKLOG.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/smooth-option-switcher/BACKLOG.md"
+      ]
+    },
+    {
+      "id": "smooth-option-switcher.reference.source-map",
+      "project": "smooth-option-switcher",
+      "resource_type": "reference",
+      "name": "source-map.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "smooth",
+        "option",
+        "switcher",
+        "reference",
+        "source",
+        "map",
+        "reference",
+        "source-map.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML radio / label",
+        "CSS nesting",
+        ":checked ~",
+        "CSS Transitions"
+      ],
+      "doc_path": "projects/smooth-option-switcher/references/source-map.json",
+      "spec_path": "projects/smooth-option-switcher/references/source-map.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/smooth-option-switcher/references/source-map.json"
+      ]
+    },
+    {
+      "id": "smooth-option-switcher.reference.animation-discovery",
+      "project": "smooth-option-switcher",
+      "resource_type": "reference",
+      "name": "animation-discovery.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "smooth",
+        "option",
+        "switcher",
+        "reference",
+        "animation",
+        "discovery",
+        "reference",
+        "animation-discovery.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML radio / label",
+        "CSS nesting",
+        ":checked ~",
+        "CSS Transitions"
+      ],
+      "doc_path": "projects/smooth-option-switcher/references/animation-discovery.json",
+      "spec_path": "projects/smooth-option-switcher/references/animation-discovery.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "verification": [
+        "unverified"
+      ],
+      "documents": [
+        "projects/smooth-option-switcher/references/animation-discovery.json"
+      ]
+    },
+    {
+      "id": "smooth-option-switcher.reference.file-inventory",
+      "project": "smooth-option-switcher",
+      "resource_type": "reference",
+      "name": "file-inventory.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "smooth",
+        "option",
+        "switcher",
+        "reference",
+        "file",
+        "inventory",
+        "reference",
+        "file-inventory.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML radio / label",
+        "CSS nesting",
+        ":checked ~",
+        "CSS Transitions"
+      ],
+      "doc_path": "projects/smooth-option-switcher/references/file-inventory.json",
+      "spec_path": "projects/smooth-option-switcher/references/file-inventory.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/smooth-option-switcher/references/file-inventory.json"
+      ]
+    },
+    {
+      "id": "smooth-option-switcher.reference.browser-checks",
+      "project": "smooth-option-switcher",
+      "resource_type": "reference",
+      "name": "浏览器验证与快速切换误命中",
+      "description": "无头 Chromium 的中间帧、层叠点击、键盘及减少动态实验",
+      "keywords": [
+        "smooth",
+        "option",
+        "switcher",
+        "reference",
+        "browser",
+        "checks",
+        "reference",
+        "浏览器验证与快速切换误命中"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML radio / label",
+        "CSS nesting",
+        ":checked ~",
+        "CSS Transitions"
+      ],
+      "doc_path": "projects/smooth-option-switcher/references/browser-checks.md",
+      "spec_path": "projects/smooth-option-switcher/references/browser-probe.json",
+      "example_paths": [
+        "tools/check-switcher.cjs"
+      ],
+      "related_resource_ids": [
+        "smooth-option-switcher.animation.submenu-expand",
+        "smooth-option-switcher.example.nested-selector"
+      ],
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "verification": [
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/smooth-option-switcher/references/browser-checks.md",
+        "projects/smooth-option-switcher/references/browser-probe.json"
+      ],
+      "runtime_scope": "无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。"
+    },
+    {
+      "id": "smooth-option-switcher.reference.acquisition",
+      "project": "smooth-option-switcher",
+      "resource_type": "reference",
+      "name": "acquisition.json",
+      "description": "来源获取与许可原文",
+      "keywords": [
+        "smooth",
+        "option",
+        "switcher",
+        "reference",
+        "acquisition",
+        "reference",
+        "acquisition.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML radio / label",
+        "CSS nesting",
+        ":checked ~",
+        "CSS Transitions"
+      ],
+      "doc_path": "projects/smooth-option-switcher/references/acquisition.json",
+      "spec_path": "projects/smooth-option-switcher/references/acquisition.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/smooth-option-switcher/references/acquisition.json"
+      ]
+    },
+    {
+      "id": "smooth-option-switcher.reference.UPSTREAM-LICENSE",
+      "project": "smooth-option-switcher",
+      "resource_type": "reference",
+      "name": "UPSTREAM-LICENSE.txt",
+      "description": "来源获取与许可原文",
+      "keywords": [
+        "smooth",
+        "option",
+        "switcher",
+        "reference",
+        "UPSTREAM",
+        "LICENSE",
+        "reference",
+        "UPSTREAM-LICENSE.txt"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML radio / label",
+        "CSS nesting",
+        ":checked ~",
+        "CSS Transitions"
+      ],
+      "doc_path": "projects/smooth-option-switcher/references/UPSTREAM-LICENSE.txt",
+      "spec_path": "projects/smooth-option-switcher/references/UPSTREAM-LICENSE.txt",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/smooth-option-switcher/references/UPSTREAM-LICENSE.txt"
       ]
     },
     {

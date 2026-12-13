@@ -237,5 +237,77 @@
       "第三方组件的未追溯默认动效不能当作项目 Token"
     ],
     "backlog": "BACKLOG.md"
+  },
+  {
+    "schema_version": "1.0",
+    "id": "smooth-option-switcher",
+    "name": "Smooth Option Switcher",
+    "description": "双层互斥选项与常驻滑块：方案切换时，右侧说明原位展开成计费周期。分析对象是 Agent Skill 随附的两份 Web 参考页。",
+    "repository": "https://github.com/zhoulinhua0-star/smooth-option-switcher",
+    "branch": "main",
+    "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+    "version": "1.0.0",
+    "analysis_date": "2026-12-13",
+    "platforms": [
+      "Web"
+    ],
+    "stack": [
+      "HTML radio / label",
+      "CSS nesting",
+      ":checked ~",
+      "CSS Transitions"
+    ],
+    "source_directories": {
+      "ui": [
+        "skills/smooth-option-switcher/references/example.html",
+        "skills/smooth-option-switcher/references/accessible.html"
+      ],
+      "themes": [
+        "skills/smooth-option-switcher/references/styles.css",
+        "skills/smooth-option-switcher/references/production.css"
+      ],
+      "motion": [
+        "skills/smooth-option-switcher/references/styles.css",
+        "skills/smooth-option-switcher/references/production.css"
+      ],
+      "guidance": [
+        "skills/smooth-option-switcher/SKILL.md",
+        "skills/smooth-option-switcher/references/README.md",
+        "skills/smooth-option-switcher/references/production.md"
+      ],
+      "tests": [
+        "skills/smooth-option-switcher/scripts/verify.cjs"
+      ]
+    },
+    "source_snapshot": "source-repositories/smooth-option-switcher-190a9fca0dca",
+    "license": "MIT (upstream original contributions only; video excerpts excluded)",
+    "coverage": {
+      "status": "reference-pages-tested-with-limitations",
+      "scanned_text_files": 15,
+      "discovery_hits": 79,
+      "components": 2,
+      "animations": 3,
+      "original_app_runtime": true
+    },
+    "design_features": "双层互斥选项与常驻滑块：方案切换时，右侧说明原位展开成计费周期。分析对象是 Agent Skill 随附的两份 Web 参考页。",
+    "verification": [
+      "source-verified",
+      "runtime-verified"
+    ],
+    "runtime_verified": true,
+    "not_portable": [
+      "视频还原片段没有获得额外 MIT 授权",
+      "hidden 单选框、固定 ID 与 name、演示页的低对比色和全局样式",
+      "过渡中的 z-index 不宜兼任点击权限开关"
+    ],
+    "backlog": "BACKLOG.md",
+    "version_source": ".claude-plugin/plugin.json",
+    "runtime_evidence": "references/browser-probe.json",
+    "priority_modules": [
+      "plan-switcher",
+      "submenu-expand",
+      "billing-glide"
+    ],
+    "runtime_scope": "无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。"
   }
 ]

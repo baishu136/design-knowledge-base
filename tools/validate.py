@@ -4,6 +4,7 @@ Only reads upstream files; writes knowledge-base VALIDATION.md and validation-re
 from pathlib import Path
 from urllib.parse import unquote
 import json, re, hashlib, subprocess, sys
+from build import DATE
 
 ROOT=Path(__file__).resolve().parents[1]
 WORK=ROOT.parent
@@ -51,6 +52,8 @@ for r in catalog['resources']:
         check(not Path(target).is_absolute() and '\\' not in target and '..' not in Path(target).parts,'Unsafe catalog path '+target)
         check((ROOT/target).is_file(),'Missing catalog path '+target);indexed.add(target)
     for rid in r['related_resource_ids']:check(rid in ids,'Missing related ID '+rid)
+    if 'runtime-verified' in r['verification']:
+        check(bool(r.get('runtime_scope')), 'Missing runtime scope '+r['id'])
     if r['spec_path'] and r['resource_type'] in ['animation','component','example']:
         check(load(ROOT/r['spec_path'])['id']==r['id'],'ID differs from spec '+r['id'])
 for f in ROOT.rglob('*.md'):
@@ -136,6 +139,27 @@ bindings=[
  ('droiddeck','session-activity','app/src/main/res/anim/session_rise.xml',r'android:duration="(380)"','timing.duration_ms.enter'),
  ('droiddeck','session-activity','app/src/main/res/anim/session_sink.xml',r'android:duration="(320)"','timing.duration_ms.exit'),
 ]
+switch='smooth-option-switcher'
+css='skills/'+switch+'/references/styles.css'
+for slug,pattern,pointer,scale in [
+    ('primary-glide',r'(?s)\.slider \{.*?width: (50)%','properties.width_content_pct',1),
+    ('primary-glide',r'\.slider \{ transform: translateX\((100)%','end_state.translate_x_self_pct',1),
+    ('primary-glide',r'(?s)\.slider \{.*?transition: (0\.5)s','timing.duration_ms.slider',1000),
+    ('primary-glide',r'(?s)\.free-wrapper \{.*?transition: (0\.1)s','timing.duration_ms.free_text',1000),
+    ('submenu-expand',r'(?s)\.premium \{.*?transition: (0\.3)s','timing.duration_ms.title',1000),
+    ('submenu-expand',r'(?s)\.version-menu \{.*?transition: (0\.5)s','timing.duration_ms.menu',1000),
+    ('submenu-expand',r'(?s)\.version-menu \{.*?z-index: (150);','properties.menu_z',1),
+    ('submenu-expand',r'(?s)\.premium \{.*?z-index: (200);','start_state.title_z',1),
+    ('submenu-expand',r'translateY\((10)px\)','end_state.title_y_px',1),
+    ('submenu-expand',r'gap: (8)px;','start_state.gap_px',1),
+    ('submenu-expand',r'scale\((0\.6)\)','start_state.menu_scale',1),
+    ('billing-glide',r'(?s)\.menu-slider \{.*?transition: (0\.5)s','timing.duration_ms.left',1000),
+    ('billing-glide',r'(?s)\.menu-slider \{.*?width: (48)%','properties.width_pct',1),
+    ('billing-glide',r'(?s)\.menu-slider \{.*?left: (2)%','start_state.left_pct',1),
+    ('billing-glide',r'\.menu-slider \{ left: (50)%','end_state.left_pct',1),
+    ('billing-glide',r'(?s)#monthly:checked.*?transition: (0\.5)s','timing.duration_ms.selected_text',1000),
+]:
+    bindings.append((switch,slug,css,pattern,pointer,scale))
 evidence=[]
 for binding in bindings:
     pid,slug,path,pattern,pointer,*factor=binding
@@ -147,7 +171,7 @@ for binding in bindings:
     for k in pointer.split('.'):actual=actual[int(k)] if isinstance(actual,list) else actual[k]
     expected=float(match.group(1))*(factor[0] if factor else 1)
     check(actual==expected,'Parameter differs '+pid+'/'+slug+'/'+pointer)
-    evidence.append(dict(project=pid,animation=slug,source_path=path,line=source[:match.start()].count('\n')+1,pattern=pattern,spec_pointer=pointer,value=actual))
+    evidence.append(dict(project=pid,animation=slug,source_path=path,line=source[:match.start(1)].count('\n')+1,pattern=pattern,spec_pointer=pointer,value=actual))
 # Check delegated values were not filled with guessed numbers.
 for pid,slug in [('mihon','shared-axis-navigation'),('cherry-studio-app','image-zoom'),('cherry-studio-app','native-bottom-sheet'),('cherry-studio','smooth-scroll')]:
     spec=load(ROOT/f'projects/{pid}/animations/{slug}/spec.json')
@@ -167,15 +191,49 @@ checks['droiddeck_example_harness']=json.loads(droid_runtime.stdout) if droid_ru
 skill_runtime=subprocess.run([sys.executable,'-X','utf8',str(ROOT/'tools/check-skill.py')],capture_output=True,text=True,encoding='utf-8')
 check(skill_runtime.returncode==0,'Skill behavior checks failed: '+skill_runtime.stderr)
 checks['skill_behavior']=json.loads(skill_runtime.stdout) if skill_runtime.returncode==0 else skill_runtime.stdout
-for f in ROOT.glob('projects/*/animations/*/spec.json'):check(load(f)['runtime_verified'] is False,'Unexpected original app runtime claim '+str(f))
+# Check recorded Chromium evidence against the exact inputs. Never start a browser or execute
+# third-party tests in this offline audit. The capture is opt-in via check-switcher.cjs.
+web_root=ROOT/'projects'/switch
+probe=load(web_root/'references/browser-probe.json')
+upstream=WORK/manifests[switch]['source_snapshot']
+example_dir=web_root/'animations/primary-glide/examples'
+check(probe['commit']==manifests[switch]['commit'],'Browser capture commit mismatch')
+def verify_digest(path,expected):
+    check(path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest()==expected,'Stale browser evidence: '+path.name)
+check(set(probe['input_sha256'])=={'styles.css','production.css','example.html','accessible.html'},'Unexpected browser inputs')
+for name,digest in probe['input_sha256'].items():
+    verify_digest((upstream/css).parent/name,digest)
+verify_digest(ROOT/'tools/check-switcher.cjs',probe['probe_sha256'])
+verify_digest(example_dir/'switcher.html',probe['example_sha256'])
+observed=probe['observations']
+verify_digest(example_dir/'annual.png',observed['reimplementation']['screenshot_sha256'])
+check(observed['collapse']['at_25ms']==['free','monthly'],'Recheck the documented early-hit observation')
+check(observed['canonical']['normal_reopen']==['premium','annual'],'Recheck stable reopening')
+check(observed['accessible']['midflight_reduce'] and observed['accessible']['keyboard'],'Keyboard/reduced motion observation missing')
+check(observed['reimplementation']['early_reopen']==['plus','year'],'Example did not preserve annual choice')
+acquisition=load(web_root/'references/acquisition.json')
+for name,digest in acquisition['binary_sha256'].items():
+    verify_digest(upstream/name,digest)
+check(acquisition['commit']==probe['commit'],'Acquisition and runtime evidence differ')
+checks['web_recorded_evidence']=dict(browser=probe['chromium'],mode='saved capture, hashes verified; no browser rerun',known_issue='rapid switch hit testing',example_round_trips=observed['reimplementation']['rapid_round_trips'])
+warnings.append('Upstream rapid round-trip assertion failed once in three runs. See projects/smooth-option-switcher/references/browser-checks.md.')
+for kind in ['components','animations']:
+    for f in ROOT.glob('projects/*/'+kind+'/*/spec.json'):
+        spec=load(f)
+        check(spec['runtime_verified']==(spec['project']==switch),'Unexpected runtime claim '+str(f))
+        if spec['runtime_verified']:
+            check(bool(spec['runtime_scope']) and ROOT/spec['runtime_evidence']==web_root/'references/browser-probe.json','Missing evidence '+str(f))
+            if kind=='animations':
+                curves=re.findall(r'cubic-bezier[(]([0-9., ]+)[)]',(upstream/css).read_text(encoding='utf8'))
+                check(bool(curves) and all([float(v) for v in c.split(',')]==spec['timing']['easing']['parameters'] for c in curves),'Easing mismatch '+str(f))
 for f in ROOT.glob('projects/*/animations/*/examples/example.json'):
-    ex=load(f);check(not ex['visual_runtime_verified'],'Unexpected visual runtime claim '+str(f))
+    ex=load(f);check(ex['visual_runtime_verified']==(f.parent==example_dir),'Unexpected visual runtime claim '+str(f))
     for name in ex['files']:check((f.parent/name).is_file(),'Missing example file '+name)
 
-result=dict(date='2026-11-16',status='passed' if not errors else 'failed',checks=checks,errors=errors,warnings=warnings,parameter_evidence=evidence,limits=['No upstream application runtime','No visual verification','Native examples not compiled','JSON Schema supported-keyword subset only','Static performance analysis only'])
+result=dict(date=DATE,status='passed' if not errors else 'failed',checks=checks,errors=errors,warnings=warnings,parameter_evidence=evidence,limits=['Only switcher reference HTML pages and independent HTML example tested in Chromium. No full app runtime','Rapid upstream switching unreliable','Native examples not compiled','JSON Schema supported-keyword subset only','Static performance analysis only'])
 (ROOT/'validation-results.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 report='# 最终审计与验证\n\n状态：'+result['status']+'。\n\n'+ '\n'.join(f'- {k}：`{json.dumps(v,ensure_ascii=False)}`' for k,v in checks.items())
-report+='\n\n## 审计边界\n\nJSON可解析、声明Schema子集、ID唯一、关联ID、索引路径、Markdown链接、来源Commit/行范围/SHA256、全部支持文本文件快照哈希、Mihon干净工作树、组件/动画数量、参数证据绑定与未知值防猜测均被检查。源码参数证据记录于validation-results.json。\n\n原项目未运行；Node运行3个移植内核（scroll controller、loader clock、DroidDeck单边spring），模拟多刷新步长不是实际设备FPS测试。没有截图、录屏、原生编译、GPU或FPS测试。对性能和设计意图的解释是静态分析，不是实测或官方承诺。\n\n所有原项目动画runtime_verified=false；原生和React视觉例仍unverified。静态成功不提升它们的状态。\n'
+report+='\n\n## 审计边界\n\nJSON可解析、声明Schema子集、ID唯一、关联ID、索引路径、Markdown链接、来源Commit/行范围/SHA256、全部支持文本文件快照哈希、Mihon干净工作树、组件/动画数量、参数证据绑定与未知值防猜测均被检查。源码参数证据记录于validation-results.json。\n\n前四个应用未运行。Node 运行 3 个移植内核（scroll controller、loader clock、DroidDeck单边spring），模拟多刷新步长不是实际设备FPS测试。未进行原生编译、GPU 或 FPS 测量。对性能和设计意图的解释是静态分析，不是实测或官方承诺。\n\n## 浏览器专项与已知失败\n\nSmooth Option Switcher 两份参考页和独立示例经无头 Chromium 单独运行。本审计只核对留档哈希和观测值。上游快速往返断言三次有一次失败，收起期间存在点击旧标签的风险。[证据与复现](projects/smooth-option-switcher/references/browser-checks.md)。审计通过不代表该问题消失。其余原生和 React 视觉示例仍未运行。\n'
 if errors:report+='\n## 失败\n\n'+'\n'.join('- '+e for e in errors)
 (ROOT/'VALIDATION.md').write_text(report,encoding='utf-8')
 print(json.dumps({'status':result['status'],'checks':checks,'errors':errors[:30]},ensure_ascii=False))

@@ -18,6 +18,8 @@ DroidDeck补充：[PageFlood](../../projects/droiddeck/animations/page-flood/REA
 | 保留速度的多边焦点 | [FocusGlide](../../projects/droiddeck/animations/focus-glide/README.md) | leading/trailing参数、重定向速度、窗口坐标与scale0最终焦点 |
 | 覆盖即交接 | [LaunchFlood](../../projects/droiddeck/animations/launch-flood/README.md) | onCovered在四边首次触达后通知，不等待spring稳定；输入门闩只限交接 |
 | 多轨面板错峰 | [LiftHero](../../projects/droiddeck/animations/lift-sheet/README.md) | 普通open55ms错峰与拖后35ms分开，手势阈值含起始态滞回 |
+| 双层选中指示器 | [主平移](../../projects/smooth-option-switcher/animations/primary-glide/README.md)与[次轨定位](../../projects/smooth-option-switcher/animations/billing-glide/README.md) | 主层平移自身宽度，次层相对父级插值 left。等分时优先保留稳定节点。DroidDeck 的 [ChipGlide](../../projects/droiddeck/animations/chip-glide/README.md) 另有边缘延时和绘制状态，适合变化的目标矩形，迁移复杂度更高。 |
+| 层叠交接 | [原位展开](../../projects/smooth-option-switcher/animations/submenu-expand/README.md)与[桌面资源栏](../../projects/cherry-studio/animations/resource-pane/README.md) | 屏蔽输入与视觉消退必须分开考虑。CSS z-index 插值留下误点窗口，资源栏隐藏时可参考 inert 思路。 |
 | 主题色量化 | [Inner Gamer](../../projects/droiddeck/animations/inner-gamer/README.md) | 3度状态量化不等于每帧时钟停止，对比度校正与动画并行 |
 
 建议的框架无关协议（本库分析）：输入intent、currentVisualState、reducedMotion、geometry；输出visualTracks、interactiveState、completion/cancel；业务状态不要依赖动画结束才能正确。参数从目标项目规格选，不从本表抽取统一默认值。

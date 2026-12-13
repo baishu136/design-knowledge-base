@@ -1,16 +1,17 @@
 {
-  "date": "2026-11-16",
+  "date": "2026-12-13",
   "status": "passed",
   "checks": {
-    "json_files_parsed": 94,
-    "indexed_resources": 150,
+    "json_files_parsed": 107,
+    "indexed_resources": 174,
     "cherry-studio_text_snapshot_files_checked": 9949,
     "cherry-studio-app_text_snapshot_files_checked": 3703,
     "droiddeck_text_snapshot_files_checked": 2112,
     "mihon_text_snapshot_files_checked": 1188,
-    "source_records_checked": 1050,
-    "unique_cited_source_files": 87,
-    "parameter_evidence_bindings": 35,
+    "smooth-option-switcher_text_snapshot_files_checked": 15,
+    "source_records_checked": 1145,
+    "unique_cited_source_files": 100,
+    "parameter_evidence_bindings": 51,
     "example_harness": {
       "result": "passed",
       "scope": "scroll controller cancellation, replacement, disposal, missing DOM, moving target and one-frame boundary; loader clock cap, reset, wrap and phase",
@@ -23,12 +24,20 @@
     },
     "skill_behavior": {
       "result": "passed",
-      "tests_run": 9,
-      "scope": "read-only discovery, project/platform filters, bounded output, provenance, inherited dark tokens, explicit path precedence, portable local config and path boundary"
+      "tests_run": 11,
+      "scope": "read-only discovery, filters, bounded output, provenance, inherited dark tokens, path precedence, portable config, path boundary, Web runtime limits and reconstruction labels"
+    },
+    "web_recorded_evidence": {
+      "browser": "156.0.8078.4",
+      "mode": "saved capture, hashes verified; no browser rerun",
+      "known_issue": "rapid switch hit testing",
+      "example_round_trips": 10
     }
   },
   "errors": [],
-  "warnings": [],
+  "warnings": [
+    "Upstream rapid round-trip assertion failed once in three runs. See projects/smooth-option-switcher/references/browser-checks.md."
+  ],
   "parameter_evidence": [
     {
       "project": "mihon",
@@ -337,6 +346,150 @@
       "value": 320
     },
     {
+      "project": "smooth-option-switcher",
+      "animation": "primary-glide",
+      "source_path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 133,
+      "pattern": "(?s)\\.slider \\{.*?width: (50)%",
+      "spec_pointer": "properties.width_content_pct",
+      "value": 50
+    },
+    {
+      "project": "smooth-option-switcher",
+      "animation": "primary-glide",
+      "source_path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 165,
+      "pattern": "\\.slider \\{ transform: translateX\\((100)%",
+      "spec_pointer": "end_state.translate_x_self_pct",
+      "value": 100
+    },
+    {
+      "project": "smooth-option-switcher",
+      "animation": "primary-glide",
+      "source_path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 139,
+      "pattern": "(?s)\\.slider \\{.*?transition: (0\\.5)s",
+      "spec_pointer": "timing.duration_ms.slider",
+      "value": 500
+    },
+    {
+      "project": "smooth-option-switcher",
+      "animation": "primary-glide",
+      "source_path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 54,
+      "pattern": "(?s)\\.free-wrapper \\{.*?transition: (0\\.1)s",
+      "spec_pointer": "timing.duration_ms.free_text",
+      "value": 100
+    },
+    {
+      "project": "smooth-option-switcher",
+      "animation": "submenu-expand",
+      "source_path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 74,
+      "pattern": "(?s)\\.premium \\{.*?transition: (0\\.3)s",
+      "spec_pointer": "timing.duration_ms.title",
+      "value": 300
+    },
+    {
+      "project": "smooth-option-switcher",
+      "animation": "submenu-expand",
+      "source_path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 91,
+      "pattern": "(?s)\\.version-menu \\{.*?transition: (0\\.5)s",
+      "spec_pointer": "timing.duration_ms.menu",
+      "value": 500
+    },
+    {
+      "project": "smooth-option-switcher",
+      "animation": "submenu-expand",
+      "source_path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 80,
+      "pattern": "(?s)\\.version-menu \\{.*?z-index: (150);",
+      "spec_pointer": "properties.menu_z",
+      "value": 150
+    },
+    {
+      "project": "smooth-option-switcher",
+      "animation": "submenu-expand",
+      "source_path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 67,
+      "pattern": "(?s)\\.premium \\{.*?z-index: (200);",
+      "spec_pointer": "start_state.title_z",
+      "value": 200
+    },
+    {
+      "project": "smooth-option-switcher",
+      "animation": "submenu-expand",
+      "source_path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 151,
+      "pattern": "translateY\\((10)px\\)",
+      "spec_pointer": "end_state.title_y_px",
+      "value": 10
+    },
+    {
+      "project": "smooth-option-switcher",
+      "animation": "submenu-expand",
+      "source_path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 90,
+      "pattern": "gap: (8)px;",
+      "spec_pointer": "start_state.gap_px",
+      "value": 8
+    },
+    {
+      "project": "smooth-option-switcher",
+      "animation": "submenu-expand",
+      "source_path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 88,
+      "pattern": "scale\\((0\\.6)\\)",
+      "spec_pointer": "start_state.menu_scale",
+      "value": 0.6
+    },
+    {
+      "project": "smooth-option-switcher",
+      "animation": "billing-glide",
+      "source_path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 125,
+      "pattern": "(?s)\\.menu-slider \\{.*?transition: (0\\.5)s",
+      "spec_pointer": "timing.duration_ms.left",
+      "value": 500
+    },
+    {
+      "project": "smooth-option-switcher",
+      "animation": "billing-glide",
+      "source_path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 117,
+      "pattern": "(?s)\\.menu-slider \\{.*?width: (48)%",
+      "spec_pointer": "properties.width_pct",
+      "value": 48
+    },
+    {
+      "project": "smooth-option-switcher",
+      "animation": "billing-glide",
+      "source_path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 120,
+      "pattern": "(?s)\\.menu-slider \\{.*?left: (2)%",
+      "spec_pointer": "start_state.left_pct",
+      "value": 2
+    },
+    {
+      "project": "smooth-option-switcher",
+      "animation": "billing-glide",
+      "source_path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 181,
+      "pattern": "\\.menu-slider \\{ left: (50)%",
+      "spec_pointer": "end_state.left_pct",
+      "value": 50
+    },
+    {
+      "project": "smooth-option-switcher",
+      "animation": "billing-glide",
+      "source_path": "skills/smooth-option-switcher/references/styles.css",
+      "line": 170,
+      "pattern": "(?s)#monthly:checked.*?transition: (0\\.5)s",
+      "spec_pointer": "timing.duration_ms.selected_text",
+      "value": 500
+    },
+    {
       "project": "mihon",
       "animation": "shared-axis-navigation",
       "delegated": true,
@@ -345,8 +498,8 @@
     }
   ],
   "limits": [
-    "No upstream application runtime",
-    "No visual verification",
+    "Only switcher reference HTML pages and independent HTML example tested in Chromium. No full app runtime",
+    "Rapid upstream switching unreliable",
     "Native examples not compiled",
     "JSON Schema supported-keyword subset only",
     "Static performance analysis only"

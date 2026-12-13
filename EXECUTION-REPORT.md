@@ -1,6 +1,6 @@
 # 执行报告
 
-完成A扫描、B核心设计系统、C代表组件/动画、E跨项目总结、F索引与调用协议。D验证限源码、路径、参数证据和三个数值内核；原生视觉验证未完成。G自动审计结果见VALIDATION.md。全仓扫描不是全仓逐项细读，未提取范围保留BACKLOG。
+完成A扫描、B核心设计系统、C代表组件/动画、E跨项目总结、F索引与调用协议。D 验证包括源码、路径、参数、三个数值内核和一次 Web 专项，原生视觉验证未完成。G自动审计结果见VALIDATION.md。全仓扫描不是全仓逐项细读，未提取范围保留BACKLOG。
 
 ## 分析快照与数量
 
@@ -8,6 +8,7 @@
 - cherry-studio-app：0.5.5 / `e6d157d2ea604ef65d38ca14e88ba92de706ad8a`；组件5、动画6、Token记录278、扫描文本源文件3703、候选命中534。
 - droiddeck：0.7.1 / `f65e7a3d436bee56f32626dc3536708d12e43162`；组件7、动画9、Token记录87、扫描文本源文件2112、候选命中1458。
 - mihon：0.21.3 / `4823ba69ca65fa707fb89406f3a4c43c9e0053dd`；组件4、动画6、Token记录79、扫描文本源文件1188、候选命中202。
+- smooth-option-switcher：1.0.0 / `190a9fca0dcaed44767b723cfc2edb179d6dfdc8`；组件2、动画3、Token记录54、扫描文本源文件15、候选命中79。
 
 Token数量包含主题分项与原始CSS声明，不等于独立语义角色数。候选命中可能含imports、测试与重复实现，不等于动画数量。version字段为该Commit中的项目声明版本，并不表示分析对象恰为同名release tag。
 
@@ -17,12 +18,15 @@ Token数量包含主题分项与原始CSS声明，不等于独立语义角色数
 - Mihon：Material多主题/AMOLED与沉浸阅读；优先reader-bars并行轨道、fast-scroller的placement/collectLatest、adaptive-sheet嵌套滚动。
 - Cherry Desktop：多栏空间协商与键盘交互；优先resource-pane拖动0ms策略、Dialog Presence/焦点、smooth-scroll取消与动态目标。
 - DroidDeck：触摸/手柄共用的游戏UI；优先focus-glide保留速度/边缘先后、launch-flood覆盖门槛回调、lift-sheet手势滞回、ThemeColors渐变校正。
+- Smooth Option Switcher 以原生单选驱动嵌套的方案与周期。先看 [submenu-expand](projects/smooth-option-switcher/animations/submenu-expand/README.md) 和 [点击区域实测](projects/smooth-option-switcher/references/browser-checks.md)，再看双滑块的坐标系。
 
 ## 示例和验证
 
+当前合计 5 个项目、22 个组件、31 组动画、1070 条 Token、11 组示例。新增的 [Web 独立示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)通过 Chromium 156 的键盘、快速重开、减少动态和窄屏检查。两份上游参考页也实际运行过。上游验证脚本三次运行两次通过，一次在保留年付断言失败。无障碍版仅验证部分键盘与样式行为，未测读屏。
+
 10组adapted示例：Mihon2、Mobile3、Desktop2、DroidDeck3。Node验证Desktop scroll-controller（移动目标/取消/替换/卸载/DOM消失/一帧边界）、Mobile loader-clock（delta上限、停用复位、周期wrap）与DroidDeck focus-spring（多模拟步长收敛、保留速度、重定向、scale0、dt上限和临界阻尼近似）。这是数值/生命周期模型运行，不是UI运行。
 
-其余7组未编译/未运行：4份Compose、2份React Native、1份React/CSS。没有Android/iOS/Electron应用安装、实机截图或录屏，也没有FPS/GPU/内存数据。所有原项目runtime_verified=false。
+其余7组未编译/未运行：4份Compose、2份React Native、1份React/CSS。没有Android/iOS/Electron应用安装、实机截图或录屏，也没有FPS/GPU/内存数据。原四个应用保持 runtime_verified=false。Web 实测范围通过 runtime_scope 限定。
 
 ## 可维护资产
 

@@ -48,6 +48,27 @@ class SkillBehavior(unittest.TestCase):
         self.assertNotEqual(inherited['effective_expression'], inherited['effective_theme_expressions']['light'])
         self.assertIn('source', inherited)
 
+    def test_switcher_results_keep_limits_and_share_one_independent_example(self):
+        args = SimpleNamespace(query='计费', project='smooth-option-switcher', platform='Web', type='animation', limit=6)
+        rows = kb.search(ROOT, self.catalog, args)['resources']
+        self.assertEqual(len(rows), 3)
+        for row in rows:
+            self.assertIn('误命中', row['runtime_scope'])
+            self.assertIn('video excerpts excluded', row['license'])
+            resource = next(r for r in self.catalog['resources'] if r['id'] == row['id'])
+            paths = kb.resource_paths(ROOT, self.catalog, resource)
+            self.assertEqual(len(paths['example_paths']), 1)
+            demo = Path(paths['example_paths'][0])
+            self.assertEqual(demo.name, 'switcher.html')
+            self.assertEqual(kb.read_json(demo.with_name('example.json'))['classification'], 'original-reimplementation')
+
+    def test_switcher_preserves_provenance_of_equal_durations(self):
+        args = SimpleNamespace(project='smooth-option-switcher', name='motion.', theme='light', limit=25)
+        tokens = {t['name']: t for t in kb.tokens(ROOT, self.catalog, args)['tokens']}
+        for name, provenance in [('motion.primary', 'R'), ('motion.monthly-text', 'O')]:
+            self.assertEqual(tokens[name]['value'], 500)
+            self.assertEqual(tokens[name]['video_provenance'], provenance)
+
     def test_explicit_root_wins_over_invalid_environment(self):
         with patch.dict(os.environ, {'DESIGN_KNOWLEDGE_BASE': str(ROOT / 'missing')}):
             root, _, method = kb.discover(str(ROOT))
@@ -98,5 +119,5 @@ class SkillBehavior(unittest.TestCase):
 if __name__ == '__main__':
     result = unittest.TextTestRunner(stream=sys.stderr, verbosity=1).run(unittest.defaultTestLoader.loadTestsFromTestCase(SkillBehavior))
     print(json.dumps({'result': 'passed' if result.wasSuccessful() else 'failed', 'tests_run': result.testsRun,
-                      'scope': 'read-only discovery, project/platform filters, bounded output, provenance, inherited dark tokens, explicit path precedence, portable local config and path boundary'}))
+                      'scope': 'read-only discovery, filters, bounded output, provenance, inherited dark tokens, path precedence, portable config, path boundary, Web runtime limits and reconstruction labels'}))
     raise SystemExit(0 if result.wasSuccessful() else 1)

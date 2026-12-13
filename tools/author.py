@@ -268,6 +268,8 @@ for name,value in re.findall(r'(--radius-[\w-]+|--font-weight-bold)\s*:\s*([^;]+
 css_tokens(d,[UI+'styles/tokens/colors/primitive.css',UI+'styles/tokens/colors/status-legacy.css',UI+'styles/tokens/colors/providers.css',UI+'styles/tokens/spacing.css',UI+'styles/tokens/radius.css',UI+'styles/tokens/typography.css',UI+'styles/theme-input.css',UI+'styles/shadcn.css',UI+'styles/product.css'])
 from author_droiddeck import build_project as build_droiddeck
 build_droiddeck()
+from author_switcher import build_project as build_switcher
+build_switcher()
 manifests=[finish_project(p) for p in PROJECTS.values()]
 dump('references-build-summary.json',manifests)
 print(json.dumps([{p['id']:{'components':len(p['components']),'animations':len(p['animations']),'tokens':len(p['tokens'])}} for p in PROJECTS.values()],ensure_ascii=False))

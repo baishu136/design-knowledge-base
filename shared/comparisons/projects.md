@@ -18,6 +18,19 @@
 
 来源：[Mobile概述](../../projects/cherry-studio-app/design-language/overview.md)、[Mihon概述](../../projects/mihon/design-language/overview.md)、[Desktop概述](../../projects/cherry-studio/design-language/overview.md)及各自动画spec。以上性能只属静态风险，无测量排序。
 
+## Smooth Option Switcher 对照
+
+| 维度 | Web 参考页与迁移判断 |
+|---|---|
+| 风格和密度 | 395 × 52px 的演示轨道，把两个周期收成右半区预览。适合少量短选项。 |
+| 导航和输入 | 两组原生单选，选中决定值。DroidDeck 的手柄焦点能独立于选中移动。页面切换另看 Mihon。 |
+| 主题与组件 | 局部 CSS 直接声明，宿主负责重配。没有 Cherry 的主题提供层。四个输入共享兄弟选择器上下文。 |
+| 节奏与缓动 | 同一条 cubic-bezier(0.34,0.96,0.6,0.99) 上的 100/300/500ms 轨道。部分 500ms 为上游还原，不能当成全局规范。 |
+| 反馈与性能 | 纯 CSS 常驻指示器。主层平移，次层改 left。预览位置、间距和层叠变化需测布局和命中。 |
+| 迁移难度 | Web 等分轨道较低。原生端需重建键盘、焦点、选中语义与交接，难度中等。快速反向优先检查点击区域。 |
+
+依据见[交互](../../projects/smooth-option-switcher/interactions/overview.md)、[实测](../../projects/smooth-option-switcher/references/browser-checks.md)及[许可边界](../../projects/smooth-option-switcher/LICENSE-NOTES.md)。
+
 ## DroidDeck 对照
 
 | 维度 | DroidDeck | 与现有项目的区别/选择 |

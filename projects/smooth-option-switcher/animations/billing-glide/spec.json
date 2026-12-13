@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0",
+  "id": "smooth-option-switcher.animation.billing-glide",
+  "name": "月付与年付次滑块切换",
+  "project": "smooth-option-switcher",
+  "category": "nested-indicator",
+  "effect": "月付切到年付时浅色底块沿右半区横移，选中文字变黑，另一项转灰。主滑块保持不动。",
+  "applicable": "等宽单行二选一、记住上次选择的分段控件。",
+  "not_applicable": "拖拽跟随、RTL 未重新定义方向的布局、动态不等宽标签。",
+  "trigger": "version 改为 annual 或 monthly。次底块位置选择器独立于 mode，文字强调还要求 Premium。",
+  "start_state": {
+    "mode": "premium",
+    "version": "monthly",
+    "left_pct": 2,
+    "monthly": "#000",
+    "annual": "#b8b8b8"
+  },
+  "end_state": {
+    "mode": "premium",
+    "version": "annual",
+    "left_pct": 50,
+    "monthly": "#b8b8b8",
+    "annual": "#000"
+  },
+  "timing": {
+    "duration_ms": {
+      "left": 500,
+      "selected_text": 500,
+      "unselected_text": 500
+    },
+    "delay_ms": null,
+    "easing": {
+      "type": "cubic-bezier",
+      "parameters": [
+        0.34,
+        0.96,
+        0.6,
+        0.99
+      ]
+    },
+    "spring": null,
+    "repeat": "状态改变时过渡一次，无循环",
+    "delay_note": "没有显式 delay。时长为完整行程，未承诺中断后的剩余时间。",
+    "evidence": "时间值来自仓库 CSS，provenance 对视频可见值与还原值另作区分。"
+  },
+  "properties": {
+    "width_pct": 48,
+    "height_pct": 80,
+    "top_pct": 10,
+    "left_pct": [
+      2,
+      50
+    ],
+    "movement_property": "left",
+    "provenance": {
+      "size / movement_property": "D",
+      "offsets / motion_duration / annual_rule": "R",
+      "selected_monthly_duration": "O"
+    }
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": [
+    {
+      "ms": 0,
+      "event": "checked 改变，left 与两种文字颜色同启"
+    },
+    {
+      "ms": 500,
+      "event": "浅色块到目标端点，文字完成换色"
+    }
+  ],
+  "synchronization": "设菜单宽为 M，沿月付到年付的完整轨道 left(t) = M × (0.02 + 0.48 × B(t / 500ms))。B 为贝塞尔按时间求值的进度。首尾外边距均为 2% M。分析：曲线前段斜率较大，接近终点时变缓，短时间内给出明确方向。上游未声明曲线选择动机。\n\n若改用绘制层平移，起点保留 2% M，再移动 48% M。只在滑块恰为 48% M 时，这段行程等于自身宽度。该换算是迁移推导，上游实际修改 left。选中文字轨道与底块同时开始。",
+  "interruption": "保留同一节点，切回时重新定向。收起只改变可见性，位置和 version 仍可保留。快速重开遇到旧标签时，版本可能在主项仍为 Free 时被意外改变。",
+  "gesture": "激活标签或在无障碍版使用键盘改变单选项。没有拖拽跟随、释放速度或惯性。",
+  "accessibility": "参考页使用 hidden，无键盘路径或减少动态规则。无障碍版保留原生单选语义，focus-visible 映射到可见区域。reduce 时 production.css 取消所有相关 transition，保留选中终态。 Tab 先进入当前已选周期。只更新视觉焦点，不能让装饰滑块成为第三个 tab stop。",
+  "dependencies": [
+    "HTML radio / label",
+    "CSS nesting",
+    ":checked ~",
+    "CSS Transitions"
+  ],
+  "sources": [
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "symbol": ".version-menu {",
+      "line": 77,
+      "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+      "sha256": "332676c500f645ef4467ffdef7add9ffb24d787521a782b4c9b6ad495c1e5845",
+      "url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/styles.css#L77"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "symbol": ".menu-slider {",
+      "line": 114,
+      "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+      "sha256": "332676c500f645ef4467ffdef7add9ffb24d787521a782b4c9b6ad495c1e5845",
+      "url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/styles.css#L114"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "symbol": ".monthly, .annual {",
+      "line": 93,
+      "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+      "sha256": "332676c500f645ef4467ffdef7add9ffb24d787521a782b4c9b6ad495c1e5845",
+      "url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/styles.css#L93"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "symbol": "#premium:checked ~ #monthly:checked",
+      "line": 169,
+      "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+      "sha256": "332676c500f645ef4467ffdef7add9ffb24d787521a782b4c9b6ad495c1e5845",
+      "url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/styles.css#L169"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "symbol": "#premium:checked ~ #annual:checked",
+      "line": 175,
+      "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+      "sha256": "332676c500f645ef4467ffdef7add9ffb24d787521a782b4c9b6ad495c1e5845",
+      "url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/styles.css#L175"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "symbol": "#annual:checked ~ .btn-wrapper .menu-slider",
+      "line": 181,
+      "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+      "sha256": "332676c500f645ef4467ffdef7add9ffb24d787521a782b4c9b6ad495c1e5845",
+      "url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/styles.css#L181"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/styles.css",
+      "symbol": "#premium:checked ~ .btn-wrapper {",
+      "line": 144,
+      "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+      "sha256": "332676c500f645ef4467ffdef7add9ffb24d787521a782b4c9b6ad495c1e5845",
+      "url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/styles.css#L144"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/README.md",
+      "symbol": "## Directly observed evidence",
+      "line": 18,
+      "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+      "sha256": "e19d23410cd9c7d3ae8594bbe76b46e0742a648b25c52b83445891fb517512e5",
+      "url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/README.md#L18"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/README.md",
+      "symbol": "## Reconstructed, not extracted",
+      "line": 36,
+      "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+      "sha256": "e19d23410cd9c7d3ae8594bbe76b46e0742a648b25c52b83445891fb517512e5",
+      "url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/README.md#L36"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/production.css",
+      "symbol": "@media (prefers-reduced-motion: reduce)",
+      "line": 44,
+      "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+      "sha256": "13298b10c7ca041174fe8739259d410d55ff0d5bfa7ffafd7f99a228e71e58f5",
+      "url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/production.css#L44"
+    },
+    {
+      "path": "skills/smooth-option-switcher/references/production.css",
+      "symbol": "color: #666",
+      "line": 31,
+      "commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+      "sha256": "13298b10c7ca041174fe8739259d410d55ff0d5bfa7ffafd7f99a228e71e58f5",
+      "url": "https://github.com/zhoulinhua0-star/smooth-option-switcher/blob/190a9fca0dcaed44767b723cfc2edb179d6dfdc8/skills/smooth-option-switcher/references/production.css#L31"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "绝对定位元素的 left 插值可能触发布局与重绘，影响范围需要在目标浏览器分析。避免在每帧读取几何并同步写样式。迁移到 transform 后单独测试缩放中端点与裁切；未实测 GPU 或帧率。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified",
+    "runtime-verified"
+  ],
+  "runtime_verified": true,
+  "license": "MIT (upstream original contributions only; video excerpts excluded)",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "limited Chromium samples; see runtime_scope",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "runtime_scope": "无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。",
+  "runtime_evidence": "projects/smooth-option-switcher/references/browser-probe.json",
+  "runtime_result": "partial-with-known-hit-test-risk",
+  "keywords": [
+    "分段选择",
+    "选项切换",
+    "双层",
+    "计费",
+    "radio",
+    "segmented control",
+    "pricing",
+    "billing",
+    "toggle",
+    "selector",
+    "keyboard",
+    "reduced motion"
+  ],
+  "related_resources": [
+    "smooth-option-switcher.component.plan-switcher",
+    "smooth-option-switcher.component.billing-menu",
+    "smooth-option-switcher.example.nested-selector",
+    "smooth-option-switcher.reference.browser-checks",
+    "smooth-option-switcher.animation.primary-glide",
+    "smooth-option-switcher.animation.submenu-expand"
+  ],
+  "example_paths": [
+    "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html"
+  ],
+  "provenance_key": {
+    "O": "上游称视频可见的代码",
+    "D": "上游称图解给出的声明，选择器上下文由上游还原",
+    "R": "上游补足的缺失值",
+    "A": "上游为独立演示页添加",
+    "P": "上游无障碍变体新增"
+  }
+}

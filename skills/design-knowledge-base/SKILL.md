@@ -1,6 +1,6 @@
 ---
 name: design-knowledge-base
-description: "按需检索本地设计知识库，学习和迁移 Cherry Studio Mobile、Mihon、Cherry Studio Desktop、DroidDeck 的设计语言、组件、手势、焦点和动画实现。用于从已有源码分析中选方案、对比项目风格、提取主题 Token、按规格复用动效；一般 UI 任务仅在需要参考这套知识库时使用。"
+description: "按需检索本地设计知识库，学习和迁移 Cherry Studio Mobile、Mihon、Cherry Studio Desktop、DroidDeck、Smooth Option Switcher 的设计语言、组件、手势、焦点、双层分段选择和动画实现。用于从已有源码分析中选方案、对比项目风格、提取主题 Token、按规格复用动效；一般 UI 任务仅在需要参考这套知识库时使用。"
 ---
 
 # 设计知识库
@@ -13,6 +13,7 @@ description: "按需检索本地设计知识库，学习和迁移 Cherry Studio 
 
 ```text
 python scripts/kb.py locate
+python scripts/kb.py search "计费" --project smooth-option-switcher --platform Web --type animation
 python scripts/kb.py search focus --project droiddeck --type animation --limit 4
 python scripts/kb.py resolve droiddeck.animation.focus-glide
 python scripts/kb.py tokens --project cherry-studio-app --name primary --theme dark --limit 6
@@ -29,7 +30,7 @@ python scripts/kb.py tokens --project cherry-studio-app --name primary --theme d
 3. 从 `example_paths` 定位示例，并读同目录 `example.json`，确认它实际覆盖的子集、依赖、差异和验证范围。没有示例时可按行为规格实现，不声称原库提供了完整移植代码。
 4. 对关键参数和边界回溯 `sources` 的固定 Commit 链接或本地快照。`source-map.json` 用于查哈希；`animation-discovery.json` 只是词法候选，不等于确认过的动画。
 5. 根据当前框架重建输入、状态、轨道、中断、退出保留、焦点与手势竞争；保留用户项目架构。主题值与动效参数始终归属于原项目，不将不同项目的数值混成某个项目的官方规范。
-6. 引用或改编前读项目 `LICENSE-NOTES.md`。Cherry 两项目标 AGPL-3.0，Mihon 标 Apache-2.0，DroidDeck 标 GPL-3.0；最终以目标资源和上游文件为准，不能互相替代。保留必要来源、署名和修改说明。
+6. 引用或改编前读项目 `LICENSE-NOTES.md`。Cherry 两项目标 AGPL-3.0，Mihon 标 Apache-2.0，DroidDeck 标 GPL-3.0。Smooth Option Switcher 的 MIT 限上游原创贡献，视频还原片段单独保留权利。以目标资源和上游文件为准。保留必要来源、署名和修改说明。
 
 ## 选择线索
 
@@ -37,6 +38,7 @@ python scripts/kb.py tokens --project cherry-studio-app --name primary --theme d
 - 沉浸阅读控制层：`mihon.animation.reader-bars`；长书库滚动反馈：`mihon.animation.fast-scroller`。
 - 桌面可调整资源栏：`cherry-studio.component.resource-pane` + `cherry-studio.animation.resource-pane`；模态焦点与退出：`cherry-studio.animation.dialog`。
 - 手柄焦点、多边弹簧和场景交接：`droiddeck.animation.focus-glide`、`droiddeck.animation.launch-flood`、`droiddeck.animation.lift-sheet`。
+- Web 方案和月付/年付选择可从 `smooth-option-switcher.component.plan-switcher` 进入。读 `smooth-option-switcher.animation.submenu-expand` 和 `smooth-option-switcher.reference.browser-checks`，检查收起中旧标签误命中。可运行的独立示例为 `smooth-option-switcher.example.nested-selector`。
 - 跨项目选择：读取 `shared/comparisons/projects.md`，再回到各自规格，避免把比较结论当官方 Token。
 
 这些 ID 是导航线索；实际可用项目和覆盖范围以当前索引为准。
@@ -44,7 +46,7 @@ python scripts/kb.py tokens --project cherry-studio-app --name primary --theme d
 ## 证据与交付
 
 - `null` 是未确认参数，不能补成 0 或凭印象填框架默认值。`inferred` 是分析推断，不是作者声明。
-- `source-verified` 只证明读过源码。`runtime-verified` 必须连同 `runtime_scope` 阅读；Node 数值内核通过不等于 Compose/RN/DOM 视觉或设备验证。
+- `source-verified` 只证明读过源码。`runtime-verified` 必须连同 `runtime_scope` 阅读；Node 数值内核通过不等于 Compose/RN/DOM 视觉或设备验证。Web 参考页的 Chromium 记录包含一次连点失败。上游视频来源分级见 Token 的 video_provenance，仓库的还原参数不能当作视频原作者提供的参数。
 - Token 的 `value` 可能是 CSS 引用或公式；`resolved_expression` / `effective_theme_expressions` 也不是浏览器实测 computed style。DroidDeck 等项目的命名预设不能统一强套 light/dark。
 - 实现后按实际范围检查快速重触发、取消、卸载、焦点恢复、Reduce Motion、低性能设备；缺少运行条件时明确未验证，不填写虚构 FPS。
 - 交付说明所用资源 ID、固定版本来源、迁移差异、许可证与实际验证范围。用户只要查阅时直接答复资料；用户要开发时继续完成其授权的实现。

@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "id": "smooth-option-switcher.example.nested-selector",
+  "project": "smooth-option-switcher",
+  "name": "双层分段选择器中文示例",
+  "animation_id": "smooth-option-switcher.animation.primary-glide",
+  "related_resources": [
+    "smooth-option-switcher.animation.submenu-expand",
+    "smooth-option-switcher.animation.billing-glide",
+    "smooth-option-switcher.reference.browser-checks"
+  ],
+  "entry_file": "switcher.html",
+  "files": [
+    "switcher.html"
+  ],
+  "preview": "annual.png",
+  "classification": "original-reimplementation",
+  "license": "Independent example. No separate license grant. See LICENSE-NOTES.md for upstream scope.",
+  "upstream_commit": "190a9fca0dcaed44767b723cfc2edb179d6dfdc8",
+  "scope": "主次双滑块、原位展开、原生单选、独立点击区域和周期记忆",
+  "differences": "Grid、:has()、两个伪元素和 transform，立即切换点击权限，独立配色与时长，省略分隔点。",
+  "requirements": "现代浏览器支持 CSS Grid、:has() 与 :focus-visible。直接打开 HTML。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "无头 Chromium 156，四种视口横向溢出、键盘、焦点、快速反向、偏好减少动态和终态截图。未做多浏览器或真机测量。",
+  "visual_runtime_verified": true
+}

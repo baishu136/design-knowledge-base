@@ -4,7 +4,7 @@ import json, re
 
 def load(p): return json.loads((ROOT/p).read_text(encoding='utf-8'))
 projects={p.name:load(f'projects/{p.name}/manifest.json') for p in (ROOT/'projects').iterdir() if p.is_dir()}
-project_order=[k for k in ['cherry-studio-app','mihon','cherry-studio','droiddeck'] if k in projects]
+project_order=[k for k in ['cherry-studio-app','mihon','cherry-studio','droiddeck','smooth-option-switcher'] if k in projects]
 project_order.extend(k for k in projects if k not in project_order)
 project_rows='\n'.join(f"| [{k}](projects/{k}/README.md) | {projects[k]['version']} / {projects[k]['commit'][:12]} | {projects[k]['coverage']['components']} | {projects[k]['coverage']['animations']} | {projects[k]['description'].split('：')[0]} |" for k in project_order)
 
@@ -22,13 +22,13 @@ write('README.md',f'''# 多项目设计知识库
 |---|---|---:|---:|---|
 {project_rows}
 
-移植示例分别声明验证范围；框架无关内核的Node测试不等于原生视觉验证。没有原项目实机预览、FPS、GPU耗时或内存数据。详见 [执行报告](EXECUTION-REPORT.md) 和 [验证报告](VALIDATION.md)。
+[Smooth Option Switcher 浏览器记录](projects/smooth-option-switcher/references/browser-checks.md)包含参考页快速切换的已知问题。可直接打开[独立中文示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)。其余四个应用没有实机验证。Node 数值测试未测量视觉效果或设备性能。详见 [执行报告](EXECUTION-REPORT.md) 和 [验证报告](VALIDATION.md)。
 
 ## 资料层次与可信度
 
 - 原始层：外部source-repositories的固定源码快照、完整许可证、每条资源的source-reference与SHA256。
 - 规格层：设计语言、tokens.json、组件与动画spec.json；事实source-verified，意图解释标“分析”。
-- 移植层：examples明确标adapted、覆盖子集和差异；通过数值内核验证不等于视觉验证。
+- 移植层：examples 标明 adapted 或 original-reimplementation、覆盖子集和差异；通过数值内核验证不等于视觉验证。
 
 tokens.json保留CSS变量表达式及静态别名替换，不伪称浏览器computed style；Material依赖默认值没有追溯时保留未知。
 
@@ -36,7 +36,7 @@ tokens.json保留CSS变量表达式及静态别名替换，不伪称浏览器com
 
 数据作者入口是tools/author.py；tools/build.py只写本知识库，绝不执行上游构建/安装。修改生成文档前先修改作者数据，避免下次重建覆盖手工改动。新增资源的来源与状态在结构化文件中保存。更新版本按 [维护流程](MAINTENANCE.md)。
 
-DroidDeck作者数据独立在tools/author_droiddeck.py，由author.py统一调用。各项目共享生成器，不共享原始设计规则。
+DroidDeck 与 Smooth Option Switcher 分别在 tools/author_droiddeck.py 和 tools/author_switcher.py 维护，由 author.py 统一调用。各项目共享生成器，不共享原始设计规则。
 
 ```powershell
 python design-knowledge-base/tools/author.py
@@ -77,7 +77,7 @@ write('AGENTS.md','''# Agent检索与调用协议
 - inferred：代码之外的推断或静态性能风险；不能署为原作者明确意图。
 - unverified：尚未验证；不能因为其他资源通过而继承通过状态。
 - adapted：摘取/修改原行为或实现，保留来源和许可。
-- original-reimplementation：独立依据规格编写，仍需审查衍生关系；本轮示例均保守归为adapted。
+- original-reimplementation：独立依据规格编写，仍需审查衍生关系；中文分段选择器为独立示例，原四项目示例归为 adapted。
 
 ## 可调用例
 
@@ -86,6 +86,8 @@ write('AGENTS.md','''# Agent检索与调用协议
 需求：沉浸阅读工具栏→mihon.animation.reader-bars，采用200ms slide+150ms fade；不得套用Mihon350ms面板时长。
 
 需求：桌面可调整侧栏→cherry-studio.component.resource-pane + animation.resource-pane，必须保留拖动0ms与隐藏inert策略。
+
+Web 双层选项可从 `smooth-option-switcher.component.plan-switcher` 进入。看 [运行记录](projects/smooth-option-switcher/references/browser-checks.md)和 [上游授权范围](projects/smooth-option-switcher/LICENSE-NOTES.md)。runtime-verified 说明实际执行的范围，可能同时存在已知失败。O/D/R/A 是上游提供的视频归源标记，P 指无障碍版增量。
 
 ## 更新约束
 
@@ -106,6 +108,10 @@ write('MAINTENANCE.md','''# 持续更新流程
 author.py为本轮人工分析内容的可重放作者数据；build.py为通用写入与候选扫描；publish.py为索引/文档模板；validate.py为结构、路径、参数证据与来源完整性检查。每次修改生成文件，先核对对应作者入口。未来可将author数据拆为每项目文件，但不得把不同项目的规则合并。
 
 技能源文件位于skills/design-knowledge-base，安装副本位于用户自己的Codex技能目录。更新技能代码后同步安装副本，保留本机config.local.json；它不随Git分发。运行python tools/check-skill.py验证跨目录检索、路径优先级与主题继承，不需要联网或运行上游项目。
+
+## Web 参考页
+
+Smooth Option Switcher 的上游是插件仓库。先核对插件版本、许可边界与 references 的 O/D/R/A 注释。新快照使用按提交固定的 codeload ZIP。更新 tools/author_switcher.py 的参数和行绑定时，同时核对动画证据与来源等级。tools/check-switcher.cjs 仅读本地参考 HTML/CSS 和中文示例。用已有 Playwright 和 Chromium 运行 `node tools/check-switcher.cjs`。审阅结果后加 --record 更新记录和示例截图，按实测同步 browser-checks.md、example.json、索引及验证范围。保留已知失败和重现步骤。普通 validate.py 核对这些记录，不能替代重新运行浏览器。
 
 ## 快照获取说明
 
@@ -130,6 +136,19 @@ write('shared/comparisons/projects.md','''# 项目设计语言与迁移选择
 选择：阅读内容使用Mihon的临时控制层；移动操作浮层参考Cherry Mobile的测量/退出门闩；桌面高密度信息工具参考Desktop的宽度协商与焦点策略。需要减少动态时先保留业务状态与导航能力，再缩短/取消轨道。
 
 来源：[Mobile概述](../../projects/cherry-studio-app/design-language/overview.md)、[Mihon概述](../../projects/mihon/design-language/overview.md)、[Desktop概述](../../projects/cherry-studio/design-language/overview.md)及各自动画spec。以上性能只属静态风险，无测量排序。
+
+## Smooth Option Switcher 对照
+
+| 维度 | Web 参考页与迁移判断 |
+|---|---|
+| 风格和密度 | 395 × 52px 的演示轨道，把两个周期收成右半区预览。适合少量短选项。 |
+| 导航和输入 | 两组原生单选，选中决定值。DroidDeck 的手柄焦点能独立于选中移动。页面切换另看 Mihon。 |
+| 主题与组件 | 局部 CSS 直接声明，宿主负责重配。没有 Cherry 的主题提供层。四个输入共享兄弟选择器上下文。 |
+| 节奏与缓动 | 同一条 cubic-bezier(0.34,0.96,0.6,0.99) 上的 100/300/500ms 轨道。部分 500ms 为上游还原，不能当成全局规范。 |
+| 反馈与性能 | 纯 CSS 常驻指示器。主层平移，次层改 left。预览位置、间距和层叠变化需测布局和命中。 |
+| 迁移难度 | Web 等分轨道较低。原生端需重建键盘、焦点、选中语义与交接，难度中等。快速反向优先检查点击区域。 |
+
+依据见[交互](../../projects/smooth-option-switcher/interactions/overview.md)、[实测](../../projects/smooth-option-switcher/references/browser-checks.md)及[许可边界](../../projects/smooth-option-switcher/LICENSE-NOTES.md)。
 
 ## DroidDeck 对照
 
@@ -168,13 +187,17 @@ DroidDeck补充：[PageFlood](../../projects/droiddeck/animations/page-flood/REA
 | 保留速度的多边焦点 | [FocusGlide](../../projects/droiddeck/animations/focus-glide/README.md) | leading/trailing参数、重定向速度、窗口坐标与scale0最终焦点 |
 | 覆盖即交接 | [LaunchFlood](../../projects/droiddeck/animations/launch-flood/README.md) | onCovered在四边首次触达后通知，不等待spring稳定；输入门闩只限交接 |
 | 多轨面板错峰 | [LiftHero](../../projects/droiddeck/animations/lift-sheet/README.md) | 普通open55ms错峰与拖后35ms分开，手势阈值含起始态滞回 |
+| 双层选中指示器 | [主平移](../../projects/smooth-option-switcher/animations/primary-glide/README.md)与[次轨定位](../../projects/smooth-option-switcher/animations/billing-glide/README.md) | 主层平移自身宽度，次层相对父级插值 left。等分时优先保留稳定节点。DroidDeck 的 [ChipGlide](../../projects/droiddeck/animations/chip-glide/README.md) 另有边缘延时和绘制状态，适合变化的目标矩形，迁移复杂度更高。 |
+| 层叠交接 | [原位展开](../../projects/smooth-option-switcher/animations/submenu-expand/README.md)与[桌面资源栏](../../projects/cherry-studio/animations/resource-pane/README.md) | 屏蔽输入与视觉消退必须分开考虑。CSS z-index 插值留下误点窗口，资源栏隐藏时可参考 inert 思路。 |
 | 主题色量化 | [Inner Gamer](../../projects/droiddeck/animations/inner-gamer/README.md) | 3度状态量化不等于每帧时钟停止，对比度校正与动画并行 |
 
 建议的框架无关协议（本库分析）：输入intent、currentVisualState、reducedMotion、geometry；输出visualTracks、interactiveState、completion/cancel；业务状态不要依赖动画结束才能正确。参数从目标项目规格选，不从本表抽取统一默认值。
 ''')
 write('shared/design-patterns/semantic-hierarchy.md','''# 语义层次与主题边界
 
-四个项目都把语义角色与基础色分离，但实现不等价。Cherry Desktop运行时输入可以覆写主题强调；Mobile分离固定control-active与随主题primary；Mihon可动态生成Monet色，并有AMOLED覆盖；DroidDeck的Palette动态生成还需要渐变采样和对比度修正，Paper并不表示浅色主题。
+四个应用项目都把语义角色与基础色分离，但实现不等价。Cherry Desktop运行时输入可以覆写主题强调；Mobile分离固定control-active与随主题primary；Mihon可动态生成Monet色，并有AMOLED覆盖；DroidDeck的Palette动态生成还需要渐变采样和对比度修正，Paper并不表示浅色主题。
+
+[Smooth Option Switcher](../../projects/smooth-option-switcher/design-language/colors.md)只给局部具体值。建议先提取“轨道 / 主选区 / 次选区”三组前景与背景关系，再映射到应用已有 Token。无障碍版是层叠覆盖，不能当作独立深色主题。
 
 通用提炼（inferred）：先定义角色和成对前景，再选调色板；布局分组先靠间距、对齐、文字层级，浮层再使用阴影或scrim。移植必须保留禁用、危险、选中与焦点的非颜色线索。
 
@@ -186,11 +209,12 @@ write('shared/design-patterns/semantic-hierarchy.md','''# 语义层次与主题�
 ''')
 write('shared/component-patterns/lifecycle.md','''# 可迁移组件的边界
 
-从三项目提炼（inferred）的组件合同：视觉参数 + 输入状态 + 事件输出 + 生命周期 + 平台能力。仅复制颜色、圆角、CSS类不是完整迁移。
+从项目资料提炼（inferred）的组件合同：视觉参数 + 输入状态 + 事件输出 + 生命周期 + 平台能力。仅复制颜色、圆角、CSS类不是完整迁移。
 
 - Button：busy必须阻止重复提交并提供语义；不同平台尺寸可不同。Mobile没有通用按压spring，Desktop有hover/focus，不能强行视为同一动画组件。
 - Overlay：区分open（业务意图）、retained（退出绘制）、interactive（能否操作）。Mobile菜单用完成回调保留；Desktop使用Radix Presence。Mihon平板关闭立即回调，不能自动继承完整退出保证。
 - Sidebar：连续拖动预览与持久化提交可不同。Desktop50~120宽预览保存为50；Mobile侧列的yielded/permanent还依赖文件面板和折叠区域，不是同一阈值体系。
+- [嵌套方案选择](../../projects/smooth-option-switcher/components/plan-switcher/README.md)将选中值、记忆值、当前生效值分开。移植时令焦点与命中立即服从方案，避免上一状态仍可覆盖周期。只需平级单选时不必引入第二组。
 - Progress：未知进度和确定0%应分别建模；Mihon源码用0分支是具体设计，迁移可改为显式mode并标adapted。
 
 来源：[Mobile组件](../../projects/cherry-studio-app/README.md)、[Mihon组件](../../projects/mihon/README.md)、[Desktop组件](../../projects/cherry-studio/README.md)。
@@ -204,16 +228,18 @@ write('shared/platform-guides/migration.md','''# 平台迁移与验证
 | Reanimated | progress映射、Bezier、取消协议 | worklet/JS桥、native thread、测量、可访问树 |
 | Compose |状态机、Insets规则、轨道并行 | remember/LaunchedEffect生命周期、dp/sp、Material动态色 |
 | CSS/Motion |关键帧、data-state、origin | DOM focus/inert、Radix presence、Electron drag区 |
+| [CSS 单选组](../../projects/smooth-option-switcher/architecture/overview.md) | 方案与周期分离，选中指示器常驻，保留次级记忆 | 兄弟选择器作用域、表单提交、隐藏选项焦点、减少动态、动画中命中。原生端用状态与布局坐标替代 DOM。 |
 | Skia | shader方程、uniform含义、时钟条件 |目标GPU/shader语言、DPR、色彩空间、编译缓存 |
 
 移植前核对target framework的spring求解参数、默认动画缩放和单位。不得假设RN point=CSS px=Android dp在所有DPI下物理相同。不要仅将width改成transform便宣称完全相同：width影响相邻布局，scale只缩放画面。
 
-本轮环境有Node和JDK17，但未确认Android SDK/ADB、iOS开发环境及原生依赖。没有安装三项目依赖，也没有执行其prepare/postinstall。原生与Electron整应用运行留待受控宿主；按真实设备验证键盘、大字体、旋转、触屏/鼠标、高刷新与减少动态。
+本轮环境有Node和JDK17，但未确认Android SDK/ADB、iOS开发环境及原生依赖。未执行原应用的安装脚本。Web 参考页已用无头 Chromium 单独检查。原生与Electron整应用运行留待受控宿主；按真实设备验证键盘、大字体、旋转、触屏/鼠标、高刷新与减少动态。
 
 性能测量模板：设备/OS/刷新率/DPR + source commit +内容规模+手势步骤+工具及采样窗口+帧时间/丢帧/GPU/内存数据。静态风险只能标inferred，禁止把理论833ms换算当FPS测试。
 ''')
 
 backlogs={
+'smooth-option-switcher':[('P1','连点与焦点','在目标浏览器与无障碍版复查收起早期误点、触摸取消、由应用触发收起时的焦点恢复'),('P1','可访问性','读屏、强制颜色、字体放大和低对比文本在真实背景上的可读性'),('P2','宿主集成','多实例表单提交、长翻译、窄父容器、RTL、WebKit 和 Firefox'),('P2','性能','对照 left、gap、z-index 和 transform 的布局、绘制与合成成本，保留测量条件')],
 'mihon': [('P1','依赖默认值','materialSharedAxisX/rememberSlideDistance、MaterialExpressiveTheme字体/shape和ProgressAnimationSpec逐版本回溯'),('P1','运行验证','Android设备测试sheet嵌套滚动、返回、旋转和AMOLED/Monet'),('P2','更多动画','MangaInfoHeader展开、下载指示、ReaderNavigationOverlay、AnimatedVector XML逐个建档'),('P2','传统阅读器','pager/webtoon View动画、图片解码和资源释放路径深读')],
 'cherry-studio-app':[('P1','原生运行','自定义Expo development client验证菜单反向触发、native sheet键盘和image zoom中断'),('P1','性能验证','Skia Shader在低端Android、后台、Reduce Motion动态切换下测量'),('P1','侧栏补全','WindowFoldRegion/isWide检测、drawer依赖内部动画与手势竞争实机验证'),('P2','更多动画','LogoDraw、WelcomeIntro、PaintingFocusCanvas、dot-matrix、ExpandedAnswer、composer overlay逐条建档'),('P2','文档差异','跟踪上游sidebar过时注释和BottomSheet数字圆角与DESIGN规则的偏差')],
 'cherry-studio':[('P1','运行验证','Electron验证Dialog/SelectorShell快速切换、嵌套portal、焦点恢复和PageSidebar resize'),('P1','性能验证','多栏width重排、虚拟列表动态目标、120Hz固定50帧时长差异'),('P2','更多动画','BrowserCursorAnimation、迁移confetti、locate/search闪烁、Skeleton、SortableList、右面板独立条目'),('P2','无障碍覆盖','逐消费者核对shimmer/RAF reduced-motion，不以局部规则代表全仓')],
@@ -222,15 +248,16 @@ backlogs={
 for pid,items in backlogs.items():
     data=load(f'projects/{pid}/references/animation-discovery.json')
     total=len(data['hits']); production=sum(not h['test_or_fixture'] for h in data['hits'])
+    tail='已保存独立示例截图。浏览器已知限制见[测试记录](references/browser-checks.md)。' if pid=='smooth-option-switcher' else '当前未建立录屏/截图目录，因为没有真实运行素材。'
     write(f'projects/{pid}/BACKLOG.md',f'''# 覆盖范围与后续任务
 
 状态：首轮核心系统完成建档；不是全量细读完成。全仓词法候选扫描共{total}条命中，非test/fixture/stories命中{production}条；同一动画可有多个命中，import也可能命中，禁止把这两个数当动画数量。
 
 | 优先级 | 任务 | 验收条件 |
 |---|---|---|
-'''+ '\n'.join('| '+' | '.join(t)+' |' for t in items)+'''
+'''+ '\n'.join('| '+' | '.join(t)+' |' for t in items)+f'''
 
-检索[候选清单](references/animation-discovery.json)，按path与categories去重后挑选。每增加一个条目必须真实阅读实现、绑定固定Commit、补sources和许可证；发现不存在某类型不创建占位动画。当前未建立录屏/截图目录，因为没有真实运行素材。
+检索[候选清单](references/animation-discovery.json)，按path与categories去重后挑选。每增加一个条目必须真实阅读实现、绑定固定Commit、补sources和许可证；发现不存在某类型不创建占位动画。{tail}
 ''')
 
 examples=[
@@ -297,6 +324,12 @@ validate.py执行这些Schema所使用关键词的标准库子集校验（type/r
 
 write('CHANGELOG.md','''# 变更记录
 
+## 2026-12-13 — v0.4 Smooth Option Switcher
+
+- 加入 1.0.0 / 190a9fca0dca 的 Web 参考页，收录 2 个组件、3 组动画和 54 条 Token，区分上游观察、图解、还原、页面补充与无障碍覆盖。
+- 记录上游快速往返测试三次中的一次失败与独立暂停命中实验。加入纯 HTML/CSS 中文独立示例和实测截图。
+- 同步跨项目选择、索引、Skill、哈希与参数验证。保留旧 ID 和原四个应用的验证状态。上游 MIT 范围不包含第三方视频片段。
+
 ## 2026-11-16 — v0.3 配套 Skill
 
 - 新增design-knowledge-base Skill与UI元数据，支持自动匹配和显式调用。
@@ -330,17 +363,27 @@ def add(id,pid,kind,name,desc,doc,spec=None,examples=None,related=None,docs=None
 covered=set()
 for pid,p in projects.items():
     base=f'projects/{pid}'
-    add(pid+'.project',pid,'project',pid,p['description'],base+'/README.md',base+'/manifest.json',docs=[base+'/README.md',base+'/manifest.json'])
+    add(pid+'.project',pid,'project',pid,p['description'],base+'/README.md',base+'/manifest.json',docs=[base+'/README.md',base+'/manifest.json'],verification=p['verification'])
+    if p.get('runtime_scope'):
+        resources[-1]['runtime_scope']=p['runtime_scope']
     for kind in ['animations','components']:
         for specfile in sorted((ROOT/base/kind).glob('*/spec.json')):
             spec=load(specfile.relative_to(ROOT)); folder=specfile.parent.relative_to(ROOT).as_posix()
             docs=[f.relative_to(ROOT).as_posix() for f in sorted(specfile.parent.glob('*.md'))]+[specfile.relative_to(ROOT).as_posix()]
-            ex=[f.relative_to(ROOT).as_posix() for f in sorted((specfile.parent/'examples').glob('*')) if f.suffix in ['.kt','.tsx','.mjs','.css']]
+            ex=spec.get('example_paths') or [f.relative_to(ROOT).as_posix() for f in sorted((specfile.parent/'examples').glob('*')) if f.suffix in ['.kt','.tsx','.mjs','.css','.html']]
             related=spec.get('related_resources',[])
-            add(spec['id'],pid,'animation' if kind=='animations' else 'component',spec['name'],spec.get('effect',spec.get('purpose','')),folder+'/README.md',folder+'/spec.json',ex,related,docs,keywords=[spec['name'],spec.get('category','component'),*re.split('[-.]',spec['id'])])
+            add(spec['id'],pid,'animation' if kind=='animations' else 'component',spec['name'],spec.get('effect',spec.get('purpose','')),folder+'/README.md',folder+'/spec.json',ex,related,docs,verification=spec['verification'],keywords=[spec['name'],spec.get('category','component'),*re.split('[-.]',spec['id']),*spec.get('keywords',[])])
+            if spec.get('runtime_scope'):
+                resources[-1]['runtime_scope']=spec['runtime_scope']
     for f in sorted((ROOT/base/'animations').glob('*/examples/example.json')):
         spec=load(f.relative_to(ROOT));folder=f.parent.relative_to(ROOT).as_posix()
-        add(spec['id'],pid,'example',spec['name'],spec['differences'],folder+'/README.md',folder+'/example.json',[folder+'/'+x for x in spec['files']],[spec['animation_id']],docs=[folder+'/README.md',folder+'/example.json'],verification=spec['verification'])
+        add(spec['id'],pid,'example',spec['name'],spec['differences'],folder+'/README.md',folder+'/example.json',[folder+'/'+x for x in spec['files']],[spec['animation_id'],*spec.get('related_resources',[])],docs=[folder+'/README.md',folder+'/example.json'],verification=spec['verification'])
+        if spec.get('preview'):
+            resources[-1]['documents'].append(folder+'/'+spec['preview'])
+        if spec.get('runtime_scope'):
+            resources[-1]['runtime_scope']=spec['runtime_scope']
+        if spec['classification']=='original-reimplementation':
+            resources[-1]['license']=spec['license']
     for folder,kind in [('design-language','design-language'),('architecture','architecture'),('interactions','interaction')]:
         for f in sorted((ROOT/base/folder).glob('*.md')):
             rel=f.relative_to(ROOT).as_posix(); spec=base+'/design-language/tokens.json' if f.stem=='overview' and folder=='design-language' else None
@@ -349,6 +392,12 @@ for pid,p in projects.items():
         add(pid+'.reference.'+name.split('.')[0].lower(),pid,'reference',name,pid+' '+name,base+'/'+name)
     for name in ['source-map.json','animation-discovery.json','file-inventory.json']:
         add(pid+'.reference.'+name[:-5],pid,'reference',name,'固定来源或未逐项复核的候选清单',base+'/references/'+name,base+'/references/'+name,verification=['source-verified'] if name!='animation-discovery.json' else ['unverified'])
+    if pid=='smooth-option-switcher':
+        report=base+'/references/browser-checks.md'
+        probe=base+'/references/browser-probe.json'
+        add(pid+'.reference.browser-checks',pid,'reference','浏览器验证与快速切换误命中','无头 Chromium 的中间帧、层叠点击、键盘及减少动态实验',report,probe,
+            ['tools/check-switcher.cjs'],[pid+'.animation.submenu-expand',pid+'.example.nested-selector'],[report,probe],['runtime-verified'])
+        resources[-1]['runtime_scope']=p['runtime_scope']
     for name in ['acquisition.json','repository-tree.json','UPSTREAM-LICENSE.txt']:
         path=base+'/references/'+name
         if (ROOT/path).exists():
@@ -371,7 +420,7 @@ if not (ROOT/'validation-results.json').exists():
 counts={k:{'components':p['coverage']['components'],'animations':p['coverage']['animations'],'tokens':len(load(f'projects/{k}/design-language/tokens.json')['tokens']),'scanned_text_files':p['coverage']['scanned_text_files'],'discovery_hits':p['coverage']['discovery_hits']} for k,p in projects.items()}
 write('EXECUTION-REPORT.md','''# 执行报告
 
-完成A扫描、B核心设计系统、C代表组件/动画、E跨项目总结、F索引与调用协议。D验证限源码、路径、参数证据和三个数值内核；原生视觉验证未完成。G自动审计结果见VALIDATION.md。全仓扫描不是全仓逐项细读，未提取范围保留BACKLOG。
+完成A扫描、B核心设计系统、C代表组件/动画、E跨项目总结、F索引与调用协议。D 验证包括源码、路径、参数、三个数值内核和一次 Web 专项，原生视觉验证未完成。G自动审计结果见VALIDATION.md。全仓扫描不是全仓逐项细读，未提取范围保留BACKLOG。
 
 ## 分析快照与数量
 
@@ -385,12 +434,15 @@ Token数量包含主题分项与原始CSS声明，不等于独立语义角色数
 - Mihon：Material多主题/AMOLED与沉浸阅读；优先reader-bars并行轨道、fast-scroller的placement/collectLatest、adaptive-sheet嵌套滚动。
 - Cherry Desktop：多栏空间协商与键盘交互；优先resource-pane拖动0ms策略、Dialog Presence/焦点、smooth-scroll取消与动态目标。
 - DroidDeck：触摸/手柄共用的游戏UI；优先focus-glide保留速度/边缘先后、launch-flood覆盖门槛回调、lift-sheet手势滞回、ThemeColors渐变校正。
+- Smooth Option Switcher 以原生单选驱动嵌套的方案与周期。先看 [submenu-expand](projects/smooth-option-switcher/animations/submenu-expand/README.md) 和 [点击区域实测](projects/smooth-option-switcher/references/browser-checks.md)，再看双滑块的坐标系。
 
 ## 示例和验证
 
+当前合计 5 个项目、22 个组件、31 组动画、1070 条 Token、11 组示例。新增的 [Web 独立示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)通过 Chromium 156 的键盘、快速重开、减少动态和窄屏检查。两份上游参考页也实际运行过。上游验证脚本三次运行两次通过，一次在保留年付断言失败。无障碍版仅验证部分键盘与样式行为，未测读屏。
+
 10组adapted示例：Mihon2、Mobile3、Desktop2、DroidDeck3。Node验证Desktop scroll-controller（移动目标/取消/替换/卸载/DOM消失/一帧边界）、Mobile loader-clock（delta上限、停用复位、周期wrap）与DroidDeck focus-spring（多模拟步长收敛、保留速度、重定向、scale0、dt上限和临界阻尼近似）。这是数值/生命周期模型运行，不是UI运行。
 
-其余7组未编译/未运行：4份Compose、2份React Native、1份React/CSS。没有Android/iOS/Electron应用安装、实机截图或录屏，也没有FPS/GPU/内存数据。所有原项目runtime_verified=false。
+其余7组未编译/未运行：4份Compose、2份React Native、1份React/CSS。没有Android/iOS/Electron应用安装、实机截图或录屏，也没有FPS/GPU/内存数据。原四个应用保持 runtime_verified=false。Web 实测范围通过 runtime_scope 限定。
 
 ## 可维护资产
 
@@ -400,4 +452,4 @@ Token数量包含主题分项与原始CSS声明，不等于独立语义角色数
 
 具体剩余任务在各项目BACKLOG；核心资产已交付，不宣称完整设计历史、所有依赖默认值、所有动画类型与设备行为均已分析。
 ''')
-print(json.dumps({'resources':len(resources),'projects':counts,'examples':len(examples)},ensure_ascii=False))
+print(json.dumps({'resources':len(resources),'projects':counts,'examples':sum(r['resource_type']=='example' for r in resources)},ensure_ascii=False))

@@ -99,6 +99,8 @@ def search(root, catalog, args):
     for r in found[:args.limit]:
         resolved = resource_paths(root, catalog, r)
         rows.append({k: resolved[k] for k in ['id', 'project', 'name', 'description', 'doc_path', 'spec_path', 'verification', 'license']})
+        if resolved.get('runtime_scope'):
+            rows[-1]['runtime_scope'] = resolved['runtime_scope']
     return {'matches': len(found), 'returned': len(rows), 'resources': rows}
 
 

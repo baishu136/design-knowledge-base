@@ -1,6 +1,8 @@
 # 语义层次与主题边界
 
-四个项目都把语义角色与基础色分离，但实现不等价。Cherry Desktop运行时输入可以覆写主题强调；Mobile分离固定control-active与随主题primary；Mihon可动态生成Monet色，并有AMOLED覆盖；DroidDeck的Palette动态生成还需要渐变采样和对比度修正，Paper并不表示浅色主题。
+四个应用项目都把语义角色与基础色分离，但实现不等价。Cherry Desktop运行时输入可以覆写主题强调；Mobile分离固定control-active与随主题primary；Mihon可动态生成Monet色，并有AMOLED覆盖；DroidDeck的Palette动态生成还需要渐变采样和对比度修正，Paper并不表示浅色主题。
+
+[Smooth Option Switcher](../../projects/smooth-option-switcher/design-language/colors.md)只给局部具体值。建议先提取“轨道 / 主选区 / 次选区”三组前景与背景关系，再映射到应用已有 Token。无障碍版是层叠覆盖，不能当作独立深色主题。
 
 通用提炼（inferred）：先定义角色和成对前景，再选调色板；布局分组先靠间距、对齐、文字层级，浮层再使用阴影或scrim。移植必须保留禁用、危险、选中与焦点的非颜色线索。
 
