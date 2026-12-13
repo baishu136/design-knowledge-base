@@ -1,6 +1,6 @@
 ---
 name: design-knowledge-base
-description: "按需检索本地设计知识库，学习和迁移 Cherry Studio Mobile、Mihon、Cherry Studio Desktop、DroidDeck、Smooth Option Switcher 的设计语言、组件、手势、焦点、双层分段选择和动画实现。用于从已有源码分析中选方案、对比项目风格、提取主题 Token、按规格复用动效；一般 UI 任务仅在需要参考这套知识库时使用。"
+description: "按需检索本地设计知识库，学习和迁移 Cherry Studio Mobile、Mihon、Cherry Studio Desktop、DroidDeck、Smooth Option Switcher、Lilt（TinyGo / OLED）的设计语言、组件、手势、焦点、双层分段选择和动画实现。用于从已有源码分析中选方案、对比项目风格、提取主题 Token、按规格复用动效；一般 UI 任务仅在需要参考这套知识库时使用。"
 ---
 
 # 设计知识库
@@ -16,6 +16,9 @@ python scripts/kb.py locate
 python scripts/kb.py search "计费" --project smooth-option-switcher --platform Web --type animation
 python scripts/kb.py search focus --project droiddeck --type animation --limit 4
 python scripts/kb.py resolve droiddeck.animation.focus-glide
+python scripts/kb.py search 焦点 --project lilt --platform TinyGo --type animation
+python scripts/kb.py resolve lilt.animation.cursor-glide
+python scripts/kb.py resolve 4615
 python scripts/kb.py tokens --project cherry-studio-app --name primary --theme dark --limit 6
 ```
 
@@ -26,17 +29,18 @@ python scripts/kb.py tokens --project cherry-studio-app --name primary --theme d
 ## 按需阅读与实现
 
 1. 从 `locate` 返回的 `AGENTS.md` 了解资料约定。用 `search` 筛选平台、项目、类型；不要加载整个索引、Token 表和候选源码清单。查询用少量关键词或稳定资源 ID，例如 `focus`、`sheet`、`menu`、`reader`、`shader`。
-2. 对选定 ID 用 `resolve` 获得绝对路径。先读项目 `manifest.json`、`design-language/overview.md`，再读目标资源的 README 与 `spec.json`。遇到配色需求，用 `tokens` 只取相关角色。
+2. 对选定 ID 或四位数字代号用 `resolve` 获得绝对路径。比如 `4615` 或 `（4615）` 可定位启动场景扩张，返回的 `preview_path` 指向可离线操作的 HTML。按项目浏览可打开知识库的 `previews/index.html`。先读项目 `manifest.json`、`design-language/overview.md`，再读目标资源的 README 与 `spec.json`。遇到配色需求，用 `tokens` 只取相关角色。
 3. 从 `example_paths` 定位示例，并读同目录 `example.json`，确认它实际覆盖的子集、依赖、差异和验证范围。没有示例时可按行为规格实现，不声称原库提供了完整移植代码。
 4. 对关键参数和边界回溯 `sources` 的固定 Commit 链接或本地快照。`source-map.json` 用于查哈希；`animation-discovery.json` 只是词法候选，不等于确认过的动画。
 5. 根据当前框架重建输入、状态、轨道、中断、退出保留、焦点与手势竞争；保留用户项目架构。主题值与动效参数始终归属于原项目，不将不同项目的数值混成某个项目的官方规范。
-6. 引用或改编前读项目 `LICENSE-NOTES.md`。Cherry 两项目标 AGPL-3.0，Mihon 标 Apache-2.0，DroidDeck 标 GPL-3.0。Smooth Option Switcher 的 MIT 限上游原创贡献，视频还原片段单独保留权利。以目标资源和上游文件为准。保留必要来源、署名和修改说明。
+6. 引用或改编前读项目 `LICENSE-NOTES.md`。Cherry 两项目标 AGPL-3.0，Mihon 标 Apache-2.0，DroidDeck 标 GPL-3.0。Lilt 标 MIT，复用实质部分时保留版权与许可声明。Smooth Option Switcher 的 MIT 限上游原创贡献，视频还原片段单独保留权利。以目标资源和上游文件为准。保留必要来源、署名和修改说明。
 
 ## 选择线索
 
 - 触摸菜单的测量、反向触发与退出保留：`cherry-studio-app.animation.menu-panel`。
 - 沉浸阅读控制层：`mihon.animation.reader-bars`；长书库滚动反馈：`mihon.animation.fast-scroller`。
 - 桌面可调整资源栏：`cherry-studio.component.resource-pane` + `cherry-studio.animation.resource-pane`；模态焦点与退出：`cherry-studio.animation.dialog`。
+- 小屏方向键导航可从 `lilt.animation.cursor-glide`、`lilt.animation.scroll-wave` 和 `lilt.component.list` 进入。区分指数跟随和弹簧，Response 不能直接当作持续时长。HTML 验证只覆盖 Web 演示。
 - 手柄焦点、多边弹簧和场景交接：`droiddeck.animation.focus-glide`、`droiddeck.animation.launch-flood`、`droiddeck.animation.lift-sheet`。
 - Web 方案和月付/年付选择可从 `smooth-option-switcher.component.plan-switcher` 进入。读 `smooth-option-switcher.animation.submenu-expand` 和 `smooth-option-switcher.reference.browser-checks`，检查收起中旧标签误命中。可运行的独立示例为 `smooth-option-switcher.example.nested-selector`。
 - 跨项目选择：读取 `shared/comparisons/projects.md`，再回到各自规格，避免把比较结论当官方 Token。

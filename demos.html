@@ -22,8 +22,8 @@ iframe{height:100%;width:100%;border:none}
 select{display:none}#empty{padding-left:10px;color:#646c72}
 @media(max-width:760px){body{grid-template-columns:1fr;grid-template-rows:auto 1fr}aside{padding:10px;display:block;border-right:0}nav,h1,input,#name{display:none}select{display:block;width:100%}header{padding:4px 10px 10px}#count{margin-right:auto}header a,header button{padding:4px 8px}}
 </style>
-<aside><h1><svg width="27" height="27" viewBox="0 0 28 28" fill="currentColor"><rect x="1" y="1" width="12" height="12" rx="3"/><circle cx="21" cy="7" r="6"/><path d="M1 27L7 15L13 27Z"/><rect x="15" y="15" width="12" height="12" rx="3"/></svg>组件演示</h1>
-<input type="search" placeholder="搜索项目或组件" aria-label="搜索项目或组件">
+<aside><h1><svg width="27" height="27" viewBox="0 0 28 28" fill="currentColor"><rect x="1" y="1" width="12" height="12" rx="3"/><circle cx="21" cy="7" r="6"/><path d="M1 27L7 15L13 27Z"/><rect x="15" y="15" width="12" height="12" rx="3"/></svg><a href="previews/index.html">交互预览</a> / 组件</h1>
+<input type="search" placeholder="搜索项目、组件或代号" aria-label="搜索项目、组件或代号">
 <nav aria-label="组件列表"></nav><select aria-label="选择组件"></select></aside>
 <main><header><span id="count"></span><strong id="name"></strong>
 <button id="prev" aria-label="上一个组件">←</button><button id="next" aria-label="下一个组件">→</button>
@@ -37,8 +37,9 @@ const entries=[
     "brand": "Cherry Studio Mobile",
     "project": "cherry-studio-app",
     "path": "projects/cherry-studio-app/components/bottom-sheet/examples/demo.html",
-    "source": "CherryUI BottomSheet",
-    "title": "多档底部面板",
+    "source": "CherryUI BottomSheet（1101）",
+    "title": "多档底部面板（1101）",
+    "code": "1101",
     "doc": "projects/cherry-studio-app/components/bottom-sheet/README.md",
     "hint": "打开面板，拖动把手或选择高度档位。按 Esc 或点击遮罩退出。",
     "example": "cherry-studio-app.example.component-bottom-sheet"
@@ -48,8 +49,9 @@ const entries=[
     "brand": "Cherry Studio Mobile",
     "project": "cherry-studio-app",
     "path": "projects/cherry-studio-app/components/button/examples/demo.html",
-    "source": "CherryUI Button",
-    "title": "移动操作按钮",
+    "source": "CherryUI Button（1102）",
+    "title": "移动操作按钮（1102）",
+    "code": "1102",
     "doc": "projects/cherry-studio-app/components/button/README.md",
     "hint": "按住按钮观察透明度，松开启动加载。试试切换外形或禁用。",
     "example": "cherry-studio-app.example.component-button"
@@ -59,8 +61,9 @@ const entries=[
     "brand": "Cherry Studio Mobile",
     "project": "cherry-studio-app",
     "path": "projects/cherry-studio-app/components/menu/examples/demo.html",
-    "source": "MenuContent / MenuPanel",
-    "title": "锚定操作菜单",
+    "source": "MenuContent / MenuPanel（1103）",
+    "title": "锚定操作菜单（1103）",
+    "code": "1103",
     "doc": "projects/cherry-studio-app/components/menu/README.md",
     "hint": "点击右侧更多按钮，切换置顶状态。可在展开过程中快速再次点击。",
     "example": "cherry-studio-app.example.component-menu"
@@ -70,8 +73,9 @@ const entries=[
     "brand": "Cherry Studio Mobile",
     "project": "cherry-studio-app",
     "path": "projects/cherry-studio-app/components/sidebar-column/examples/demo.html",
-    "source": "自适应Sidebar列策略",
-    "title": "自适应侧栏",
+    "source": "自适应Sidebar列策略（1104）",
+    "title": "自适应侧栏（1104）",
+    "code": "1104",
     "doc": "projects/cherry-studio-app/components/sidebar-column/README.md",
     "hint": "切换窗口条件，观察文件栏、折叠铰链和收起偏好的优先级。",
     "example": "cherry-studio-app.example.component-sidebar-column"
@@ -81,8 +85,9 @@ const entries=[
     "brand": "Cherry Studio Mobile",
     "project": "cherry-studio-app",
     "path": "projects/cherry-studio-app/components/switch/examples/demo.html",
-    "source": "SwitchControl（Android/Web）",
-    "title": "开关与触摸范围",
+    "source": "SwitchControl（Android/Web）（1105）",
+    "title": "开关与触摸范围（1105）",
+    "code": "1105",
     "doc": "projects/cherry-studio-app/components/switch/README.md",
     "hint": "切换任一选项，观察三种尺寸的开关。打开辅助线可查看额外的点击范围。",
     "example": "cherry-studio-app.example.component-switch"
@@ -92,8 +97,9 @@ const entries=[
     "brand": "Mihon",
     "project": "mihon",
     "path": "projects/mihon/components/adaptive-sheet/examples/demo.html",
-    "source": "AdaptiveSheet",
-    "title": "自适应面板",
+    "source": "AdaptiveSheet（2101）",
+    "title": "自适应面板（2101）",
+    "code": "2101",
     "doc": "projects/mihon/components/adaptive-sheet/README.md",
     "hint": "比较手机底部滑入和平板居中淡入。手机模式可下拖关闭。",
     "example": "mihon.example.component-adaptive-sheet"
@@ -103,8 +109,9 @@ const entries=[
     "brand": "Mihon",
     "project": "mihon",
     "path": "projects/mihon/components/collapsible-box/examples/demo.html",
-    "source": "CollapsibleBox",
-    "title": "折叠说明",
+    "source": "CollapsibleBox（2102）",
+    "title": "折叠说明（2102）",
+    "code": "2102",
     "doc": "projects/mihon/components/collapsible-box/README.md",
     "hint": "点击行标题或用空格展开，再次操作时可反向收起。",
     "example": "mihon.example.component-collapsible-box"
@@ -114,8 +121,9 @@ const entries=[
     "brand": "Mihon",
     "project": "mihon",
     "path": "projects/mihon/components/combined-progress/examples/demo.html",
-    "source": "CombinedCircularProgressIndicator",
-    "title": "复合环形进度",
+    "source": "CombinedCircularProgressIndicator（2103）",
+    "title": "复合环形进度（2103）",
+    "code": "2103",
     "doc": "projects/mihon/components/combined-progress/README.md",
     "hint": "拖动进度条。数值为零显示未知进度，达到 100% 后环仍继续旋转。",
     "example": "mihon.example.component-combined-progress"
@@ -125,8 +133,9 @@ const entries=[
     "brand": "Mihon",
     "project": "mihon",
     "path": "projects/mihon/components/two-panel/examples/demo.html",
-    "source": "TwoPanelBox",
-    "title": "双栏宽度分配",
+    "source": "TwoPanelBox（2104）",
+    "title": "双栏宽度分配（2104）",
+    "code": "2104",
     "doc": "projects/mihon/components/two-panel/README.md",
     "hint": "改变模拟窗口宽度与安全边距，或切换从右到左的布局方向。",
     "example": "mihon.example.component-two-panel"
@@ -136,8 +145,9 @@ const entries=[
     "brand": "Cherry Studio Desktop",
     "project": "cherry-studio",
     "path": "projects/cherry-studio/components/button/examples/demo.html",
-    "source": "Shadcn Button",
-    "title": "操作按钮",
+    "source": "Shadcn Button（3101）",
+    "title": "操作按钮（3101）",
+    "code": "3101",
     "doc": "projects/cherry-studio/components/button/README.md",
     "hint": "切换按钮样式，提交后再试一次点击。",
     "example": "cherry-studio.example.component-button"
@@ -147,8 +157,9 @@ const entries=[
     "brand": "Cherry Studio Desktop",
     "project": "cherry-studio",
     "path": "projects/cherry-studio/components/dialog/examples/demo.html",
-    "source": "Radix Dialog",
-    "title": "模态对话框",
+    "source": "Radix Dialog（3102）",
+    "title": "模态对话框（3102）",
+    "code": "3102",
     "doc": "projects/cherry-studio/components/dialog/README.md",
     "hint": "打开对话框，试试 Tab、Esc 和点击遮罩。",
     "example": "cherry-studio.example.component-dialog"
@@ -158,8 +169,9 @@ const entries=[
     "brand": "Cherry Studio Desktop",
     "project": "cherry-studio",
     "path": "projects/cherry-studio/components/resource-pane/examples/demo.html",
-    "source": "PageSidebar",
-    "title": "可调资源栏",
+    "source": "PageSidebar（3103）",
+    "title": "可调资源栏（3103）",
+    "code": "3103",
     "doc": "projects/cherry-studio/components/resource-pane/README.md",
     "hint": "拖动分隔线或按左右方向键调整宽度。输入筛选词后收起再展开。",
     "example": "cherry-studio.example.component-resource-pane"
@@ -169,8 +181,9 @@ const entries=[
     "brand": "Cherry Studio Desktop",
     "project": "cherry-studio",
     "path": "projects/cherry-studio/components/sidebar-width-policy/examples/demo.html",
-    "source": "应用Sidebar宽度策略",
-    "title": "侧栏宽度策略",
+    "source": "应用Sidebar宽度策略（3104）",
+    "title": "侧栏宽度策略（3104）",
+    "code": "3104",
     "doc": "projects/cherry-studio/components/sidebar-width-policy/README.md",
     "hint": "慢慢拖动到 50 与 120 之间，观察松手前后的宽度。",
     "example": "cherry-studio.example.component-sidebar-width-policy"
@@ -180,8 +193,9 @@ const entries=[
     "brand": "DroidDeck",
     "project": "droiddeck",
     "path": "projects/droiddeck/components/card-detail-host/examples/demo.html",
-    "source": "CardDetailHost",
-    "title": "卡片与详情过渡",
+    "source": "CardDetailHost（4101）",
+    "title": "卡片与详情过渡（4101）",
+    "code": "4101",
     "doc": "projects/droiddeck/components/card-detail-host/README.md",
     "hint": "点击封面进入详情，再返回并立即打开另一张，检查内容是否被旧回调清除。",
     "example": "droiddeck.example.component-card-detail-host"
@@ -191,8 +205,9 @@ const entries=[
     "brand": "DroidDeck",
     "project": "droiddeck",
     "path": "projects/droiddeck/components/color-picker/examples/demo.html",
-    "source": "ColorPickerDialog",
-    "title": "HSV 取色器",
+    "source": "ColorPickerDialog（4102）",
+    "title": "HSV 取色器（4102）",
+    "code": "4102",
     "doc": "projects/droiddeck/components/color-picker/README.md",
     "hint": "点击编辑，拖动色轮或用方向键微调滑杆。试试输入 #fa6 和无效色值。",
     "example": "droiddeck.example.component-color-picker"
@@ -202,8 +217,9 @@ const entries=[
     "brand": "DroidDeck",
     "project": "droiddeck",
     "path": "projects/droiddeck/components/focus-host/examples/demo.html",
-    "source": "FocusGlideHost与glideBorder",
-    "title": "共享焦点环",
+    "source": "FocusGlideHost与glideBorder（4103）",
+    "title": "共享焦点环（4103）",
+    "code": "4103",
     "doc": "projects/droiddeck/components/focus-host/README.md",
     "hint": "鼠标移过卡片或按方向键切换焦点。按 Enter 选择，比较焦点与选中状态。",
     "example": "droiddeck.example.component-focus-host"
@@ -213,8 +229,9 @@ const entries=[
     "brand": "DroidDeck",
     "project": "droiddeck",
     "path": "projects/droiddeck/components/launcher-layout/examples/demo.html",
-    "source": "LauncherLayout与AppScale",
-    "title": "启动器布局与缩放",
+    "source": "LauncherLayout与AppScale（4104）",
+    "title": "启动器布局与缩放（4104）",
+    "code": "4104",
     "doc": "projects/droiddeck/components/launcher-layout/README.md",
     "hint": "更改导航方向和界面比例，观察实际可用区域。双屏模式优先使用侧栏。",
     "example": "droiddeck.example.component-launcher-layout"
@@ -224,8 +241,9 @@ const entries=[
     "brand": "DroidDeck",
     "project": "droiddeck",
     "path": "projects/droiddeck/components/lift-hero/examples/demo.html",
-    "source": "LiftHero",
-    "title": "升降详情面板",
+    "source": "LiftHero（4105）",
+    "title": "升降详情面板（4105）",
+    "code": "4105",
     "doc": "projects/droiddeck/components/lift-hero/README.md",
     "hint": "点击或向上拖动把手。试试慢拖、快速下甩和 Esc 返回。",
     "example": "droiddeck.example.component-lift-hero"
@@ -235,8 +253,9 @@ const entries=[
     "brand": "DroidDeck",
     "project": "droiddeck",
     "path": "projects/droiddeck/components/primary-button/examples/demo.html",
-    "source": "PrimaryButton",
-    "title": "主按钮与启动原点",
+    "source": "PrimaryButton（4106）",
+    "title": "主按钮与启动原点（4106）",
+    "code": "4106",
     "doc": "projects/droiddeck/components/primary-button/README.md",
     "hint": "悬停、按住再松开。切换尺寸，观察按钮记录的起始矩形。",
     "example": "droiddeck.example.component-primary-button"
@@ -246,8 +265,9 @@ const entries=[
     "brand": "DroidDeck",
     "project": "droiddeck",
     "path": "projects/droiddeck/components/tab-strip/examples/demo.html",
-    "source": "TabStrip与BumperKey",
-    "title": "肩键标签栏",
+    "source": "TabStrip与BumperKey（4107）",
+    "title": "肩键标签栏（4107）",
+    "code": "4107",
     "doc": "projects/droiddeck/components/tab-strip/README.md",
     "hint": "使用 LB / RB 或左右方向键环绕选择。缩小窗口，查看选中项自动滚入视野。",
     "example": "droiddeck.example.component-tab-strip"
@@ -257,8 +277,9 @@ const entries=[
     "brand": "Smooth Option Switcher",
     "project": "smooth-option-switcher",
     "path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
-    "source": "计费周期子选择器",
-    "title": "计费周期子选择器",
+    "source": "计费周期子选择器（5101）",
+    "title": "计费周期子选择器（5101）",
+    "code": "5101",
     "doc": "projects/smooth-option-switcher/components/billing-menu/README.md",
     "hint": "依附于 Premium 的月付和年付选择，收起时保留当前值并作为预览。",
     "example": "smooth-option-switcher.example.nested-selector"
@@ -268,11 +289,204 @@ const entries=[
     "brand": "Smooth Option Switcher",
     "project": "smooth-option-switcher",
     "path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
-    "source": "方案分段选择器",
-    "title": "方案分段选择器",
+    "source": "方案分段选择器（5102）",
+    "title": "方案分段选择器（5102）",
+    "code": "5102",
     "doc": "projects/smooth-option-switcher/components/plan-switcher/README.md",
     "hint": "二选一方案，只有付费档需要周期。包含一个常驻的计费子组件。",
     "example": "smooth-option-switcher.example.nested-selector"
+  },
+  {
+    "id": "lilt.component.button",
+    "brand": "Lilt",
+    "project": "lilt",
+    "path": "projects/lilt/components/button/examples/demo.html",
+    "source": "Button 按钮与长按确认（6101）",
+    "title": "长按确认（6101）",
+    "code": "6101",
+    "doc": "projects/lilt/components/button/README.md",
+    "hint": "按住 Save 或空格，观察白色区域退去。提前松开可以取消。",
+    "example": "lilt.example.component-button"
+  },
+  {
+    "id": "lilt.component.checkbox",
+    "brand": "Lilt",
+    "project": "lilt",
+    "path": "projects/lilt/components/checkbox/examples/demo.html",
+    "source": "CheckBox 复选行（6102）",
+    "title": "方框勾选与回滚（6102）",
+    "code": "6102",
+    "doc": "projects/lilt/components/checkbox/README.md",
+    "hint": "点按一行更改设置。开启模拟失败，观察旧值恢复与横向反馈。",
+    "example": "lilt.example.component-checkbox"
+  },
+  {
+    "id": "lilt.component.chip",
+    "brand": "Lilt",
+    "project": "lilt",
+    "path": "projects/lilt/components/chip/examples/demo.html",
+    "source": "Chip 文字标记（6103）",
+    "title": "单个受控标签（6103）",
+    "code": "6103",
+    "doc": "projects/lilt/components/chip/README.md",
+    "hint": "点击标签只发出事件。用屏外按钮调用 SetOn，改变横线。",
+    "example": "lilt.example.component-chip"
+  },
+  {
+    "id": "lilt.component.choice",
+    "brand": "Lilt",
+    "project": "lilt",
+    "path": "projects/lilt/components/choice/examples/demo.html",
+    "source": "Choice 横向单选（6104）",
+    "title": "横向单选（6104）",
+    "code": "6104",
+    "doc": "projects/lilt/components/choice/README.md",
+    "hint": "选择一个均衡模式。左右方向键移动焦点，空格确认。",
+    "example": "lilt.example.component-choice"
+  },
+  {
+    "id": "lilt.component.dialog",
+    "brand": "Lilt",
+    "project": "lilt",
+    "path": "projects/lilt/components/dialog/examples/demo.html",
+    "source": "Dialog 模态确认（6105）",
+    "title": "确认对话框（6105）",
+    "code": "6105",
+    "doc": "projects/lilt/components/dialog/README.md",
+    "hint": "点按 Apply，尝试成功和失败两条路径。失败时保留对话框。 按 Esc 返回。",
+    "example": "lilt.example.component-dialog"
+  },
+  {
+    "id": "lilt.component.drawer",
+    "brand": "Lilt",
+    "project": "lilt",
+    "path": "projects/lilt/components/drawer/examples/demo.html",
+    "source": "Drawer 四边抽屉（6106）",
+    "title": "四边抽屉（6106）",
+    "code": "6106",
+    "doc": "projects/lilt/components/drawer/README.md",
+    "hint": "从屏外选择边缘，点按 Open。观察贴边一侧的轮廓与关闭方向。 按 Esc 返回。",
+    "example": "lilt.example.component-drawer"
+  },
+  {
+    "id": "lilt.component.input",
+    "brand": "Lilt",
+    "project": "lilt",
+    "path": "projects/lilt/components/input/examples/demo.html",
+    "source": "Input 单行编辑（6107）",
+    "title": "异步文本输入（6107）",
+    "code": "6107",
+    "doc": "projects/lilt/components/input/README.md",
+    "hint": "输入短名称。在保存时继续输入，观察成功追报或失败回退。",
+    "example": "lilt.example.component-input"
+  },
+  {
+    "id": "lilt.component.keyboard",
+    "brand": "Lilt",
+    "project": "lilt",
+    "path": "projects/lilt/components/keyboard/examples/demo.html",
+    "source": "SoftKeyboard 软键盘（6108）",
+    "title": "临时编辑与软键盘（6108）",
+    "code": "6108",
+    "doc": "projects/lilt/components/keyboard/README.md",
+    "hint": "打开键盘，试用 Shift、123、退格与 OK。确认前只改预览。 按 Esc 返回。",
+    "example": "lilt.example.component-keyboard"
+  },
+  {
+    "id": "lilt.component.label",
+    "brand": "Lilt",
+    "project": "lilt",
+    "path": "projects/lilt/components/label/examples/demo.html",
+    "source": "Label 溢出文字（6109）",
+    "title": "长标题往返滚动（6109）",
+    "code": "6109",
+    "doc": "projects/lilt/components/label/README.md",
+    "hint": "让长标题获得焦点，等一秒观察滚动。切换短标题或移开焦点使其归位。",
+    "example": "lilt.example.component-label"
+  },
+  {
+    "id": "lilt.component.list",
+    "brand": "Lilt",
+    "project": "lilt",
+    "path": "projects/lilt/components/list/examples/demo.html",
+    "source": "List 垂直菜单（6110）",
+    "title": "菜单焦点与页面视差（6110）",
+    "code": "6110",
+    "doc": "projects/lilt/components/list/README.md",
+    "hint": "用 ↑ ↓ 或屏外按键换行，回车打开详情，Esc 返回。试试连续反向移动。",
+    "example": "lilt.example.component-list"
+  },
+  {
+    "id": "lilt.component.list-item",
+    "brand": "Lilt",
+    "project": "lilt",
+    "path": "projects/lilt/components/list-item/examples/demo.html",
+    "source": "ListItem 设置行（6111）",
+    "title": "设置行与尾值（6111）",
+    "code": "6111",
+    "doc": "projects/lilt/components/list-item/README.md",
+    "hint": "点按 Sync。比较快速完成和等待三点，或模拟一次失败。",
+    "example": "lilt.example.component-list-item"
+  },
+  {
+    "id": "lilt.component.radio",
+    "brand": "Lilt",
+    "project": "lilt",
+    "path": "projects/lilt/components/radio/examples/demo.html",
+    "source": "Radio 单选行与 RadioGroup（6112）",
+    "title": "单选组与回滚（6112）",
+    "code": "6112",
+    "doc": "projects/lilt/components/radio/README.md",
+    "hint": "点按一行更改设置。开启模拟失败，观察旧值恢复与横向反馈。",
+    "example": "lilt.example.component-radio"
+  },
+  {
+    "id": "lilt.component.scroll",
+    "brand": "Lilt",
+    "project": "lilt",
+    "path": "projects/lilt/components/scroll/examples/demo.html",
+    "source": "Scroll 滚动视口（6113）",
+    "title": "边缘阻力与松手外推（6113）",
+    "code": "6113",
+    "doc": "projects/lilt/components/scroll/README.md",
+    "hint": "在屏内上下拖动，到边缘继续拉。也能用方向键或屏外按钮滚动。",
+    "example": "lilt.example.component-scroll"
+  },
+  {
+    "id": "lilt.component.select",
+    "brand": "Lilt",
+    "project": "lilt",
+    "path": "projects/lilt/components/select/examples/demo.html",
+    "source": "Select 底部选项列表（6114）",
+    "title": "底部单选列表（6114）",
+    "code": "6114",
+    "doc": "projects/lilt/components/select/README.md",
+    "hint": "打开 Mode 更换速度。选中后自动收起，再次打开会定位当前项。 按 Esc 返回。",
+    "example": "lilt.example.component-select"
+  },
+  {
+    "id": "lilt.component.toast",
+    "brand": "Lilt",
+    "project": "lilt",
+    "path": "projects/lilt/components/toast/examples/demo.html",
+    "source": "Toast 非模态提示（6115）",
+    "title": "非模态消息替换（6115）",
+    "code": "6115",
+    "doc": "projects/lilt/components/toast/README.md",
+    "hint": "连续按 Save 或 Copy。提示在底部替换，底层按钮保持可操作。",
+    "example": "lilt.example.component-toast"
+  },
+  {
+    "id": "lilt.component.toggles",
+    "brand": "Lilt",
+    "project": "lilt",
+    "path": "projects/lilt/components/toggles/examples/demo.html",
+    "source": "Toggles 横向多选（6116）",
+    "title": "位掩码多选（6116）",
+    "code": "6116",
+    "doc": "projects/lilt/components/toggles/README.md",
+    "hint": "分别开关三个音效，查看位掩码如何变化。",
+    "example": "lilt.example.component-toggles"
   }
 ];
 const $=s=>document.querySelector(s);
@@ -293,7 +507,7 @@ function list(){
   if(!$('nav').children.length)$('nav').textContent='没有找到匹配的组件';
 }
 function update(){
-  index=Math.max(0,entries.findIndex(e=>e.id===location.hash.slice(1)));
+  index=Math.max(0,entries.findIndex(e=>e.id===location.hash.slice(1)||e.code===location.hash.slice(1)));
   const item=entries[index];
   document.title=item.title+' · 组件演示';
   $('#count').textContent=String(index+1).padStart(2,'0')+' / '+entries.length;

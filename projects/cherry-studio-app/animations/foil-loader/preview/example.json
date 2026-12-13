@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "project": "cherry-studio-app",
+  "animation_id": "cherry-studio-app.animation.foil-loader",
+  "id": "cherry-studio-app.example.motion-foil-loader",
+  "name": "图片生成珠光 Shader（1612）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+  "upstream_license": "AGPL-3.0",
+  "scope": "暂停或继续珠光扫过，观察高光的位置。",
+  "differences": "独立 Web 重写。用 CSS 细纹和渐变近似 Shader，不包含 Skia 噪声、纹理和设备负载。保留周期和 delta 上限。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 暂停保持与恢复后的绘制变化",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "packages/ui/src/components/loading/image-generation-loader.tsx",
+      "symbol": "function useLoaderClock",
+      "line": 106,
+      "commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "sha256": "ada8e3ba691520f1585da2c89499cb1f52d22d947b38589bca2ee172fee63654",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/packages/ui/src/components/loading/image-generation-loader.tsx#L106"
+    },
+    {
+      "path": "packages/ui/src/components/loading/image-generation-loader-effect.ts",
+      "symbol": "const IMAGE_GENERATION_LOADER_SKSL",
+      "line": 3,
+      "commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "sha256": "ebc9fbaef0070792382ab6b207af2b15af275f834ef9de59aab520fa08741465",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/packages/ui/src/components/loading/image-generation-loader-effect.ts#L3"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

@@ -5,6 +5,7 @@
 | Reanimated | progress映射、Bezier、取消协议 | worklet/JS桥、native thread、测量、可访问树 |
 | Compose |状态机、Insets规则、轨道并行 | remember/LaunchedEffect生命周期、dp/sp、Material动态色 |
 | CSS/Motion |关键帧、data-state、origin | DOM focus/inert、Radix presence、Electron drag区 |
+| [TinyGo / OLED](../../projects/lilt/architecture/overview.md) | 按键所有权、全局焦点、物理字宽换算、按需重画 | 检查反色支持、单色阈值、字体档位、低刷新下的积分与输入采样。Web 替代版另验读屏、动画偏好与取消手势。 |
 | [CSS 单选组](../../projects/smooth-option-switcher/architecture/overview.md) | 方案与周期分离，选中指示器常驻，保留次级记忆 | 兄弟选择器作用域、表单提交、隐藏选项焦点、减少动态、动画中命中。原生端用状态与布局坐标替代 DOM。 |
 | Skia | shader方程、uniform含义、时钟条件 |目标GPU/shader语言、DPR、色彩空间、编译缓存 |
 

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "project": "droiddeck",
+  "animation_id": "droiddeck.animation.chip-glide",
+  "id": "droiddeck.example.motion-chip-glide",
+  "name": "标签选中背景的先后缘弹性（4612）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+  "upstream_license": "GPL-3.0",
+  "scope": "点选不同标签，或快速切换方向。观察背景的两侧如何追赶。",
+  "differences": "独立 Web 重写。基于双边弹簧参数的水平模拟，略去收捏和纵向切换。该动画单独演示，不归入 TabStrip。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 前后缘位移与反选",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/SharedMotion.kt",
+      "symbol": "internal fun BoxScope.ChipGlide",
+      "line": 44,
+      "commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "sha256": "fa7c9a3deff81b6cb7dd1f8c1c9f9609029ba7f9d8b937e91d6587d9ed2a7795",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/f65e7a3d436bee56f32626dc3536708d12e43162/app/src/main/java/com/droiddeck/launcher/ui/SharedMotion.kt#L44"
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt",
+      "symbol": "internal object Motion",
+      "line": 329,
+      "commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "sha256": "435db7c2611ff377941eaf2ccc3d8fc8a4c7ff5c80b6818b8b459de486d7751f",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/f65e7a3d436bee56f32626dc3536708d12e43162/app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt#L329"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

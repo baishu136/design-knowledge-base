@@ -1,5 +1,7 @@
 # 语义层次与主题边界
 
+[Lilt 的前景与强调](../../projects/lilt/design-language/colors.md)默认同为白色，两者的语义仍应分开。主题压缩到单色时，把焦点交给反色或轮廓，选中交给方心、圆点或横线，持久状态与输入焦点分别验收。
+
 四个应用项目都把语义角色与基础色分离，但实现不等价。Cherry Desktop运行时输入可以覆写主题强调；Mobile分离固定control-active与随主题primary；Mihon可动态生成Monet色，并有AMOLED覆盖；DroidDeck的Palette动态生成还需要渐变采样和对比度修正，Paper并不表示浅色主题。
 
 [Smooth Option Switcher](../../projects/smooth-option-switcher/design-language/colors.md)只给局部具体值。建议先提取“轨道 / 主选区 / 次选区”三组前景与背景关系，再映射到应用已有 Token。无障碍版是层叠覆盖，不能当作独立深色主题。

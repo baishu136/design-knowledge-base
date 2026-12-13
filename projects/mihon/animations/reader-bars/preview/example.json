@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "mihon",
+  "animation_id": "mihon.animation.reader-bars",
+  "id": "mihon.example.motion-reader-bars",
+  "name": "沉浸阅读控制层（2615）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
+  "upstream_license": "Apache-2.0",
+  "scope": "点按阅读区或下方按钮隐藏工具栏，再次点按恢复。",
+  "differences": "独立 Web 重写。只展示上下栏。缓动选用示例值，纵向章节导航和系统栏未复现。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 隐藏和恢复上下栏",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "app/src/main/java/eu/kanade/presentation/reader/appbars/ReaderAppBars.kt",
+      "symbol": "fun ReaderAppBars",
+      "line": 46,
+      "commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
+      "sha256": "7fc11c0ad46c9d6d043fe4881c683d60fb8bccdb8440d24430b6ddb558068a7e",
+      "url": "https://github.com/mihonapp/mihon/blob/4823ba69ca65fa707fb89406f3a4c43c9e0053dd/app/src/main/java/eu/kanade/presentation/reader/appbars/ReaderAppBars.kt#L46"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

@@ -24,7 +24,10 @@
     "performance",
     "verification",
     "runtime_verified",
-    "license"
+    "license",
+    "code",
+    "display_name",
+    "preview_path"
   ],
   "properties": {
     "id": {
@@ -67,6 +70,18 @@
         "notes",
         "measurements"
       ]
+    },
+    "code": {
+      "type": "string",
+      "pattern": "^[1-9][0-9]{3}$"
+    },
+    "display_name": {
+      "type": "string",
+      "pattern": "^.+（[1-9][0-9]{3}）$"
+    },
+    "preview_path": {
+      "type": "string",
+      "pattern": "^projects/.+[.]html$"
     }
   }
 }

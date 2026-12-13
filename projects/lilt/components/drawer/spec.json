@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "id": "lilt.component.drawer",
+  "name": "Drawer 四边抽屉",
+  "project": "lilt",
+  "purpose": "以屏边承载次级任务。",
+  "structure": "纵向 Flex，按需添加弱色小标题。",
+  "parameters": "贴边一侧内距为零，其他边沿用 PanelPadding。可见圆角为 2×Dp(Radius)。",
+  "states": "打开接管模态焦点，Back 可预移，退出先恢复下层输入。焦点随可聚焦祖先移动，指针悬停可换焦，OK 按下压缩全局光标。未见该控件独立的 hover 或 disabled 皮肤。",
+  "api": "NewDrawer(edge,title)、Open、Close、TitleHeight。",
+  "behavior": "底顶占满宽，左右占满高。离场方向由 edge 决定。",
+  "migration": "先测内容得到离屏距离，渲染结束再卸载。",
+  "minimal_usage": "d := widget.NewDrawer(widget.Bottom,\"Mode\")\nui.Add(d, widget.NewButton(\"OK\"))\nd.Open()",
+  "not_applicable": "未见交互式拖拽停靠点，不宜当作可任意半展开的 sheet。",
+  "sources": [
+    {
+      "path": "widget/drawer.go",
+      "symbol": "NewDrawer",
+      "line": 27,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "889c48dd6a094364043bf055be2d7ee571ccf2d016fe7629e9791a4b9cae3763",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/drawer.go#L27"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layer.place",
+      "line": 95,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L95"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layer.away",
+      "line": 122,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L122"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layerStack.add",
+      "line": 196,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L196"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layer.Draw",
+      "line": 151,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L151"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layerStack.back",
+      "line": 291,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L291"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layerStack.close",
+      "line": 226,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L226"
+    },
+    {
+      "path": "ui/theme.go",
+      "symbol": "CurrentTheme",
+      "line": 35,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L35"
+    },
+    {
+      "path": "ui/input.go",
+      "symbol": "inputManager.pointer",
+      "line": 252,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "6d146a375c868c33256712d649769580ff9a3fad27ddb9f8182d200fb4696da7",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/input.go#L252"
+    },
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.pressed",
+      "line": 52,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L52"
+    }
+  ],
+  "related_resources": [
+    "lilt.animation.drawer-slide",
+    "lilt.example.component-drawer"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Go 1.27",
+    "TinyGo",
+    "Lilt ui/widget",
+    "tinyfont v0.7.0",
+    "Ebitengine v2.10.5 (desktop)"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "OLED",
+    "TinyGo",
+    "Drawer",
+    "四边抽屉",
+    "drawer-slide"
+  ],
+  "code": "6106",
+  "display_name": "Drawer 四边抽屉（6106）",
+  "example_paths": [
+    "projects/lilt/components/drawer/examples/demo.html"
+  ],
+  "preview_path": "projects/lilt/components/drawer/examples/demo.html"
+}

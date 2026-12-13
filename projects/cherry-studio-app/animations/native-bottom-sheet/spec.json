@@ -87,5 +87,15 @@
   },
   "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
   "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
-  "evidence_assertions": []
+  "evidence_assertions": [],
+  "code": "1615",
+  "display_name": "原生底部面板高度跟随（1615）",
+  "example_paths": [
+    "projects/cherry-studio-app/components/bottom-sheet/examples/demo.html"
+  ],
+  "related_resources": [
+    "cherry-studio-app.component.bottom-sheet",
+    "cherry-studio-app.example.component-bottom-sheet"
+  ],
+  "preview_path": "projects/cherry-studio-app/components/bottom-sheet/examples/demo.html"
 }

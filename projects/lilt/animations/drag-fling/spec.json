@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0",
+  "id": "lilt.animation.drag-fling",
+  "name": "Scroll 拖动、橡皮筋与外推",
+  "project": "lilt",
+  "category": "gesture",
+  "effect": "滚动边缘压缩越界距离并缩短滑块，释放按最后位移外推。",
+  "applicable": "小屏触控浏览",
+  "not_applicable": "要求真实物理速度的惯性滚动",
+  "trigger": "越过输入阈值且主轴可滚动",
+  "start_state": {
+    "pos": "dragFrom",
+    "step": 0
+  },
+  "end_state": {
+    "pos": "clamp(pos+8×step,0,limit)",
+    "pull": 0
+  },
+  "timing": {
+    "easing": "跟手 Jump，释放走 wave",
+    "spring": {
+      "Default": {
+        "response_s": 0.29,
+        "damping_ratio": 0.75,
+        "mass": null
+      },
+      "Snappy": {
+        "response_s": 0.31,
+        "damping_ratio": 0.8,
+        "mass": null
+      }
+    },
+    "duration_ms": null,
+    "delay_ms": null,
+    "repeat": null
+  },
+  "properties": {
+    "slop": 4,
+    "fling_factor": 8,
+    "rubber_band": 0.55,
+    "thumb_floor": 4,
+    "compressed_floor": 2
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": [
+    "记录起点与有界位置",
+    "Move 将 raw 分成 pos 和 over",
+    "Jump 跟手并缓存 step",
+    "Up 外推、清 pull、apply"
+  ],
+  "synchronization": "raw=dragFrom+start−pointer，位置先限界。附加量 R=sign(over)×view×(1−1/(1+0.55×|over|/view))，view 非正时为零。内容偏移 −pos−R。条长 max(max(view²/(view+limit),4)−越界量,2)。分析建议保持限界与视觉阻力分离。",
+  "interruption": "新按下重置起点与 step。已接管的移动不再发给原按键。原 Scroll 分支只列 Down、Move、Up，移植要补 pointercancel。",
+  "gesture": "|dx|+|dy|≥4 才尝试捕获。纵向含相等，横向需更大。末步为 last−current。",
+  "accessibility": "未在该路径发现系统减少动态接入。迁移建议 保留跟手，释放立即限界。",
+  "dependencies": [
+    "Go 1.27",
+    "TinyGo",
+    "Lilt ui/widget",
+    "tinyfont v0.7.0",
+    "Ebitengine v2.10.5 (desktop)"
+  ],
+  "sources": [
+    {
+      "path": "ui/input.go",
+      "symbol": "inputManager.pointer",
+      "line": 252,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "6d146a375c868c33256712d649769580ff9a3fad27ddb9f8182d200fb4696da7",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/input.go#L252"
+    },
+    {
+      "path": "widget/scroll.go",
+      "symbol": "Scroll.HandlePointer",
+      "line": 334,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/scroll.go#L334"
+    },
+    {
+      "path": "anim/spring.go",
+      "symbol": "RubberBand",
+      "line": 51,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/spring.go#L51"
+    },
+    {
+      "path": "widget/scroll.go",
+      "symbol": "thumb",
+      "line": 401,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/scroll.go#L401"
+    },
+    {
+      "path": "widget/scroll.go",
+      "symbol": "Scroll.wave",
+      "line": 150,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/scroll.go#L150"
+    },
+    {
+      "path": "anim/spring.go",
+      "symbol": "Spring.coefficients",
+      "line": 19,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/spring.go#L19"
+    },
+    {
+      "path": "anim/value.go",
+      "symbol": "Value.step",
+      "line": 106,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/value.go#L106"
+    },
+    {
+      "path": "anim/value.go",
+      "symbol": "Value.Set",
+      "line": 45,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/value.go#L45"
+    },
+    {
+      "path": "anim/scheduler.go",
+      "symbol": "Step",
+      "line": 9,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/scheduler.go#L9"
+    },
+    {
+      "path": "ui/app.go",
+      "symbol": "frame",
+      "line": 86,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/app.go#L86"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "拖动按样本 Jump，step 没除以 dt。高刷新与合并事件会改变甩动距离。测采样间隔，速度归一化属于改编。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "related_resources": [
+    "lilt.component.scroll",
+    "lilt.example.component-scroll",
+    "lilt.architecture.overview"
+  ],
+  "example_paths": [
+    "projects/lilt/components/scroll/examples/demo.html"
+  ],
+  "keywords": [
+    "TinyGo",
+    "OLED",
+    "Default",
+    "Snappy",
+    "Scroll",
+    "拖动、橡皮筋与外推"
+  ],
+  "example_note": "关联 HTML 只演示选定行为。原生轨道与迁移差异见组件 example.json。",
+  "code": "6616",
+  "display_name": "Scroll 拖动、橡皮筋与外推（6616）",
+  "preview_path": "projects/lilt/components/scroll/examples/demo.html"
+}

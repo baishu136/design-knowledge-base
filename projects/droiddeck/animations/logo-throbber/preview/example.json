@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "project": "droiddeck",
+  "animation_id": "droiddeck.animation.logo-throbber",
+  "id": "droiddeck.example.motion-logo-throbber",
+  "name": "品牌形变旋转加载器（4617）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+  "upstream_license": "GPL-3.0",
+  "scope": "暂停或继续旋转，观察转动、弯折和中心点的相位。",
+  "differences": "独立 Web 重写。采用独立绘制的弧线与圆点示意时间分段，未使用上游 Logo 轮廓或品牌素材。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 暂停保持与恢复后的绘制变化",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/Throbber.kt",
+      "symbol": "internal fun LogoThrobber",
+      "line": 24,
+      "commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "sha256": "07fde46bf4d2226d7c9ee3fed17b5f10aadf3c28f3dc169fe48838a39b889441",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/f65e7a3d436bee56f32626dc3536708d12e43162/app/src/main/java/com/droiddeck/launcher/ui/Throbber.kt#L24"
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt",
+      "symbol": "internal object Motion",
+      "line": 329,
+      "commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "sha256": "435db7c2611ff377941eaf2ccc3d8fc8a4c7ff5c80b6818b8b459de486d7751f",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/f65e7a3d436bee56f32626dc3536708d12e43162/app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt#L329"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

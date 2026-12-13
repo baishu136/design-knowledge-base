@@ -1,4 +1,4 @@
-# 计费子菜单原位展开与标题退场
+# 计费子菜单原位展开与标题退场（5613）
 
 ID：`smooth-option-switcher.animation.submenu-expand` · source-verified · 无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。
 
@@ -15,3 +15,5 @@ Premium 标题向下缩小并淡出，紧凑预览扩成可选的月付与年付
 参数为 null 的字段不可补成框架默认数值。
 
 [运行证据](../../references/browser-checks.md) · [独立示例](../primary-glide/examples/README.md)
+
+[交互 HTML 演示](../primary-glide/examples/switcher.html) · [范围与验证](../primary-glide/examples/example.json)

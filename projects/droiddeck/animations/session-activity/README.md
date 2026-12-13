@@ -1,4 +1,4 @@
-# 会话Activity上下交接
+# 会话Activity上下交接（4619）
 
 ID：`droiddeck.animation.session-activity` · source-verified · 原项目未运行
 
@@ -13,3 +13,5 @@ ID：`droiddeck.animation.session-activity` · source-verified · 原项目未�
 - [固定版本源码](source-reference.md)
 
 参数为 null 的字段不可补成框架默认数值。没有实录预览。
+
+[交互 HTML 演示](preview/demo.html) · [范围与验证](preview/example.json)

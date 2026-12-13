@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "project": "lilt",
+  "component_id": "lilt.component.drawer",
+  "id": "lilt.example.component-drawer",
+  "name": "四边抽屉 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+  "upstream_repository": "https://github.com/chhongzh/lilt",
+  "upstream_license": "MIT",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "widget/drawer.go",
+      "symbol": "NewDrawer",
+      "line": 27,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "889c48dd6a094364043bf055be2d7ee571ccf2d016fe7629e9791a4b9cae3763",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/drawer.go#L27"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layer.place",
+      "line": 95,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L95"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layer.away",
+      "line": 122,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L122"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layerStack.add",
+      "line": 196,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L196"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layer.Draw",
+      "line": 151,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L151"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layerStack.back",
+      "line": 291,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L291"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layerStack.close",
+      "line": 226,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L226"
+    },
+    {
+      "path": "ui/theme.go",
+      "symbol": "CurrentTheme",
+      "line": 35,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L35"
+    },
+    {
+      "path": "ui/input.go",
+      "symbol": "inputManager.pointer",
+      "line": 252,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "6d146a375c868c33256712d649769580ff9a3fad27ddb9f8182d200fb4696da7",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/input.go#L252"
+    },
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.pressed",
+      "line": 52,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L52"
+    }
+  ],
+  "scope": "从屏外选择边缘，点按 Open。观察贴边一侧的轮廓与关闭方向。 按 Esc 返回。",
+  "differences": "黑色屏内为独立 Web 行为演示。外壳和屏外操作为演示辅助。按 128 × 64 等比放大，系统字体替代位图字体，浏览器计时、焦点与减少动态策略仅用于示例。演示单个弹层，省去返回键按下预移和层间光标跳跃。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。四个打开方向、首焦点、Esc 关闭和触发者焦点恢复",
+  "runtime_evidence": "component-validation.json"
+}

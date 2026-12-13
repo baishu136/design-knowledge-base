@@ -6,6 +6,8 @@
 
 ## 阅读导航
 
+[本项目预览清单](../../previews/droiddeck/README.md) · [全部项目](../../previews/README.md)
+
 1. [设计语言](design-language/overview.md) → [Token](design-language/tokens.json) → [布局](design-language/layout.md)
 2. 按需选组件或动画，然后读取同目录 spec.json。
 3. [架构](architecture/overview.md) · [交互](interactions/overview.md) · [许可证](LICENSE-NOTES.md)
@@ -13,25 +15,25 @@
 
 ## 组件
 
-- [PrimaryButton](components/primary-button/README.md) · [HTML 演示](components/primary-button/examples/demo.html)
-- [FocusGlideHost与glideBorder](components/focus-host/README.md) · [HTML 演示](components/focus-host/examples/demo.html)
-- [TabStrip与BumperKey](components/tab-strip/README.md) · [HTML 演示](components/tab-strip/examples/demo.html)
-- [LiftHero](components/lift-hero/README.md) · [HTML 演示](components/lift-hero/examples/demo.html)
-- [CardDetailHost](components/card-detail-host/README.md) · [HTML 演示](components/card-detail-host/examples/demo.html)
-- [ColorPickerDialog](components/color-picker/README.md) · [HTML 演示](components/color-picker/examples/demo.html)
-- [LauncherLayout与AppScale](components/launcher-layout/README.md) · [HTML 演示](components/launcher-layout/examples/demo.html)
+- [PrimaryButton（4106）](components/primary-button/README.md) · [HTML 演示](components/primary-button/examples/demo.html)
+- [FocusGlideHost与glideBorder（4103）](components/focus-host/README.md) · [HTML 演示](components/focus-host/examples/demo.html)
+- [TabStrip与BumperKey（4107）](components/tab-strip/README.md) · [HTML 演示](components/tab-strip/examples/demo.html)
+- [LiftHero（4105）](components/lift-hero/README.md) · [HTML 演示](components/lift-hero/examples/demo.html)
+- [CardDetailHost（4101）](components/card-detail-host/README.md) · [HTML 演示](components/card-detail-host/examples/demo.html)
+- [ColorPickerDialog（4102）](components/color-picker/README.md) · [HTML 演示](components/color-picker/examples/demo.html)
+- [LauncherLayout与AppScale（4104）](components/launcher-layout/README.md) · [HTML 演示](components/launcher-layout/examples/demo.html)
 
 ## 动画
 
-- [保留速度的焦点环追随](animations/focus-glide/README.md)
-- [标签选中背景的先后缘弹性](animations/chip-glide/README.md)
-- [按钮四边扩张到启动场景](animations/launch-flood/README.md)
-- [卡片至详情容器过渡](animations/page-flood/README.md)
-- [主按钮按压与高亮光晕](animations/button-press/README.md)
-- [场景升降面板与内容错峰](animations/lift-sheet/README.md)
-- [量化更新的动态RGB主题](animations/inner-gamer/README.md)
-- [品牌形变旋转加载器](animations/logo-throbber/README.md)
-- [会话Activity上下交接](animations/session-activity/README.md)
+- [保留速度的焦点环追随（4613）](animations/focus-glide/README.md) · [HTML 演示](components/focus-host/examples/demo.html)
+- [标签选中背景的先后缘弹性（4612）](animations/chip-glide/README.md) · [HTML 演示](animations/chip-glide/preview/demo.html)
+- [按钮四边扩张到启动场景（4615）](animations/launch-flood/README.md) · [HTML 演示](animations/launch-flood/preview/demo.html)
+- [卡片至详情容器过渡（4618）](animations/page-flood/README.md) · [HTML 演示](components/card-detail-host/examples/demo.html)
+- [主按钮按压与高亮光晕（4611）](animations/button-press/README.md) · [HTML 演示](components/primary-button/examples/demo.html)
+- [场景升降面板与内容错峰（4616）](animations/lift-sheet/README.md) · [HTML 演示](components/lift-hero/examples/demo.html)
+- [量化更新的动态RGB主题（4614）](animations/inner-gamer/README.md) · [HTML 演示](animations/inner-gamer/preview/demo.html)
+- [品牌形变旋转加载器（4617）](animations/logo-throbber/README.md) · [HTML 演示](animations/logo-throbber/preview/demo.html)
+- [会话Activity上下交接（4619）](animations/session-activity/README.md) · [HTML 演示](animations/session-activity/preview/demo.html)
 
 ## 完成边界
 

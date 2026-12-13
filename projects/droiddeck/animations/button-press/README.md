@@ -1,4 +1,4 @@
-# 主按钮按压与高亮光晕
+# 主按钮按压与高亮光晕（4611）
 
 ID：`droiddeck.animation.button-press` · source-verified · 原项目未运行
 
@@ -13,3 +13,5 @@ ID：`droiddeck.animation.button-press` · source-verified · 原项目未运行
 - [固定版本源码](source-reference.md)
 
 参数为 null 的字段不可补成框架默认数值。没有实录预览。
+
+[交互 HTML 演示](../../components/primary-button/examples/demo.html) · [范围与验证](../../components/primary-button/examples/example.json)

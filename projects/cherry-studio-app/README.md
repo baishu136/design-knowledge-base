@@ -6,6 +6,8 @@
 
 ## 阅读导航
 
+[本项目预览清单](../../previews/cherry-studio-app/README.md) · [全部项目](../../previews/README.md)
+
 1. [设计语言](design-language/overview.md) → [Token](design-language/tokens.json) → [布局](design-language/layout.md)
 2. 按需选组件或动画，然后读取同目录 spec.json。
 3. [架构](architecture/overview.md) · [交互](interactions/overview.md) · [许可证](LICENSE-NOTES.md)
@@ -13,20 +15,20 @@
 
 ## 组件
 
-- [CherryUI Button](components/button/README.md) · [HTML 演示](components/button/examples/demo.html)
-- [SwitchControl（Android/Web）](components/switch/README.md) · [HTML 演示](components/switch/examples/demo.html)
-- [MenuContent / MenuPanel](components/menu/README.md) · [HTML 演示](components/menu/examples/demo.html)
-- [CherryUI BottomSheet](components/bottom-sheet/README.md) · [HTML 演示](components/bottom-sheet/examples/demo.html)
-- [自适应Sidebar列策略](components/sidebar-column/README.md) · [HTML 演示](components/sidebar-column/examples/demo.html)
+- [CherryUI Button（1102）](components/button/README.md) · [HTML 演示](components/button/examples/demo.html)
+- [SwitchControl（Android/Web）（1105）](components/switch/README.md) · [HTML 演示](components/switch/examples/demo.html)
+- [MenuContent / MenuPanel（1103）](components/menu/README.md) · [HTML 演示](components/menu/examples/demo.html)
+- [CherryUI BottomSheet（1101）](components/bottom-sheet/README.md) · [HTML 演示](components/bottom-sheet/examples/demo.html)
+- [自适应Sidebar列策略（1104）](components/sidebar-column/README.md) · [HTML 演示](components/sidebar-column/examples/demo.html)
 
 ## 动画
 
-- [可中断展开菜单](animations/menu-panel/README.md)
-- [短语弹簧切换](animations/rotating-text/README.md)
-- [离散滑杆磁吸](animations/effort-slider/README.md)
-- [图片捏合/双击缩放](animations/image-zoom/README.md)
-- [原生底部面板高度跟随](animations/native-bottom-sheet/README.md)
-- [图片生成珠光 Shader](animations/foil-loader/README.md)
+- [可中断展开菜单（1614）](animations/menu-panel/README.md) · [HTML 演示](components/menu/examples/demo.html)
+- [短语弹簧切换（1616）](animations/rotating-text/README.md) · [HTML 演示](animations/rotating-text/preview/demo.html)
+- [离散滑杆磁吸（1611）](animations/effort-slider/README.md) · [HTML 演示](animations/effort-slider/preview/demo.html)
+- [图片捏合/双击缩放（1613）](animations/image-zoom/README.md) · [HTML 演示](animations/image-zoom/preview/demo.html)
+- [原生底部面板高度跟随（1615）](animations/native-bottom-sheet/README.md) · [HTML 演示](components/bottom-sheet/examples/demo.html)
+- [图片生成珠光 Shader（1612）](animations/foil-loader/README.md) · [HTML 演示](animations/foil-loader/preview/demo.html)
 
 ## 完成边界
 

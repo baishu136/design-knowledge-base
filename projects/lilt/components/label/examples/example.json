@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "project": "lilt",
+  "component_id": "lilt.component.label",
+  "id": "lilt.example.component-label",
+  "name": "长标题往返滚动 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+  "upstream_repository": "https://github.com/chhongzh/lilt",
+  "upstream_license": "MIT",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "widget/label.go",
+      "symbol": "NewLabel",
+      "line": 52,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "04bb234d6e7caccebafb0ba2e9ee47b00194121c363c4d15807b7248053e4069",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/label.go#L52"
+    },
+    {
+      "path": "widget/label.go",
+      "symbol": "Label.Update",
+      "line": 140,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "04bb234d6e7caccebafb0ba2e9ee47b00194121c363c4d15807b7248053e4069",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/label.go#L140"
+    },
+    {
+      "path": "ui/geom.go",
+      "symbol": "ScaleFor",
+      "line": 122,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "fe0a7f079a6162ef54de8429f7a9c7733ae5105fdccd8837534f2b9a0addd19e",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/geom.go#L122"
+    },
+    {
+      "path": "examples/gallery/fonts.go",
+      "symbol": "FitFonts",
+      "line": 12,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "865694dc34e483deaa40c91ccf68756369fff3b806d62512d1498328e518497e",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/examples/gallery/fonts.go#L12"
+    },
+    {
+      "path": "ui/theme.go",
+      "symbol": "CurrentTheme",
+      "line": 35,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L35"
+    },
+    {
+      "path": "ui/input.go",
+      "symbol": "inputManager.pointer",
+      "line": 252,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "6d146a375c868c33256712d649769580ff9a3fad27ddb9f8182d200fb4696da7",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/input.go#L252"
+    },
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.pressed",
+      "line": 52,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L52"
+    }
+  ],
+  "scope": "让长标题获得焦点，等一秒观察滚动。切换短标题或移开焦点使其归位。",
+  "differences": "黑色屏内为独立 Web 行为演示。外壳和屏外操作为演示辅助。按 128 × 64 等比放大，系统字体替代位图字体，浏览器计时、焦点与减少动态策略仅用于示例。按浏览器实际字宽折算行程，减少动态时可手动横滚。演示按钮模拟 Label 的可聚焦祖先。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。长标题聚焦后停留与位移、切换短标题后停止",
+  "runtime_evidence": "component-validation.json"
+}

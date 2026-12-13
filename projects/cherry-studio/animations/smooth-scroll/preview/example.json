@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "cherry-studio",
+  "animation_id": "cherry-studio.animation.smooth-scroll",
+  "id": "cherry-studio.example.motion-smooth-scroll",
+  "name": "可取消的阅读定位滚动（3616）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "c3263227592ad14313da2b4153bf88502c466454",
+  "upstream_license": "AGPL-3.0",
+  "scope": "跳到另一端，途中反向点击或用滚轮打断。",
+  "differences": "独立 Web 重写。保留逐帧目标采样与 50 帧时钟，示例增加滚轮和触摸取消。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 末尾定位和反向中断",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "src/renderer/components/chat/messages/list/useSmoothScrollAnimation.ts",
+      "symbol": "export function useSmoothScrollAnimation",
+      "line": 58,
+      "commit": "c3263227592ad14313da2b4153bf88502c466454",
+      "sha256": "da8a9cde9cc6739cd0504d291d3e63a287958eb4929740a2de5ab437820911f1",
+      "url": "https://github.com/CherryHQ/cherry-studio/blob/c3263227592ad14313da2b4153bf88502c466454/src/renderer/components/chat/messages/list/useSmoothScrollAnimation.ts#L58"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

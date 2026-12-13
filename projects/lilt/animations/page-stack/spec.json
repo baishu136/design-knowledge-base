@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0",
+  "id": "lilt.animation.page-stack",
+  "name": "Push 页面视差与返回预移",
+  "project": "lilt",
+  "category": "navigation",
+  "effect": "新页从右进入，旧页退到负三分之一屏宽。按返回先预移再决定离场。",
+  "applicable": "小屏分级导航",
+  "not_applicable": "同一面板内的轻量选择",
+  "trigger": "已有页面时 Push 或 Back",
+  "start_state": {
+    "new_x": "W",
+    "old_x": 0
+  },
+  "end_state": {
+    "new_x": 0,
+    "old_x": "−W/3"
+  },
+  "timing": {
+    "spring": {
+      "Smooth": {
+        "response_s": 0.39,
+        "damping_ratio": 0.85,
+        "mass": null
+      },
+      "CursorLeap": {
+        "response_s": 0.63,
+        "damping_ratio": 0.45,
+        "mass": null
+      }
+    },
+    "duration_ms": null,
+    "delay_ms": null,
+    "easing": null,
+    "repeat": null
+  },
+  "properties": {
+    "parallax_divisor": 3,
+    "peek": 8,
+    "root_divisor": 2,
+    "root_nudge": 6
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": [
+    "保存焦点",
+    "新页 Jump(W) 后 Set(0)，旧页 Set(−W/3)",
+    "覆盖稳定后隐藏旧页",
+    "Pop 恢复旧页、退出页向 W"
+  ],
+  "synchronization": "首屏没有下层时不做右侧入场。Press 让顶层沿 away 偏移 8，首页减半。取消只复位，首页无法关闭时 Bump(6) 并 Nudge 光标。分析认为视差帮助分辨层级，迁移时拆开输入栈与可见层。",
+  "interruption": "close 跳过已经 exiting 的层，先恢复旧焦点，两轴 Settled 后才 Remove。快速再次 Pop 可作用于下一可关闭层。",
+  "gesture": "Back 按键预移，无连续拖拽进度。",
+  "accessibility": "未在该路径发现系统减少动态接入。迁移建议 立即换层并恢复焦点。",
+  "dependencies": [
+    "Go 1.27",
+    "TinyGo",
+    "Lilt ui/widget",
+    "tinyfont v0.7.0",
+    "Ebitengine v2.10.5 (desktop)"
+  ],
+  "sources": [
+    {
+      "path": "ui/layers.go",
+      "symbol": "layerStack.add",
+      "line": 196,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L196"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layerStack.back",
+      "line": 291,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L291"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layerStack.close",
+      "line": 226,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L226"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layerStack.update",
+      "line": 322,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L322"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layer.away",
+      "line": 122,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L122"
+    },
+    {
+      "path": "ui/theme.go",
+      "symbol": "CursorLead",
+      "line": 54,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L54"
+    },
+    {
+      "path": "anim/spring.go",
+      "symbol": "Spring.coefficients",
+      "line": 19,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/spring.go#L19"
+    },
+    {
+      "path": "anim/value.go",
+      "symbol": "Value.step",
+      "line": 106,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/value.go#L106"
+    },
+    {
+      "path": "anim/value.go",
+      "symbol": "Value.Set",
+      "line": 45,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/value.go#L45"
+    },
+    {
+      "path": "anim/scheduler.go",
+      "symbol": "Step",
+      "line": 9,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/scheduler.go#L9"
+    },
+    {
+      "path": "ui/app.go",
+      "symbol": "frame",
+      "line": 86,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/app.go#L86"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "重叠期两页都可能重绘。只有静止整页覆盖才隐藏旧层，检查深栈的内存与布局。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "related_resources": [
+    "lilt.component.list",
+    "lilt.example.component-list",
+    "lilt.architecture.overview"
+  ],
+  "example_paths": [
+    "projects/lilt/components/list/examples/demo.html"
+  ],
+  "keywords": [
+    "TinyGo",
+    "OLED",
+    "Smooth",
+    "CursorLeap",
+    "Push",
+    "页面视差与返回预移"
+  ],
+  "example_note": "关联 HTML 只演示选定行为。原生轨道与迁移差异见组件 example.json。",
+  "code": "6621",
+  "display_name": "Push 页面视差与返回预移（6621）",
+  "preview_path": "projects/lilt/components/list/examples/demo.html"
+}

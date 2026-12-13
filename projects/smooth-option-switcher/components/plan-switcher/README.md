@@ -1,4 +1,4 @@
-# 方案分段选择器
+# 方案分段选择器（5102）
 
 `smooth-option-switcher.component.plan-switcher` · source-verified · 无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。
 

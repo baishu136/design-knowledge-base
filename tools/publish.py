@@ -1,21 +1,26 @@
 """Finalize knowledge documents, examples metadata, schemas and catalog from fixed snapshots."""
 from build import ROOT, WORK, DATE, write, dump
 from demos import publish_demos
+from previews import publish_previews
 import json, re
 
 def load(p): return json.loads((ROOT/p).read_text(encoding='utf-8'))
 projects={p.name:load(f'projects/{p.name}/manifest.json') for p in (ROOT/'projects').iterdir() if p.is_dir()}
-project_order=[k for k in ['cherry-studio-app','mihon','cherry-studio','droiddeck','smooth-option-switcher'] if k in projects]
+project_order=[k for k in ['cherry-studio-app','mihon','cherry-studio','droiddeck','smooth-option-switcher','lilt'] if k in projects]
 project_order.extend(k for k in projects if k not in project_order)
 demo_entries=publish_demos(projects,project_order,dump)
 demo_count=len({e['path'] for e in demo_entries})
-project_rows='\n'.join(f"| [{k}](projects/{k}/README.md) | {projects[k]['version']} / {projects[k]['commit'][:12]} | {projects[k]['coverage']['components']} | {projects[k]['coverage']['animations']} | {projects[k]['description'].split('：')[0]} |" for k in project_order)
+project_rows='\n'.join(f"| [{k}](projects/{k}/README.md) | [预览](previews/{k}/README.md) | {projects[k]['version']} / {projects[k]['commit'][:12]} | {projects[k]['coverage']['components']} | {projects[k]['coverage']['animations']} | {projects[k]['description'].split('：')[0]} |" for k in project_order)
 
 write('README.md',f'''# 多项目设计知识库
 
 这是基于固定源码快照的设计与动效工程资产。每个项目独立保留规则；跨项目总结不会回写或混合原始Token。当前交付是**核心系统与高价值动画首轮建库**，不是全仓每一个页面/动画的逐项审计完成声明。
 
 ## 入口
+
+**[预览引导清单](previews/README.md)** · [下载 ZIP](https://github.com/baishu136/design-knowledge-base/archive/refs/heads/main.zip) · [离线交互预览](previews/index.html) · [数字代号表](previews/codes.json)
+
+先选项目，再点组件或动画名称进入演示文件。下表的“预览”可直接进入该项目的二级清单。下载仓库后打开 previews/index.html，可按四位代号反查，例如 4615。
 
 **[打开组件演示总览](demos.html)** · {len(demo_entries)} 个组件 / {demo_count} 个独立 HTML 文件。下载或克隆仓库后，在本地双击根目录 demos.html，可搜索项目和组件。每个演示也可单独保存、离线打开。GitHub 文件页只展示源码。
 
@@ -25,11 +30,11 @@ write('README.md',f'''# 多项目设计知识库
 2. 按 [AGENTS.md](AGENTS.md) 按需读取项目概述、组件或动画规格。
 3. 人类可从下列项目导航进入；横向选择看 [对比](shared/comparisons/projects.md)。
 
-| 项目 | 分析版本 | 组件 | 动画 | 核心特征 |
-|---|---|---:|---:|---|
+| 项目 | 预览 | 分析版本 | 组件 | 动画 | 核心特征 |
+|---|---|---|---:|---:|---|
 {project_rows}
 
-[Smooth Option Switcher 浏览器记录](projects/smooth-option-switcher/references/browser-checks.md)包含参考页快速切换的已知问题。可直接打开[独立中文示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)。其余四个应用没有实机验证。Node 数值测试未测量视觉效果或设备性能。详见 [执行报告](EXECUTION-REPORT.md) 和 [验证报告](VALIDATION.md)。
+[Smooth Option Switcher 浏览器记录](projects/smooth-option-switcher/references/browser-checks.md)包含参考页快速切换的已知问题。可直接打开[独立中文示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)。其余四个应用及 [Lilt 框架](projects/lilt/README.md)尚未实机验证。Node 数值测试未测量视觉效果或设备性能。详见 [执行报告](EXECUTION-REPORT.md) 和 [验证报告](VALIDATION.md)。
 
 ## 资料层次与可信度
 
@@ -43,7 +48,7 @@ tokens.json保留CSS变量表达式及静态别名替换，不伪称浏览器com
 
 数据作者入口是tools/author.py；tools/build.py只写本知识库，绝不执行上游构建/安装。修改生成文档前先修改作者数据，避免下次重建覆盖手工改动。新增资源的来源与状态在结构化文件中保存。更新版本按 [维护流程](MAINTENANCE.md)。
 
-DroidDeck 与 Smooth Option Switcher 分别在 tools/author_droiddeck.py 和 tools/author_switcher.py 维护，由 author.py 统一调用。各项目共享生成器，不共享原始设计规则。
+DroidDeck、Smooth Option Switcher 和 Lilt 分别在 tools/author_droiddeck.py、tools/author_switcher.py 和 tools/author_lilt.py 维护，由 author.py 统一调用。各项目共享生成器，不共享原始设计规则。
 
 ```powershell
 python design-knowledge-base/tools/author.py
@@ -96,6 +101,8 @@ write('AGENTS.md','''# Agent检索与调用协议
 
 Web 双层选项可从 `smooth-option-switcher.component.plan-switcher` 进入。看 [运行记录](projects/smooth-option-switcher/references/browser-checks.md)和 [上游授权范围](projects/smooth-option-switcher/LICENSE-NOTES.md)。runtime-verified 说明实际执行的范围，可能同时存在已知失败。O/D/R/A 是上游提供的视频归源标记，P 指无障碍版增量。
 
+小屏方向键交互可从 `lilt.animation.cursor-glide` 和 `lilt.animation.scroll-wave` 进入。[Lilt 组件演示](demos.html#lilt.component.list)使用独立 Web 实现。Response 字段是求解器响应参数，不能写入固定时长。Go 样例的编译状态单独记录。
+
 ## 每个组件必须提供 HTML 演示
 
 1. 新增和更新任何项目的组件时，同步交付可离线打开、能操作的 HTML。默认位置为 `projects/<项目>/components/<组件>/examples/demo.html`，同目录放 `example.json`。不得用截图、空壳或只展示源码的页面替代。只有父子组件需要组合演示完整交互时，才可共用同一项目的页面。每个组件仍需独立索引、直达链接和测试场景。
@@ -103,6 +110,12 @@ Web 双层选项可从 `smooth-option-switcher.component.plan-switcher` 进入�
 3. 标明来源、固定 Commit、许可、实现分类、演示与原生实现的差异。原项目没写明的时长或数值须标为演示值。HTML 通过只更新演示的验证记录，不能修改原项目的 runtime_verified。
 4. 同步项目及组件 README、组件 spec.json 的 example_paths、CATALOG 的 component 和 example 条目，以及根目录 [demos.html](demos.html)。用 [维护流程](MAINTENANCE.md) 中的生成器维护，禁止只修改生成结果。
 5. 给 tools/check-components.cjs 添加对应组件 ID 的交互检查，核验窄屏和减少动态偏好。留存逐项验证范围和哈希，更新索引并运行 tools/validate.py。未实际运行或证据过期时标为 unverified，列出待验项。
+
+## 数字代号与预览
+
+组件和动画都要在 previews/codes.json 单独登记全库唯一的四位数字字符串。保留已有资源 ID 和代号，改名、重排或重新生成时不得重编号。名称显示为“名称（4615）”。已停用的代号不可分配给其他资源。
+
+使用 previews/README.md → 项目清单 → HTML 或规格，也可以用 Skill 的 resolve 直接输入代号。每组动画都要有可操作的 HTML，复用同项目控件页时要写明触发办法。演示独立实现的差异和验证范围必须可追溯。通过 tools/check-previews.cjs 核验全部路径、编号和专项交互。
 
 ## 更新约束
 
@@ -144,6 +157,16 @@ python tools/validate.py
 
 Smooth Option Switcher 的上游是插件仓库。先核对插件版本、许可边界与 references 的 O/D/R/A 注释。新快照使用按提交固定的 codeload ZIP。更新 tools/author_switcher.py 的参数和行绑定时，同时核对动画证据与来源等级。tools/check-switcher.cjs 仅读本地参考 HTML/CSS 和中文示例。用已有 Playwright 和 Chromium 运行 `node tools/check-switcher.cjs`。审阅结果后加 --record 更新记录和示例截图，按实测同步 browser-checks.md、example.json、索引及验证范围。保留已知失败和重现步骤。普通 validate.py 核对这些记录，不能替代重新运行浏览器。
 
+## 两级预览
+
+先在 previews/codes.json 明确分配代号，所有代号永久绑定原 ID。tools/previews.py 维护项目清单、跨页链接和演示复用关系。独立动画 HTML 来自 tools/demos/motion.py，分析资料与移植代码仍在各自项目目录。不要覆盖原有框架示例。
+
+按顺序运行 tools/author.py、tools/publish.py，使用已有的 Playwright 运行 node tools/check-components.cjs --record 和 node tools/check-previews.cjs --record。两者成功后再次执行 tools/publish.py 和 tools/validate.py。检查预览清单、HTML 与证据摘要一致。屏幕适配或演示代码变更后要重新采集。原始控件运行状态不得由 HTML 检查推导。
+
+## Lilt 更新
+
+固定 release 标签与 main 提交，另查 dev 的差异。在独立目录核对归档与 Git 树，记录 references/acquisition.json。维护 tools/author_lilt.py 的来源、Token 和动画，核对 tools/validate.py 的数值证据。变更扫描规则时也要刷新 file-inventory 和 animation-discovery 的同提交缓存。组件行为演示由 tools/demos/lilt.py 生成。用原生 Go 工具链单独检查 edges.go，设备图形和指针的验证留在相应 BACKLOG。浏览器检查不改变上游的运行标记。
+
 ## 快照获取说明
 
 Cherry两仓及DroidDeck使用GitHub codeload按Commit获取归档并记录SHA256；Mihon使用depth1 Git clone。DroidDeck归档未递归包含MaliBridge/Syncthing子模块，覆盖仅指超级项目已有文件。仓库之外的源码不是知识库发布物的一部分；归档/复制时同时保存所需来源和许可证。早期中断的cherry-studio与cherry-studio-app克隆目录、以及desktop review-files只用于获取过程，均不是manifest指向的分析快照；不纳入覆盖率。
@@ -181,6 +204,19 @@ write('shared/comparisons/projects.md','''# 项目设计语言与迁移选择
 
 依据见[交互](../../projects/smooth-option-switcher/interactions/overview.md)、[实测](../../projects/smooth-option-switcher/references/browser-checks.md)及[许可边界](../../projects/smooth-option-switcher/LICENSE-NOTES.md)。
 
+## Lilt 对照
+
+| 维度 | Lilt 与其他参考的选择 |
+|---|---|
+| 风格、密度 | 128×64 基准和单色轮廓，尾值位置可复用为等待点。多列工具区仍看 Cherry Desktop。 |
+| 导航 | 方向键、焦点祖先、模态层栈。适合遥控器或 MCU。DroidDeck 还需处理手柄与窗口间交接。 |
+| 主题 | CurrentTheme 把位图资源和逻辑尺寸一起提供。相较 Mihon 主题预设，优先检查实际字形和反色能力。 |
+| 节奏与缓动 | 光标前后缘的指数响应不同，行位移用阻尼弹簧。与 Smooth Option Switcher 的固定时长 CSS 曲线分开建模。 |
+| 反馈与抽象 | ListItem 复用尾件，Control 抽取异步回调。按住、释放、取消与重复分别处理。 |
+| 性能与迁移 | 事件驱动重绘、活动值调度、隐藏完全覆盖的旧页。数值轨道易迁移，面板刷新、实体键重复、帧锁与字库适配代价较高。 |
+
+参见 [Lilt 设计语言](../../projects/lilt/design-language/overview.md)、[调度机制](../../projects/lilt/architecture/overview.md)和[输入](../../projects/lilt/interactions/overview.md)。
+
 ## DroidDeck 对照
 
 | 维度 | DroidDeck | 与现有项目的区别/选择 |
@@ -215,6 +251,9 @@ DroidDeck补充：[PageFlood](../../projects/droiddeck/animations/page-flood/REA
 
 | 新模式 | 证据 | 保留规则 |
 |---|---|---|
+| 不同速率的边缘 | [Lilt 光标](../../projects/lilt/animations/cursor-glide/README.md) | 简单矩形用双速指数趋近，每步清零速度。需要保留速度、复杂边缘形变时对照下方 DroidDeck，不能互换求解参数。 |
+| 列表逐项收拢 | [Lilt 波形](../../projects/lilt/animations/scroll-wave/README.md) | 静止布局加反向位移，按焦点距离分档，遍历直接子项。长数据按需选取，比对 Mihon 按滚动位置直接放置的方式。 |
+| 屏边进入 | [Lilt Drawer](../../projects/lilt/animations/drawer-slide/README.md) | 四边定位后弹入，模态先交接再卸载。需交互拖动和嵌套滚动时参考 [Mihon](../../projects/mihon/animations/adaptive-sheet/README.md)，增加手势仲裁测试。 |
 | 保留速度的多边焦点 | [FocusGlide](../../projects/droiddeck/animations/focus-glide/README.md) | leading/trailing参数、重定向速度、窗口坐标与scale0最终焦点 |
 | 覆盖即交接 | [LaunchFlood](../../projects/droiddeck/animations/launch-flood/README.md) | onCovered在四边首次触达后通知，不等待spring稳定；输入门闩只限交接 |
 | 多轨面板错峰 | [LiftHero](../../projects/droiddeck/animations/lift-sheet/README.md) | 普通open55ms错峰与拖后35ms分开，手势阈值含起始态滞回 |
@@ -225,6 +264,8 @@ DroidDeck补充：[PageFlood](../../projects/droiddeck/animations/page-flood/REA
 建议的框架无关协议（本库分析）：输入intent、currentVisualState、reducedMotion、geometry；输出visualTracks、interactiveState、completion/cancel；业务状态不要依赖动画结束才能正确。参数从目标项目规格选，不从本表抽取统一默认值。
 ''')
 write('shared/design-patterns/semantic-hierarchy.md','''# 语义层次与主题边界
+
+[Lilt 的前景与强调](../../projects/lilt/design-language/colors.md)默认同为白色，两者的语义仍应分开。主题压缩到单色时，把焦点交给反色或轮廓，选中交给方心、圆点或横线，持久状态与输入焦点分别验收。
 
 四个应用项目都把语义角色与基础色分离，但实现不等价。Cherry Desktop运行时输入可以覆写主题强调；Mobile分离固定control-active与随主题primary；Mihon可动态生成Monet色，并有AMOLED覆盖；DroidDeck的Palette动态生成还需要渐变采样和对比度修正，Paper并不表示浅色主题。
 
@@ -245,6 +286,7 @@ write('shared/component-patterns/lifecycle.md','''# 可迁移组件的边界
 - Button：busy必须阻止重复提交并提供语义；不同平台尺寸可不同。Mobile没有通用按压spring，Desktop有hover/focus，不能强行视为同一动画组件。
 - Overlay：区分open（业务意图）、retained（退出绘制）、interactive（能否操作）。Mobile菜单用完成回调保留；Desktop使用Radix Presence。Mihon平板关闭立即回调，不能自动继承完整退出保证。
 - Sidebar：连续拖动预览与持久化提交可不同。Desktop50~120宽预览保存为50；Mobile侧列的yielded/permanent还依赖文件面板和折叠区域，不是同一阈值体系。
+- [Lilt 输入框](../../projects/lilt/components/input/README.md)允许忙时继续编辑，成功追报、失败恢复旧值。[按钮](../../projects/lilt/components/button/README.md)则忙时拒绝再次提交。将两者迁移到网络表单前先决定失败时是否保留用户后续修改。
 - [嵌套方案选择](../../projects/smooth-option-switcher/components/plan-switcher/README.md)将选中值、记忆值、当前生效值分开。移植时令焦点与命中立即服从方案，避免上一状态仍可覆盖周期。只需平级单选时不必引入第二组。
 - Progress：未知进度和确定0%应分别建模；Mihon源码用0分支是具体设计，迁移可改为显式mode并标adapted。
 
@@ -259,6 +301,7 @@ write('shared/platform-guides/migration.md','''# 平台迁移与验证
 | Reanimated | progress映射、Bezier、取消协议 | worklet/JS桥、native thread、测量、可访问树 |
 | Compose |状态机、Insets规则、轨道并行 | remember/LaunchedEffect生命周期、dp/sp、Material动态色 |
 | CSS/Motion |关键帧、data-state、origin | DOM focus/inert、Radix presence、Electron drag区 |
+| [TinyGo / OLED](../../projects/lilt/architecture/overview.md) | 按键所有权、全局焦点、物理字宽换算、按需重画 | 检查反色支持、单色阈值、字体档位、低刷新下的积分与输入采样。Web 替代版另验读屏、动画偏好与取消手势。 |
 | [CSS 单选组](../../projects/smooth-option-switcher/architecture/overview.md) | 方案与周期分离，选中指示器常驻，保留次级记忆 | 兄弟选择器作用域、表单提交、隐藏选项焦点、减少动态、动画中命中。原生端用状态与布局坐标替代 DOM。 |
 | Skia | shader方程、uniform含义、时钟条件 |目标GPU/shader语言、DPR、色彩空间、编译缓存 |
 
@@ -270,6 +313,7 @@ write('shared/platform-guides/migration.md','''# 平台迁移与验证
 ''')
 
 backlogs={
+'lilt':[('P1','原生验证','用匹配的 Go 工具链编译 edges.go，单独运行上游 silent 与 desktop，比较反向移动、焦点归还和多次 Pop'),('P1','设备与输入','在目标面板核对反色、字形覆盖、缩放、按键去抖和方向键重复。分采样率测试末步外推与嵌套拖动'),('P1','并发与恢复','复查 Input 失败覆盖新输入、切页后回调、长按中断再按、多个 Scroll 共享 waveSprings 的影响'),('P2','性能与可访问性','分开测量绘图和面板传输。补充原生减少动态与长文替代，检查高对比主题和读屏'),('P2','覆盖范围','继续审阅 gallery 自定义屏、示例动画、驱动分支、Grid 与多层嵌套。dev 若出现实现改动则单独比对')],
 'smooth-option-switcher':[('P1','连点与焦点','在目标浏览器与无障碍版复查收起早期误点、触摸取消、由应用触发收起时的焦点恢复'),('P1','可访问性','读屏、强制颜色、字体放大和低对比文本在真实背景上的可读性'),('P2','宿主集成','多实例表单提交、长翻译、窄父容器、RTL、WebKit 和 Firefox'),('P2','性能','对照 left、gap、z-index 和 transform 的布局、绘制与合成成本，保留测量条件')],
 'mihon': [('P1','依赖默认值','materialSharedAxisX/rememberSlideDistance、MaterialExpressiveTheme字体/shape和ProgressAnimationSpec逐版本回溯'),('P1','运行验证','Android设备测试sheet嵌套滚动、返回、旋转和AMOLED/Monet'),('P2','更多动画','MangaInfoHeader展开、下载指示、ReaderNavigationOverlay、AnimatedVector XML逐个建档'),('P2','传统阅读器','pager/webtoon View动画、图片解码和资源释放路径深读')],
 'cherry-studio-app':[('P1','原生运行','自定义Expo development client验证菜单反向触发、native sheet键盘和image zoom中断'),('P1','性能验证','Skia Shader在低端Android、后台、Reduce Motion动态切换下测量'),('P1','侧栏补全','WindowFoldRegion/isWide检测、drawer依赖内部动画与手势竞争实机验证'),('P2','更多动画','LogoDraw、WelcomeIntro、PaintingFocusCanvas、dot-matrix、ExpandedAnswer、composer overlay逐条建档'),('P2','文档差异','跟踪上游sidebar过时注释和BottomSheet数字圆角与DESIGN规则的偏差')],
@@ -343,6 +387,13 @@ dump('schemas/component.schema.json',{'$schema':common['$schema'],'type':'object
 dump('schemas/tokens.schema.json',{'$schema':common['$schema'],'type':'object','required':['schema_version','project','commit','tokens'],'properties':{'tokens':{'type':'array','items':{'type':'object','required':['name','value','unit','usage','theme','origin','source','verification'],'properties':{'source':{'$ref':'source.schema.json'},'origin':{'enum':['original-definition','analytical-summary']}}}}}})
 dump('schemas/manifest.schema.json',{'$schema':common['$schema'],'type':'object','required':['id','name','repository','branch','commit','version','platforms','stack','source_directories','source_snapshot','license','coverage','verification'], 'properties':{'commit':{'type':'string','pattern':'^[a-f0-9]{40}$'},'coverage':{'type':'object','required':['status','components','animations','scanned_text_files','discovery_hits','original_app_runtime']}}})
 dump('schemas/example.schema.json',{'$schema':common['$schema'],'type':'object','required':['id','project','name','animation_id','entry_file','files','classification','license','scope','differences','requirements','verification','runtime_scope','visual_runtime_verified'], 'properties':{'classification':{'enum':['adapted','original-reimplementation','original-excerpt']},'files':{'type':'array','items':{'type':'string'}},'visual_runtime_verified':{'type':'boolean'}}})
+for kind in ('animation','component'):
+    path=f'schemas/{kind}.schema.json'
+    schema=load(path)
+    schema['required'].extend(['code','display_name','preview_path'])
+    schema['properties'].update(code=dict(type='string',pattern='^[1-9][0-9]{3}$'),
+        display_name=dict(type='string',pattern='^.+（[1-9][0-9]{3}）$'), preview_path=dict(type='string',pattern='^projects/.+[.]html$'))
+    dump(path,schema)
 component_example=load('schemas/example.schema.json')
 component_example['required'].remove('animation_id')
 component_example['required'].extend(['component_id','upstream_commit','upstream_license','sources'])
@@ -356,12 +407,24 @@ JSON Schema使用draft2020-12。source要求固定40位Commit、64位SHA256和1-
 
 validate.py执行这些Schema所使用关键词的标准库子集校验（type/required/properties/items/enum/pattern/minimum/minItems/$ref），并独立检查路径、关联、源码哈希和参数证据。它不是通用JSON Schema实现；后续扩展Schema关键字时须同步校验器，或改用完整合规validator。
 
-组件规格必须有 example_paths。新增的浏览器示例按 component-example.schema.json 存储。共用的动画页面继续使用原 example.schema.json，按组件 ID 分别审计交互。
+组件和动画规格使用四位字符串 code 作为稳定别名，display_name 以全角括号和代号结尾，preview_path 是相对知识库根目录的 HTML 文件路径。所有预览都保留在 example_paths，附加浏览器演示的元数据位于动画的 preview/example.json。新增的浏览器示例按 component-example.schema.json 存储。共用的动画页面继续使用原 example.schema.json，按组件 ID 分别审计交互。
 
 可信度词可组合，runtime范围另记录；源码确认、改编方式和实际运行是不同维度。不要把它们压成单一confidence分数。
 ''')
 
 write('CHANGELOG.md','''# 变更记录
+
+## 2026-12-13 — v0.7 数字代号与两级预览
+
+- 为 38 个组件与 44 组动画分别分配固定四位代号。新增项目清单、逐项 HTML 入口和离线检索页。README 的预览列直达对应项目。
+- 补齐 18 个独立动画演示。保留已有交互示例和技术栈实现，记录共用页面的触发方法。Skill 可通过代号查找或解析原资源。
+- 新增路径、代号、交互与文件哈希审计。浏览器演示和上游代码的验证状态分别记录。
+
+## 2026-12-13 — v0.6 Lilt
+
+- 加入 Lilt v0.2.0 / 3dbdc3fa3826。收录 16 个组件、13 组动画、57 条 Token、16 个独立离线 HTML 和一个 Go 数值示例。
+- 对照指数追踪、弹簧、匀速和正弦轨道，补全按键捕获、异步回滚、小屏缩放、许可证及参数验证。
+- 更新总览、Skill、跨项目对照与测试。Go 示例、上游运行和硬件验证仍待完成。
 
 ## 2026-12-13 — v0.5 组件 HTML 演示
 
@@ -458,6 +521,7 @@ for pid,p in projects.items():
         path=base+'/references/'+name
         if (ROOT/path).exists():
             add(pid+'.reference.'+name.split('.')[0],pid,'reference',name,'来源获取与许可原文',path,path)
+publish_previews(project_order,resources,add,dump,write,DATE)
 for f in sorted((ROOT/'shared').rglob('*.md')):
     rel=f.relative_to(ROOT).as_posix();add(rel[:-3].replace('/','.'),'shared','shared-pattern',f.stem,'跨项目分析；参数仍归原项目',rel)
 for name in ['README.md','AGENTS.md','MAINTENANCE.md','EXECUTION-REPORT.md','VALIDATION.md','CHANGELOG.md','schemas/README.md']:
@@ -483,7 +547,7 @@ if not (ROOT/'validation-results.json').exists():
 counts={k:{'components':p['coverage']['components'],'animations':p['coverage']['animations'],'tokens':len(load(f'projects/{k}/design-language/tokens.json')['tokens']),'scanned_text_files':p['coverage']['scanned_text_files'],'discovery_hits':p['coverage']['discovery_hits']} for k,p in projects.items()}
 write('EXECUTION-REPORT.md','''# 执行报告
 
-完成A扫描、B核心设计系统、C代表组件/动画、E跨项目总结、F索引与调用协议。D 验证包括源码、路径、参数、三个数值内核和一次 Web 专项，原生视觉验证未完成。G自动审计结果见VALIDATION.md。全仓扫描不是全仓逐项细读，未提取范围保留BACKLOG。
+完成A扫描、B核心设计系统、C代表组件/动画、E跨项目总结、F索引与调用协议。D 验证包括源码、路径、参数、三个数值内核、Web 参考页专项与逐组件离线浏览器操作，原生视觉验证未完成。G自动审计结果见VALIDATION.md。全仓扫描不是全仓逐项细读，未提取范围保留BACKLOG。
 
 ## 分析快照与数量
 
@@ -499,13 +563,15 @@ Token数量包含主题分项与原始CSS声明，不等于独立语义角色数
 - DroidDeck：触摸/手柄共用的游戏UI；优先focus-glide保留速度/边缘先后、launch-flood覆盖门槛回调、lift-sheet手势滞回、ThemeColors渐变校正。
 - Smooth Option Switcher 以原生单选驱动嵌套的方案与周期。先看 [submenu-expand](projects/smooth-option-switcher/animations/submenu-expand/README.md) 和 [点击区域实测](projects/smooth-option-switcher/references/browser-checks.md)，再看双滑块的坐标系。
 
+- Lilt 以单个反色焦点、按键所有权和偏移绘制服务小屏。先看 [四边追踪](projects/lilt/animations/cursor-glide/README.md)、[滚动错峰](projects/lilt/animations/scroll-wave/README.md)和[长按确认](projects/lilt/animations/hold-confirm/README.md)。16 个组件分别配有独立 HTML，[Go 双边数值例](projects/lilt/animations/cursor-glide/examples/README.md)未编译。默认分支 dev 在扫描时仅多出 README 变化，因此采用 main 对应的 v0.2.0。
+
 ## 示例和验证
 
-当前合计 5 个项目、22 个组件、31 组动画、1070 条 Token。原有 11 组动画示例包含 1 个共用的 HTML，另新增 20 个独立组件 HTML，合计 31 组示例。[演示总览](demos.html)覆盖 22 个组件、21 个 HTML 文件。见[浏览器逐项检查](component-validation.json)。浏览器交互验证不改变原生应用运行状态。以下 [Web 独立示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)通过 Chromium 156 的键盘、快速重开、减少动态和窄屏检查。两份上游参考页也实际运行过。上游验证脚本三次运行两次通过，一次在保留年付断言失败。无障碍版仅验证部分键盘与样式行为，未测读屏。
+'''+f"""当前合计 {len(counts)} 个项目、{len(demo_entries)} 个组件、{sum(v['animations'] for v in counts.values())} 组动画、{sum(v['tokens'] for v in counts.values())} 条 Token。共 {sum(r['resource_type']=='example' for r in resources)} 组示例。[组件总览](demos.html)覆盖 {len(demo_entries)} 个组件、{demo_count} 个 HTML 文件。[两级预览](previews/README.md)合计 {len(load("previews/index.json")["entries"])} 个独立代号与 {len({e["path"] for e in load("previews/index.json")["entries"]})} 份演示文件。各动画的触发和复用入口见项目清单。[预览验证记录](preview-validation.json)。"""+'''见[浏览器逐项检查](component-validation.json)。浏览器交互验证不改变原生应用运行状态。以下 [Web 独立示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)通过 Chromium 156 的键盘、快速重开、减少动态和窄屏检查。两份上游参考页也实际运行过。上游验证脚本三次运行两次通过，一次在保留年付断言失败。无障碍版仅验证部分键盘与样式行为，未测读屏。
 
 10组adapted示例：Mihon2、Mobile3、Desktop2、DroidDeck3。Node验证Desktop scroll-controller（移动目标/取消/替换/卸载/DOM消失/一帧边界）、Mobile loader-clock（delta上限、停用复位、周期wrap）与DroidDeck focus-spring（多模拟步长收敛、保留速度、重定向、scale0、dt上限和临界阻尼近似）。这是数值/生命周期模型运行，不是UI运行。
 
-原有动画示例中还有 7 组未编译/未运行：4份Compose、2份React Native、1份React/CSS。没有Android/iOS/Electron应用安装、实机截图或录屏，也没有FPS/GPU/内存数据。原四个应用保持 runtime_verified=false。Web 实测范围通过 runtime_scope 限定。
+原有动画示例中还有 7 组未编译/未运行：4份Compose、2份React Native、1份React/CSS。没有Android/iOS/Electron应用安装、实机截图或录屏，也没有FPS/GPU/内存数据。四个应用与 Lilt 框架保持 runtime_verified=false。Web 实测范围通过 runtime_scope 限定。
 
 ## 可维护资产
 

@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "id": "lilt.component.choice",
+  "name": "Choice 横向单选",
+  "project": "lilt",
+  "purpose": "紧凑单行模式选择。",
+  "structure": "横向 Scroll → Gap=2 的 Row → 一组 Chip。",
+  "parameters": "宽 Rel(1)，关闭滚动条，错峰 0.15。",
+  "states": "初始选中 Jump 到位。同值或忙时忽略新选择。焦点随可聚焦祖先移动，指针悬停可换焦，OK 按下压缩全局光标。未见该控件独立的 hover 或 disabled 皮肤。",
+  "api": "Chosen、Choose、Chips、OnChange(int,int)。",
+  "behavior": "先改整组，目标 Chip 借用行的加载状态，失败撤销并抖动整排。",
+  "migration": "用单个索引派生每项视觉状态，保留独立键盘焦点。",
+  "minimal_usage": "widget.NewChoice([]string{\"AM\",\"FM\"}, 1)",
+  "not_applicable": "Choose 本身不保证索引合法。",
+  "sources": [
+    {
+      "path": "widget/chip.go",
+      "symbol": "NewChoice",
+      "line": 155,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L155"
+    },
+    {
+      "path": "widget/chip.go",
+      "symbol": "chipRow",
+      "line": 107,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L107"
+    },
+    {
+      "path": "widget/chip.go",
+      "symbol": "report",
+      "line": 132,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L132"
+    },
+    {
+      "path": "widget/chip.go",
+      "symbol": "Chip.Draw",
+      "line": 90,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L90"
+    },
+    {
+      "path": "widget/control.go",
+      "symbol": "Control.run",
+      "line": 81,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/control.go#L81"
+    },
+    {
+      "path": "ui/theme.go",
+      "symbol": "CurrentTheme",
+      "line": 35,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L35"
+    },
+    {
+      "path": "ui/input.go",
+      "symbol": "inputManager.pointer",
+      "line": 252,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "6d146a375c868c33256712d649769580ff9a3fad27ddb9f8182d200fb4696da7",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/input.go#L252"
+    },
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.pressed",
+      "line": 52,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L52"
+    }
+  ],
+  "related_resources": [
+    "lilt.animation.chip-fill",
+    "lilt.animation.scroll-wave",
+    "lilt.example.component-choice"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Go 1.27",
+    "TinyGo",
+    "Lilt ui/widget",
+    "tinyfont v0.7.0",
+    "Ebitengine v2.10.5 (desktop)"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "OLED",
+    "TinyGo",
+    "Choice",
+    "横向单选",
+    "chip-fill",
+    "scroll-wave"
+  ],
+  "code": "6104",
+  "display_name": "Choice 横向单选（6104）",
+  "example_paths": [
+    "projects/lilt/components/choice/examples/demo.html"
+  ],
+  "preview_path": "projects/lilt/components/choice/examples/demo.html"
+}

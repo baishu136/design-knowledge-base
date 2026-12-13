@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "id": "lilt.component.input",
+  "name": "Input 单行编辑",
+  "project": "lilt",
+  "purpose": "接收字符设备或屏上输入法的短文本。",
+  "structure": "带边框的 Box → 全宽 Label + 等待点。",
+  "parameters": "行内距 4×1，半径 3，空值用 Muted。",
+  "states": "空、编辑、忙、重报与失败还原。忙时仍可录入。焦点随可聚焦祖先移动，指针悬停可换焦，OK 按下压缩全局光标。未见该控件独立的 hover 或 disabled 皮肤。",
+  "api": "SetText 同步 text 与 reported，用户编辑经 OnChange(string,string) 报告，OK 打开 ui.TextInput 或 Keyboard。",
+  "behavior": "成功后检查最新文本，失败恢复该轮 from。退格按 UTF-8 码点移除。",
+  "migration": "异步保存要区分视图缓冲和已报告值，产品需要保留新输入时另做失败合并。",
+  "minimal_usage": "widget.NewInput(\"Name\", widget.OnChange(func(old, next string) {}))",
+  "not_applicable": "不等同于完整 IME 或按字素簇删除。",
+  "sources": [
+    {
+      "path": "widget/input.go",
+      "symbol": "NewInput",
+      "line": 26,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "bfbf380102c48a7b8a7c9dd2a9f23a562e5058146455e3609c6f2a6f92ee56f9",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/input.go#L26"
+    },
+    {
+      "path": "widget/input.go",
+      "symbol": "Input.report",
+      "line": 70,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "bfbf380102c48a7b8a7c9dd2a9f23a562e5058146455e3609c6f2a6f92ee56f9",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/input.go#L70"
+    },
+    {
+      "path": "widget/keyboard.go",
+      "symbol": "SoftKeyboard.Open",
+      "line": 40,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c4365226bc4a8017f05e53193044ff9f59ab9df0c72dd60c72bd5da14602b97c",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/keyboard.go#L40"
+    },
+    {
+      "path": "widget/control.go",
+      "symbol": "Control.run",
+      "line": 81,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/control.go#L81"
+    },
+    {
+      "path": "widget/control.go",
+      "symbol": "drawDots",
+      "line": 184,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/control.go#L184"
+    },
+    {
+      "path": "ui/theme.go",
+      "symbol": "CurrentTheme",
+      "line": 35,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L35"
+    },
+    {
+      "path": "ui/input.go",
+      "symbol": "inputManager.pointer",
+      "line": 252,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "6d146a375c868c33256712d649769580ff9a3fad27ddb9f8182d200fb4696da7",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/input.go#L252"
+    },
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.pressed",
+      "line": 52,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L52"
+    }
+  ],
+  "related_resources": [
+    "lilt.animation.busy-result",
+    "lilt.animation.drawer-slide",
+    "lilt.example.component-input"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Go 1.27",
+    "TinyGo",
+    "Lilt ui/widget",
+    "tinyfont v0.7.0",
+    "Ebitengine v2.10.5 (desktop)"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "OLED",
+    "TinyGo",
+    "Input",
+    "单行编辑",
+    "busy-result",
+    "drawer-slide"
+  ],
+  "code": "6107",
+  "display_name": "Input 单行编辑（6107）",
+  "example_paths": [
+    "projects/lilt/components/input/examples/demo.html"
+  ],
+  "preview_path": "projects/lilt/components/input/examples/demo.html"
+}

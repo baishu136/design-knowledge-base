@@ -1,0 +1,17 @@
+# Chip 居中弹性下划线（6612）
+
+ID：`lilt.animation.chip-fill` · source-verified · 原项目未运行
+
+下划线从文字中点向两侧长出，允许有限超调。
+
+适用：不等宽单选或多选
+
+不适用：需要跨项连续滑块的指示器
+
+- [结构化规格](spec.json)
+- [原理、状态机与迁移](implementation.md)
+- [固定版本源码](source-reference.md)
+
+参数为 null 的字段不可补成框架默认数值。没有实录预览。
+
+[独立 HTML 行为演示](../../components/choice/examples/demo.html) · [差异及实测范围](../../components/choice/examples/example.json) · [求解器与帧调度](../../architecture/overview.md)

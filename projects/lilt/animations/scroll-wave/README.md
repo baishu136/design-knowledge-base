@@ -1,0 +1,17 @@
+# Scroll 焦点距离错峰（6622）
+
+ID：`lilt.animation.scroll-wave` · source-verified · 原项目未运行
+
+父容器先到新位置，离焦点越远的行越晚收拢。
+
+适用：方向键分行浏览
+
+不适用：精密同步表格或大规模虚拟列表
+
+- [结构化规格](spec.json)
+- [原理、状态机与迁移](implementation.md)
+- [固定版本源码](source-reference.md)
+
+参数为 null 的字段不可补成框架默认数值。没有实录预览。
+
+[独立 HTML 行为演示](../../components/list/examples/demo.html) · [差异及实测范围](../../components/list/examples/example.json) · [求解器与帧调度](../../architecture/overview.md)

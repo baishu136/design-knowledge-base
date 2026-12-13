@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "id": "lilt.component.chip",
+  "name": "Chip 文字标记",
+  "project": "lilt",
+  "purpose": "在短标签下标出持久状态。",
+  "structure": "可聚焦 Box → Label + 居中短横线。",
+  "parameters": "左右 3、上 1、下 3，横线高 2。",
+  "states": "默认 off，SetOn 才改状态，单独点击不会自动翻转。焦点随可聚焦祖先移动，指针悬停可换焦，OK 按下压缩全局光标。未见该控件独立的 hover 或 disabled 皮肤。",
+  "api": "On、SetOn、OnClick，组合场景还会调用内部 pick。",
+  "behavior": "选中值驱动 fill，等待点会暂时代替横线。",
+  "migration": "把受控状态与点击事件分离，在外部明确决定是否切换。",
+  "minimal_usage": "c := widget.NewChip(\"Air\")\nc.SetOn(true)",
+  "not_applicable": "不要把裸 Chip 绑定为自动切换控件。",
+  "sources": [
+    {
+      "path": "widget/chip.go",
+      "symbol": "NewChip",
+      "line": 39,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L39"
+    },
+    {
+      "path": "widget/chip.go",
+      "symbol": "Chip.Draw",
+      "line": 90,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L90"
+    },
+    {
+      "path": "widget/control.go",
+      "symbol": "Control.run",
+      "line": 81,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/control.go#L81"
+    },
+    {
+      "path": "ui/theme.go",
+      "symbol": "CurrentTheme",
+      "line": 35,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L35"
+    },
+    {
+      "path": "ui/input.go",
+      "symbol": "inputManager.pointer",
+      "line": 252,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "6d146a375c868c33256712d649769580ff9a3fad27ddb9f8182d200fb4696da7",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/input.go#L252"
+    },
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.pressed",
+      "line": 52,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L52"
+    }
+  ],
+  "related_resources": [
+    "lilt.animation.chip-fill",
+    "lilt.animation.cursor-press",
+    "lilt.example.component-chip"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Go 1.27",
+    "TinyGo",
+    "Lilt ui/widget",
+    "tinyfont v0.7.0",
+    "Ebitengine v2.10.5 (desktop)"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "OLED",
+    "TinyGo",
+    "Chip",
+    "文字标记",
+    "chip-fill",
+    "cursor-press"
+  ],
+  "code": "6103",
+  "display_name": "Chip 文字标记（6103）",
+  "example_paths": [
+    "projects/lilt/components/chip/examples/demo.html"
+  ],
+  "preview_path": "projects/lilt/components/chip/examples/demo.html"
+}

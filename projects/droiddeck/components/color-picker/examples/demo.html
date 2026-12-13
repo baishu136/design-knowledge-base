@@ -4,7 +4,7 @@
 <html lang="zh-CN" class="droiddeck">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>HSV 取色器 · DroidDeck</title>
+<title>HSV 取色器（4102） · DroidDeck</title>
 <style>
 *{box-sizing:border-box}
 :root{--bg:#f5f6f8;--card:white;--ink:#19191c;--muted:#686b72;--line:#dedfe4;--soft:#f3f4f6;--accent:#146840;--wash:#e4f5eb;--act:#19191c;--on:white;--round:15px;--shadow:0 12px 42px #2630490a,0 2px 6px #26304906}
@@ -60,7 +60,7 @@ dialog{width:min(460px,calc(100vw - 24px))}.colors{display:flex;align-items:cent
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 <main>
-<header><div><div class="brand">DroidDeck</div><h1>HSV 取色器</h1><p>点击编辑，拖动色轮或用方向键微调滑杆。试试输入 #fa6 和无效色值。</p></div>
+<header><div><div class="brand">DroidDeck</div><h1>HSV 取色器（4102）</h1><p>点击编辑，拖动色轮或用方向键微调滑杆。试试输入 #fa6 和无效色值。</p></div>
 <button id="reset" title="重置演示"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6 M3 10a9 9 0 1 1 2 8"/></svg>重置</button></header>
 <div class="stage"><div class="card row"><div class="row"><span class="swatch" id="sample"></span><div><small>强调色</small><h3 id="current">#1A9FFF</h3></div></div><button id="edit">编辑</button></div></div>
     <dialog aria-labelledby="title"><h2 id="title">选择颜色</h2>

@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "project": "lilt",
+  "component_id": "lilt.component.input",
+  "id": "lilt.example.component-input",
+  "name": "异步文本输入 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+  "upstream_repository": "https://github.com/chhongzh/lilt",
+  "upstream_license": "MIT",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "widget/input.go",
+      "symbol": "NewInput",
+      "line": 26,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "bfbf380102c48a7b8a7c9dd2a9f23a562e5058146455e3609c6f2a6f92ee56f9",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/input.go#L26"
+    },
+    {
+      "path": "widget/input.go",
+      "symbol": "Input.report",
+      "line": 70,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "bfbf380102c48a7b8a7c9dd2a9f23a562e5058146455e3609c6f2a6f92ee56f9",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/input.go#L70"
+    },
+    {
+      "path": "widget/keyboard.go",
+      "symbol": "SoftKeyboard.Open",
+      "line": 40,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c4365226bc4a8017f05e53193044ff9f59ab9df0c72dd60c72bd5da14602b97c",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/keyboard.go#L40"
+    },
+    {
+      "path": "widget/control.go",
+      "symbol": "Control.run",
+      "line": 81,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/control.go#L81"
+    },
+    {
+      "path": "widget/control.go",
+      "symbol": "drawDots",
+      "line": 184,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/control.go#L184"
+    },
+    {
+      "path": "ui/theme.go",
+      "symbol": "CurrentTheme",
+      "line": 35,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L35"
+    },
+    {
+      "path": "ui/input.go",
+      "symbol": "inputManager.pointer",
+      "line": 252,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "6d146a375c868c33256712d649769580ff9a3fad27ddb9f8182d200fb4696da7",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/input.go#L252"
+    },
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.pressed",
+      "line": 52,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L52"
+    }
+  ],
+  "scope": "输入短名称。在保存时继续输入，观察成功追报或失败回退。",
+  "differences": "黑色屏内为独立 Web 行为演示。外壳和屏外操作为演示辅助。按 128 × 64 等比放大，系统字体替代位图字体，浏览器计时、焦点与减少动态策略仅用于示例。直接用 DOM 输入框编辑。600 ms 为模拟保存时间，屏幕键盘与该控件分开演示。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。连续编辑、完成后追报、异常时恢复上轮值",
+  "runtime_evidence": "component-validation.json"
+}

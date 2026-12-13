@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0",
+  "id": "lilt.animation.hold-confirm",
+  "name": "Button 长按裁切确认",
+  "project": "lilt",
+  "category": "hold",
+  "effect": "保持按住时从左到右消耗焦点框。",
+  "applicable": "耗时确认操作",
+  "not_applicable": "只有点击输入或必须立即响应",
+  "trigger": "设置正的 hold 并在 idle、非忙时按下 OK",
+  "start_state": {
+    "progress": "当前值，初次 0"
+  },
+  "end_state": {
+    "progress": 1,
+    "fired": true
+  },
+  "timing": {
+    "hold_s": null,
+    "easing": "蓄力逐帧线性累加，回退 Snappy",
+    "spring": {
+      "Snappy": {
+        "response_s": 0.31,
+        "damping_ratio": 0.8,
+        "mass": null
+      }
+    },
+    "duration_ms": null,
+    "delay_ms": null,
+    "repeat": null
+  },
+  "properties": {
+    "precision": 0.002,
+    "cut": "W × clamp(p,0,1)"
+  },
+  "transform_origin": "右边界固定",
+  "keyframes_or_sequence": [
+    "holding=true",
+    "每帧 Jump(current + dt/hold)",
+    "达到 1 设置 fired 并执行",
+    "提前释放或结果结束后向 0 收敛"
+  ],
+  "synchronization": "CursorShape 将目标左边界右移 cut 并从宽度扣除同量。实际框还由四边跟随。业务触发读 progress，不能等可见框消失。分析建议将阈值计时与绘制进度分开，跨平台由事件控制一次性闩锁。",
+  "interruption": "提前松开会 Set(0)，快速再按可从尚未回零的 Current 继续。达到阈值之后松手不能撤销已提交动作。hold=0 改走普通释放。",
+  "gesture": "拖动接管发送取消释放，已触发任务不自动取消。",
+  "accessibility": "未在该路径发现系统减少动态接入。迁移建议 保留可读倒计时和等价的二次确认。",
+  "dependencies": [
+    "Go 1.27",
+    "TinyGo",
+    "Lilt ui/widget",
+    "tinyfont v0.7.0",
+    "Ebitengine v2.10.5 (desktop)"
+  ],
+  "sources": [
+    {
+      "path": "widget/button.go",
+      "symbol": "Button.Update",
+      "line": 130,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c261fc27991f6b85951d04bb10108553308b03046737b65bb656e0aaeab44158",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/button.go#L130"
+    },
+    {
+      "path": "widget/button.go",
+      "symbol": "NewButton",
+      "line": 48,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c261fc27991f6b85951d04bb10108553308b03046737b65bb656e0aaeab44158",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/button.go#L48"
+    },
+    {
+      "path": "widget/button.go",
+      "symbol": "Button.CursorShape",
+      "line": 163,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c261fc27991f6b85951d04bb10108553308b03046737b65bb656e0aaeab44158",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/button.go#L163"
+    },
+    {
+      "path": "widget/options.go",
+      "symbol": "HoldToConfirm",
+      "line": 60,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "62a96a8f8e7284aee72f1ef9fabfb24beb415173c418b5c82630ddca0478aa71",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/options.go#L60"
+    },
+    {
+      "path": "widget/button.go",
+      "symbol": "Button.done",
+      "line": 105,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c261fc27991f6b85951d04bb10108553308b03046737b65bb656e0aaeab44158",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/button.go#L105"
+    },
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.update",
+      "line": 88,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L88"
+    },
+    {
+      "path": "anim/spring.go",
+      "symbol": "Spring.coefficients",
+      "line": 19,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/spring.go#L19"
+    },
+    {
+      "path": "anim/value.go",
+      "symbol": "Value.step",
+      "line": 106,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/value.go#L106"
+    },
+    {
+      "path": "anim/value.go",
+      "symbol": "Value.Set",
+      "line": 45,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/value.go#L45"
+    },
+    {
+      "path": "anim/scheduler.go",
+      "symbol": "Step",
+      "line": 9,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/scheduler.go#L9"
+    },
+    {
+      "path": "ui/app.go",
+      "symbol": "frame",
+      "line": 86,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/app.go#L86"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "每步要求重画光标，通常无需重排。后台暂停后避免补算不可见时间。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "related_resources": [
+    "lilt.component.button",
+    "lilt.example.component-button",
+    "lilt.architecture.overview"
+  ],
+  "example_paths": [
+    "projects/lilt/components/button/examples/demo.html"
+  ],
+  "keywords": [
+    "TinyGo",
+    "OLED",
+    "Snappy",
+    "Button",
+    "长按裁切确认"
+  ],
+  "example_note": "关联 HTML 只演示选定行为。原生轨道与迁移差异见组件 example.json。",
+  "code": "6618",
+  "display_name": "Button 长按裁切确认（6618）",
+  "preview_path": "projects/lilt/components/button/examples/demo.html"
+}

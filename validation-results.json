@@ -2,16 +2,17 @@
   "date": "2026-12-13",
   "status": "passed",
   "checks": {
-    "json_files_parsed": 129,
-    "indexed_resources": 197,
+    "json_files_parsed": 202,
+    "indexed_resources": 286,
     "cherry-studio_text_snapshot_files_checked": 9949,
     "cherry-studio-app_text_snapshot_files_checked": 3703,
     "droiddeck_text_snapshot_files_checked": 2112,
+    "lilt_text_snapshot_files_checked": 126,
     "mihon_text_snapshot_files_checked": 1188,
     "smooth-option-switcher_text_snapshot_files_checked": 15,
-    "source_records_checked": 1145,
-    "unique_cited_source_files": 100,
-    "parameter_evidence_bindings": 51,
+    "source_records_checked": 1284,
+    "unique_cited_source_files": 136,
+    "parameter_evidence_bindings": 118,
     "example_harness": {
       "result": "passed",
       "scope": "scroll controller cancellation, replacement, disposal, missing DOM, moving target and one-frame boundary; loader clock cap, reset, wrap and phase",
@@ -24,8 +25,8 @@
     },
     "skill_behavior": {
       "result": "passed",
-      "tests_run": 11,
-      "scope": "read-only discovery, filters, bounded output, provenance, inherited dark tokens, path precedence, portable config, path boundary, Web runtime limits and reconstruction labels"
+      "tests_run": 13,
+      "scope": "read-only discovery, filters, bounded output, provenance, inherited dark tokens, path precedence, portable config, path boundary, Web runtime limits, Lilt sources, numeric aliases, HTML entry paths and reconstruction labels"
     },
     "web_recorded_evidence": {
       "browser": "156.0.8078.4",
@@ -33,9 +34,16 @@
       "known_issue": "rapid switch hit testing",
       "example_round_trips": 10
     },
+    "numbered_previews": {
+      "projects": 6,
+      "codes": 82,
+      "unique_html_files": 55,
+      "dedicated_animation_pages": 18,
+      "scope": "local index, paths, aliases, SHA-256 and recorded Chromium interaction checks"
+    },
     "html_demos": {
-      "components": 22,
-      "unique_files": 21,
+      "components": 38,
+      "unique_files": 37,
       "browser": "156.0.8078.4",
       "evidence": "verified saved scenario and file hashes"
     }
@@ -350,6 +358,609 @@
       "pattern": "android:duration=\"(320)\"",
       "spec_pointer": "timing.duration_ms.exit",
       "value": 320
+    },
+    {
+      "project": "lilt",
+      "animation": "cursor-glide",
+      "source_path": "ui/theme.go",
+      "line": 54,
+      "pattern": "CursorLead\\s+= .*Response: ([\\d.]+), Ease: true",
+      "spec_pointer": "timing.easing.lead_response_s",
+      "value": 0.22
+    },
+    {
+      "project": "lilt",
+      "animation": "cursor-glide",
+      "source_path": "ui/theme.go",
+      "line": 55,
+      "pattern": "CursorTrail\\s+= .*Response: ([\\d.]+), Ease: true",
+      "spec_pointer": "timing.easing.trail_response_s",
+      "value": 0.52
+    },
+    {
+      "project": "lilt",
+      "animation": "cursor-press",
+      "source_path": "ui/cursor.go",
+      "line": 14,
+      "pattern": "pressDepth = (\\d+)",
+      "spec_pointer": "properties.press_depth",
+      "value": 3
+    },
+    {
+      "project": "lilt",
+      "animation": "cursor-press",
+      "source_path": "ui/cursor.go",
+      "line": 19,
+      "pattern": "leanFactor = ([\\d.]+)",
+      "spec_pointer": "properties.lean_factor",
+      "value": 0.12
+    },
+    {
+      "project": "lilt",
+      "animation": "cursor-press",
+      "source_path": "ui/focus.go",
+      "line": 269,
+      "pattern": "leanDist = (\\d+)",
+      "spec_pointer": "properties.key_lean",
+      "value": 2
+    },
+    {
+      "project": "lilt",
+      "animation": "hold-confirm",
+      "source_path": "widget/button.go",
+      "line": 62,
+      "pattern": "progress.SetPrecision\\(([\\d.]+)\\)",
+      "spec_pointer": "properties.precision",
+      "value": 0.002
+    },
+    {
+      "project": "lilt",
+      "animation": "busy-result",
+      "source_path": "widget/control.go",
+      "line": 27,
+      "pattern": "loadingDelay = ([\\d.]+)",
+      "spec_pointer": "timing.delay_ms",
+      "value": 150
+    },
+    {
+      "project": "lilt",
+      "animation": "busy-result",
+      "source_path": "widget/button.go",
+      "line": 22,
+      "pattern": "resultHold = ([\\d.]+)",
+      "spec_pointer": "timing.result_hold_ms",
+      "value": 1200
+    },
+    {
+      "project": "lilt",
+      "animation": "busy-result",
+      "source_path": "widget/control.go",
+      "line": 171,
+      "pattern": "OffsetX\\(\\).Kick\\((-\\d+)\\)",
+      "spec_pointer": "properties.kick_x",
+      "value": -260
+    },
+    {
+      "project": "lilt",
+      "animation": "busy-result",
+      "source_path": "widget/control.go",
+      "line": 187,
+      "pattern": "float64\\(i\\)\\*([\\d.]+)",
+      "spec_pointer": "properties.phase_step",
+      "value": 0.8
+    },
+    {
+      "project": "lilt",
+      "animation": "scroll-wave",
+      "source_path": "widget/scroll.go",
+      "line": 24,
+      "pattern": "waveSteps = (\\d+)",
+      "spec_pointer": "properties.wave_steps",
+      "value": 8
+    },
+    {
+      "project": "lilt",
+      "animation": "scroll-wave",
+      "source_path": "widget/scroll.go",
+      "line": 68,
+      "pattern": "s.stagger = ([\\d.]+)",
+      "spec_pointer": "properties.stagger",
+      "value": 0.2
+    },
+    {
+      "project": "lilt",
+      "animation": "scroll-wave",
+      "source_path": "widget/chip.go",
+      "line": 15,
+      "pattern": "chipStagger = ([\\d.]+)",
+      "spec_pointer": "properties.chip_stagger",
+      "value": 0.15
+    },
+    {
+      "project": "lilt",
+      "animation": "drag-fling",
+      "source_path": "widget/scroll.go",
+      "line": 22,
+      "pattern": "flingFactor = (\\d+)",
+      "spec_pointer": "properties.fling_factor",
+      "value": 8
+    },
+    {
+      "project": "lilt",
+      "animation": "drag-fling",
+      "source_path": "ui/input.go",
+      "line": 82,
+      "pattern": "dragSlop = (\\d+)",
+      "spec_pointer": "properties.slop",
+      "value": 4
+    },
+    {
+      "project": "lilt",
+      "animation": "drag-fling",
+      "source_path": "anim/spring.go",
+      "line": 47,
+      "pattern": "RubberBandCoefficient float32 = ([\\d.]+)",
+      "spec_pointer": "properties.rubber_band",
+      "value": 0.55
+    },
+    {
+      "project": "lilt",
+      "animation": "marquee",
+      "source_path": "widget/label.go",
+      "line": 22,
+      "pattern": "marqueeSpeed = (\\d+)",
+      "spec_pointer": "properties.speed",
+      "value": 24
+    },
+    {
+      "project": "lilt",
+      "animation": "marquee",
+      "source_path": "widget/label.go",
+      "line": 23,
+      "pattern": "marqueePause = (\\d+)",
+      "spec_pointer": "timing.delay_ms",
+      "value": 1000
+    },
+    {
+      "project": "lilt",
+      "animation": "marquee",
+      "source_path": "widget/label.go",
+      "line": 23,
+      "pattern": "marqueePause = (\\d+)",
+      "spec_pointer": "timing.end_pause_ms",
+      "value": 1000
+    },
+    {
+      "project": "lilt",
+      "animation": "mark-fill",
+      "source_path": "widget/toggle.go",
+      "line": 9,
+      "pattern": "markSize = (\\d+)",
+      "spec_pointer": "properties.size",
+      "value": 9
+    },
+    {
+      "project": "lilt",
+      "animation": "mark-fill",
+      "source_path": "widget/toggle.go",
+      "line": 45,
+      "pattern": "float32\\(size\\) \\* ([\\d.]+)",
+      "spec_pointer": "properties.fill_ratio",
+      "value": 0.29
+    },
+    {
+      "project": "lilt",
+      "animation": "chip-fill",
+      "source_path": "widget/chip.go",
+      "line": 10,
+      "pattern": "chipBarH = (\\d+)",
+      "spec_pointer": "properties.bar_height",
+      "value": 2
+    },
+    {
+      "project": "lilt",
+      "animation": "chip-fill",
+      "source_path": "widget/chip.go",
+      "line": 12,
+      "pattern": "chipGrow = ([\\d.]+)",
+      "spec_pointer": "properties.grow",
+      "value": 0.25
+    },
+    {
+      "project": "lilt",
+      "animation": "page-stack",
+      "source_path": "ui/layers.go",
+      "line": 208,
+      "pattern": "-scrW / (\\d+)",
+      "spec_pointer": "properties.parallax_divisor",
+      "value": 3
+    },
+    {
+      "project": "lilt",
+      "animation": "page-stack",
+      "source_path": "ui/layers.go",
+      "line": 31,
+      "pattern": "backPeek = (\\d+)",
+      "spec_pointer": "properties.peek",
+      "value": 8
+    },
+    {
+      "project": "lilt",
+      "animation": "page-stack",
+      "source_path": "ui/layers.go",
+      "line": 33,
+      "pattern": "backNudge = (\\d+)",
+      "spec_pointer": "properties.root_nudge",
+      "value": 6
+    },
+    {
+      "project": "lilt",
+      "animation": "drawer-slide",
+      "source_path": "ui/layers.go",
+      "line": 161,
+      "pattern": "rad \\*= (\\d+)",
+      "spec_pointer": "properties.radius_multiplier",
+      "value": 2
+    },
+    {
+      "project": "lilt",
+      "animation": "dialog-drop",
+      "source_path": "ui/layers.go",
+      "line": 28,
+      "pattern": "popupMargin = (\\d+)",
+      "spec_pointer": "properties.margin",
+      "value": 4
+    },
+    {
+      "project": "lilt",
+      "animation": "toast-slide",
+      "source_path": "widget/dialog.go",
+      "line": 53,
+      "pattern": "toastHold = (\\d+)",
+      "spec_pointer": "timing.hold_ms",
+      "value": 2000
+    },
+    {
+      "project": "lilt",
+      "animation": "busy-result",
+      "source_path": "anim/spring.go",
+      "line": 36,
+      "pattern": "\\bSnappy\\s+= [^}\\n]*?Response: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Snappy.response_s",
+      "value": 0.31
+    },
+    {
+      "project": "lilt",
+      "animation": "busy-result",
+      "source_path": "anim/spring.go",
+      "line": 36,
+      "pattern": "\\bSnappy\\s+= [^}\\n]*?Damping: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Snappy.damping_ratio",
+      "value": 0.8
+    },
+    {
+      "project": "lilt",
+      "animation": "busy-result",
+      "source_path": "anim/spring.go",
+      "line": 38,
+      "pattern": "\\bBouncy\\s+= [^}\\n]*?Response: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Bouncy.response_s",
+      "value": 0.25
+    },
+    {
+      "project": "lilt",
+      "animation": "busy-result",
+      "source_path": "anim/spring.go",
+      "line": 38,
+      "pattern": "\\bBouncy\\s+= [^}\\n]*?Damping: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Bouncy.damping_ratio",
+      "value": 0.45
+    },
+    {
+      "project": "lilt",
+      "animation": "chip-fill",
+      "source_path": "widget/chip.go",
+      "line": 20,
+      "pattern": "\\bChipSpring\\s+= [^}\\n]*?Response: ([\\d.]+)",
+      "spec_pointer": "timing.spring.ChipSpring.response_s",
+      "value": 0.262
+    },
+    {
+      "project": "lilt",
+      "animation": "chip-fill",
+      "source_path": "widget/chip.go",
+      "line": 20,
+      "pattern": "\\bChipSpring\\s+= [^}\\n]*?Damping: ([\\d.]+)",
+      "spec_pointer": "timing.spring.ChipSpring.damping_ratio",
+      "value": 0.5
+    },
+    {
+      "project": "lilt",
+      "animation": "cursor-press",
+      "source_path": "anim/spring.go",
+      "line": 40,
+      "pattern": "\\bInteractive\\s+= [^}\\n]*?Response: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Interactive.response_s",
+      "value": 0.14
+    },
+    {
+      "project": "lilt",
+      "animation": "cursor-press",
+      "source_path": "anim/spring.go",
+      "line": 40,
+      "pattern": "\\bInteractive\\s+= [^}\\n]*?Damping: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Interactive.damping_ratio",
+      "value": 1
+    },
+    {
+      "project": "lilt",
+      "animation": "cursor-press",
+      "source_path": "ui/theme.go",
+      "line": 58,
+      "pattern": "\\bCursorRelease\\s+= [^}\\n]*?Response: ([\\d.]+)",
+      "spec_pointer": "timing.spring.CursorRelease.response_s",
+      "value": 0.57
+    },
+    {
+      "project": "lilt",
+      "animation": "cursor-press",
+      "source_path": "ui/theme.go",
+      "line": 58,
+      "pattern": "\\bCursorRelease\\s+= [^}\\n]*?Damping: ([\\d.]+)",
+      "spec_pointer": "timing.spring.CursorRelease.damping_ratio",
+      "value": 0.4
+    },
+    {
+      "project": "lilt",
+      "animation": "cursor-press",
+      "source_path": "ui/theme.go",
+      "line": 60,
+      "pattern": "\\bCursorLeap\\s+= [^}\\n]*?Response: ([\\d.]+)",
+      "spec_pointer": "timing.spring.CursorLeap.response_s",
+      "value": 0.63
+    },
+    {
+      "project": "lilt",
+      "animation": "cursor-press",
+      "source_path": "ui/theme.go",
+      "line": 60,
+      "pattern": "\\bCursorLeap\\s+= [^}\\n]*?Damping: ([\\d.]+)",
+      "spec_pointer": "timing.spring.CursorLeap.damping_ratio",
+      "value": 0.45
+    },
+    {
+      "project": "lilt",
+      "animation": "cursor-press",
+      "source_path": "ui/theme.go",
+      "line": 62,
+      "pattern": "\\bCursorLean\\s+= [^}\\n]*?Response: ([\\d.]+)",
+      "spec_pointer": "timing.spring.CursorLean.response_s",
+      "value": 0.35
+    },
+    {
+      "project": "lilt",
+      "animation": "cursor-press",
+      "source_path": "ui/theme.go",
+      "line": 62,
+      "pattern": "\\bCursorLean\\s+= [^}\\n]*?Damping: ([\\d.]+)",
+      "spec_pointer": "timing.spring.CursorLean.damping_ratio",
+      "value": 0.7
+    },
+    {
+      "project": "lilt",
+      "animation": "dialog-drop",
+      "source_path": "anim/spring.go",
+      "line": 32,
+      "pattern": "\\bDefault\\s+= [^}\\n]*?Response: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Default.response_s",
+      "value": 0.29
+    },
+    {
+      "project": "lilt",
+      "animation": "dialog-drop",
+      "source_path": "anim/spring.go",
+      "line": 32,
+      "pattern": "\\bDefault\\s+= [^}\\n]*?Damping: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Default.damping_ratio",
+      "value": 0.75
+    },
+    {
+      "project": "lilt",
+      "animation": "drag-fling",
+      "source_path": "anim/spring.go",
+      "line": 32,
+      "pattern": "\\bDefault\\s+= [^}\\n]*?Response: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Default.response_s",
+      "value": 0.29
+    },
+    {
+      "project": "lilt",
+      "animation": "drag-fling",
+      "source_path": "anim/spring.go",
+      "line": 32,
+      "pattern": "\\bDefault\\s+= [^}\\n]*?Damping: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Default.damping_ratio",
+      "value": 0.75
+    },
+    {
+      "project": "lilt",
+      "animation": "drag-fling",
+      "source_path": "anim/spring.go",
+      "line": 36,
+      "pattern": "\\bSnappy\\s+= [^}\\n]*?Response: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Snappy.response_s",
+      "value": 0.31
+    },
+    {
+      "project": "lilt",
+      "animation": "drag-fling",
+      "source_path": "anim/spring.go",
+      "line": 36,
+      "pattern": "\\bSnappy\\s+= [^}\\n]*?Damping: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Snappy.damping_ratio",
+      "value": 0.8
+    },
+    {
+      "project": "lilt",
+      "animation": "drawer-slide",
+      "source_path": "anim/spring.go",
+      "line": 34,
+      "pattern": "\\bSmooth\\s+= [^}\\n]*?Response: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Smooth.response_s",
+      "value": 0.39
+    },
+    {
+      "project": "lilt",
+      "animation": "drawer-slide",
+      "source_path": "anim/spring.go",
+      "line": 34,
+      "pattern": "\\bSmooth\\s+= [^}\\n]*?Damping: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Smooth.damping_ratio",
+      "value": 0.85
+    },
+    {
+      "project": "lilt",
+      "animation": "hold-confirm",
+      "source_path": "anim/spring.go",
+      "line": 36,
+      "pattern": "\\bSnappy\\s+= [^}\\n]*?Response: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Snappy.response_s",
+      "value": 0.31
+    },
+    {
+      "project": "lilt",
+      "animation": "hold-confirm",
+      "source_path": "anim/spring.go",
+      "line": 36,
+      "pattern": "\\bSnappy\\s+= [^}\\n]*?Damping: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Snappy.damping_ratio",
+      "value": 0.8
+    },
+    {
+      "project": "lilt",
+      "animation": "mark-fill",
+      "source_path": "anim/spring.go",
+      "line": 38,
+      "pattern": "\\bBouncy\\s+= [^}\\n]*?Response: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Bouncy.response_s",
+      "value": 0.25
+    },
+    {
+      "project": "lilt",
+      "animation": "mark-fill",
+      "source_path": "anim/spring.go",
+      "line": 38,
+      "pattern": "\\bBouncy\\s+= [^}\\n]*?Damping: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Bouncy.damping_ratio",
+      "value": 0.45
+    },
+    {
+      "project": "lilt",
+      "animation": "marquee",
+      "source_path": "anim/spring.go",
+      "line": 32,
+      "pattern": "\\bDefault\\s+= [^}\\n]*?Response: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Default.response_s",
+      "value": 0.29
+    },
+    {
+      "project": "lilt",
+      "animation": "marquee",
+      "source_path": "anim/spring.go",
+      "line": 32,
+      "pattern": "\\bDefault\\s+= [^}\\n]*?Damping: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Default.damping_ratio",
+      "value": 0.75
+    },
+    {
+      "project": "lilt",
+      "animation": "page-stack",
+      "source_path": "anim/spring.go",
+      "line": 34,
+      "pattern": "\\bSmooth\\s+= [^}\\n]*?Response: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Smooth.response_s",
+      "value": 0.39
+    },
+    {
+      "project": "lilt",
+      "animation": "page-stack",
+      "source_path": "anim/spring.go",
+      "line": 34,
+      "pattern": "\\bSmooth\\s+= [^}\\n]*?Damping: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Smooth.damping_ratio",
+      "value": 0.85
+    },
+    {
+      "project": "lilt",
+      "animation": "page-stack",
+      "source_path": "ui/theme.go",
+      "line": 60,
+      "pattern": "\\bCursorLeap\\s+= [^}\\n]*?Response: ([\\d.]+)",
+      "spec_pointer": "timing.spring.CursorLeap.response_s",
+      "value": 0.63
+    },
+    {
+      "project": "lilt",
+      "animation": "page-stack",
+      "source_path": "ui/theme.go",
+      "line": 60,
+      "pattern": "\\bCursorLeap\\s+= [^}\\n]*?Damping: ([\\d.]+)",
+      "spec_pointer": "timing.spring.CursorLeap.damping_ratio",
+      "value": 0.45
+    },
+    {
+      "project": "lilt",
+      "animation": "scroll-wave",
+      "source_path": "anim/spring.go",
+      "line": 32,
+      "pattern": "\\bDefault\\s+= [^}\\n]*?Response: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Default.response_s",
+      "value": 0.29
+    },
+    {
+      "project": "lilt",
+      "animation": "scroll-wave",
+      "source_path": "anim/spring.go",
+      "line": 32,
+      "pattern": "\\bDefault\\s+= [^}\\n]*?Damping: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Default.damping_ratio",
+      "value": 0.75
+    },
+    {
+      "project": "lilt",
+      "animation": "scroll-wave",
+      "source_path": "anim/spring.go",
+      "line": 36,
+      "pattern": "\\bSnappy\\s+= [^}\\n]*?Response: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Snappy.response_s",
+      "value": 0.31
+    },
+    {
+      "project": "lilt",
+      "animation": "scroll-wave",
+      "source_path": "anim/spring.go",
+      "line": 36,
+      "pattern": "\\bSnappy\\s+= [^}\\n]*?Damping: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Snappy.damping_ratio",
+      "value": 0.8
+    },
+    {
+      "project": "lilt",
+      "animation": "toast-slide",
+      "source_path": "anim/spring.go",
+      "line": 34,
+      "pattern": "\\bSmooth\\s+= [^}\\n]*?Response: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Smooth.response_s",
+      "value": 0.39
+    },
+    {
+      "project": "lilt",
+      "animation": "toast-slide",
+      "source_path": "anim/spring.go",
+      "line": 34,
+      "pattern": "\\bSmooth\\s+= [^}\\n]*?Damping: ([\\d.]+)",
+      "spec_pointer": "timing.spring.Smooth.damping_ratio",
+      "value": 0.85
     },
     {
       "project": "smooth-option-switcher",

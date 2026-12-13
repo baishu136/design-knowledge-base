@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "id": "lilt.animation.marquee",
+  "name": "Label 端点停留与弹性回读",
+  "project": "lilt",
+  "category": "text",
+  "effect": "文字停一下，匀速移到末尾，停留后弹回。",
+  "applicable": "单行长标题",
+  "not_applicable": "关键信息必须立即可读",
+  "trigger": "文字实际溢出且 Always 或祖先聚焦",
+  "start_state": {
+    "phase": "holdStart",
+    "scroll": 0
+  },
+  "end_state": {
+    "phase": "holdStart",
+    "scroll": 0
+  },
+  "timing": {
+    "delay_ms": 1000,
+    "end_pause_ms": 1000,
+    "repeat": "条件成立时循环",
+    "easing": "前进线性，返回 Default",
+    "spring": {
+      "Default": {
+        "response_s": 0.29,
+        "damping_ratio": 0.75,
+        "mass": null
+      }
+    },
+    "duration_ms": null
+  },
+  "properties": {
+    "speed": 24,
+    "gap": 2,
+    "over": "textWidth/scale + 2 − contentWidth"
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": [
+    "holdStart 1 s",
+    "forward 到 over",
+    "holdEnd 1 s",
+    "back 至 Settled"
+  ],
+  "synchronization": "只有 over>2 才启动。前进取 min(24t,over)，因此净行程时间取决于字宽。align>0.5 时绘制偏移为 over−scroll。分析认为停顿便于读首尾，移植时让返回轨道单独判断静止。",
+  "interruption": "换文本或模式 restart，失焦或不溢出时按阶段复位。返回中不累计下一轮起点停留。",
+  "gesture": null,
+  "accessibility": "未在该路径发现系统减少动态接入。迁移建议 提供可手动横滚的全文或多行详情。",
+  "dependencies": [
+    "Go 1.27",
+    "TinyGo",
+    "Lilt ui/widget",
+    "tinyfont v0.7.0",
+    "Ebitengine v2.10.5 (desktop)"
+  ],
+  "sources": [
+    {
+      "path": "widget/label.go",
+      "symbol": "NewLabel",
+      "line": 52,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "04bb234d6e7caccebafb0ba2e9ee47b00194121c363c4d15807b7248053e4069",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/label.go#L52"
+    },
+    {
+      "path": "widget/label.go",
+      "symbol": "Label.Update",
+      "line": 140,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "04bb234d6e7caccebafb0ba2e9ee47b00194121c363c4d15807b7248053e4069",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/label.go#L140"
+    },
+    {
+      "path": "ui/geom.go",
+      "symbol": "ScaleFor",
+      "line": 122,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "fe0a7f079a6162ef54de8429f7a9c7733ae5105fdccd8837534f2b9a0addd19e",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/geom.go#L122"
+    },
+    {
+      "path": "anim/spring.go",
+      "symbol": "Spring.coefficients",
+      "line": 19,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/spring.go#L19"
+    },
+    {
+      "path": "anim/value.go",
+      "symbol": "Value.step",
+      "line": 106,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/value.go#L106"
+    },
+    {
+      "path": "anim/value.go",
+      "symbol": "Value.Set",
+      "line": 45,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/value.go#L45"
+    },
+    {
+      "path": "anim/scheduler.go",
+      "symbol": "Step",
+      "line": 9,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/scheduler.go#L9"
+    },
+    {
+      "path": "ui/app.go",
+      "symbol": "frame",
+      "line": 86,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/app.go#L86"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "字宽测量缓存，滚动时逐帧裁剪绘字。限制同时运行的 Always 文本数量。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "related_resources": [
+    "lilt.component.label",
+    "lilt.example.component-label",
+    "lilt.architecture.overview"
+  ],
+  "example_paths": [
+    "projects/lilt/components/label/examples/demo.html"
+  ],
+  "keywords": [
+    "TinyGo",
+    "OLED",
+    "Default",
+    "Label",
+    "端点停留与弹性回读"
+  ],
+  "example_note": "关联 HTML 只演示选定行为。原生轨道与迁移差异见组件 example.json。",
+  "code": "6620",
+  "display_name": "Label 端点停留与弹性回读（6620）",
+  "preview_path": "projects/lilt/components/label/examples/demo.html"
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "project": "cherry-studio-app",
+  "animation_id": "cherry-studio-app.animation.rotating-text",
+  "id": "cherry-studio-app.example.motion-rotating-text",
+  "name": "短语弹簧切换（1616）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+  "upstream_license": "AGPL-3.0",
+  "scope": "切换短语，反向播放比较进入和离开轨道。",
+  "differences": "独立 Web 重写。用临界阻尼解析近似原位移，采样 600 ms 为示例窗口。保留淡入延迟和淡出。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 切换短语与反向进入",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "packages/ui/src/motion.ts",
+      "symbol": "export const easing",
+      "line": 11,
+      "commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "sha256": "9cc56aafbd4d19addf5cfb02c994772a64bfec82005bb2cc20f5c151dd4d71e5",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/packages/ui/src/motion.ts#L11"
+    },
+    {
+      "path": "packages/ui/src/components/text-animation/text-animation.tsx",
+      "symbol": "function RotatingPhrase",
+      "line": 312,
+      "commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "sha256": "7ccb490cfe0205252f5b7dd4ed46e68fbeab9cee12da2d8d0bb0f9bd2cc22fa2",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/packages/ui/src/components/text-animation/text-animation.tsx#L312"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

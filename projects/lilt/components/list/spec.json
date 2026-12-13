@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "id": "lilt.component.list",
+  "name": "List 垂直菜单",
+  "project": "lilt",
+  "purpose": "用方向键浏览长于视口的菜单。",
+  "structure": "List 内嵌纵向 Scroll，内容是 Column，可追加 ListItem。",
+  "parameters": "宽高 Rel(1)，右边距 3，其余为 0。",
+  "states": "本身不绘制悬停、按下、选中或禁用皮肤。行焦点触发显露。",
+  "api": "NewList、Column、ui.Add，子行负责 OnClick。",
+  "behavior": "Reveal 使用静止目标几何，容器先跳，内容子项用相反位移吸收变化，焦点条另行追踪。",
+  "migration": "区分滚动位置、行的暂时偏移与焦点矩形，避免求解器追逐自身的中间帧。",
+  "minimal_usage": "menu := widget.NewList()\nui.Add(menu.Column(), widget.NewListItem(\"Sound\"))",
+  "not_applicable": "没有在此结构发现虚拟化，超长数据先验证测量和遍历成本。",
+  "sources": [
+    {
+      "path": "widget/list.go",
+      "symbol": "NewList",
+      "line": 15,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b257d71b93f3c2b3c989d388dc97c508400879f85b4450a0155c14e2d3398446",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/list.go#L15"
+    },
+    {
+      "path": "widget/list.go",
+      "symbol": "NewListItem",
+      "line": 44,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b257d71b93f3c2b3c989d388dc97c508400879f85b4450a0155c14e2d3398446",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/list.go#L44"
+    },
+    {
+      "path": "widget/scroll.go",
+      "symbol": "NewScroll",
+      "line": 59,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/scroll.go#L59"
+    },
+    {
+      "path": "widget/scroll.go",
+      "symbol": "Scroll.wave",
+      "line": 150,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/scroll.go#L150"
+    },
+    {
+      "path": "widget/scroll.go",
+      "symbol": "Scroll.Reveal",
+      "line": 215,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/scroll.go#L215"
+    },
+    {
+      "path": "ui/focus.go",
+      "symbol": "finder.better",
+      "line": 172,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "08214f324c627d72c418a5acd4b8868ae8c9200ebc1a8533eaed1e32b266f3a4",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/focus.go#L172"
+    },
+    {
+      "path": "ui/cursor.go",
+      "symbol": "edgeSpring",
+      "line": 139,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L139"
+    },
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.draw",
+      "line": 153,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L153"
+    },
+    {
+      "path": "ui/theme.go",
+      "symbol": "CurrentTheme",
+      "line": 35,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L35"
+    },
+    {
+      "path": "ui/input.go",
+      "symbol": "inputManager.pointer",
+      "line": 252,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "6d146a375c868c33256712d649769580ff9a3fad27ddb9f8182d200fb4696da7",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/input.go#L252"
+    },
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.pressed",
+      "line": 52,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L52"
+    }
+  ],
+  "related_resources": [
+    "lilt.animation.scroll-wave",
+    "lilt.animation.cursor-glide",
+    "lilt.animation.cursor-press",
+    "lilt.example.component-list"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Go 1.27",
+    "TinyGo",
+    "Lilt ui/widget",
+    "tinyfont v0.7.0",
+    "Ebitengine v2.10.5 (desktop)"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "OLED",
+    "TinyGo",
+    "List",
+    "垂直菜单",
+    "scroll-wave",
+    "cursor-glide",
+    "cursor-press"
+  ],
+  "code": "6110",
+  "display_name": "List 垂直菜单（6110）",
+  "example_paths": [
+    "projects/lilt/components/list/examples/demo.html"
+  ],
+  "preview_path": "projects/lilt/components/list/examples/demo.html"
+}

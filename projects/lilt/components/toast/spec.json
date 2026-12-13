@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0",
+  "id": "lilt.component.toast",
+  "name": "Toast 非模态提示",
+  "project": "lilt",
+  "purpose": "短暂反馈保存或切换结果。",
+  "structure": "带行内距的小字 Label → 非模态 Toast 层，画在焦点上方。",
+  "parameters": "底边距 4，计时 2 秒，溢出常滚动。",
+  "states": "没有悬停、按下、选中、禁用或焦点状态。重复调用请求关闭前一条。",
+  "api": "widget.Toast(text)，无返回值，lastToast 引用最近一条。",
+  "behavior": "从下方进入，在计时越过阈值时关闭。旧层退出与新层进入可重叠。",
+  "migration": "使用实例身份清理计时器，保留底层交互与辅助技术提示。",
+  "minimal_usage": "widget.Toast(\"Saved\")",
+  "not_applicable": "长文可能来不及滚完，关键错误应可再次查看。",
+  "sources": [
+    {
+      "path": "widget/dialog.go",
+      "symbol": "Toast",
+      "line": 66,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "25b96cb7f5e150bf15d2e9f471ae672aeef0741737301dabf83178a27bd2e9e6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/dialog.go#L66"
+    },
+    {
+      "path": "widget/dialog.go",
+      "symbol": "toast.Update",
+      "line": 79,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "25b96cb7f5e150bf15d2e9f471ae672aeef0741737301dabf83178a27bd2e9e6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/dialog.go#L79"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layer.place",
+      "line": 95,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L95"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layer.away",
+      "line": 122,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L122"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layerStack.add",
+      "line": 196,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L196"
+    },
+    {
+      "path": "ui/app.go",
+      "symbol": "frame",
+      "line": 86,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/app.go#L86"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layerStack.close",
+      "line": 226,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L226"
+    },
+    {
+      "path": "ui/theme.go",
+      "symbol": "CurrentTheme",
+      "line": 35,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L35"
+    },
+    {
+      "path": "ui/input.go",
+      "symbol": "inputManager.pointer",
+      "line": 252,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "6d146a375c868c33256712d649769580ff9a3fad27ddb9f8182d200fb4696da7",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/input.go#L252"
+    },
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.pressed",
+      "line": 52,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L52"
+    }
+  ],
+  "related_resources": [
+    "lilt.animation.toast-slide",
+    "lilt.animation.marquee",
+    "lilt.example.component-toast"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Go 1.27",
+    "TinyGo",
+    "Lilt ui/widget",
+    "tinyfont v0.7.0",
+    "Ebitengine v2.10.5 (desktop)"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "OLED",
+    "TinyGo",
+    "Toast",
+    "非模态提示",
+    "toast-slide",
+    "marquee"
+  ],
+  "code": "6115",
+  "display_name": "Toast 非模态提示（6115）",
+  "example_paths": [
+    "projects/lilt/components/toast/examples/demo.html"
+  ],
+  "preview_path": "projects/lilt/components/toast/examples/demo.html"
+}

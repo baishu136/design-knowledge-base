@@ -95,5 +95,14 @@
   },
   "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
   "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
-  "evidence_assertions": []
+  "evidence_assertions": [],
+  "code": "2612",
+  "display_name": "交互驱动的按钮高度过渡（2612）",
+  "example_paths": [
+    "projects/mihon/animations/button-elevation/preview/demo.html"
+  ],
+  "related_resources": [
+    "mihon.example.motion-button-elevation"
+  ],
+  "preview_path": "projects/mihon/animations/button-elevation/preview/demo.html"
 }

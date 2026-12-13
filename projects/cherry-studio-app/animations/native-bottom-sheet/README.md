@@ -1,4 +1,4 @@
-# 原生底部面板高度跟随
+# 原生底部面板高度跟随（1615）
 
 ID：`cherry-studio-app.animation.native-bottom-sheet` · source-verified · 原项目未运行
 
@@ -13,3 +13,5 @@ ID：`cherry-studio-app.animation.native-bottom-sheet` · source-verified · 原
 - [固定版本源码](source-reference.md)
 
 参数为 null 的字段不可补成框架默认数值。没有实录预览。
+
+[交互 HTML 演示](../../components/bottom-sheet/examples/demo.html) · [范围与验证](../../components/bottom-sheet/examples/example.json)

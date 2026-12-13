@@ -1,0 +1,1114 @@
+[
+  {
+    "path": "ui/theme.go",
+    "symbol": "CurrentTheme",
+    "line": 35,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L35"
+  },
+  {
+    "path": "ui/theme.go",
+    "symbol": "CursorLead",
+    "line": 54,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L54"
+  },
+  {
+    "path": "ui/geom.go",
+    "symbol": "ScaleFor",
+    "line": 122,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "fe0a7f079a6162ef54de8429f7a9c7733ae5105fdccd8837534f2b9a0addd19e",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/geom.go#L122"
+  },
+  {
+    "path": "ui/geom.go",
+    "symbol": "BaseW/BaseH",
+    "line": 101,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "fe0a7f079a6162ef54de8429f7a9c7733ae5105fdccd8837534f2b9a0addd19e",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/geom.go#L101"
+  },
+  {
+    "path": "ui/geom.go",
+    "symbol": "Rect.Pixels",
+    "line": 31,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "fe0a7f079a6162ef54de8429f7a9c7733ae5105fdccd8837534f2b9a0addd19e",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/geom.go#L31"
+  },
+  {
+    "path": "examples/gallery/fonts.go",
+    "symbol": "FitFonts",
+    "line": 12,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "865694dc34e483deaa40c91ccf68756369fff3b806d62512d1498328e518497e",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/examples/gallery/fonts.go#L12"
+  },
+  {
+    "path": "gfx/gfx.go",
+    "symbol": "Black/White",
+    "line": 12,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "e2a8b8bd242c786ddb6e474ba5ed50e7429f66086fb6bfa3febe99ea2f76895e",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/gfx/gfx.go#L12"
+  },
+  {
+    "path": "gfx/gfx.go",
+    "symbol": "IsLit",
+    "line": 17,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "e2a8b8bd242c786ddb6e474ba5ed50e7429f66086fb6bfa3febe99ea2f76895e",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/gfx/gfx.go#L17"
+  },
+  {
+    "path": "gfx/canvas.go",
+    "symbol": "Canvas.roundSpans",
+    "line": 102,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "5b852747faf0fc9b7edbbdb178450c197e562b58b6a6c0cdd8af7e7d08a6044e",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/gfx/canvas.go#L102"
+  },
+  {
+    "path": "ui/app.go",
+    "symbol": "frame",
+    "line": 86,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/app.go#L86"
+  },
+  {
+    "path": "ui/app.go",
+    "symbol": "Do",
+    "line": 77,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/app.go#L77"
+  },
+  {
+    "path": "ui/app.go",
+    "symbol": "boot",
+    "line": 49,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/app.go#L49"
+  },
+  {
+    "path": "ui/flex.go",
+    "symbol": "Flex.ArrangeChildren",
+    "line": 134,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "17f2e8f1cab8f2c4f235b4ae2611afd3bd65ee0f1b0c63d634ca9d5ed9eff4a0",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/flex.go#L134"
+  },
+  {
+    "path": "ui/grid.go",
+    "symbol": "Grid.columnWidths",
+    "line": 41,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "cd203c9c1699c66f6288445c47419e3028a36c9620169f6b221566902fd4edb7",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/grid.go#L41"
+  },
+  {
+    "path": "ui/layout.go",
+    "symbol": "Arrange",
+    "line": 79,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "1fd600c095017a3e61f8b2495e1078c051ccd30627936e0b2a17c96d153ee026",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layout.go#L79"
+  },
+  {
+    "path": "ui/focus.go",
+    "symbol": "finder.better",
+    "line": 172,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "08214f324c627d72c418a5acd4b8868ae8c9200ebc1a8533eaed1e32b266f3a4",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/focus.go#L172"
+  },
+  {
+    "path": "ui/focus.go",
+    "symbol": "finder.weight",
+    "line": 259,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "08214f324c627d72c418a5acd4b8868ae8c9200ebc1a8533eaed1e32b266f3a4",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/focus.go#L259"
+  },
+  {
+    "path": "ui/focus.go",
+    "symbol": "navigate",
+    "line": 274,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "08214f324c627d72c418a5acd4b8868ae8c9200ebc1a8533eaed1e32b266f3a4",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/focus.go#L274"
+  },
+  {
+    "path": "ui/input.go",
+    "symbol": "inputManager.dispatch",
+    "line": 160,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "6d146a375c868c33256712d649769580ff9a3fad27ddb9f8182d200fb4696da7",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/input.go#L160"
+  },
+  {
+    "path": "ui/input.go",
+    "symbol": "inputManager.pointer",
+    "line": 252,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "6d146a375c868c33256712d649769580ff9a3fad27ddb9f8182d200fb4696da7",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/input.go#L252"
+  },
+  {
+    "path": "ui/keypoll.go",
+    "symbol": "NewKeyPoller",
+    "line": 24,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "2822c68c301238913f5c09932abda9ed9a034a18d1a7f04e38ee8fca136ccc3c",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/keypoll.go#L24"
+  },
+  {
+    "path": "ui/cursor.go",
+    "symbol": "Cursor.update",
+    "line": 88,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L88"
+  },
+  {
+    "path": "ui/cursor.go",
+    "symbol": "edgeSpring",
+    "line": 139,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L139"
+  },
+  {
+    "path": "ui/cursor.go",
+    "symbol": "Cursor.pressed",
+    "line": 52,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L52"
+  },
+  {
+    "path": "ui/cursor.go",
+    "symbol": "Cursor.draw",
+    "line": 153,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L153"
+  },
+  {
+    "path": "ui/layers.go",
+    "symbol": "layerStack.add",
+    "line": 196,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L196"
+  },
+  {
+    "path": "ui/layers.go",
+    "symbol": "layer.away",
+    "line": 122,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L122"
+  },
+  {
+    "path": "ui/layers.go",
+    "symbol": "layer.place",
+    "line": 95,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L95"
+  },
+  {
+    "path": "ui/layers.go",
+    "symbol": "layer.Draw",
+    "line": 151,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L151"
+  },
+  {
+    "path": "ui/layers.go",
+    "symbol": "layerStack.back",
+    "line": 291,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L291"
+  },
+  {
+    "path": "ui/layers.go",
+    "symbol": "layerStack.close",
+    "line": 226,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L226"
+  },
+  {
+    "path": "ui/layers.go",
+    "symbol": "layerStack.update",
+    "line": 322,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L322"
+  },
+  {
+    "path": "anim/spring.go",
+    "symbol": "Spring.coefficients",
+    "line": 19,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/spring.go#L19"
+  },
+  {
+    "path": "anim/spring.go",
+    "symbol": "RubberBand",
+    "line": 51,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/spring.go#L51"
+  },
+  {
+    "path": "anim/value.go",
+    "symbol": "Value.step",
+    "line": 106,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/value.go#L106"
+  },
+  {
+    "path": "anim/value.go",
+    "symbol": "Value.Set",
+    "line": 45,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/value.go#L45"
+  },
+  {
+    "path": "anim/scheduler.go",
+    "symbol": "Step",
+    "line": 9,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/scheduler.go#L9"
+  },
+  {
+    "path": "lilt.go",
+    "symbol": "run",
+    "line": 92,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "e728f7b6d1c1a283ed8437c77b5435be7ad280fc2ebca81b2e831bde55022fd2",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/lilt.go#L92"
+  },
+  {
+    "path": "driver/desktop/desktop.go",
+    "symbol": "Update",
+    "line": 128,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "3a9cd0f322339a44d579d29fcbc670f695f24ce9bdb1219d294e812e1cd8b925",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/driver/desktop/desktop.go#L128"
+  },
+  {
+    "path": "driver/sh1106/sh1106.go",
+    "symbol": "Device.Display",
+    "line": 221,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "c3086dbc6e13141cf0ec33c6073eefe801edf2f4541e8226dd06d3a6efa3988a",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/driver/sh1106/sh1106.go#L221"
+  },
+  {
+    "path": "internal/reel/reel.go",
+    "symbol": "Record",
+    "line": 91,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "b4264f1f57f58b983339ea9309fe6d8e2520d3877a3441779fc4efa2c64092b9",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/internal/reel/reel.go#L91"
+  },
+  {
+    "path": "go.mod",
+    "symbol": "module",
+    "line": 1,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "1d628839528431c6b6c5c9f2268872c1605a010da986a5ed44c08b4d2b5cf834",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/go.mod#L1"
+  },
+  {
+    "path": "README.md",
+    "symbol": "简介",
+    "line": 21,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "ca23abef8a26240c78182e90cf89793019d98f27243bd483065d4d7ef3f58011",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/README.md#L21"
+  },
+  {
+    "path": "widget/control.go",
+    "symbol": "Control.run",
+    "line": 81,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/control.go#L81"
+  },
+  {
+    "path": "widget/control.go",
+    "symbol": "drawDots",
+    "line": 184,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/control.go#L184"
+  },
+  {
+    "path": "widget/control.go",
+    "symbol": "shake",
+    "line": 171,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/control.go#L171"
+  },
+  {
+    "path": "widget/options.go",
+    "symbol": "HoldToConfirm",
+    "line": 60,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "62a96a8f8e7284aee72f1ef9fabfb24beb415173c418b5c82630ddca0478aa71",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/options.go#L60"
+  },
+  {
+    "path": "widget/button.go",
+    "symbol": "NewButton",
+    "line": 48,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "c261fc27991f6b85951d04bb10108553308b03046737b65bb656e0aaeab44158",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/button.go#L48"
+  },
+  {
+    "path": "widget/button.go",
+    "symbol": "Button.Update",
+    "line": 130,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "c261fc27991f6b85951d04bb10108553308b03046737b65bb656e0aaeab44158",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/button.go#L130"
+  },
+  {
+    "path": "widget/button.go",
+    "symbol": "Button.CursorShape",
+    "line": 163,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "c261fc27991f6b85951d04bb10108553308b03046737b65bb656e0aaeab44158",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/button.go#L163"
+  },
+  {
+    "path": "widget/button.go",
+    "symbol": "Button.done",
+    "line": 105,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "c261fc27991f6b85951d04bb10108553308b03046737b65bb656e0aaeab44158",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/button.go#L105"
+  },
+  {
+    "path": "widget/toggle.go",
+    "symbol": "NewCheckBox",
+    "line": 67,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d4ebf63cc9d0fbea9f188eba91ab346069099b421a93295364568da6c17afef6",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/toggle.go#L67"
+  },
+  {
+    "path": "widget/toggle.go",
+    "symbol": "NewRadio",
+    "line": 139,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d4ebf63cc9d0fbea9f188eba91ab346069099b421a93295364568da6c17afef6",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/toggle.go#L139"
+  },
+  {
+    "path": "widget/toggle.go",
+    "symbol": "Radio.choose",
+    "line": 155,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d4ebf63cc9d0fbea9f188eba91ab346069099b421a93295364568da6c17afef6",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/toggle.go#L155"
+  },
+  {
+    "path": "widget/toggle.go",
+    "symbol": "mark.Draw",
+    "line": 41,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d4ebf63cc9d0fbea9f188eba91ab346069099b421a93295364568da6c17afef6",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/toggle.go#L41"
+  },
+  {
+    "path": "widget/select.go",
+    "symbol": "NewSelect",
+    "line": 18,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "55f98fc808294a10cf33513a0f175714120e7bdde63884a902fa750691585f30",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/select.go#L18"
+  },
+  {
+    "path": "widget/select.go",
+    "symbol": "Select.open",
+    "line": 44,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "55f98fc808294a10cf33513a0f175714120e7bdde63884a902fa750691585f30",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/select.go#L44"
+  },
+  {
+    "path": "widget/chip.go",
+    "symbol": "NewChip",
+    "line": 39,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L39"
+  },
+  {
+    "path": "widget/chip.go",
+    "symbol": "Chip.Draw",
+    "line": 90,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L90"
+  },
+  {
+    "path": "widget/chip.go",
+    "symbol": "NewChoice",
+    "line": 155,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L155"
+  },
+  {
+    "path": "widget/chip.go",
+    "symbol": "NewToggles",
+    "line": 201,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L201"
+  },
+  {
+    "path": "widget/chip.go",
+    "symbol": "chipRow",
+    "line": 107,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L107"
+  },
+  {
+    "path": "widget/chip.go",
+    "symbol": "report",
+    "line": 132,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L132"
+  },
+  {
+    "path": "widget/list.go",
+    "symbol": "NewList",
+    "line": 15,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "b257d71b93f3c2b3c989d388dc97c508400879f85b4450a0155c14e2d3398446",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/list.go#L15"
+  },
+  {
+    "path": "widget/list.go",
+    "symbol": "NewListItem",
+    "line": 44,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "b257d71b93f3c2b3c989d388dc97c508400879f85b4450a0155c14e2d3398446",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/list.go#L44"
+  },
+  {
+    "path": "widget/list.go",
+    "symbol": "ListItem.Update",
+    "line": 100,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "b257d71b93f3c2b3c989d388dc97c508400879f85b4450a0155c14e2d3398446",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/list.go#L100"
+  },
+  {
+    "path": "widget/scroll.go",
+    "symbol": "NewScroll",
+    "line": 59,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/scroll.go#L59"
+  },
+  {
+    "path": "widget/scroll.go",
+    "symbol": "Scroll.wave",
+    "line": 150,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/scroll.go#L150"
+  },
+  {
+    "path": "widget/scroll.go",
+    "symbol": "Scroll.Reveal",
+    "line": 215,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/scroll.go#L215"
+  },
+  {
+    "path": "widget/scroll.go",
+    "symbol": "Scroll.ArrowScroll",
+    "line": 251,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/scroll.go#L251"
+  },
+  {
+    "path": "widget/scroll.go",
+    "symbol": "Scroll.HandlePointer",
+    "line": 334,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/scroll.go#L334"
+  },
+  {
+    "path": "widget/scroll.go",
+    "symbol": "thumb",
+    "line": 401,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/scroll.go#L401"
+  },
+  {
+    "path": "widget/label.go",
+    "symbol": "NewLabel",
+    "line": 52,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "04bb234d6e7caccebafb0ba2e9ee47b00194121c363c4d15807b7248053e4069",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/label.go#L52"
+  },
+  {
+    "path": "widget/label.go",
+    "symbol": "Label.Update",
+    "line": 140,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "04bb234d6e7caccebafb0ba2e9ee47b00194121c363c4d15807b7248053e4069",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/label.go#L140"
+  },
+  {
+    "path": "widget/input.go",
+    "symbol": "NewInput",
+    "line": 26,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "bfbf380102c48a7b8a7c9dd2a9f23a562e5058146455e3609c6f2a6f92ee56f9",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/input.go#L26"
+  },
+  {
+    "path": "widget/input.go",
+    "symbol": "Input.report",
+    "line": 70,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "bfbf380102c48a7b8a7c9dd2a9f23a562e5058146455e3609c6f2a6f92ee56f9",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/input.go#L70"
+  },
+  {
+    "path": "widget/keyboard.go",
+    "symbol": "SoftKeyboard.Open",
+    "line": 40,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "c4365226bc4a8017f05e53193044ff9f59ab9df0c72dd60c72bd5da14602b97c",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/keyboard.go#L40"
+  },
+  {
+    "path": "widget/keyboard.go",
+    "symbol": "SoftKeyboard.press",
+    "line": 100,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "c4365226bc4a8017f05e53193044ff9f59ab9df0c72dd60c72bd5da14602b97c",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/keyboard.go#L100"
+  },
+  {
+    "path": "widget/drawer.go",
+    "symbol": "NewDrawer",
+    "line": 27,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "889c48dd6a094364043bf055be2d7ee571ccf2d016fe7629e9791a4b9cae3763",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/drawer.go#L27"
+  },
+  {
+    "path": "widget/dialog.go",
+    "symbol": "NewDialog",
+    "line": 16,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "25b96cb7f5e150bf15d2e9f471ae672aeef0741737301dabf83178a27bd2e9e6",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/dialog.go#L16"
+  },
+  {
+    "path": "widget/dialog.go",
+    "symbol": "Toast",
+    "line": 66,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "25b96cb7f5e150bf15d2e9f471ae672aeef0741737301dabf83178a27bd2e9e6",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/dialog.go#L66"
+  },
+  {
+    "path": "widget/dialog.go",
+    "symbol": "toast.Update",
+    "line": 79,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "25b96cb7f5e150bf15d2e9f471ae672aeef0741737301dabf83178a27bd2e9e6",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/dialog.go#L79"
+  },
+  {
+    "path": "ui/theme.go",
+    "symbol": "theme.Background",
+    "line": 36,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L36"
+  },
+  {
+    "path": "ui/theme.go",
+    "symbol": "theme.Foreground",
+    "line": 37,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L37"
+  },
+  {
+    "path": "ui/theme.go",
+    "symbol": "theme.Muted",
+    "line": 39,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L39"
+  },
+  {
+    "path": "ui/theme.go",
+    "symbol": "theme.Accent",
+    "line": 38,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L38"
+  },
+  {
+    "path": "ui/theme.go",
+    "symbol": "theme.Font",
+    "line": 40,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L40"
+  },
+  {
+    "path": "ui/theme.go",
+    "symbol": "theme.SmallFont",
+    "line": 41,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L41"
+  },
+  {
+    "path": "ui/theme.go",
+    "symbol": "theme.Radius",
+    "line": 42,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L42"
+  },
+  {
+    "path": "ui/theme.go",
+    "symbol": "theme.RowPadding",
+    "line": 44,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L44"
+  },
+  {
+    "path": "ui/theme.go",
+    "symbol": "theme.ButtonPadding",
+    "line": 45,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L45"
+  },
+  {
+    "path": "ui/theme.go",
+    "symbol": "theme.Gap",
+    "line": 46,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L46"
+  },
+  {
+    "path": "ui/theme.go",
+    "symbol": "theme.PanelPadding",
+    "line": 47,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L47"
+  },
+  {
+    "path": "gfx/gfx.go",
+    "symbol": "gfx.Black",
+    "line": 12,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "e2a8b8bd242c786ddb6e474ba5ed50e7429f66086fb6bfa3febe99ea2f76895e",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/gfx/gfx.go#L12"
+  },
+  {
+    "path": "gfx/gfx.go",
+    "symbol": "gfx.White",
+    "line": 13,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "e2a8b8bd242c786ddb6e474ba5ed50e7429f66086fb6bfa3febe99ea2f76895e",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/gfx/gfx.go#L13"
+  },
+  {
+    "path": "anim/spring.go",
+    "symbol": "Default.Response",
+    "line": 32,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/spring.go#L32"
+  },
+  {
+    "path": "anim/spring.go",
+    "symbol": "Default.Damping",
+    "line": 32,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/spring.go#L32"
+  },
+  {
+    "path": "anim/spring.go",
+    "symbol": "Smooth.Response",
+    "line": 34,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/spring.go#L34"
+  },
+  {
+    "path": "anim/spring.go",
+    "symbol": "Smooth.Damping",
+    "line": 34,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/spring.go#L34"
+  },
+  {
+    "path": "anim/spring.go",
+    "symbol": "Snappy.Response",
+    "line": 36,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/spring.go#L36"
+  },
+  {
+    "path": "anim/spring.go",
+    "symbol": "Snappy.Damping",
+    "line": 36,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/spring.go#L36"
+  },
+  {
+    "path": "anim/spring.go",
+    "symbol": "Bouncy.Response",
+    "line": 38,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/spring.go#L38"
+  },
+  {
+    "path": "anim/spring.go",
+    "symbol": "Bouncy.Damping",
+    "line": 38,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/spring.go#L38"
+  },
+  {
+    "path": "anim/spring.go",
+    "symbol": "Interactive.Response",
+    "line": 40,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/spring.go#L40"
+  },
+  {
+    "path": "anim/spring.go",
+    "symbol": "Interactive.Damping",
+    "line": 40,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/spring.go#L40"
+  },
+  {
+    "path": "ui/theme.go",
+    "symbol": "CursorRelease.Response",
+    "line": 58,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L58"
+  },
+  {
+    "path": "ui/theme.go",
+    "symbol": "CursorRelease.Damping",
+    "line": 58,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L58"
+  },
+  {
+    "path": "ui/theme.go",
+    "symbol": "CursorLeap.Response",
+    "line": 60,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L60"
+  },
+  {
+    "path": "ui/theme.go",
+    "symbol": "CursorLeap.Damping",
+    "line": 60,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L60"
+  },
+  {
+    "path": "ui/theme.go",
+    "symbol": "CursorLean.Response",
+    "line": 62,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L62"
+  },
+  {
+    "path": "ui/theme.go",
+    "symbol": "CursorLean.Damping",
+    "line": 62,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L62"
+  },
+  {
+    "path": "widget/chip.go",
+    "symbol": "ChipSpring.Response",
+    "line": 20,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L20"
+  },
+  {
+    "path": "widget/chip.go",
+    "symbol": "ChipSpring.Damping",
+    "line": 20,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L20"
+  },
+  {
+    "path": "ui/theme.go",
+    "symbol": "CursorLead.Response",
+    "line": 54,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L54"
+  },
+  {
+    "path": "ui/theme.go",
+    "symbol": "CursorTrail.Response",
+    "line": 55,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L55"
+  },
+  {
+    "path": "ui/cursor.go",
+    "symbol": "pressDepth",
+    "line": 14,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L14"
+  },
+  {
+    "path": "ui/cursor.go",
+    "symbol": "leapHeight",
+    "line": 16,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L16"
+  },
+  {
+    "path": "ui/cursor.go",
+    "symbol": "leapGrow",
+    "line": 17,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L17"
+  },
+  {
+    "path": "ui/cursor.go",
+    "symbol": "leanFactor",
+    "line": 19,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L19"
+  },
+  {
+    "path": "ui/cursor.go",
+    "symbol": "leanMax",
+    "line": 20,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L20"
+  },
+  {
+    "path": "ui/input.go",
+    "symbol": "dragSlop",
+    "line": 82,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "6d146a375c868c33256712d649769580ff9a3fad27ddb9f8182d200fb4696da7",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/input.go#L82"
+  },
+  {
+    "path": "ui/layers.go",
+    "symbol": "popupMargin",
+    "line": 28,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L28"
+  },
+  {
+    "path": "ui/layers.go",
+    "symbol": "backPeek",
+    "line": 31,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L31"
+  },
+  {
+    "path": "ui/layers.go",
+    "symbol": "backNudge",
+    "line": 33,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L33"
+  },
+  {
+    "path": "widget/scroll.go",
+    "symbol": "scrollStep",
+    "line": 19,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/scroll.go#L19"
+  },
+  {
+    "path": "widget/scroll.go",
+    "symbol": "revealMargin",
+    "line": 20,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/scroll.go#L20"
+  },
+  {
+    "path": "widget/scroll.go",
+    "symbol": "flingFactor",
+    "line": 22,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/scroll.go#L22"
+  },
+  {
+    "path": "widget/scroll.go",
+    "symbol": "waveSteps",
+    "line": 24,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/scroll.go#L24"
+  },
+  {
+    "path": "anim/spring.go",
+    "symbol": "RubberBandCoefficient",
+    "line": 47,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/spring.go#L47"
+  },
+  {
+    "path": "widget/control.go",
+    "symbol": "loadingDelay",
+    "line": 27,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/control.go#L27"
+  },
+  {
+    "path": "widget/button.go",
+    "symbol": "resultHold",
+    "line": 22,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "c261fc27991f6b85951d04bb10108553308b03046737b65bb656e0aaeab44158",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/button.go#L22"
+  },
+  {
+    "path": "widget/toggle.go",
+    "symbol": "markSize",
+    "line": 9,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "d4ebf63cc9d0fbea9f188eba91ab346069099b421a93295364568da6c17afef6",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/toggle.go#L9"
+  },
+  {
+    "path": "widget/chip.go",
+    "symbol": "chipBarH",
+    "line": 10,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L10"
+  },
+  {
+    "path": "widget/chip.go",
+    "symbol": "chipGrow",
+    "line": 12,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L12"
+  },
+  {
+    "path": "widget/chip.go",
+    "symbol": "chipStagger",
+    "line": 15,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L15"
+  },
+  {
+    "path": "widget/dialog.go",
+    "symbol": "toastHold",
+    "line": 53,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "25b96cb7f5e150bf15d2e9f471ae672aeef0741737301dabf83178a27bd2e9e6",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/dialog.go#L53"
+  },
+  {
+    "path": "widget/label.go",
+    "symbol": "marqueeSpeed",
+    "line": 22,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "04bb234d6e7caccebafb0ba2e9ee47b00194121c363c4d15807b7248053e4069",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/label.go#L22"
+  },
+  {
+    "path": "widget/label.go",
+    "symbol": "marqueePause",
+    "line": 23,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "04bb234d6e7caccebafb0ba2e9ee47b00194121c363c4d15807b7248053e4069",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/label.go#L23"
+  },
+  {
+    "path": "widget/label.go",
+    "symbol": "marqueeGap",
+    "line": 24,
+    "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+    "sha256": "04bb234d6e7caccebafb0ba2e9ee47b00194121c363c4d15807b7248053e4069",
+    "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/label.go#L24"
+  }
+]

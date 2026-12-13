@@ -1,4 +1,4 @@
-# 主滑块平移与 Free 文字变色
+# 主滑块平移与 Free 文字变色（5612）
 
 ID：`smooth-option-switcher.animation.primary-glide` · source-verified · 无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。
 
@@ -15,3 +15,5 @@ ID：`smooth-option-switcher.animation.primary-glide` · source-verified · 无�
 参数为 null 的字段不可补成框架默认数值。
 
 [运行证据](../../references/browser-checks.md) · [独立示例](../primary-glide/examples/README.md)
+
+[交互 HTML 演示](examples/switcher.html) · [范围与验证](examples/example.json)

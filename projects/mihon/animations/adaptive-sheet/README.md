@@ -1,4 +1,4 @@
-# 自适应面板锚点进出
+# 自适应面板锚点进出（2611）
 
 ID：`mihon.animation.adaptive-sheet` · source-verified · 原项目未运行
 
@@ -13,3 +13,5 @@ ID：`mihon.animation.adaptive-sheet` · source-verified · 原项目未运行
 - [固定版本源码](source-reference.md)
 
 参数为 null 的字段不可补成框架默认数值。没有实录预览。
+
+[交互 HTML 演示](../../components/adaptive-sheet/examples/demo.html) · [范围与验证](../../components/adaptive-sheet/examples/example.json)

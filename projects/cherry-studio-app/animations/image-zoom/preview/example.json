@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "cherry-studio-app",
+  "animation_id": "cherry-studio-app.animation.image-zoom",
+  "id": "cherry-studio-app.example.motion-image-zoom",
+  "name": "图片捏合/双击缩放（1613）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+  "upstream_license": "AGPL-3.0",
+  "scope": "双击图案的任意位置放大或复位，也可以点下方按钮。",
+  "differences": "独立 Web 重写。仅演示双击和触点偏移。240 ms 为示例值，未实现完整捏合与图片解码。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 放大与双击复位",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "src/frontend/components/ArtifactPreview/components/ArtifactImageViewer/ZoomableImage.tsx",
+      "symbol": "export function ZoomableImage",
+      "line": 17,
+      "commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "sha256": "7c64f671a314517ddb7ec38917c85eb22b877a040505d4f042b006e6483ff016",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/src/frontend/components/ArtifactPreview/components/ArtifactImageViewer/ZoomableImage.tsx#L17"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "project": "lilt",
+  "component_id": "lilt.component.button",
+  "id": "lilt.example.component-button",
+  "name": "长按确认 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+  "upstream_repository": "https://github.com/chhongzh/lilt",
+  "upstream_license": "MIT",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "widget/button.go",
+      "symbol": "NewButton",
+      "line": 48,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c261fc27991f6b85951d04bb10108553308b03046737b65bb656e0aaeab44158",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/button.go#L48"
+    },
+    {
+      "path": "widget/button.go",
+      "symbol": "Button.Update",
+      "line": 130,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c261fc27991f6b85951d04bb10108553308b03046737b65bb656e0aaeab44158",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/button.go#L130"
+    },
+    {
+      "path": "widget/button.go",
+      "symbol": "Button.done",
+      "line": 105,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c261fc27991f6b85951d04bb10108553308b03046737b65bb656e0aaeab44158",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/button.go#L105"
+    },
+    {
+      "path": "widget/button.go",
+      "symbol": "Button.CursorShape",
+      "line": 163,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c261fc27991f6b85951d04bb10108553308b03046737b65bb656e0aaeab44158",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/button.go#L163"
+    },
+    {
+      "path": "widget/options.go",
+      "symbol": "HoldToConfirm",
+      "line": 60,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "62a96a8f8e7284aee72f1ef9fabfb24beb415173c418b5c82630ddca0478aa71",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/options.go#L60"
+    },
+    {
+      "path": "widget/control.go",
+      "symbol": "Control.run",
+      "line": 81,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/control.go#L81"
+    },
+    {
+      "path": "widget/control.go",
+      "symbol": "drawDots",
+      "line": 184,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/control.go#L184"
+    },
+    {
+      "path": "widget/control.go",
+      "symbol": "shake",
+      "line": 171,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/control.go#L171"
+    },
+    {
+      "path": "ui/theme.go",
+      "symbol": "CurrentTheme",
+      "line": 35,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L35"
+    },
+    {
+      "path": "ui/input.go",
+      "symbol": "inputManager.pointer",
+      "line": 252,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "6d146a375c868c33256712d649769580ff9a3fad27ddb9f8182d200fb4696da7",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/input.go#L252"
+    },
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.pressed",
+      "line": 52,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L52"
+    }
+  ],
+  "scope": "按住 Save 或空格，观察白色区域退去。提前松开可以取消。",
+  "differences": "黑色屏内为独立 Web 行为演示。外壳和屏外操作为演示辅助。按 128 × 64 等比放大，系统字体替代位图字体，浏览器计时、焦点与减少动态策略仅用于示例。长按门槛 700 ms 和模拟请求 800 ms 为演示值。用反色覆盖近似焦点裁切，未还原跨层跃迁。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。按住空格提前释放取消、达到长按门槛、延迟等待与成功提示",
+  "runtime_evidence": "component-validation.json"
+}

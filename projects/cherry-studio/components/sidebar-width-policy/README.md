@@ -1,4 +1,4 @@
-# 应用Sidebar宽度策略
+# 应用Sidebar宽度策略（3104）
 
 `cherry-studio.component.sidebar-width-policy` · source-verified · runtime unverified
 

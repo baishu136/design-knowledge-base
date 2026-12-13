@@ -15,6 +15,10 @@
       "manifest_path": "projects/droiddeck/manifest.json"
     },
     {
+      "id": "lilt",
+      "manifest_path": "projects/lilt/manifest.json"
+    },
+    {
       "id": "mihon",
       "manifest_path": "projects/mihon/manifest.json"
     },
@@ -67,7 +71,7 @@
       "id": "cherry-studio.animation.composer-dock",
       "project": "cherry-studio",
       "resource_type": "animation",
-      "name": "输入框归位反馈",
+      "name": "输入框归位反馈（3611）",
       "description": "home→docked输入框向下18px、scale.985→1、opacity.98→1。",
       "keywords": [
         "输入框归位反馈",
@@ -76,7 +80,8 @@
         "studio",
         "animation",
         "composer",
-        "dock"
+        "dock",
+        "3611"
       ],
       "platforms": [
         "Windows",
@@ -93,8 +98,12 @@
       ],
       "doc_path": "projects/cherry-studio/animations/composer-dock/README.md",
       "spec_path": "projects/cherry-studio/animations/composer-dock/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/cherry-studio/animations/composer-dock/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio.example.motion-composer-dock"
+      ],
       "license": "AGPL-3.0",
       "verification": [
         "source-verified"
@@ -104,13 +113,15 @@
         "projects/cherry-studio/animations/composer-dock/README.md",
         "projects/cherry-studio/animations/composer-dock/source-reference.md",
         "projects/cherry-studio/animations/composer-dock/spec.json"
-      ]
+      ],
+      "code": "3611",
+      "preview_path": "projects/cherry-studio/animations/composer-dock/preview/demo.html"
     },
     {
       "id": "cherry-studio.animation.dialog",
       "project": "cherry-studio",
       "resource_type": "animation",
-      "name": "Dialog内容与遮罩",
+      "name": "Dialog内容与遮罩（3612）",
       "description": "遮罩淡入220ms，内容淡入并自下方进入260ms；两者退出200ms。",
       "keywords": [
         "Dialog内容与遮罩",
@@ -118,7 +129,8 @@
         "cherry",
         "studio",
         "animation",
-        "dialog"
+        "dialog",
+        "3612"
       ],
       "platforms": [
         "Windows",
@@ -135,8 +147,13 @@
       ],
       "doc_path": "projects/cherry-studio/animations/dialog/README.md",
       "spec_path": "projects/cherry-studio/animations/dialog/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/cherry-studio/components/dialog/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio.component.dialog",
+        "cherry-studio.example.component-dialog"
+      ],
       "license": "AGPL-3.0",
       "verification": [
         "source-verified"
@@ -146,13 +163,15 @@
         "projects/cherry-studio/animations/dialog/README.md",
         "projects/cherry-studio/animations/dialog/source-reference.md",
         "projects/cherry-studio/animations/dialog/spec.json"
-      ]
+      ],
+      "code": "3612",
+      "preview_path": "projects/cherry-studio/components/dialog/examples/demo.html"
     },
     {
       "id": "cherry-studio.animation.heatmap-entry",
       "project": "cherry-studio",
       "resource_type": "animation",
-      "name": "用量格子入场",
+      "name": "用量格子入场（3613）",
       "description": "格子从.7倍透明进入至正常尺寸。",
       "keywords": [
         "用量格子入场",
@@ -161,7 +180,8 @@
         "studio",
         "animation",
         "heatmap",
-        "entry"
+        "entry",
+        "3613"
       ],
       "platforms": [
         "Windows",
@@ -178,8 +198,12 @@
       ],
       "doc_path": "projects/cherry-studio/animations/heatmap-entry/README.md",
       "spec_path": "projects/cherry-studio/animations/heatmap-entry/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/cherry-studio/animations/heatmap-entry/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio.example.motion-heatmap-entry"
+      ],
       "license": "AGPL-3.0",
       "verification": [
         "source-verified"
@@ -189,13 +213,15 @@
         "projects/cherry-studio/animations/heatmap-entry/README.md",
         "projects/cherry-studio/animations/heatmap-entry/source-reference.md",
         "projects/cherry-studio/animations/heatmap-entry/spec.json"
-      ]
+      ],
+      "code": "3613",
+      "preview_path": "projects/cherry-studio/animations/heatmap-entry/preview/demo.html"
     },
     {
       "id": "cherry-studio.animation.resource-pane",
       "project": "cherry-studio",
       "resource_type": "animation",
-      "name": "资源栏宽度展开",
+      "name": "资源栏宽度展开（3614）",
       "description": "侧栏width0→目标宽并淡入，拖动时即时跟随。",
       "keywords": [
         "资源栏宽度展开",
@@ -204,7 +230,8 @@
         "studio",
         "animation",
         "resource",
-        "pane"
+        "pane",
+        "3614"
       ],
       "platforms": [
         "Windows",
@@ -221,8 +248,13 @@
       ],
       "doc_path": "projects/cherry-studio/animations/resource-pane/README.md",
       "spec_path": "projects/cherry-studio/animations/resource-pane/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/cherry-studio/components/resource-pane/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio.component.resource-pane",
+        "cherry-studio.example.component-resource-pane"
+      ],
       "license": "AGPL-3.0",
       "verification": [
         "source-verified"
@@ -232,13 +264,15 @@
         "projects/cherry-studio/animations/resource-pane/README.md",
         "projects/cherry-studio/animations/resource-pane/source-reference.md",
         "projects/cherry-studio/animations/resource-pane/spec.json"
-      ]
+      ],
+      "code": "3614",
+      "preview_path": "projects/cherry-studio/components/resource-pane/examples/demo.html"
     },
     {
       "id": "cherry-studio.animation.selector-shell",
       "project": "cherry-studio",
       "resource_type": "animation",
-      "name": "方向感知选择浮层",
+      "name": "方向感知选择浮层（3615）",
       "description": "按浮层所在侧偏移半rem并从.95放大，外层同步fade；关闭缩小。",
       "keywords": [
         "方向感知选择浮层",
@@ -247,7 +281,8 @@
         "studio",
         "animation",
         "selector",
-        "shell"
+        "shell",
+        "3615"
       ],
       "platforms": [
         "Windows",
@@ -266,9 +301,12 @@
       "spec_path": "projects/cherry-studio/animations/selector-shell/spec.json",
       "example_paths": [
         "projects/cherry-studio/animations/selector-shell/examples/selector.css",
-        "projects/cherry-studio/animations/selector-shell/examples/SelectorPanel.tsx"
+        "projects/cherry-studio/animations/selector-shell/examples/SelectorPanel.tsx",
+        "projects/cherry-studio/animations/selector-shell/preview/demo.html"
       ],
-      "related_resource_ids": [],
+      "related_resource_ids": [
+        "cherry-studio.example.motion-selector-shell"
+      ],
       "license": "AGPL-3.0",
       "verification": [
         "source-verified"
@@ -278,13 +316,15 @@
         "projects/cherry-studio/animations/selector-shell/README.md",
         "projects/cherry-studio/animations/selector-shell/source-reference.md",
         "projects/cherry-studio/animations/selector-shell/spec.json"
-      ]
+      ],
+      "code": "3615",
+      "preview_path": "projects/cherry-studio/animations/selector-shell/preview/demo.html"
     },
     {
       "id": "cherry-studio.animation.smooth-scroll",
       "project": "cherry-studio",
       "resource_type": "animation",
-      "name": "可取消的阅读定位滚动",
+      "name": "可取消的阅读定位滚动（3616）",
       "description": "显式导航平滑追近每帧重新采样的目标偏移，最后吸附准确位置。",
       "keywords": [
         "可取消的阅读定位滚动",
@@ -293,7 +333,8 @@
         "studio",
         "animation",
         "smooth",
-        "scroll"
+        "scroll",
+        "3616"
       ],
       "platforms": [
         "Windows",
@@ -311,9 +352,12 @@
       "doc_path": "projects/cherry-studio/animations/smooth-scroll/README.md",
       "spec_path": "projects/cherry-studio/animations/smooth-scroll/spec.json",
       "example_paths": [
-        "projects/cherry-studio/animations/smooth-scroll/examples/controller.mjs"
+        "projects/cherry-studio/animations/smooth-scroll/examples/controller.mjs",
+        "projects/cherry-studio/animations/smooth-scroll/preview/demo.html"
       ],
-      "related_resource_ids": [],
+      "related_resource_ids": [
+        "cherry-studio.example.motion-smooth-scroll"
+      ],
       "license": "AGPL-3.0",
       "verification": [
         "source-verified"
@@ -323,13 +367,15 @@
         "projects/cherry-studio/animations/smooth-scroll/README.md",
         "projects/cherry-studio/animations/smooth-scroll/source-reference.md",
         "projects/cherry-studio/animations/smooth-scroll/spec.json"
-      ]
+      ],
+      "code": "3616",
+      "preview_path": "projects/cherry-studio/animations/smooth-scroll/preview/demo.html"
     },
     {
       "id": "cherry-studio.animation.text-shimmer",
       "project": "cherry-studio",
       "resource_type": "animation",
-      "name": "文字流光等待态",
+      "name": "文字流光等待态（3617）",
       "description": "前景色渐变背景在裁成文字的区域移动，连续3秒循环。",
       "keywords": [
         "文字流光等待态",
@@ -338,7 +384,8 @@
         "studio",
         "animation",
         "text",
-        "shimmer"
+        "shimmer",
+        "3617"
       ],
       "platforms": [
         "Windows",
@@ -355,8 +402,12 @@
       ],
       "doc_path": "projects/cherry-studio/animations/text-shimmer/README.md",
       "spec_path": "projects/cherry-studio/animations/text-shimmer/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/cherry-studio/animations/text-shimmer/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio.example.motion-text-shimmer"
+      ],
       "license": "AGPL-3.0",
       "verification": [
         "source-verified"
@@ -366,13 +417,15 @@
         "projects/cherry-studio/animations/text-shimmer/README.md",
         "projects/cherry-studio/animations/text-shimmer/source-reference.md",
         "projects/cherry-studio/animations/text-shimmer/spec.json"
-      ]
+      ],
+      "code": "3617",
+      "preview_path": "projects/cherry-studio/animations/text-shimmer/preview/demo.html"
     },
     {
       "id": "cherry-studio.component.button",
       "project": "cherry-studio",
       "resource_type": "component",
-      "name": "Shadcn Button",
+      "name": "Shadcn Button（3101）",
       "description": "桌面工具栏和表单动作",
       "keywords": [
         "Shadcn Button",
@@ -380,7 +433,8 @@
         "cherry",
         "studio",
         "component",
-        "button"
+        "button",
+        "3101"
       ],
       "platforms": [
         "Windows",
@@ -410,13 +464,15 @@
       "documents": [
         "projects/cherry-studio/components/button/README.md",
         "projects/cherry-studio/components/button/spec.json"
-      ]
+      ],
+      "code": "3101",
+      "preview_path": "projects/cherry-studio/components/button/examples/demo.html"
     },
     {
       "id": "cherry-studio.component.dialog",
       "project": "cherry-studio",
       "resource_type": "component",
-      "name": "Radix Dialog",
+      "name": "Radix Dialog（3102）",
       "description": "模态窗口与嵌套交互层",
       "keywords": [
         "Radix Dialog",
@@ -424,7 +480,8 @@
         "cherry",
         "studio",
         "component",
-        "dialog"
+        "dialog",
+        "3102"
       ],
       "platforms": [
         "Windows",
@@ -455,13 +512,15 @@
       "documents": [
         "projects/cherry-studio/components/dialog/README.md",
         "projects/cherry-studio/components/dialog/spec.json"
-      ]
+      ],
+      "code": "3102",
+      "preview_path": "projects/cherry-studio/components/dialog/examples/demo.html"
     },
     {
       "id": "cherry-studio.component.resource-pane",
       "project": "cherry-studio",
       "resource_type": "component",
-      "name": "PageSidebar",
+      "name": "PageSidebar（3103）",
       "description": "聊天资源/会话列表栏",
       "keywords": [
         "PageSidebar",
@@ -470,7 +529,8 @@
         "studio",
         "component",
         "resource",
-        "pane"
+        "pane",
+        "3103"
       ],
       "platforms": [
         "Windows",
@@ -501,13 +561,15 @@
       "documents": [
         "projects/cherry-studio/components/resource-pane/README.md",
         "projects/cherry-studio/components/resource-pane/spec.json"
-      ]
+      ],
+      "code": "3103",
+      "preview_path": "projects/cherry-studio/components/resource-pane/examples/demo.html"
     },
     {
       "id": "cherry-studio.component.sidebar-width-policy",
       "project": "cherry-studio",
       "resource_type": "component",
-      "name": "应用Sidebar宽度策略",
+      "name": "应用Sidebar宽度策略（3104）",
       "description": "导航栏hidden/icon/full三态",
       "keywords": [
         "应用Sidebar宽度策略",
@@ -517,7 +579,8 @@
         "component",
         "sidebar",
         "width",
-        "policy"
+        "policy",
+        "3104"
       ],
       "platforms": [
         "Windows",
@@ -547,7 +610,9 @@
       "documents": [
         "projects/cherry-studio/components/sidebar-width-policy/README.md",
         "projects/cherry-studio/components/sidebar-width-policy/spec.json"
-      ]
+      ],
+      "code": "3104",
+      "preview_path": "projects/cherry-studio/components/sidebar-width-policy/examples/demo.html"
     },
     {
       "id": "cherry-studio.example.selector-panel",
@@ -1551,7 +1616,7 @@
       "id": "cherry-studio-app.animation.effort-slider",
       "project": "cherry-studio-app",
       "resource_type": "animation",
-      "name": "离散滑杆磁吸",
+      "name": "离散滑杆磁吸（1611）",
       "description": "拖动跟手并靠近档位磁吸；释放200ms无回弹吸附。",
       "keywords": [
         "离散滑杆磁吸",
@@ -1561,7 +1626,8 @@
         "app",
         "animation",
         "effort",
-        "slider"
+        "slider",
+        "1611"
       ],
       "platforms": [
         "iOS",
@@ -1579,9 +1645,12 @@
       "doc_path": "projects/cherry-studio-app/animations/effort-slider/README.md",
       "spec_path": "projects/cherry-studio-app/animations/effort-slider/spec.json",
       "example_paths": [
-        "projects/cherry-studio-app/animations/effort-slider/examples/SnapMarker.tsx"
+        "projects/cherry-studio-app/animations/effort-slider/examples/SnapMarker.tsx",
+        "projects/cherry-studio-app/animations/effort-slider/preview/demo.html"
       ],
-      "related_resource_ids": [],
+      "related_resource_ids": [
+        "cherry-studio-app.example.motion-effort-slider"
+      ],
       "license": "AGPL-3.0",
       "verification": [
         "source-verified"
@@ -1591,13 +1660,15 @@
         "projects/cherry-studio-app/animations/effort-slider/README.md",
         "projects/cherry-studio-app/animations/effort-slider/source-reference.md",
         "projects/cherry-studio-app/animations/effort-slider/spec.json"
-      ]
+      ],
+      "code": "1611",
+      "preview_path": "projects/cherry-studio-app/animations/effort-slider/preview/demo.html"
     },
     {
       "id": "cherry-studio-app.animation.foil-loader",
       "project": "cherry-studio-app",
       "resource_type": "animation",
-      "name": "图片生成珠光 Shader",
+      "name": "图片生成珠光 Shader（1612）",
       "description": "珠光底上白色光带斜向扫过，显露光谱细纹与闪点，每2.4秒循环。",
       "keywords": [
         "图片生成珠光 Shader",
@@ -1607,7 +1678,8 @@
         "app",
         "animation",
         "foil",
-        "loader"
+        "loader",
+        "1612"
       ],
       "platforms": [
         "iOS",
@@ -1625,9 +1697,12 @@
       "doc_path": "projects/cherry-studio-app/animations/foil-loader/README.md",
       "spec_path": "projects/cherry-studio-app/animations/foil-loader/spec.json",
       "example_paths": [
-        "projects/cherry-studio-app/animations/foil-loader/examples/clock.mjs"
+        "projects/cherry-studio-app/animations/foil-loader/examples/clock.mjs",
+        "projects/cherry-studio-app/animations/foil-loader/preview/demo.html"
       ],
-      "related_resource_ids": [],
+      "related_resource_ids": [
+        "cherry-studio-app.example.motion-foil-loader"
+      ],
       "license": "AGPL-3.0",
       "verification": [
         "source-verified"
@@ -1637,13 +1712,15 @@
         "projects/cherry-studio-app/animations/foil-loader/README.md",
         "projects/cherry-studio-app/animations/foil-loader/source-reference.md",
         "projects/cherry-studio-app/animations/foil-loader/spec.json"
-      ]
+      ],
+      "code": "1612",
+      "preview_path": "projects/cherry-studio-app/animations/foil-loader/preview/demo.html"
     },
     {
       "id": "cherry-studio-app.animation.image-zoom",
       "project": "cherry-studio-app",
       "resource_type": "animation",
-      "name": "图片捏合/双击缩放",
+      "name": "图片捏合/双击缩放（1613）",
       "description": "居中变换；双击以触点偏移为目标缩至2.5倍，再双击复位。",
       "keywords": [
         "图片捏合/双击缩放",
@@ -1653,7 +1730,8 @@
         "app",
         "animation",
         "image",
-        "zoom"
+        "zoom",
+        "1613"
       ],
       "platforms": [
         "iOS",
@@ -1670,8 +1748,12 @@
       ],
       "doc_path": "projects/cherry-studio-app/animations/image-zoom/README.md",
       "spec_path": "projects/cherry-studio-app/animations/image-zoom/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/cherry-studio-app/animations/image-zoom/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio-app.example.motion-image-zoom"
+      ],
       "license": "AGPL-3.0",
       "verification": [
         "source-verified"
@@ -1681,13 +1763,15 @@
         "projects/cherry-studio-app/animations/image-zoom/README.md",
         "projects/cherry-studio-app/animations/image-zoom/source-reference.md",
         "projects/cherry-studio-app/animations/image-zoom/spec.json"
-      ]
+      ],
+      "code": "1613",
+      "preview_path": "projects/cherry-studio-app/animations/image-zoom/preview/demo.html"
     },
     {
       "id": "cherry-studio-app.animation.menu-panel",
       "project": "cherry-studio-app",
       "resource_type": "animation",
-      "name": "可中断展开菜单",
+      "name": "可中断展开菜单（1614）",
       "description": "32点外壳展开至测量尺寸；内容右移40→0、.97→1、blur2→0，并淡入。",
       "keywords": [
         "可中断展开菜单",
@@ -1697,7 +1781,8 @@
         "app",
         "animation",
         "menu",
-        "panel"
+        "panel",
+        "1614"
       ],
       "platforms": [
         "iOS",
@@ -1715,9 +1800,13 @@
       "doc_path": "projects/cherry-studio-app/animations/menu-panel/README.md",
       "spec_path": "projects/cherry-studio-app/animations/menu-panel/spec.json",
       "example_paths": [
-        "projects/cherry-studio-app/animations/menu-panel/examples/MenuSurface.tsx"
+        "projects/cherry-studio-app/animations/menu-panel/examples/MenuSurface.tsx",
+        "projects/cherry-studio-app/components/menu/examples/demo.html"
       ],
-      "related_resource_ids": [],
+      "related_resource_ids": [
+        "cherry-studio-app.component.menu",
+        "cherry-studio-app.example.component-menu"
+      ],
       "license": "AGPL-3.0",
       "verification": [
         "source-verified"
@@ -1727,13 +1816,15 @@
         "projects/cherry-studio-app/animations/menu-panel/README.md",
         "projects/cherry-studio-app/animations/menu-panel/source-reference.md",
         "projects/cherry-studio-app/animations/menu-panel/spec.json"
-      ]
+      ],
+      "code": "1614",
+      "preview_path": "projects/cherry-studio-app/components/menu/examples/demo.html"
     },
     {
       "id": "cherry-studio-app.animation.native-bottom-sheet",
       "project": "cherry-studio-app",
       "resource_type": "animation",
-      "name": "原生底部面板高度跟随",
+      "name": "原生底部面板高度跟随（1615）",
       "description": "原生面板在detent之间移动，JS外壳跟随native position更新可见高度。",
       "keywords": [
         "原生底部面板高度跟随",
@@ -1744,7 +1835,8 @@
         "animation",
         "native",
         "bottom",
-        "sheet"
+        "sheet",
+        "1615"
       ],
       "platforms": [
         "iOS",
@@ -1761,8 +1853,13 @@
       ],
       "doc_path": "projects/cherry-studio-app/animations/native-bottom-sheet/README.md",
       "spec_path": "projects/cherry-studio-app/animations/native-bottom-sheet/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/cherry-studio-app/components/bottom-sheet/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio-app.component.bottom-sheet",
+        "cherry-studio-app.example.component-bottom-sheet"
+      ],
       "license": "AGPL-3.0",
       "verification": [
         "source-verified"
@@ -1772,13 +1869,15 @@
         "projects/cherry-studio-app/animations/native-bottom-sheet/README.md",
         "projects/cherry-studio-app/animations/native-bottom-sheet/source-reference.md",
         "projects/cherry-studio-app/animations/native-bottom-sheet/spec.json"
-      ]
+      ],
+      "code": "1615",
+      "preview_path": "projects/cherry-studio-app/components/bottom-sheet/examples/demo.html"
     },
     {
       "id": "cherry-studio-app.animation.rotating-text",
       "project": "cherry-studio-app",
       "resource_type": "animation",
-      "name": "短语弹簧切换",
+      "name": "短语弹簧切换（1616）",
       "description": "短语上下8点位移和淡入淡出；方向可反转。",
       "keywords": [
         "短语弹簧切换",
@@ -1788,7 +1887,8 @@
         "app",
         "animation",
         "rotating",
-        "text"
+        "text",
+        "1616"
       ],
       "platforms": [
         "iOS",
@@ -1805,8 +1905,12 @@
       ],
       "doc_path": "projects/cherry-studio-app/animations/rotating-text/README.md",
       "spec_path": "projects/cherry-studio-app/animations/rotating-text/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/cherry-studio-app/animations/rotating-text/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio-app.example.motion-rotating-text"
+      ],
       "license": "AGPL-3.0",
       "verification": [
         "source-verified"
@@ -1816,13 +1920,15 @@
         "projects/cherry-studio-app/animations/rotating-text/README.md",
         "projects/cherry-studio-app/animations/rotating-text/source-reference.md",
         "projects/cherry-studio-app/animations/rotating-text/spec.json"
-      ]
+      ],
+      "code": "1616",
+      "preview_path": "projects/cherry-studio-app/animations/rotating-text/preview/demo.html"
     },
     {
       "id": "cherry-studio-app.component.bottom-sheet",
       "project": "cherry-studio-app",
       "resource_type": "component",
-      "name": "CherryUI BottomSheet",
+      "name": "CherryUI BottomSheet（1101）",
       "description": "统一移动面板壳",
       "keywords": [
         "CherryUI BottomSheet",
@@ -1832,7 +1938,8 @@
         "app",
         "component",
         "bottom",
-        "sheet"
+        "sheet",
+        "1101"
       ],
       "platforms": [
         "iOS",
@@ -1863,13 +1970,15 @@
       "documents": [
         "projects/cherry-studio-app/components/bottom-sheet/README.md",
         "projects/cherry-studio-app/components/bottom-sheet/spec.json"
-      ]
+      ],
+      "code": "1101",
+      "preview_path": "projects/cherry-studio-app/components/bottom-sheet/examples/demo.html"
     },
     {
       "id": "cherry-studio-app.component.button",
       "project": "cherry-studio-app",
       "resource_type": "component",
-      "name": "CherryUI Button",
+      "name": "CherryUI Button（1102）",
       "description": "动作按钮与文字/图标动作",
       "keywords": [
         "CherryUI Button",
@@ -1878,7 +1987,8 @@
         "studio",
         "app",
         "component",
-        "button"
+        "button",
+        "1102"
       ],
       "platforms": [
         "iOS",
@@ -1908,13 +2018,15 @@
       "documents": [
         "projects/cherry-studio-app/components/button/README.md",
         "projects/cherry-studio-app/components/button/spec.json"
-      ]
+      ],
+      "code": "1102",
+      "preview_path": "projects/cherry-studio-app/components/button/examples/demo.html"
     },
     {
       "id": "cherry-studio-app.component.menu",
       "project": "cherry-studio-app",
       "resource_type": "component",
-      "name": "MenuContent / MenuPanel",
+      "name": "MenuContent / MenuPanel（1103）",
       "description": "锚定操作、分组菜单及勾选项",
       "keywords": [
         "MenuContent / MenuPanel",
@@ -1923,7 +2035,8 @@
         "studio",
         "app",
         "component",
-        "menu"
+        "menu",
+        "1103"
       ],
       "platforms": [
         "iOS",
@@ -1954,13 +2067,15 @@
       "documents": [
         "projects/cherry-studio-app/components/menu/README.md",
         "projects/cherry-studio-app/components/menu/spec.json"
-      ]
+      ],
+      "code": "1103",
+      "preview_path": "projects/cherry-studio-app/components/menu/examples/demo.html"
     },
     {
       "id": "cherry-studio-app.component.sidebar-column",
       "project": "cherry-studio-app",
       "resource_type": "component",
-      "name": "自适应Sidebar列策略",
+      "name": "自适应Sidebar列策略（1104）",
       "description": "手机抽屉、宽窗常驻列与折叠屏布局",
       "keywords": [
         "自适应Sidebar列策略",
@@ -1970,7 +2085,8 @@
         "app",
         "component",
         "sidebar",
-        "column"
+        "column",
+        "1104"
       ],
       "platforms": [
         "iOS",
@@ -2000,13 +2116,15 @@
       "documents": [
         "projects/cherry-studio-app/components/sidebar-column/README.md",
         "projects/cherry-studio-app/components/sidebar-column/spec.json"
-      ]
+      ],
+      "code": "1104",
+      "preview_path": "projects/cherry-studio-app/components/sidebar-column/examples/demo.html"
     },
     {
       "id": "cherry-studio-app.component.switch",
       "project": "cherry-studio-app",
       "resource_type": "component",
-      "name": "SwitchControl（Android/Web）",
+      "name": "SwitchControl（Android/Web）（1105）",
       "description": "布尔偏好控制",
       "keywords": [
         "SwitchControl（Android/Web）",
@@ -2015,7 +2133,8 @@
         "studio",
         "app",
         "component",
-        "switch"
+        "switch",
+        "1105"
       ],
       "platforms": [
         "iOS",
@@ -2045,7 +2164,9 @@
       "documents": [
         "projects/cherry-studio-app/components/switch/README.md",
         "projects/cherry-studio-app/components/switch/spec.json"
-      ]
+      ],
+      "code": "1105",
+      "preview_path": "projects/cherry-studio-app/components/switch/examples/demo.html"
     },
     {
       "id": "cherry-studio-app.example.snap-marker",
@@ -3121,7 +3242,7 @@
       "id": "droiddeck.animation.button-press",
       "project": "droiddeck",
       "resource_type": "animation",
-      "name": "主按钮按压与高亮光晕",
+      "name": "主按钮按压与高亮光晕（4611）",
       "description": "按下缩至.955，hover/focus扩至1.02，阴影rest6→hot14dp。",
       "keywords": [
         "主按钮按压与高亮光晕",
@@ -3129,7 +3250,8 @@
         "droiddeck",
         "animation",
         "button",
-        "press"
+        "press",
+        "4611"
       ],
       "platforms": [
         "Android"
@@ -3144,8 +3266,13 @@
       ],
       "doc_path": "projects/droiddeck/animations/button-press/README.md",
       "spec_path": "projects/droiddeck/animations/button-press/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/droiddeck/components/primary-button/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.component.primary-button",
+        "droiddeck.example.component-primary-button"
+      ],
       "license": "GPL-3.0",
       "verification": [
         "source-verified"
@@ -3155,13 +3282,15 @@
         "projects/droiddeck/animations/button-press/README.md",
         "projects/droiddeck/animations/button-press/source-reference.md",
         "projects/droiddeck/animations/button-press/spec.json"
-      ]
+      ],
+      "code": "4611",
+      "preview_path": "projects/droiddeck/components/primary-button/examples/demo.html"
     },
     {
       "id": "droiddeck.animation.chip-glide",
       "project": "droiddeck",
       "resource_type": "animation",
-      "name": "标签选中背景的先后缘弹性",
+      "name": "标签选中背景的先后缘弹性（4612）",
       "description": "胶囊选中底沿索引方向拉长再收拢；纵横轴可切。",
       "keywords": [
         "标签选中背景的先后缘弹性",
@@ -3169,7 +3298,8 @@
         "droiddeck",
         "animation",
         "chip",
-        "glide"
+        "glide",
+        "4612"
       ],
       "platforms": [
         "Android"
@@ -3184,8 +3314,12 @@
       ],
       "doc_path": "projects/droiddeck/animations/chip-glide/README.md",
       "spec_path": "projects/droiddeck/animations/chip-glide/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/droiddeck/animations/chip-glide/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.example.motion-chip-glide"
+      ],
       "license": "GPL-3.0",
       "verification": [
         "source-verified"
@@ -3195,13 +3329,15 @@
         "projects/droiddeck/animations/chip-glide/README.md",
         "projects/droiddeck/animations/chip-glide/source-reference.md",
         "projects/droiddeck/animations/chip-glide/spec.json"
-      ]
+      ],
+      "code": "4612",
+      "preview_path": "projects/droiddeck/animations/chip-glide/preview/demo.html"
     },
     {
       "id": "droiddeck.animation.focus-glide",
       "project": "droiddeck",
       "resource_type": "animation",
-      "name": "保留速度的焦点环追随",
+      "name": "保留速度的焦点环追随（4613）",
       "description": "四边分别追逐新控件，前缘先走、尾缘延后；远距离可收成圆点再展开。",
       "keywords": [
         "保留速度的焦点环追随",
@@ -3209,7 +3345,8 @@
         "droiddeck",
         "animation",
         "focus",
-        "glide"
+        "glide",
+        "4613"
       ],
       "platforms": [
         "Android"
@@ -3225,9 +3362,13 @@
       "doc_path": "projects/droiddeck/animations/focus-glide/README.md",
       "spec_path": "projects/droiddeck/animations/focus-glide/spec.json",
       "example_paths": [
-        "projects/droiddeck/animations/focus-glide/examples/spring.mjs"
+        "projects/droiddeck/animations/focus-glide/examples/spring.mjs",
+        "projects/droiddeck/components/focus-host/examples/demo.html"
       ],
-      "related_resource_ids": [],
+      "related_resource_ids": [
+        "droiddeck.component.focus-host",
+        "droiddeck.example.component-focus-host"
+      ],
       "license": "GPL-3.0",
       "verification": [
         "source-verified"
@@ -3237,13 +3378,15 @@
         "projects/droiddeck/animations/focus-glide/README.md",
         "projects/droiddeck/animations/focus-glide/source-reference.md",
         "projects/droiddeck/animations/focus-glide/spec.json"
-      ]
+      ],
+      "code": "4613",
+      "preview_path": "projects/droiddeck/components/focus-host/examples/demo.html"
     },
     {
       "id": "droiddeck.animation.inner-gamer",
       "project": "droiddeck",
       "resource_type": "animation",
-      "name": "量化更新的动态RGB主题",
+      "name": "量化更新的动态RGB主题（4614）",
       "description": "primary和secondary沿相差60度色环变化，整应用配色随之更新。",
       "keywords": [
         "量化更新的动态RGB主题",
@@ -3251,7 +3394,8 @@
         "droiddeck",
         "animation",
         "inner",
-        "gamer"
+        "gamer",
+        "4614"
       ],
       "platforms": [
         "Android"
@@ -3267,9 +3411,12 @@
       "doc_path": "projects/droiddeck/animations/inner-gamer/README.md",
       "spec_path": "projects/droiddeck/animations/inner-gamer/spec.json",
       "example_paths": [
-        "projects/droiddeck/animations/inner-gamer/examples/HueCycle.kt"
+        "projects/droiddeck/animations/inner-gamer/examples/HueCycle.kt",
+        "projects/droiddeck/animations/inner-gamer/preview/demo.html"
       ],
-      "related_resource_ids": [],
+      "related_resource_ids": [
+        "droiddeck.example.motion-inner-gamer"
+      ],
       "license": "GPL-3.0",
       "verification": [
         "source-verified"
@@ -3279,13 +3426,15 @@
         "projects/droiddeck/animations/inner-gamer/README.md",
         "projects/droiddeck/animations/inner-gamer/source-reference.md",
         "projects/droiddeck/animations/inner-gamer/spec.json"
-      ]
+      ],
+      "code": "4614",
+      "preview_path": "projects/droiddeck/animations/inner-gamer/preview/demo.html"
     },
     {
       "id": "droiddeck.animation.launch-flood",
       "project": "droiddeck",
       "resource_type": "animation",
-      "name": "按钮四边扩张到启动场景",
+      "name": "按钮四边扩张到启动场景（4615）",
       "description": "按钮渐变圆角框按四边距离不同节奏铺满屏幕，背景缩至.96。",
       "keywords": [
         "按钮四边扩张到启动场景",
@@ -3293,7 +3442,8 @@
         "droiddeck",
         "animation",
         "launch",
-        "flood"
+        "flood",
+        "4615"
       ],
       "platforms": [
         "Android"
@@ -3309,9 +3459,12 @@
       "doc_path": "projects/droiddeck/animations/launch-flood/README.md",
       "spec_path": "projects/droiddeck/animations/launch-flood/spec.json",
       "example_paths": [
-        "projects/droiddeck/animations/launch-flood/examples/LaunchEdges.kt"
+        "projects/droiddeck/animations/launch-flood/examples/LaunchEdges.kt",
+        "projects/droiddeck/animations/launch-flood/preview/demo.html"
       ],
-      "related_resource_ids": [],
+      "related_resource_ids": [
+        "droiddeck.example.motion-launch-flood"
+      ],
       "license": "GPL-3.0",
       "verification": [
         "source-verified"
@@ -3321,13 +3474,15 @@
         "projects/droiddeck/animations/launch-flood/README.md",
         "projects/droiddeck/animations/launch-flood/source-reference.md",
         "projects/droiddeck/animations/launch-flood/spec.json"
-      ]
+      ],
+      "code": "4615",
+      "preview_path": "projects/droiddeck/animations/launch-flood/preview/demo.html"
     },
     {
       "id": "droiddeck.animation.lift-sheet",
       "project": "droiddeck",
       "resource_type": "animation",
-      "name": "场景升降面板与内容错峰",
+      "name": "场景升降面板与内容错峰（4616）",
       "description": "背景缩至.95，面板升起，启动按钮随动，12段内容分批显现。",
       "keywords": [
         "场景升降面板与内容错峰",
@@ -3335,7 +3490,8 @@
         "droiddeck",
         "animation",
         "lift",
-        "sheet"
+        "sheet",
+        "4616"
       ],
       "platforms": [
         "Android"
@@ -3350,8 +3506,13 @@
       ],
       "doc_path": "projects/droiddeck/animations/lift-sheet/README.md",
       "spec_path": "projects/droiddeck/animations/lift-sheet/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/droiddeck/components/lift-hero/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.component.lift-hero",
+        "droiddeck.example.component-lift-hero"
+      ],
       "license": "GPL-3.0",
       "verification": [
         "source-verified"
@@ -3361,13 +3522,15 @@
         "projects/droiddeck/animations/lift-sheet/README.md",
         "projects/droiddeck/animations/lift-sheet/source-reference.md",
         "projects/droiddeck/animations/lift-sheet/spec.json"
-      ]
+      ],
+      "code": "4616",
+      "preview_path": "projects/droiddeck/components/lift-hero/examples/demo.html"
     },
     {
       "id": "droiddeck.animation.logo-throbber",
       "project": "droiddeck",
       "resource_type": "animation",
-      "name": "品牌形变旋转加载器",
+      "name": "品牌形变旋转加载器（4617）",
       "description": "Logo左侧形变、双侧绕中心旋转，中央球缩到.8后恢复。",
       "keywords": [
         "品牌形变旋转加载器",
@@ -3375,7 +3538,8 @@
         "droiddeck",
         "animation",
         "logo",
-        "throbber"
+        "throbber",
+        "4617"
       ],
       "platforms": [
         "Android"
@@ -3390,8 +3554,12 @@
       ],
       "doc_path": "projects/droiddeck/animations/logo-throbber/README.md",
       "spec_path": "projects/droiddeck/animations/logo-throbber/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/droiddeck/animations/logo-throbber/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.example.motion-logo-throbber"
+      ],
       "license": "GPL-3.0",
       "verification": [
         "source-verified"
@@ -3401,13 +3569,15 @@
         "projects/droiddeck/animations/logo-throbber/README.md",
         "projects/droiddeck/animations/logo-throbber/source-reference.md",
         "projects/droiddeck/animations/logo-throbber/spec.json"
-      ]
+      ],
+      "code": "4617",
+      "preview_path": "projects/droiddeck/animations/logo-throbber/preview/demo.html"
     },
     {
       "id": "droiddeck.animation.page-flood",
       "project": "droiddeck",
       "resource_type": "animation",
-      "name": "卡片至详情容器过渡",
+      "name": "卡片至详情容器过渡（4618）",
       "description": "卡片原点手绘扩张到页面或目标Rect，内容在边缘完成后显现。",
       "keywords": [
         "卡片至详情容器过渡",
@@ -3415,7 +3585,8 @@
         "droiddeck",
         "animation",
         "page",
-        "flood"
+        "flood",
+        "4618"
       ],
       "platforms": [
         "Android"
@@ -3430,8 +3601,13 @@
       ],
       "doc_path": "projects/droiddeck/animations/page-flood/README.md",
       "spec_path": "projects/droiddeck/animations/page-flood/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/droiddeck/components/card-detail-host/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.component.card-detail-host",
+        "droiddeck.example.component-card-detail-host"
+      ],
       "license": "GPL-3.0",
       "verification": [
         "source-verified"
@@ -3441,13 +3617,15 @@
         "projects/droiddeck/animations/page-flood/README.md",
         "projects/droiddeck/animations/page-flood/source-reference.md",
         "projects/droiddeck/animations/page-flood/spec.json"
-      ]
+      ],
+      "code": "4618",
+      "preview_path": "projects/droiddeck/components/card-detail-host/examples/demo.html"
     },
     {
       "id": "droiddeck.animation.session-activity",
       "project": "droiddeck",
       "resource_type": "animation",
-      "name": "会话Activity上下交接",
+      "name": "会话Activity上下交接（4619）",
       "description": "进入从父高100%向上到0并alpha.6→1；退出向父高100%下移。",
       "keywords": [
         "会话Activity上下交接",
@@ -3455,7 +3633,8 @@
         "droiddeck",
         "animation",
         "session",
-        "activity"
+        "activity",
+        "4619"
       ],
       "platforms": [
         "Android"
@@ -3470,8 +3649,12 @@
       ],
       "doc_path": "projects/droiddeck/animations/session-activity/README.md",
       "spec_path": "projects/droiddeck/animations/session-activity/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/droiddeck/animations/session-activity/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.example.motion-session-activity"
+      ],
       "license": "GPL-3.0",
       "verification": [
         "source-verified"
@@ -3481,13 +3664,15 @@
         "projects/droiddeck/animations/session-activity/README.md",
         "projects/droiddeck/animations/session-activity/source-reference.md",
         "projects/droiddeck/animations/session-activity/spec.json"
-      ]
+      ],
+      "code": "4619",
+      "preview_path": "projects/droiddeck/animations/session-activity/preview/demo.html"
     },
     {
       "id": "droiddeck.component.card-detail-host",
       "project": "droiddeck",
       "resource_type": "component",
-      "name": "CardDetailHost",
+      "name": "CardDetailHost（4101）",
       "description": "从游戏grid进入详情且保留返回画面",
       "keywords": [
         "CardDetailHost",
@@ -3496,7 +3681,8 @@
         "component",
         "card",
         "detail",
-        "host"
+        "host",
+        "4101"
       ],
       "platforms": [
         "Android"
@@ -3525,13 +3711,15 @@
       "documents": [
         "projects/droiddeck/components/card-detail-host/README.md",
         "projects/droiddeck/components/card-detail-host/spec.json"
-      ]
+      ],
+      "code": "4101",
+      "preview_path": "projects/droiddeck/components/card-detail-host/examples/demo.html"
     },
     {
       "id": "droiddeck.component.color-picker",
       "project": "droiddeck",
       "resource_type": "component",
-      "name": "ColorPickerDialog",
+      "name": "ColorPickerDialog（4102）",
       "description": "自定义渐变和True Black强调色",
       "keywords": [
         "ColorPickerDialog",
@@ -3539,7 +3727,8 @@
         "droiddeck",
         "component",
         "color",
-        "picker"
+        "picker",
+        "4102"
       ],
       "platforms": [
         "Android"
@@ -3567,13 +3756,15 @@
       "documents": [
         "projects/droiddeck/components/color-picker/README.md",
         "projects/droiddeck/components/color-picker/spec.json"
-      ]
+      ],
+      "code": "4102",
+      "preview_path": "projects/droiddeck/components/color-picker/examples/demo.html"
     },
     {
       "id": "droiddeck.component.focus-host",
       "project": "droiddeck",
       "resource_type": "component",
-      "name": "FocusGlideHost与glideBorder",
+      "name": "FocusGlideHost与glideBorder（4103）",
       "description": "整窗口手柄/键盘焦点提示",
       "keywords": [
         "FocusGlideHost与glideBorder",
@@ -3581,7 +3772,8 @@
         "droiddeck",
         "component",
         "focus",
-        "host"
+        "host",
+        "4103"
       ],
       "platforms": [
         "Android"
@@ -3610,13 +3802,15 @@
       "documents": [
         "projects/droiddeck/components/focus-host/README.md",
         "projects/droiddeck/components/focus-host/spec.json"
-      ]
+      ],
+      "code": "4103",
+      "preview_path": "projects/droiddeck/components/focus-host/examples/demo.html"
     },
     {
       "id": "droiddeck.component.launcher-layout",
       "project": "droiddeck",
       "resource_type": "component",
-      "name": "LauncherLayout与AppScale",
+      "name": "LauncherLayout与AppScale（4104）",
       "description": "底部/侧边导航与用户界面缩放",
       "keywords": [
         "LauncherLayout与AppScale",
@@ -3624,7 +3818,8 @@
         "droiddeck",
         "component",
         "launcher",
-        "layout"
+        "layout",
+        "4104"
       ],
       "platforms": [
         "Android"
@@ -3652,13 +3847,15 @@
       "documents": [
         "projects/droiddeck/components/launcher-layout/README.md",
         "projects/droiddeck/components/launcher-layout/spec.json"
-      ]
+      ],
+      "code": "4104",
+      "preview_path": "projects/droiddeck/components/launcher-layout/examples/demo.html"
     },
     {
       "id": "droiddeck.component.lift-hero",
       "project": "droiddeck",
       "resource_type": "component",
-      "name": "LiftHero",
+      "name": "LiftHero（4105）",
       "description": "Hero页面的设置/启动复合层",
       "keywords": [
         "LiftHero",
@@ -3666,7 +3863,8 @@
         "droiddeck",
         "component",
         "lift",
-        "hero"
+        "hero",
+        "4105"
       ],
       "platforms": [
         "Android"
@@ -3695,13 +3893,15 @@
       "documents": [
         "projects/droiddeck/components/lift-hero/README.md",
         "projects/droiddeck/components/lift-hero/spec.json"
-      ]
+      ],
+      "code": "4105",
+      "preview_path": "projects/droiddeck/components/lift-hero/examples/demo.html"
     },
     {
       "id": "droiddeck.component.primary-button",
       "project": "droiddeck",
       "resource_type": "component",
-      "name": "PrimaryButton",
+      "name": "PrimaryButton（4106）",
       "description": "手柄/触摸共用的启动主动作",
       "keywords": [
         "PrimaryButton",
@@ -3709,7 +3909,8 @@
         "droiddeck",
         "component",
         "primary",
-        "button"
+        "button",
+        "4106"
       ],
       "platforms": [
         "Android"
@@ -3739,13 +3940,15 @@
       "documents": [
         "projects/droiddeck/components/primary-button/README.md",
         "projects/droiddeck/components/primary-button/spec.json"
-      ]
+      ],
+      "code": "4106",
+      "preview_path": "projects/droiddeck/components/primary-button/examples/demo.html"
     },
     {
       "id": "droiddeck.component.tab-strip",
       "project": "droiddeck",
       "resource_type": "component",
-      "name": "TabStrip与BumperKey",
+      "name": "TabStrip与BumperKey（4107）",
       "description": "手柄LB/RB与触摸横向tab",
       "keywords": [
         "TabStrip与BumperKey",
@@ -3753,7 +3956,8 @@
         "droiddeck",
         "component",
         "tab",
-        "strip"
+        "strip",
+        "4107"
       ],
       "platforms": [
         "Android"
@@ -3781,7 +3985,9 @@
       "documents": [
         "projects/droiddeck/components/tab-strip/README.md",
         "projects/droiddeck/components/tab-strip/spec.json"
-      ]
+      ],
+      "code": "4107",
+      "preview_path": "projects/droiddeck/components/tab-strip/examples/demo.html"
     },
     {
       "id": "droiddeck.example.focus-spring",
@@ -4868,6 +5074,3141 @@
       ]
     },
     {
+      "id": "lilt.project",
+      "project": "lilt",
+      "resource_type": "project",
+      "name": "lilt",
+      "description": "面向微控制器与桌面模拟器的 Go GUI 框架。以 128×64 为逻辑基准，位图字形、单个反色焦点框与可重定向的弹簧共同表达导航和操作结果。",
+      "keywords": [
+        "lilt",
+        "project",
+        "project",
+        "lilt"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/README.md",
+      "spec_path": "projects/lilt/manifest.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/README.md",
+        "projects/lilt/manifest.json"
+      ]
+    },
+    {
+      "id": "lilt.animation.busy-result",
+      "project": "lilt",
+      "resource_type": "animation",
+      "name": "Control 延迟等待与结果换位（6611）",
+      "description": "短成功不显示结果。慢请求进入三点等待，按钮完成后勾或叉从下方换入。",
+      "keywords": [
+        "Control 延迟等待与结果换位",
+        "feedback",
+        "lilt",
+        "animation",
+        "busy",
+        "result",
+        "TinyGo",
+        "OLED",
+        "Snappy",
+        "Bouncy",
+        "Control",
+        "延迟等待与结果换位",
+        "6611"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/animations/busy-result/README.md",
+      "spec_path": "projects/lilt/animations/busy-result/spec.json",
+      "example_paths": [
+        "projects/lilt/components/button/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.button",
+        "lilt.example.component-button",
+        "lilt.architecture.overview"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/animations/busy-result/implementation.md",
+        "projects/lilt/animations/busy-result/README.md",
+        "projects/lilt/animations/busy-result/source-reference.md",
+        "projects/lilt/animations/busy-result/spec.json"
+      ],
+      "code": "6611",
+      "preview_path": "projects/lilt/components/button/examples/demo.html"
+    },
+    {
+      "id": "lilt.animation.chip-fill",
+      "project": "lilt",
+      "resource_type": "animation",
+      "name": "Chip 居中弹性下划线（6612）",
+      "description": "下划线从文字中点向两侧长出，允许有限超调。",
+      "keywords": [
+        "Chip 居中弹性下划线",
+        "selection",
+        "lilt",
+        "animation",
+        "chip",
+        "fill",
+        "TinyGo",
+        "OLED",
+        "ChipSpring",
+        "Chip",
+        "居中弹性下划线",
+        "6612"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/animations/chip-fill/README.md",
+      "spec_path": "projects/lilt/animations/chip-fill/spec.json",
+      "example_paths": [
+        "projects/lilt/components/choice/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.choice",
+        "lilt.example.component-choice",
+        "lilt.architecture.overview"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/animations/chip-fill/implementation.md",
+        "projects/lilt/animations/chip-fill/README.md",
+        "projects/lilt/animations/chip-fill/source-reference.md",
+        "projects/lilt/animations/chip-fill/spec.json"
+      ],
+      "code": "6612",
+      "preview_path": "projects/lilt/components/choice/examples/demo.html"
+    },
+    {
+      "id": "lilt.animation.cursor-glide",
+      "project": "lilt",
+      "resource_type": "animation",
+      "name": "Cursor 四边反色焦点（6613）",
+      "description": "光标朝移动方向伸展，再由较慢的后缘收拢。",
+      "keywords": [
+        "Cursor 四边反色焦点",
+        "focus",
+        "lilt",
+        "animation",
+        "cursor",
+        "glide",
+        "TinyGo",
+        "OLED",
+        "Cursor",
+        "四边反色焦点",
+        "6613"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/animations/cursor-glide/README.md",
+      "spec_path": "projects/lilt/animations/cursor-glide/spec.json",
+      "example_paths": [
+        "projects/lilt/components/list/examples/demo.html",
+        "projects/lilt/animations/cursor-glide/examples/edges.go"
+      ],
+      "related_resource_ids": [
+        "lilt.component.list",
+        "lilt.example.component-list",
+        "lilt.architecture.overview",
+        "lilt.example.edges"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/animations/cursor-glide/implementation.md",
+        "projects/lilt/animations/cursor-glide/README.md",
+        "projects/lilt/animations/cursor-glide/source-reference.md",
+        "projects/lilt/animations/cursor-glide/spec.json"
+      ],
+      "code": "6613",
+      "preview_path": "projects/lilt/components/list/examples/demo.html"
+    },
+    {
+      "id": "lilt.animation.cursor-press",
+      "project": "lilt",
+      "resource_type": "animation",
+      "name": "Cursor 压缩、倾斜与跃迁（6614）",
+      "description": "OK 先压缩，释放有回摆。切层时上抬并横向扩张。",
+      "keywords": [
+        "Cursor 压缩、倾斜与跃迁",
+        "press",
+        "lilt",
+        "animation",
+        "cursor",
+        "press",
+        "TinyGo",
+        "OLED",
+        "Interactive",
+        "CursorRelease",
+        "CursorLeap",
+        "CursorLean",
+        "Cursor",
+        "压缩、倾斜与跃迁",
+        "6614"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/animations/cursor-press/README.md",
+      "spec_path": "projects/lilt/animations/cursor-press/spec.json",
+      "example_paths": [
+        "projects/lilt/components/button/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.button",
+        "lilt.example.component-button",
+        "lilt.architecture.overview"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/animations/cursor-press/implementation.md",
+        "projects/lilt/animations/cursor-press/README.md",
+        "projects/lilt/animations/cursor-press/source-reference.md",
+        "projects/lilt/animations/cursor-press/spec.json"
+      ],
+      "code": "6614",
+      "preview_path": "projects/lilt/components/button/examples/demo.html"
+    },
+    {
+      "id": "lilt.animation.dialog-drop",
+      "project": "lilt",
+      "resource_type": "animation",
+      "name": "Dialog 上方落入（6615）",
+      "description": "居中对话框从上方落下，竖向用 Default 代替 Smooth。",
+      "keywords": [
+        "Dialog 上方落入",
+        "overlay",
+        "lilt",
+        "animation",
+        "dialog",
+        "drop",
+        "TinyGo",
+        "OLED",
+        "Default",
+        "Dialog",
+        "上方落入",
+        "6615"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/animations/dialog-drop/README.md",
+      "spec_path": "projects/lilt/animations/dialog-drop/spec.json",
+      "example_paths": [
+        "projects/lilt/components/dialog/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.dialog",
+        "lilt.example.component-dialog",
+        "lilt.architecture.overview"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/animations/dialog-drop/implementation.md",
+        "projects/lilt/animations/dialog-drop/README.md",
+        "projects/lilt/animations/dialog-drop/source-reference.md",
+        "projects/lilt/animations/dialog-drop/spec.json"
+      ],
+      "code": "6615",
+      "preview_path": "projects/lilt/components/dialog/examples/demo.html"
+    },
+    {
+      "id": "lilt.animation.drag-fling",
+      "project": "lilt",
+      "resource_type": "animation",
+      "name": "Scroll 拖动、橡皮筋与外推（6616）",
+      "description": "滚动边缘压缩越界距离并缩短滑块，释放按最后位移外推。",
+      "keywords": [
+        "Scroll 拖动、橡皮筋与外推",
+        "gesture",
+        "lilt",
+        "animation",
+        "drag",
+        "fling",
+        "TinyGo",
+        "OLED",
+        "Default",
+        "Snappy",
+        "Scroll",
+        "拖动、橡皮筋与外推",
+        "6616"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/animations/drag-fling/README.md",
+      "spec_path": "projects/lilt/animations/drag-fling/spec.json",
+      "example_paths": [
+        "projects/lilt/components/scroll/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.scroll",
+        "lilt.example.component-scroll",
+        "lilt.architecture.overview"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/animations/drag-fling/implementation.md",
+        "projects/lilt/animations/drag-fling/README.md",
+        "projects/lilt/animations/drag-fling/source-reference.md",
+        "projects/lilt/animations/drag-fling/spec.json"
+      ],
+      "code": "6616",
+      "preview_path": "projects/lilt/components/scroll/examples/demo.html"
+    },
+    {
+      "id": "lilt.animation.drawer-slide",
+      "project": "lilt",
+      "resource_type": "animation",
+      "name": "Drawer 贴边滑入（6617）",
+      "description": "四边抽屉沿对应法线进入，贴边圆角延伸到屏外。",
+      "keywords": [
+        "Drawer 贴边滑入",
+        "overlay",
+        "lilt",
+        "animation",
+        "drawer",
+        "slide",
+        "TinyGo",
+        "OLED",
+        "Smooth",
+        "Drawer",
+        "贴边滑入",
+        "6617"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/animations/drawer-slide/README.md",
+      "spec_path": "projects/lilt/animations/drawer-slide/spec.json",
+      "example_paths": [
+        "projects/lilt/components/drawer/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.drawer",
+        "lilt.example.component-drawer",
+        "lilt.architecture.overview"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/animations/drawer-slide/implementation.md",
+        "projects/lilt/animations/drawer-slide/README.md",
+        "projects/lilt/animations/drawer-slide/source-reference.md",
+        "projects/lilt/animations/drawer-slide/spec.json"
+      ],
+      "code": "6617",
+      "preview_path": "projects/lilt/components/drawer/examples/demo.html"
+    },
+    {
+      "id": "lilt.animation.hold-confirm",
+      "project": "lilt",
+      "resource_type": "animation",
+      "name": "Button 长按裁切确认（6618）",
+      "description": "保持按住时从左到右消耗焦点框。",
+      "keywords": [
+        "Button 长按裁切确认",
+        "hold",
+        "lilt",
+        "animation",
+        "hold",
+        "confirm",
+        "TinyGo",
+        "OLED",
+        "Snappy",
+        "Button",
+        "长按裁切确认",
+        "6618"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/animations/hold-confirm/README.md",
+      "spec_path": "projects/lilt/animations/hold-confirm/spec.json",
+      "example_paths": [
+        "projects/lilt/components/button/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.button",
+        "lilt.example.component-button",
+        "lilt.architecture.overview"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/animations/hold-confirm/implementation.md",
+        "projects/lilt/animations/hold-confirm/README.md",
+        "projects/lilt/animations/hold-confirm/source-reference.md",
+        "projects/lilt/animations/hold-confirm/spec.json"
+      ],
+      "code": "6618",
+      "preview_path": "projects/lilt/components/button/examples/demo.html"
+    },
+    {
+      "id": "lilt.animation.mark-fill",
+      "project": "lilt",
+      "resource_type": "animation",
+      "name": "CheckBox 与 Radio 中心填充（6619）",
+      "description": "边框保持原位，中心方块或圆点弹出。",
+      "keywords": [
+        "CheckBox 与 Radio 中心填充",
+        "selection",
+        "lilt",
+        "animation",
+        "mark",
+        "fill",
+        "TinyGo",
+        "OLED",
+        "Bouncy",
+        "CheckBox",
+        "与",
+        "Radio",
+        "中心填充",
+        "6619"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/animations/mark-fill/README.md",
+      "spec_path": "projects/lilt/animations/mark-fill/spec.json",
+      "example_paths": [
+        "projects/lilt/components/checkbox/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.checkbox",
+        "lilt.example.component-checkbox",
+        "lilt.architecture.overview"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/animations/mark-fill/implementation.md",
+        "projects/lilt/animations/mark-fill/README.md",
+        "projects/lilt/animations/mark-fill/source-reference.md",
+        "projects/lilt/animations/mark-fill/spec.json"
+      ],
+      "code": "6619",
+      "preview_path": "projects/lilt/components/checkbox/examples/demo.html"
+    },
+    {
+      "id": "lilt.animation.marquee",
+      "project": "lilt",
+      "resource_type": "animation",
+      "name": "Label 端点停留与弹性回读（6620）",
+      "description": "文字停一下，匀速移到末尾，停留后弹回。",
+      "keywords": [
+        "Label 端点停留与弹性回读",
+        "text",
+        "lilt",
+        "animation",
+        "marquee",
+        "TinyGo",
+        "OLED",
+        "Default",
+        "Label",
+        "端点停留与弹性回读",
+        "6620"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/animations/marquee/README.md",
+      "spec_path": "projects/lilt/animations/marquee/spec.json",
+      "example_paths": [
+        "projects/lilt/components/label/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.label",
+        "lilt.example.component-label",
+        "lilt.architecture.overview"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/animations/marquee/implementation.md",
+        "projects/lilt/animations/marquee/README.md",
+        "projects/lilt/animations/marquee/source-reference.md",
+        "projects/lilt/animations/marquee/spec.json"
+      ],
+      "code": "6620",
+      "preview_path": "projects/lilt/components/label/examples/demo.html"
+    },
+    {
+      "id": "lilt.animation.page-stack",
+      "project": "lilt",
+      "resource_type": "animation",
+      "name": "Push 页面视差与返回预移（6621）",
+      "description": "新页从右进入，旧页退到负三分之一屏宽。按返回先预移再决定离场。",
+      "keywords": [
+        "Push 页面视差与返回预移",
+        "navigation",
+        "lilt",
+        "animation",
+        "page",
+        "stack",
+        "TinyGo",
+        "OLED",
+        "Smooth",
+        "CursorLeap",
+        "Push",
+        "页面视差与返回预移",
+        "6621"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/animations/page-stack/README.md",
+      "spec_path": "projects/lilt/animations/page-stack/spec.json",
+      "example_paths": [
+        "projects/lilt/components/list/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.list",
+        "lilt.example.component-list",
+        "lilt.architecture.overview"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/animations/page-stack/implementation.md",
+        "projects/lilt/animations/page-stack/README.md",
+        "projects/lilt/animations/page-stack/source-reference.md",
+        "projects/lilt/animations/page-stack/spec.json"
+      ],
+      "code": "6621",
+      "preview_path": "projects/lilt/components/list/examples/demo.html"
+    },
+    {
+      "id": "lilt.animation.scroll-wave",
+      "project": "lilt",
+      "resource_type": "animation",
+      "name": "Scroll 焦点距离错峰（6622）",
+      "description": "父容器先到新位置，离焦点越远的行越晚收拢。",
+      "keywords": [
+        "Scroll 焦点距离错峰",
+        "scroll",
+        "lilt",
+        "animation",
+        "scroll",
+        "wave",
+        "TinyGo",
+        "OLED",
+        "Default",
+        "Snappy",
+        "Scroll",
+        "焦点距离错峰",
+        "6622"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/animations/scroll-wave/README.md",
+      "spec_path": "projects/lilt/animations/scroll-wave/spec.json",
+      "example_paths": [
+        "projects/lilt/components/list/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.list",
+        "lilt.example.component-list",
+        "lilt.architecture.overview"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/animations/scroll-wave/implementation.md",
+        "projects/lilt/animations/scroll-wave/README.md",
+        "projects/lilt/animations/scroll-wave/source-reference.md",
+        "projects/lilt/animations/scroll-wave/spec.json"
+      ],
+      "code": "6622",
+      "preview_path": "projects/lilt/components/list/examples/demo.html"
+    },
+    {
+      "id": "lilt.animation.toast-slide",
+      "project": "lilt",
+      "resource_type": "animation",
+      "name": "Toast 底部提示替换（6623）",
+      "description": "底部非模态提示从下方进入，绘制顺序高于反色框。",
+      "keywords": [
+        "Toast 底部提示替换",
+        "overlay",
+        "lilt",
+        "animation",
+        "toast",
+        "slide",
+        "TinyGo",
+        "OLED",
+        "Smooth",
+        "Toast",
+        "底部提示替换",
+        "6623"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/animations/toast-slide/README.md",
+      "spec_path": "projects/lilt/animations/toast-slide/spec.json",
+      "example_paths": [
+        "projects/lilt/components/toast/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.toast",
+        "lilt.example.component-toast",
+        "lilt.architecture.overview"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/animations/toast-slide/implementation.md",
+        "projects/lilt/animations/toast-slide/README.md",
+        "projects/lilt/animations/toast-slide/source-reference.md",
+        "projects/lilt/animations/toast-slide/spec.json"
+      ],
+      "code": "6623",
+      "preview_path": "projects/lilt/components/toast/examples/demo.html"
+    },
+    {
+      "id": "lilt.component.button",
+      "project": "lilt",
+      "resource_type": "component",
+      "name": "Button 按钮与长按确认（6101）",
+      "description": "需要确认的设备命令或异步保存。",
+      "keywords": [
+        "Button 按钮与长按确认",
+        "component",
+        "lilt",
+        "component",
+        "button",
+        "OLED",
+        "TinyGo",
+        "Button",
+        "按钮与长按确认",
+        "hold-confirm",
+        "busy-result",
+        "cursor-press",
+        "6101"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/button/README.md",
+      "spec_path": "projects/lilt/components/button/spec.json",
+      "example_paths": [
+        "projects/lilt/components/button/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.animation.hold-confirm",
+        "lilt.animation.busy-result",
+        "lilt.animation.cursor-press",
+        "lilt.example.component-button"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/button/README.md",
+        "projects/lilt/components/button/spec.json"
+      ],
+      "code": "6101",
+      "preview_path": "projects/lilt/components/button/examples/demo.html"
+    },
+    {
+      "id": "lilt.component.checkbox",
+      "project": "lilt",
+      "resource_type": "component",
+      "name": "CheckBox 复选行（6102）",
+      "description": "一个独立开关。",
+      "keywords": [
+        "CheckBox 复选行",
+        "component",
+        "lilt",
+        "component",
+        "checkbox",
+        "OLED",
+        "TinyGo",
+        "CheckBox",
+        "复选行",
+        "mark-fill",
+        "busy-result",
+        "6102"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/checkbox/README.md",
+      "spec_path": "projects/lilt/components/checkbox/spec.json",
+      "example_paths": [
+        "projects/lilt/components/checkbox/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.animation.mark-fill",
+        "lilt.animation.busy-result",
+        "lilt.example.component-checkbox"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/checkbox/README.md",
+        "projects/lilt/components/checkbox/spec.json"
+      ],
+      "code": "6102",
+      "preview_path": "projects/lilt/components/checkbox/examples/demo.html"
+    },
+    {
+      "id": "lilt.component.chip",
+      "project": "lilt",
+      "resource_type": "component",
+      "name": "Chip 文字标记（6103）",
+      "description": "在短标签下标出持久状态。",
+      "keywords": [
+        "Chip 文字标记",
+        "component",
+        "lilt",
+        "component",
+        "chip",
+        "OLED",
+        "TinyGo",
+        "Chip",
+        "文字标记",
+        "chip-fill",
+        "cursor-press",
+        "6103"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/chip/README.md",
+      "spec_path": "projects/lilt/components/chip/spec.json",
+      "example_paths": [
+        "projects/lilt/components/chip/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.animation.chip-fill",
+        "lilt.animation.cursor-press",
+        "lilt.example.component-chip"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/chip/README.md",
+        "projects/lilt/components/chip/spec.json"
+      ],
+      "code": "6103",
+      "preview_path": "projects/lilt/components/chip/examples/demo.html"
+    },
+    {
+      "id": "lilt.component.choice",
+      "project": "lilt",
+      "resource_type": "component",
+      "name": "Choice 横向单选（6104）",
+      "description": "紧凑单行模式选择。",
+      "keywords": [
+        "Choice 横向单选",
+        "component",
+        "lilt",
+        "component",
+        "choice",
+        "OLED",
+        "TinyGo",
+        "Choice",
+        "横向单选",
+        "chip-fill",
+        "scroll-wave",
+        "6104"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/choice/README.md",
+      "spec_path": "projects/lilt/components/choice/spec.json",
+      "example_paths": [
+        "projects/lilt/components/choice/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.animation.chip-fill",
+        "lilt.animation.scroll-wave",
+        "lilt.example.component-choice"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/choice/README.md",
+        "projects/lilt/components/choice/spec.json"
+      ],
+      "code": "6104",
+      "preview_path": "projects/lilt/components/choice/examples/demo.html"
+    },
+    {
+      "id": "lilt.component.dialog",
+      "project": "lilt",
+      "resource_type": "component",
+      "name": "Dialog 模态确认（6105）",
+      "description": "少量互斥动作与短提示。",
+      "keywords": [
+        "Dialog 模态确认",
+        "component",
+        "lilt",
+        "component",
+        "dialog",
+        "OLED",
+        "TinyGo",
+        "Dialog",
+        "模态确认",
+        "dialog-drop",
+        "busy-result",
+        "6105"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/dialog/README.md",
+      "spec_path": "projects/lilt/components/dialog/spec.json",
+      "example_paths": [
+        "projects/lilt/components/dialog/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.animation.dialog-drop",
+        "lilt.animation.busy-result",
+        "lilt.example.component-dialog"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/dialog/README.md",
+        "projects/lilt/components/dialog/spec.json"
+      ],
+      "code": "6105",
+      "preview_path": "projects/lilt/components/dialog/examples/demo.html"
+    },
+    {
+      "id": "lilt.component.drawer",
+      "project": "lilt",
+      "resource_type": "component",
+      "name": "Drawer 四边抽屉（6106）",
+      "description": "以屏边承载次级任务。",
+      "keywords": [
+        "Drawer 四边抽屉",
+        "component",
+        "lilt",
+        "component",
+        "drawer",
+        "OLED",
+        "TinyGo",
+        "Drawer",
+        "四边抽屉",
+        "drawer-slide",
+        "6106"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/drawer/README.md",
+      "spec_path": "projects/lilt/components/drawer/spec.json",
+      "example_paths": [
+        "projects/lilt/components/drawer/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.animation.drawer-slide",
+        "lilt.example.component-drawer"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/drawer/README.md",
+        "projects/lilt/components/drawer/spec.json"
+      ],
+      "code": "6106",
+      "preview_path": "projects/lilt/components/drawer/examples/demo.html"
+    },
+    {
+      "id": "lilt.component.input",
+      "project": "lilt",
+      "resource_type": "component",
+      "name": "Input 单行编辑（6107）",
+      "description": "接收字符设备或屏上输入法的短文本。",
+      "keywords": [
+        "Input 单行编辑",
+        "component",
+        "lilt",
+        "component",
+        "input",
+        "OLED",
+        "TinyGo",
+        "Input",
+        "单行编辑",
+        "busy-result",
+        "drawer-slide",
+        "6107"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/input/README.md",
+      "spec_path": "projects/lilt/components/input/spec.json",
+      "example_paths": [
+        "projects/lilt/components/input/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.animation.busy-result",
+        "lilt.animation.drawer-slide",
+        "lilt.example.component-input"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/input/README.md",
+        "projects/lilt/components/input/spec.json"
+      ],
+      "code": "6107",
+      "preview_path": "projects/lilt/components/input/examples/demo.html"
+    },
+    {
+      "id": "lilt.component.keyboard",
+      "project": "lilt",
+      "resource_type": "component",
+      "name": "SoftKeyboard 软键盘（6108）",
+      "description": "没有外接键盘时输入英文或符号。",
+      "keywords": [
+        "SoftKeyboard 软键盘",
+        "component",
+        "lilt",
+        "component",
+        "keyboard",
+        "OLED",
+        "TinyGo",
+        "SoftKeyboard",
+        "软键盘",
+        "drawer-slide",
+        "cursor-glide",
+        "6108"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/keyboard/README.md",
+      "spec_path": "projects/lilt/components/keyboard/spec.json",
+      "example_paths": [
+        "projects/lilt/components/keyboard/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.animation.drawer-slide",
+        "lilt.animation.cursor-glide",
+        "lilt.example.component-keyboard"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/keyboard/README.md",
+        "projects/lilt/components/keyboard/spec.json"
+      ],
+      "code": "6108",
+      "preview_path": "projects/lilt/components/keyboard/examples/demo.html"
+    },
+    {
+      "id": "lilt.component.label",
+      "project": "lilt",
+      "resource_type": "component",
+      "name": "Label 溢出文字（6109）",
+      "description": "在狭窄区域内保留一行完整名称。",
+      "keywords": [
+        "Label 溢出文字",
+        "component",
+        "lilt",
+        "component",
+        "label",
+        "OLED",
+        "TinyGo",
+        "Label",
+        "溢出文字",
+        "marquee",
+        "6109"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/label/README.md",
+      "spec_path": "projects/lilt/components/label/spec.json",
+      "example_paths": [
+        "projects/lilt/components/label/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.animation.marquee",
+        "lilt.example.component-label"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/label/README.md",
+        "projects/lilt/components/label/spec.json"
+      ],
+      "code": "6109",
+      "preview_path": "projects/lilt/components/label/examples/demo.html"
+    },
+    {
+      "id": "lilt.component.list",
+      "project": "lilt",
+      "resource_type": "component",
+      "name": "List 垂直菜单（6110）",
+      "description": "用方向键浏览长于视口的菜单。",
+      "keywords": [
+        "List 垂直菜单",
+        "component",
+        "lilt",
+        "component",
+        "list",
+        "OLED",
+        "TinyGo",
+        "List",
+        "垂直菜单",
+        "scroll-wave",
+        "cursor-glide",
+        "cursor-press",
+        "6110"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/list/README.md",
+      "spec_path": "projects/lilt/components/list/spec.json",
+      "example_paths": [
+        "projects/lilt/components/list/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.animation.scroll-wave",
+        "lilt.animation.cursor-glide",
+        "lilt.animation.cursor-press",
+        "lilt.example.component-list"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/list/README.md",
+        "projects/lilt/components/list/spec.json"
+      ],
+      "code": "6110",
+      "preview_path": "projects/lilt/components/list/examples/demo.html"
+    },
+    {
+      "id": "lilt.component.list-item",
+      "project": "lilt",
+      "resource_type": "component",
+      "name": "ListItem 设置行（6111）",
+      "description": "标题与一个尾值共同触发操作。",
+      "keywords": [
+        "ListItem 设置行",
+        "component",
+        "lilt",
+        "component",
+        "list",
+        "item",
+        "OLED",
+        "TinyGo",
+        "ListItem",
+        "设置行",
+        "busy-result",
+        "cursor-press",
+        "6111"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/list-item/README.md",
+      "spec_path": "projects/lilt/components/list-item/spec.json",
+      "example_paths": [
+        "projects/lilt/components/list-item/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.animation.busy-result",
+        "lilt.animation.cursor-press",
+        "lilt.example.component-list-item"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/list-item/README.md",
+        "projects/lilt/components/list-item/spec.json"
+      ],
+      "code": "6111",
+      "preview_path": "projects/lilt/components/list-item/examples/demo.html"
+    },
+    {
+      "id": "lilt.component.radio",
+      "project": "lilt",
+      "resource_type": "component",
+      "name": "Radio 单选行与 RadioGroup（6112）",
+      "description": "多行中选一个持久值。",
+      "keywords": [
+        "Radio 单选行与 RadioGroup",
+        "component",
+        "lilt",
+        "component",
+        "radio",
+        "OLED",
+        "TinyGo",
+        "Radio",
+        "单选行与",
+        "RadioGroup",
+        "mark-fill",
+        "busy-result",
+        "6112"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/radio/README.md",
+      "spec_path": "projects/lilt/components/radio/spec.json",
+      "example_paths": [
+        "projects/lilt/components/radio/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.animation.mark-fill",
+        "lilt.animation.busy-result",
+        "lilt.example.component-radio"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/radio/README.md",
+        "projects/lilt/components/radio/spec.json"
+      ],
+      "code": "6112",
+      "preview_path": "projects/lilt/components/radio/examples/demo.html"
+    },
+    {
+      "id": "lilt.component.scroll",
+      "project": "lilt",
+      "resource_type": "component",
+      "name": "Scroll 滚动视口（6113）",
+      "description": "单轴或双轴浏览超出视口的内容。",
+      "keywords": [
+        "Scroll 滚动视口",
+        "component",
+        "lilt",
+        "component",
+        "scroll",
+        "OLED",
+        "TinyGo",
+        "Scroll",
+        "滚动视口",
+        "drag-fling",
+        "scroll-wave",
+        "6113"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/scroll/README.md",
+      "spec_path": "projects/lilt/components/scroll/spec.json",
+      "example_paths": [
+        "projects/lilt/components/scroll/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.animation.drag-fling",
+        "lilt.animation.scroll-wave",
+        "lilt.example.component-scroll"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/scroll/README.md",
+        "projects/lilt/components/scroll/spec.json"
+      ],
+      "code": "6113",
+      "preview_path": "projects/lilt/components/scroll/examples/demo.html"
+    },
+    {
+      "id": "lilt.component.select",
+      "project": "lilt",
+      "resource_type": "component",
+      "name": "Select 底部选项列表（6114）",
+      "description": "主页面只显示当前值，进入二级界面单选。",
+      "keywords": [
+        "Select 底部选项列表",
+        "component",
+        "lilt",
+        "component",
+        "select",
+        "OLED",
+        "TinyGo",
+        "Select",
+        "底部选项列表",
+        "drawer-slide",
+        "mark-fill",
+        "6114"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/select/README.md",
+      "spec_path": "projects/lilt/components/select/spec.json",
+      "example_paths": [
+        "projects/lilt/components/select/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.animation.drawer-slide",
+        "lilt.animation.mark-fill",
+        "lilt.example.component-select"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/select/README.md",
+        "projects/lilt/components/select/spec.json"
+      ],
+      "code": "6114",
+      "preview_path": "projects/lilt/components/select/examples/demo.html"
+    },
+    {
+      "id": "lilt.component.toast",
+      "project": "lilt",
+      "resource_type": "component",
+      "name": "Toast 非模态提示（6115）",
+      "description": "短暂反馈保存或切换结果。",
+      "keywords": [
+        "Toast 非模态提示",
+        "component",
+        "lilt",
+        "component",
+        "toast",
+        "OLED",
+        "TinyGo",
+        "Toast",
+        "非模态提示",
+        "toast-slide",
+        "marquee",
+        "6115"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/toast/README.md",
+      "spec_path": "projects/lilt/components/toast/spec.json",
+      "example_paths": [
+        "projects/lilt/components/toast/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.animation.toast-slide",
+        "lilt.animation.marquee",
+        "lilt.example.component-toast"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/toast/README.md",
+        "projects/lilt/components/toast/spec.json"
+      ],
+      "code": "6115",
+      "preview_path": "projects/lilt/components/toast/examples/demo.html"
+    },
+    {
+      "id": "lilt.component.toggles",
+      "project": "lilt",
+      "resource_type": "component",
+      "name": "Toggles 横向多选（6116）",
+      "description": "同一行组合多个独立选项。",
+      "keywords": [
+        "Toggles 横向多选",
+        "component",
+        "lilt",
+        "component",
+        "toggles",
+        "OLED",
+        "TinyGo",
+        "Toggles",
+        "横向多选",
+        "chip-fill",
+        "scroll-wave",
+        "6116"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/toggles/README.md",
+      "spec_path": "projects/lilt/components/toggles/spec.json",
+      "example_paths": [
+        "projects/lilt/components/toggles/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.animation.chip-fill",
+        "lilt.animation.scroll-wave",
+        "lilt.example.component-toggles"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/toggles/README.md",
+        "projects/lilt/components/toggles/spec.json"
+      ],
+      "code": "6116",
+      "preview_path": "projects/lilt/components/toggles/examples/demo.html"
+    },
+    {
+      "id": "lilt.example.edges",
+      "project": "lilt",
+      "resource_type": "example",
+      "name": "Go 双边焦点重定向",
+      "description": "用 float64 和 math.Exp 独立重写水平双边收敛。上游为 float32 的 expNeg 近似，本例省略焦点树、裁剪、按压、首次展开和屏幕绘制。",
+      "keywords": [
+        "lilt",
+        "example",
+        "edges",
+        "example",
+        "Go 双边焦点重定向"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/animations/cursor-glide/examples/README.md",
+      "spec_path": "projects/lilt/animations/cursor-glide/examples/example.json",
+      "example_paths": [
+        "projects/lilt/animations/cursor-glide/examples/edges.go"
+      ],
+      "related_resource_ids": [
+        "lilt.animation.cursor-glide"
+      ],
+      "license": "Independent example, upstream MIT. See projects/lilt/LICENSE-NOTES.md",
+      "verification": [
+        "original-reimplementation",
+        "unverified"
+      ],
+      "documents": [
+        "projects/lilt/animations/cursor-glide/examples/README.md",
+        "projects/lilt/animations/cursor-glide/examples/example.json"
+      ]
+    },
+    {
+      "id": "lilt.example.component-button",
+      "project": "lilt",
+      "resource_type": "example",
+      "name": "长按确认 · HTML 演示",
+      "description": "按住 Save 或空格，观察白色区域退去。提前松开可以取消。",
+      "keywords": [
+        "长按确认 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "lilt.component.button"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/button/README.md",
+      "spec_path": "projects/lilt/components/button/examples/example.json",
+      "example_paths": [
+        "projects/lilt/components/button/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.button",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/button/README.md",
+        "projects/lilt/components/button/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。按住空格提前释放取消、达到长按门槛、延迟等待与成功提示"
+    },
+    {
+      "id": "lilt.example.component-checkbox",
+      "project": "lilt",
+      "resource_type": "example",
+      "name": "方框勾选与回滚 · HTML 演示",
+      "description": "点按一行更改设置。开启模拟失败，观察旧值恢复与横向反馈。",
+      "keywords": [
+        "方框勾选与回滚 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "lilt.component.checkbox"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/checkbox/README.md",
+      "spec_path": "projects/lilt/components/checkbox/examples/example.json",
+      "example_paths": [
+        "projects/lilt/components/checkbox/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.checkbox",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/checkbox/README.md",
+        "projects/lilt/components/checkbox/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。复选切换、异步确认与失败回滚"
+    },
+    {
+      "id": "lilt.example.component-chip",
+      "project": "lilt",
+      "resource_type": "example",
+      "name": "单个受控标签 · HTML 演示",
+      "description": "点击标签只发出事件。用屏外按钮调用 SetOn，改变横线。",
+      "keywords": [
+        "单个受控标签 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "lilt.component.chip"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/chip/README.md",
+      "spec_path": "projects/lilt/components/chip/examples/example.json",
+      "example_paths": [
+        "projects/lilt/components/chip/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.chip",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/chip/README.md",
+        "projects/lilt/components/chip/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。点击保持原值、显式 SetOn 与横线出现"
+    },
+    {
+      "id": "lilt.example.component-choice",
+      "project": "lilt",
+      "resource_type": "example",
+      "name": "横向单选 · HTML 演示",
+      "description": "选择一个均衡模式。左右方向键移动焦点，空格确认。",
+      "keywords": [
+        "横向单选 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "lilt.component.choice"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/choice/README.md",
+      "spec_path": "projects/lilt/components/choice/examples/example.json",
+      "example_paths": [
+        "projects/lilt/components/choice/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.choice",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/choice/README.md",
+        "projects/lilt/components/choice/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。键盘焦点与选中分开、互斥切换与反向选择"
+    },
+    {
+      "id": "lilt.example.component-dialog",
+      "project": "lilt",
+      "resource_type": "example",
+      "name": "确认对话框 · HTML 演示",
+      "description": "点按 Apply，尝试成功和失败两条路径。失败时保留对话框。 按 Esc 返回。",
+      "keywords": [
+        "确认对话框 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "lilt.component.dialog"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/dialog/README.md",
+      "spec_path": "projects/lilt/components/dialog/examples/example.json",
+      "example_paths": [
+        "projects/lilt/components/dialog/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.dialog",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/dialog/README.md",
+        "projects/lilt/components/dialog/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。失败保留、取消恢复焦点与成功关闭"
+    },
+    {
+      "id": "lilt.example.component-drawer",
+      "project": "lilt",
+      "resource_type": "example",
+      "name": "四边抽屉 · HTML 演示",
+      "description": "从屏外选择边缘，点按 Open。观察贴边一侧的轮廓与关闭方向。 按 Esc 返回。",
+      "keywords": [
+        "四边抽屉 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "lilt.component.drawer"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/drawer/README.md",
+      "spec_path": "projects/lilt/components/drawer/examples/example.json",
+      "example_paths": [
+        "projects/lilt/components/drawer/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.drawer",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/drawer/README.md",
+        "projects/lilt/components/drawer/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。四个打开方向、首焦点、Esc 关闭和触发者焦点恢复"
+    },
+    {
+      "id": "lilt.example.component-input",
+      "project": "lilt",
+      "resource_type": "example",
+      "name": "异步文本输入 · HTML 演示",
+      "description": "输入短名称。在保存时继续输入，观察成功追报或失败回退。",
+      "keywords": [
+        "异步文本输入 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "lilt.component.input"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/input/README.md",
+      "spec_path": "projects/lilt/components/input/examples/example.json",
+      "example_paths": [
+        "projects/lilt/components/input/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.input",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/input/README.md",
+        "projects/lilt/components/input/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。连续编辑、完成后追报、异常时恢复上轮值"
+    },
+    {
+      "id": "lilt.example.component-keyboard",
+      "project": "lilt",
+      "resource_type": "example",
+      "name": "临时编辑与软键盘 · HTML 演示",
+      "description": "打开键盘，试用 Shift、123、退格与 OK。确认前只改预览。 按 Esc 返回。",
+      "keywords": [
+        "临时编辑与软键盘 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "lilt.component.keyboard"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/keyboard/README.md",
+      "spec_path": "projects/lilt/components/keyboard/examples/example.json",
+      "example_paths": [
+        "projects/lilt/components/keyboard/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.keyboard",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/keyboard/README.md",
+        "projects/lilt/components/keyboard/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。单次 Shift、数字层、退格、提交、返回丢弃未提交编辑"
+    },
+    {
+      "id": "lilt.example.component-label",
+      "project": "lilt",
+      "resource_type": "example",
+      "name": "长标题往返滚动 · HTML 演示",
+      "description": "让长标题获得焦点，等一秒观察滚动。切换短标题或移开焦点使其归位。",
+      "keywords": [
+        "长标题往返滚动 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "lilt.component.label"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/label/README.md",
+      "spec_path": "projects/lilt/components/label/examples/example.json",
+      "example_paths": [
+        "projects/lilt/components/label/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.label",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/label/README.md",
+        "projects/lilt/components/label/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。长标题聚焦后停留与位移、切换短标题后停止"
+    },
+    {
+      "id": "lilt.example.component-list",
+      "project": "lilt",
+      "resource_type": "example",
+      "name": "菜单焦点与页面视差 · HTML 演示",
+      "description": "用 ↑ ↓ 或屏外按键换行，回车打开详情，Esc 返回。试试连续反向移动。",
+      "keywords": [
+        "菜单焦点与页面视差 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "lilt.component.list"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/list/README.md",
+      "spec_path": "projects/lilt/components/list/examples/example.json",
+      "example_paths": [
+        "projects/lilt/components/list/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.list",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/list/README.md",
+        "projects/lilt/components/list/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。焦点快速反向、第五行显露与光标落位、打开详情和返回恢复焦点"
+    },
+    {
+      "id": "lilt.example.component-list-item",
+      "project": "lilt",
+      "resource_type": "example",
+      "name": "设置行与尾值 · HTML 演示",
+      "description": "点按 Sync。比较快速完成和等待三点，或模拟一次失败。",
+      "keywords": [
+        "设置行与尾值 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "lilt.component.list-item"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/list-item/README.md",
+      "spec_path": "projects/lilt/components/list-item/examples/example.json",
+      "example_paths": [
+        "projects/lilt/components/list-item/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.list-item",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/list-item/README.md",
+        "projects/lilt/components/list-item/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。尾值等待、忙时防重入、快速失败保留旧值"
+    },
+    {
+      "id": "lilt.example.component-radio",
+      "project": "lilt",
+      "resource_type": "example",
+      "name": "单选组与回滚 · HTML 演示",
+      "description": "点按一行更改设置。开启模拟失败，观察旧值恢复与横向反馈。",
+      "keywords": [
+        "单选组与回滚 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "lilt.component.radio"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/radio/README.md",
+      "spec_path": "projects/lilt/components/radio/examples/example.json",
+      "example_paths": [
+        "projects/lilt/components/radio/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.radio",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/radio/README.md",
+        "projects/lilt/components/radio/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。互斥选择、异步确认与失败回滚"
+    },
+    {
+      "id": "lilt.example.component-scroll",
+      "project": "lilt",
+      "resource_type": "example",
+      "name": "边缘阻力与松手外推 · HTML 演示",
+      "description": "在屏内上下拖动，到边缘继续拉。也能用方向键或屏外按钮滚动。",
+      "keywords": [
+        "边缘阻力与松手外推 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "lilt.component.scroll"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/scroll/README.md",
+      "spec_path": "projects/lilt/components/scroll/examples/example.json",
+      "example_paths": [
+        "projects/lilt/components/scroll/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.scroll",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/scroll/README.md",
+        "projects/lilt/components/scroll/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。拖动释放外推、拉过上界回零、方向键步进"
+    },
+    {
+      "id": "lilt.example.component-select",
+      "project": "lilt",
+      "resource_type": "example",
+      "name": "底部单选列表 · HTML 演示",
+      "description": "打开 Mode 更换速度。选中后自动收起，再次打开会定位当前项。 按 Esc 返回。",
+      "keywords": [
+        "底部单选列表 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "lilt.component.select"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/select/README.md",
+      "spec_path": "projects/lilt/components/select/examples/example.json",
+      "example_paths": [
+        "projects/lilt/components/select/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.select",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/select/README.md",
+        "projects/lilt/components/select/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。选中后收起、再次打开定位当前值、退出保留选择"
+    },
+    {
+      "id": "lilt.example.component-toast",
+      "project": "lilt",
+      "resource_type": "example",
+      "name": "非模态消息替换 · HTML 演示",
+      "description": "连续按 Save 或 Copy。提示在底部替换，底层按钮保持可操作。",
+      "keywords": [
+        "非模态消息替换 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "lilt.component.toast"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/toast/README.md",
+      "spec_path": "projects/lilt/components/toast/examples/example.json",
+      "example_paths": [
+        "projects/lilt/components/toast/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.toast",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/toast/README.md",
+        "projects/lilt/components/toast/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。连续替换提示、底层保焦、旧层移除和自动关闭"
+    },
+    {
+      "id": "lilt.example.component-toggles",
+      "project": "lilt",
+      "resource_type": "example",
+      "name": "位掩码多选 · HTML 演示",
+      "description": "分别开关三个音效，查看位掩码如何变化。",
+      "keywords": [
+        "位掩码多选 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "lilt.component.toggles"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/components/toggles/README.md",
+      "spec_path": "projects/lilt/components/toggles/examples/example.json",
+      "example_paths": [
+        "projects/lilt/components/toggles/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "lilt.component.toggles",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/lilt/components/toggles/README.md",
+        "projects/lilt/components/toggles/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。多选置位、清位与掩码显示"
+    },
+    {
+      "id": "lilt.design-language.colors",
+      "project": "lilt",
+      "resource_type": "design-language",
+      "name": "colors",
+      "description": "lilt / design-language / colors",
+      "keywords": [
+        "lilt",
+        "design",
+        "language",
+        "colors",
+        "design-language",
+        "colors"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/design-language/colors.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/design-language/colors.md"
+      ]
+    },
+    {
+      "id": "lilt.design-language.icons",
+      "project": "lilt",
+      "resource_type": "design-language",
+      "name": "icons",
+      "description": "lilt / design-language / icons",
+      "keywords": [
+        "lilt",
+        "design",
+        "language",
+        "icons",
+        "design-language",
+        "icons"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/design-language/icons.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/design-language/icons.md"
+      ]
+    },
+    {
+      "id": "lilt.design-language.layout",
+      "project": "lilt",
+      "resource_type": "design-language",
+      "name": "layout",
+      "description": "lilt / design-language / layout",
+      "keywords": [
+        "lilt",
+        "design",
+        "language",
+        "layout",
+        "design-language",
+        "layout"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/design-language/layout.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/design-language/layout.md"
+      ]
+    },
+    {
+      "id": "lilt.design-language.materials",
+      "project": "lilt",
+      "resource_type": "design-language",
+      "name": "materials",
+      "description": "lilt / design-language / materials",
+      "keywords": [
+        "lilt",
+        "design",
+        "language",
+        "materials",
+        "design-language",
+        "materials"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/design-language/materials.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/design-language/materials.md"
+      ]
+    },
+    {
+      "id": "lilt.design-language.overview",
+      "project": "lilt",
+      "resource_type": "design-language",
+      "name": "overview",
+      "description": "lilt / design-language / overview",
+      "keywords": [
+        "lilt",
+        "design",
+        "language",
+        "overview",
+        "design-language",
+        "overview"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/design-language/overview.md",
+      "spec_path": "projects/lilt/design-language/tokens.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/design-language/overview.md"
+      ]
+    },
+    {
+      "id": "lilt.design-language.spacing",
+      "project": "lilt",
+      "resource_type": "design-language",
+      "name": "spacing",
+      "description": "lilt / design-language / spacing",
+      "keywords": [
+        "lilt",
+        "design",
+        "language",
+        "spacing",
+        "design-language",
+        "spacing"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/design-language/spacing.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/design-language/spacing.md"
+      ]
+    },
+    {
+      "id": "lilt.design-language.typography",
+      "project": "lilt",
+      "resource_type": "design-language",
+      "name": "typography",
+      "description": "lilt / design-language / typography",
+      "keywords": [
+        "lilt",
+        "design",
+        "language",
+        "typography",
+        "design-language",
+        "typography"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/design-language/typography.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/design-language/typography.md"
+      ]
+    },
+    {
+      "id": "lilt.architecture.overview",
+      "project": "lilt",
+      "resource_type": "architecture",
+      "name": "overview",
+      "description": "lilt / architecture / overview",
+      "keywords": [
+        "lilt",
+        "architecture",
+        "overview",
+        "architecture",
+        "overview"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/architecture/overview.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/architecture/overview.md"
+      ]
+    },
+    {
+      "id": "lilt.interactions.overview",
+      "project": "lilt",
+      "resource_type": "interaction",
+      "name": "overview",
+      "description": "lilt / interactions / overview",
+      "keywords": [
+        "lilt",
+        "interactions",
+        "overview",
+        "interaction",
+        "overview"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/interactions/overview.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/interactions/overview.md"
+      ]
+    },
+    {
+      "id": "lilt.reference.license-notes",
+      "project": "lilt",
+      "resource_type": "reference",
+      "name": "LICENSE-NOTES.md",
+      "description": "lilt LICENSE-NOTES.md",
+      "keywords": [
+        "lilt",
+        "reference",
+        "license",
+        "notes",
+        "reference",
+        "LICENSE-NOTES.md"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/LICENSE-NOTES.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/LICENSE-NOTES.md"
+      ]
+    },
+    {
+      "id": "lilt.reference.backlog",
+      "project": "lilt",
+      "resource_type": "reference",
+      "name": "BACKLOG.md",
+      "description": "lilt BACKLOG.md",
+      "keywords": [
+        "lilt",
+        "reference",
+        "backlog",
+        "reference",
+        "BACKLOG.md"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/BACKLOG.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/BACKLOG.md"
+      ]
+    },
+    {
+      "id": "lilt.reference.source-map",
+      "project": "lilt",
+      "resource_type": "reference",
+      "name": "source-map.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "lilt",
+        "reference",
+        "source",
+        "map",
+        "reference",
+        "source-map.json"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/references/source-map.json",
+      "spec_path": "projects/lilt/references/source-map.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/references/source-map.json"
+      ]
+    },
+    {
+      "id": "lilt.reference.animation-discovery",
+      "project": "lilt",
+      "resource_type": "reference",
+      "name": "animation-discovery.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "lilt",
+        "reference",
+        "animation",
+        "discovery",
+        "reference",
+        "animation-discovery.json"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/references/animation-discovery.json",
+      "spec_path": "projects/lilt/references/animation-discovery.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "unverified"
+      ],
+      "documents": [
+        "projects/lilt/references/animation-discovery.json"
+      ]
+    },
+    {
+      "id": "lilt.reference.file-inventory",
+      "project": "lilt",
+      "resource_type": "reference",
+      "name": "file-inventory.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "lilt",
+        "reference",
+        "file",
+        "inventory",
+        "reference",
+        "file-inventory.json"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/references/file-inventory.json",
+      "spec_path": "projects/lilt/references/file-inventory.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/references/file-inventory.json"
+      ]
+    },
+    {
+      "id": "lilt.reference.acquisition",
+      "project": "lilt",
+      "resource_type": "reference",
+      "name": "acquisition.json",
+      "description": "来源获取与许可原文",
+      "keywords": [
+        "lilt",
+        "reference",
+        "acquisition",
+        "reference",
+        "acquisition.json"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/references/acquisition.json",
+      "spec_path": "projects/lilt/references/acquisition.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/references/acquisition.json"
+      ]
+    },
+    {
+      "id": "lilt.reference.UPSTREAM-LICENSE",
+      "project": "lilt",
+      "resource_type": "reference",
+      "name": "UPSTREAM-LICENSE.txt",
+      "description": "来源获取与许可原文",
+      "keywords": [
+        "lilt",
+        "reference",
+        "UPSTREAM",
+        "LICENSE",
+        "reference",
+        "UPSTREAM-LICENSE.txt"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "projects/lilt/references/UPSTREAM-LICENSE.txt",
+      "spec_path": "projects/lilt/references/UPSTREAM-LICENSE.txt",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/lilt/references/UPSTREAM-LICENSE.txt"
+      ]
+    },
+    {
       "id": "mihon.project",
       "project": "mihon",
       "resource_type": "project",
@@ -4906,7 +8247,7 @@
       "id": "mihon.animation.adaptive-sheet",
       "project": "mihon",
       "resource_type": "animation",
-      "name": "自适应面板锚点进出",
+      "name": "自适应面板锚点进出（2611）",
       "description": "手机从全高隐藏锚点滑至0；平板透明度0→1。",
       "keywords": [
         "自适应面板锚点进出",
@@ -4914,7 +8255,8 @@
         "mihon",
         "animation",
         "adaptive",
-        "sheet"
+        "sheet",
+        "2611"
       ],
       "platforms": [
         "Android"
@@ -4928,8 +8270,13 @@
       ],
       "doc_path": "projects/mihon/animations/adaptive-sheet/README.md",
       "spec_path": "projects/mihon/animations/adaptive-sheet/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/mihon/components/adaptive-sheet/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "mihon.component.adaptive-sheet",
+        "mihon.example.component-adaptive-sheet"
+      ],
       "license": "Apache-2.0",
       "verification": [
         "source-verified"
@@ -4939,13 +8286,15 @@
         "projects/mihon/animations/adaptive-sheet/README.md",
         "projects/mihon/animations/adaptive-sheet/source-reference.md",
         "projects/mihon/animations/adaptive-sheet/spec.json"
-      ]
+      ],
+      "code": "2611",
+      "preview_path": "projects/mihon/components/adaptive-sheet/examples/demo.html"
     },
     {
       "id": "mihon.animation.button-elevation",
       "project": "mihon",
       "resource_type": "animation",
-      "name": "交互驱动的按钮高度过渡",
+      "name": "交互驱动的按钮高度过渡（2612）",
       "description": "根据press/hover/focus/drag改变 elevation；并非缩放。",
       "keywords": [
         "交互驱动的按钮高度过渡",
@@ -4953,7 +8302,8 @@
         "mihon",
         "animation",
         "button",
-        "elevation"
+        "elevation",
+        "2612"
       ],
       "platforms": [
         "Android"
@@ -4967,8 +8317,12 @@
       ],
       "doc_path": "projects/mihon/animations/button-elevation/README.md",
       "spec_path": "projects/mihon/animations/button-elevation/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/mihon/animations/button-elevation/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "mihon.example.motion-button-elevation"
+      ],
       "license": "Apache-2.0",
       "verification": [
         "source-verified"
@@ -4978,13 +8332,15 @@
         "projects/mihon/animations/button-elevation/README.md",
         "projects/mihon/animations/button-elevation/source-reference.md",
         "projects/mihon/animations/button-elevation/spec.json"
-      ]
+      ],
+      "code": "2612",
+      "preview_path": "projects/mihon/animations/button-elevation/preview/demo.html"
     },
     {
       "id": "mihon.animation.combined-progress",
       "project": "mihon",
       "resource_type": "animation",
-      "name": "持续旋转的确定进度",
+      "name": "持续旋转的确定进度（2613）",
       "description": "未知进度与确定进度交叉淡入；确定进度圆环也持续旋转。",
       "keywords": [
         "持续旋转的确定进度",
@@ -4992,7 +8348,8 @@
         "mihon",
         "animation",
         "combined",
-        "progress"
+        "progress",
+        "2613"
       ],
       "platforms": [
         "Android"
@@ -5007,9 +8364,13 @@
       "doc_path": "projects/mihon/animations/combined-progress/README.md",
       "spec_path": "projects/mihon/animations/combined-progress/spec.json",
       "example_paths": [
-        "projects/mihon/animations/combined-progress/examples/RotatingProgress.kt"
+        "projects/mihon/animations/combined-progress/examples/RotatingProgress.kt",
+        "projects/mihon/components/combined-progress/examples/demo.html"
       ],
-      "related_resource_ids": [],
+      "related_resource_ids": [
+        "mihon.component.combined-progress",
+        "mihon.example.component-combined-progress"
+      ],
       "license": "Apache-2.0",
       "verification": [
         "source-verified"
@@ -5019,13 +8380,15 @@
         "projects/mihon/animations/combined-progress/README.md",
         "projects/mihon/animations/combined-progress/source-reference.md",
         "projects/mihon/animations/combined-progress/spec.json"
-      ]
+      ],
+      "code": "2613",
+      "preview_path": "projects/mihon/components/combined-progress/examples/demo.html"
     },
     {
       "id": "mihon.animation.fast-scroller",
       "project": "mihon",
       "resource_type": "animation",
-      "name": "快滚条显隐与拖动",
+      "name": "快滚条显隐与拖动（2614）",
       "description": "滚动显现、停留2秒、按平台时长淡出。",
       "keywords": [
         "快滚条显隐与拖动",
@@ -5033,7 +8396,8 @@
         "mihon",
         "animation",
         "fast",
-        "scroller"
+        "scroller",
+        "2614"
       ],
       "platforms": [
         "Android"
@@ -5047,8 +8411,12 @@
       ],
       "doc_path": "projects/mihon/animations/fast-scroller/README.md",
       "spec_path": "projects/mihon/animations/fast-scroller/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/mihon/animations/fast-scroller/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "mihon.example.motion-fast-scroller"
+      ],
       "license": "Apache-2.0",
       "verification": [
         "source-verified"
@@ -5058,13 +8426,15 @@
         "projects/mihon/animations/fast-scroller/README.md",
         "projects/mihon/animations/fast-scroller/source-reference.md",
         "projects/mihon/animations/fast-scroller/spec.json"
-      ]
+      ],
+      "code": "2614",
+      "preview_path": "projects/mihon/animations/fast-scroller/preview/demo.html"
     },
     {
       "id": "mihon.animation.reader-bars",
       "project": "mihon",
       "resource_type": "animation",
-      "name": "沉浸阅读控制层",
+      "name": "沉浸阅读控制层（2615）",
       "description": "顶栏上滑、底栏下滑、纵向导航向所在侧滑出，同时透明度变化。",
       "keywords": [
         "沉浸阅读控制层",
@@ -5072,7 +8442,8 @@
         "mihon",
         "animation",
         "reader",
-        "bars"
+        "bars",
+        "2615"
       ],
       "platforms": [
         "Android"
@@ -5087,9 +8458,12 @@
       "doc_path": "projects/mihon/animations/reader-bars/README.md",
       "spec_path": "projects/mihon/animations/reader-bars/spec.json",
       "example_paths": [
-        "projects/mihon/animations/reader-bars/examples/ReaderBars.kt"
+        "projects/mihon/animations/reader-bars/examples/ReaderBars.kt",
+        "projects/mihon/animations/reader-bars/preview/demo.html"
       ],
-      "related_resource_ids": [],
+      "related_resource_ids": [
+        "mihon.example.motion-reader-bars"
+      ],
       "license": "Apache-2.0",
       "verification": [
         "source-verified"
@@ -5099,13 +8473,15 @@
         "projects/mihon/animations/reader-bars/README.md",
         "projects/mihon/animations/reader-bars/source-reference.md",
         "projects/mihon/animations/reader-bars/spec.json"
-      ]
+      ],
+      "code": "2615",
+      "preview_path": "projects/mihon/animations/reader-bars/preview/demo.html"
     },
     {
       "id": "mihon.animation.shared-axis-navigation",
       "project": "mihon",
       "resource_type": "animation",
-      "name": "页面共享轴过渡",
+      "name": "页面共享轴过渡（2616）",
       "description": "Material shared axis X 表达向前/返回；不是共享元素封面过渡。",
       "keywords": [
         "页面共享轴过渡",
@@ -5114,7 +8490,8 @@
         "animation",
         "shared",
         "axis",
-        "navigation"
+        "navigation",
+        "2616"
       ],
       "platforms": [
         "Android"
@@ -5128,8 +8505,12 @@
       ],
       "doc_path": "projects/mihon/animations/shared-axis-navigation/README.md",
       "spec_path": "projects/mihon/animations/shared-axis-navigation/spec.json",
-      "example_paths": [],
-      "related_resource_ids": [],
+      "example_paths": [
+        "projects/mihon/animations/shared-axis-navigation/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "mihon.example.motion-shared-axis-navigation"
+      ],
       "license": "Apache-2.0",
       "verification": [
         "source-verified"
@@ -5139,13 +8520,15 @@
         "projects/mihon/animations/shared-axis-navigation/README.md",
         "projects/mihon/animations/shared-axis-navigation/source-reference.md",
         "projects/mihon/animations/shared-axis-navigation/spec.json"
-      ]
+      ],
+      "code": "2616",
+      "preview_path": "projects/mihon/animations/shared-axis-navigation/preview/demo.html"
     },
     {
       "id": "mihon.component.adaptive-sheet",
       "project": "mihon",
       "resource_type": "component",
-      "name": "AdaptiveSheet",
+      "name": "AdaptiveSheet（2101）",
       "description": "手机底部面板/平板居中面板",
       "keywords": [
         "AdaptiveSheet",
@@ -5153,7 +8536,8 @@
         "mihon",
         "component",
         "adaptive",
-        "sheet"
+        "sheet",
+        "2101"
       ],
       "platforms": [
         "Android"
@@ -5181,13 +8565,15 @@
       "documents": [
         "projects/mihon/components/adaptive-sheet/README.md",
         "projects/mihon/components/adaptive-sheet/spec.json"
-      ]
+      ],
+      "code": "2101",
+      "preview_path": "projects/mihon/components/adaptive-sheet/examples/demo.html"
     },
     {
       "id": "mihon.component.collapsible-box",
       "project": "mihon",
       "resource_type": "component",
-      "name": "CollapsibleBox",
+      "name": "CollapsibleBox（2102）",
       "description": "设置/说明组的渐进披露",
       "keywords": [
         "CollapsibleBox",
@@ -5195,7 +8581,8 @@
         "mihon",
         "component",
         "collapsible",
-        "box"
+        "box",
+        "2102"
       ],
       "platforms": [
         "Android"
@@ -5222,13 +8609,15 @@
       "documents": [
         "projects/mihon/components/collapsible-box/README.md",
         "projects/mihon/components/collapsible-box/spec.json"
-      ]
+      ],
+      "code": "2102",
+      "preview_path": "projects/mihon/components/collapsible-box/examples/demo.html"
     },
     {
       "id": "mihon.component.combined-progress",
       "project": "mihon",
       "resource_type": "component",
-      "name": "CombinedCircularProgressIndicator",
+      "name": "CombinedCircularProgressIndicator（2103）",
       "description": "下载等任务进度反馈",
       "keywords": [
         "CombinedCircularProgressIndicator",
@@ -5236,7 +8625,8 @@
         "mihon",
         "component",
         "combined",
-        "progress"
+        "progress",
+        "2103"
       ],
       "platforms": [
         "Android"
@@ -5264,13 +8654,15 @@
       "documents": [
         "projects/mihon/components/combined-progress/README.md",
         "projects/mihon/components/combined-progress/spec.json"
-      ]
+      ],
+      "code": "2103",
+      "preview_path": "projects/mihon/components/combined-progress/examples/demo.html"
     },
     {
       "id": "mihon.component.two-panel",
       "project": "mihon",
       "resource_type": "component",
-      "name": "TwoPanelBox",
+      "name": "TwoPanelBox（2104）",
       "description": "大屏主从信息并列",
       "keywords": [
         "TwoPanelBox",
@@ -5278,7 +8670,8 @@
         "mihon",
         "component",
         "two",
-        "panel"
+        "panel",
+        "2104"
       ],
       "platforms": [
         "Android"
@@ -5305,7 +8698,9 @@
       "documents": [
         "projects/mihon/components/two-panel/README.md",
         "projects/mihon/components/two-panel/spec.json"
-      ]
+      ],
+      "code": "2104",
+      "preview_path": "projects/mihon/components/two-panel/examples/demo.html"
     },
     {
       "id": "mihon.example.rotating-progress",
@@ -6190,7 +9585,7 @@
       "id": "smooth-option-switcher.animation.billing-glide",
       "project": "smooth-option-switcher",
       "resource_type": "animation",
-      "name": "月付与年付次滑块切换",
+      "name": "月付与年付次滑块切换（5611）",
       "description": "月付切到年付时浅色底块沿右半区横移，选中文字变黑，另一项转灰。主滑块保持不动。",
       "keywords": [
         "月付与年付次滑块切换",
@@ -6212,7 +9607,8 @@
         "toggle",
         "selector",
         "keyboard",
-        "reduced motion"
+        "reduced motion",
+        "5611"
       ],
       "platforms": [
         "Web"
@@ -6247,13 +9643,15 @@
         "projects/smooth-option-switcher/animations/billing-glide/source-reference.md",
         "projects/smooth-option-switcher/animations/billing-glide/spec.json"
       ],
-      "runtime_scope": "无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。"
+      "runtime_scope": "无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。",
+      "code": "5611",
+      "preview_path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html"
     },
     {
       "id": "smooth-option-switcher.animation.primary-glide",
       "project": "smooth-option-switcher",
       "resource_type": "animation",
-      "name": "主滑块平移与 Free 文字变色",
+      "name": "主滑块平移与 Free 文字变色（5612）",
       "description": "选中 Premium 时，主滑块向右移动自身宽度，Free 文字先变灰。返回时反向移动。",
       "keywords": [
         "主滑块平移与 Free 文字变色",
@@ -6275,7 +9673,8 @@
         "toggle",
         "selector",
         "keyboard",
-        "reduced motion"
+        "reduced motion",
+        "5612"
       ],
       "platforms": [
         "Web"
@@ -6310,13 +9709,15 @@
         "projects/smooth-option-switcher/animations/primary-glide/source-reference.md",
         "projects/smooth-option-switcher/animations/primary-glide/spec.json"
       ],
-      "runtime_scope": "无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。"
+      "runtime_scope": "无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。",
+      "code": "5612",
+      "preview_path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html"
     },
     {
       "id": "smooth-option-switcher.animation.submenu-expand",
       "project": "smooth-option-switcher",
       "resource_type": "animation",
-      "name": "计费子菜单原位展开与标题退场",
+      "name": "计费子菜单原位展开与标题退场（5613）",
       "description": "Premium 标题向下缩小并淡出，紧凑预览扩成可选的月付与年付，分隔点消失，浅色次滑块出现。",
       "keywords": [
         "计费子菜单原位展开与标题退场",
@@ -6338,7 +9739,8 @@
         "toggle",
         "selector",
         "keyboard",
-        "reduced motion"
+        "reduced motion",
+        "5613"
       ],
       "platforms": [
         "Web"
@@ -6373,13 +9775,15 @@
         "projects/smooth-option-switcher/animations/submenu-expand/source-reference.md",
         "projects/smooth-option-switcher/animations/submenu-expand/spec.json"
       ],
-      "runtime_scope": "无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。"
+      "runtime_scope": "无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。",
+      "code": "5613",
+      "preview_path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html"
     },
     {
       "id": "smooth-option-switcher.component.billing-menu",
       "project": "smooth-option-switcher",
       "resource_type": "component",
-      "name": "计费周期子选择器",
+      "name": "计费周期子选择器（5101）",
       "description": "依附于 Premium 的月付和年付选择，收起时保留当前值并作为预览。",
       "keywords": [
         "计费周期子选择器",
@@ -6401,7 +9805,8 @@
         "toggle",
         "selector",
         "keyboard",
-        "reduced motion"
+        "reduced motion",
+        "5101"
       ],
       "platforms": [
         "Web"
@@ -6433,13 +9838,15 @@
         "projects/smooth-option-switcher/components/billing-menu/README.md",
         "projects/smooth-option-switcher/components/billing-menu/spec.json"
       ],
-      "runtime_scope": "无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。"
+      "runtime_scope": "无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。",
+      "code": "5101",
+      "preview_path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html"
     },
     {
       "id": "smooth-option-switcher.component.plan-switcher",
       "project": "smooth-option-switcher",
       "resource_type": "component",
-      "name": "方案分段选择器",
+      "name": "方案分段选择器（5102）",
       "description": "二选一方案，只有付费档需要周期。包含一个常驻的计费子组件。",
       "keywords": [
         "方案分段选择器",
@@ -6461,7 +9868,8 @@
         "toggle",
         "selector",
         "keyboard",
-        "reduced motion"
+        "reduced motion",
+        "5102"
       ],
       "platforms": [
         "Web"
@@ -6493,7 +9901,9 @@
         "projects/smooth-option-switcher/components/plan-switcher/README.md",
         "projects/smooth-option-switcher/components/plan-switcher/spec.json"
       ],
-      "runtime_scope": "无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。"
+      "runtime_scope": "无头 Chromium 156 的两份静态参考页，覆盖选中、插值、键盘与减弱动态。快速往返出现误命中，详见运行记录。",
+      "code": "5102",
+      "preview_path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html"
     },
     {
       "id": "smooth-option-switcher.example.nested-selector",
@@ -7176,6 +10586,1238 @@
       ]
     },
     {
+      "id": "cherry-studio.example.motion-composer-dock",
+      "project": "cherry-studio",
+      "resource_type": "example",
+      "name": "输入框归位反馈（3611） · HTML",
+      "description": "输入一段文字再点归位。可以反复触发，文本保持不变。",
+      "keywords": [
+        "cherry",
+        "studio",
+        "example",
+        "motion",
+        "composer",
+        "dock",
+        "example",
+        "输入框归位反馈（3611） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React 19",
+        "Electron 45",
+        "Tailwind CSS 4",
+        "Radix UI",
+        "Motion React"
+      ],
+      "doc_path": "projects/cherry-studio/animations/composer-dock/README.md",
+      "spec_path": "projects/cherry-studio/animations/composer-dock/preview/example.json",
+      "example_paths": [
+        "projects/cherry-studio/animations/composer-dock/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio.animation.composer-dock"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio/animations/composer-dock/README.md",
+        "projects/cherry-studio/animations/composer-dock/preview/example.json"
+      ],
+      "upstream_license": "AGPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 归位轨道与重播"
+    },
+    {
+      "id": "cherry-studio.example.motion-heatmap-entry",
+      "project": "cherry-studio",
+      "resource_type": "example",
+      "name": "用量格子入场（3613） · HTML",
+      "description": "重新播放用量方格的缩放和淡入。",
+      "keywords": [
+        "cherry",
+        "studio",
+        "example",
+        "motion",
+        "heatmap",
+        "entry",
+        "example",
+        "用量格子入场（3613） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React 19",
+        "Electron 45",
+        "Tailwind CSS 4",
+        "Radix UI",
+        "Motion React"
+      ],
+      "doc_path": "projects/cherry-studio/animations/heatmap-entry/README.md",
+      "spec_path": "projects/cherry-studio/animations/heatmap-entry/preview/example.json",
+      "example_paths": [
+        "projects/cherry-studio/animations/heatmap-entry/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio.animation.heatmap-entry"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio/animations/heatmap-entry/README.md",
+        "projects/cherry-studio/animations/heatmap-entry/preview/example.json"
+      ],
+      "upstream_license": "AGPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 方格数量与入场动画"
+    },
+    {
+      "id": "cherry-studio.example.motion-selector-shell",
+      "project": "cherry-studio",
+      "resource_type": "example",
+      "name": "方向感知选择浮层（3615） · HTML",
+      "description": "选择展开方向，点开浮层。再次点击或按 Esc 收起。",
+      "keywords": [
+        "cherry",
+        "studio",
+        "example",
+        "motion",
+        "selector",
+        "shell",
+        "example",
+        "方向感知选择浮层（3615） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React 19",
+        "Electron 45",
+        "Tailwind CSS 4",
+        "Radix UI",
+        "Motion React"
+      ],
+      "doc_path": "projects/cherry-studio/animations/selector-shell/README.md",
+      "spec_path": "projects/cherry-studio/animations/selector-shell/preview/example.json",
+      "example_paths": [
+        "projects/cherry-studio/animations/selector-shell/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio.animation.selector-shell"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio/animations/selector-shell/README.md",
+        "projects/cherry-studio/animations/selector-shell/preview/example.json"
+      ],
+      "upstream_license": "AGPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 打开和 Esc 退出"
+    },
+    {
+      "id": "cherry-studio.example.motion-smooth-scroll",
+      "project": "cherry-studio",
+      "resource_type": "example",
+      "name": "可取消的阅读定位滚动（3616） · HTML",
+      "description": "跳到另一端，途中反向点击或用滚轮打断。",
+      "keywords": [
+        "cherry",
+        "studio",
+        "example",
+        "motion",
+        "smooth",
+        "scroll",
+        "example",
+        "可取消的阅读定位滚动（3616） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React 19",
+        "Electron 45",
+        "Tailwind CSS 4",
+        "Radix UI",
+        "Motion React"
+      ],
+      "doc_path": "projects/cherry-studio/animations/smooth-scroll/README.md",
+      "spec_path": "projects/cherry-studio/animations/smooth-scroll/preview/example.json",
+      "example_paths": [
+        "projects/cherry-studio/animations/smooth-scroll/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio.animation.smooth-scroll"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio/animations/smooth-scroll/README.md",
+        "projects/cherry-studio/animations/smooth-scroll/preview/example.json"
+      ],
+      "upstream_license": "AGPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 末尾定位和反向中断"
+    },
+    {
+      "id": "cherry-studio.example.motion-text-shimmer",
+      "project": "cherry-studio",
+      "resource_type": "example",
+      "name": "文字流光等待态（3617） · HTML",
+      "description": "暂停和继续文字流光，观察文字区域以外的背景。",
+      "keywords": [
+        "cherry",
+        "studio",
+        "example",
+        "motion",
+        "text",
+        "shimmer",
+        "example",
+        "文字流光等待态（3617） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React 19",
+        "Electron 45",
+        "Tailwind CSS 4",
+        "Radix UI",
+        "Motion React"
+      ],
+      "doc_path": "projects/cherry-studio/animations/text-shimmer/README.md",
+      "spec_path": "projects/cherry-studio/animations/text-shimmer/preview/example.json",
+      "example_paths": [
+        "projects/cherry-studio/animations/text-shimmer/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio.animation.text-shimmer"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio/animations/text-shimmer/README.md",
+        "projects/cherry-studio/animations/text-shimmer/preview/example.json"
+      ],
+      "upstream_license": "AGPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 暂停保持与恢复后的绘制变化"
+    },
+    {
+      "id": "cherry-studio-app.example.motion-effort-slider",
+      "project": "cherry-studio-app",
+      "resource_type": "example",
+      "name": "离散滑杆磁吸（1611） · HTML",
+      "description": "拖动滑杆后释放，或点击下一档。左右键也能切换。",
+      "keywords": [
+        "cherry",
+        "studio",
+        "app",
+        "example",
+        "motion",
+        "effort",
+        "slider",
+        "example",
+        "离散滑杆磁吸（1611） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React Native 0.88.1",
+        "Expo 58",
+        "Reanimated 4.7.1",
+        "Gesture Handler",
+        "Skia",
+        "Uniwind"
+      ],
+      "doc_path": "projects/cherry-studio-app/animations/effort-slider/README.md",
+      "spec_path": "projects/cherry-studio-app/animations/effort-slider/preview/example.json",
+      "example_paths": [
+        "projects/cherry-studio-app/animations/effort-slider/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio-app.animation.effort-slider"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio-app/animations/effort-slider/README.md",
+        "projects/cherry-studio-app/animations/effort-slider/preview/example.json"
+      ],
+      "upstream_license": "AGPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 切换档位、键盘回退和吸附目标"
+    },
+    {
+      "id": "cherry-studio-app.example.motion-foil-loader",
+      "project": "cherry-studio-app",
+      "resource_type": "example",
+      "name": "图片生成珠光 Shader（1612） · HTML",
+      "description": "暂停或继续珠光扫过，观察高光的位置。",
+      "keywords": [
+        "cherry",
+        "studio",
+        "app",
+        "example",
+        "motion",
+        "foil",
+        "loader",
+        "example",
+        "图片生成珠光 Shader（1612） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React Native 0.88.1",
+        "Expo 58",
+        "Reanimated 4.7.1",
+        "Gesture Handler",
+        "Skia",
+        "Uniwind"
+      ],
+      "doc_path": "projects/cherry-studio-app/animations/foil-loader/README.md",
+      "spec_path": "projects/cherry-studio-app/animations/foil-loader/preview/example.json",
+      "example_paths": [
+        "projects/cherry-studio-app/animations/foil-loader/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio-app.animation.foil-loader"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio-app/animations/foil-loader/README.md",
+        "projects/cherry-studio-app/animations/foil-loader/preview/example.json"
+      ],
+      "upstream_license": "AGPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 暂停保持与恢复后的绘制变化"
+    },
+    {
+      "id": "cherry-studio-app.example.motion-image-zoom",
+      "project": "cherry-studio-app",
+      "resource_type": "example",
+      "name": "图片捏合/双击缩放（1613） · HTML",
+      "description": "双击图案的任意位置放大或复位，也可以点下方按钮。",
+      "keywords": [
+        "cherry",
+        "studio",
+        "app",
+        "example",
+        "motion",
+        "image",
+        "zoom",
+        "example",
+        "图片捏合/双击缩放（1613） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React Native 0.88.1",
+        "Expo 58",
+        "Reanimated 4.7.1",
+        "Gesture Handler",
+        "Skia",
+        "Uniwind"
+      ],
+      "doc_path": "projects/cherry-studio-app/animations/image-zoom/README.md",
+      "spec_path": "projects/cherry-studio-app/animations/image-zoom/preview/example.json",
+      "example_paths": [
+        "projects/cherry-studio-app/animations/image-zoom/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio-app.animation.image-zoom"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio-app/animations/image-zoom/README.md",
+        "projects/cherry-studio-app/animations/image-zoom/preview/example.json"
+      ],
+      "upstream_license": "AGPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 放大与双击复位"
+    },
+    {
+      "id": "cherry-studio-app.example.motion-rotating-text",
+      "project": "cherry-studio-app",
+      "resource_type": "example",
+      "name": "短语弹簧切换（1616） · HTML",
+      "description": "切换短语，反向播放比较进入和离开轨道。",
+      "keywords": [
+        "cherry",
+        "studio",
+        "app",
+        "example",
+        "motion",
+        "rotating",
+        "text",
+        "example",
+        "短语弹簧切换（1616） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React Native 0.88.1",
+        "Expo 58",
+        "Reanimated 4.7.1",
+        "Gesture Handler",
+        "Skia",
+        "Uniwind"
+      ],
+      "doc_path": "projects/cherry-studio-app/animations/rotating-text/README.md",
+      "spec_path": "projects/cherry-studio-app/animations/rotating-text/preview/example.json",
+      "example_paths": [
+        "projects/cherry-studio-app/animations/rotating-text/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio-app.animation.rotating-text"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio-app/animations/rotating-text/README.md",
+        "projects/cherry-studio-app/animations/rotating-text/preview/example.json"
+      ],
+      "upstream_license": "AGPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 切换短语与反向进入"
+    },
+    {
+      "id": "droiddeck.example.motion-chip-glide",
+      "project": "droiddeck",
+      "resource_type": "example",
+      "name": "标签选中背景的先后缘弹性（4612） · HTML",
+      "description": "点选不同标签，或快速切换方向。观察背景的两侧如何追赶。",
+      "keywords": [
+        "droiddeck",
+        "example",
+        "motion",
+        "chip",
+        "glide",
+        "example",
+        "标签选中背景的先后缘弹性（4612） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin 2.1.0",
+        "Jetpack Compose BOM 2024.02.00",
+        "Material3",
+        "Compose Canvas",
+        "Android View Animation",
+        "Coil 2.6.0"
+      ],
+      "doc_path": "projects/droiddeck/animations/chip-glide/README.md",
+      "spec_path": "projects/droiddeck/animations/chip-glide/preview/example.json",
+      "example_paths": [
+        "projects/droiddeck/animations/chip-glide/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.animation.chip-glide"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/droiddeck/animations/chip-glide/README.md",
+        "projects/droiddeck/animations/chip-glide/preview/example.json"
+      ],
+      "upstream_license": "GPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 前后缘位移与反选"
+    },
+    {
+      "id": "droiddeck.example.motion-inner-gamer",
+      "project": "droiddeck",
+      "resource_type": "example",
+      "name": "量化更新的动态RGB主题（4614） · HTML",
+      "description": "拖动速度滑杆或暂停主题色变化。",
+      "keywords": [
+        "droiddeck",
+        "example",
+        "motion",
+        "inner",
+        "gamer",
+        "example",
+        "量化更新的动态RGB主题（4614） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin 2.1.0",
+        "Jetpack Compose BOM 2024.02.00",
+        "Material3",
+        "Compose Canvas",
+        "Android View Animation",
+        "Coil 2.6.0"
+      ],
+      "doc_path": "projects/droiddeck/animations/inner-gamer/README.md",
+      "spec_path": "projects/droiddeck/animations/inner-gamer/preview/example.json",
+      "example_paths": [
+        "projects/droiddeck/animations/inner-gamer/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.animation.inner-gamer"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/droiddeck/animations/inner-gamer/README.md",
+        "projects/droiddeck/animations/inner-gamer/preview/example.json"
+      ],
+      "upstream_license": "GPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 暂停保持与恢复后的绘制变化"
+    },
+    {
+      "id": "droiddeck.example.motion-launch-flood",
+      "project": "droiddeck",
+      "resource_type": "example",
+      "name": "按钮四边扩张到启动场景（4615） · HTML",
+      "description": "从按钮位置展开到整个模拟屏。四边首次覆盖后显示完成，重置可再次体验。",
+      "keywords": [
+        "droiddeck",
+        "example",
+        "motion",
+        "launch",
+        "flood",
+        "example",
+        "按钮四边扩张到启动场景（4615） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin 2.1.0",
+        "Jetpack Compose BOM 2024.02.00",
+        "Material3",
+        "Compose Canvas",
+        "Android View Animation",
+        "Coil 2.6.0"
+      ],
+      "doc_path": "projects/droiddeck/animations/launch-flood/README.md",
+      "spec_path": "projects/droiddeck/animations/launch-flood/preview/example.json",
+      "example_paths": [
+        "projects/droiddeck/animations/launch-flood/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.animation.launch-flood"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/droiddeck/animations/launch-flood/README.md",
+        "projects/droiddeck/animations/launch-flood/preview/example.json"
+      ],
+      "upstream_license": "GPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 四边覆盖信号与最终宽高"
+    },
+    {
+      "id": "droiddeck.example.motion-logo-throbber",
+      "project": "droiddeck",
+      "resource_type": "example",
+      "name": "品牌形变旋转加载器（4617） · HTML",
+      "description": "暂停或继续旋转，观察转动、弯折和中心点的相位。",
+      "keywords": [
+        "droiddeck",
+        "example",
+        "motion",
+        "logo",
+        "throbber",
+        "example",
+        "品牌形变旋转加载器（4617） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin 2.1.0",
+        "Jetpack Compose BOM 2024.02.00",
+        "Material3",
+        "Compose Canvas",
+        "Android View Animation",
+        "Coil 2.6.0"
+      ],
+      "doc_path": "projects/droiddeck/animations/logo-throbber/README.md",
+      "spec_path": "projects/droiddeck/animations/logo-throbber/preview/example.json",
+      "example_paths": [
+        "projects/droiddeck/animations/logo-throbber/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.animation.logo-throbber"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/droiddeck/animations/logo-throbber/README.md",
+        "projects/droiddeck/animations/logo-throbber/preview/example.json"
+      ],
+      "upstream_license": "GPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 暂停保持与恢复后的绘制变化"
+    },
+    {
+      "id": "droiddeck.example.motion-session-activity",
+      "project": "droiddeck",
+      "resource_type": "example",
+      "name": "会话Activity上下交接（4619） · HTML",
+      "description": "切换进入和退出，观察整屏的垂直交接。",
+      "keywords": [
+        "droiddeck",
+        "example",
+        "motion",
+        "session",
+        "activity",
+        "example",
+        "会话Activity上下交接（4619） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin 2.1.0",
+        "Jetpack Compose BOM 2024.02.00",
+        "Material3",
+        "Compose Canvas",
+        "Android View Animation",
+        "Coil 2.6.0"
+      ],
+      "doc_path": "projects/droiddeck/animations/session-activity/README.md",
+      "spec_path": "projects/droiddeck/animations/session-activity/preview/example.json",
+      "example_paths": [
+        "projects/droiddeck/animations/session-activity/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.animation.session-activity"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/droiddeck/animations/session-activity/README.md",
+        "projects/droiddeck/animations/session-activity/preview/example.json"
+      ],
+      "upstream_license": "GPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 会话进入与退出"
+    },
+    {
+      "id": "mihon.example.motion-button-elevation",
+      "project": "mihon",
+      "resource_type": "example",
+      "name": "交互驱动的按钮高度过渡（2612） · HTML",
+      "description": "悬停、按住或用 Tab 聚焦，观察阴影变化。",
+      "keywords": [
+        "mihon",
+        "example",
+        "motion",
+        "button",
+        "elevation",
+        "example",
+        "交互驱动的按钮高度过渡（2612） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Material3 Expressive",
+        "Voyager",
+        "Android Views"
+      ],
+      "doc_path": "projects/mihon/animations/button-elevation/README.md",
+      "spec_path": "projects/mihon/animations/button-elevation/preview/example.json",
+      "example_paths": [
+        "projects/mihon/animations/button-elevation/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "mihon.animation.button-elevation"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/mihon/animations/button-elevation/README.md",
+        "projects/mihon/animations/button-elevation/preview/example.json"
+      ],
+      "upstream_license": "Apache-2.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 悬停、退出状态"
+    },
+    {
+      "id": "mihon.example.motion-fast-scroller",
+      "project": "mihon",
+      "resource_type": "example",
+      "name": "快滚条显隐与拖动（2614） · HTML",
+      "description": "滚动章节，拖动右侧滑块，停下两秒观察淡出。",
+      "keywords": [
+        "mihon",
+        "example",
+        "motion",
+        "fast",
+        "scroller",
+        "example",
+        "快滚条显隐与拖动（2614） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Material3 Expressive",
+        "Voyager",
+        "Android Views"
+      ],
+      "doc_path": "projects/mihon/animations/fast-scroller/README.md",
+      "spec_path": "projects/mihon/animations/fast-scroller/preview/example.json",
+      "example_paths": [
+        "projects/mihon/animations/fast-scroller/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "mihon.animation.fast-scroller"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/mihon/animations/fast-scroller/README.md",
+        "projects/mihon/animations/fast-scroller/preview/example.json"
+      ],
+      "upstream_license": "Apache-2.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 滚动位置与延迟淡出"
+    },
+    {
+      "id": "mihon.example.motion-reader-bars",
+      "project": "mihon",
+      "resource_type": "example",
+      "name": "沉浸阅读控制层（2615） · HTML",
+      "description": "点按阅读区或下方按钮隐藏工具栏，再次点按恢复。",
+      "keywords": [
+        "mihon",
+        "example",
+        "motion",
+        "reader",
+        "bars",
+        "example",
+        "沉浸阅读控制层（2615） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Material3 Expressive",
+        "Voyager",
+        "Android Views"
+      ],
+      "doc_path": "projects/mihon/animations/reader-bars/README.md",
+      "spec_path": "projects/mihon/animations/reader-bars/preview/example.json",
+      "example_paths": [
+        "projects/mihon/animations/reader-bars/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "mihon.animation.reader-bars"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/mihon/animations/reader-bars/README.md",
+        "projects/mihon/animations/reader-bars/preview/example.json"
+      ],
+      "upstream_license": "Apache-2.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 隐藏和恢复上下栏"
+    },
+    {
+      "id": "mihon.example.motion-shared-axis-navigation",
+      "project": "mihon",
+      "resource_type": "example",
+      "name": "页面共享轴过渡（2616） · HTML",
+      "description": "进入下一页，再返回。比较同一水平轴上的运动方向。",
+      "keywords": [
+        "mihon",
+        "example",
+        "motion",
+        "shared",
+        "axis",
+        "navigation",
+        "example",
+        "页面共享轴过渡（2616） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Material3 Expressive",
+        "Voyager",
+        "Android Views"
+      ],
+      "doc_path": "projects/mihon/animations/shared-axis-navigation/README.md",
+      "spec_path": "projects/mihon/animations/shared-axis-navigation/preview/example.json",
+      "example_paths": [
+        "projects/mihon/animations/shared-axis-navigation/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "mihon.animation.shared-axis-navigation"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/mihon/animations/shared-axis-navigation/README.md",
+        "projects/mihon/animations/shared-axis-navigation/preview/example.json"
+      ],
+      "upstream_license": "Apache-2.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 下一页和立即返回"
+    },
+    {
+      "id": "cherry-studio-app.reference.previews",
+      "project": "cherry-studio-app",
+      "resource_type": "guide",
+      "name": "Cherry Studio Mobile 预览清单",
+      "description": "按代号定位 HTML 演示和规格",
+      "keywords": [
+        "cherry",
+        "studio",
+        "app",
+        "reference",
+        "previews",
+        "guide",
+        "Cherry Studio Mobile 预览清单"
+      ],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React Native 0.88.1",
+        "Expo 58",
+        "Reanimated 4.7.1",
+        "Gesture Handler",
+        "Skia",
+        "Uniwind"
+      ],
+      "doc_path": "previews/cherry-studio-app/README.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [
+        "cherry-studio-app.component.bottom-sheet",
+        "cherry-studio-app.component.button",
+        "cherry-studio-app.component.menu",
+        "cherry-studio-app.component.sidebar-column",
+        "cherry-studio-app.component.switch",
+        "cherry-studio-app.animation.effort-slider",
+        "cherry-studio-app.animation.foil-loader",
+        "cherry-studio-app.animation.image-zoom",
+        "cherry-studio-app.animation.menu-panel",
+        "cherry-studio-app.animation.native-bottom-sheet",
+        "cherry-studio-app.animation.rotating-text"
+      ],
+      "license": "AGPL-3.0",
+      "verification": [
+        "original-reimplementation"
+      ],
+      "documents": [
+        "previews/cherry-studio-app/README.md"
+      ]
+    },
+    {
+      "id": "mihon.reference.previews",
+      "project": "mihon",
+      "resource_type": "guide",
+      "name": "Mihon 预览清单",
+      "description": "按代号定位 HTML 演示和规格",
+      "keywords": [
+        "mihon",
+        "reference",
+        "previews",
+        "guide",
+        "Mihon 预览清单"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Material3 Expressive",
+        "Voyager",
+        "Android Views"
+      ],
+      "doc_path": "previews/mihon/README.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [
+        "mihon.component.adaptive-sheet",
+        "mihon.component.collapsible-box",
+        "mihon.component.combined-progress",
+        "mihon.component.two-panel",
+        "mihon.animation.adaptive-sheet",
+        "mihon.animation.button-elevation",
+        "mihon.animation.combined-progress",
+        "mihon.animation.fast-scroller",
+        "mihon.animation.reader-bars",
+        "mihon.animation.shared-axis-navigation"
+      ],
+      "license": "Apache-2.0",
+      "verification": [
+        "original-reimplementation"
+      ],
+      "documents": [
+        "previews/mihon/README.md"
+      ]
+    },
+    {
+      "id": "cherry-studio.reference.previews",
+      "project": "cherry-studio",
+      "resource_type": "guide",
+      "name": "Cherry Studio Desktop 预览清单",
+      "description": "按代号定位 HTML 演示和规格",
+      "keywords": [
+        "cherry",
+        "studio",
+        "reference",
+        "previews",
+        "guide",
+        "Cherry Studio Desktop 预览清单"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React 19",
+        "Electron 45",
+        "Tailwind CSS 4",
+        "Radix UI",
+        "Motion React"
+      ],
+      "doc_path": "previews/cherry-studio/README.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [
+        "cherry-studio.component.button",
+        "cherry-studio.component.dialog",
+        "cherry-studio.component.resource-pane",
+        "cherry-studio.component.sidebar-width-policy",
+        "cherry-studio.animation.composer-dock",
+        "cherry-studio.animation.dialog",
+        "cherry-studio.animation.heatmap-entry",
+        "cherry-studio.animation.resource-pane",
+        "cherry-studio.animation.selector-shell",
+        "cherry-studio.animation.smooth-scroll",
+        "cherry-studio.animation.text-shimmer"
+      ],
+      "license": "AGPL-3.0",
+      "verification": [
+        "original-reimplementation"
+      ],
+      "documents": [
+        "previews/cherry-studio/README.md"
+      ]
+    },
+    {
+      "id": "droiddeck.reference.previews",
+      "project": "droiddeck",
+      "resource_type": "guide",
+      "name": "DroidDeck 预览清单",
+      "description": "按代号定位 HTML 演示和规格",
+      "keywords": [
+        "droiddeck",
+        "reference",
+        "previews",
+        "guide",
+        "DroidDeck 预览清单"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin 2.1.0",
+        "Jetpack Compose BOM 2024.02.00",
+        "Material3",
+        "Compose Canvas",
+        "Android View Animation",
+        "Coil 2.6.0"
+      ],
+      "doc_path": "previews/droiddeck/README.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [
+        "droiddeck.component.card-detail-host",
+        "droiddeck.component.color-picker",
+        "droiddeck.component.focus-host",
+        "droiddeck.component.launcher-layout",
+        "droiddeck.component.lift-hero",
+        "droiddeck.component.primary-button",
+        "droiddeck.component.tab-strip",
+        "droiddeck.animation.button-press",
+        "droiddeck.animation.chip-glide",
+        "droiddeck.animation.focus-glide",
+        "droiddeck.animation.inner-gamer",
+        "droiddeck.animation.launch-flood",
+        "droiddeck.animation.lift-sheet",
+        "droiddeck.animation.logo-throbber",
+        "droiddeck.animation.page-flood",
+        "droiddeck.animation.session-activity"
+      ],
+      "license": "GPL-3.0",
+      "verification": [
+        "original-reimplementation"
+      ],
+      "documents": [
+        "previews/droiddeck/README.md"
+      ]
+    },
+    {
+      "id": "smooth-option-switcher.reference.previews",
+      "project": "smooth-option-switcher",
+      "resource_type": "guide",
+      "name": "Smooth Option Switcher 预览清单",
+      "description": "按代号定位 HTML 演示和规格",
+      "keywords": [
+        "smooth",
+        "option",
+        "switcher",
+        "reference",
+        "previews",
+        "guide",
+        "Smooth Option Switcher 预览清单"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML radio / label",
+        "CSS nesting",
+        ":checked ~",
+        "CSS Transitions"
+      ],
+      "doc_path": "previews/smooth-option-switcher/README.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [
+        "smooth-option-switcher.component.billing-menu",
+        "smooth-option-switcher.component.plan-switcher",
+        "smooth-option-switcher.animation.billing-glide",
+        "smooth-option-switcher.animation.primary-glide",
+        "smooth-option-switcher.animation.submenu-expand"
+      ],
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "verification": [
+        "original-reimplementation"
+      ],
+      "documents": [
+        "previews/smooth-option-switcher/README.md"
+      ]
+    },
+    {
+      "id": "lilt.reference.previews",
+      "project": "lilt",
+      "resource_type": "guide",
+      "name": "Lilt 预览清单",
+      "description": "按代号定位 HTML 演示和规格",
+      "keywords": [
+        "lilt",
+        "reference",
+        "previews",
+        "guide",
+        "Lilt 预览清单"
+      ],
+      "platforms": [
+        "TinyGo",
+        "embedded",
+        "ESP32-S3",
+        "OLED",
+        "desktop",
+        "WebAssembly"
+      ],
+      "original_stack": [
+        "Go 1.27",
+        "TinyGo",
+        "Lilt ui/widget",
+        "tinyfont v0.7.0",
+        "Ebitengine v2.10.5 (desktop)"
+      ],
+      "doc_path": "previews/lilt/README.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [
+        "lilt.component.button",
+        "lilt.component.checkbox",
+        "lilt.component.chip",
+        "lilt.component.choice",
+        "lilt.component.dialog",
+        "lilt.component.drawer",
+        "lilt.component.input",
+        "lilt.component.keyboard",
+        "lilt.component.label",
+        "lilt.component.list",
+        "lilt.component.list-item",
+        "lilt.component.radio",
+        "lilt.component.scroll",
+        "lilt.component.select",
+        "lilt.component.toast",
+        "lilt.component.toggles",
+        "lilt.animation.busy-result",
+        "lilt.animation.chip-fill",
+        "lilt.animation.cursor-glide",
+        "lilt.animation.cursor-press",
+        "lilt.animation.dialog-drop",
+        "lilt.animation.drag-fling",
+        "lilt.animation.drawer-slide",
+        "lilt.animation.hold-confirm",
+        "lilt.animation.mark-fill",
+        "lilt.animation.marquee",
+        "lilt.animation.page-stack",
+        "lilt.animation.scroll-wave",
+        "lilt.animation.toast-slide"
+      ],
+      "license": "MIT",
+      "verification": [
+        "original-reimplementation"
+      ],
+      "documents": [
+        "previews/lilt/README.md"
+      ]
+    },
+    {
+      "id": "knowledge-base.preview-guide",
+      "project": "shared",
+      "resource_type": "guide",
+      "name": "预览引导清单",
+      "description": "按项目和四位代号检索所有控件与动画",
+      "keywords": [
+        "knowledge",
+        "base",
+        "preview",
+        "guide",
+        "guide",
+        "预览引导清单"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "original_stack": [],
+      "doc_path": "previews/README.md",
+      "spec_path": "previews/index.json",
+      "example_paths": [
+        "previews/index.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio-app.reference.previews",
+        "mihon.reference.previews",
+        "cherry-studio.reference.previews",
+        "droiddeck.reference.previews",
+        "smooth-option-switcher.reference.previews",
+        "lilt.reference.previews"
+      ],
+      "license": "analysis; see linked upstream licenses",
+      "verification": [
+        "original-reimplementation"
+      ],
+      "documents": [
+        "previews/README.md",
+        "previews/codes.json",
+        "previews/index.json",
+        "previews/index.html"
+      ]
+    },
+    {
+      "id": "knowledge-base.preview-validation",
+      "project": "shared",
+      "resource_type": "reference",
+      "name": "预览路径和交互检查",
+      "description": "离线 Chromium 路由、代号与交互证据",
+      "keywords": [
+        "knowledge",
+        "base",
+        "preview",
+        "validation",
+        "reference",
+        "预览路径和交互检查"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "original_stack": [],
+      "doc_path": "preview-validation.json",
+      "spec_path": "preview-validation.json",
+      "example_paths": [
+        "tools/check-previews.cjs"
+      ],
+      "related_resource_ids": [
+        "knowledge-base.preview-guide"
+      ],
+      "license": "analysis; see linked upstream licenses",
+      "verification": [
+        "original-reimplementation"
+      ],
+      "documents": [
+        "preview-validation.json"
+      ]
+    },
+    {
       "id": "shared.animation-patterns.patterns",
       "project": "shared",
       "resource_type": "shared-pattern",
@@ -7608,7 +12250,23 @@
         "droiddeck.example.component-lift-hero",
         "droiddeck.example.component-primary-button",
         "droiddeck.example.component-tab-strip",
-        "smooth-option-switcher.example.nested-selector"
+        "smooth-option-switcher.example.nested-selector",
+        "lilt.example.component-button",
+        "lilt.example.component-checkbox",
+        "lilt.example.component-chip",
+        "lilt.example.component-choice",
+        "lilt.example.component-dialog",
+        "lilt.example.component-drawer",
+        "lilt.example.component-input",
+        "lilt.example.component-keyboard",
+        "lilt.example.component-label",
+        "lilt.example.component-list",
+        "lilt.example.component-list-item",
+        "lilt.example.component-radio",
+        "lilt.example.component-scroll",
+        "lilt.example.component-select",
+        "lilt.example.component-toast",
+        "lilt.example.component-toggles"
       ],
       "license": "analysis; see linked upstream licenses",
       "verification": [

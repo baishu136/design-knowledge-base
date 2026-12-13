@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0",
+  "id": "lilt.animation.dialog-drop",
+  "name": "Dialog 上方落入",
+  "project": "lilt",
+  "category": "overlay",
+  "effect": "居中对话框从上方落下，竖向用 Default 代替 Smooth。",
+  "applicable": "阻断式确认",
+  "not_applicable": "后台无须回应的通知",
+  "trigger": "Open 后首次 ArrangeChildren 或 Close",
+  "start_state": {
+    "offset": "−frame.Bottom()−1"
+  },
+  "end_state": {
+    "offset": 0
+  },
+  "timing": {
+    "spring": {
+      "Default": {
+        "response_s": 0.29,
+        "damping_ratio": 0.75,
+        "mass": null
+      }
+    },
+    "duration_ms": null,
+    "delay_ms": null,
+    "easing": null,
+    "repeat": null
+  },
+  "properties": {
+    "margin": 4,
+    "peek": 8
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": [
+    "测量并放置",
+    "Jump(away) 后 Set(0)",
+    "关闭时 Set(away)",
+    "两轴 Settled 后移除"
+  ],
+  "synchronization": "中心位置按实测高度计算。按钮 after 只在 err=nil 时关闭。分析认为略低阻尼有助于突出新的决策区。 移植时保持静止布局，单独驱动平移。",
+  "interruption": "按钮失败保留面板。Back 仍可单独关闭，异步返回时需防止重复关闭。 退出期间不再充当活动层。",
+  "gesture": null,
+  "accessibility": "未在该路径发现系统减少动态接入。迁移建议 直接切换可见性，保留焦点语义或消息播报。",
+  "dependencies": [
+    "Go 1.27",
+    "TinyGo",
+    "Lilt ui/widget",
+    "tinyfont v0.7.0",
+    "Ebitengine v2.10.5 (desktop)"
+  ],
+  "sources": [
+    {
+      "path": "widget/dialog.go",
+      "symbol": "NewDialog",
+      "line": 16,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "25b96cb7f5e150bf15d2e9f471ae672aeef0741737301dabf83178a27bd2e9e6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/dialog.go#L16"
+    },
+    {
+      "path": "widget/button.go",
+      "symbol": "Button.done",
+      "line": 105,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c261fc27991f6b85951d04bb10108553308b03046737b65bb656e0aaeab44158",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/button.go#L105"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layer.place",
+      "line": 95,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L95"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layer.away",
+      "line": 122,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L122"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layer.Draw",
+      "line": 151,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L151"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layerStack.add",
+      "line": 196,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L196"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layerStack.close",
+      "line": 226,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L226"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layerStack.back",
+      "line": 291,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L291"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layerStack.update",
+      "line": 322,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L322"
+    },
+    {
+      "path": "anim/spring.go",
+      "symbol": "Spring.coefficients",
+      "line": 19,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/spring.go#L19"
+    },
+    {
+      "path": "anim/value.go",
+      "symbol": "Value.step",
+      "line": 106,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/value.go#L106"
+    },
+    {
+      "path": "anim/value.go",
+      "symbol": "Value.Set",
+      "line": 45,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/value.go#L45"
+    },
+    {
+      "path": "anim/scheduler.go",
+      "symbol": "Step",
+      "line": 9,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/scheduler.go#L9"
+    },
+    {
+      "path": "ui/app.go",
+      "symbol": "frame",
+      "line": 86,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/app.go#L86"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "首次测量依赖布局。动画中可见下层和圆角面板仍要重绘，评估面板总线开销，勿假定独立合成层。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "related_resources": [
+    "lilt.component.dialog",
+    "lilt.example.component-dialog",
+    "lilt.architecture.overview"
+  ],
+  "example_paths": [
+    "projects/lilt/components/dialog/examples/demo.html"
+  ],
+  "keywords": [
+    "TinyGo",
+    "OLED",
+    "Default",
+    "Dialog",
+    "上方落入"
+  ],
+  "example_note": "关联 HTML 只演示选定行为。原生轨道与迁移差异见组件 example.json。",
+  "code": "6615",
+  "display_name": "Dialog 上方落入（6615）",
+  "preview_path": "projects/lilt/components/dialog/examples/demo.html"
+}

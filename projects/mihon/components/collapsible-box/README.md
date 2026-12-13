@@ -1,4 +1,4 @@
-# CollapsibleBox
+# CollapsibleBox（2102）
 
 `mihon.component.collapsible-box` · source-verified · runtime unverified
 

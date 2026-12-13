@@ -111,5 +111,15 @@
   },
   "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
   "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
-  "evidence_assertions": []
+  "evidence_assertions": [],
+  "code": "4611",
+  "display_name": "主按钮按压与高亮光晕（4611）",
+  "example_paths": [
+    "projects/droiddeck/components/primary-button/examples/demo.html"
+  ],
+  "related_resources": [
+    "droiddeck.component.primary-button",
+    "droiddeck.example.component-primary-button"
+  ],
+  "preview_path": "projects/droiddeck/components/primary-button/examples/demo.html"
 }

@@ -270,6 +270,8 @@ from author_droiddeck import build_project as build_droiddeck
 build_droiddeck()
 from author_switcher import build_project as build_switcher
 build_switcher()
+from author_lilt import build_project as build_lilt
+build_lilt()
 manifests=[finish_project(p) for p in PROJECTS.values()]
 dump('references-build-summary.json',manifests)
 print(json.dumps([{p['id']:{'components':len(p['components']),'animations':len(p['animations']),'tokens':len(p['tokens'])}} for p in PROJECTS.values()],ensure_ascii=False))

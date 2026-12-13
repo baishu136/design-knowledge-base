@@ -6,6 +6,8 @@
 
 ## 阅读导航
 
+[本项目预览清单](../../previews/cherry-studio/README.md) · [全部项目](../../previews/README.md)
+
 1. [设计语言](design-language/overview.md) → [Token](design-language/tokens.json) → [布局](design-language/layout.md)
 2. 按需选组件或动画，然后读取同目录 spec.json。
 3. [架构](architecture/overview.md) · [交互](interactions/overview.md) · [许可证](LICENSE-NOTES.md)
@@ -13,20 +15,20 @@
 
 ## 组件
 
-- [Shadcn Button](components/button/README.md) · [HTML 演示](components/button/examples/demo.html)
-- [Radix Dialog](components/dialog/README.md) · [HTML 演示](components/dialog/examples/demo.html)
-- [PageSidebar](components/resource-pane/README.md) · [HTML 演示](components/resource-pane/examples/demo.html)
-- [应用Sidebar宽度策略](components/sidebar-width-policy/README.md) · [HTML 演示](components/sidebar-width-policy/examples/demo.html)
+- [Shadcn Button（3101）](components/button/README.md) · [HTML 演示](components/button/examples/demo.html)
+- [Radix Dialog（3102）](components/dialog/README.md) · [HTML 演示](components/dialog/examples/demo.html)
+- [PageSidebar（3103）](components/resource-pane/README.md) · [HTML 演示](components/resource-pane/examples/demo.html)
+- [应用Sidebar宽度策略（3104）](components/sidebar-width-policy/README.md) · [HTML 演示](components/sidebar-width-policy/examples/demo.html)
 
 ## 动画
 
-- [资源栏宽度展开](animations/resource-pane/README.md)
-- [Dialog内容与遮罩](animations/dialog/README.md)
-- [方向感知选择浮层](animations/selector-shell/README.md)
-- [输入框归位反馈](animations/composer-dock/README.md)
-- [可取消的阅读定位滚动](animations/smooth-scroll/README.md)
-- [文字流光等待态](animations/text-shimmer/README.md)
-- [用量格子入场](animations/heatmap-entry/README.md)
+- [资源栏宽度展开（3614）](animations/resource-pane/README.md) · [HTML 演示](components/resource-pane/examples/demo.html)
+- [Dialog内容与遮罩（3612）](animations/dialog/README.md) · [HTML 演示](components/dialog/examples/demo.html)
+- [方向感知选择浮层（3615）](animations/selector-shell/README.md) · [HTML 演示](animations/selector-shell/preview/demo.html)
+- [输入框归位反馈（3611）](animations/composer-dock/README.md) · [HTML 演示](animations/composer-dock/preview/demo.html)
+- [可取消的阅读定位滚动（3616）](animations/smooth-scroll/README.md) · [HTML 演示](animations/smooth-scroll/preview/demo.html)
+- [文字流光等待态（3617）](animations/text-shimmer/README.md) · [HTML 演示](animations/text-shimmer/preview/demo.html)
+- [用量格子入场（3613）](animations/heatmap-entry/README.md) · [HTML 演示](animations/heatmap-entry/preview/demo.html)
 
 ## 完成边界
 

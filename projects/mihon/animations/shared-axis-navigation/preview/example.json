@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "mihon",
+  "animation_id": "mihon.animation.shared-axis-navigation",
+  "id": "mihon.example.motion-shared-axis-navigation",
+  "name": "页面共享轴过渡（2616）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
+  "upstream_license": "Apache-2.0",
+  "scope": "进入下一页，再返回。比较同一水平轴上的运动方向。",
+  "differences": "独立 Web 重写。方向性示意。24 px、260 ms 和缓动均为演示值，依赖默认值尚未追溯。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 下一页和立即返回",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "app/src/main/java/eu/kanade/presentation/util/Navigator.kt",
+      "symbol": "DefaultNavigatorScreenTransition",
+      "line": 39,
+      "commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
+      "sha256": "cba760489d5053ed7d5d6ad50c9e67fde8a75270c8c35c2ba7f3f3f61fa51697",
+      "url": "https://github.com/mihonapp/mihon/blob/4823ba69ca65fa707fb89406f3a4c43c9e0053dd/app/src/main/java/eu/kanade/presentation/util/Navigator.kt#L39"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

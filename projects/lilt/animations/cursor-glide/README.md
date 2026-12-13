@@ -1,0 +1,17 @@
+# Cursor 四边反色焦点（6613）
+
+ID：`lilt.animation.cursor-glide` · source-verified · 原项目未运行
+
+光标朝移动方向伸展，再由较慢的后缘收拢。
+
+适用：键盘、遥控器菜单
+
+不适用：没有稳定焦点目标的自由手绘
+
+- [结构化规格](spec.json)
+- [原理、状态机与迁移](implementation.md)
+- [固定版本源码](source-reference.md)
+
+参数为 null 的字段不可补成框架默认数值。没有实录预览。
+
+[独立 HTML 行为演示](../../components/list/examples/demo.html) · [差异及实测范围](../../components/list/examples/example.json) · [求解器与帧调度](../../architecture/overview.md) · [独立 Go 数值例](examples/README.md)

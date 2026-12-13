@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "id": "lilt.component.list-item",
+  "name": "ListItem 设置行",
+  "project": "lilt",
+  "purpose": "标题与一个尾值共同触发操作。",
+  "structure": "可聚焦横向 Flex → Grow=1 标题 + 可替换尾节点。",
+  "parameters": "行内距 4×1，间距 4，交叉居中并裁剪。",
+  "states": "空闲显示尾件，忙时拒绝重复激活，慢任务让位给三点。焦点随可聚焦祖先移动，指针悬停可换焦，OK 按下压缩全局光标。未见该控件独立的 hover 或 disabled 皮肤。",
+  "api": "SetTrailing 移除旧尾件，OnClick 可报错，衍生控件优先用 activate。",
+  "behavior": "尾件 Snappy 向上离场，完成从下方回位。错误给行的 Bouncy 横向速度冲量。",
+  "migration": "为加载反馈预留固定端区并使用同一行作为命中区。",
+  "minimal_usage": "widget.NewListItem(\"Sync\", widget.Trailing(widget.NewLabel(\"Off\")))",
+  "not_applicable": "标题和尾部要独立操作时需另定焦点与事件归属。",
+  "sources": [
+    {
+      "path": "widget/list.go",
+      "symbol": "NewListItem",
+      "line": 44,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b257d71b93f3c2b3c989d388dc97c508400879f85b4450a0155c14e2d3398446",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/list.go#L44"
+    },
+    {
+      "path": "widget/list.go",
+      "symbol": "ListItem.Update",
+      "line": 100,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b257d71b93f3c2b3c989d388dc97c508400879f85b4450a0155c14e2d3398446",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/list.go#L100"
+    },
+    {
+      "path": "widget/control.go",
+      "symbol": "Control.run",
+      "line": 81,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/control.go#L81"
+    },
+    {
+      "path": "widget/control.go",
+      "symbol": "drawDots",
+      "line": 184,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/control.go#L184"
+    },
+    {
+      "path": "widget/control.go",
+      "symbol": "shake",
+      "line": 171,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/control.go#L171"
+    },
+    {
+      "path": "ui/theme.go",
+      "symbol": "CurrentTheme",
+      "line": 35,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L35"
+    },
+    {
+      "path": "ui/input.go",
+      "symbol": "inputManager.pointer",
+      "line": 252,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "6d146a375c868c33256712d649769580ff9a3fad27ddb9f8182d200fb4696da7",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/input.go#L252"
+    },
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.pressed",
+      "line": 52,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L52"
+    }
+  ],
+  "related_resources": [
+    "lilt.animation.busy-result",
+    "lilt.animation.cursor-press",
+    "lilt.example.component-list-item"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Go 1.27",
+    "TinyGo",
+    "Lilt ui/widget",
+    "tinyfont v0.7.0",
+    "Ebitengine v2.10.5 (desktop)"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "OLED",
+    "TinyGo",
+    "ListItem",
+    "设置行",
+    "busy-result",
+    "cursor-press"
+  ],
+  "code": "6111",
+  "display_name": "ListItem 设置行（6111）",
+  "example_paths": [
+    "projects/lilt/components/list-item/examples/demo.html"
+  ],
+  "preview_path": "projects/lilt/components/list-item/examples/demo.html"
+}

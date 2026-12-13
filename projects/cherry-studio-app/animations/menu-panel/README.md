@@ -1,4 +1,4 @@
-# 可中断展开菜单
+# 可中断展开菜单（1614）
 
 ID：`cherry-studio-app.animation.menu-panel` · source-verified · 原项目未运行
 
@@ -13,3 +13,5 @@ ID：`cherry-studio-app.animation.menu-panel` · source-verified · 原项目未
 - [固定版本源码](source-reference.md)
 
 参数为 null 的字段不可补成框架默认数值。没有实录预览。
+
+[交互 HTML 演示](../../components/menu/examples/demo.html) · [范围与验证](../../components/menu/examples/example.json)

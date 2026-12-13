@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0",
+  "id": "lilt.animation.chip-fill",
+  "name": "Chip 居中弹性下划线",
+  "project": "lilt",
+  "category": "selection",
+  "effect": "下划线从文字中点向两侧长出，允许有限超调。",
+  "applicable": "不等宽单选或多选",
+  "not_applicable": "需要跨项连续滑块的指示器",
+  "trigger": "SetOn 改变选中状态",
+  "start_state": {
+    "fill": 0
+  },
+  "end_state": {
+    "fill": 1
+  },
+  "timing": {
+    "precision": 0.01,
+    "spring": {
+      "ChipSpring": {
+        "response_s": 0.262,
+        "damping_ratio": 0.5,
+        "mass": null
+      }
+    },
+    "duration_ms": null,
+    "delay_ms": null,
+    "easing": null,
+    "repeat": null
+  },
+  "properties": {
+    "bar_height": 2,
+    "grow": 0.25,
+    "stagger": 0.15
+  },
+  "transform_origin": "标签水平中心",
+  "keyframes_or_sequence": [
+    "组计算新值",
+    "Set 目标",
+    "居中绘横条",
+    "等待时改画三点，出错撤销"
+  ],
+  "synchronization": "w=min(fill×labelW,1.25×labelW,chipW)，x=(chipW−w)/2，y=H−3，物理宽度正值才画。分析认为以字宽为基准便于适配不等宽项，迁移时限制最大值以免越界。",
+  "interruption": "同状态不重复启动。Choice 构造时直接 Jump，运行中两项分别朝 0 和 1 运动。Toggles 失败按旧位集恢复。",
+  "gesture": null,
+  "accessibility": "未在该路径发现系统减少动态接入。迁移建议 直接切换短横线。",
+  "dependencies": [
+    "Go 1.27",
+    "TinyGo",
+    "Lilt ui/widget",
+    "tinyfont v0.7.0",
+    "Ebitengine v2.10.5 (desktop)"
+  ],
+  "sources": [
+    {
+      "path": "widget/chip.go",
+      "symbol": "NewChip",
+      "line": 39,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L39"
+    },
+    {
+      "path": "widget/chip.go",
+      "symbol": "Chip.Draw",
+      "line": 90,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L90"
+    },
+    {
+      "path": "widget/chip.go",
+      "symbol": "NewChoice",
+      "line": 155,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L155"
+    },
+    {
+      "path": "widget/chip.go",
+      "symbol": "NewToggles",
+      "line": 201,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L201"
+    },
+    {
+      "path": "widget/chip.go",
+      "symbol": "report",
+      "line": 132,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L132"
+    },
+    {
+      "path": "widget/chip.go",
+      "symbol": "chipRow",
+      "line": 107,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L107"
+    },
+    {
+      "path": "anim/spring.go",
+      "symbol": "Spring.coefficients",
+      "line": 19,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/spring.go#L19"
+    },
+    {
+      "path": "anim/value.go",
+      "symbol": "Value.step",
+      "line": 106,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/value.go#L106"
+    },
+    {
+      "path": "anim/value.go",
+      "symbol": "Value.Set",
+      "line": 45,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/value.go#L45"
+    },
+    {
+      "path": "anim/scheduler.go",
+      "symbol": "Step",
+      "line": 9,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/scheduler.go#L9"
+    },
+    {
+      "path": "ui/app.go",
+      "symbol": "frame",
+      "line": 86,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/app.go#L86"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "不改变文本布局。横排另有 Scroll 波形，保留常驻节点可避免反复分配。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "related_resources": [
+    "lilt.component.choice",
+    "lilt.example.component-choice",
+    "lilt.architecture.overview"
+  ],
+  "example_paths": [
+    "projects/lilt/components/choice/examples/demo.html"
+  ],
+  "keywords": [
+    "TinyGo",
+    "OLED",
+    "ChipSpring",
+    "Chip",
+    "居中弹性下划线"
+  ],
+  "example_note": "关联 HTML 只演示选定行为。原生轨道与迁移差异见组件 example.json。",
+  "code": "6612",
+  "display_name": "Chip 居中弹性下划线（6612）",
+  "preview_path": "projects/lilt/components/choice/examples/demo.html"
+}

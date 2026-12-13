@@ -33,6 +33,8 @@
 
 Web 双层选项可从 `smooth-option-switcher.component.plan-switcher` 进入。看 [运行记录](projects/smooth-option-switcher/references/browser-checks.md)和 [上游授权范围](projects/smooth-option-switcher/LICENSE-NOTES.md)。runtime-verified 说明实际执行的范围，可能同时存在已知失败。O/D/R/A 是上游提供的视频归源标记，P 指无障碍版增量。
 
+小屏方向键交互可从 `lilt.animation.cursor-glide` 和 `lilt.animation.scroll-wave` 进入。[Lilt 组件演示](demos.html#lilt.component.list)使用独立 Web 实现。Response 字段是求解器响应参数，不能写入固定时长。Go 样例的编译状态单独记录。
+
 ## 每个组件必须提供 HTML 演示
 
 1. 新增和更新任何项目的组件时，同步交付可离线打开、能操作的 HTML。默认位置为 `projects/<项目>/components/<组件>/examples/demo.html`，同目录放 `example.json`。不得用截图、空壳或只展示源码的页面替代。只有父子组件需要组合演示完整交互时，才可共用同一项目的页面。每个组件仍需独立索引、直达链接和测试场景。
@@ -40,6 +42,12 @@ Web 双层选项可从 `smooth-option-switcher.component.plan-switcher` 进入�
 3. 标明来源、固定 Commit、许可、实现分类、演示与原生实现的差异。原项目没写明的时长或数值须标为演示值。HTML 通过只更新演示的验证记录，不能修改原项目的 runtime_verified。
 4. 同步项目及组件 README、组件 spec.json 的 example_paths、CATALOG 的 component 和 example 条目，以及根目录 [demos.html](demos.html)。用 [维护流程](MAINTENANCE.md) 中的生成器维护，禁止只修改生成结果。
 5. 给 tools/check-components.cjs 添加对应组件 ID 的交互检查，核验窄屏和减少动态偏好。留存逐项验证范围和哈希，更新索引并运行 tools/validate.py。未实际运行或证据过期时标为 unverified，列出待验项。
+
+## 数字代号与预览
+
+组件和动画都要在 previews/codes.json 单独登记全库唯一的四位数字字符串。保留已有资源 ID 和代号，改名、重排或重新生成时不得重编号。名称显示为“名称（4615）”。已停用的代号不可分配给其他资源。
+
+使用 previews/README.md → 项目清单 → HTML 或规格，也可以用 Skill 的 resolve 直接输入代号。每组动画都要有可操作的 HTML，复用同项目控件页时要写明触发办法。演示独立实现的差异和验证范围必须可追溯。通过 tools/check-previews.cjs 核验全部路径、编号和专项交互。
 
 ## 更新约束
 

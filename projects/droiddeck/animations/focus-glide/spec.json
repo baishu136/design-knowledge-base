@@ -128,5 +128,16 @@
   },
   "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
   "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
-  "evidence_assertions": []
+  "evidence_assertions": [],
+  "code": "4613",
+  "display_name": "保留速度的焦点环追随（4613）",
+  "example_paths": [
+    "projects/droiddeck/animations/focus-glide/examples/spring.mjs",
+    "projects/droiddeck/components/focus-host/examples/demo.html"
+  ],
+  "related_resources": [
+    "droiddeck.component.focus-host",
+    "droiddeck.example.component-focus-host"
+  ],
+  "preview_path": "projects/droiddeck/components/focus-host/examples/demo.html"
 }

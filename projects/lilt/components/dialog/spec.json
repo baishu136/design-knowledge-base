@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0",
+  "id": "lilt.component.dialog",
+  "name": "Dialog 模态确认",
+  "project": "lilt",
+  "purpose": "少量互斥动作与短提示。",
+  "structure": "纵向 Flex → 居中标题 → 可选小字消息 → 等权按钮行。",
+  "parameters": "宽 Rel(1)，外框可用区各边留 4，间距 2。",
+  "states": "首个可聚焦项接焦。按钮成功关闭，失败保留弹层。焦点随可聚焦祖先移动，指针悬停可换焦，OK 按下压缩全局光标。未见该控件独立的 hover 或 disabled 皮肤。",
+  "api": "NewDialog(title,message,buttons…)、Open、Close，构造器设置各按钮 after。",
+  "behavior": "从上缘进入，使用 Default。长消息 MarqueeAlways，Back 走层栈。",
+  "migration": "将业务结果与关闭动作绑定，恢复触发项焦点，退出节点不接收新操作。",
+  "minimal_usage": "widget.NewDialog(\"Apply?\", \"Audio\", widget.NewButton(\"OK\")).Open()",
+  "not_applicable": "慢任务成功可以在勾停留结束前关闭，重要结果另行持久显示。",
+  "sources": [
+    {
+      "path": "widget/dialog.go",
+      "symbol": "NewDialog",
+      "line": 16,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "25b96cb7f5e150bf15d2e9f471ae672aeef0741737301dabf83178a27bd2e9e6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/dialog.go#L16"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layer.place",
+      "line": 95,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L95"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layer.away",
+      "line": 122,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L122"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layerStack.add",
+      "line": 196,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L196"
+    },
+    {
+      "path": "widget/button.go",
+      "symbol": "NewButton",
+      "line": 48,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c261fc27991f6b85951d04bb10108553308b03046737b65bb656e0aaeab44158",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/button.go#L48"
+    },
+    {
+      "path": "widget/button.go",
+      "symbol": "Button.done",
+      "line": 105,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c261fc27991f6b85951d04bb10108553308b03046737b65bb656e0aaeab44158",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/button.go#L105"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layerStack.close",
+      "line": 226,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L226"
+    },
+    {
+      "path": "ui/theme.go",
+      "symbol": "CurrentTheme",
+      "line": 35,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L35"
+    },
+    {
+      "path": "ui/input.go",
+      "symbol": "inputManager.pointer",
+      "line": 252,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "6d146a375c868c33256712d649769580ff9a3fad27ddb9f8182d200fb4696da7",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/input.go#L252"
+    },
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.pressed",
+      "line": 52,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L52"
+    }
+  ],
+  "related_resources": [
+    "lilt.animation.dialog-drop",
+    "lilt.animation.busy-result",
+    "lilt.example.component-dialog"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Go 1.27",
+    "TinyGo",
+    "Lilt ui/widget",
+    "tinyfont v0.7.0",
+    "Ebitengine v2.10.5 (desktop)"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "OLED",
+    "TinyGo",
+    "Dialog",
+    "模态确认",
+    "dialog-drop",
+    "busy-result"
+  ],
+  "code": "6105",
+  "display_name": "Dialog 模态确认（6105）",
+  "example_paths": [
+    "projects/lilt/components/dialog/examples/demo.html"
+  ],
+  "preview_path": "projects/lilt/components/dialog/examples/demo.html"
+}

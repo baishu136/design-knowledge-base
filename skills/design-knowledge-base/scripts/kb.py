@@ -65,6 +65,8 @@ def contained_file(root, relative):
 
 def resource_paths(root, catalog, resource):
     result = dict(resource)
+    if resource.get('preview_path'):
+        result['preview_path'] = contained_file(root, resource['preview_path'])
     for key in ['doc_path', 'spec_path']:
         result[key] = contained_file(root, resource[key]) if resource.get(key) else None
     for key in ['documents', 'example_paths']:
@@ -82,7 +84,7 @@ def resource_paths(root, catalog, resource):
 
 
 def search(root, catalog, args):
-    terms = args.query.casefold().split()
+    terms = args.query.casefold().strip('（）()').split()
     found = []
     for r in catalog['resources']:
         if args.project and args.project != r['project']:
@@ -99,6 +101,8 @@ def search(root, catalog, args):
     for r in found[:args.limit]:
         resolved = resource_paths(root, catalog, r)
         rows.append({k: resolved[k] for k in ['id', 'project', 'name', 'description', 'doc_path', 'spec_path', 'verification', 'license']})
+        if resolved.get('code'):
+            rows[-1].update(code=resolved['code'],preview_path=resolved['preview_path'])
         if resolved.get('runtime_scope'):
             rows[-1]['runtime_scope'] = resolved['runtime_scope']
     return {'matches': len(found), 'returned': len(rows), 'resources': rows}
@@ -138,7 +142,7 @@ def main(argv=None):
     query.add_argument('--platform', default='')
     query.add_argument('--type', default='')
     query.add_argument('--limit', type=int, choices=range(1, 51), default=6, metavar='1..50')
-    resolve = commands.add_parser('resolve', help='Resolve one stable ID to exact local document/spec/example paths')
+    resolve = commands.add_parser('resolve', help='Resolve one stable ID or four-digit code to local document/spec/example paths')
     resolve.add_argument('id')
     token_query = commands.add_parser('tokens', help='Return only relevant tokens, preserving provenance and theme expressions')
     token_query.add_argument('--project', required=True)
@@ -155,7 +159,8 @@ def main(argv=None):
         elif args.command == 'search':
             result = search(root, catalog, args)
         elif args.command == 'resolve':
-            resource = next((r for r in catalog['resources'] if r['id'] == args.id), None)
+            key = args.id.strip().strip('（）()')
+            resource = next((r for r in catalog['resources'] if r['id'] == key or r.get('code') == key), None)
             if resource is None:
                 raise ValueError(f'Unknown resource ID: {args.id}. Search the current catalog first.')
             result = resource_paths(root, catalog, resource)

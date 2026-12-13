@@ -1,4 +1,4 @@
-# 量化更新的动态RGB主题
+# 量化更新的动态RGB主题（4614）
 
 ID：`droiddeck.animation.inner-gamer` · source-verified · 原项目未运行
 
@@ -13,3 +13,5 @@ primary和secondary沿相差60度色环变化，整应用配色随之更新。
 - [固定版本源码](source-reference.md)
 
 参数为 null 的字段不可补成框架默认数值。没有实录预览。
+
+[交互 HTML 演示](preview/demo.html) · [范围与验证](preview/example.json)

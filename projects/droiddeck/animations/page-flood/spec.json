@@ -153,5 +153,15 @@
   },
   "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
   "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
-  "evidence_assertions": []
+  "evidence_assertions": [],
+  "code": "4618",
+  "display_name": "卡片至详情容器过渡（4618）",
+  "example_paths": [
+    "projects/droiddeck/components/card-detail-host/examples/demo.html"
+  ],
+  "related_resources": [
+    "droiddeck.component.card-detail-host",
+    "droiddeck.example.component-card-detail-host"
+  ],
+  "preview_path": "projects/droiddeck/components/card-detail-host/examples/demo.html"
 }

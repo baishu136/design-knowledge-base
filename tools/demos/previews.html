@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>交互预览 · 设计知识库</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f8fa;color:#202a31;font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif}
+a{color:inherit;text-decoration:none}a:hover{color:#02684f}a:focus-visible,input:focus-visible{outline:3px solid #297b63;outline-offset:3px}
+main{width:min(1060px,92%);margin:auto;padding:6vh 0}nav,.heading,footer{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+nav{font-weight:600;color:#34594d;padding-bottom:18px;border-bottom:1px solid #d5dce0}
+.heading{margin:30px 0}h1{font-size:clamp(24px,4vw,38px);letter-spacing:-.03em;line-height:1.25;margin:0 0 6px}
+h2{font-size:17px;margin:24px 0 10px}input{border:1px solid #cfd6da;padding:12px 16px;width:min(100%,300px);background:white;border-radius:10px;color:inherit;font:inherit}
+#projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+.project,.row{background:white;border:1px solid #dfe4e7;border-radius:14px;overflow-wrap:anywhere}
+.project{padding:20px;display:grid;gap:12px;position:relative}.project:after{content:'→';position:absolute;right:20px;top:17px;color:#42665c}
+.project b{font-size:19px}.project:hover,.row:focus-within,.row:hover{border-color:#6ea594}
+small,#info,footer{font-size:13px;color:#55646f}.sig{font:600 12px/1.5 Consolas,monospace;color:#116650}
+.row{display:flex;align-items:center;gap:12px;margin:9px 0;padding:0 18px;justify-content:space-between}
+.demo{display:grid;gap:3px;flex:1;padding:14px 0}.demo b{font-size:16px}.demo b:before{content:'▸ ';color:#177a60;font-weight:400}
+.doc{color:#17634e;flex:none;font-size:13px;padding:8px}footer{margin-top:30px;border-top:1px solid #d5dce0;padding-top:16px}
+@media(max-width:600px){.heading{margin:20px 0}input{width:100%}.row{padding:0 10px;gap:4px}.demo b{font-size:14px}}
+</style>
+<main>
+<nav><a href="#" id="home">设计知识库 / 全部项目</a><a href="../demos.html">逐个浏览组件 ↗</a></nav>
+<section class="heading"><div><h1>交互预览</h1><div id="info" aria-live="polite"></div></div>
+<input type="search" placeholder="名称、项目或四位代号" aria-label="搜索全部项目"></section>
+<div id="projects"></div><div id="items"></div>
+<footer>独立 Web 演示 · 具体差异和验证范围见各项说明<a href="README.md">仓库引导清单</a></footer>
+</main>
+<script>
+const entries=@ENTRIES@;
+const $=s=>document.querySelector(s);
+function add(parent,tag,cls,text,href){
+  const el=document.createElement(tag);el.className=cls;el.textContent=text;
+  if(href)el.href=href;
+  parent.append(el);return el;
+}
+function render(){
+  const query=$('input').value.trim().toLowerCase().replace(/[（）()]/g,'');
+  const hash=location.hash.slice(1);
+  const current=entries.find(e=>e.project===hash||e.code===hash);
+  const rows=query?entries.filter(e=>[e.name,e.id,e.brand,e.code].join(' ').toLowerCase().includes(query)):
+    current?entries.filter(e=>e.project===hash||e.code===hash):entries;
+  const projects=$('#projects'),items=$('#items');
+  projects.replaceChildren();items.replaceChildren();
+  const title=query?'搜索结果':current?current.brand:'交互预览';
+  document.title=title+' · 设计知识库';$('h1').textContent=title;
+  $('#info').textContent=rows.length+' 个入口 · '+(query||current?'选择名称打开演示':'先选项目，再选择组件或动画');
+  if(!query&&!current){
+    for(const pid of new Set(entries.map(e=>e.project))){
+      const group=entries.filter(e=>e.project===pid),count=group.filter(e=>e.type==='component').length;
+      const card=add(projects,'a','project','','#'+pid);
+      const ranges=['component','animation'].map(k=>group.filter(e=>e.type===k)).filter(g=>g.length).map(g=>g[0].code+'–'+g.at(-1).code);
+      add(card,'span','sig',ranges.join(' / '));
+      add(card,'b','',group[0].brand);add(card,'small','',count+' 个组件 · '+(group.length-count)+' 组动画');
+    }
+    return;
+  }
+  for(const k of ['component','animation']){
+    const group=rows.filter(e=>e.type===k);if(!group.length)continue;
+    add(items,'h2','',(k==='component'?'组件':'动画')+' · '+group.length);
+    for(const item of group){
+      const row=add(items,'div','row',''),link=add(row,'a','demo','','../'+item.path);
+      link.dataset.code=item.code;
+      add(link,'b','',item.name);add(link,'small','',(query?item.brand+' · ':'')+item.hint);
+      const doc=add(row,'a','doc','说明','../'+item.doc);doc.setAttribute('aria-label',item.name+'说明');
+    }
+  }
+  if(!rows.length)add(items,'p','','没有找到对应的名称或代号。');
+}
+$('input').oninput=render;
+$('#home').onclick=e=>{
+  e.preventDefault();
+  $('input').value='';
+  if(location.hash)location.hash='';
+  else render();
+};
+window.onhashchange=()=>{$('input').value='';render();window.scrollTo(0,0)};
+render();
+</script>
+</html>

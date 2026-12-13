@@ -39,7 +39,7 @@ for f in alljson:
     try:load(f)
     except Exception as e:errors.append(f'JSON parse {f}: {e}')
 checks['json_files_parsed']=len(alljson)
-for pattern,sch in [('projects/*/manifest.json','manifest'),('projects/*/animations/*/spec.json','animation'),('projects/*/components/*/spec.json','component'),('projects/*/design-language/tokens.json','tokens'),('projects/*/animations/*/examples/example.json','example'),('projects/*/components/*/examples/example.json','component-example'),('CATALOG.json','catalog')]:
+for pattern,sch in [('projects/*/manifest.json','manifest'),('projects/*/animations/*/spec.json','animation'),('projects/*/components/*/spec.json','component'),('projects/*/design-language/tokens.json','tokens'),('projects/*/animations/*/examples/example.json','example'),('projects/*/animations/*/preview/example.json','example'),('projects/*/components/*/examples/example.json','component-example'),('CATALOG.json','catalog')]:
     for f in ROOT.glob(pattern):schema_check(load(f),load(ROOT/'schemas'/f'{sch}.schema.json'),f.relative_to(ROOT).as_posix())
 
 catalog=load(ROOT/'CATALOG.json'); ids=[r['id'] for r in catalog['resources']]
@@ -139,6 +139,52 @@ bindings=[
  ('droiddeck','session-activity','app/src/main/res/anim/session_rise.xml',r'android:duration="(380)"','timing.duration_ms.enter'),
  ('droiddeck','session-activity','app/src/main/res/anim/session_sink.xml',r'android:duration="(320)"','timing.duration_ms.exit'),
 ]
+# Lilt has both response-based springs and non-spring paths. Bind the actual tracks.
+for slug,path,pattern,pointer,*factor in [
+    ('cursor-glide','ui/theme.go',r'CursorLead\s+= .*Response: ([\d.]+), Ease: true','timing.easing.lead_response_s'),
+    ('cursor-glide','ui/theme.go',r'CursorTrail\s+= .*Response: ([\d.]+), Ease: true','timing.easing.trail_response_s'),
+    ('cursor-press','ui/cursor.go',r'pressDepth = (\d+)','properties.press_depth'),
+    ('cursor-press','ui/cursor.go',r'leanFactor = ([\d.]+)','properties.lean_factor'),
+    ('cursor-press','ui/focus.go',r'leanDist = (\d+)','properties.key_lean'),
+    ('hold-confirm','widget/button.go',r'progress.SetPrecision\(([\d.]+)\)','properties.precision'),
+    ('busy-result','widget/control.go',r'loadingDelay = ([\d.]+)','timing.delay_ms',1000),
+    ('busy-result','widget/button.go',r'resultHold = ([\d.]+)','timing.result_hold_ms',1000),
+    ('busy-result','widget/control.go',r'OffsetX\(\).Kick\((-\d+)\)','properties.kick_x'),
+    ('busy-result','widget/control.go',r'float64\(i\)\*([\d.]+)','properties.phase_step'),
+    ('scroll-wave','widget/scroll.go',r'waveSteps = (\d+)','properties.wave_steps'),
+    ('scroll-wave','widget/scroll.go',r's.stagger = ([\d.]+)','properties.stagger'),
+    ('scroll-wave','widget/chip.go',r'chipStagger = ([\d.]+)','properties.chip_stagger'),
+    ('drag-fling','widget/scroll.go',r'flingFactor = (\d+)','properties.fling_factor'),
+    ('drag-fling','ui/input.go',r'dragSlop = (\d+)','properties.slop'),
+    ('drag-fling','anim/spring.go',r'RubberBandCoefficient float32 = ([\d.]+)','properties.rubber_band'),
+    ('marquee','widget/label.go',r'marqueeSpeed = (\d+)','properties.speed'),
+    ('marquee','widget/label.go',r'marqueePause = (\d+)','timing.delay_ms',1000),
+    ('marquee','widget/label.go',r'marqueePause = (\d+)','timing.end_pause_ms',1000),
+    ('mark-fill','widget/toggle.go',r'markSize = (\d+)','properties.size'),
+    ('mark-fill','widget/toggle.go',r'float32\(size\) \* ([\d.]+)','properties.fill_ratio'),
+    ('chip-fill','widget/chip.go',r'chipBarH = (\d+)','properties.bar_height'),
+    ('chip-fill','widget/chip.go',r'chipGrow = ([\d.]+)','properties.grow'),
+    ('page-stack','ui/layers.go',r'-scrW / (\d+)','properties.parallax_divisor'),
+    ('page-stack','ui/layers.go',r'backPeek = (\d+)','properties.peek'),
+    ('page-stack','ui/layers.go',r'backNudge = (\d+)','properties.root_nudge'),
+    ('drawer-slide','ui/layers.go',r'rad \*= (\d+)','properties.radius_multiplier'),
+    ('dialog-drop','ui/layers.go',r'popupMargin = (\d+)','properties.margin'),
+    ('toast-slide','widget/dialog.go',r'toastHold = (\d+)','timing.hold_ms',1000),
+]:
+    bindings.append(('lilt',slug,path,pattern,pointer,*factor))
+for f in ROOT.glob('projects/lilt/animations/*/spec.json'):
+    spec=load(f)
+    slug=f.parent.name
+    check(any(b[:2]==('lilt',slug) for b in bindings),'Unbound Lilt animation '+slug)
+    check(spec['timing']['duration_ms'] is None,'Lilt response mislabelled as duration '+slug)
+    for name in spec['timing']['spring'] or {}:
+        path='ui/theme.go' if name.startswith('Cursor') else 'widget/chip.go' if name=='ChipSpring' else 'anim/spring.go'
+        for field,target in [('Response','response_s'),('Damping','damping_ratio')]:
+            pattern=rf'\b{re.escape(name)}\s+= [^}}\n]*?{field}: ([\d.]+)'
+            bindings.append(('lilt',slug,path,pattern,'timing.spring.'+name+'.'+target))
+lilt_tokens=load(ROOT/'projects/lilt/design-language/tokens.json')['tokens']
+check(len({t['name'] for t in lilt_tokens})==len(lilt_tokens),'Duplicate Lilt token')
+check(load(ROOT/'projects/lilt/references/acquisition.json')['commit']==manifests['lilt']['commit'],'Lilt acquisition differs')
 switch='smooth-option-switcher'
 css='skills/'+switch+'/references/styles.css'
 for slug,pattern,pointer,scale in [
@@ -230,6 +276,42 @@ for f in ROOT.glob('projects/*/animations/*/examples/example.json'):
     ex=load(f);check(ex['visual_runtime_verified']==(f.parent==example_dir),'Unexpected visual runtime claim '+str(f))
     for name in ex['files']:check((f.parent/name).is_file(),'Missing example file '+name)
 
+# Match every stable numeric alias to its real, project-local interactive file.
+registry=load(ROOT/'previews/codes.json')
+preview=load(ROOT/'previews/index.json')['entries']
+captures=load(ROOT/'preview-validation.json')
+for path,field in [('tools/check-previews.cjs','probe_sha256'),('previews/index.html','guide_sha256'),('previews/index.json','index_sha256')]:
+    verify_digest(ROOT/path,captures[field])
+lookup={r['id']:r for r in catalog['resources']}
+coded={k for k,r in lookup.items() if r['resource_type'] in ('animation','component')}
+check(coded==set(registry)==set(captures['checks'])=={e['id'] for e in preview},'Missing or stale numeric alias')
+check(len(coded)==len(set(registry.values()))==len(preview),'Duplicate resource or numeric alias')
+guide=(ROOT/'previews/README.md').read_text(encoding='utf8')
+home=(ROOT/'README.md').read_text(encoding='utf8')
+check('| 项目 | 预览 | 分析版本 |' in home,'Missing project preview column')
+for pid in manifests:
+    check(f'[预览](previews/{pid}/README.md)' in home and f']({pid}/README.md)' in guide,'Missing project preview '+pid)
+for row in preview:
+    key=row['id'];r=lookup[key];spec=load(ROOT/r['spec_path'])
+    code=registry[key];path=row['path'];pid=r['project']
+    label=spec['name']+'（'+code+'）'
+    check(code==row['code']==spec['code']==r['code'] and re.fullmatch('[1-9][0-9]{3}',code),'Wrong preview code '+key)
+    check(label==row['name']==r['name']==spec['display_name'],'Preview label differs '+key)
+    check(row['project']==pid and row['doc']==r['doc_path'] and row['type']==r['resource_type'],'Preview owner differs '+key)
+    check(path==r['preview_path']==spec['preview_path'] and path in r['example_paths'] and path in spec['example_paths'],'Missing preview link '+key)
+    check(path.startswith('projects/'+pid+'/') and path.endswith('.html'),'Cross-project preview '+key)
+    md=(ROOT/'previews'/pid/'README.md').read_text(encoding='utf8')
+    check(f'[{label}](../../{path})' in md and label in (ROOT/r['doc_path']).read_text(encoding='utf8'),'Missing numbered link '+key)
+    test=captures['checks'][key]
+    check(test['code']==code and test['path']==path and test['passed'] and test['scope'],'Missing browser observation '+key)
+    verify_digest(ROOT/path,test['sha256'])
+    if '/preview/' in path:
+        ex=load((ROOT/path).with_name('example.json'))
+        check(ex['animation_id']==key and ex['sources']==spec['sources'] and ex['upstream_commit']==manifests[pid]['commit'],'Wrong motion study source '+key)
+        check(ex['id'] in r['related_resource_ids'] and ex['visual_runtime_verified'] and ex['runtime_scope'],'Missing motion study verification '+key)
+checks['numbered_previews']=dict(projects=len(manifests),codes=len(registry),unique_html_files=len({r['path'] for r in preview}),
+    dedicated_animation_pages=sum('/preview/' in r['path'] for r in preview),scope='local index, paths, aliases, SHA-256 and recorded Chromium interaction checks')
+
 # Every component must lead to an offline HTML example and a recorded scenario.
 component_report=load(ROOT/'component-validation.json')
 verify_digest(ROOT/'tools/check-components.cjs',component_report['probe_sha256'])
@@ -274,7 +356,7 @@ checks['html_demos']=dict(components=len(component_ids),unique_files=len(pages),
 result=dict(date=DATE,status='passed' if not errors else 'failed',checks=checks,errors=errors,warnings=warnings,parameter_evidence=evidence,limits=['HTML component studies and switcher references tested in Chromium. No full app runtime','Rapid upstream switching unreliable','Native examples not compiled','JSON Schema supported-keyword subset only','Static performance analysis only'])
 (ROOT/'validation-results.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 report='# 最终审计与验证\n\n状态：'+result['status']+'。\n\n'+ '\n'.join(f'- {k}：`{json.dumps(v,ensure_ascii=False)}`' for k,v in checks.items())
-report+='\n\n## 审计边界\n\nJSON可解析、声明Schema子集、ID唯一、关联ID、索引路径、Markdown链接、来源Commit/行范围/SHA256、全部支持文本文件快照哈希、Mihon干净工作树、组件/动画数量、参数证据绑定与未知值防猜测均被检查。源码参数证据记录于validation-results.json。\n\n前四个应用未运行。Node 运行 3 个移植内核（scroll controller、loader clock、DroidDeck单边spring），模拟多刷新步长不是实际设备FPS测试。未进行原生编译、GPU 或 FPS 测量。对性能和设计意图的解释是静态分析，不是实测或官方承诺。\n\n## 浏览器专项与已知失败\n\n[组件 HTML 演示总览](demos.html)覆盖所有组件。逐项操作、窄屏、减少动态和文件哈希见[实测记录](component-validation.json)。这里只验证已保存的记录、关联及文件哈希，不执行原生应用。\n\nSmooth Option Switcher 两份参考页和独立示例经无头 Chromium 单独运行。本审计只核对留档哈希和观测值。上游快速往返断言三次有一次失败，收起期间存在点击旧标签的风险。[证据与复现](projects/smooth-option-switcher/references/browser-checks.md)。审计通过不代表该问题消失。原生和 React 框架片段仍未编译。\n'
+report+='\n\n## 审计边界\n\nJSON可解析、声明Schema子集、ID唯一、关联ID、索引路径、Markdown链接、来源Commit/行范围/SHA256、全部支持文本文件快照哈希、Mihon干净工作树、组件/动画数量、参数证据绑定与未知值防猜测均被检查。源码参数证据记录于validation-results.json。\n\n前四个应用与 Lilt 上游均未运行，Lilt 的独立 Go 示例未编译。Node 运行 3 个移植内核（scroll controller、loader clock、DroidDeck单边spring），模拟多刷新步长不是实际设备FPS测试。未进行原生编译、GPU 或 FPS 测量。对性能和设计意图的解释是静态分析，不是实测或官方承诺。\n\n## 浏览器专项与已知失败\n\n[预览清单](previews/README.md)同时覆盖组件与动画。[预览实测](preview-validation.json)记录按代号检索、逐个入口和独立动画操作。共用页面按各控件测试范围解释，不代表每条原生轨道均已实测。\n\n[组件 HTML 演示总览](demos.html)覆盖所有组件。逐项操作、窄屏、减少动态和文件哈希见[实测记录](component-validation.json)。这里只验证已保存的记录、关联及文件哈希，不执行原生应用。\n\nSmooth Option Switcher 两份参考页和独立示例经无头 Chromium 单独运行。本审计只核对留档哈希和观测值。上游快速往返断言三次有一次失败，收起期间存在点击旧标签的风险。[证据与复现](projects/smooth-option-switcher/references/browser-checks.md)。审计通过不代表该问题消失。原生和 React 框架片段仍未编译。\n'
 if errors:report+='\n## 失败\n\n'+'\n'.join('- '+e for e in errors)
 (ROOT/'VALIDATION.md').write_text(report,encoding='utf-8')
 print(json.dumps({'status':result['status'],'checks':checks,'errors':errors[:30]},ensure_ascii=False))

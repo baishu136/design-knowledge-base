@@ -4,12 +4,13 @@ from os.path import relpath
 from html import escape
 from hashlib import sha256
 from json import loads, dumps
-from . import desktop, mobile, mihon, deck
+from . import desktop, mobile, mihon, deck, lilt
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 STUDIES = {}
 BRANDS = {
+    'lilt': 'Lilt',
     'cherry-studio-app': 'Cherry Studio Mobile',
     'mihon': 'Mihon',
     'cherry-studio': 'Cherry Studio Desktop',
@@ -31,6 +32,7 @@ register('cherry-studio-app', mobile)
 register('cherry-studio', desktop)
 register('mihon', mihon)
 register('droiddeck', deck)
+register('lilt', lilt)
 
 
 def render(template, data):
@@ -46,7 +48,7 @@ def attach(p, spec, folder):
     if study:
         directory = ROOT / folder / 'examples'
         directory.mkdir(exist_ok=True, parents=True)
-        page = render('frame.html', dict(study, project=p['id'], id=spec['id'], brand=BRANDS[p['id']],
+        page = render('frame.html', dict(study, title=study['title']+'（'+spec['code']+'）', project=p['id'], id=spec['id'], brand=BRANDS[p['id']],
                       source=escape(spec['sources'][0]['url']), repo=p['repo'], sha=p['commit'],
                       short=p['commit'][:12], license=p['license']))
         (directory / 'demo.html').write_bytes(page.encode('utf8'))
@@ -100,8 +102,8 @@ def publish_demos(projects, order, dump):
                     runtime_evidence='component-validation.json' if verified else None)
                 dump(meta.relative_to(ROOT).as_posix(), data)
             example = read(meta)
-            entries.append(dict(id=cid, brand=BRANDS.get(pid,pid), project=pid, path=html, source=spec['name'],
-                         title=study['title'] if study else spec['name'], doc=path.with_name('README.md').relative_to(ROOT).as_posix(),
+            entries.append(dict(id=cid, brand=BRANDS.get(pid,pid), project=pid, path=html, source=spec['display_name'],
+                         title=(study['title'] if study else spec['name'])+'（'+spec['code']+'）', code=spec['code'], doc=path.with_name('README.md').relative_to(ROOT).as_posix(),
                          hint=study['hint'] if study else spec['purpose'], example=example['id']))
     gallery=render('gallery.html',{'entries':dumps(entries,ensure_ascii=False,indent=2).replace('<',r'\u003c')})
     (ROOT/'demos.html').write_bytes(gallery.encode('utf8'))

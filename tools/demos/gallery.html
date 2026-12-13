@@ -22,8 +22,8 @@ iframe{height:100%;width:100%;border:none}
 select{display:none}#empty{padding-left:10px;color:#646c72}
 @media(max-width:760px){body{grid-template-columns:1fr;grid-template-rows:auto 1fr}aside{padding:10px;display:block;border-right:0}nav,h1,input,#name{display:none}select{display:block;width:100%}header{padding:4px 10px 10px}#count{margin-right:auto}header a,header button{padding:4px 8px}}
 </style>
-<aside><h1><svg width="27" height="27" viewBox="0 0 28 28" fill="currentColor"><rect x="1" y="1" width="12" height="12" rx="3"/><circle cx="21" cy="7" r="6"/><path d="M1 27L7 15L13 27Z"/><rect x="15" y="15" width="12" height="12" rx="3"/></svg>组件演示</h1>
-<input type="search" placeholder="搜索项目或组件" aria-label="搜索项目或组件">
+<aside><h1><svg width="27" height="27" viewBox="0 0 28 28" fill="currentColor"><rect x="1" y="1" width="12" height="12" rx="3"/><circle cx="21" cy="7" r="6"/><path d="M1 27L7 15L13 27Z"/><rect x="15" y="15" width="12" height="12" rx="3"/></svg><a href="previews/index.html">交互预览</a> / 组件</h1>
+<input type="search" placeholder="搜索项目、组件或代号" aria-label="搜索项目、组件或代号">
 <nav aria-label="组件列表"></nav><select aria-label="选择组件"></select></aside>
 <main><header><span id="count"></span><strong id="name"></strong>
 <button id="prev" aria-label="上一个组件">←</button><button id="next" aria-label="下一个组件">→</button>
@@ -50,7 +50,7 @@ function list(){
   if(!$('nav').children.length)$('nav').textContent='没有找到匹配的组件';
 }
 function update(){
-  index=Math.max(0,entries.findIndex(e=>e.id===location.hash.slice(1)));
+  index=Math.max(0,entries.findIndex(e=>e.id===location.hash.slice(1)||e.code===location.hash.slice(1)));
   const item=entries[index];
   document.title=item.title+' · 组件演示';
   $('#count').textContent=String(index+1).padStart(2,'0')+' / '+entries.length;

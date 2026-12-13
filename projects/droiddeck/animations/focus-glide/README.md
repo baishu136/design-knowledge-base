@@ -1,4 +1,4 @@
-# 保留速度的焦点环追随
+# 保留速度的焦点环追随（4613）
 
 ID：`droiddeck.animation.focus-glide` · source-verified · 原项目未运行
 
@@ -13,3 +13,5 @@ ID：`droiddeck.animation.focus-glide` · source-verified · 原项目未运行
 - [固定版本源码](source-reference.md)
 
 参数为 null 的字段不可补成框架默认数值。没有实录预览。
+
+[交互 HTML 演示](../../components/focus-host/examples/demo.html) · [范围与验证](../../components/focus-host/examples/example.json)

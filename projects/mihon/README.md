@@ -6,6 +6,8 @@
 
 ## 阅读导航
 
+[本项目预览清单](../../previews/mihon/README.md) · [全部项目](../../previews/README.md)
+
 1. [设计语言](design-language/overview.md) → [Token](design-language/tokens.json) → [布局](design-language/layout.md)
 2. 按需选组件或动画，然后读取同目录 spec.json。
 3. [架构](architecture/overview.md) · [交互](interactions/overview.md) · [许可证](LICENSE-NOTES.md)
@@ -13,19 +15,19 @@
 
 ## 组件
 
-- [AdaptiveSheet](components/adaptive-sheet/README.md) · [HTML 演示](components/adaptive-sheet/examples/demo.html)
-- [CollapsibleBox](components/collapsible-box/README.md) · [HTML 演示](components/collapsible-box/examples/demo.html)
-- [TwoPanelBox](components/two-panel/README.md) · [HTML 演示](components/two-panel/examples/demo.html)
-- [CombinedCircularProgressIndicator](components/combined-progress/README.md) · [HTML 演示](components/combined-progress/examples/demo.html)
+- [AdaptiveSheet（2101）](components/adaptive-sheet/README.md) · [HTML 演示](components/adaptive-sheet/examples/demo.html)
+- [CollapsibleBox（2102）](components/collapsible-box/README.md) · [HTML 演示](components/collapsible-box/examples/demo.html)
+- [TwoPanelBox（2104）](components/two-panel/README.md) · [HTML 演示](components/two-panel/examples/demo.html)
+- [CombinedCircularProgressIndicator（2103）](components/combined-progress/README.md) · [HTML 演示](components/combined-progress/examples/demo.html)
 
 ## 动画
 
-- [自适应面板锚点进出](animations/adaptive-sheet/README.md)
-- [沉浸阅读控制层](animations/reader-bars/README.md)
-- [快滚条显隐与拖动](animations/fast-scroller/README.md)
-- [持续旋转的确定进度](animations/combined-progress/README.md)
-- [交互驱动的按钮高度过渡](animations/button-elevation/README.md)
-- [页面共享轴过渡](animations/shared-axis-navigation/README.md)
+- [自适应面板锚点进出（2611）](animations/adaptive-sheet/README.md) · [HTML 演示](components/adaptive-sheet/examples/demo.html)
+- [沉浸阅读控制层（2615）](animations/reader-bars/README.md) · [HTML 演示](animations/reader-bars/preview/demo.html)
+- [快滚条显隐与拖动（2614）](animations/fast-scroller/README.md) · [HTML 演示](animations/fast-scroller/preview/demo.html)
+- [持续旋转的确定进度（2613）](animations/combined-progress/README.md) · [HTML 演示](components/combined-progress/examples/demo.html)
+- [交互驱动的按钮高度过渡（2612）](animations/button-elevation/README.md) · [HTML 演示](animations/button-elevation/preview/demo.html)
+- [页面共享轴过渡（2616）](animations/shared-axis-navigation/README.md) · [HTML 演示](animations/shared-axis-navigation/preview/demo.html)
 
 ## 完成边界
 

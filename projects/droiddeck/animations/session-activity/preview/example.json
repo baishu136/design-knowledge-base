@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "project": "droiddeck",
+  "animation_id": "droiddeck.animation.session-activity",
+  "id": "droiddeck.example.motion-session-activity",
+  "name": "会话Activity上下交接（4619）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+  "upstream_license": "GPL-3.0",
+  "scope": "切换进入和退出，观察整屏的垂直交接。",
+  "differences": "独立 Web 重写。只模拟父容器内的画面，网页曲线近似系统插值器，未创建 Android Activity。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 会话进入与退出",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "app/src/main/res/anim/session_rise.xml",
+      "symbol": "<set",
+      "line": 2,
+      "commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "sha256": "97b9eb9a99a8d7ffbf55a712a5c32629668fd153db05aabe7d9629b4cd8b9bab",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/f65e7a3d436bee56f32626dc3536708d12e43162/app/src/main/res/anim/session_rise.xml#L2"
+    },
+    {
+      "path": "app/src/main/res/anim/session_sink.xml",
+      "symbol": "<set",
+      "line": 2,
+      "commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "sha256": "1c658275441b5c84d86aeb95b325881496e56fc3a2412bd6934f630ea8f05ee6",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/f65e7a3d436bee56f32626dc3536708d12e43162/app/src/main/res/anim/session_sink.xml#L2"
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/SessionActivity.kt",
+      "symbol": "overridePendingTransition(R.anim.session_hold, R.anim.session_sink)",
+      "line": 6289,
+      "commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "sha256": "f03e476fe488927b2f1ad38533cef14ae6f11ac2b7a2a9b08f2d0b5391f20f56",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/f65e7a3d436bee56f32626dc3536708d12e43162/app/src/main/java/com/droiddeck/launcher/SessionActivity.kt#L6289"
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/FrontEndActivity.kt",
+      "symbol": "R.anim.session_rise",
+      "line": 769,
+      "commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "sha256": "51cbb4f6ba87d697394d9df97354dee9e81c558db355f6e64d3d2a166db17ab6",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/f65e7a3d436bee56f32626dc3536708d12e43162/app/src/main/java/com/droiddeck/launcher/FrontEndActivity.kt#L769"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

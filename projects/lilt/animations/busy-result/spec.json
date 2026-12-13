@@ -1,0 +1,211 @@
+{
+  "schema_version": "1.0",
+  "id": "lilt.animation.busy-result",
+  "name": "Control 延迟等待与结果换位",
+  "project": "lilt",
+  "category": "feedback",
+  "effect": "短成功不显示结果。慢请求进入三点等待，按钮完成后勾或叉从下方换入。",
+  "applicable": "异步提交与局部失败",
+  "not_applicable": "需要精确百分比的长下载",
+  "trigger": "存在回调且通过 Busy 守卫",
+  "start_state": {
+    "state": "idle",
+    "label_y": 0
+  },
+  "end_state": {
+    "state": "idle",
+    "label_y": 0
+  },
+  "timing": {
+    "delay_ms": 150,
+    "result_hold_ms": 1200,
+    "repeat": "等待期间按 elapsed 更新",
+    "spring": {
+      "Snappy": {
+        "response_s": 0.31,
+        "damping_ratio": 0.8,
+        "mass": null
+      },
+      "Bouncy": {
+        "response_s": 0.25,
+        "damping_ratio": 0.45,
+        "mass": null
+      }
+    },
+    "duration_ms": null,
+    "easing": null
+  },
+  "properties": {
+    "kick_x": -260,
+    "amplitude": 2,
+    "angular_speed": 7,
+    "phase_step": 0.8,
+    "gap": 5,
+    "radius": 1
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": [
+    "Busy 立即生效",
+    "elapsed≥0.15 s → loading，Label 目标 −H",
+    "错误或慢成功 → result 从 0 到 1",
+    "驻留 1.2 s 后 result 到 2，Label 从 +H 返回"
+  ],
+  "synchronization": "三点 i=−1,0,1，向上 2×|sin(7t−0.8i)|。t 从 Busy 开始。结果 y=cy+(1−result)H。错误另对 X Kick(−260)。ListItem 只换尾件，Input 叠加等待点。分析认为等待门槛可减少闪烁，保留独立状态和单一时钟即可移植。",
+  "interruption": "Busy 时 run 拒绝重入。回调经 ui.Do 完成，错误即使很快也会显示。after 可提早关弹窗。调度器不会替业务取消 goroutine。",
+  "gesture": null,
+  "accessibility": "未在该路径发现系统减少动态接入。迁移建议 静态忙碌文案与结果播报，去掉抖动。",
+  "dependencies": [
+    "Go 1.27",
+    "TinyGo",
+    "Lilt ui/widget",
+    "tinyfont v0.7.0",
+    "Ebitengine v2.10.5 (desktop)"
+  ],
+  "sources": [
+    {
+      "path": "widget/control.go",
+      "symbol": "Control.run",
+      "line": 81,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/control.go#L81"
+    },
+    {
+      "path": "widget/control.go",
+      "symbol": "drawDots",
+      "line": 184,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/control.go#L184"
+    },
+    {
+      "path": "widget/control.go",
+      "symbol": "shake",
+      "line": 171,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/control.go#L171"
+    },
+    {
+      "path": "widget/button.go",
+      "symbol": "NewButton",
+      "line": 48,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c261fc27991f6b85951d04bb10108553308b03046737b65bb656e0aaeab44158",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/button.go#L48"
+    },
+    {
+      "path": "widget/button.go",
+      "symbol": "Button.Update",
+      "line": 130,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c261fc27991f6b85951d04bb10108553308b03046737b65bb656e0aaeab44158",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/button.go#L130"
+    },
+    {
+      "path": "widget/button.go",
+      "symbol": "Button.done",
+      "line": 105,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c261fc27991f6b85951d04bb10108553308b03046737b65bb656e0aaeab44158",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/button.go#L105"
+    },
+    {
+      "path": "widget/list.go",
+      "symbol": "ListItem.Update",
+      "line": 100,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b257d71b93f3c2b3c989d388dc97c508400879f85b4450a0155c14e2d3398446",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/list.go#L100"
+    },
+    {
+      "path": "widget/input.go",
+      "symbol": "Input.report",
+      "line": 70,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "bfbf380102c48a7b8a7c9dd2a9f23a562e5058146455e3609c6f2a6f92ee56f9",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/input.go#L70"
+    },
+    {
+      "path": "anim/spring.go",
+      "symbol": "Spring.coefficients",
+      "line": 19,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/spring.go#L19"
+    },
+    {
+      "path": "anim/value.go",
+      "symbol": "Value.step",
+      "line": 106,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/value.go#L106"
+    },
+    {
+      "path": "anim/value.go",
+      "symbol": "Value.Set",
+      "line": 45,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/value.go#L45"
+    },
+    {
+      "path": "anim/scheduler.go",
+      "symbol": "Step",
+      "line": 9,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/scheduler.go#L9"
+    },
+    {
+      "path": "ui/app.go",
+      "symbol": "frame",
+      "line": 86,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/app.go#L86"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "只在慢等待时重复重绘三点，检查慢总线下的清屏成本。不要在帧锁内等待 IO。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "related_resources": [
+    "lilt.component.button",
+    "lilt.example.component-button",
+    "lilt.architecture.overview"
+  ],
+  "example_paths": [
+    "projects/lilt/components/button/examples/demo.html"
+  ],
+  "keywords": [
+    "TinyGo",
+    "OLED",
+    "Snappy",
+    "Bouncy",
+    "Control",
+    "延迟等待与结果换位"
+  ],
+  "example_note": "关联 HTML 只演示选定行为。原生轨道与迁移差异见组件 example.json。",
+  "code": "6611",
+  "display_name": "Control 延迟等待与结果换位（6611）",
+  "preview_path": "projects/lilt/components/button/examples/demo.html"
+}

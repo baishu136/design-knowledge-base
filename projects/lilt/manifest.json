@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "id": "lilt",
+  "name": "Lilt",
+  "description": "面向微控制器与桌面模拟器的 Go GUI 框架。以 128×64 为逻辑基准，位图字形、单个反色焦点框与可重定向的弹簧共同表达导航和操作结果。",
+  "repository": "https://github.com/chhongzh/lilt",
+  "branch": "main",
+  "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+  "version": "v0.2.0",
+  "analysis_date": "2026-12-13",
+  "platforms": [
+    "TinyGo",
+    "embedded",
+    "ESP32-S3",
+    "OLED",
+    "desktop",
+    "WebAssembly"
+  ],
+  "stack": [
+    "Go 1.27",
+    "TinyGo",
+    "Lilt ui/widget",
+    "tinyfont v0.7.0",
+    "Ebitengine v2.10.5 (desktop)"
+  ],
+  "source_directories": {
+    "ui": [
+      "ui",
+      "widget",
+      "examples/gallery"
+    ],
+    "themes": [
+      "ui/theme.go",
+      "examples/gallery/fonts.go"
+    ],
+    "motion": [
+      "anim",
+      "ui/cursor.go",
+      "ui/layers.go",
+      "widget"
+    ],
+    "rendering": [
+      "gfx",
+      "driver"
+    ],
+    "examples": [
+      "cmd/sim",
+      "cmd/docgif",
+      "internal/reel"
+    ]
+  },
+  "source_snapshot": "source-repositories/lilt-3dbdc3fa3826",
+  "license": "MIT",
+  "coverage": {
+    "status": "core-system-and-selected-high-value-resources",
+    "scanned_text_files": 126,
+    "discovery_hits": 1413,
+    "components": 16,
+    "animations": 13,
+    "original_app_runtime": false
+  },
+  "design_features": "面向微控制器与桌面模拟器的 Go GUI 框架。以 128×64 为逻辑基准，位图字形、单个反色焦点框与可重定向的弹簧共同表达导航和操作结果。",
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "not_portable": [
+    "依赖面板能力的逐像素反色与字体度量",
+    "按采样步长外推的 fling",
+    "包级可变主题、键盘、波形弹簧池与单一 UI 帧锁"
+  ],
+  "backlog": "BACKLOG.md",
+  "default_branch_at_scan": "dev",
+  "tag": "v0.2.0",
+  "priority_modules": [
+    "ui/cursor.go",
+    "widget/scroll.go",
+    "widget/control.go",
+    "ui/layers.go",
+    "anim/value.go"
+  ]
+}

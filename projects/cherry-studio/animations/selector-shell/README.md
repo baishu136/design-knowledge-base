@@ -1,4 +1,4 @@
-# 方向感知选择浮层
+# 方向感知选择浮层（3615）
 
 ID：`cherry-studio.animation.selector-shell` · source-verified · 原项目未运行
 
@@ -13,3 +13,5 @@ ID：`cherry-studio.animation.selector-shell` · source-verified · 原项目未
 - [固定版本源码](source-reference.md)
 
 参数为 null 的字段不可补成框架默认数值。没有实录预览。
+
+[交互 HTML 演示](preview/demo.html) · [范围与验证](preview/example.json)

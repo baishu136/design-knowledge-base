@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "project": "cherry-studio",
+  "animation_id": "cherry-studio.animation.composer-dock",
+  "id": "cherry-studio.example.motion-composer-dock",
+  "name": "输入框归位反馈（3611）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "c3263227592ad14313da2b4153bf88502c466454",
+  "upstream_license": "AGPL-3.0",
+  "scope": "输入一段文字再点归位。可以反复触发，文本保持不变。",
+  "differences": "独立 Web 重写。复现尾部 220 ms 轨道，未实现主页面的实际布局交接。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 归位轨道与重播",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "src/renderer/assets/styles/animation.css",
+      "symbol": "@keyframes animation-chat-composer-dock-down",
+      "line": 81,
+      "commit": "c3263227592ad14313da2b4153bf88502c466454",
+      "sha256": "a961f2f4d0a048c53c2d546d0f65e3d9e5063b6eafcc5f8aadfa622f9b66ff10",
+      "url": "https://github.com/CherryHQ/cherry-studio/blob/c3263227592ad14313da2b4153bf88502c466454/src/renderer/assets/styles/animation.css#L81"
+    },
+    {
+      "path": "src/renderer/components/chat/motion/composerDockMotion.ts",
+      "symbol": "export function useComposerDockMotionTransition",
+      "line": 9,
+      "commit": "c3263227592ad14313da2b4153bf88502c466454",
+      "sha256": "9a541f7847205ce5bcb28a5d66af39dce080fec09c1d7db3def3352ed4abff35",
+      "url": "https://github.com/CherryHQ/cherry-studio/blob/c3263227592ad14313da2b4153bf88502c466454/src/renderer/components/chat/motion/composerDockMotion.ts#L9"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

@@ -31,6 +31,19 @@
 
 依据见[交互](../../projects/smooth-option-switcher/interactions/overview.md)、[实测](../../projects/smooth-option-switcher/references/browser-checks.md)及[许可边界](../../projects/smooth-option-switcher/LICENSE-NOTES.md)。
 
+## Lilt 对照
+
+| 维度 | Lilt 与其他参考的选择 |
+|---|---|
+| 风格、密度 | 128×64 基准和单色轮廓，尾值位置可复用为等待点。多列工具区仍看 Cherry Desktop。 |
+| 导航 | 方向键、焦点祖先、模态层栈。适合遥控器或 MCU。DroidDeck 还需处理手柄与窗口间交接。 |
+| 主题 | CurrentTheme 把位图资源和逻辑尺寸一起提供。相较 Mihon 主题预设，优先检查实际字形和反色能力。 |
+| 节奏与缓动 | 光标前后缘的指数响应不同，行位移用阻尼弹簧。与 Smooth Option Switcher 的固定时长 CSS 曲线分开建模。 |
+| 反馈与抽象 | ListItem 复用尾件，Control 抽取异步回调。按住、释放、取消与重复分别处理。 |
+| 性能与迁移 | 事件驱动重绘、活动值调度、隐藏完全覆盖的旧页。数值轨道易迁移，面板刷新、实体键重复、帧锁与字库适配代价较高。 |
+
+参见 [Lilt 设计语言](../../projects/lilt/design-language/overview.md)、[调度机制](../../projects/lilt/architecture/overview.md)和[输入](../../projects/lilt/interactions/overview.md)。
+
 ## DroidDeck 对照
 
 | 维度 | DroidDeck | 与现有项目的区别/选择 |

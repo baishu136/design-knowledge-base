@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "project": "cherry-studio-app",
+  "animation_id": "cherry-studio-app.animation.effort-slider",
+  "id": "cherry-studio-app.example.motion-effort-slider",
+  "name": "离散滑杆磁吸（1611）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+  "upstream_license": "AGPL-3.0",
+  "scope": "拖动滑杆后释放，或点击下一档。左右键也能切换。",
+  "differences": "独立 Web 重写。五档与磁吸权重为示意，释放曲线按三次缓出重写。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 切换档位、键盘回退和吸附目标",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "src/frontend/features/chat/components/ChatInput/effortSlider/hooks/useEffortSliderGesture.ts",
+      "symbol": "export function useEffortSliderGesture",
+      "line": 38,
+      "commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "sha256": "43e9b3720615684b68f4d18d62bc3806109b07919f1ff21b73de81892009684a",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/src/frontend/features/chat/components/ChatInput/effortSlider/hooks/useEffortSliderGesture.ts#L38"
+    },
+    {
+      "path": "src/frontend/features/chat/components/ChatInput/effortSlider/utils/constants.ts",
+      "symbol": "export const effortSliderSnapTiming",
+      "line": 9,
+      "commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
+      "sha256": "0f1bbfe3e73e54b0838d47b8620d4e4b43b300400547fc01121be4d9d490843a",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/src/frontend/features/chat/components/ChatInput/effortSlider/utils/constants.ts#L9"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

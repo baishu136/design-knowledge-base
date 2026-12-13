@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.0",
+  "id": "lilt.animation.cursor-press",
+  "name": "Cursor 压缩、倾斜与跃迁",
+  "project": "lilt",
+  "category": "press",
+  "effect": "OK 先压缩，释放有回摆。切层时上抬并横向扩张。",
+  "applicable": "焦点式按键反馈",
+  "not_applicable": "要求指针和轮廓逐像素一致的编辑器",
+  "trigger": "OK、方向键、指针或模态切换",
+  "start_state": {
+    "press": 0,
+    "lift": 0
+  },
+  "end_state": {
+    "press": "按住 1，释放 0",
+    "lift": 0
+  },
+  "timing": {
+    "precision_press": 0.01,
+    "spring": {
+      "Interactive": {
+        "response_s": 0.14,
+        "damping_ratio": 1,
+        "mass": null
+      },
+      "CursorRelease": {
+        "response_s": 0.57,
+        "damping_ratio": 0.4,
+        "mass": null
+      },
+      "CursorLeap": {
+        "response_s": 0.63,
+        "damping_ratio": 0.45,
+        "mass": null
+      },
+      "CursorLean": {
+        "response_s": 0.35,
+        "damping_ratio": 0.7,
+        "mass": null
+      }
+    },
+    "duration_ms": null,
+    "delay_ms": null,
+    "easing": null,
+    "repeat": null
+  },
+  "properties": {
+    "press_depth": 3,
+    "leap_height": 3,
+    "leap_grow": 2,
+    "lean_factor": 0.12,
+    "lean_cap": 3,
+    "key_lean": 2
+  },
+  "transform_origin": "光标中心",
+  "keyframes_or_sequence": [
+    "Press → Interactive",
+    "Release → CursorRelease",
+    "Leap → lift.Bump(3)",
+    "draw 合成各轨道"
+  ],
+  "synchronization": "in=3×press−2×lift/3，水平方向每边收 in，垂直每边收 in/2，整体再移 (shiftX,shiftY−lift)。Bump 按幅度×ω×e 加速度冲量。分析认为快速压下与低阻尼释放可区分接触和松开，迁移时单独保存 press、lift 与 shift。",
+  "interruption": "换曲线并 Set 新目标，保留未耗尽的速度。方向键会清除指针来源，取消释放依然回弹。",
+  "gesture": "每轴指针相对目标中心的差乘 0.12 后限制在 ±3，再与手动 Lean 相加。",
+  "accessibility": "未在该路径发现系统减少动态接入。迁移建议 用稳定反色与按住标记代替摆动。",
+  "dependencies": [
+    "Go 1.27",
+    "TinyGo",
+    "Lilt ui/widget",
+    "tinyfont v0.7.0",
+    "Ebitengine v2.10.5 (desktop)"
+  ],
+  "sources": [
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.pressed",
+      "line": 52,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L52"
+    },
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.draw",
+      "line": 153,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L153"
+    },
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.update",
+      "line": 88,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L88"
+    },
+    {
+      "path": "ui/theme.go",
+      "symbol": "CursorLead",
+      "line": 54,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L54"
+    },
+    {
+      "path": "ui/focus.go",
+      "symbol": "navigate",
+      "line": 274,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "08214f324c627d72c418a5acd4b8868ae8c9200ebc1a8533eaed1e32b266f3a4",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/focus.go#L274"
+    },
+    {
+      "path": "ui/layers.go",
+      "symbol": "layerStack.add",
+      "line": 196,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/layers.go#L196"
+    },
+    {
+      "path": "anim/spring.go",
+      "symbol": "Spring.coefficients",
+      "line": 19,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/spring.go#L19"
+    },
+    {
+      "path": "anim/value.go",
+      "symbol": "Value.step",
+      "line": 106,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/value.go#L106"
+    },
+    {
+      "path": "anim/value.go",
+      "symbol": "Value.Set",
+      "line": 45,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/value.go#L45"
+    },
+    {
+      "path": "anim/scheduler.go",
+      "symbol": "Step",
+      "line": 9,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/scheduler.go#L9"
+    },
+    {
+      "path": "ui/app.go",
+      "symbol": "frame",
+      "line": 86,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/app.go#L86"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "偏移只改变绘制位置。低算力可去掉悬停偏移和跃迁，保持确认边界。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "related_resources": [
+    "lilt.component.button",
+    "lilt.example.component-button",
+    "lilt.architecture.overview"
+  ],
+  "example_paths": [
+    "projects/lilt/components/button/examples/demo.html"
+  ],
+  "keywords": [
+    "TinyGo",
+    "OLED",
+    "Interactive",
+    "CursorRelease",
+    "CursorLeap",
+    "CursorLean",
+    "Cursor",
+    "压缩、倾斜与跃迁"
+  ],
+  "example_note": "关联 HTML 只演示选定行为。原生轨道与迁移差异见组件 example.json。",
+  "code": "6614",
+  "display_name": "Cursor 压缩、倾斜与跃迁（6614）",
+  "preview_path": "projects/lilt/components/button/examples/demo.html"
+}

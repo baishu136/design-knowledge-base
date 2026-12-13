@@ -2,29 +2,33 @@
 
 状态：passed。
 
-- json_files_parsed：`129`
-- indexed_resources：`197`
+- json_files_parsed：`202`
+- indexed_resources：`286`
 - cherry-studio_text_snapshot_files_checked：`9949`
 - cherry-studio-app_text_snapshot_files_checked：`3703`
 - droiddeck_text_snapshot_files_checked：`2112`
+- lilt_text_snapshot_files_checked：`126`
 - mihon_text_snapshot_files_checked：`1188`
 - smooth-option-switcher_text_snapshot_files_checked：`15`
-- source_records_checked：`1145`
-- unique_cited_source_files：`100`
-- parameter_evidence_bindings：`51`
+- source_records_checked：`1284`
+- unique_cited_source_files：`136`
+- parameter_evidence_bindings：`118`
 - example_harness：`{"result": "passed", "scope": "scroll controller cancellation, replacement, disposal, missing DOM, moving target and one-frame boundary; loader clock cap, reset, wrap and phase", "visual_runtime": false}`
 - droiddeck_example_harness：`{"result": "passed", "scope": "DroidDeck adapted single-edge spring: convergence at multiple simulated timesteps, velocity retention, latest target, disabled motion, dt cap and scale, critical damping reference", "visual_runtime": false}`
-- skill_behavior：`{"result": "passed", "tests_run": 11, "scope": "read-only discovery, filters, bounded output, provenance, inherited dark tokens, path precedence, portable config, path boundary, Web runtime limits and reconstruction labels"}`
+- skill_behavior：`{"result": "passed", "tests_run": 13, "scope": "read-only discovery, filters, bounded output, provenance, inherited dark tokens, path precedence, portable config, path boundary, Web runtime limits, Lilt sources, numeric aliases, HTML entry paths and reconstruction labels"}`
 - web_recorded_evidence：`{"browser": "156.0.8078.4", "mode": "saved capture, hashes verified; no browser rerun", "known_issue": "rapid switch hit testing", "example_round_trips": 10}`
-- html_demos：`{"components": 22, "unique_files": 21, "browser": "156.0.8078.4", "evidence": "verified saved scenario and file hashes"}`
+- numbered_previews：`{"projects": 6, "codes": 82, "unique_html_files": 55, "dedicated_animation_pages": 18, "scope": "local index, paths, aliases, SHA-256 and recorded Chromium interaction checks"}`
+- html_demos：`{"components": 38, "unique_files": 37, "browser": "156.0.8078.4", "evidence": "verified saved scenario and file hashes"}`
 
 ## 审计边界
 
 JSON可解析、声明Schema子集、ID唯一、关联ID、索引路径、Markdown链接、来源Commit/行范围/SHA256、全部支持文本文件快照哈希、Mihon干净工作树、组件/动画数量、参数证据绑定与未知值防猜测均被检查。源码参数证据记录于validation-results.json。
 
-前四个应用未运行。Node 运行 3 个移植内核（scroll controller、loader clock、DroidDeck单边spring），模拟多刷新步长不是实际设备FPS测试。未进行原生编译、GPU 或 FPS 测量。对性能和设计意图的解释是静态分析，不是实测或官方承诺。
+前四个应用与 Lilt 上游均未运行，Lilt 的独立 Go 示例未编译。Node 运行 3 个移植内核（scroll controller、loader clock、DroidDeck单边spring），模拟多刷新步长不是实际设备FPS测试。未进行原生编译、GPU 或 FPS 测量。对性能和设计意图的解释是静态分析，不是实测或官方承诺。
 
 ## 浏览器专项与已知失败
+
+[预览清单](previews/README.md)同时覆盖组件与动画。[预览实测](preview-validation.json)记录按代号检索、逐个入口和独立动画操作。共用页面按各控件测试范围解释，不代表每条原生轨道均已实测。
 
 [组件 HTML 演示总览](demos.html)覆盖所有组件。逐项操作、窄屏、减少动态和文件哈希见[实测记录](component-validation.json)。这里只验证已保存的记录、关联及文件哈希，不执行原生应用。
 

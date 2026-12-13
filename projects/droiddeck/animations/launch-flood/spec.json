@@ -120,5 +120,15 @@
   },
   "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
   "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
-  "evidence_assertions": []
+  "evidence_assertions": [],
+  "code": "4615",
+  "display_name": "按钮四边扩张到启动场景（4615）",
+  "example_paths": [
+    "projects/droiddeck/animations/launch-flood/examples/LaunchEdges.kt",
+    "projects/droiddeck/animations/launch-flood/preview/demo.html"
+  ],
+  "related_resources": [
+    "droiddeck.example.motion-launch-flood"
+  ],
+  "preview_path": "projects/droiddeck/animations/launch-flood/preview/demo.html"
 }

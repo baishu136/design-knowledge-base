@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "project": "cherry-studio",
+  "animation_id": "cherry-studio.animation.text-shimmer",
+  "id": "cherry-studio.example.motion-text-shimmer",
+  "name": "文字流光等待态（3617）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "c3263227592ad14313da2b4153bf88502c466454",
+  "upstream_license": "AGPL-3.0",
+  "scope": "暂停和继续文字流光，观察文字区域以外的背景。",
+  "differences": "独立 Web 重写。保留渐变裁切和循环时间，颜色为示例值。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 暂停保持与恢复后的绘制变化",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "src/renderer/assets/styles/animation.css",
+      "symbol": "@keyframes animation-shimmer",
+      "line": 236,
+      "commit": "c3263227592ad14313da2b4153bf88502c466454",
+      "sha256": "a961f2f4d0a048c53c2d546d0f65e3d9e5063b6eafcc5f8aadfa622f9b66ff10",
+      "url": "https://github.com/CherryHQ/cherry-studio/blob/c3263227592ad14313da2b4153bf88502c466454/src/renderer/assets/styles/animation.css#L236"
+    },
+    {
+      "path": "src/renderer/components/chat/messages/blocks/PlaceholderShimmerText.tsx",
+      "symbol": "export function PlaceholderShimmerText",
+      "line": 3,
+      "commit": "c3263227592ad14313da2b4153bf88502c466454",
+      "sha256": "b60bbf296a1e5a8f32f16bd43e7a2dd37421783d8dbbeed8c5f5ca8929df5bfe",
+      "url": "https://github.com/CherryHQ/cherry-studio/blob/c3263227592ad14313da2b4153bf88502c466454/src/renderer/components/chat/messages/blocks/PlaceholderShimmerText.tsx#L3"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

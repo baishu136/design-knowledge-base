@@ -1,0 +1,508 @@
+{
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha256": "6499a41c0c6e970dec93292769bb6967a80d6600b185f808c3e99220a4a4f0be"
+    },
+    {
+      "path": ".github/workflows/docs.yml",
+      "sha256": "4567001ee601243d65b5650428cca2d645d0cf24df87d17bd8761b9a256400e5"
+    },
+    {
+      "path": ".github/workflows/release.yml",
+      "sha256": "7cfcedc615fb1ed5563375da69ea0316343c774a5dc2c3b8486088e033ef7a67"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "3256cf277932c76b5ec8add50ca5921741df0b3bfe8a6fac4fdbf0309cb2cda1"
+    },
+    {
+      "path": ".goreleaser.yaml",
+      "sha256": "d9a76c7f8877d1b689e92a10e675e39b1c7241acace54491f1488d5cbf164a2e"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "6ebdb617a8104a7756d0cf36578ab01103dc9f07e4dc6feb751296b9c402faf7"
+    },
+    {
+      "path": "anim/scheduler.go",
+      "sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc"
+    },
+    {
+      "path": "anim/spring.go",
+      "sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe"
+    },
+    {
+      "path": "anim/value.go",
+      "sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6"
+    },
+    {
+      "path": "chores/docs-update.md",
+      "sha256": "e8fd652b72d1edcd6bafc1c7f8665a9b2665633d9dfe2a7ecf7e87ce71fcdd6f"
+    },
+    {
+      "path": "CLAUDE.md",
+      "sha256": "6fa6e3ee383924a37b77f71c51ec00c58ff4c1ee31eb2c7b85449501e1e88e3c"
+    },
+    {
+      "path": "cmd/docgif/demo_animation.go",
+      "sha256": "3a47cec68e71780b4adf5f1bc1daeb884c5110fb773c4a52d6db017c6d153aed"
+    },
+    {
+      "path": "cmd/docgif/demo_button.go",
+      "sha256": "7474d85d04ce89237ddbdd52a1ea2608b53cec5157bfc962f48e628a62820293"
+    },
+    {
+      "path": "cmd/docgif/demo_chips.go",
+      "sha256": "7ac267159bf945eb94fce84f285a7dcbb163fe7d8bcfbecfe6c788e6f3a31930"
+    },
+    {
+      "path": "cmd/docgif/demo_custom.go",
+      "sha256": "53ab74e96be5784e87f500978a3f4a40292f294da7d99d60693f52c4525cb4da"
+    },
+    {
+      "path": "cmd/docgif/demo_field.go",
+      "sha256": "3fe5bb815e8e170d5c56c42a70c552bf79fdf5905feb4dce64acfcda375cabf3"
+    },
+    {
+      "path": "cmd/docgif/demo_input.go",
+      "sha256": "425977eeb0ab18bc797d4079664e118ab63eb0061ba44e68d3ad57ebe767f5ab"
+    },
+    {
+      "path": "cmd/docgif/demo_label.go",
+      "sha256": "6679ed14b72704846ae1adac2da9a7574712d36cd825785c566d853effd3480c"
+    },
+    {
+      "path": "cmd/docgif/demo_layers.go",
+      "sha256": "c7ac0390faa0d739c7724386f9567a0648910fb3cd63221609f24d32bcb357c1"
+    },
+    {
+      "path": "cmd/docgif/demo_layout.go",
+      "sha256": "394cc7967c10170a92c9fd0f250b71c0789876f7292438700733c251e584b60b"
+    },
+    {
+      "path": "cmd/docgif/demo_list.go",
+      "sha256": "8457444e429d0a59d64f8835f22641598cbfd2852caed86778b51c9c66f8b50c"
+    },
+    {
+      "path": "cmd/docgif/demo_popups.go",
+      "sha256": "ea4ebf8cbc8015f9da7d980c752bfde94ea4d46995925f3e7bf21c33032ab226"
+    },
+    {
+      "path": "cmd/docgif/demo_scroll.go",
+      "sha256": "9bd4d4dcf314fa7b351b6156ff8e20202e631d1f9747433531a7b57ecd004c7d"
+    },
+    {
+      "path": "cmd/docgif/demo_select.go",
+      "sha256": "3946eaf409e83f914a9ef3220a3fb7626a9c508f5050a5cae6859e5bc0dd47e3"
+    },
+    {
+      "path": "cmd/docgif/demo_start.go",
+      "sha256": "99f1122463b6d2335d9c464ef6fe85d02f26ec06893abb3d498cd6202fc3aea7"
+    },
+    {
+      "path": "cmd/docgif/demo_theme.go",
+      "sha256": "5c26ae1ca056f6762658f8e4b1a8a83fea32af9e3d209682e29f085f39d70435"
+    },
+    {
+      "path": "cmd/docgif/demo_threading.go",
+      "sha256": "fa1665e655fd799d3d78a325262092d388466580a92d0169aa84562d9876256b"
+    },
+    {
+      "path": "cmd/docgif/demo_toggle.go",
+      "sha256": "1a280f0a5c71ebb2541b5fcd7d1b8d82de57531cc4d4acc6b3d49787fe30d64f"
+    },
+    {
+      "path": "cmd/docgif/demo_tree.go",
+      "sha256": "4674dca936563c3ce6e5a2861cae7b1339a560bc9c14e5d29db03d145e0934e3"
+    },
+    {
+      "path": "cmd/docgif/helpers.go",
+      "sha256": "2ffb60a80700748807014cb31801a7fb411790bcc5539b2246daf2ec67ad3bc3"
+    },
+    {
+      "path": "cmd/docgif/main.go",
+      "sha256": "8636289da19acc9a54566c10a35b8f11ec14a7bb51ec78788c41a0a5372afab4"
+    },
+    {
+      "path": "cmd/preview/main.go",
+      "sha256": "3985b333a981e7b44094b0f86f0b43b3a09030174f171de85a591829f64ce80e"
+    },
+    {
+      "path": "cmd/sim/index.html",
+      "sha256": "623cd4b67827498143be3125ae0e88c865402608d17a9184143ff1cc2ac6dfaf"
+    },
+    {
+      "path": "cmd/sim/main.go",
+      "sha256": "0c98079ef84adeafe6b1e4b140656719ec83b45b310911752d149dc6f64307c7"
+    },
+    {
+      "path": "DESIGN.md",
+      "sha256": "1a7fd5a75f8b4025603d3ceaf99225a9fae66ec8c31337a157892b247a545408"
+    },
+    {
+      "path": "docs/concepts/animation.md",
+      "sha256": "00b9d700102361d0ae1da3558192d7dfc26599dba1e3a4e7fecb2b428df77963"
+    },
+    {
+      "path": "docs/concepts/index.md",
+      "sha256": "8e8943eabefca016aaad863500f691a279d924cf1bcb4b8421e5cf104fa78256"
+    },
+    {
+      "path": "docs/concepts/input.md",
+      "sha256": "2f4676e11d5128c14af6d7d6b0559250b938ccee6be11f332ab8034d7cc1633c"
+    },
+    {
+      "path": "docs/concepts/layers.md",
+      "sha256": "a00fdfb3a588158853b3e546ee421873fe75350fd5c82096110fced898b9ef9c"
+    },
+    {
+      "path": "docs/concepts/layout.md",
+      "sha256": "9b50a48e9e223135cf91ca3d4db07ec4572c6b1526a84503dd72817b6d882079"
+    },
+    {
+      "path": "docs/concepts/theme.md",
+      "sha256": "73e1b80a7a721757ecbf376b0662a4321f64341a6a2e4ae5de1ced1d709bd223"
+    },
+    {
+      "path": "docs/concepts/threading.md",
+      "sha256": "a36d1e6c9d72a544a3bbb68e04861e579d6fa43288373f7438a049d12d406520"
+    },
+    {
+      "path": "docs/concepts/tree.md",
+      "sha256": "df4b66e4790aa1920da3901bf8cd55a3c93ad8a605324e14000ba04b667226b1"
+    },
+    {
+      "path": "docs/getting-started.md",
+      "sha256": "678fb57d788ab77d19cb9cd1253b4a465c54f5217fa52cd37fa076f75c60e0da"
+    },
+    {
+      "path": "docs/guides/custom-widget.md",
+      "sha256": "350d58dd2da50ecca4318786c068aefd96bf6b7e821cab7ffbabfe4ed4f8632c"
+    },
+    {
+      "path": "docs/guides/drivers.md",
+      "sha256": "4c073f8913b4533ed9fe8a9e880d7829c80aecc94597f3beb89b7f7da4948900"
+    },
+    {
+      "path": "docs/guides/hardware.md",
+      "sha256": "687b6a6bdfb437852c9d46708333a7a05c3f54a8788685c9dfd23a932092a5f1"
+    },
+    {
+      "path": "docs/index.md",
+      "sha256": "506ff395b6e4f39736b763d003468e925a2ef888436c517eaf0a7eba2ea5ad55"
+    },
+    {
+      "path": "docs/play.md",
+      "sha256": "8753086cb511ee6d173962c58f7ff008321f3dbc84d317a69a67fadb0924436e"
+    },
+    {
+      "path": "docs/reference/anim.md",
+      "sha256": "dca32723ca2ff8699bcd0de2880be92d2753cc16b4d667af20705a036080b4d1"
+    },
+    {
+      "path": "docs/reference/gfx.md",
+      "sha256": "9f83358981e4ea4603f88746c895d0f05c1e580a47e3657a348cf9ed62ed9b54"
+    },
+    {
+      "path": "docs/reference/index.md",
+      "sha256": "037bbbdabeb3a966a953c8a7ca933fd0d04bbb527831287748fbdeaa61b42d46"
+    },
+    {
+      "path": "docs/reference/lilt.md",
+      "sha256": "5a624bb281538d3b9b162b7aa4471eb7080dc139a74ba49d8696f90f69053717"
+    },
+    {
+      "path": "docs/reference/ui.md",
+      "sha256": "36c04308d436510b029128851d608f6f709c872c730ebe6212e257f31c4aa20b"
+    },
+    {
+      "path": "docs/reference/widget.md",
+      "sha256": "41adf60b427cf143c5c808d61208d4c38a659a6d723508976bead2731a31aea5"
+    },
+    {
+      "path": "docs/requirements.txt",
+      "sha256": "5fea5d8acfab48a7d7dbe80a2daadb06a8d3dfffa3780736f313770e52f418e8"
+    },
+    {
+      "path": "docs/stylesheets/extra.css",
+      "sha256": "e0a6e9dbd4dd42ed307d770303758a05aed7e770ef00bc9b1e8ad69231b7c519"
+    },
+    {
+      "path": "docs/widgets/button.md",
+      "sha256": "c2a6cb0c17331b037de8cab0177d6429efa93d6512205749139851071b21b3fa"
+    },
+    {
+      "path": "docs/widgets/chips.md",
+      "sha256": "294261b7612931955b3e8d3feb8880c41a00725bc195bf74758cfc0f06a1a4f7"
+    },
+    {
+      "path": "docs/widgets/index.md",
+      "sha256": "d71d490230fd7050ca76a2492dd83b08bb4c96186338fae46d0068367ad40db1"
+    },
+    {
+      "path": "docs/widgets/input.md",
+      "sha256": "a19053cd8c811d0a35a789c992476d49456ce023635435ff513fb663d144f090"
+    },
+    {
+      "path": "docs/widgets/label.md",
+      "sha256": "878134cd551e84260cc042964bc61de4f69abfaa919b4247461bf5a62678fa45"
+    },
+    {
+      "path": "docs/widgets/list.md",
+      "sha256": "fcda543b8e577a207ff11d697532ef94982e725648395569f4fc808c187816bc"
+    },
+    {
+      "path": "docs/widgets/popups.md",
+      "sha256": "40ec9eb9d0c482119d3b185866d17e3bcb600ffc14ba56644d546073d8389cf1"
+    },
+    {
+      "path": "docs/widgets/scroll.md",
+      "sha256": "61e50f9ec22406f169e88fa8ebb48c04fd24f85b1910b0e728062ad7727e181a"
+    },
+    {
+      "path": "docs/widgets/select.md",
+      "sha256": "ad76ef37903d673d2e320204f076b63b95548316ea4a1f265b49cdb524b84555"
+    },
+    {
+      "path": "docs/widgets/toggle.md",
+      "sha256": "c20f9ee7c9f69857024579ae35f62ffa53359063b7883aaccad3544d1b377ba5"
+    },
+    {
+      "path": "driver/desktop/desktop.go",
+      "sha256": "3a9cd0f322339a44d579d29fcbc670f695f24ce9bdb1219d294e812e1cd8b925"
+    },
+    {
+      "path": "driver/jd9853/jd9853.go",
+      "sha256": "27b95472dd2eb8294c61fa719b3d531f0e125b55ba674012d6108bd00e12e283"
+    },
+    {
+      "path": "driver/sh1106/bitmap.go",
+      "sha256": "7d8e8402c66bf1a5e50ba34f8970c54eb8aa179363def4498d0ebfa80165e864"
+    },
+    {
+      "path": "driver/sh1106/compat.go",
+      "sha256": "05206bc649ce506721ce79f0b4665bc264c54ef4161177dc7cfe61b7ac26d13d"
+    },
+    {
+      "path": "driver/sh1106/draw.go",
+      "sha256": "8493b86479f03226464d3158a39b5e1e4d477d660bb457555d4754a5cac009af"
+    },
+    {
+      "path": "driver/sh1106/registers.go",
+      "sha256": "d4f8bb3429f8b63741d93d0eda88f61463ad6ecc898c0fdc4ebf01e5868dfdbb"
+    },
+    {
+      "path": "driver/sh1106/sh1106.go",
+      "sha256": "c3086dbc6e13141cf0ec33c6073eefe801edf2f4541e8226dd06d3a6efa3988a"
+    },
+    {
+      "path": "driver/silent/recorder.go",
+      "sha256": "4cebffa82ebbf6645808b2ffc310d925f373f0c73de55ce0d5f94ed396513723"
+    },
+    {
+      "path": "driver/silent/screen.go",
+      "sha256": "79beaef9084f9c9418fa5341637af2ea56f882075776421fbb716c6340cdce47"
+    },
+    {
+      "path": "examples/esp32s3-generic/keypad.go",
+      "sha256": "e00593df1b386ff4c001a39aab042845fc2a1b05b1a0733a2147396495d0db46"
+    },
+    {
+      "path": "examples/esp32s3-generic/main.go",
+      "sha256": "ab208322acabcfcfee21865ad42b6066de740b07ddbe27a68a4fa99aac3e381a"
+    },
+    {
+      "path": "examples/esp32s3-generic/README.md",
+      "sha256": "da48331cc046aecb7a79d1449a8bc99f453e3bd3a036a0592326360fdafe7064"
+    },
+    {
+      "path": "examples/gallery/fonts.go",
+      "sha256": "865694dc34e483deaa40c91ccf68756369fff3b806d62512d1498328e518497e"
+    },
+    {
+      "path": "examples/gallery/gallery.go",
+      "sha256": "2d6e10f516088af91e09e3d93e4cfde176c4cd952ae1ee3ca7835ca27105d6f6"
+    },
+    {
+      "path": "examples/gallery/todo.go",
+      "sha256": "71203555d0a60d6b85bf86c9251618076c641508b2ad198d803b153db6599f25"
+    },
+    {
+      "path": "examples/ledong-v2/main.go",
+      "sha256": "2855571c9a56f968f2162b74974bd2ee166e6486ad9869d51cc32fbd57a4d04d"
+    },
+    {
+      "path": "gfx/canvas.go",
+      "sha256": "5b852747faf0fc9b7edbbdb178450c197e562b58b6a6c0cdd8af7e7d08a6044e"
+    },
+    {
+      "path": "gfx/gfx.go",
+      "sha256": "e2a8b8bd242c786ddb6e474ba5ed50e7429f66086fb6bfa3febe99ea2f76895e"
+    },
+    {
+      "path": "gfx/rect.go",
+      "sha256": "88b08ee9c628824fbc089dceeb8cd10af71e02642a4c3f7a656ebac8111fec43"
+    },
+    {
+      "path": "gfx/text.go",
+      "sha256": "cdd4a83d06039d0c125f162768e5eb0b8f964209447143d1e67250d9c64ff6ce"
+    },
+    {
+      "path": "go.mod",
+      "sha256": "1d628839528431c6b6c5c9f2268872c1605a010da986a5ed44c08b4d2b5cf834"
+    },
+    {
+      "path": "go.sum",
+      "sha256": "7dfa9581c18a76a248c4a842d3a6b9790d6a47ce4f605ed33e7ff74747bb98f2"
+    },
+    {
+      "path": "internal/core/core.go",
+      "sha256": "3d148c935bf8d89705ce3877e87993270a507a666466f3b8ef98ebf38f06f0f6"
+    },
+    {
+      "path": "internal/reel/reel.go",
+      "sha256": "b4264f1f57f58b983339ea9309fe6d8e2520d3877a3441779fc4efa2c64092b9"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "f39d2261a2ff0b926d65e86a8adef161519f4739d79b234f959eed91ca5b5076"
+    },
+    {
+      "path": "lilt.go",
+      "sha256": "e728f7b6d1c1a283ed8437c77b5435be7ad280fc2ebca81b2e831bde55022fd2"
+    },
+    {
+      "path": "mkdocs.yml",
+      "sha256": "e4ba849348feb5aa8f94064c663d551a0a81045771fff889f95a01c363011eb4"
+    },
+    {
+      "path": "overrides/main.html",
+      "sha256": "19a263e0eec75578e497f538fb80aade5c6903c14ffa680c5a5aebd9a4148a6d"
+    },
+    {
+      "path": "README.md",
+      "sha256": "ca23abef8a26240c78182e90cf89793019d98f27243bd483065d4d7ef3f58011"
+    },
+    {
+      "path": "RELEASING.md",
+      "sha256": "a221ba76e37fcd7ffed1dbbd7a5b650d173ae664737c8b242036ca6a682e0630"
+    },
+    {
+      "path": "scripts/docs.sh",
+      "sha256": "8b9c7d71e1ffb20eb045151d429864c06793b0414b1c26d1f1c0398afa17a8cb"
+    },
+    {
+      "path": "scripts/release.py",
+      "sha256": "a3718b78e6964c266a8d74cd2a4f77da9e8a94c871cce52eed2aaea3a3b4d325"
+    },
+    {
+      "path": "ui/app.go",
+      "sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc"
+    },
+    {
+      "path": "ui/cursor.go",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6"
+    },
+    {
+      "path": "ui/flex.go",
+      "sha256": "17f2e8f1cab8f2c4f235b4ae2611afd3bd65ee0f1b0c63d634ca9d5ed9eff4a0"
+    },
+    {
+      "path": "ui/focus.go",
+      "sha256": "08214f324c627d72c418a5acd4b8868ae8c9200ebc1a8533eaed1e32b266f3a4"
+    },
+    {
+      "path": "ui/geom.go",
+      "sha256": "fe0a7f079a6162ef54de8429f7a9c7733ae5105fdccd8837534f2b9a0addd19e"
+    },
+    {
+      "path": "ui/grid.go",
+      "sha256": "cd203c9c1699c66f6288445c47419e3028a36c9620169f6b221566902fd4edb7"
+    },
+    {
+      "path": "ui/input.go",
+      "sha256": "6d146a375c868c33256712d649769580ff9a3fad27ddb9f8182d200fb4696da7"
+    },
+    {
+      "path": "ui/keypoll.go",
+      "sha256": "2822c68c301238913f5c09932abda9ed9a034a18d1a7f04e38ee8fca136ccc3c"
+    },
+    {
+      "path": "ui/layers.go",
+      "sha256": "d3b1e4089b2fa63c0db8244a7a03a48d99ba3c68cd7833ac828ee96247b987ad"
+    },
+    {
+      "path": "ui/layout.go",
+      "sha256": "1fd600c095017a3e61f8b2495e1078c051ccd30627936e0b2a17c96d153ee026"
+    },
+    {
+      "path": "ui/node.go",
+      "sha256": "7f9f97ebe18912c5f2a311d526d976b6eed4242b8cf316d6e6390ef5b07352d3"
+    },
+    {
+      "path": "ui/options.go",
+      "sha256": "34fdf6598559eaee217a17e1c818c478ac0ad514144230607281aafb1b9f1741"
+    },
+    {
+      "path": "ui/theme.go",
+      "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10"
+    },
+    {
+      "path": "ui/tree.go",
+      "sha256": "a5f936fb0dd818cedf29fc5c619abbf3967021f41280520ad3274c88492b1068"
+    },
+    {
+      "path": "widget/button.go",
+      "sha256": "c261fc27991f6b85951d04bb10108553308b03046737b65bb656e0aaeab44158"
+    },
+    {
+      "path": "widget/chip.go",
+      "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534"
+    },
+    {
+      "path": "widget/control.go",
+      "sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a"
+    },
+    {
+      "path": "widget/dialog.go",
+      "sha256": "25b96cb7f5e150bf15d2e9f471ae672aeef0741737301dabf83178a27bd2e9e6"
+    },
+    {
+      "path": "widget/drawer.go",
+      "sha256": "889c48dd6a094364043bf055be2d7ee571ccf2d016fe7629e9791a4b9cae3763"
+    },
+    {
+      "path": "widget/input.go",
+      "sha256": "bfbf380102c48a7b8a7c9dd2a9f23a562e5058146455e3609c6f2a6f92ee56f9"
+    },
+    {
+      "path": "widget/keyboard.go",
+      "sha256": "c4365226bc4a8017f05e53193044ff9f59ab9df0c72dd60c72bd5da14602b97c"
+    },
+    {
+      "path": "widget/label.go",
+      "sha256": "04bb234d6e7caccebafb0ba2e9ee47b00194121c363c4d15807b7248053e4069"
+    },
+    {
+      "path": "widget/list.go",
+      "sha256": "b257d71b93f3c2b3c989d388dc97c508400879f85b4450a0155c14e2d3398446"
+    },
+    {
+      "path": "widget/options.go",
+      "sha256": "62a96a8f8e7284aee72f1ef9fabfb24beb415173c418b5c82630ddca0478aa71"
+    },
+    {
+      "path": "widget/scroll.go",
+      "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d"
+    },
+    {
+      "path": "widget/select.go",
+      "sha256": "55f98fc808294a10cf33513a0f175714120e7bdde63884a902fa750691585f30"
+    },
+    {
+      "path": "widget/toggle.go",
+      "sha256": "d4ebf63cc9d0fbea9f188eba91ab346069099b421a93295364568da6c17afef6"
+    }
+  ]
+}

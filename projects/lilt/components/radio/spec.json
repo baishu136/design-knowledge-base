@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "id": "lilt.component.radio",
+  "name": "Radio 单选行与 RadioGroup",
+  "project": "lilt",
+  "purpose": "多行中选一个持久值。",
+  "structure": "每行继承 ListItem，RadioGroup 保存索引与成员。",
+  "parameters": "9×9 圆框，中心实心圆半径 fill−1。",
+  "states": "选中索引决定初态。组忙时拒绝新选，出错恢复旧索引。焦点随可聚焦祖先移动，指针悬停可换焦，OK 按下压缩全局光标。未见该控件独立的 hover 或 disabled 皮肤。",
+  "api": "NewRadioGroup(selected)、NewRadio、Select、组 OnChange(int,int) 与行 OnClick。",
+  "behavior": "组先改所有 mark，触发行执行回调。重选同一索引时跳过 change，仍可能 click。",
+  "migration": "把互斥锁和选中值放在组，加载反馈放到被操作行。",
+  "minimal_usage": "g := widget.NewRadioGroup(0)\nwidget.NewRadio(g, \"Low\")\nwidget.NewRadio(g, \"High\")",
+  "not_applicable": "动态排序前保存稳定 ID，源索引按注册顺序分配。",
+  "sources": [
+    {
+      "path": "widget/toggle.go",
+      "symbol": "NewRadio",
+      "line": 139,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d4ebf63cc9d0fbea9f188eba91ab346069099b421a93295364568da6c17afef6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/toggle.go#L139"
+    },
+    {
+      "path": "widget/toggle.go",
+      "symbol": "Radio.choose",
+      "line": 155,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d4ebf63cc9d0fbea9f188eba91ab346069099b421a93295364568da6c17afef6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/toggle.go#L155"
+    },
+    {
+      "path": "widget/toggle.go",
+      "symbol": "mark.Draw",
+      "line": 41,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d4ebf63cc9d0fbea9f188eba91ab346069099b421a93295364568da6c17afef6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/toggle.go#L41"
+    },
+    {
+      "path": "widget/control.go",
+      "symbol": "Control.run",
+      "line": 81,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/control.go#L81"
+    },
+    {
+      "path": "widget/list.go",
+      "symbol": "NewListItem",
+      "line": 44,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b257d71b93f3c2b3c989d388dc97c508400879f85b4450a0155c14e2d3398446",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/list.go#L44"
+    },
+    {
+      "path": "ui/theme.go",
+      "symbol": "CurrentTheme",
+      "line": 35,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L35"
+    },
+    {
+      "path": "ui/input.go",
+      "symbol": "inputManager.pointer",
+      "line": 252,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "6d146a375c868c33256712d649769580ff9a3fad27ddb9f8182d200fb4696da7",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/input.go#L252"
+    },
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.pressed",
+      "line": 52,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L52"
+    }
+  ],
+  "related_resources": [
+    "lilt.animation.mark-fill",
+    "lilt.animation.busy-result",
+    "lilt.example.component-radio"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Go 1.27",
+    "TinyGo",
+    "Lilt ui/widget",
+    "tinyfont v0.7.0",
+    "Ebitengine v2.10.5 (desktop)"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "OLED",
+    "TinyGo",
+    "Radio",
+    "单选行与",
+    "RadioGroup",
+    "mark-fill",
+    "busy-result"
+  ],
+  "code": "6112",
+  "display_name": "Radio 单选行与 RadioGroup（6112）",
+  "example_paths": [
+    "projects/lilt/components/radio/examples/demo.html"
+  ],
+  "preview_path": "projects/lilt/components/radio/examples/demo.html"
+}

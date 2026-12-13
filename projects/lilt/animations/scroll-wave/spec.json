@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0",
+  "id": "lilt.animation.scroll-wave",
+  "name": "Scroll 焦点距离错峰",
+  "project": "lilt",
+  "category": "scroll",
+  "effect": "父容器先到新位置，离焦点越远的行越晚收拢。",
+  "applicable": "方向键分行浏览",
+  "not_applicable": "精密同步表格或大规模虚拟列表",
+  "trigger": "Reveal 或键盘滚动改变目标偏移",
+  "start_state": {
+    "parent": "previous",
+    "child_shift": 0
+  },
+  "end_state": {
+    "parent": "to",
+    "child_shift": 0
+  },
+  "timing": {
+    "easing": "按距离拉长 Response，同帧启动",
+    "spring": {
+      "Default": {
+        "response_s": 0.29,
+        "damping_ratio": 0.75,
+        "mass": null
+      },
+      "Snappy": {
+        "response_s": 0.31,
+        "damping_ratio": 0.8,
+        "mass": null
+      }
+    },
+    "duration_ms": null,
+    "delay_ms": null,
+    "repeat": null
+  },
+  "properties": {
+    "wave_steps": 8,
+    "stagger": 0.2,
+    "chip_stagger": 0.15,
+    "scroll_step": 16,
+    "reveal_margin": 2
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": [
+    "d=to−oldTarget",
+    "父 Jump(to)",
+    "子 Shift(−d)",
+    "子值各自回归目标，滑块用 Snappy"
+  ],
+  "synchronization": "k=min(|index−focus|,7)，无焦点取 0。响应秒数为 0.29×(1+stagger×k)，阻尼比 0.75。无子项时让内容自身 Shift。分析认为反向补偿能消除父级跳位，移植应以静止矩形计算 Reveal。",
+  "interruption": "再次滚动叠加 Shift，保持当前速度。全局 waveSprings 每轮重填，多个不同 stagger 的滚动区共享同组地址，需测试相互影响。",
+  "gesture": null,
+  "accessibility": "未在该路径发现系统减少动态接入。迁移建议 直接落位并显露聚焦行。",
+  "dependencies": [
+    "Go 1.27",
+    "TinyGo",
+    "Lilt ui/widget",
+    "tinyfont v0.7.0",
+    "Ebitengine v2.10.5 (desktop)"
+  ],
+  "sources": [
+    {
+      "path": "widget/scroll.go",
+      "symbol": "Scroll.wave",
+      "line": 150,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/scroll.go#L150"
+    },
+    {
+      "path": "widget/scroll.go",
+      "symbol": "Scroll.Reveal",
+      "line": 215,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/scroll.go#L215"
+    },
+    {
+      "path": "widget/scroll.go",
+      "symbol": "Scroll.ArrowScroll",
+      "line": 251,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/scroll.go#L251"
+    },
+    {
+      "path": "widget/scroll.go",
+      "symbol": "NewScroll",
+      "line": 59,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/scroll.go#L59"
+    },
+    {
+      "path": "widget/chip.go",
+      "symbol": "chipRow",
+      "line": 107,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L107"
+    },
+    {
+      "path": "widget/scroll.go",
+      "symbol": "thumb",
+      "line": 401,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/scroll.go#L401"
+    },
+    {
+      "path": "anim/spring.go",
+      "symbol": "Spring.coefficients",
+      "line": 19,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/spring.go#L19"
+    },
+    {
+      "path": "anim/value.go",
+      "symbol": "Value.step",
+      "line": 106,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/value.go#L106"
+    },
+    {
+      "path": "anim/value.go",
+      "symbol": "Value.Set",
+      "line": 45,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b533d45b3613806ccb3463ef729c10de8eec6269bdb4cd8b26558e9b60e502a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/value.go#L45"
+    },
+    {
+      "path": "anim/scheduler.go",
+      "symbol": "Step",
+      "line": 9,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "73bfbca0b67ae70847b44ead44f08fae5a22043df46f54f285bbbd3c76918ddc",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/scheduler.go#L9"
+    },
+    {
+      "path": "ui/app.go",
+      "symbol": "frame",
+      "line": 86,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "ec3ce217076922b2ba33c148046e541f36d5db6d16c008f494d209f76062b2bc",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/app.go#L86"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "一次波形遍历直接子项并查焦点，不等于虚拟列表。低端长列表可只保留单一内容偏移。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "related_resources": [
+    "lilt.component.list",
+    "lilt.example.component-list",
+    "lilt.architecture.overview"
+  ],
+  "example_paths": [
+    "projects/lilt/components/list/examples/demo.html"
+  ],
+  "keywords": [
+    "TinyGo",
+    "OLED",
+    "Default",
+    "Snappy",
+    "Scroll",
+    "焦点距离错峰"
+  ],
+  "example_note": "关联 HTML 只演示选定行为。原生轨道与迁移差异见组件 example.json。",
+  "code": "6622",
+  "display_name": "Scroll 焦点距离错峰（6622）",
+  "preview_path": "projects/lilt/components/list/examples/demo.html"
+}

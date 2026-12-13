@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "cherry-studio",
+  "animation_id": "cherry-studio.animation.heatmap-entry",
+  "id": "cherry-studio.example.motion-heatmap-entry",
+  "name": "用量格子入场（3613）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "c3263227592ad14313da2b4153bf88502c466454",
+  "upstream_license": "AGPL-3.0",
+  "scope": "重新播放用量方格的缩放和淡入。",
+  "differences": "独立 Web 重写。格数、颜色和数据为示例值，统一启动，不推测额外错峰。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 方格数量与入场动画",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "src/renderer/assets/styles/animation.css",
+      "symbol": "@keyframes animation-usage-heatmap-cell-enter",
+      "line": 97,
+      "commit": "c3263227592ad14313da2b4153bf88502c466454",
+      "sha256": "a961f2f4d0a048c53c2d546d0f65e3d9e5063b6eafcc5f8aadfa622f9b66ff10",
+      "url": "https://github.com/CherryHQ/cherry-studio/blob/c3263227592ad14313da2b4153bf88502c466454/src/renderer/assets/styles/animation.css#L97"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

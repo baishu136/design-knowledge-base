@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "id": "lilt.component.keyboard",
+  "name": "SoftKeyboard 软键盘",
+  "project": "lilt",
+  "purpose": "没有外接键盘时输入英文或符号。",
+  "structure": "底部 sheet → 小字预览 → 字母层或数字符号层 → 功能行。",
+  "parameters": "行间距 1，预览内距 2×1、半径 2，层切换/空格/完成 grow 为 1.5/4/1.5。",
+  "states": "打开复制目标到 rune 缓冲。Shift 在下一个小写字母上消费，切层保留缓冲。焦点随可聚焦祖先移动，指针悬停可换焦，OK 按下压缩全局光标。未见该控件独立的 hover 或 disabled 皮肤。",
+  "api": "Keyboard.Open 接收 ui.TextTarget，OK 写入 SetText 并 Pop，返回不提交。",
+  "behavior": "预览末尾增加下划线，溢出对齐末端。键本身在有效释放时生效。",
+  "migration": "让临时编辑状态归弹层所有，提交时只写一次目标。",
+  "minimal_usage": "widget.Keyboard.Open(widget.NewInput(\"Alias\"))",
+  "not_applicable": "包级 Keyboard 持有单一目标。直接传 Input 会用 SetText，同用户编辑触发 report 的包装路径有别。",
+  "sources": [
+    {
+      "path": "widget/keyboard.go",
+      "symbol": "SoftKeyboard.Open",
+      "line": 40,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c4365226bc4a8017f05e53193044ff9f59ab9df0c72dd60c72bd5da14602b97c",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/keyboard.go#L40"
+    },
+    {
+      "path": "widget/keyboard.go",
+      "symbol": "SoftKeyboard.press",
+      "line": 100,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c4365226bc4a8017f05e53193044ff9f59ab9df0c72dd60c72bd5da14602b97c",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/keyboard.go#L100"
+    },
+    {
+      "path": "widget/input.go",
+      "symbol": "NewInput",
+      "line": 26,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "bfbf380102c48a7b8a7c9dd2a9f23a562e5058146455e3609c6f2a6f92ee56f9",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/input.go#L26"
+    },
+    {
+      "path": "widget/drawer.go",
+      "symbol": "NewDrawer",
+      "line": 27,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "889c48dd6a094364043bf055be2d7ee571ccf2d016fe7629e9791a4b9cae3763",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/drawer.go#L27"
+    },
+    {
+      "path": "ui/theme.go",
+      "symbol": "CurrentTheme",
+      "line": 35,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L35"
+    },
+    {
+      "path": "ui/input.go",
+      "symbol": "inputManager.pointer",
+      "line": 252,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "6d146a375c868c33256712d649769580ff9a3fad27ddb9f8182d200fb4696da7",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/input.go#L252"
+    },
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.pressed",
+      "line": 52,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L52"
+    }
+  ],
+  "related_resources": [
+    "lilt.animation.drawer-slide",
+    "lilt.animation.cursor-glide",
+    "lilt.example.component-keyboard"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Go 1.27",
+    "TinyGo",
+    "Lilt ui/widget",
+    "tinyfont v0.7.0",
+    "Ebitengine v2.10.5 (desktop)"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "OLED",
+    "TinyGo",
+    "SoftKeyboard",
+    "软键盘",
+    "drawer-slide",
+    "cursor-glide"
+  ],
+  "code": "6108",
+  "display_name": "SoftKeyboard 软键盘（6108）",
+  "example_paths": [
+    "projects/lilt/components/keyboard/examples/demo.html"
+  ],
+  "preview_path": "projects/lilt/components/keyboard/examples/demo.html"
+}

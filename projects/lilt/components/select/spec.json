@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "id": "lilt.component.select",
+  "name": "Select 底部选项列表",
+  "project": "lilt",
+  "purpose": "主页面只显示当前值，进入二级界面单选。",
+  "structure": "ListItem 尾部小字 → Bottom Drawer → List → RadioGroup。",
+  "parameters": "选项列表以屏高 80% 扣除标题和上内距为上限。",
+  "states": "越界索引显示空串。打开后若索引有效则聚焦当前项。焦点随可聚焦祖先移动，指针悬停可换焦，OK 按下压缩全局光标。未见该控件独立的 hover 或 disabled 皮肤。",
+  "api": "Selected、SetSelected、OnChange(int,int) 与 OnClick。",
+  "behavior": "选中即关闭抽屉并刷新尾值，随后执行回调，失败改回旧值并抖动主行。",
+  "migration": "在弹层之外保存提交快照与恢复焦点的入口。",
+  "minimal_usage": "widget.NewSelect(\"Mode\", []string{\"Eco\",\"Fast\"}, 0)",
+  "not_applicable": "多选或必须在弹层里改错的流程不适合即选即关。",
+  "sources": [
+    {
+      "path": "widget/select.go",
+      "symbol": "NewSelect",
+      "line": 18,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "55f98fc808294a10cf33513a0f175714120e7bdde63884a902fa750691585f30",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/select.go#L18"
+    },
+    {
+      "path": "widget/select.go",
+      "symbol": "Select.open",
+      "line": 44,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "55f98fc808294a10cf33513a0f175714120e7bdde63884a902fa750691585f30",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/select.go#L44"
+    },
+    {
+      "path": "widget/drawer.go",
+      "symbol": "NewDrawer",
+      "line": 27,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "889c48dd6a094364043bf055be2d7ee571ccf2d016fe7629e9791a4b9cae3763",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/drawer.go#L27"
+    },
+    {
+      "path": "widget/toggle.go",
+      "symbol": "NewRadio",
+      "line": 139,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d4ebf63cc9d0fbea9f188eba91ab346069099b421a93295364568da6c17afef6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/toggle.go#L139"
+    },
+    {
+      "path": "widget/list.go",
+      "symbol": "NewList",
+      "line": 15,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "b257d71b93f3c2b3c989d388dc97c508400879f85b4450a0155c14e2d3398446",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/list.go#L15"
+    },
+    {
+      "path": "widget/control.go",
+      "symbol": "Control.run",
+      "line": 81,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/control.go#L81"
+    },
+    {
+      "path": "ui/theme.go",
+      "symbol": "CurrentTheme",
+      "line": 35,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L35"
+    },
+    {
+      "path": "ui/input.go",
+      "symbol": "inputManager.pointer",
+      "line": 252,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "6d146a375c868c33256712d649769580ff9a3fad27ddb9f8182d200fb4696da7",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/input.go#L252"
+    },
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.pressed",
+      "line": 52,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L52"
+    }
+  ],
+  "related_resources": [
+    "lilt.animation.drawer-slide",
+    "lilt.animation.mark-fill",
+    "lilt.example.component-select"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Go 1.27",
+    "TinyGo",
+    "Lilt ui/widget",
+    "tinyfont v0.7.0",
+    "Ebitengine v2.10.5 (desktop)"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "OLED",
+    "TinyGo",
+    "Select",
+    "底部选项列表",
+    "drawer-slide",
+    "mark-fill"
+  ],
+  "code": "6114",
+  "display_name": "Select 底部选项列表（6114）",
+  "example_paths": [
+    "projects/lilt/components/select/examples/demo.html"
+  ],
+  "preview_path": "projects/lilt/components/select/examples/demo.html"
+}

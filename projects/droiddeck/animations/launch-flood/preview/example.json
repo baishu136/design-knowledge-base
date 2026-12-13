@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "project": "droiddeck",
+  "animation_id": "droiddeck.animation.launch-flood",
+  "id": "droiddeck.example.motion-launch-flood",
+  "name": "按钮四边扩张到启动场景（4615）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+  "upstream_license": "GPL-3.0",
+  "scope": "从按钮位置展开到整个模拟屏。四边首次覆盖后显示完成，重置可再次体验。",
+  "differences": "独立 Web 重写。使用独立解析阻尼模型和矩形覆盖标记，圆角与配色为示意。不启动任何应用。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 四边覆盖信号与最终宽高",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/LaunchFlood.kt",
+      "symbol": "internal fun LaunchFlood",
+      "line": 108,
+      "commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "sha256": "621ccde16894ed35c2230662a53566038b55671ae78b0241ff43c12751a1527d",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/f65e7a3d436bee56f32626dc3536708d12e43162/app/src/main/java/com/droiddeck/launcher/ui/LaunchFlood.kt#L108"
+    },
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt",
+      "symbol": "internal object Motion",
+      "line": 329,
+      "commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
+      "sha256": "435db7c2611ff377941eaf2ccc3d8fc8a4c7ff5c80b6818b8b459de486d7751f",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/f65e7a3d436bee56f32626dc3536708d12e43162/app/src/main/java/com/droiddeck/launcher/ui/FrontEndScreen.kt#L329"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

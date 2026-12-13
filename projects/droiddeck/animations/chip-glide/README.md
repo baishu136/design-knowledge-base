@@ -1,4 +1,4 @@
-# 标签选中背景的先后缘弹性
+# 标签选中背景的先后缘弹性（4612）
 
 ID：`droiddeck.animation.chip-glide` · source-verified · 原项目未运行
 
@@ -13,3 +13,5 @@ ID：`droiddeck.animation.chip-glide` · source-verified · 原项目未运行
 - [固定版本源码](source-reference.md)
 
 参数为 null 的字段不可补成框架默认数值。没有实录预览。
+
+[交互 HTML 演示](preview/demo.html) · [范围与验证](preview/example.json)

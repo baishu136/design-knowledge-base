@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "id": "lilt.component.label",
+  "name": "Label 溢出文字",
+  "project": "lilt",
+  "purpose": "在狭窄区域内保留一行完整名称。",
+  "structure": "叶节点测量字宽，裁剪至 ContentRect。",
+  "parameters": "基线按 ascent 修正，默认主字体与前景色，align 大于 0.5 从尾部显示。",
+  "states": "默认仅聚焦祖先下滚动，也可 Always。自身无按下、悬停、禁用或选中皮肤。",
+  "api": "SetText、SetFont、SetAlign、SetColor、SetMarquee，纯展示无提交事件。",
+  "behavior": "换文本重测并重新开始，失焦时回零。字宽不超过框时静止。",
+  "migration": "缓存字形度量，布局变化重新算行程。减少动态时允许用户手动查看全文。",
+  "minimal_usage": "widget.NewLabel(\"Track\", widget.MarqueeMode(widget.MarqueeAlways))",
+  "not_applicable": "不适合多行段落。SetFont 会重测，不能假定它也重置阶段。",
+  "sources": [
+    {
+      "path": "widget/label.go",
+      "symbol": "NewLabel",
+      "line": 52,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "04bb234d6e7caccebafb0ba2e9ee47b00194121c363c4d15807b7248053e4069",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/label.go#L52"
+    },
+    {
+      "path": "widget/label.go",
+      "symbol": "Label.Update",
+      "line": 140,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "04bb234d6e7caccebafb0ba2e9ee47b00194121c363c4d15807b7248053e4069",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/label.go#L140"
+    },
+    {
+      "path": "ui/geom.go",
+      "symbol": "ScaleFor",
+      "line": 122,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "fe0a7f079a6162ef54de8429f7a9c7733ae5105fdccd8837534f2b9a0addd19e",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/geom.go#L122"
+    },
+    {
+      "path": "examples/gallery/fonts.go",
+      "symbol": "FitFonts",
+      "line": 12,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "865694dc34e483deaa40c91ccf68756369fff3b806d62512d1498328e518497e",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/examples/gallery/fonts.go#L12"
+    },
+    {
+      "path": "ui/theme.go",
+      "symbol": "CurrentTheme",
+      "line": 35,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L35"
+    },
+    {
+      "path": "ui/input.go",
+      "symbol": "inputManager.pointer",
+      "line": 252,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "6d146a375c868c33256712d649769580ff9a3fad27ddb9f8182d200fb4696da7",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/input.go#L252"
+    },
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.pressed",
+      "line": 52,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L52"
+    }
+  ],
+  "related_resources": [
+    "lilt.animation.marquee",
+    "lilt.example.component-label"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Go 1.27",
+    "TinyGo",
+    "Lilt ui/widget",
+    "tinyfont v0.7.0",
+    "Ebitengine v2.10.5 (desktop)"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "OLED",
+    "TinyGo",
+    "Label",
+    "溢出文字",
+    "marquee"
+  ],
+  "code": "6109",
+  "display_name": "Label 溢出文字（6109）",
+  "example_paths": [
+    "projects/lilt/components/label/examples/demo.html"
+  ],
+  "preview_path": "projects/lilt/components/label/examples/demo.html"
+}

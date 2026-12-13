@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "id": "lilt.component.toggles",
+  "name": "Toggles 横向多选",
+  "project": "lilt",
+  "purpose": "同一行组合多个独立选项。",
+  "structure": "横向 Scroll → Chip 数组与共享 Control。",
+  "parameters": "行间距 2，错峰 0.15，用 uint32 表示选集。",
+  "states": "默认全关，忙时忽略新动作，允许零项或多项。焦点随可聚焦祖先移动，指针悬停可换焦，OK 按下压缩全局光标。未见该控件独立的 hover 或 disabled 皮肤。",
+  "api": "Mask、SetMask、SetOn、OnChange(uint32,uint32)。",
+  "behavior": "每项对应位 1<<i，回调失败按旧掩码恢复全组。",
+  "migration": "给持久化位分配固定含义，在更新后核对掩码再提交。",
+  "minimal_usage": "t := widget.NewToggles([]string{\"A\",\"B\",\"C\"})\nt.SetMask(5)",
+  "not_applicable": "超过 32 项无法靠这一掩码无损往返。",
+  "sources": [
+    {
+      "path": "widget/chip.go",
+      "symbol": "NewToggles",
+      "line": 201,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L201"
+    },
+    {
+      "path": "widget/chip.go",
+      "symbol": "chipRow",
+      "line": 107,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L107"
+    },
+    {
+      "path": "widget/chip.go",
+      "symbol": "Chip.Draw",
+      "line": 90,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L90"
+    },
+    {
+      "path": "widget/chip.go",
+      "symbol": "report",
+      "line": 132,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "4aa5e362e4cade87b1a62e18b8c8df1202022ab9c0f2a61205f670b074eb6534",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/chip.go#L132"
+    },
+    {
+      "path": "widget/control.go",
+      "symbol": "Control.run",
+      "line": 81,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "70e4e49d1ceaecd39de2cd82ffe5585d8131d6aa753e24efa9d9e5e7f17dac1a",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/control.go#L81"
+    },
+    {
+      "path": "ui/theme.go",
+      "symbol": "CurrentTheme",
+      "line": 35,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L35"
+    },
+    {
+      "path": "ui/input.go",
+      "symbol": "inputManager.pointer",
+      "line": 252,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "6d146a375c868c33256712d649769580ff9a3fad27ddb9f8182d200fb4696da7",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/input.go#L252"
+    },
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.pressed",
+      "line": 52,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L52"
+    }
+  ],
+  "related_resources": [
+    "lilt.animation.chip-fill",
+    "lilt.animation.scroll-wave",
+    "lilt.example.component-toggles"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Go 1.27",
+    "TinyGo",
+    "Lilt ui/widget",
+    "tinyfont v0.7.0",
+    "Ebitengine v2.10.5 (desktop)"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "OLED",
+    "TinyGo",
+    "Toggles",
+    "横向多选",
+    "chip-fill",
+    "scroll-wave"
+  ],
+  "code": "6116",
+  "display_name": "Toggles 横向多选（6116）",
+  "example_paths": [
+    "projects/lilt/components/toggles/examples/demo.html"
+  ],
+  "preview_path": "projects/lilt/components/toggles/examples/demo.html"
+}

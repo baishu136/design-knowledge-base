@@ -30,6 +30,26 @@ class SkillBehavior(unittest.TestCase):
         args.platform = 'Windows'
         self.assertEqual(kb.search(ROOT, self.catalog, args)['matches'], 0)
 
+    def test_preview_code_is_stable_and_works_in_parentheses(self):
+        res = subprocess.run([sys.executable, '-X', 'utf8', str(SKILL / 'scripts/kb.py'), '--kb-root', str(ROOT), 'resolve', '（4615）'], capture_output=True, text=True, encoding='utf-8', check=True)
+        item = json.loads(res.stdout)
+        self.assertEqual(item['id'], 'droiddeck.animation.launch-flood')
+        self.assertTrue(Path(item['preview_path']).is_file())
+        self.assertIn(item['preview_path'], item['example_paths'])
+        self.assertIn('（4615）', item['name'])
+        result = kb.search(ROOT, self.catalog, SimpleNamespace(query='6101',project='lilt',platform='',type='component',limit=1))
+        self.assertEqual(result['resources'][0]['id'], 'lilt.component.button')
+
+    def test_lilt_cursor_has_web_and_go_studies(self):
+        args = SimpleNamespace(query='焦点', project='lilt', platform='TinyGo', type='animation', limit=8)
+        matches = kb.search(ROOT, self.catalog, args)['resources']
+        self.assertIn('lilt.animation.cursor-glide', {item['id'] for item in matches})
+        resource = next(r for r in self.catalog['resources'] if r['id'] == 'lilt.animation.cursor-glide')
+        resolved = kb.resource_paths(ROOT, self.catalog, resource)
+        self.assertEqual({Path(p).suffix for p in resolved['example_paths']}, {'.html', '.go'})
+        self.assertEqual(resolved['license'], 'MIT')
+        self.assertNotIn('runtime-verified', resolved['verification'])
+
     def test_resource_paths_retain_license_and_verification(self):
         resource = next(r for r in self.catalog['resources'] if r['id'] == 'droiddeck.animation.focus-glide')
         result = kb.resource_paths(ROOT, self.catalog, resource)
@@ -119,5 +139,5 @@ class SkillBehavior(unittest.TestCase):
 if __name__ == '__main__':
     result = unittest.TextTestRunner(stream=sys.stderr, verbosity=1).run(unittest.defaultTestLoader.loadTestsFromTestCase(SkillBehavior))
     print(json.dumps({'result': 'passed' if result.wasSuccessful() else 'failed', 'tests_run': result.testsRun,
-                      'scope': 'read-only discovery, filters, bounded output, provenance, inherited dark tokens, path precedence, portable config, path boundary, Web runtime limits and reconstruction labels'}))
+                      'scope': 'read-only discovery, filters, bounded output, provenance, inherited dark tokens, path precedence, portable config, path boundary, Web runtime limits, Lilt sources, numeric aliases, HTML entry paths and reconstruction labels'}))
     raise SystemExit(0 if result.wasSuccessful() else 1)

@@ -23,6 +23,93 @@ async function exercise(page,key){
   };
   const focused=s=>el(s).evaluate(n=>document.activeElement===n);
   switch(key){
+    case 'lilt.component.button':
+      await el('#save').focus();await page.keyboard.down('Space');await wait(120);
+      await page.keyboard.up('Space');await contains('#status','已取消');
+      await wait(420);await page.keyboard.down('Space');await wait(770);await page.keyboard.up('Space');
+      assert.equal(await attr('#save','aria-busy'),'true');await el('.dots').waitFor();
+      await el('#result').waitFor();await contains('#result','✓');await contains('#status','已保存');
+      return '按住空格提前释放取消、达到长按门槛、延迟等待与成功提示';
+    case 'lilt.component.list-item':
+      await click('#sync');await el('.dots').waitFor();await click('#sync');
+      await el('.dots').waitFor({state:'hidden'});await contains('#tail','10:25');
+      await click('#fast');await click('#fail');await click('#sync');await wait(115);
+      await contains('#status','同步失败');await contains('#tail','10:25');
+      return '尾值等待、忙时防重入、快速失败保留旧值';
+    case 'lilt.component.list':
+      await click('#down');await press('ArrowUp');await press('ArrowDown');
+      await press('ArrowDown');await press('ArrowDown');await press('ArrowDown');
+      await contains('#status','Clock');await wait(620);
+      assert(await el('#cursor').evaluate(n=>Math.abs(n.getBoundingClientRect().top-n.parentElement.children[4].getBoundingClientRect().top)<3));
+      await press('Enter');assert(await focused('#back'));await contains('#name','Clock');
+      await press('Escape');assert(await focused('#menu button:nth-child(5)'));
+      await el('#detail').waitFor({state:'hidden'});return '焦点快速反向、第五行显露与光标落位、打开详情和返回恢复焦点';
+    case 'lilt.component.scroll':
+      await move('#view',0,-95);await contains('#status','滚动位置');
+      assert(!(await text('#status')).includes('· 0 /'));
+      await click('#home');await contains('#status','· 0 /');
+      await move('#view',0,60);await contains('#status','· 0 /');
+      await el('#view').focus();await press('ArrowDown');await contains('#status','· 16 /');
+      return '拖动释放外推、拉过上界回零、方向键步进';
+    case 'lilt.component.label':
+      await click('#read');await contains('#status','起点停留');
+      await wait(1260);assert(await el('#title span').evaluate(n=>n.getBoundingClientRect().left<n.parentElement.getBoundingClientRect().left-5));
+      await click('#flip');await contains('#status','无溢出');return '长标题聚焦后停留与位移、切换短标题后停止';
+    case 'lilt.component.input':
+      await el('#edit').fill('A');await el('#edit').fill('AB');await el('.dots').waitFor();
+      await page.waitForFunction(()=>document.querySelector('#status').textContent.includes('已保存 · AB'));
+      await click('#fail');await el('#edit').fill('ABC');await el('#edit').fill('ABCD');
+      await page.waitForFunction(()=>document.querySelector('#status').textContent.includes('已回退'));
+      assert.equal(await el('#edit').inputValue(),'AB');return '连续编辑、完成后追报、异常时恢复上轮值';
+    case 'lilt.component.chip':
+      await click('#chips button');await contains('#status','保持 false');
+      await click('#set');assert.equal(await attr('#chips button','aria-pressed'),'true');
+      await wait(350);assert((await el('#chips i').boundingBox()).width>40);return '点击保持原值、显式 SetOn 与横线出现';
+    case 'lilt.component.choice':
+      await el('#chips button:first-child').focus();await press('ArrowRight');await press('Space');
+      await contains('#status','Bass');assert.equal(await el('#chips [aria-pressed=true]').count(),1);
+      await click('#chips button:first-child');await contains('#status','Air');return '键盘焦点与选中分开、互斥切换与反向选择';
+    case 'lilt.component.toggles':
+      await click('#chips button:first-child');await click('#chips button:last-child');await contains('#status','0b101');
+      await click('#chips button:first-child');await contains('#status','0b100');return '多选置位、清位与掩码显示';
+    case 'lilt.component.radio':
+    case 'lilt.component.checkbox':{
+      const radio=key.endsWith('radio'),first='#marks button:first-child',target=radio?'#marks button:nth-child(2)':first;
+      await click(target);await wait(165);assert.equal(await attr(target,'aria-checked'),'true');
+      if(radio)assert.equal(await attr(first,'aria-checked'),'false');
+      await click('#fail');await click(first);await wait(170);await contains('#status','已回滚');
+      assert.equal(await attr(target,'aria-checked'),'true');assert.equal(await el('#marks [aria-checked=true]').count(),1);
+      return (radio?'互斥选择':'复选切换')+'、异步确认与失败回滚';
+    }
+    case 'lilt.component.select':
+      await click('#open');await press('ArrowDown');await press('Enter');
+      await contains('#value','Normal');assert(await focused('#open'));
+      await el('#sheet').waitFor({state:'hidden'});await click('#open');
+      assert(await focused('[aria-checked=true]'));await press('Escape');await contains('#value','Normal');
+      return '选中后收起、再次打开定位当前值、退出保留选择';
+    case 'lilt.component.drawer':
+      for(const side of ['bottom','top','right','left']){
+        await el('#edge').selectOption(side);await click('#open');assert.equal(await attr('#sheet','data-edge'),side);
+        assert(await focused('#speaker'));await wait(360);await press('Escape');assert(await focused('#open'));
+        await el('#sheet').waitFor({state:'hidden'});
+      }
+      return '四个打开方向、首焦点、Esc 关闭和触发者焦点恢复';
+    case 'lilt.component.dialog':
+      await click('#fail');await click('#open');await click('#ok');await contains('#message','Try again');
+      assert(await el('#sheet').isVisible());await press('Escape');assert(await focused('#open'));
+      await click('#fail');await click('#open');await click('#ok');await contains('#status','已应用');
+      await el('#sheet').waitFor({state:'hidden'});return '失败保留、取消恢复焦点与成功关闭';
+    case 'lilt.component.keyboard':
+      await click('#open');await click('#shift');await click('[data-char=q]');await click('[data-char=w]');
+      await click('#switch');await click('[data-char="3"]');await contains('#preview','Qw3_');
+      await click('#erase');await click('#done');await contains('#open','Qw');
+      await el('#sheet').waitFor({state:'hidden'});await click('#open');await click('#space');await press('Escape');
+      assert.equal(await text('#open'),'Qw');return '单次 Shift、数字层、退格、提交、返回丢弃未提交编辑';
+    case 'lilt.component.toast':
+      await click('#choices button:first-child');await wait(310);await click('#choices button:last-child');
+      assert(await focused('#choices button:last-child'));await wait(700);assert.equal(await el('#messages small').count(),1);
+      await contains('#messages','Copied 2');await el('#messages small').waitFor({state:'detached'});
+      await contains('#status','已关闭');return '连续替换提示、底层保焦、旧层移除和自动关闭';
     case 'cherry-studio-app.component.button':
     case 'cherry-studio.component.button':{
       const mobile=key.includes('-app'),btn=mobile?'#export':'#save',disable=mobile?'#disabled':'#disable';

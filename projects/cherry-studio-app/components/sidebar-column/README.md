@@ -1,4 +1,4 @@
-# 自适应Sidebar列策略
+# 自适应Sidebar列策略（1104）
 
 `cherry-studio-app.component.sidebar-column` · source-verified · runtime unverified
 

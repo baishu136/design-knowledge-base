@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "id": "lilt.component.scroll",
+  "name": "Scroll 滚动视口",
+  "project": "lilt",
+  "purpose": "单轴或双轴浏览超出视口的内容。",
+  "structure": "裁剪 Box → 单个内容节点 → 可选子项，上层绘制条。",
+  "parameters": "启用轴以 Unbounded 测量，默认 stagger 0.2，箭头步长 16。",
+  "states": "空闲、拖动捕获、越界、回弹。没有自身选中或禁用皮肤。",
+  "api": "NewScroll(content, axes)、SetStagger、SetScrollBar、ScrollPosition 与 Reveal。",
+  "behavior": "移动时内容和滑块 Jump，释放用末次位移外推。键盘会优先让邻近可见候选接焦。",
+  "migration": "保留有界位置与额外拉伸量，按主方向仲裁嵌套手势。",
+  "minimal_usage": "widget.NewScroll(widget.NewLabel(\"Wide log\"), widget.ScrollHorizontal)",
+  "not_applicable": "基于最后两次采样的外推对采样率敏感，不能当作每秒速度。",
+  "sources": [
+    {
+      "path": "widget/scroll.go",
+      "symbol": "NewScroll",
+      "line": 59,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/scroll.go#L59"
+    },
+    {
+      "path": "widget/scroll.go",
+      "symbol": "Scroll.HandlePointer",
+      "line": 334,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/scroll.go#L334"
+    },
+    {
+      "path": "widget/scroll.go",
+      "symbol": "Scroll.ArrowScroll",
+      "line": 251,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/scroll.go#L251"
+    },
+    {
+      "path": "widget/scroll.go",
+      "symbol": "Scroll.wave",
+      "line": 150,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/scroll.go#L150"
+    },
+    {
+      "path": "widget/scroll.go",
+      "symbol": "thumb",
+      "line": 401,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "c467534a4af6e5d2a9ead06674a745ac290592008b587a6cd630a8c361770c5d",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/widget/scroll.go#L401"
+    },
+    {
+      "path": "anim/spring.go",
+      "symbol": "RubberBand",
+      "line": 51,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "f25a65b493b877db517a09ed7088b1dd67553346e9fccaa98fcbb8b5bf3c4afe",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/anim/spring.go#L51"
+    },
+    {
+      "path": "ui/theme.go",
+      "symbol": "CurrentTheme",
+      "line": 35,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "d1a787b5dd3ee099af507c658eec8f5812dba98e62d19b4984cbcc6705d7ea10",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/theme.go#L35"
+    },
+    {
+      "path": "ui/input.go",
+      "symbol": "inputManager.pointer",
+      "line": 252,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "6d146a375c868c33256712d649769580ff9a3fad27ddb9f8182d200fb4696da7",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/input.go#L252"
+    },
+    {
+      "path": "ui/cursor.go",
+      "symbol": "Cursor.pressed",
+      "line": 52,
+      "commit": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+      "sha256": "324652b4aa24c3dd8d04abbee65f24ac267f4602165d865b6eae80fc482766a6",
+      "url": "https://github.com/chhongzh/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/ui/cursor.go#L52"
+    }
+  ],
+  "related_resources": [
+    "lilt.animation.drag-fling",
+    "lilt.animation.scroll-wave",
+    "lilt.example.component-scroll"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Go 1.27",
+    "TinyGo",
+    "Lilt ui/widget",
+    "tinyfont v0.7.0",
+    "Ebitengine v2.10.5 (desktop)"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "OLED",
+    "TinyGo",
+    "Scroll",
+    "滚动视口",
+    "drag-fling",
+    "scroll-wave"
+  ],
+  "code": "6113",
+  "display_name": "Scroll 滚动视口（6113）",
+  "example_paths": [
+    "projects/lilt/components/scroll/examples/demo.html"
+  ],
+  "preview_path": "projects/lilt/components/scroll/examples/demo.html"
+}

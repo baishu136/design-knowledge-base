@@ -15,6 +15,9 @@ DroidDeck补充：[PageFlood](../../projects/droiddeck/animations/page-flood/REA
 
 | 新模式 | 证据 | 保留规则 |
 |---|---|---|
+| 不同速率的边缘 | [Lilt 光标](../../projects/lilt/animations/cursor-glide/README.md) | 简单矩形用双速指数趋近，每步清零速度。需要保留速度、复杂边缘形变时对照下方 DroidDeck，不能互换求解参数。 |
+| 列表逐项收拢 | [Lilt 波形](../../projects/lilt/animations/scroll-wave/README.md) | 静止布局加反向位移，按焦点距离分档，遍历直接子项。长数据按需选取，比对 Mihon 按滚动位置直接放置的方式。 |
+| 屏边进入 | [Lilt Drawer](../../projects/lilt/animations/drawer-slide/README.md) | 四边定位后弹入，模态先交接再卸载。需交互拖动和嵌套滚动时参考 [Mihon](../../projects/mihon/animations/adaptive-sheet/README.md)，增加手势仲裁测试。 |
 | 保留速度的多边焦点 | [FocusGlide](../../projects/droiddeck/animations/focus-glide/README.md) | leading/trailing参数、重定向速度、窗口坐标与scale0最终焦点 |
 | 覆盖即交接 | [LaunchFlood](../../projects/droiddeck/animations/launch-flood/README.md) | onCovered在四边首次触达后通知，不等待spring稳定；输入门闩只限交接 |
 | 多轨面板错峰 | [LiftHero](../../projects/droiddeck/animations/lift-sheet/README.md) | 普通open55ms错峰与拖后35ms分开，手势阈值含起始态滞回 |
