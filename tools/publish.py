@@ -70,6 +70,10 @@ python design-knowledge-base/tools/validate.py
 
 ## 配套 Skill
 
+**[守拙鼠标动效 · 在线试用](https://baishu136.github.io/design-knowledge-base/skills/cursor.html)** · [四段原版动图](skills/shouzhuo-cursor/README.md) · [Skill 入口](skills/shouzhuo-cursor/SKILL.md) · [版本和哈希](skills/shouzhuo-cursor.json)
+
+用 `$shouzhuo-cursor` 为演示动画添加模拟鼠标。支持指向、点击、拖放与名牌跟随。保留原有落点和点击时间，鼠标与控件共用同一个时钟。离线打开 [预览页](skills/cursor.html) 可切换四段 GIF，在线版另有 Canvas 交互。上游作者为守拙Shouzhuo，按 [MIT](skills/shouzhuo-cursor/LICENSE) 收录，保留两份许可。此 Skill 单独统计。
+
 [design-knowledge-base Skill](skills/design-knowledge-base/SKILL.md)提供按需定位、检索、ID解析和Token过滤。可将skills/design-knowledge-base整个目录复制到本机Codex技能目录，按Skill中的路径优先级绑定已有知识库。公开副本不包含本机config.local.json。
 
 安装后可用 `$design-knowledge-base` 调用。例如：“使用 `$design-knowledge-base`，为Android项目查找可复用的焦点动画，读取规格、许可和验证范围后实现。”技能不会因为被调用而自动执行原项目或发布远端变更。
@@ -444,6 +448,10 @@ validate.py执行这些Schema所使用关键词的标准库子集校验（type/r
 
 write('CHANGELOG.md','''# 变更记录
 
+## 2026-12-22 — 收录守拙鼠标动效 Skill
+
+- 固定 [上游提交](https://github.com/Shouzhuo03/Shouzhuo-Cursor-Skill/tree/11b47c5bc76b273637f8d7f19588209e69469c05)，保留全部 35 个文件。新增 [演示入口](skills/cursor.html) 与技能索引。Node 24.19.0 执行上游 37 项测试通过。
+
 ## 2026-12-14 — v0.9 动画复核与校准
 
 - [六个项目逐项复核](shared/comparisons/motion-review-20261214.md)，保留 44 个原编号。加入图标替换、额度弧、预测返回、笔记更新、搜索展开、阶梯菜单和焦点起跳。
@@ -607,6 +615,14 @@ for f in sorted((ROOT/'shared').rglob('*.md')):
 for name in ['README.md','AGENTS.md','MAINTENANCE.md','EXECUTION-REPORT.md','VALIDATION.md','CHANGELOG.md','schemas/README.md']:
     add('knowledge-base.'+name[:-3].replace('/','.'),'shared','guide',name,'知识库使用、维护与验证范围',name,verification=['inferred'])
 add('knowledge-base.skill.design-knowledge-base','shared','guide','design-knowledge-base Skill','按需定位、检索、解析资源和设计Token，按来源规格迁移实现','skills/design-knowledge-base/SKILL.md',examples=['skills/design-knowledge-base/scripts/kb.py','skills/design-knowledge-base/agents/openai.yaml'],verification=['original-reimplementation'],keywords=['skill','技能','检索','动画','design','knowledge','tokens'])
+cursor=load('skills/shouzhuo-cursor.json')
+prefix='skills/shouzhuo-cursor/'
+add(cursor['id'],'shared','guide','守拙鼠标动效 Skill','画面内模拟指针的微弧指向、点击、悬停、框选、惯性拖拽与名牌跟随',
+    prefix+'SKILL.md','skills/shouzhuo-cursor.json',['skills/cursor.html']+[prefix+'demos/'+x+'.gif' for x in ('point','click','drag','tag')],
+    ['knowledge-base.skill.design-knowledge-base'],[prefix+path for path in cursor['sha256']],['source-verified','runtime-verified'],
+    ['skill','技能','shouzhuo-cursor','cursor','鼠标','动效','动画','拖拽','点击','指针','名牌','Canvas','SVG','React','Remotion','Three.js'])
+resources[-1].update(license='MIT',source_commit=cursor['commit'],original_stack=['JavaScript','Canvas','SVG'],platforms=['Web','Node.js'],
+    runtime_scope='Node 24.19.0 运行上游 37 项测试通过，未核验每种宿主框架。',preview_url=SITE+'skills/cursor.html')
 add('knowledge-base.component-gallery','shared','guide','组件 HTML 演示总览','按项目、名称查找可离线操作的组件示例','demos.html',
     examples=['demos.html'],related=list(dict.fromkeys(e['example'] for e in demo_entries)),verification=['original-reimplementation'],
     keywords=['组件','HTML','演示','demo','gallery','离线'])
@@ -618,7 +634,7 @@ for f in sorted((ROOT/'schemas').glob('*.schema.json')):
     rel=f.relative_to(ROOT).as_posix();add('schema.'+f.name.split('.')[0],'shared','schema',f.name,'结构化数据约束',rel,rel,verification=['unverified'])
 for name in ['validation-results.json','references-build-summary.json']:
     add('knowledge-base.'+name[:-5],'shared','reference',name,'本轮构建或验证的机器可读报告',name,name,verification=['inferred'])
-dump('CATALOG.json',dict(schema_version='1.0',generated_on=DATE,projects=[dict(id=k,manifest_path=f'projects/{k}/manifest.json') for k in projects],resources=resources))
+dump('CATALOG.json',dict(schema_version='1.0',generated_on=max(DATE,cursor['date']),projects=[dict(id=k,manifest_path=f'projects/{k}/manifest.json') for k in projects],resources=resources))
 if not (ROOT/'VALIDATION.md').exists():
     write('VALIDATION.md','# 审计尚未执行\n\n运行tools/validate.py后本文件记录真实结果；当前不能宣称验证通过。')
 if not (ROOT/'validation-results.json').exists():

@@ -2,8 +2,9 @@
 
 状态：passed。
 
-- json_files_parsed：`223`
-- indexed_resources：`308`
+- json_files_parsed：`226`
+- indexed_resources：`309`
+- shouzhuo_skill_files：`35`
 - cherry-studio_reviewed_animations：`8`
 - cherry-studio_text_snapshot_files_checked：`9949`
 - cherry-studio-app_reviewed_animations：`8`

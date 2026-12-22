@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>守拙鼠标动效 · Skill 预览</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6fb;color:#172032;font:16px/1.6 system-ui,sans-serif}
+main{width:min(840px,92%);margin:6vh auto}a{color:#245ac5}h1{font-size:clamp(24px,5vw,40px);margin:18px 0 0}
+p{color:#52617a;margin:5px 0 20px}nav{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+button{font:inherit;cursor:pointer;border:1px solid #d4dbe8;padding:8px 14px;border-radius:24px;background:white;color:inherit}
+button[aria-pressed=true]{background:#203a70;color:white}section{background:white;border:1px solid #dce2ef;border-radius:20px;overflow:hidden}
+canvas{display:block;width:100%}img{width:100%;max-height:52vh;object-fit:contain;display:block}footer{margin:24px 0;font-size:14px}
+</style>
+<main><a href="../previews/">组件与动画目录</a><h1>守拙鼠标动效</h1>
+<p>画面中的模拟鼠标 · $shouzhuo-cursor</p>
+<nav aria-label="演示选择"></nav><section></section><p id="hint" aria-live="polite"></p>
+<footer>© 2026 守拙Shouzhuo · <a href="shouzhuo-cursor/LICENSE">MIT</a> · <a href="https://github.com/Shouzhuo03/Shouzhuo-Cursor-Skill/tree/11b47c5bc76b273637f8d7f19588209e69469c05">上游源码</a></footer></main>
+<script type="module">
+const stage=document.querySelector('section'),hint=document.querySelector('#hint'),nav=document.querySelector('nav');
+const modes=[['point','微弧指向'],['click','点击回弹'],['drag','惯性拖拽'],['tag','名牌跟随']];
+if(location.protocol!=='file:')modes.push(['live','点击试用']);
+let frame,epoch=0;
+async function show(key,title){
+  const id=++epoch;cancelAnimationFrame(frame);stage.replaceChildren();
+  for(const b of nav.children)b.setAttribute('aria-pressed',b.textContent===title);
+  if(key!=='live'){
+    const img=new Image();img.alt=title;img.src='./shouzhuo-cursor/demos/'+key+'.gif';stage.append(img);
+    hint.textContent='上游原版 GIF · '+title;return;
+  }
+  const {cursorMove,drawCursor,evalClickScale}=await import('./shouzhuo-cursor/assets/cursor/index.js');
+  if(id!==epoch)return;
+  const c=document.createElement('canvas');c.width=900;c.height=400;c.tabIndex=0;c.setAttribute('aria-label','点击画布指定落点，按回车切换位置');stage.append(c);
+  hint.textContent='本库 Canvas 示例直接调用上游模块。点击任意位置或按回车，观察箭尖与圆点同步按下。';
+  const ctx=c.getContext('2d');let pos={x:150,y:200};
+  function move(to){
+    cancelAnimationFrame(frame);
+    const path=cursorMove({viewport:{width:900,height:400},from:{...pos},to}),start=performance.now(),clickSec=path.sfx.at_sec+path.sfx.duration_sec;
+    function draw(now){
+      const tSec=matchMedia('(prefers-reduced-motion: reduce)').matches?2:Math.max(0,(now-start)/1000);
+      pos=path(tSec);ctx.clearRect(0,0,900,400);ctx.fillStyle='#dce9ff';ctx.beginPath();
+      ctx.arc(to.x,to.y,38*evalClickScale(tSec-clickSec),0,Math.PI*2);ctx.fill();
+      drawCursor(ctx,{...pos,tSec,clickSec});if(tSec<clickSec+.3)frame=requestAnimationFrame(draw);
+    }
+    draw(start);
+  }
+  c.onclick=e=>move({x:e.offsetX*900/c.clientWidth,y:e.offsetY*400/c.clientHeight});
+  c.onkeydown=e=>{if(e.key==='Enter')move({x:pos.x>450?180:720,y:200})};move({x:680,y:170});
+}
+for(const [key,title] of modes){const b=document.createElement('button');b.textContent=title;b.onclick=()=>show(key,title);nav.append(b)}
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)nav.firstChild.click();else hint.textContent='已启用减少动态效果，选择上方按钮播放。';
+</script></html>

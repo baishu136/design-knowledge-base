@@ -1,5 +1,9 @@
 # 变更记录
 
+## 2026-12-22 — 收录守拙鼠标动效 Skill
+
+- 固定 [上游提交](https://github.com/Shouzhuo03/Shouzhuo-Cursor-Skill/tree/11b47c5bc76b273637f8d7f19588209e69469c05)，保留全部 35 个文件。新增 [演示入口](skills/cursor.html) 与技能索引。Node 24.19.0 执行上游 37 项测试通过。
+
 ## 2026-12-14 — v0.9 动画复核与校准
 
 - [六个项目逐项复核](shared/comparisons/motion-review-20261214.md)，保留 44 个原编号。加入图标替换、额度弧、预测返回、笔记更新、搜索展开、阶梯菜单和焦点起跳。

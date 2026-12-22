@@ -61,6 +61,10 @@ python design-knowledge-base/tools/validate.py
 
 ## 配套 Skill
 
+**[守拙鼠标动效 · 在线试用](https://baishu136.github.io/design-knowledge-base/skills/cursor.html)** · [四段原版动图](skills/shouzhuo-cursor/README.md) · [Skill 入口](skills/shouzhuo-cursor/SKILL.md) · [版本和哈希](skills/shouzhuo-cursor.json)
+
+用 `$shouzhuo-cursor` 为演示动画添加模拟鼠标。支持指向、点击、拖放与名牌跟随。保留原有落点和点击时间，鼠标与控件共用同一个时钟。离线打开 [预览页](skills/cursor.html) 可切换四段 GIF，在线版另有 Canvas 交互。上游作者为守拙Shouzhuo，按 [MIT](skills/shouzhuo-cursor/LICENSE) 收录，保留两份许可。此 Skill 单独统计。
+
 [design-knowledge-base Skill](skills/design-knowledge-base/SKILL.md)提供按需定位、检索、ID解析和Token过滤。可将skills/design-knowledge-base整个目录复制到本机Codex技能目录，按Skill中的路径优先级绑定已有知识库。公开副本不包含本机config.local.json。
 
 安装后可用 `$design-knowledge-base` 调用。例如：“使用 `$design-knowledge-base`，为Android项目查找可复用的焦点动画，读取规格、许可和验证范围后实现。”技能不会因为被调用而自动执行原项目或发布远端变更。

@@ -4,7 +4,6 @@ Only reads upstream files; writes knowledge-base VALIDATION.md and validation-re
 from pathlib import Path
 from urllib.parse import unquote
 import json, re, hashlib, subprocess, sys
-from build import DATE
 from previews import ONLINE, SITE
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -75,6 +74,10 @@ def snapshot(pid,commit):
     assert commit==rev['commit'] and rev['source_snapshot'], (pid,commit)
     return WORK/rev['source_snapshot']
 
+cursor=load(ROOT/'skills/shouzhuo-cursor.json')
+for name,digest in cursor['sha256'].items():
+    check(hashlib.sha256((ROOT/'skills/shouzhuo-cursor'/name).read_bytes()).hexdigest()==digest,'Skill source drift '+name)
+checks['shouzhuo_skill_files']=len(cursor['sha256'])
 source_count=0;file_count=0
 for pid,manifest in manifests.items():
     print(json.dumps({'auditing_project':pid},ensure_ascii=False),flush=True)
@@ -438,7 +441,7 @@ for path in ROOT.glob('projects/*/components/*/spec.json'):
 check(component_ids==set(records),'Stale component tests')
 check(component_ids=={r['id'] for r in catalog['resources'] if r['resource_type']=='component'},'Component index differs from files')
 checks['html_demos']=dict(components=len(component_ids),unique_files=len(pages),browser=component_report['browser'],evidence='verified saved scenario and file hashes')
-result=dict(date=DATE,status='passed' if not errors else 'failed',checks=checks,errors=errors,warnings=warnings,parameter_evidence=evidence,limits=['HTML component studies and switcher references tested in Chromium. No full app runtime','Rapid upstream switching unreliable','Native examples not compiled','JSON Schema supported-keyword subset only','Static performance analysis only'])
+result=dict(date=catalog['generated_on'],status='passed' if not errors else 'failed',checks=checks,errors=errors,warnings=warnings,parameter_evidence=evidence,limits=['HTML component studies and switcher references tested in Chromium. No full app runtime','Rapid upstream switching unreliable','Native examples not compiled','JSON Schema supported-keyword subset only','Static performance analysis only'])
 (ROOT/'validation-results.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 report='# 最终审计与验证\n\n状态：'+result['status']+'。\n\n'+ '\n'.join(f'- {k}：`{json.dumps(v,ensure_ascii=False)}`' for k,v in checks.items())
 report+='\n\n## 审计边界\n\nJSON可解析、声明Schema子集、ID唯一、关联ID、索引路径、Markdown链接、来源Commit/行范围/SHA256、全部支持文本文件快照哈希、Mihon干净工作树、组件/动画数量、参数证据绑定与未知值防猜测均被检查。源码参数证据记录于validation-results.json。\n\n前四个应用与 Lilt 上游均未运行，Lilt 的独立 Go 示例未编译。Node 运行 3 个移植内核（scroll controller、loader clock、DroidDeck单边spring），模拟多刷新步长不是实际设备FPS测试。未进行原生编译、GPU 或 FPS 测量。对性能和设计意图的解释是静态分析，不是实测或官方承诺。\n\n## 浏览器专项与已知失败\n\n[预览清单](previews/README.md)同时覆盖组件与动画。[预览实测](preview-validation.json)记录按代号检索、逐个入口和独立动画操作。共用页面按各控件测试范围解释，不代表每条原生轨道均已实测。\n\n[组件 HTML 演示总览](demos.html)覆盖所有组件。逐项操作、窄屏、减少动态和文件哈希见[实测记录](component-validation.json)。这里只验证已保存的记录、关联及文件哈希，不执行原生应用。\n\nSmooth Option Switcher 两份参考页和独立示例经无头 Chromium 单独运行。本审计只核对留档哈希和观测值。上游快速往返断言三次有一次失败，收起期间存在点击旧标签的风险。[证据与复现](projects/smooth-option-switcher/references/browser-checks.md)。审计通过不代表该问题消失。原生和 React 框架片段仍未编译。\n'

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_on": "2026-12-14",
+  "generated_on": "2026-12-22",
   "projects": [
     {
       "id": "cherry-studio",
@@ -13529,6 +13529,97 @@
       "documents": [
         "skills/design-knowledge-base/SKILL.md"
       ]
+    },
+    {
+      "id": "knowledge-base.skill.shouzhuo-cursor",
+      "project": "shared",
+      "resource_type": "guide",
+      "name": "守拙鼠标动效 Skill",
+      "description": "画面内模拟指针的微弧指向、点击、悬停、框选、惯性拖拽与名牌跟随",
+      "keywords": [
+        "skill",
+        "技能",
+        "shouzhuo-cursor",
+        "cursor",
+        "鼠标",
+        "动效",
+        "动画",
+        "拖拽",
+        "点击",
+        "指针",
+        "名牌",
+        "Canvas",
+        "SVG",
+        "React",
+        "Remotion",
+        "Three.js"
+      ],
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "original_stack": [
+        "JavaScript",
+        "Canvas",
+        "SVG"
+      ],
+      "doc_path": "skills/shouzhuo-cursor/SKILL.md",
+      "spec_path": "skills/shouzhuo-cursor.json",
+      "example_paths": [
+        "skills/cursor.html",
+        "skills/shouzhuo-cursor/demos/point.gif",
+        "skills/shouzhuo-cursor/demos/click.gif",
+        "skills/shouzhuo-cursor/demos/drag.gif",
+        "skills/shouzhuo-cursor/demos/tag.gif"
+      ],
+      "related_resource_ids": [
+        "knowledge-base.skill.design-knowledge-base"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified",
+        "runtime-verified"
+      ],
+      "documents": [
+        "skills/shouzhuo-cursor/.gitignore",
+        "skills/shouzhuo-cursor/LICENSE",
+        "skills/shouzhuo-cursor/README.md",
+        "skills/shouzhuo-cursor/SKILL.md",
+        "skills/shouzhuo-cursor/agents/openai.yaml",
+        "skills/shouzhuo-cursor/assets/cursor/LICENSE",
+        "skills/shouzhuo-cursor/assets/cursor/bezier.js",
+        "skills/shouzhuo-cursor/assets/cursor/cursor-rig.js",
+        "skills/shouzhuo-cursor/assets/cursor/cursor-spec.json",
+        "skills/shouzhuo-cursor/assets/cursor/cursors.js",
+        "skills/shouzhuo-cursor/assets/cursor/drag-swing.mjs",
+        "skills/shouzhuo-cursor/assets/cursor/figure-eight.js",
+        "skills/shouzhuo-cursor/assets/cursor/flight.js",
+        "skills/shouzhuo-cursor/assets/cursor/index.js",
+        "skills/shouzhuo-cursor/assets/cursor/interpolate.js",
+        "skills/shouzhuo-cursor/assets/cursor/package.json",
+        "skills/shouzhuo-cursor/assets/cursor/pointer.js",
+        "skills/shouzhuo-cursor/assets/cursor/route.js",
+        "skills/shouzhuo-cursor/assets/cursor/sequence.js",
+        "skills/shouzhuo-cursor/assets/cursor/svg/cursor-arrow-shouzhuo-blue.svg",
+        "skills/shouzhuo-cursor/assets/cursor/svg/cursor-arrow.svg",
+        "skills/shouzhuo-cursor/assets/cursor/svg/cursor-grab.svg",
+        "skills/shouzhuo-cursor/demos/click.gif",
+        "skills/shouzhuo-cursor/demos/drag.gif",
+        "skills/shouzhuo-cursor/demos/point.gif",
+        "skills/shouzhuo-cursor/demos/tag.gif",
+        "skills/shouzhuo-cursor/references/paths.md",
+        "skills/shouzhuo-cursor/references/usage.md",
+        "skills/shouzhuo-cursor/scripts/add-cursor.mjs",
+        "skills/shouzhuo-cursor/tests/classic.test.mjs",
+        "skills/shouzhuo-cursor/tests/cursor.test.mjs",
+        "skills/shouzhuo-cursor/tests/drag.test.mjs",
+        "skills/shouzhuo-cursor/tests/flight.test.mjs",
+        "skills/shouzhuo-cursor/tests/route.test.mjs",
+        "skills/shouzhuo-cursor/tests/sequence.test.mjs"
+      ],
+      "source_commit": "11b47c5bc76b273637f8d7f19588209e69469c05",
+      "runtime_scope": "Node 24.19.0 运行上游 37 项测试通过，未核验每种宿主框架。",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/skills/cursor.html"
     },
     {
       "id": "knowledge-base.component-gallery",
