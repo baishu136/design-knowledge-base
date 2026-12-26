@@ -1,385 +1,385 @@
 {
   "browser": "156.0.8078.4",
-  "probe_sha256": "9c39687bc887d22ff4eb48fc64140b9c55401ea4e308dd61644ad3c49c5c23b1",
-  "guide_sha256": "66707f87030243ef99fe946b3e63ec401bac9278c55346d3ea277368c66f5dad",
-  "index_sha256": "ee46961893fac112afa649e94fafafcf412830515b52ac6a64079159ce327c55",
+  "probe_sha256": "d9916b41673018b646076390fe4e7c5208e7ebe314176745c845f6fefa2787b9",
+  "guide_sha256": "13738f72c54b7f472276889fcf75548d5b24029a78e4343276ff31fbdd446edf",
+  "index_sha256": "ff164ffa1f8a6930189b1bde20be5a81879d06f7d86ecb7fc12d07111d436119",
   "scope": "Project and resource links, code lookup, offline page loading. Dedicated motion cases on desktop and 320px reduced initial layout. Shared component interactions recorded separately.",
   "checks": {
     "cherry-studio-app.component.bottom-sheet": {
       "code": "1101",
       "path": "projects/cherry-studio-app/components/bottom-sheet/examples/demo.html",
-      "sha256": "ac7e542547b94b52fe1514fc55370b881bef1d082e5c3ec255b356a4afa4da1e",
+      "sha256": "0a42cf5a0d3fe7219427e7f46f2fa4b49ec26549aa03ddaecfb641b7c28c412d",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "cherry-studio-app.component.button": {
       "code": "1102",
       "path": "projects/cherry-studio-app/components/button/examples/demo.html",
-      "sha256": "f3c3688dceb88e2971907c30a27af7bd1fbd55a9589e1edc8062f7fc07c0df6f",
+      "sha256": "7c82eb283c0082bc4d94a1d63f34587926dbe60894e7783eb746d431fea9228d",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "cherry-studio-app.component.menu": {
       "code": "1103",
       "path": "projects/cherry-studio-app/components/menu/examples/demo.html",
-      "sha256": "49ba0dcc5a1281b09a264d93750053d06fff6b41369a53a0690e972c866f5caa",
+      "sha256": "56c99954f10e6f47344a52b8b8835bc9adde745ad2922c409068a762ff80f602",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "cherry-studio-app.component.sidebar-column": {
       "code": "1104",
       "path": "projects/cherry-studio-app/components/sidebar-column/examples/demo.html",
-      "sha256": "69ed873326f1b5f60947900f8115ce88bbcda7cba3460401257c582bb9d0e5cb",
+      "sha256": "fff3ca4c14926b949df570f74fb5252249b9d58b1f0cc6b111393655e99d00f9",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "cherry-studio-app.component.switch": {
       "code": "1105",
       "path": "projects/cherry-studio-app/components/switch/examples/demo.html",
-      "sha256": "c6be08e6c2a602871331ecb6ad3632acb68ff903c9e4062a9d636a434380b62e",
+      "sha256": "4d84367daa3cb02bde0e0c590c0049f442202b2d3d769518cde10c4fdf630d60",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "cherry-studio-app.animation.effort-slider": {
       "code": "1611",
       "path": "projects/cherry-studio-app/animations/effort-slider/preview/demo.html",
-      "sha256": "ad226b629546553a0f10dc66431d15d23edadda85b73697a9eb85596eaed3f22",
+      "sha256": "bca2218b7cba467efc2f9f10198eaa64d783369970c1b46157848628fd4e8922",
       "scope": "半档 smoothstep、中途取消回退与键盘选档",
       "passed": true
     },
     "cherry-studio-app.animation.foil-loader": {
       "code": "1612",
       "path": "projects/cherry-studio-app/animations/foil-loader/preview/demo.html",
-      "sha256": "442c0b4f88128a7d10b27953aacf050fb466113b0cd5dfcb32383008b2cce732",
+      "sha256": "d7e99706949d7282143b83859e2c200adfbcbfdb5b7a0758c714a788177718d1",
       "scope": "暂停保持与恢复后的绘制变化",
       "passed": true
     },
     "cherry-studio-app.animation.image-zoom": {
       "code": "1613",
       "path": "projects/cherry-studio-app/animations/image-zoom/preview/demo.html",
-      "sha256": "55c6bb61fd54db1834af31f55bc1af55bd11f74b9f60ba4a9fb9ec66b29d5c49",
+      "sha256": "41be6917b76f73cce8f53349bcb1aea2385e0d4400a440fe9be4527a9938d237",
       "scope": "双击复位、合成双指事件松手封顶、平移边界（未测硬件捕获）",
       "passed": true
     },
     "cherry-studio-app.animation.menu-panel": {
       "code": "1614",
       "path": "projects/cherry-studio-app/components/menu/examples/demo.html",
-      "sha256": "49ba0dcc5a1281b09a264d93750053d06fff6b41369a53a0690e972c866f5caa",
+      "sha256": "56c99954f10e6f47344a52b8b8835bc9adde745ad2922c409068a762ff80f602",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "cherry-studio-app.animation.native-bottom-sheet": {
       "code": "1615",
       "path": "projects/cherry-studio-app/components/bottom-sheet/examples/demo.html",
-      "sha256": "ac7e542547b94b52fe1514fc55370b881bef1d082e5c3ec255b356a4afa4da1e",
+      "sha256": "0a42cf5a0d3fe7219427e7f46f2fa4b49ec26549aa03ddaecfb641b7c28c412d",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "cherry-studio-app.animation.rotating-text": {
       "code": "1616",
       "path": "projects/cherry-studio-app/animations/rotating-text/preview/demo.html",
-      "sha256": "07daea38c9ab7f76cf8da96af3016c22a05b82d630e6e89132b3613b5a18edae",
+      "sha256": "e242f846c8fee3a9dbf77ee1761cad821e9175a1e01851927b818efe40ec06e3",
       "scope": "切换短语与反向进入",
       "passed": true
     },
     "cherry-studio-app.animation.icon-swap": {
       "code": "1617",
       "path": "projects/cherry-studio-app/animations/icon-swap/preview/demo.html",
-      "sha256": "e55c13a9e91a446e6b35aad25d3d64400f446adc2a71cd7d02d490d879e83e18",
+      "sha256": "396e6395d56de085c3676239416db28a0f69130c02404f7da781e0a6247004c6",
       "scope": "确认越冲不改变命中尺寸，透明度封顶",
       "passed": true
     },
     "cherry-studio-app.animation.avatar-quota": {
       "code": "1618",
       "path": "projects/cherry-studio-app/animations/avatar-quota/preview/demo.html",
-      "sha256": "c57aa751ce20050cbe26332879b4f81a1d32ee11e399f140a0e017dd43314a94",
+      "sha256": "8d37810e2d13f34487856f72e64fc06120151218c7b1990ba47c945e49662f16",
       "scope": "高光启动、额度弧终点、退回未知状态",
       "passed": true
     },
     "mihon.component.adaptive-sheet": {
       "code": "2101",
       "path": "projects/mihon/components/adaptive-sheet/examples/demo.html",
-      "sha256": "8d889bdf623d3b7992ef2a787e70389c77ae4aa85aea76e7711e50ba059dd4b2",
+      "sha256": "f962dd632f0c65ccdc96dd19f93b837474da8a2759618d9644be42d973af197d",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "mihon.component.collapsible-box": {
       "code": "2102",
       "path": "projects/mihon/components/collapsible-box/examples/demo.html",
-      "sha256": "b7cb8316d5273650b87e25817e4228d7e236232c658278bc6cdb2315e71460a1",
+      "sha256": "2c1fc962bd91cb0989250f40395359b9f30b37d68b3fb6af1c2751f8d2164b56",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "mihon.component.combined-progress": {
       "code": "2103",
       "path": "projects/mihon/components/combined-progress/examples/demo.html",
-      "sha256": "52cf283b92d919ea464b53b5b750666e2b5b647aad39e958ff28917c58192ba0",
+      "sha256": "c6a1dba6b0756c26fa04931db82146cd5fc8236f42f9b30977f0bf25ac045580",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "mihon.component.two-panel": {
       "code": "2104",
       "path": "projects/mihon/components/two-panel/examples/demo.html",
-      "sha256": "d9334fe36d8542dff8a6f2761f227bb9e199a3c98d1d9e58316c2527dc8f9fc1",
+      "sha256": "e2c6991d561fdbfa1659fac42b247cc17a3e329daf7bfd84fefc3ed0f6ade454",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "mihon.animation.adaptive-sheet": {
       "code": "2611",
       "path": "projects/mihon/components/adaptive-sheet/examples/demo.html",
-      "sha256": "8d889bdf623d3b7992ef2a787e70389c77ae4aa85aea76e7711e50ba059dd4b2",
+      "sha256": "f962dd632f0c65ccdc96dd19f93b837474da8a2759618d9644be42d973af197d",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "mihon.animation.button-elevation": {
       "code": "2612",
       "path": "projects/mihon/animations/button-elevation/preview/demo.html",
-      "sha256": "76d49edefee82fb0a7d572b801340789bfdca20d770bdcb18ed2604fc4c6dc60",
+      "sha256": "d7ad2c62bb97814f9f5873446b1a48403d19f947b7975fe147510c29c1b34dc4",
       "scope": "悬停、退出状态",
       "passed": true
     },
     "mihon.animation.combined-progress": {
       "code": "2613",
       "path": "projects/mihon/components/combined-progress/examples/demo.html",
-      "sha256": "52cf283b92d919ea464b53b5b750666e2b5b647aad39e958ff28917c58192ba0",
+      "sha256": "c6a1dba6b0756c26fa04931db82146cd5fc8236f42f9b30977f0bf25ac045580",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "mihon.animation.fast-scroller": {
       "code": "2614",
       "path": "projects/mihon/animations/fast-scroller/preview/demo.html",
-      "sha256": "020c4e9267e681b3684b5869795efe7b7c965bc6b16520b0c8e1ec0411bb0190",
+      "sha256": "c9897b68ccf8d984cc3295fa4ef69ae9a1110d78492e22d81b048591af2425eb",
       "scope": "滚动位置与延迟淡出",
       "passed": true
     },
     "mihon.animation.reader-bars": {
       "code": "2615",
       "path": "projects/mihon/animations/reader-bars/preview/demo.html",
-      "sha256": "7fea57af2cdbd8ebb4cbf2a5ab4baa4c136f82f1643d8f7346723b5a2668a3be",
+      "sha256": "b071fa27da585344022c986a44c4aa123b12160dc2fb31d1f3c9e75bb78cfc8d",
       "scope": "上下栏与左右章节导航方向",
       "passed": true
     },
     "mihon.animation.shared-axis-navigation": {
       "code": "2616",
       "path": "projects/mihon/animations/shared-axis-navigation/preview/demo.html",
-      "sha256": "5280a2d508acd7ffbf0f0a4694b19f76510f8130fb93bd2ee59ae32237b73cfd",
+      "sha256": "92dabfb85e64174a7bcfb2ea618e1c835977080ccb909a3029727bcbfa23b48d",
       "scope": "下一页和立即返回",
       "passed": true
     },
     "mihon.animation.predictive-back": {
       "code": "2617",
       "path": "projects/mihon/animations/predictive-back/preview/demo.html",
-      "sha256": "cd8ec59624959fa601a0cf5dfe1c9cfc0d9f5b9ab1f931de838cc54db2e99022",
+      "sha256": "ea2c13b8519b56b2f4550fe17d857a7359d1c7bd546fc2bdf095d5a25a7f201a",
       "scope": "左右手势方向、提交下落、取消回满屏",
       "passed": true
     },
     "mihon.animation.notes-reflow": {
       "code": "2618",
       "path": "projects/mihon/animations/notes-reflow/preview/demo.html",
-      "sha256": "d27d0333c08ed2b2e8b60872091dc26d5737fe34de1fa11bb3110e1b192cb41d",
+      "sha256": "bbdbfb43cade31142542a70f0784cdabb994f1d08acf451f6b11988e659ed03b",
       "scope": "文字淡入、长短内容测量变化",
       "passed": true
     },
     "cherry-studio.component.button": {
       "code": "3101",
       "path": "projects/cherry-studio/components/button/examples/demo.html",
-      "sha256": "04f0823b51e6121d383c583b9e3b6c8d8429352152fea858b7c8d54616692b42",
+      "sha256": "c7b86166d1869a65e813999ced1c62875544091b707c498bf67068cbdd841f4e",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "cherry-studio.component.dialog": {
       "code": "3102",
       "path": "projects/cherry-studio/components/dialog/examples/demo.html",
-      "sha256": "0bb4e4d415637b69a4b52e2ea18f2a377b513ccd6d21f7c888c2d70a58f19503",
+      "sha256": "3de8babf6540bcab71d88d037eb520b117a0c8338c56f371d30cdc6e4e4ed4c1",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "cherry-studio.component.resource-pane": {
       "code": "3103",
       "path": "projects/cherry-studio/components/resource-pane/examples/demo.html",
-      "sha256": "5acbee0e8a613e63d86905666dee0d3d818539cb88df27fc28c4ba86058fa8b4",
+      "sha256": "498daf63c676cce57b885cb72ed781d3b1d1ca870f7dee751d84fa2b15ea41b9",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "cherry-studio.component.sidebar-width-policy": {
       "code": "3104",
       "path": "projects/cherry-studio/components/sidebar-width-policy/examples/demo.html",
-      "sha256": "750c9de0d7ec7542e027ee6ddda52ce81cb5f1129e5ab2086fdca006ea3d1ed7",
+      "sha256": "286c52c849ee26640485e6a699bcf00677cf230ce9317f7b629e1428399c539a",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "cherry-studio.animation.composer-dock": {
       "code": "3611",
       "path": "projects/cherry-studio/animations/composer-dock/preview/demo.html",
-      "sha256": "eda8f281d6e0e312fcbe0df56399153950702eb8f035a76a253be5e26117da35",
+      "sha256": "16cb75e8d2b928478d0a3f566b34ea030397ae451f8a32779e8ed0a0a655769c",
       "scope": "归位轨道与重播",
       "passed": true
     },
     "cherry-studio.animation.dialog": {
       "code": "3612",
       "path": "projects/cherry-studio/components/dialog/examples/demo.html",
-      "sha256": "0bb4e4d415637b69a4b52e2ea18f2a377b513ccd6d21f7c888c2d70a58f19503",
+      "sha256": "3de8babf6540bcab71d88d037eb520b117a0c8338c56f371d30cdc6e4e4ed4c1",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "cherry-studio.animation.heatmap-entry": {
       "code": "3613",
       "path": "projects/cherry-studio/animations/heatmap-entry/preview/demo.html",
-      "sha256": "20da5ebc20a17a124b25e7c9e145b2b5ccfc6c1324579f576e99cab67b4eae63",
+      "sha256": "7ac12a0dff0c4a4b700bf27201bdd91c649effdfbb6e334a59fc5f0ea40cfa2e",
       "scope": "方格数量与入场动画",
       "passed": true
     },
     "cherry-studio.animation.resource-pane": {
       "code": "3614",
       "path": "projects/cherry-studio/components/resource-pane/examples/demo.html",
-      "sha256": "5acbee0e8a613e63d86905666dee0d3d818539cb88df27fc28c4ba86058fa8b4",
+      "sha256": "498daf63c676cce57b885cb72ed781d3b1d1ca870f7dee751d84fa2b15ea41b9",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "cherry-studio.animation.selector-shell": {
       "code": "3615",
       "path": "projects/cherry-studio/animations/selector-shell/preview/demo.html",
-      "sha256": "f488e93fa44fa22637686dfd301fd75274f94b4af032e8cd2600b0b9882b32ef",
+      "sha256": "200a7df13fe8d0b632feb8122654100babc9d26ef3672fdb019f61a8cd0fc32f",
       "scope": "上下左右与两层动画、Esc 退出",
       "passed": true
     },
     "cherry-studio.animation.smooth-scroll": {
       "code": "3616",
       "path": "projects/cherry-studio/animations/smooth-scroll/preview/demo.html",
-      "sha256": "cd0b7c19ac8749010ca24b8896f90218323be21c7d30dd726a39c6b5545ee9ed",
+      "sha256": "2b1e4721fa6978b7f9ac2ef4f9c611e9f8e4388992f9d3dda7652e61c73c827e",
       "scope": "末尾定位和反向中断",
       "passed": true
     },
     "cherry-studio.animation.text-shimmer": {
       "code": "3617",
       "path": "projects/cherry-studio/animations/text-shimmer/preview/demo.html",
-      "sha256": "7a42dfac8e6402b9e2b22c9210aa9a92d64b7721a1f70072534a225b5cd2b525",
+      "sha256": "cfb7d489bf791411f7697755f5b984a89c65a96989e9f93fab50230436348fa6",
       "scope": "暂停保持与恢复后的绘制变化",
       "passed": true
     },
     "cherry-studio.animation.search-reveal": {
       "code": "3618",
       "path": "projects/cherry-studio/animations/search-reveal/preview/demo.html",
-      "sha256": "9bf53ff0a00e67f3f64bba0d21d8e3d4f69158dc13d87fcf6b5ea0c524d660d6",
+      "sha256": "f3fa62d586cc38a8c3864632582f406fb14d4d222fa430c6d608f109c80deb5c",
       "scope": "非空与空值两次 Esc、焦点恢复与收起宽度",
       "passed": true
     },
     "droiddeck.component.card-detail-host": {
       "code": "4101",
       "path": "projects/droiddeck/components/card-detail-host/examples/demo.html",
-      "sha256": "f5ddf4262ee8c395303884ab5d80e2ee400a8c13a54f2eadc7eb7a2989f73c25",
+      "sha256": "a6e99446a3d96c2e97193931c66609ad37ca0bcda8772915b882919150d7e292",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "droiddeck.component.color-picker": {
       "code": "4102",
       "path": "projects/droiddeck/components/color-picker/examples/demo.html",
-      "sha256": "aa8a8b0a50b9a593cdecf9b3d16f716d85a31165b1f44857646f3fb267ded9b0",
+      "sha256": "58a93c3c39da8f8a7309b9501db52e9a6cb4e4c1dca6b62269dda7b89a3447d4",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "droiddeck.component.focus-host": {
       "code": "4103",
       "path": "projects/droiddeck/components/focus-host/examples/demo.html",
-      "sha256": "ec9d3e486edb2bd53c66e78d42bf8d2137dcd4a55ec2c19feb1e89e4d21002c2",
+      "sha256": "dc3743b876b1b68cdb11cd12d7abec06b26f6a5a8f1fa3d06fe61225e4e67f59",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "droiddeck.component.launcher-layout": {
       "code": "4104",
       "path": "projects/droiddeck/components/launcher-layout/examples/demo.html",
-      "sha256": "bae08ed4c61a885d4597c6c684ce975e052feeb2e1587deec1012353d553d00f",
+      "sha256": "b4267de5c9793e6a17e5dfb2e5959ab722f84bacaaa431f9675423fc5835ea99",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "droiddeck.component.lift-hero": {
       "code": "4105",
       "path": "projects/droiddeck/components/lift-hero/examples/demo.html",
-      "sha256": "2d86f917d91d195aefeafc8b724dab3a8473bbf26bc40652a5bf748e5de97363",
+      "sha256": "729b337c4abe332bce2002cf8f7af539842b594b7c4ca9c5161d688c0c6cdf6b",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "droiddeck.component.primary-button": {
       "code": "4106",
       "path": "projects/droiddeck/components/primary-button/examples/demo.html",
-      "sha256": "6934c5e31f374cd34537d8c86654613f963c88f26f0804e88139c452c78117cd",
+      "sha256": "3b569a13c3eb1dcde259c52165d1d9800aebae2094a1e548882575e5b698c206",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "droiddeck.component.tab-strip": {
       "code": "4107",
       "path": "projects/droiddeck/components/tab-strip/examples/demo.html",
-      "sha256": "6a51a6a0ee958bd274a7229020e61c3a28d7b497ba6ac33640614a2bcf9982ad",
+      "sha256": "6e93584c092517e1da9f9b773e2c4b03db52fe10877479263f046ca29628c2ed",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "droiddeck.animation.button-press": {
       "code": "4611",
       "path": "projects/droiddeck/components/primary-button/examples/demo.html",
-      "sha256": "6934c5e31f374cd34537d8c86654613f963c88f26f0804e88139c452c78117cd",
+      "sha256": "3b569a13c3eb1dcde259c52165d1d9800aebae2094a1e548882575e5b698c206",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "droiddeck.animation.chip-glide": {
       "code": "4612",
       "path": "projects/droiddeck/animations/chip-glide/preview/demo.html",
-      "sha256": "af66bf2ed6021dddd51237085e074f672cdaa818c4b2879719f697de74e274eb",
+      "sha256": "660f34e6519ece49c685a197884dc172f76d6bcc335841e3ed163f804c2d639e",
       "scope": "前后缘位移与反选",
       "passed": true
     },
     "droiddeck.animation.focus-glide": {
       "code": "4613",
       "path": "projects/droiddeck/components/focus-host/examples/demo.html",
-      "sha256": "ec9d3e486edb2bd53c66e78d42bf8d2137dcd4a55ec2c19feb1e89e4d21002c2",
+      "sha256": "dc3743b876b1b68cdb11cd12d7abec06b26f6a5a8f1fa3d06fe61225e4e67f59",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "droiddeck.animation.inner-gamer": {
       "code": "4614",
       "path": "projects/droiddeck/animations/inner-gamer/preview/demo.html",
-      "sha256": "32ae156e1df11924e1746e59175fa4dbdcbf8342ece73fb943e275e884045fc2",
+      "sha256": "996b3b0006c51548105b53bb7620042b7d77a9270b76928187ba00e82fbcaeb1",
       "scope": "暂停保持与恢复后的绘制变化",
       "passed": true
     },
     "droiddeck.animation.launch-flood": {
       "code": "4615",
       "path": "projects/droiddeck/animations/launch-flood/preview/demo.html",
-      "sha256": "554a71c1cdd091d79b7ee08f8e295fbca8637896a0cc6022852a012c29de2fe3",
+      "sha256": "f9c34ab672f0bb78a7e867bc43890ab48500b6d3a917ac080adc60bc600c7497",
       "scope": "四边覆盖信号与最终宽高",
       "passed": true
     },
     "droiddeck.animation.lift-sheet": {
       "code": "4616",
       "path": "projects/droiddeck/components/lift-hero/examples/demo.html",
-      "sha256": "2d86f917d91d195aefeafc8b724dab3a8473bbf26bc40652a5bf748e5de97363",
+      "sha256": "729b337c4abe332bce2002cf8f7af539842b594b7c4ca9c5161d688c0c6cdf6b",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "droiddeck.animation.logo-throbber": {
       "code": "4617",
       "path": "projects/droiddeck/animations/logo-throbber/preview/demo.html",
-      "sha256": "50923dd1ec9aeb86f33683c267ff5976749aff020df831fab8dac0d6193a0ea3",
+      "sha256": "d3f2f493d030336e8c067ece258c22b950dc48865b449d227c45d6db82bde556",
       "scope": "暂停保持与恢复后的绘制变化",
       "passed": true
     },
     "droiddeck.animation.page-flood": {
       "code": "4618",
       "path": "projects/droiddeck/components/card-detail-host/examples/demo.html",
-      "sha256": "f5ddf4262ee8c395303884ab5d80e2ee400a8c13a54f2eadc7eb7a2989f73c25",
+      "sha256": "a6e99446a3d96c2e97193931c66609ad37ca0bcda8772915b882919150d7e292",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "droiddeck.animation.session-activity": {
       "code": "4619",
       "path": "projects/droiddeck/animations/session-activity/preview/demo.html",
-      "sha256": "a387b37fc5bcb0ba276e7177eb06fa1871a7bfb4b540ee446a051bc2bf2d6320",
+      "sha256": "21287d6d6db9f183b72c67d263972859765f72ae08aa77236c70c4fa7d58313d",
       "scope": "会话进入与退出",
       "passed": true
     },
     "droiddeck.animation.step-out": {
       "code": "4620",
       "path": "projects/droiddeck/animations/step-out/preview/demo.html",
-      "sha256": "4d25b2a0cf7992df38aca6c18a2d9068bb3094b8799e66b10aa9326f205d1325",
+      "sha256": "0487c5cb5e7c46a39df3d1961f2f5d1307a8b9b79925c9ed3018628cf2e53162",
       "scope": "逐行错峰、中途重开与焦点归还",
       "passed": true
     },
@@ -421,665 +421,665 @@
     "lilt.component.button": {
       "code": "6101",
       "path": "projects/lilt/components/button/examples/demo.html",
-      "sha256": "6508e44cf508c53dce1047c41d1246b3ca24161b7455a5c77a9f2a9d02b0f421",
+      "sha256": "5e886f06436af5711aa2438500edc0e5aa51fb7145d325bd6a4f8ca88eedf06c",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.component.checkbox": {
       "code": "6102",
       "path": "projects/lilt/components/checkbox/examples/demo.html",
-      "sha256": "564ccca72293a0868280a0e0d590f7f506514ba96be41b6bed9dc667e1ae57f9",
+      "sha256": "692a35faec6d60f8577d5ce395f370434e092b7eceac8c82e041d39e6c28a1f9",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.component.chip": {
       "code": "6103",
       "path": "projects/lilt/components/chip/examples/demo.html",
-      "sha256": "d8c9b87d0a5e16c9508a012b3918d45e74dbdcd9156fab82aa4622de4c5b080c",
+      "sha256": "469ff01f786d3a0e315bb6b455968c283948895f022d170bae4edbfbb47a3366",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.component.choice": {
       "code": "6104",
       "path": "projects/lilt/components/choice/examples/demo.html",
-      "sha256": "083727734d24dcf3bc88d839c472feb5558a467b684daa74448071f1d053b9b9",
+      "sha256": "1b014399c5fd537340262daaa361007515120250808e960375f75f6c33f1108f",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.component.dialog": {
       "code": "6105",
       "path": "projects/lilt/components/dialog/examples/demo.html",
-      "sha256": "0ef2a4e621a8cd02cfd626b624ab51dccc2bdd0e23f848bdeedfeee8fbd62525",
+      "sha256": "3a2f8e01abb3633eacc8e4dd1d8180d8b06511cedbf9859670b6aea73d8376b8",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.component.drawer": {
       "code": "6106",
       "path": "projects/lilt/components/drawer/examples/demo.html",
-      "sha256": "19590a99d2fb08a823f25266942570c4802c12b13bbf01afab7b22404d2e52f3",
+      "sha256": "b2127e057b299c1d84c4023336b9f6ed6282f2e47e7e0e306888f1eaac08fa0a",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.component.input": {
       "code": "6107",
       "path": "projects/lilt/components/input/examples/demo.html",
-      "sha256": "4641d34938a6f250b5f43de6ef0dda13fac68e5d0467b5a2a7c4fbe8383b2d2a",
+      "sha256": "2b10a1ca208b3f7157c7f11c7adda2dcc42ead88fa2ebf1a2bef9e8af484fdc0",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.component.keyboard": {
       "code": "6108",
       "path": "projects/lilt/components/keyboard/examples/demo.html",
-      "sha256": "9d60611bbdf5c7fb1b1c7dbdee6c70c44a63a0dd839b596ea9fa1c3a64b329df",
+      "sha256": "15f092d1976e6868246a9c378f4b766636c117a05bea37e09473b3e1ae4e05d3",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.component.label": {
       "code": "6109",
       "path": "projects/lilt/components/label/examples/demo.html",
-      "sha256": "7ab62560b1ad40cca6d4f80aa0d8b1b640c4aa05922d2c6c6a8250d33c770132",
+      "sha256": "c24ac87df2286a9769d57d26cb0a5d4840e8f9be55f1f280b8ac6c0cd90046a1",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.component.list": {
       "code": "6110",
       "path": "projects/lilt/components/list/examples/demo.html",
-      "sha256": "a1729153a7a32765b8cba516893c7525c35c10b1e92a63fcd4038762e677d51c",
+      "sha256": "636ca1b1c16f77e4dd3f04e085ad9095dea193363cd75cd3e065553a8a551bee",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.component.list-item": {
       "code": "6111",
       "path": "projects/lilt/components/list-item/examples/demo.html",
-      "sha256": "ef4a1814a4b89ac78d553cf6a43ce91b2f6d5946963ecd1f4815ccba7a0e5231",
+      "sha256": "c00e494c550dac5832d947249761dc543b16cd8777d37b747303ec02f6607d19",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.component.radio": {
       "code": "6112",
       "path": "projects/lilt/components/radio/examples/demo.html",
-      "sha256": "351b8792de947227e60fa3442d13921f03158b58c801ccebfef735f3c12ac5ee",
+      "sha256": "99626dbd2ed99b27971c4973dee85d42f0b51e31d54ee59aaf415bfb918d4180",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.component.scroll": {
       "code": "6113",
       "path": "projects/lilt/components/scroll/examples/demo.html",
-      "sha256": "642be5d60168e2e72ade8692677461474636e22a93d16ac2bbdd07bbf9cdb7af",
+      "sha256": "dd7950902e80cd0761f21d772035c757c1f215b96208916c009e5f1328941615",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.component.select": {
       "code": "6114",
       "path": "projects/lilt/components/select/examples/demo.html",
-      "sha256": "c6bcc2215aba13d2821d2b3fd59cf72bf33aed75f5cee10e43009b7be84fe718",
+      "sha256": "5189d926f4a231f84e0e358c6030ff3d5d3b3b20d72f9287bc52d17c1c651868",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.component.toast": {
       "code": "6115",
       "path": "projects/lilt/components/toast/examples/demo.html",
-      "sha256": "6fa93b57caf1014c94473e1c7436da747d5c659206be485e687c258c2f9e4cd4",
+      "sha256": "5d7a0557832dc04d0b709ce66cad8190588c60797e451d845a2f38257cbb8a0a",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.component.toggles": {
       "code": "6116",
       "path": "projects/lilt/components/toggles/examples/demo.html",
-      "sha256": "ee98cda0cc08964a94801d99571349270ed87ac8426553504b8dfa066a4d8229",
+      "sha256": "415132bb9af3cf7e914c9dbf2678e9fec303075f0b26f0be53ecdc75e13e2033",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.animation.busy-result": {
       "code": "6611",
       "path": "projects/lilt/components/button/examples/demo.html",
-      "sha256": "6508e44cf508c53dce1047c41d1246b3ca24161b7455a5c77a9f2a9d02b0f421",
+      "sha256": "5e886f06436af5711aa2438500edc0e5aa51fb7145d325bd6a4f8ca88eedf06c",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.animation.chip-fill": {
       "code": "6612",
       "path": "projects/lilt/components/choice/examples/demo.html",
-      "sha256": "083727734d24dcf3bc88d839c472feb5558a467b684daa74448071f1d053b9b9",
+      "sha256": "1b014399c5fd537340262daaa361007515120250808e960375f75f6c33f1108f",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.animation.cursor-glide": {
       "code": "6613",
       "path": "projects/lilt/components/list/examples/demo.html",
-      "sha256": "a1729153a7a32765b8cba516893c7525c35c10b1e92a63fcd4038762e677d51c",
+      "sha256": "636ca1b1c16f77e4dd3f04e085ad9095dea193363cd75cd3e065553a8a551bee",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.animation.cursor-press": {
       "code": "6614",
       "path": "projects/lilt/components/button/examples/demo.html",
-      "sha256": "6508e44cf508c53dce1047c41d1246b3ca24161b7455a5c77a9f2a9d02b0f421",
+      "sha256": "5e886f06436af5711aa2438500edc0e5aa51fb7145d325bd6a4f8ca88eedf06c",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.animation.dialog-drop": {
       "code": "6615",
       "path": "projects/lilt/components/dialog/examples/demo.html",
-      "sha256": "0ef2a4e621a8cd02cfd626b624ab51dccc2bdd0e23f848bdeedfeee8fbd62525",
+      "sha256": "3a2f8e01abb3633eacc8e4dd1d8180d8b06511cedbf9859670b6aea73d8376b8",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.animation.drag-fling": {
       "code": "6616",
       "path": "projects/lilt/components/scroll/examples/demo.html",
-      "sha256": "642be5d60168e2e72ade8692677461474636e22a93d16ac2bbdd07bbf9cdb7af",
+      "sha256": "dd7950902e80cd0761f21d772035c757c1f215b96208916c009e5f1328941615",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.animation.drawer-slide": {
       "code": "6617",
       "path": "projects/lilt/components/drawer/examples/demo.html",
-      "sha256": "19590a99d2fb08a823f25266942570c4802c12b13bbf01afab7b22404d2e52f3",
+      "sha256": "b2127e057b299c1d84c4023336b9f6ed6282f2e47e7e0e306888f1eaac08fa0a",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.animation.hold-confirm": {
       "code": "6618",
       "path": "projects/lilt/components/button/examples/demo.html",
-      "sha256": "6508e44cf508c53dce1047c41d1246b3ca24161b7455a5c77a9f2a9d02b0f421",
+      "sha256": "5e886f06436af5711aa2438500edc0e5aa51fb7145d325bd6a4f8ca88eedf06c",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.animation.mark-fill": {
       "code": "6619",
       "path": "projects/lilt/components/checkbox/examples/demo.html",
-      "sha256": "564ccca72293a0868280a0e0d590f7f506514ba96be41b6bed9dc667e1ae57f9",
+      "sha256": "692a35faec6d60f8577d5ce395f370434e092b7eceac8c82e041d39e6c28a1f9",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.animation.marquee": {
       "code": "6620",
       "path": "projects/lilt/components/label/examples/demo.html",
-      "sha256": "7ab62560b1ad40cca6d4f80aa0d8b1b640c4aa05922d2c6c6a8250d33c770132",
+      "sha256": "c24ac87df2286a9769d57d26cb0a5d4840e8f9be55f1f280b8ac6c0cd90046a1",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.animation.page-stack": {
       "code": "6621",
       "path": "projects/lilt/components/list/examples/demo.html",
-      "sha256": "a1729153a7a32765b8cba516893c7525c35c10b1e92a63fcd4038762e677d51c",
+      "sha256": "636ca1b1c16f77e4dd3f04e085ad9095dea193363cd75cd3e065553a8a551bee",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.animation.scroll-wave": {
       "code": "6622",
       "path": "projects/lilt/components/list/examples/demo.html",
-      "sha256": "a1729153a7a32765b8cba516893c7525c35c10b1e92a63fcd4038762e677d51c",
+      "sha256": "636ca1b1c16f77e4dd3f04e085ad9095dea193363cd75cd3e065553a8a551bee",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.animation.toast-slide": {
       "code": "6623",
       "path": "projects/lilt/components/toast/examples/demo.html",
-      "sha256": "6fa93b57caf1014c94473e1c7436da747d5c659206be485e687c258c2f9e4cd4",
+      "sha256": "5d7a0557832dc04d0b709ce66cad8190588c60797e451d845a2f38257cbb8a0a",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "lilt.animation.cursor-leap": {
       "code": "6624",
       "path": "projects/lilt/animations/cursor-leap/preview/demo.html",
-      "sha256": "def056381142f76e88cc85272e334848ca856485fb2682b4dfd6566c2ae64630",
+      "sha256": "3a4c25de0bc09bbb2c5f957ce48787703a49cfe2ddf8018ad92dc2dcd047d443",
       "scope": "脉冲峰值、负向落地与连续换层",
       "passed": true
     },
     "uiverse-galaxy.component.pushable-3d-button": {
       "code": "7101",
       "path": "projects/uiverse-galaxy/components/pushable-3d-button/examples/demo.html",
-      "sha256": "66d0cc72d4796854b77edc1573d653fcac995bbbc1d9268258b206ef9353f7d3",
+      "sha256": "654aa42c9c40c4faf6373d840337b4949b7cd467576eb760805ab0e57682f025",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "uiverse-galaxy.component.bubble-icon-toggle": {
       "code": "7102",
       "path": "projects/uiverse-galaxy/components/bubble-icon-toggle/examples/demo.html",
-      "sha256": "c1e6693ebc2ee3b66429ff126c94f4ed59d273e138f16cbbd8b729c1ecf8e8da",
+      "sha256": "2d72b78084993601d622651949cb1421c1b14b89735bbc6d61f6a653abcb0a08",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "uiverse-galaxy.component.wave-label-input": {
       "code": "7103",
       "path": "projects/uiverse-galaxy/components/wave-label-input/examples/demo.html",
-      "sha256": "4731c18b93a2dd05f19bb8101a4e2b47d33ec8aae2d8e9dc1a7bd89e753f28db",
+      "sha256": "e6f5a100d722cee6d2b7a0f229213ef4387bf0176d8def4a725441210e1c9942",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "uiverse-galaxy.component.flip-3d-card": {
       "code": "7104",
       "path": "projects/uiverse-galaxy/components/flip-3d-card/examples/demo.html",
-      "sha256": "9fe8117b2eef07b7ac8297bf816d8ace9da095dd2d4c0cbf037a841f12ef05dc",
+      "sha256": "4288cce277ba960dc89a7394c2314dd6afe4ca1c968e12ed6604769f7fa56c07",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "uiverse-galaxy.component.svg-ripple-checkbox": {
       "code": "7105",
       "path": "projects/uiverse-galaxy/components/svg-ripple-checkbox/examples/demo.html",
-      "sha256": "8b24b2b27e2e6db8ee60a1ec832023076fad670eddab43895b44ad6fe98c3449",
+      "sha256": "6f1a4086cb7f35d72aeb753f041c438f4a91be71e7329bdb66244d4d79660a9d",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "uiverse-galaxy.component.elastic-popup-tooltip": {
       "code": "7106",
       "path": "projects/uiverse-galaxy/components/elastic-popup-tooltip/examples/demo.html",
-      "sha256": "f050afd8acd94bbff1c158d3057a04e4fdec18b2dcfa2c1e72777f946e30c8a9",
+      "sha256": "c2336a0e92ed1cdbf417dde1d7ddccd9dabb6dff22d6f63f2c2d109c5180b9c7",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "uiverse-galaxy.animation.pushable-depth-press": {
       "code": "7611",
       "path": "projects/uiverse-galaxy/components/pushable-3d-button/examples/demo.html",
-      "sha256": "66d0cc72d4796854b77edc1573d653fcac995bbbc1d9268258b206ef9353f7d3",
+      "sha256": "654aa42c9c40c4faf6373d840337b4949b7cd467576eb760805ab0e57682f025",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "uiverse-galaxy.animation.bubble-toggle-overshoot": {
       "code": "7612",
       "path": "projects/uiverse-galaxy/components/bubble-icon-toggle/examples/demo.html",
-      "sha256": "c1e6693ebc2ee3b66429ff126c94f4ed59d273e138f16cbbd8b729c1ecf8e8da",
+      "sha256": "2d72b78084993601d622651949cb1421c1b14b89735bbc6d61f6a653abcb0a08",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "uiverse-galaxy.animation.wave-label-underline-reveal": {
       "code": "7613",
       "path": "projects/uiverse-galaxy/components/wave-label-input/examples/demo.html",
-      "sha256": "4731c18b93a2dd05f19bb8101a4e2b47d33ec8aae2d8e9dc1a7bd89e753f28db",
+      "sha256": "e6f5a100d722cee6d2b7a0f229213ef4387bf0176d8def4a725441210e1c9942",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "uiverse-galaxy.animation.card-3d-y-flip": {
       "code": "7614",
       "path": "projects/uiverse-galaxy/components/flip-3d-card/examples/demo.html",
-      "sha256": "9fe8117b2eef07b7ac8297bf816d8ace9da095dd2d4c0cbf037a841f12ef05dc",
+      "sha256": "4288cce277ba960dc89a7394c2314dd6afe4ca1c968e12ed6604769f7fa56c07",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "uiverse-galaxy.animation.checkbox-stroke-ripple": {
       "code": "7615",
       "path": "projects/uiverse-galaxy/components/svg-ripple-checkbox/examples/demo.html",
-      "sha256": "8b24b2b27e2e6db8ee60a1ec832023076fad670eddab43895b44ad6fe98c3449",
+      "sha256": "6f1a4086cb7f35d72aeb753f041c438f4a91be71e7329bdb66244d4d79660a9d",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "uiverse-galaxy.animation.tooltip-elastic-popup": {
       "code": "7616",
       "path": "projects/uiverse-galaxy/components/elastic-popup-tooltip/examples/demo.html",
-      "sha256": "f050afd8acd94bbff1c158d3057a04e4fdec18b2dcfa2c1e72777f946e30c8a9",
+      "sha256": "c2336a0e92ed1cdbf417dde1d7ddccd9dabb6dff22d6f63f2c2d109c5180b9c7",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "uiverse-galaxy.animation.dual-block-chase-loader": {
       "code": "7617",
       "path": "projects/uiverse-galaxy/animations/dual-block-chase-loader/preview/demo.html",
-      "sha256": "6b808d785b1808d624d6149982797c247da02512cfcb8e10ea7f8c9d421efa29",
+      "sha256": "e9e35c1f7ee7fb9a6fe657bc12e73fedefde32c2e97b4f2897dc51ce803b521e",
       "scope": "暂停保持与恢复 2.4 s 对角追逐",
       "passed": true
     },
     "ui-moments.component.ink-switch": {
       "code": "8101",
       "path": "projects/ui-moments/components/ink-switch/examples/demo.html",
-      "sha256": "3db5a9af994cb3d4591dcb4248c1d86d346f3f18ddd6300cadb03f0f8407b24a",
+      "sha256": "3c9fbea568eb19e0cbc05ce3663c810e293ae2c7bc3de60de62f04c590b37fb9",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "ui-moments.component.detent-dial": {
       "code": "8102",
       "path": "projects/ui-moments/components/detent-dial/examples/demo.html",
-      "sha256": "70e431f05b8f64a2d5416999129c0e5f63a40f6df41403c75c15911d99ce8238",
+      "sha256": "51d0562ca2b1cbd4766dced44222fc35b4f82930d4c8f934292081b2e5f74a9a",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "ui-moments.component.hold-confirm": {
       "code": "8103",
       "path": "projects/ui-moments/components/hold-confirm/examples/demo.html",
-      "sha256": "34503957bb0559cf4dad4a6842f883131956aa636ef7d141440d752470115daf",
+      "sha256": "f945b6d5307b98380fe4b5f7da2e0e726a7df605aabb7bf13357cde9f8b05de1",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "ui-moments.component.odometer-stepper": {
       "code": "8104",
       "path": "projects/ui-moments/components/odometer-stepper/examples/demo.html",
-      "sha256": "6ab2178249601cff6d4606ad4a28af28bc59bb05b32e3082d166b9df93f7cb91",
+      "sha256": "e67b7503bd81556b99af1dc6b5817b5d9c786b12dd91546f84ec455ab26b1b84",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "ui-moments.component.notch-slider": {
       "code": "8105",
       "path": "projects/ui-moments/components/notch-slider/examples/demo.html",
-      "sha256": "985748e035bd8acf19cc35e92901b7459005f21db0092f5c69cf1c8f2a00e36a",
+      "sha256": "2b41d3fe4c240bbed7343a04c0902f46c09d998f5183e791a037e4fbe311bd0c",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "ui-moments.component.radial-menu": {
       "code": "8106",
       "path": "projects/ui-moments/components/radial-menu/examples/demo.html",
-      "sha256": "8dc76cbb331b942448ada8c58b09c602caebc5653302ef344408db129b9b59e7",
+      "sha256": "0af57f82aa16fc8f8e9a31156b88be6957d4f12b0de4a043af42ef7e525c4d9b",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "ui-moments.animation.ink-bleed-switch": {
       "code": "8611",
       "path": "projects/ui-moments/components/ink-switch/examples/demo.html",
-      "sha256": "3db5a9af994cb3d4591dcb4248c1d86d346f3f18ddd6300cadb03f0f8407b24a",
+      "sha256": "3c9fbea568eb19e0cbc05ce3663c810e293ae2c7bc3de60de62f04c590b37fb9",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "ui-moments.animation.detent-spring-dial": {
       "code": "8612",
       "path": "projects/ui-moments/components/detent-dial/examples/demo.html",
-      "sha256": "70e431f05b8f64a2d5416999129c0e5f63a40f6df41403c75c15911d99ce8238",
+      "sha256": "51d0562ca2b1cbd4766dced44222fc35b4f82930d4c8f934292081b2e5f74a9a",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "ui-moments.animation.hold-tremble-confirm": {
       "code": "8613",
       "path": "projects/ui-moments/components/hold-confirm/examples/demo.html",
-      "sha256": "34503957bb0559cf4dad4a6842f883131956aa636ef7d141440d752470115daf",
+      "sha256": "f945b6d5307b98380fe4b5f7da2e0e726a7df605aabb7bf13357cde9f8b05de1",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "ui-moments.animation.odometer-digit-roll": {
       "code": "8614",
       "path": "projects/ui-moments/components/odometer-stepper/examples/demo.html",
-      "sha256": "6ab2178249601cff6d4606ad4a28af28bc59bb05b32e3082d166b9df93f7cb91",
+      "sha256": "e67b7503bd81556b99af1dc6b5817b5d9c786b12dd91546f84ec455ab26b1b84",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "ui-moments.animation.jelly-directional-stretch": {
       "code": "8615",
       "path": "projects/ui-moments/animations/jelly-directional-stretch/preview/demo.html",
-      "sha256": "833bab840489b0c3a8f15511d450fc39c244ede81330c54b0ea2c6b27507f32c",
+      "sha256": "0d6233f984308b7945a446fba3193fe49348f3606ce7aa9ab42e1e4643fd71ef",
       "scope": "按钮冲击与方向键定向拉伸回弹",
       "passed": true
     },
     "ui-moments.animation.swipe-velocity-confirm": {
       "code": "8616",
       "path": "projects/ui-moments/animations/swipe-velocity-confirm/preview/demo.html",
-      "sha256": "fc15ee4fea8dc1ccfde4a3691233fa57ed8412581e854c19297fee72512966c5",
+      "sha256": "e8d0db416e6770d7c5de147a66c652d03316152c5ef09a8c019228e2167eb84d",
       "scope": "滑动推进至确认提交",
       "passed": true
     },
     "ui-moments.animation.like-burst-feedback": {
       "code": "8617",
       "path": "projects/ui-moments/animations/like-burst-feedback/preview/demo.html",
-      "sha256": "17d01894e181e3f258e40edf7a55bb1aa9ebed1420b9a429a9672f5339cdcc21",
+      "sha256": "d2a096aae8b9b66bf0d0adf77f3ee9f3bb2b474020c7f8ab9e259893cd37242c",
       "scope": "四轨爆发滚数 128→129 与取消回弹",
       "passed": true
     },
     "ui-moments.animation.paper-fold-loader": {
       "code": "8618",
       "path": "projects/ui-moments/animations/paper-fold-loader/preview/demo.html",
-      "sha256": "697126e23e637cd40f12ce8ee8b05e48e89fd0b103d21bc7bffbd7d53f7f4776",
+      "sha256": "eac1f5a4d2f184f0ef0206edf5fe2530c5545625b88ddc1b7d144af683e8311a",
       "scope": "负相位 3D 折页暂停与恢复",
       "passed": true
     },
     "ghost-downloader-3.component.task-card": {
       "code": "9101",
       "path": "projects/ghost-downloader-3/components/task-card/examples/demo.html",
-      "sha256": "a9bd8ae8ec249ec180fba0bd4aa2c43992a548c6f7827f4efb3bf175e05b62af",
+      "sha256": "9482643ffc87f619d199b46f52d05c5392534ac2ef116e9ab3791c26dff6dc8d",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "ghost-downloader-3.component.segmented-progress-bar": {
       "code": "9102",
       "path": "projects/ghost-downloader-3/components/segmented-progress-bar/examples/demo.html",
-      "sha256": "4d45f6146cbd2b52d94e4ee52cd3bb66dc857f6140e70393646b9ec43a42ae6a",
+      "sha256": "b1a844909138a534d0c212269cfeeaf87ea6859d4a69443dd4aa9ce2c9649f7a",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "ghost-downloader-3.component.acrylic-popup-stack": {
       "code": "9103",
       "path": "projects/ghost-downloader-3/components/acrylic-popup-stack/examples/demo.html",
-      "sha256": "43a1b70483c3fa3aa714ddccd644621821d85b0ce62783cd2f0ee8beeecd754e",
+      "sha256": "17204083cd4b16a990aad1e5392f939a617ea8dcba7c38e71e43d542ef6a3219",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "ghost-downloader-3.component.dual-mode-task-draft-dialog": {
       "code": "9104",
       "path": "projects/ghost-downloader-3/components/dual-mode-task-draft-dialog/examples/demo.html",
-      "sha256": "8c1a724ae9522f3edf8960bc51d12dc96ea9a5d4c42f991984689e370e0a7999",
+      "sha256": "813923f0f36f2d2854584f0c202bddaf09a3b6236c21bb4333f512486a2fee6f",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "ghost-downloader-3.component.collapsible-setting-group-nav": {
       "code": "9105",
       "path": "projects/ghost-downloader-3/components/collapsible-setting-group-nav/examples/demo.html",
-      "sha256": "d76de28d6f49265aa6145e9b8eb2c74fdbe45b0f7e5d0ce1586189b941395e8b",
+      "sha256": "784ef790050fb33ec410947cf417b9360b535bef5c03f8e1fd7c5b660a8e24a9",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "ghost-downloader-3.component.range-trim-slider": {
       "code": "9106",
       "path": "projects/ghost-downloader-3/components/range-trim-slider/examples/demo.html",
-      "sha256": "e0a9267e5984f74b2dfae8ceb341a075a928bcb8a2799579395f4b43b8b671b0",
+      "sha256": "ee097d05ead8cdaadea756460477c9d1b9400bb4e497bbc16a7c5dd4f8e3eab9",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "ghost-downloader-3.animation.popup-slide-stack": {
       "code": "9311",
       "path": "projects/ghost-downloader-3/components/acrylic-popup-stack/examples/demo.html",
-      "sha256": "43a1b70483c3fa3aa714ddccd644621821d85b0ce62783cd2f0ee8beeecd754e",
+      "sha256": "17204083cd4b16a990aad1e5392f939a617ea8dcba7c38e71e43d542ef6a3219",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "ghost-downloader-3.animation.segmented-progress-easing": {
       "code": "9312",
       "path": "projects/ghost-downloader-3/components/segmented-progress-bar/examples/demo.html",
-      "sha256": "4d45f6146cbd2b52d94e4ee52cd3bb66dc857f6140e70393646b9ec43a42ae6a",
+      "sha256": "b1a844909138a534d0c212269cfeeaf87ea6859d4a69443dd4aa9ce2c9649f7a",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "ghost-downloader-3.animation.install-button-spinner": {
       "code": "9313",
       "path": "projects/ghost-downloader-3/animations/install-button-spinner/preview/demo.html",
-      "sha256": "180bca002b61f492a990637be268729a82ce071fc93d443470f4e1e4ff6495f5",
+      "sha256": "97f17b515abe4d92f7490277304853665a0496878996226856a7edc92c09fa86",
       "scope": "空闲-不确定双相弧-确定进度三态轮转",
       "passed": true
     },
     "ghost-downloader-3.animation.setting-group-collapse": {
       "code": "9314",
       "path": "projects/ghost-downloader-3/components/collapsible-setting-group-nav/examples/demo.html",
-      "sha256": "d76de28d6f49265aa6145e9b8eb2c74fdbe45b0f7e5d0ce1586189b941395e8b",
+      "sha256": "784ef790050fb33ec410947cf417b9360b535bef5c03f8e1fd7c5b660a8e24a9",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "ghost-downloader-3.animation.editable-label-underline": {
       "code": "9315",
       "path": "projects/ghost-downloader-3/animations/editable-label-underline/preview/demo.html",
-      "sha256": "61d26b33e2e9779c590533c426daeff5ea0748fc17e69da3d0efb7ef2c87a8e0",
+      "sha256": "b935c8e9f2944841821f75679a2b759bcf6aae791a381100e7e024cd4ae8efe7",
       "scope": "150 ms OutCubic 下划线展开与收回",
       "passed": true
     },
     "ghost-downloader-3.animation.progress-toast-fill": {
       "code": "9316",
       "path": "projects/ghost-downloader-3/animations/progress-toast-fill/preview/demo.html",
-      "sha256": "3825d7a3808d81674a877002537362775aba4c9c9b132376a33ba8afac846f8c",
+      "sha256": "b3e9c7a3380db411186dac91884de6cb13ef7851502fd955286906156744426b",
       "scope": "指数趋近进度线与就绪语义色切换",
       "passed": true
     },
     "cyime.component.tri-state-floating-keyboard-container": {
       "code": "9501",
       "path": "projects/cyime/components/tri-state-floating-keyboard-container/examples/demo.html",
-      "sha256": "02daeb00a488d36162019c7b1746d0993e7f139f01d5cd3c4df462e35c73ba31",
+      "sha256": "bb83900083ed5afd7fd593180e255edb11fba613618d6100f673a2787865fbfe",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "cyime.component.key-choice-bubble-overlay": {
       "code": "9502",
       "path": "projects/cyime/components/key-choice-bubble-overlay/examples/demo.html",
-      "sha256": "68b40a1fa6e7aa7f0b57817001db5a14f8b87a2537c3ad1b51b6ac22d5c1fff3",
+      "sha256": "4b80dc668b62537857d6f602034a98cf6a13db83c4092937db6abba2f7867204",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "cyime.component.adaptive-candidate-bar": {
       "code": "9503",
       "path": "projects/cyime/components/adaptive-candidate-bar/examples/demo.html",
-      "sha256": "dbb0c66d6dbba04ecea53a47889cf4efd65d51a19a850cb8bf4b0316db7405c4",
+      "sha256": "38a1297be2eee99ef67fe82386bce2ba0f986df577dabac6847b8d0995758039",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "cyime.component.liquid-glass-material-keycap": {
       "code": "9504",
       "path": "projects/cyime/components/liquid-glass-material-keycap/examples/demo.html",
-      "sha256": "c5841f9192e9887301108f59f946dd3ebecefb9e6ed15c0489cb9ee419510097",
+      "sha256": "d6f25a0f760265a1adec54717ecee23c532cbfaa1c089e3bb22e849b409bbc31",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "cyime.component.dual-ink-handwriting-canvas": {
       "code": "9505",
       "path": "projects/cyime/components/dual-ink-handwriting-canvas/examples/demo.html",
-      "sha256": "afb75af4b1e247e3f6d7e8758edca14f657d9ca0c5c6d9b7de9a8ae256477c80",
+      "sha256": "1057afc5e6b8370606f1931e8f73ce07cabcc4b1dea5be560400d45ec1326bac",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "cyime.component.realtime-caption-bar-and-ribbon": {
       "code": "9506",
       "path": "projects/cyime/components/realtime-caption-bar-and-ribbon/examples/demo.html",
-      "sha256": "fc446c173c1fbdf331a375bfea4a8a665b29b3b0fe69d4c3ab05ee7f68fe8367",
+      "sha256": "cf4d0b0363f0b8016b772d5eadcd553a2d0fcc5ae70ed1bd5fc86ab93260eaad",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "cyime.animation.keycap-hermite-press-glow": {
       "code": "9811",
       "path": "projects/cyime/animations/keycap-hermite-press-glow/preview/demo.html",
-      "sha256": "a89fcb2fb7f0213f14924875f405fe6e5c7ed3dbb02218bf2b9447e157371f6f",
+      "sha256": "58229dce086e4d4dc8a31d5e9a41bdd511a4c9b1d527f968650d07d580b6560a",
       "scope": "15 帧 Hermite 压弹与四象限旋转粒子",
       "passed": true
     },
     "cyime.animation.key-gap-light-network-pulse": {
       "code": "9812",
       "path": "projects/cyime/animations/key-gap-light-network-pulse/preview/demo.html",
-      "sha256": "b2a736d6072665ce22b7163f021365d70e0188ecab73e1ac535727171f18ca8d",
+      "sha256": "f6c1a82283d5441f15bb1dfa945bd9e1265ab1c8318abc2dc26c6c78225a1aae",
       "scope": "键缝脉冲与回车 260 ms 全盘横扫",
       "passed": true
     },
     "cyime.animation.choice-bubble-spring-reveal-and-highlight": {
       "code": "9813",
       "path": "projects/cyime/components/key-choice-bubble-overlay/examples/demo.html",
-      "sha256": "68b40a1fa6e7aa7f0b57817001db5a14f8b87a2537c3ad1b51b6ac22d5c1fff3",
+      "sha256": "4b80dc668b62537857d6f602034a98cf6a13db83c4092937db6abba2f7867204",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "cyime.animation.split-keyboard-join-spring": {
       "code": "9814",
       "path": "projects/cyime/animations/split-keyboard-join-spring/preview/demo.html",
-      "sha256": "9464c83e8e9352d0f8131fb7d8544f475b772423bd008f2ee09adf62933518a5",
+      "sha256": "6968f08f6555e21cdb9d47f74a9cb0677a01c4ff8bed5b62025039070a0cbc94",
       "scope": "0.64/480 弹簧合拢回弹与复原",
       "passed": true
     },
     "cyime.animation.floating-lock-sweep-and-nudge": {
       "code": "9815",
       "path": "projects/cyime/components/tri-state-floating-keyboard-container/examples/demo.html",
-      "sha256": "02daeb00a488d36162019c7b1746d0993e7f139f01d5cd3c4df462e35c73ba31",
+      "sha256": "bb83900083ed5afd7fd593180e255edb11fba613618d6100f673a2787865fbfe",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "cyime.animation.space-voice-lock-and-bottom-lift-charge": {
       "code": "9816",
       "path": "projects/cyime/animations/space-voice-lock-and-bottom-lift-charge/preview/demo.html",
-      "sha256": "73ba9392237db25b349dd860ec3564a09608148283cfd18b4139e4346b39a635",
+      "sha256": "af7179437f23b407324018ec0b568990f11ea5ad43d72315b16f53476d43143a",
       "scope": "空格双锁浮出、磁吸闪环与 1000 ms 底栏蓄力",
       "passed": true
     },
     "cyime.animation.candidate-rubberband-and-panel-curtain": {
       "code": "9817",
       "path": "projects/cyime/components/adaptive-candidate-bar/examples/demo.html",
-      "sha256": "dbb0c66d6dbba04ecea53a47889cf4efd65d51a19a850cb8bf4b0316db7405c4",
+      "sha256": "38a1297be2eee99ef67fe82386bce2ba0f986df577dabac6847b8d0995758039",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "token-monitor.component.edge-dock-rail-and-card": {
       "code": "9601",
       "path": "projects/token-monitor/components/edge-dock-rail-and-card/examples/demo.html",
-      "sha256": "c3d6acb96e71d869604a852ff9ea72a0c6d726a21c6a8f60265ae5e5fc927c72",
+      "sha256": "3ad1a51b963c9417723df1b8ba35a2ec321648a72e9d3361b07099c0d1838b65",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "token-monitor.component.macos-notch-panel": {
       "code": "9602",
       "path": "projects/token-monitor/components/macos-notch-panel/examples/demo.html",
-      "sha256": "6c53c4175dfb35b824fb6a24a77509737f6b7ca49f0925f5f65d6ef496d23611",
+      "sha256": "13cae148773a15a0e4cfd4ebaa0523c7136b1f635ad24bb872551ae1575208f9",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "token-monitor.component.accessible-searchable-select": {
       "code": "9603",
       "path": "projects/token-monitor/components/accessible-searchable-select/examples/demo.html",
-      "sha256": "6655a2c2c5d9ecb3ee5fc2a7b168cad65884e3f5467d9de6fb0b04d19c100df7",
+      "sha256": "bb851ef63ef2ddb322a49a883d72983b3b54897f5cd222532ee58763d5728122",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "token-monitor.component.live-token-rate-card": {
       "code": "9604",
       "path": "projects/token-monitor/components/live-token-rate-card/examples/demo.html",
-      "sha256": "c1b0ae4f9c03f10a6a1575b16c0f9201d56265d727417553b12e4d428d0ec4fd",
+      "sha256": "aceb60e73f17d04d1ddeccc1a58e7ab18657253c8e81d334ec18103a5b2bb45f",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "token-monitor.component.top-layer-overlay-scrollbar": {
       "code": "9605",
       "path": "projects/token-monitor/components/top-layer-overlay-scrollbar/examples/demo.html",
-      "sha256": "f51e45d9a8809f6c24b4b9ff3212cf652f506382e797ebee16ffa6e015d7b2c4",
+      "sha256": "13f8be7ab17f7d882fc23b998c1deba07fca42fe7c23d92b9042a06a1cffe981",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "token-monitor.component.scoped-svg-content-blur": {
       "code": "9606",
       "path": "projects/token-monitor/components/scoped-svg-content-blur/examples/demo.html",
-      "sha256": "c5bb64b0d8e6cfdf378f96a24ef1e56fd9be75b8ffad767ff66572dfa3fae1d1",
+      "sha256": "bd5e89ab6c09de39e8f5fd860cc69551041f64512acec2adcff55fa5238e482d",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "token-monitor.animation.numeric-glyph-roll": {
       "code": "9911",
       "path": "projects/token-monitor/animations/numeric-glyph-roll/preview/demo.html",
-      "sha256": "ee2406cf9c68c2fc42ae6f707a29edbd8fcc77a6b95231f16c24ede220af12c2",
+      "sha256": "cd6759c1789edf6d41b6d3891506de5a727db840cc37f8ecc0e964ee207438b7",
       "scope": "四通道物理滚轮与 420 ms 缓出计数切换",
       "passed": true
     },
     "token-monitor.animation.notch-spring-morph": {
       "code": "9912",
       "path": "projects/token-monitor/components/macos-notch-panel/examples/demo.html",
-      "sha256": "6c53c4175dfb35b824fb6a24a77509737f6b7ca49f0925f5f65d6ef496d23611",
+      "sha256": "13cae148773a15a0e4cfd4ebaa0523c7136b1f635ad24bb872551ae1575208f9",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "token-monitor.animation.edge-dock-card-spring": {
       "code": "9913",
       "path": "projects/token-monitor/components/edge-dock-rail-and-card/examples/demo.html",
-      "sha256": "c3d6acb96e71d869604a852ff9ea72a0c6d726a21c6a8f60265ae5e5fc927c72",
+      "sha256": "3ad1a51b963c9417723df1b8ba35a2ec321648a72e9d3361b07099c0d1838b65",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "token-monitor.animation.breakdown-flip-reorder": {
       "code": "9914",
       "path": "projects/token-monitor/animations/breakdown-flip-reorder/preview/demo.html",
-      "sha256": "f11f92704a20bf0c77a5e176fa88cbc2ac4dd2497b5b55d2fb076edeb80d4b4f",
+      "sha256": "46e130ceaeba34ec8c217f86c978cf81daaaa98a28985cbbb4055233b1e443bf",
       "scope": "280 ms FLIP 排名重排与 240 ms 错峰入场",
       "passed": true
     },
     "token-monitor.animation.topology-waveguide-pulse": {
       "code": "9915",
       "path": "projects/token-monitor/animations/topology-waveguide-pulse/preview/demo.html",
-      "sha256": "50e84c7b29f263002801fe344b3ac392e6dd41c5830591474839c3433b0c14b5",
+      "sha256": "5c923acbfe17cd5d22714db688e1a96094e8ea81e9d12906fb3cf74eb7f7c338",
       "scope": "2.9 s 拓扑波导光束暂停与恢复",
       "passed": true
     },
     "token-monitor.animation.live-rate-sparkline-morph": {
       "code": "9916",
       "path": "projects/token-monitor/components/live-token-rate-card/examples/demo.html",
-      "sha256": "c1b0ae4f9c03f10a6a1575b16c0f9201d56265d727417553b12e4d428d0ec4fd",
+      "sha256": "aceb60e73f17d04d1ddeccc1a58e7ab18657253c8e81d334ec18103a5b2bb45f",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "token-monitor.animation.hover-overflow-marquee": {
       "code": "9917",
       "path": "projects/token-monitor/animations/hover-overflow-marquee/preview/demo.html",
-      "sha256": "59aad6d04711e25a7dfbcb304357627a49d3f7355a36a0c2efd312e9064dd602",
+      "sha256": "8e86f59b571de704f19b65ddb88bd548fbf0120733bd3ef111da42788233e76a",
       "scope": "240 ms 延迟起动、100 px/s 恒速左移与立即复位",
       "passed": true
     }

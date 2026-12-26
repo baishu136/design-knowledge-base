@@ -101,31 +101,210 @@ NATIVE_QT_TABS = {
     'ghost-downloader-3.component.dual-mode-task-draft-dialog': 'editable-label-underline',
     'ghost-downloader-3.component.range-trim-slider': 'segmented-progress-easing',
 }
-OPTICAL_SLUGS = {
-    'foil-loader','inner-gamer','liquid-glass-material-keycap','keycap-hermite-press-glow',
-    'key-gap-light-network-pulse','scoped-svg-content-blur','topology-waveguide-pulse','text-shimmer',
+
+# 按 UI 控件类型全量精确分类（13 类，覆盖全部 154 项，对标 Uiverse.io 左侧控件目录）
+CONTROL_CATEGORIES = [
+    '按键',
+    '开关',
+    '复选与单选',
+    '下拉与菜单',
+    '卡片',
+    '输入框与键盘',
+    '滑块与旋钮',
+    '加载与进度',
+    '弹窗与面板',
+    '提示与通知',
+    '导航与布局',
+    '列表与滚动',
+    '文本与视觉',
+]
+
+CATEGORY_MAP = {
+    # 1. 按键 (Buttons)
+    'cherry-studio-app.component.button': '按键',
+    'cherry-studio.component.button': '按键',
+    'droiddeck.component.primary-button': '按键',
+    'droiddeck.animation.button-press': '按键',
+    'droiddeck.animation.launch-flood': '按键',
+    'lilt.component.button': '按键',
+    'lilt.animation.cursor-press': '按键',
+    'lilt.animation.hold-confirm': '按键',
+    'lilt.animation.busy-result': '按键',
+    'mihon.animation.button-elevation': '按键',
+    'uiverse-galaxy.component.pushable-3d-button': '按键',
+    'uiverse-galaxy.animation.pushable-depth-press': '按键',
+    'ui-moments.component.hold-confirm': '按键',
+    'ui-moments.animation.hold-tremble-confirm': '按键',
+    'ui-moments.animation.like-burst-feedback': '按键',
+    'ghost-downloader-3.animation.install-button-spinner': '按键',
+    'cherry-studio-app.animation.icon-swap': '按键',
+
+    # 2. 开关 (Switches)
+    'cherry-studio-app.component.switch': '开关',
+    'uiverse-galaxy.component.bubble-icon-toggle': '开关',
+    'uiverse-galaxy.animation.bubble-toggle-overshoot': '开关',
+    'ui-moments.component.ink-switch': '开关',
+    'ui-moments.animation.ink-bleed-switch': '开关',
+    'lilt.component.toggles': '开关',
+
+    # 3. 复选与单选 (Checkboxes & Radios)
+    'uiverse-galaxy.component.svg-ripple-checkbox': '复选与单选',
+    'uiverse-galaxy.animation.checkbox-stroke-ripple': '复选与单选',
+    'lilt.component.checkbox': '复选与单选',
+    'lilt.component.radio': '复选与单选',
+    'lilt.animation.mark-fill': '复选与单选',
+    'lilt.component.chip': '复选与单选',
+    'lilt.component.choice': '复选与单选',
+    'lilt.animation.chip-fill': '复选与单选',
+
+    # 4. 下拉与菜单 (Dropdowns & Menus)
+    'cherry-studio-app.component.menu': '下拉与菜单',
+    'cherry-studio-app.animation.menu-panel': '下拉与菜单',
+    'cherry-studio.animation.selector-shell': '下拉与菜单',
+    'droiddeck.animation.step-out': '下拉与菜单',
+    'lilt.component.select': '下拉与菜单',
+    'token-monitor.component.accessible-searchable-select': '下拉与菜单',
+    'ui-moments.component.radial-menu': '下拉与菜单',
+    'smooth-option-switcher.component.billing-menu': '下拉与菜单',
+    'smooth-option-switcher.component.plan-switcher': '下拉与菜单',
+    'smooth-option-switcher.animation.billing-glide': '下拉与菜单',
+    'smooth-option-switcher.animation.primary-glide': '下拉与菜单',
+    'smooth-option-switcher.animation.submenu-expand': '下拉与菜单',
+
+    # 5. 卡片 (Cards)
+    'uiverse-galaxy.component.flip-3d-card': '卡片',
+    'uiverse-galaxy.animation.card-3d-y-flip': '卡片',
+    'droiddeck.component.card-detail-host': '卡片',
+    'droiddeck.animation.page-flood': '卡片',
+    'ghost-downloader-3.component.task-card': '卡片',
+    'token-monitor.component.live-token-rate-card': '卡片',
+    'token-monitor.animation.live-rate-sparkline-morph': '卡片',
+    'mihon.component.collapsible-box': '卡片',
+    'mihon.animation.notes-reflow': '卡片',
+    'ghost-downloader-3.component.collapsible-setting-group-nav': '卡片',
+    'ghost-downloader-3.animation.setting-group-collapse': '卡片',
+
+    # 6. 输入框与键盘 (Inputs & Keyboards)
+    'uiverse-galaxy.component.wave-label-input': '输入框与键盘',
+    'uiverse-galaxy.animation.wave-label-underline-reveal': '输入框与键盘',
+    'cherry-studio.animation.composer-dock': '输入框与键盘',
+    'cherry-studio.animation.search-reveal': '输入框与键盘',
+    'lilt.component.input': '输入框与键盘',
+    'lilt.component.keyboard': '输入框与键盘',
+    'ghost-downloader-3.animation.editable-label-underline': '输入框与键盘',
+    'cyime.component.tri-state-floating-keyboard-container': '输入框与键盘',
+    'cyime.animation.floating-lock-sweep-and-nudge': '输入框与键盘',
+    'cyime.component.key-choice-bubble-overlay': '输入框与键盘',
+    'cyime.animation.choice-bubble-spring-reveal-and-highlight': '输入框与键盘',
+    'cyime.component.adaptive-candidate-bar': '输入框与键盘',
+    'cyime.animation.candidate-rubberband-and-panel-curtain': '输入框与键盘',
+    'cyime.component.liquid-glass-material-keycap': '输入框与键盘',
+    'cyime.component.dual-ink-handwriting-canvas': '输入框与键盘',
+    'cyime.animation.keycap-hermite-press-glow': '输入框与键盘',
+    'cyime.animation.key-gap-light-network-pulse': '输入框与键盘',
+    'cyime.animation.split-keyboard-join-spring': '输入框与键盘',
+    'cyime.animation.space-voice-lock-and-bottom-lift-charge': '输入框与键盘',
+
+    # 7. 滑块与旋钮 (Sliders & Dials)
+    'cherry-studio-app.animation.effort-slider': '滑块与旋钮',
+    'ui-moments.component.detent-dial': '滑块与旋钮',
+    'ui-moments.animation.detent-spring-dial': '滑块与旋钮',
+    'ui-moments.component.notch-slider': '滑块与旋钮',
+    'ui-moments.component.odometer-stepper': '滑块与旋钮',
+    'ui-moments.animation.odometer-digit-roll': '滑块与旋钮',
+    'ui-moments.animation.swipe-velocity-confirm': '滑块与旋钮',
+    'ghost-downloader-3.component.range-trim-slider': '滑块与旋钮',
+
+    # 8. 加载与进度 (Loaders & Progress)
+    'cherry-studio-app.animation.foil-loader': '加载与进度',
+    'cherry-studio-app.animation.avatar-quota': '加载与进度',
+    'mihon.component.combined-progress': '加载与进度',
+    'mihon.animation.combined-progress': '加载与进度',
+    'droiddeck.animation.logo-throbber': '加载与进度',
+    'uiverse-galaxy.animation.dual-block-chase-loader': '加载与进度',
+    'ui-moments.animation.paper-fold-loader': '加载与进度',
+    'ghost-downloader-3.component.segmented-progress-bar': '加载与进度',
+    'ghost-downloader-3.animation.segmented-progress-easing': '加载与进度',
+    'ghost-downloader-3.animation.progress-toast-fill': '加载与进度',
+
+    # 9. 弹窗与面板 (Dialogs & Sheets)
+    'cherry-studio-app.component.bottom-sheet': '弹窗与面板',
+    'cherry-studio-app.animation.native-bottom-sheet': '弹窗与面板',
+    'mihon.component.adaptive-sheet': '弹窗与面板',
+    'mihon.animation.adaptive-sheet': '弹窗与面板',
+    'cherry-studio.component.dialog': '弹窗与面板',
+    'cherry-studio.animation.dialog': '弹窗与面板',
+    'droiddeck.component.lift-hero': '弹窗与面板',
+    'droiddeck.animation.lift-sheet': '弹窗与面板',
+    'lilt.component.dialog': '弹窗与面板',
+    'lilt.animation.dialog-drop': '弹窗与面板',
+    'lilt.component.drawer': '弹窗与面板',
+    'lilt.animation.drawer-slide': '弹窗与面板',
+    'ghost-downloader-3.component.dual-mode-task-draft-dialog': '弹窗与面板',
+    'token-monitor.component.macos-notch-panel': '弹窗与面板',
+    'token-monitor.animation.notch-spring-morph': '弹窗与面板',
+    'token-monitor.component.scoped-svg-content-blur': '弹窗与面板',
+
+    # 10. 提示与通知 (Tooltips & Toasts)
+    'uiverse-galaxy.component.elastic-popup-tooltip': '提示与通知',
+    'uiverse-galaxy.animation.tooltip-elastic-popup': '提示与通知',
+    'ghost-downloader-3.component.acrylic-popup-stack': '提示与通知',
+    'ghost-downloader-3.animation.popup-slide-stack': '提示与通知',
+    'lilt.component.toast': '提示与通知',
+    'lilt.animation.toast-slide': '提示与通知',
+    'cyime.component.realtime-caption-bar-and-ribbon': '提示与通知',
+
+    # 11. 导航与布局 (Navigation & Layout)
+    'cherry-studio-app.component.sidebar-column': '导航与布局',
+    'cherry-studio.component.resource-pane': '导航与布局',
+    'cherry-studio.animation.resource-pane': '导航与布局',
+    'cherry-studio.component.sidebar-width-policy': '导航与布局',
+    'mihon.component.two-panel': '导航与布局',
+    'mihon.animation.reader-bars': '导航与布局',
+    'mihon.animation.shared-axis-navigation': '导航与布局',
+    'mihon.animation.predictive-back': '导航与布局',
+    'droiddeck.component.launcher-layout': '导航与布局',
+    'droiddeck.component.tab-strip': '导航与布局',
+    'droiddeck.component.focus-host': '导航与布局',
+    'droiddeck.animation.focus-glide': '导航与布局',
+    'droiddeck.animation.chip-glide': '导航与布局',
+    'droiddeck.animation.session-activity': '导航与布局',
+    'lilt.animation.page-stack': '导航与布局',
+    'token-monitor.component.edge-dock-rail-and-card': '导航与布局',
+    'token-monitor.animation.edge-dock-card-spring': '导航与布局',
+
+    # 12. 列表与滚动 (Lists & Scrolling)
+    'lilt.component.list': '列表与滚动',
+    'lilt.component.list-item': '列表与滚动',
+    'lilt.component.scroll': '列表与滚动',
+    'lilt.animation.cursor-glide': '列表与滚动',
+    'lilt.animation.cursor-leap': '列表与滚动',
+    'lilt.animation.scroll-wave': '列表与滚动',
+    'lilt.animation.drag-fling': '列表与滚动',
+    'cherry-studio.animation.smooth-scroll': '列表与滚动',
+    'mihon.animation.fast-scroller': '列表与滚动',
+    'token-monitor.component.top-layer-overlay-scrollbar': '列表与滚动',
+    'token-monitor.animation.breakdown-flip-reorder': '列表与滚动',
+
+    # 13. 文本与视觉 (Text & Visuals)
+    'cherry-studio.animation.text-shimmer': '文本与视觉',
+    'cherry-studio.animation.heatmap-entry': '文本与视觉',
+    'cherry-studio-app.animation.rotating-text': '文本与视觉',
+    'cherry-studio-app.animation.image-zoom': '文本与视觉',
+    'droiddeck.component.color-picker': '文本与视觉',
+    'droiddeck.animation.inner-gamer': '文本与视觉',
+    'lilt.component.label': '文本与视觉',
+    'lilt.animation.marquee': '文本与视觉',
+    'ui-moments.animation.jelly-directional-stretch': '文本与视觉',
+    'token-monitor.animation.numeric-glyph-roll': '文本与视觉',
+    'token-monitor.animation.topology-waveguide-pulse': '文本与视觉',
+    'token-monitor.animation.hover-overflow-marquee': '文本与视觉',
 }
-LOADER_SLUGS = {
-    'combined-progress','avatar-quota','logo-throbber','dual-block-chase-loader','paper-fold-loader',
-    'segmented-progress-bar','segmented-progress-easing','install-button-spinner','progress-toast-fill',
-    'live-token-rate-card','live-rate-sparkline-morph','heatmap-entry','busy-result',
-}
-SPRING_SLUGS = {
-    'focus-host','focus-glide','chip-glide','launch-flood','page-flood','card-detail-host','lift-hero','lift-sheet',
-    'rotating-text','icon-swap','detent-dial','detent-spring-dial','jelly-directional-stretch','swipe-velocity-confirm',
-    'like-burst-feedback','odometer-stepper','odometer-digit-roll','split-keyboard-join-spring','macos-notch-panel',
-    'notch-spring-morph','edge-dock-rail-and-card','edge-dock-card-spring','numeric-glyph-roll','breakdown-flip-reorder',
-    'cursor-glide','cursor-press','cursor-leap','scroll-wave','drag-fling',
-}
-OVERLAY_SLUGS = {
-    'bottom-sheet','native-bottom-sheet','menu','menu-panel','sidebar-column','adaptive-sheet','reader-bars',
-    'predictive-back','shared-axis-navigation','dialog','resource-pane','selector-shell','composer-dock',
-    'search-reveal','step-out','session-activity','acrylic-popup-stack','popup-slide-stack','dual-mode-task-draft-dialog',
-    'tri-state-floating-keyboard-container','floating-lock-sweep-and-nudge','key-choice-bubble-overlay',
-    'choice-bubble-spring-reveal-and-highlight','adaptive-candidate-bar','candidate-rubberband-and-panel-curtain',
-    'space-voice-lock-and-bottom-lift-charge','realtime-caption-bar-and-ribbon','radial-menu','drawer','drawer-slide',
-    'dialog-drop','toast','toast-slide','page-stack','select','keyboard',
-}
+
+if set(CATEGORY_MAP) != set(CODES):
+    missing = set(CODES) - set(CATEGORY_MAP)
+    extra = set(CATEGORY_MAP) - set(CODES)
+    raise ValueError(f'Category map mismatch: missing={missing}, extra={extra}')
 
 
 def classify_entry(key, pid, slug):
@@ -137,19 +316,7 @@ def classify_entry(key, pid, slug):
         engine = 'web-native'
 
     stage = 'dark' if (pid in ('droiddeck', 'lilt') or key in DARK_STAGE_IDS) else 'light'
-
-    if pid == 'lilt':
-        cat = '嵌入式 OLED'
-    elif slug in OPTICAL_SLUGS:
-        cat = '光学与着色器'
-    elif slug in LOADER_SLUGS:
-        cat = '加载与进度'
-    elif slug in SPRING_SLUGS:
-        cat = '弹簧与物理'
-    elif slug in OVERLAY_SLUGS:
-        cat = '浮层与手势'
-    else:
-        cat = '控件与微交互'
+    cat = CATEGORY_MAP[key]
 
     native = None
     if key in NATIVE_QT_TABS:

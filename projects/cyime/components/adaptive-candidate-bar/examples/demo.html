@@ -119,6 +119,32 @@ html.is-embed.has-custom-bg .stage{background:transparent!important}
 html.is-embed main>.tools{margin-top:12px}
 html.is-embed #status{margin-top:10px;padding:4px 10px;border-radius:999px;background:rgba(15,15,18,.78);color:#e5e7eb}
 
+/* 预览画廊卡片内直接交互的自适应微舞台模式 (window.name === 'uiverse-card') */
+html.is-card,html.is-card body{height:100%;overflow:hidden;background:transparent}
+html.is-card body{display:grid;place-items:center}
+html.is-card main{
+  width:420px;max-width:none;min-height:0;margin:0;padding:10px 12px;
+  align-items:center;justify-content:center;transform-origin:center center;
+}
+html.is-card main>header,html.is-card main>details{display:none!important}
+html.is-card .stage{
+  width:100%;min-height:0;padding:12px;border:0;border-radius:14px;background:transparent;
+}
+html.is-card main>.tools{margin-top:6px;gap:6px;flex-wrap:wrap}
+html.is-card main>.tools label:has(input[type=checkbox]){display:none}
+html.is-card main>.tools:not(:has(button,select,input[type=range],input[type=search],input[type=text])){display:none}
+html.is-card main>.tools button,html.is-card main>.tools select{min-height:26px;padding:3px 9px;font-size:11.5px;border-radius:7px}
+html.is-card main>.tools label{min-height:26px;padding:2px 8px;font-size:11px;border-radius:7px}
+html.is-card #status{
+  position:fixed;left:8px;bottom:8px;margin:0;z-index:40;
+  padding:2.5px 9px;border-radius:999px;background:rgba(12,12,16,.84);color:#e5e7eb;
+  border:1px solid rgba(255,255,255,.12);font-size:10.5px;white-space:nowrap;
+  max-width:calc(100vw - 96px);overflow:hidden;text-overflow:ellipsis;
+  pointer-events:none;opacity:0;transition:opacity 180ms ease;
+}
+html.is-card #status.toast-on{opacity:1}
+html.is-card dialog{padding:14px;font-size:12.5px;max-width:calc(100vw - 14px);max-height:calc(100dvh - 14px)}
+
 @media(max-width:550px){
   main{width:calc(100% - 20px);padding-block:12px}
   .stage{padding:12px}
@@ -194,10 +220,34 @@ html.is-embed #status{margin-top:10px;padding:4px 10px;border-radius:999px;backg
 </main>
 <script>
 'use strict';
-if(window.name==='uiverse-stage'||location.search.includes('embed=1'))document.documentElement.classList.add('is-embed');
+const __isCard=window.name==='uiverse-card'||location.search.includes('card=1');
+if(__isCard)document.documentElement.classList.add('is-card');
+else if(window.name==='uiverse-stage'||location.search.includes('embed=1'))document.documentElement.classList.add('is-embed');
 const $=selector=>document.querySelector(selector);
 const all=selector=>Array.from(document.querySelectorAll(selector));
-const say=text=>$('#status').textContent=text;
+let __toastTimer=0,__cardBooted=false;
+const say=text=>{
+  const out=$('#status');out.textContent=text;
+  if(__isCard&&__cardBooted&&text){
+    out.classList.add('toast-on');clearTimeout(__toastTimer);
+    __toastTimer=setTimeout(()=>out.classList.remove('toast-on'),1500);
+  }
+};
+if(__isCard){
+  let __lastScale='';
+  const fitCard=()=>{
+    const m=document.querySelector('main');if(!m)return;
+    const vw=Math.max(180,innerWidth-8),vh=Math.max(150,innerHeight-8);
+    const mw=Math.max(m.scrollWidth,m.offsetWidth,1),mh=Math.max(m.scrollHeight,m.offsetHeight,1);
+    const k=Math.min(1,vw/mw,vh/mh);
+    const next=k<0.992?'scale('+k.toFixed(4)+')':'none';
+    if(next!==__lastScale){__lastScale=next;m.style.transform=next}
+  };
+  fitCard();
+  addEventListener('resize',fitCard);
+  addEventListener('load',()=>{fitCard();__cardBooted=true});
+  if(typeof ResizeObserver!=='undefined')new ResizeObserver(()=>requestAnimationFrame(fitCard)).observe(document.documentElement);
+}
 const clamp=(n,a,b)=>Math.max(a,Math.min(n,b));
 const motion=matchMedia('(prefers-reduced-motion: reduce)');
 let __speed=1;

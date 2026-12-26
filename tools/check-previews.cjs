@@ -146,16 +146,33 @@ async function exercise(page,id){
     const home=url('previews/index.html');
     const fits=async tab=>assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Page overflow');
     await page.goto(home);
+    await page.bringToFront();
     const projects=[...new Set(data.map(e=>e.project))];
     assert.equal(await page.locator('.project').count(),projects.length);
     assert.equal(data.length,Object.keys(codes).length);assert.equal(new Set(data.map(e=>e.code)).size,data.length);
-    // Verify Uiverse-style engine filter chips and type tabs
+    // Verify ZERO GIF images on the gallery and direct live interaction inside gallery cards
+    assert.equal(await page.locator('img').count(),0,'Gallery should render live interactive cards without GIFs');
+    const switchCardFrame=page.locator('.el-card:has([data-code="8101"]) iframe.card-live.ready');
+    await switchCardFrame.waitFor({state:'visible'});
+    const switchInner=page.frameLocator('.el-card:has([data-code="8101"]) iframe.card-live.ready');
+    await switchInner.locator('#sw').click();
+    assert.equal(await switchInner.locator('#sw').getAttribute('aria-checked'),'true');
+    // Verify control-type category sidebar filtering (按键, 开关, 下拉与菜单, 卡片)
+    for(const cat of ['按键','开关','下拉与菜单','卡片']){
+      await page.click('#sb-cats [data-cat="'+cat+'"]');
+      const expected=data.filter(e=>e.cat===cat).length;
+      await page.waitForFunction(n=>document.querySelectorAll('.demo').length===n,expected);
+    }
+    await page.click('#sb-cats [data-cat="全部"]');
+    await page.waitForFunction(n=>document.querySelectorAll('.demo').length===n,data.length);
+    // Verify Uiverse-style engine filter chips
     await page.click('#engine-chips [data-engine="webgl2"]');
     const glCount=data.filter(e=>e.engine==='webgl2').length;
     assert.equal(await page.locator('.demo').count(),glCount);
     await page.click('#engine-chips [data-engine="native-qt"]');
     assert.equal(await page.locator('.demo').count(),data.filter(e=>e.native).length);
     await page.click('#engine-chips [data-engine="all"]');
+    await demo.bringToFront();
     for(const pid of projects){
       await page.locator('.project[href="#'+pid+'"]').click();
       const group=data.filter(e=>e.project===pid);
