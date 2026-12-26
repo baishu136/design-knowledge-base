@@ -42,7 +42,7 @@
       "scanned_text_files": 1188,
       "discovery_hits": 202,
       "components": 4,
-      "animations": 8,
+      "animations": 10,
       "original_app_runtime": false
     },
     "design_features": "以书库与沉浸阅读为中心：Material 语义配色、多套主题和 AMOLED 覆盖；内容密集的列表/网格与可隐藏阅读工具栏共存。阅读器仍包含 Android View 路径，不能将项目整体视为纯 Compose。",
@@ -114,7 +114,7 @@
       "scanned_text_files": 3703,
       "discovery_hits": 534,
       "components": 5,
-      "animations": 8,
+      "animations": 10,
       "original_app_runtime": false
     },
     "design_features": "移动端中性优先、绿色动作强调、红色仅作品牌；移动自有Vercel/Geist Token，并不继续镜像桌面数值。CherryUI统一跨平台组件外壳，局部原生适配和可中断动效。",
@@ -186,7 +186,7 @@
       "scanned_text_files": 9949,
       "discovery_hits": 1130,
       "components": 4,
-      "animations": 8,
+      "animations": 10,
       "original_app_runtime": false
     },
     "design_features": "内容优先的多栏AI工作台：中性应用外壳、表面色分层、可调整导航与资源栏；共享Shadcn语义桥接内部cs-* providers，支持运行时主题输入。",
@@ -260,7 +260,7 @@
       "scanned_text_files": 2112,
       "discovery_hits": 1458,
       "components": 7,
-      "animations": 10,
+      "animations": 14,
       "original_app_runtime": false
     },
     "design_features": "面向触摸、鼠标与手柄焦点的游戏启动器：深色分层底、双强调色渐变、可滑移焦点环、按钮原点扩张与场景升降面板；另有White Red浅色、True Black和动态RGB主题。分析对象为Android启动器UI，不将所承载的Steam/KDE桌面认作自身组件。",
@@ -515,7 +515,7 @@
       "scanned_text_files": 3803,
       "discovery_hits": 14086,
       "components": 6,
-      "animations": 7,
+      "animations": 9,
       "original_app_runtime": false
     },
     "design_features": "社区开源纯声明式 UI 片段归档库：涵盖 11 类共 3,802 份无 JS 单文件 HTML/CSS/Tailwind 控件与加载器。无全局统一 Token 或主题框架，核心价值在于纯 CSS 状态机、局部自定义属性封装与高频视觉材质/微交互惯用法。",
@@ -599,7 +599,7 @@
       "scanned_text_files": 122,
       "discovery_hits": 369,
       "components": 6,
-      "animations": 8,
+      "animations": 13,
       "original_app_runtime": false
     },
     "design_features": "无彩极简交互 UI 与动效图鉴：由观默（Guanmo）维护，原创核心含 36 款零依赖触觉控件、18 款参数化纯 CSS 加载器与共享解析阻尼弹簧/手势容错引擎；另附 Fluent UI 与 Meta Astryx 第三方集成示例（不归入原创设计语言）。",
@@ -771,7 +771,7 @@
       "scanned_text_files": 2808,
       "discovery_hits": 1633,
       "components": 6,
-      "animations": 7,
+      "animations": 9,
       "original_app_runtime": false
     },
     "design_features": "基于 Rime 引擎的 Android 多形态离线中文输入法：固定/悬浮/分体三态自适应物理尺度、95%+ Compose 配受控原生覆盖层渲染管线、WCAG 4.5:1 自保玻璃与 AGSL 液态透镜材质、实测 Hermite 压弹/键缝光网与无障碍离线实时字幕。",
@@ -864,7 +864,7 @@
       "scanned_text_files": 1987,
       "discovery_hits": 1727,
       "components": 6,
-      "animations": 7,
+      "animations": 12,
       "original_app_runtime": false
     },
     "design_features": "本地优先多形态 AI Token 与成本监控桌面应用：零前端框架手工渲染，围绕主悬浮小组件、宽屏 Dashboard、贴边凹弧 Edge Dock、macOS 灵动刘海 Notch 与悬浮气泡共享去色相光学玻璃语言、tabular-nums 零抖动数字体系与闭式解析弹簧引擎。",

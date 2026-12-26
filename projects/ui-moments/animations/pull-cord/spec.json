@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "id": "ui-moments.animation.pull-cord",
+  "name": "Pull Cord 阻尼拉绳开关",
+  "project": "ui-moments",
+  "category": "gesture",
+  "effect": "向下拖拽或点击灯绳触发物理开关灯，松手后绳结沿阻尼弹簧纵向回弹并伴随微摆。",
+  "applicable": "深浅主题彩蛋开关、阅读灯控制与拟物微交互。",
+  "not_applicable": "高频批量操作表单或无障碍纯文本工具栏。",
+  "trigger": "向下拖拽越过阈值、快速轻拉或按空格切换。",
+  "start_state": {
+    "pull_px": 0,
+    "lit": false
+  },
+  "end_state": {
+    "pull_px": 0,
+    "lit": true
+  },
+  "timing": {
+    "duration_ms": null,
+    "easing": null,
+    "delay_ms": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "physics": "damped vertical spring",
+    "threshold_trigger": true
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "pull_px": 0,
+      "lit": false
+    },
+    "to": {
+      "pull_px": 0,
+      "lit": true
+    }
+  },
+  "synchronization": "SVG 路径实时连接灯座与可拖拽坠饰，超过触发距离即刻翻转明暗状态并切换辉光，松手携速度交还二阶阻尼弹簧复位。",
+  "interruption": "回弹途中再次抓住立即接管位置与速度。",
+  "gesture": null,
+  "accessibility": "支持按钮回车/空格直切与 aria-pressed 状态播报。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Vanilla ES Modules",
+    "Web Animations API",
+    "CSS Container Queries",
+    "Shadow DOM",
+    "View Transitions API"
+  ],
+  "sources": [
+    {
+      "path": "gallery/originals/color.html",
+      "symbol": "#pull-cord",
+      "line": 191,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "613916d75eb32da7b404ebb0b164bcce24461d04a2c0990dcfe79384c2447271",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/color.html#L191"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "单条 SVG 直线与轻量径向光源，零布局抖动。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "8621",
+  "display_name": "Pull Cord 阻尼拉绳开关（8621）",
+  "example_paths": [
+    "projects/ui-moments/animations/pull-cord/preview/demo.html"
+  ],
+  "related_resources": [
+    "ui-moments.example.motion-pull-cord"
+  ],
+  "preview_path": "projects/ui-moments/animations/pull-cord/preview/demo.html"
+}

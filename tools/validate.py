@@ -471,6 +471,88 @@ for pid,slug,path,rows in [
         (r'Math\.abs\(distance - motion\.from\) \* (10)\);','properties.ms_per_px')]),
     ('token-monitor','hover-overflow-marquee','src/electron/renderer/styles.css',[
         (r'mask-image: linear-gradient\(to right, #000 calc\(100% - (24)px\), transparent\);','properties.fade_mask_width_px')]),
+    # 2026-12-27 扩展批次（24 项高价值复杂动画证据绑定）
+    ('cherry-studio-app','bottom-tab-loupe-shader','packages/ui/src/components/bottom-tab-bar/bottom-tab-bar-lens-frame/bottom-tab-bar-loupe-shader.ts',[
+        (r'LOUPE_CANVAS_BLEED_X = (24)','properties.canvas_bleed_x_px')]),
+    ('cherry-studio-app','dot-matrix-loaders','packages/ui/src/components/loading/dot-matrix-square-19.tsx',[
+        (r'CYCLE_DURATION_MS = (1700)','timing.duration_ms.square19')]),
+    ('cherry-studio-app','dot-matrix-loaders','packages/ui/src/components/loading/dot-matrix-square-20.tsx',[
+        (r'CYCLE_DURATION_MS = (1600)','timing.duration_ms.square20')]),
+    ('cherry-studio-app','dot-matrix-loaders','packages/ui/src/components/loading/prism-sweep.tsx',[
+        (r'CYCLE_DURATION_MS = (1400)','timing.duration_ms.prism')]),
+    ('mihon','chapter-download-wavy','app/src/main/java/eu/kanade/presentation/manga/components/ChapterDownloadIndicator.kt',[
+        (r'INDICATOR_AMPLITUDE = (0\.6)f','properties.amplitude'),
+        (r'IndicatorWavelength = (7)\.dp','properties.wavelength_dp'),
+        (r'IndicatorSize = (26)\.dp','properties.indicator_size_dp')]),
+    ('mihon','nav-avd-morph','app/src/main/res/drawable/animated_caret_flip.xml',[
+        (r'android:duration="(300)"','timing.duration_ms.caret')]),
+    ('mihon','nav-avd-morph','app/src/main/res/drawable/animated_more_enter.xml',[
+        (r'android:duration="(83)"','timing.duration_ms.dot_hop')]),
+    ('cherry-studio','browser-cursor-spring','src/renderer/components/BrowserCursorAnimation.ts',[
+        (r'response = (0\.13)','timing.spring.response_s'),
+        (r'dampingFraction = (0\.85)','timing.spring.damping_fraction')]),
+    ('cherry-studio','painting-skeleton-reveal','src/renderer/pages/paintings/components/PaintingSkeletonSurface.tsx',[
+        (r'MAX_GRID_CELLS = (256)','properties.max_grid_cells'),
+        (r'BLINK_DURATION_MS = (2000)','timing.duration_ms.blink'),
+        (r'CELL_FADE_DURATION_MS = (600)','timing.duration_ms.fade')]),
+    ('droiddeck','frost-freeze-thaw','app/src/main/java/com/droiddeck/launcher/ui/SessionFrost.kt',[
+        (r'CRYSTALS = (34)','properties.crystals'),
+        (r'SHARDS = (46)','properties.shards'),
+        (r'FROST_CARD_SCALE = (0\.82)f','properties.card_scale')]),
+    ('droiddeck','empty-library-coin-ripple','app/src/main/java/com/droiddeck/launcher/ui/EmptyLibrary.kt',[
+        (r'RIPPLE_MS = (1250)f','timing.duration_ms.ripple'),
+        (r'IMPACT = (2200)f','timing.duration_ms.impact')]),
+    ('droiddeck','drop-sheet','app/src/main/java/com/droiddeck/launcher/ui/DropSheet.kt',[
+        (r'DROP_PIECES = (12)','properties.pieces')]),
+    ('droiddeck','flight-dot-hop','app/src/main/java/com/droiddeck/launcher/ui/SharedMotion.kt',[
+        (r'Motion\.tw\((150), easing','timing.duration_ms.collapse'),
+        (r'Motion\.tw\((300), easing','timing.duration_ms.flight')]),
+    ('uiverse-galaxy','crystal-pyramid-3d','loaders/andrew-demchenk0_orange-monkey-2.html',[
+        (r'animation: spin (4)s','timing.duration_ms',1000),
+        (r'rotateX\((-20)deg\)','properties.tilt_x_deg')]),
+    ('uiverse-galaxy','gooey-liquid-ring','loaders/fanishah_wicked-wasp-20.html',[
+        (r'stdDeviation="(7)"','properties.blur_std_dev'),
+        (r'r="(64)"','properties.radius_px'),
+        (r'stroke-dashoffset: (-403)px','properties.dashoffset_end_px')]),
+    ('ui-moments','tide-progress','gallery/originals/index.html',[
+        (r'id="(tide-progress)"',None)]),
+    ('ui-moments','leaf-tabs','gallery/originals/index.html',[
+        (r'translateZ\((14)px\)','properties.lift_z_px')]),
+    ('ui-moments','pull-cord','gallery/originals/color.html',[
+        (r'id="(pull-cord)"',None)]),
+    ('ui-moments','merge-drops','gallery/originals/visual.html',[
+        (r'stdDeviation="(7)"','properties.blur_std_dev')]),
+    ('ui-moments','elastic-string','gallery/originals/gestures.html',[
+        (r'id="(elastic-string)"',None)]),
+    ('cyime','keyboard-background-motion','app/src/main/java/com/kingzcheung/xime/ui/theme/KeyboardBackgroundMotion.kt',[
+        (r'MAX_SCALE = (1\.12)f','properties.max_scale'),
+        (r'FRAME_INTERVAL_MS = (50)L','timing.duration_ms.frame_min'),
+        (r'MAX_FRAME_INTERVAL_MS = (400)L','timing.duration_ms.frame_max'),
+        (r'RETURN_FADE_MS = (800)L','timing.duration_ms.return_fade')]),
+    ('cyime','sound-ribbon-spectrum','app/src/main/java/com/kingzcheung/xime/ui/caption/SoundRibbon.kt',[
+        (r'ATTACK = (32)f','properties.attack_rate'),
+        (r'RELEASE = (7)f','properties.release_rate'),
+        (r'POINTS = (128)','properties.points')]),
+    ('token-monitor','recap-particle-theatre','src/electron/renderer/dashboard/recap/engine.js',[
+        (r'FLIGHT_SECONDS = (1\.9)','properties.flight_seconds'),
+        (r'BLOOM_LEVELS = (6)','properties.bloom_levels'),
+        (r'RUN_ON = (8)','properties.run_on'),
+        (r'SMEAR_PARTS = (6)','properties.smear_parts')]),
+    ('token-monitor','activity-skyline-3d','src/electron/renderer/dashboard/activitySkyline3d.js',[
+        (r'MIN_PITCH = (0\.22)','properties.min_pitch'),
+        (r'MAX_PITCH = (1\.34)','properties.max_pitch'),
+        (r'MAX_H = (3\.55)','properties.max_height')]),
+    ('token-monitor','recap-invite-particle-gather','src/electron/renderer/recapInvite.js',[
+        (r'GATHER_MS = (1800)','timing.duration_ms'),
+        (r'scale = (4)','properties.sample_scale')]),
+    ('token-monitor','quota-reset-and-ghost-drain','src/electron/renderer/limits/resetMotion.js',[
+        (r'FULL_PERCENT = (99\.5)','properties.full_percent'),
+        (r'900 \+ \(Math\.abs\(to - from\) \* (7)\)','properties.duration_slope_ms_per_pct')]),
+    ('token-monitor','quota-reset-and-ghost-drain','src/electron/renderer/limits/resetAnimator.js',[
+        (r'GLOW_MS = (700)','timing.duration_ms.glow'),
+        (r'GLOW_LEAD_MS = (252)','timing.duration_ms.glow_lead')]),
+    ('token-monitor','pointer-drag-reorder-engine','src/electron/renderer/rowDragController.js',[
+        (r'DEFAULT_DRAG_THRESHOLD = (4)','properties.drag_threshold_px')]),
 ]:
     bind(pid,slug,path,rows)
 for pid in ('uiverse-galaxy','ui-moments','ghost-downloader-3','cyime','token-monitor'):
@@ -485,6 +567,9 @@ for binding in bindings:
     match=re.search(pattern,source)
     check(match is not None,'Missing numeric evidence '+pid+'/'+slug+': '+pattern)
     if not match:continue
+    if pointer is None:
+        evidence.append(dict(project=pid,animation=slug,source_commit=owner,source_path=path,line=source[:match.start(1)].count('\n')+1,pattern=pattern,spec_pointer=None,value=match.group(1)))
+        continue
     actual=load(ROOT/f'projects/{pid}/animations/{slug}/spec.json')
     for k in pointer.split('.'):actual=actual[int(k)] if isinstance(actual,list) else actual[k]
     expected=float(match.group(1))*(factor[0] if factor else 1)

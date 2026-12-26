@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "uiverse-galaxy",
+  "animation_id": "uiverse-galaxy.animation.crystal-pyramid-3d",
+  "id": "uiverse-galaxy.example.motion-crystal-pyramid-3d",
+  "name": "虹彩 3D 水晶四棱锥（7618）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "upstream_license": "MIT",
+  "scope": "暂停/继续或调速观察 4 片 clip-path 等腰三角面片折出的虹彩水晶四棱锥 4 s Y 轴自旋与底部模糊投影。",
+  "differences": "独立 Web 重写。隔离重写自 loaders/andrew-demchenk0_orange-monkey-2.html，补充 role=\"status\"、速度调节与减动静止帧。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 4 片虹彩水晶四棱锥暂停恢复",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "loaders/andrew-demchenk0_orange-monkey-2.html",
+      "symbol": "pyramid-loader",
+      "line": 26,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "a67808ad87418a3eec83a99f58f2c0c3b8c6bebba49d8d82c04f7d15a5dd6b56",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/andrew-demchenk0_orange-monkey-2.html#L26"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

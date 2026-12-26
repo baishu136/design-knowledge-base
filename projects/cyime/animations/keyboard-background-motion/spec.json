@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "id": "cyime.animation.keyboard-background-motion",
+  "name": "自适应帧率键盘背景慢速运镜",
+  "project": "cyime",
+  "category": "background",
+  "effect": "键盘壁纸在 1.0–1.12× 之间平滑放大、平移或三段轮播；依据最远角点移速自适应调整 50–400 ms 帧间隔以大幅省电。",
+  "applicable": "移动键盘皮肤、桌面常驻壁纸面板与低功耗慢运镜。",
+  "not_applicable": "需要高帧率响应的交互游戏或强信息前景无暗化遮罩。",
+  "trigger": "选择运镜模式（放大/缩小/平移/轮换），观察实时缩放、平移坐标与省电帧间隔 HUD。",
+  "start_state": {
+    "scale": 1.0,
+    "shift": 0
+  },
+  "end_state": {
+    "scale": 1.12,
+    "shift": 0.06
+  },
+  "timing": {
+    "duration_ms": {
+      "frame_min": 50,
+      "frame_max": 400,
+      "return_fade": 800
+    },
+    "easing": {
+      "name": "ease-in-out"
+    },
+    "delay_ms": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "max_scale": 1.12,
+    "max_step_px": 0.5,
+    "frame_interval_min_ms": 50,
+    "frame_interval_max_ms": 400,
+    "return_fade_ms": 800
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "scale": 1.0,
+      "shift": 0
+    },
+    "to": {
+      "scale": 1.12,
+      "shift": 0.06
+    }
+  },
+  "synchronization": "最大缩放 1.12 倍带来四周 6% 安全平移裕度；仅当最快速角点预计位移超过 0.5 px 才提交下一帧，否则把刷新间隔拉长至最高 400 ms；缩放尽头以 800 ms 淡入回起点避免倒放眩晕。",
+  "interruption": "收起键盘冻结时间累加，重新弹出无缝续播，绝不跳帧。",
+  "gesture": null,
+  "accessibility": "减动模式下锁死静止居中裁切，零后台帧调度。",
+  "dependencies": [
+    "Kotlin 2.4.20",
+    "Jetpack Compose BOM 2026.06.01",
+    "Material3",
+    "AGSL RuntimeShader (API 33+)",
+    "Android Window Blur",
+    "librime JNI",
+    "ONNX Runtime / sherpa-onnx"
+  ],
+  "sources": [
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/KeyboardBackgroundMotion.kt",
+      "symbol": "BackgroundMotionPath",
+      "line": 77,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "d9bdd0ae80b83be52f0d7fbcd1cc889b1163bb721c1c1388a2629b9bed7a66aa",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/KeyboardBackgroundMotion.kt#L77"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "自适应帧率把慢速阶段功耗降至约 1/8；示例使用本地实拍/插画图片零外链。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "GPL-3.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "9818",
+  "display_name": "自适应帧率键盘背景慢速运镜（9818）",
+  "example_paths": [
+    "projects/cyime/animations/keyboard-background-motion/preview/demo.html"
+  ],
+  "related_resources": [
+    "cyime.example.motion-keyboard-background-motion"
+  ],
+  "preview_path": "projects/cyime/animations/keyboard-background-motion/preview/demo.html"
+}

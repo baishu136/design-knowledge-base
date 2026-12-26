@@ -31,6 +31,11 @@
 - [仪表盘多设备拓扑波导光束与节点接力扫光（9915）](animations/topology-waveguide-pulse/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#9915) · [HTML 演示](animations/topology-waveguide-pulse/preview/demo.html)
 - [实时 Token 速率单调保形 SVG 路径插值与脉冲点（9916）](animations/live-rate-sparkline-morph/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#9916) · [HTML 演示](components/live-token-rate-card/examples/demo.html)
 - [恒速悬停溢出文字跑马灯与无障碍手动降级（9917）](animations/hover-overflow-marquee/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#9917) · [HTML 演示](animations/hover-overflow-marquee/preview/demo.html)
+- [GPU 粒子星云变形剧场（9918）](animations/recap-particle-theatre/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#9918) · [HTML 演示](animations/recap-particle-theatre/preview/demo.html)
+- [软 3D 熏黑水晶活跃天际线（9919）](animations/activity-skyline-3d/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#9919) · [HTML 演示](animations/activity-skyline-3d/preview/demo.html)
+- [字形六边形点阵聚拢粒子（9920）](animations/recap-invite-particle-gather/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#9920) · [HTML 演示](animations/recap-invite-particle-gather/preview/demo.html)
+- [配额同步回满与幽灵残影衰减（9921）](animations/quota-reset-and-ghost-drain/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#9921) · [HTML 演示](animations/quota-reset-and-ghost-drain/preview/demo.html)
+- [三模式指针拖拽重排引擎（9922）](animations/pointer-drag-reorder-engine/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#9922) · [HTML 演示](animations/pointer-drag-reorder-engine/preview/demo.html)
 
 ## 完成边界
 

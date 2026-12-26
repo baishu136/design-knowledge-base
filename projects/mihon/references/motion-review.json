@@ -148,6 +148,45 @@
         }
       ],
       "review": "初次显示没有淡入。更新时先换内容再从透明淡入，同时改变占位高度。"
+    },
+    {
+      "code": "2619",
+      "id": "mihon.animation.chapter-download-wavy",
+      "source_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "added": true,
+      "files": [
+        {
+          "path": "app/src/main/java/eu/kanade/presentation/manga/components/ChapterDownloadIndicator.kt",
+          "source_sha256": "7542b2941d9761a0bc97d3cc9ed82dc2fef8a1d6b87cd3b7f7c913587539c152",
+          "review_sha256": "7542b2941d9761a0bc97d3cc9ed82dc2fef8a1d6b87cd3b7f7c913587539c152",
+          "status": "supplement",
+          "reviewed_url": "https://github.com/mihonapp/mihon/blob/2cf5477dd03632af1ba30b5a1a5da0dfaedb8637/app/src/main/java/eu/kanade/presentation/manga/components/ChapterDownloadIndicator.kt"
+        }
+      ],
+      "review": "用同一圆环振幅零额外图标区分状态：排队态振幅 0（静止细环）、下载态振幅 0.6f（7 dp 波长波动），并支持确定进度与完成勾/重试四态切换。"
+    },
+    {
+      "code": "2620",
+      "id": "mihon.animation.nav-avd-morph",
+      "source_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "added": true,
+      "files": [
+        {
+          "path": "app/src/main/res/drawable/animated_caret_flip.xml",
+          "source_sha256": "528f819e86838b6727458e9907a3e1f1d700654b3a5b6b709a4636c75fc6cbd4",
+          "review_sha256": "528f819e86838b6727458e9907a3e1f1d700654b3a5b6b709a4636c75fc6cbd4",
+          "status": "supplement",
+          "reviewed_url": "https://github.com/mihonapp/mihon/blob/2cf5477dd03632af1ba30b5a1a5da0dfaedb8637/app/src/main/res/drawable/animated_caret_flip.xml"
+        },
+        {
+          "path": "app/src/main/res/drawable/animated_more_enter.xml",
+          "source_sha256": "9aff8a9d49efebf0c1accd7a082ed9e7558e040202a8afd872e41e161e9e102d",
+          "review_sha256": "9aff8a9d49efebf0c1accd7a082ed9e7558e040202a8afd872e41e161e9e102d",
+          "status": "supplement",
+          "reviewed_url": "https://github.com/mihonapp/mihon/blob/2cf5477dd03632af1ba30b5a1a5da0dfaedb8637/app/src/main/res/drawable/animated_more_enter.xml"
+        }
+      ],
+      "review": "聚合三枚经典矢量动画：两段圆头胶囊反向旋转 ±45° 的 300 ms 折叠箭头、67 ms 阶梯错峰蓄力跳动的三圆点以及 300/600 ms 双轨过冲旋转导航图标。"
     }
   ],
   "candidates": [

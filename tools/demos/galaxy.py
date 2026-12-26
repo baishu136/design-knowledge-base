@@ -137,13 +137,13 @@ def register(add):
         .field-box{display:grid;place-items:center;gap:18px;padding-block:34px 24px}
         .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
         .wave-group{position:relative;width:min(100%,240px)}
-        .w-input{font-size:16px;padding:10px 10px 10px 5px;display:block;width:100%;border:none;border-bottom:1px solid #515151;background:transparent;border-radius:0;color:var(--ink)}
-        .w-input:focus{outline:none}.w-input:focus-visible{box-shadow:0 2px 0 0 #5264ae44}
-        .w-label{color:#767676;font-size:18px;font-weight:400;position:absolute;pointer-events:none;left:5px;top:10px;display:flex}
+        .w-input{font-size:16px;padding:10px 10px 10px 5px;display:block;width:100%;border:none;border-bottom:1px solid #596076;background:transparent;border-radius:0;color:var(--ink)}
+        .w-input:focus{outline:none}.w-input:focus-visible{box-shadow:0 2px 0 0 #818cf844}
+        .w-label{color:#9aa3b5;font-size:18px;font-weight:400;position:absolute;pointer-events:none;left:5px;top:10px;display:flex}
         .w-char{transition:transform 200ms ease,font-size 200ms ease,color 200ms ease;transition-delay:calc(var(--i) * 50ms)}
-        .w-input:focus ~ .w-label .w-char,.w-input:not(:placeholder-shown) ~ .w-label .w-char{transform:translateY(-20px);font-size:14px;color:#5264ae}
+        .w-input:focus ~ .w-label .w-char,.w-input:not(:placeholder-shown) ~ .w-label .w-char{transform:translateY(-20px);font-size:14px;color:#a5b4fc}
         .w-bar{position:relative;display:block;width:100%}
-        .w-bar::before,.w-bar::after{content:"";height:2px;width:0;bottom:1px;position:absolute;background:#5264ae;transition:width 200ms ease}
+        .w-bar::before,.w-bar::after{content:"";height:2px;width:0;bottom:1px;position:absolute;background:#818cf8;transition:width 200ms ease}
         .w-bar::before{left:50%}.w-bar::after{right:50%}
         .w-input:focus ~ .w-bar::before,.w-input:focus ~ .w-bar::after{width:50%}
         .w-input:disabled{opacity:.45;cursor:default}""",
@@ -243,7 +243,7 @@ def register(add):
         </div>""",
         """
         .chk-wrap{display:grid;place-items:center;padding-block:38px;overflow:visible}
-        .u-chk{--pri:#5F11E8;--pri20:rgb(95 17 232 / 20%);--pri10:rgb(95 17 232 / 10%);--t-base:400ms;--t-fast:200ms;--e-out:cubic-bezier(.11,.29,.18,.98);--rip:20;display:inline-flex;align-items:center;gap:12px;cursor:pointer;user-select:none;font-weight:550}
+        .u-chk{--pri:#8b5cf6;--pri20:rgb(139 92 246 / 28%);--pri10:rgb(139 92 246 / 22%);--t-base:400ms;--t-fast:200ms;--e-out:cubic-bezier(.11,.29,.18,.98);--rip:20;display:inline-flex;align-items:center;gap:12px;cursor:pointer;user-select:none;font-weight:550;color:var(--ink)}
         .u-chk.compact{--rip:8}
         .vh{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);border:0}
         .u-box{position:relative;width:24px;height:24px;border:1.5px solid var(--pri);border-radius:3px;display:grid;place-items:center;color:var(--pri);transition:box-shadow var(--t-base) var(--e-out)}

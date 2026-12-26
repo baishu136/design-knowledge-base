@@ -200,6 +200,38 @@
         }
       ],
       "review": "复现 0.5× 尽头橡皮筋阻尼、150 ms 回弹与 240 ms 强调减速揭幕 / 180 ms 收起即时放行触摸，不含真实 Rime 引擎。"
+    },
+    {
+      "code": "9818",
+      "id": "cyime.animation.keyboard-background-motion",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "added": false,
+      "files": [
+        {
+          "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/KeyboardBackgroundMotion.kt",
+          "source_sha256": "d9bdd0ae80b83be52f0d7fbcd1cc889b1163bb721c1c1388a2629b9bed7a66aa",
+          "review_sha256": "d9bdd0ae80b83be52f0d7fbcd1cc889b1163bb721c1c1388a2629b9bed7a66aa",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/KeyboardBackgroundMotion.kt"
+        }
+      ],
+      "review": "键盘壁纸在 1.0–1.12× 之间平滑放大、平移或三段轮播；依据最远角点移速自适应调整 50–400 ms 帧间隔以大幅省电。"
+    },
+    {
+      "code": "9819",
+      "id": "cyime.animation.sound-ribbon-spectrum",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "added": false,
+      "files": [
+        {
+          "path": "app/src/main/java/com/kingzcheung/xime/ui/caption/SoundRibbon.kt",
+          "source_sha256": "d314af2ea7d1a5aa5e55f504eda1dbfca1f17543d642828c20b9d08aa5f19b0b",
+          "review_sha256": "d314af2ea7d1a5aa5e55f504eda1dbfca1f17543d642828c20b9d08aa5f19b0b",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/caption/SoundRibbon.kt"
+        }
+      ],
+      "review": "32 段对数梅尔频谱插值为 128 点水平镜像丝带波形，左低频右高频，快攻（32）慢放（7）包络让语音轮廓稳定可读。"
     }
   ],
   "candidates": []

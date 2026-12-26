@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "cherry-studio",
+  "animation_id": "cherry-studio.animation.painting-skeleton-reveal",
+  "id": "cherry-studio.example.motion-painting-skeleton-reveal",
+  "name": "马赛克色块骨架溶解显现（3620）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+  "upstream_license": "AGPL-3.0",
+  "scope": "点击重播观察最多 256 格圆角骨架块闪烁占位、采样实拍山景色值、闭合缝隙并错峰溶解显现完整照片。",
+  "differences": "独立 Web 重写。独立复现 PaintingSkeletonSurface.tsx 的 MAX_GRID_CELLS=256、BLINK_DURATION_MS=2000 与 CELL_FADE_DURATION_MS=600；使用本地实拍图 assets/demo-images/mountain-sunset.jpg。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 256 格采样色块溶解显现实拍图",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "src/renderer/pages/paintings/components/PaintingSkeletonSurface.tsx",
+      "symbol": "MAX_GRID_CELLS",
+      "line": 24,
+      "commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+      "sha256": "d97387dfc2bdf5a423b0363d149e7d9c23b4b00f6e9035dd2f6d4677ee5d5319",
+      "url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/src/renderer/pages/paintings/components/PaintingSkeletonSurface.tsx#L24"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

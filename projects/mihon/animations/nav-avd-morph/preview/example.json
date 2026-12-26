@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "project": "mihon",
+  "animation_id": "mihon.animation.nav-avd-morph",
+  "id": "mihon.example.motion-nav-avd-morph",
+  "name": "导航矢量变形与三圆点波浪（2620）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+  "upstream_license": "Apache-2.0",
+  "scope": "点击任意图标或“重播全部”，观察 ±45° 反向旋转折叠箭头（300 ms）、三圆点 67 ms 错峰弹跳与双轨旋转图标。",
+  "differences": "独立 Web 重写。独立 SVG/WAAPI 复现 animated_caret_flip.xml（300 ms ±45°）、animated_more_enter.xml（83 ms 起 67 ms 错峰波浪）与旋转过冲导航图标。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 折叠箭头 ±45°、三圆点 67 ms 错峰与旋转图标",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "app/src/main/res/drawable/animated_caret_flip.xml",
+      "symbol": "duration",
+      "line": 55,
+      "commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "sha256": "528f819e86838b6727458e9907a3e1f1d700654b3a5b6b709a4636c75fc6cbd4",
+      "url": "https://github.com/mihonapp/mihon/blob/2cf5477dd03632af1ba30b5a1a5da0dfaedb8637/app/src/main/res/drawable/animated_caret_flip.xml#L55"
+    },
+    {
+      "path": "app/src/main/res/drawable/animated_more_enter.xml",
+      "symbol": "duration",
+      "line": 42,
+      "commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "sha256": "9aff8a9d49efebf0c1accd7a082ed9e7558e040202a8afd872e41e161e9e102d",
+      "url": "https://github.com/mihonapp/mihon/blob/2cf5477dd03632af1ba30b5a1a5da0dfaedb8637/app/src/main/res/drawable/animated_more_enter.xml#L42"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "id": "uiverse-galaxy.animation.crystal-pyramid-3d",
+  "name": "虹彩 3D 水晶四棱锥",
+  "project": "uiverse-galaxy",
+  "category": "loading",
+  "effect": "4 片 clip-path 等腰三角面以 rotateX/Z 折出中空四棱锥，4 s 连续 Y 轴自旋并投射底部柔光模糊阴影。",
+  "applicable": "AI 推理等待、创意加载页或轻量三维装饰视觉。",
+  "not_applicable": "需要精确进度百分比或低端机上同时展示数十个实例。",
+  "trigger": "挂载即循环播放；可暂停或调速观察各面折角与虹彩渐变。",
+  "start_state": {
+    "rotateY_deg": 0
+  },
+  "end_state": {
+    "rotateY_deg": 360
+  },
+  "timing": {
+    "duration_ms": 4000,
+    "easing": {
+      "name": "linear"
+    },
+    "repeat": "infinite",
+    "delay_ms": null,
+    "spring": null
+  },
+  "properties": {
+    "tilt_x_deg": -20,
+    "side_angle_deg": 30,
+    "faces": 4
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "rotateY_deg": 0
+    },
+    "to": {
+      "rotateY_deg": 360
+    }
+  },
+  "synchronization": "容器开启 transform-style: preserve-3d 并倾斜 rotateX(-20deg)，4 个三角 clip-path 面片以 center top 为原点分别绕 Z/X 轴旋转 ±30°，辅以 conic-gradient 与底部 translateZ(-40px) blur(12px) 阴影。",
+  "interruption": "CSS animation-play-state 可瞬时冻结/恢复；减动模式下保持静止晶体姿态。",
+  "gesture": null,
+  "accessibility": "独立示例补充 role=\"status\"、暂停按钮与 prefers-reduced-motion 静止回退。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Tailwind CSS (subset)",
+    "Inline SVG"
+  ],
+  "sources": [
+    {
+      "path": "loaders/andrew-demchenk0_orange-monkey-2.html",
+      "symbol": "pyramid-loader",
+      "line": 26,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "a67808ad87418a3eec83a99f58f2c0c3b8c6bebba49d8d82c04f7d15a5dd6b56",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/andrew-demchenk0_orange-monkey-2.html#L26"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "纯合成层 transform 自旋，阴影层仅单次模糊；避免在长列表内高密度堆叠。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "7618",
+  "display_name": "虹彩 3D 水晶四棱锥（7618）",
+  "example_paths": [
+    "projects/uiverse-galaxy/animations/crystal-pyramid-3d/preview/demo.html"
+  ],
+  "related_resources": [
+    "uiverse-galaxy.example.motion-crystal-pyramid-3d"
+  ],
+  "preview_path": "projects/uiverse-galaxy/animations/crystal-pyramid-3d/preview/demo.html"
+}

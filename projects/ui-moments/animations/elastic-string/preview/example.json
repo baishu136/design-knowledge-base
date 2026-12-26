@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "ui-moments",
+  "animation_id": "ui-moments.animation.elastic-string",
+  "id": "ui-moments.example.motion-elastic-string",
+  "name": "Elastic String 弹性拨动琴弦（8623）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+  "upstream_license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "scope": "在画板上上下拖拽琴弦或点击拨弦按钮，松手后体验继承速度的高频欠阻尼往复余震。",
+  "differences": "独立 Web 重写。独立复现 UI Moments elastic-string 的 M14 60 Q110 60 206 60 二次贝塞尔弦振物理模型。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 二次贝塞尔琴弦欠阻尼余震",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "gallery/originals/gestures.html",
+      "symbol": "#elastic-string",
+      "line": 274,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html#L274"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

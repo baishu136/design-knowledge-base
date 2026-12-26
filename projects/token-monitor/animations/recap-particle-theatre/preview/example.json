@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "token-monitor",
+  "animation_id": "token-monitor.animation.recap-particle-theatre",
+  "id": "token-monitor.example.motion-recap-particle-theatre",
+  "name": "GPU 粒子星云变形剧场（9918）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+  "upstream_license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+  "scope": "点击切换四幕阵型（星云球体 / 数据环轨 / 螺旋星系 / 高速隧道）并拖动旋转视角，体验 WebGL2 无积分纯函数粒子剧场。",
+  "differences": "独立 Web 重写。独立 WebGL2 着色器重写 dashboard/recap/engine.js（FLIGHT_SECONDS=1.9、BLOOM_LEVELS=6、RUN_ON=8）；无 GPU 时自动回退 Canvas 2D。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · WebGL2 无积分粒子阵型变形剧场",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "src/electron/renderer/dashboard/recap/engine.js",
+      "symbol": "exposeRecapEngine",
+      "line": 15,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "970b939b47e66041b551a92b715836e0e81a71e2cc5a519a763faf3fe8885ba6",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/dashboard/recap/engine.js#L15"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

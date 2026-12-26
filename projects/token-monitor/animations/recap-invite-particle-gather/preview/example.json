@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "token-monitor",
+  "animation_id": "token-monitor.animation.recap-invite-particle-gather",
+  "id": "token-monitor.example.motion-recap-invite-particle-gather",
+  "name": "字形六边形点阵聚拢粒子（9920）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+  "upstream_license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+  "scope": "点击重播观察 4× 超采样字形晶格微粒在 1800 ms 内带正弦漂移聚拢成形，鼠标划过画布可轻轻吹散邻近粒子。",
+  "differences": "独立 Web 重写。独立复现 recapInvite.js 的 GATHER_MS=1800 与 4× 离屏字符点阵采样。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 1800 ms 字形晶格微粒聚拢",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "src/electron/renderer/recapInvite.js",
+      "symbol": "GATHER_MS",
+      "line": 14,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "360e9aed45c9413eec09fb29bbbc83cf048e2b65a0ab5bf740362fc3325dc803",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/recapInvite.js#L14"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

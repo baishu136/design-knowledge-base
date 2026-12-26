@@ -31,6 +31,8 @@
 - [非对称 SVG 路径描边与波纹扩散（7615）](animations/checkbox-stroke-ripple/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#7615) · [HTML 演示](components/svg-ripple-checkbox/examples/demo.html)
 - [回拉过冲弹性气泡弹出（7616）](animations/tooltip-elastic-popup/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#7616) · [HTML 演示](components/elastic-popup-tooltip/examples/demo.html)
 - [双色块对角追逐四象限加载器（7617）](animations/dual-block-chase-loader/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#7617) · [HTML 演示](animations/dual-block-chase-loader/preview/demo.html)
+- [虹彩 3D 水晶四棱锥（7618）](animations/crystal-pyramid-3d/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#7618) · [HTML 演示](animations/crystal-pyramid-3d/preview/demo.html)
+- [Gooey 液态融球加载环（7619）](animations/gooey-liquid-ring/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#7619) · [HTML 演示](animations/gooey-liquid-ring/preview/demo.html)
 
 ## 完成边界
 

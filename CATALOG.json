@@ -88,6 +88,63 @@
       ]
     },
     {
+      "id": "cherry-studio.animation.browser-cursor-spring",
+      "project": "cherry-studio",
+      "resource_type": "animation",
+      "name": "8 弹簧解析弧线 AI 指针（3619）",
+      "description": "由 x/y/heading/stretch/scoot/rotation/visibility/progress 八枚解析阻尼弹簧驱动智能指针，沿三次弧线飞行并随速度拉伸朝向，抵达后模拟点击压弹。",
+      "keywords": [
+        "8 弹簧解析弧线 AI 指针",
+        "physics",
+        "cherry",
+        "studio",
+        "animation",
+        "browser",
+        "cursor",
+        "spring",
+        "3619"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React 19",
+        "Electron 45",
+        "Tailwind CSS 4",
+        "Radix UI",
+        "Motion React"
+      ],
+      "doc_path": "projects/cherry-studio/animations/browser-cursor-spring/README.md",
+      "spec_path": "projects/cherry-studio/animations/browser-cursor-spring/spec.json",
+      "example_paths": [
+        "projects/cherry-studio/animations/browser-cursor-spring/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio.animation.composer-dock",
+        "cherry-studio.example.motion-browser-cursor-spring",
+        "cherry-studio.reference.motion-review"
+      ],
+      "license": "AGPL-3.0",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio/animations/browser-cursor-spring/implementation.md",
+        "projects/cherry-studio/animations/browser-cursor-spring/README.md",
+        "projects/cherry-studio/animations/browser-cursor-spring/source-reference.md",
+        "projects/cherry-studio/animations/browser-cursor-spring/spec.json",
+        "previews/cherry-studio/3619.gif"
+      ],
+      "code": "3619",
+      "preview_path": "projects/cherry-studio/animations/browser-cursor-spring/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#3619",
+      "source_commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+      "recording_path": "previews/cherry-studio/3619.gif"
+    },
+    {
       "id": "cherry-studio.animation.composer-dock",
       "project": "cherry-studio",
       "resource_type": "animation",
@@ -251,6 +308,63 @@
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#3613",
       "source_commit": "c3263227592ad14313da2b4153bf88502c466454",
       "recording_path": "previews/cherry-studio/3613.gif"
+    },
+    {
+      "id": "cherry-studio.animation.painting-skeleton-reveal",
+      "project": "cherry-studio",
+      "resource_type": "animation",
+      "name": "马赛克色块骨架溶解显现（3620）",
+      "description": "生图占位闪烁最多 256 格圆角骨架块；真实图片就绪后各格瞬时采样对应区域均色，闭合缝隙并在 600 ms 内随机错峰溶解显现完整实拍图。",
+      "keywords": [
+        "马赛克色块骨架溶解显现",
+        "image-reveal",
+        "cherry",
+        "studio",
+        "animation",
+        "painting",
+        "skeleton",
+        "reveal",
+        "3620"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React 19",
+        "Electron 45",
+        "Tailwind CSS 4",
+        "Radix UI",
+        "Motion React"
+      ],
+      "doc_path": "projects/cherry-studio/animations/painting-skeleton-reveal/README.md",
+      "spec_path": "projects/cherry-studio/animations/painting-skeleton-reveal/spec.json",
+      "example_paths": [
+        "projects/cherry-studio/animations/painting-skeleton-reveal/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio.animation.heatmap-entry",
+        "cherry-studio.example.motion-painting-skeleton-reveal",
+        "cherry-studio.reference.motion-review"
+      ],
+      "license": "AGPL-3.0",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio/animations/painting-skeleton-reveal/implementation.md",
+        "projects/cherry-studio/animations/painting-skeleton-reveal/README.md",
+        "projects/cherry-studio/animations/painting-skeleton-reveal/source-reference.md",
+        "projects/cherry-studio/animations/painting-skeleton-reveal/spec.json",
+        "previews/cherry-studio/3620.gif"
+      ],
+      "code": "3620",
+      "preview_path": "projects/cherry-studio/animations/painting-skeleton-reveal/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#3620",
+      "source_commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+      "recording_path": "previews/cherry-studio/3620.gif"
     },
     {
       "id": "cherry-studio.animation.resource-pane",
@@ -1484,7 +1598,9 @@
         "cherry-studio.animation.selector-shell",
         "cherry-studio.animation.smooth-scroll",
         "cherry-studio.animation.text-shimmer",
-        "cherry-studio.animation.search-reveal"
+        "cherry-studio.animation.search-reveal",
+        "cherry-studio.animation.browser-cursor-spring",
+        "cherry-studio.animation.painting-skeleton-reveal"
       ],
       "license": "AGPL-3.0",
       "verification": [
@@ -1826,6 +1942,123 @@
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#1618",
       "source_commit": "905e795884ae816040b55c0031b11c92b4407d87",
       "recording_path": "previews/cherry-studio-app/1618.gif"
+    },
+    {
+      "id": "cherry-studio-app.animation.bottom-tab-loupe-shader",
+      "project": "cherry-studio-app",
+      "resource_type": "animation",
+      "name": "底部标签栏液态玻璃放大镜 Shader（1619）",
+      "description": "可拖拽液态玻璃放大镜滑过底部导航栏，沿透镜边缘产生光学折射畸变、微弱色散与高光镶边，左右保留 24 px 溢出画布避免光晕裁切。",
+      "keywords": [
+        "底部标签栏液态玻璃放大镜 Shader",
+        "shader",
+        "cherry",
+        "studio",
+        "app",
+        "animation",
+        "bottom",
+        "tab",
+        "loupe",
+        "shader",
+        "1619"
+      ],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React Native 0.88.1",
+        "Expo 58",
+        "Reanimated 4.7.1",
+        "Gesture Handler",
+        "Skia",
+        "Uniwind"
+      ],
+      "doc_path": "projects/cherry-studio-app/animations/bottom-tab-loupe-shader/README.md",
+      "spec_path": "projects/cherry-studio-app/animations/bottom-tab-loupe-shader/spec.json",
+      "example_paths": [
+        "projects/cherry-studio-app/animations/bottom-tab-loupe-shader/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio-app.animation.foil-loader",
+        "cherry-studio-app.example.motion-bottom-tab-loupe-shader",
+        "cherry-studio-app.reference.motion-review"
+      ],
+      "license": "AGPL-3.0",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio-app/animations/bottom-tab-loupe-shader/implementation.md",
+        "projects/cherry-studio-app/animations/bottom-tab-loupe-shader/README.md",
+        "projects/cherry-studio-app/animations/bottom-tab-loupe-shader/source-reference.md",
+        "projects/cherry-studio-app/animations/bottom-tab-loupe-shader/spec.json",
+        "previews/cherry-studio-app/1619.gif"
+      ],
+      "code": "1619",
+      "preview_path": "projects/cherry-studio-app/animations/bottom-tab-loupe-shader/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#1619",
+      "source_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "recording_path": "previews/cherry-studio-app/1619.gif"
+    },
+    {
+      "id": "cherry-studio-app.animation.dot-matrix-loaders",
+      "project": "cherry-studio-app",
+      "resource_type": "animation",
+      "name": "5×5 程序化点阵加载器（1620）",
+      "description": "三套 5×5 点阵数学波形循环：Square19（1700 ms Lissajous 轨迹）、Square20（1600 ms 周界扭转）与 PrismSweep（1400 ms 对角棱镜扫光）。",
+      "keywords": [
+        "5×5 程序化点阵加载器",
+        "loading",
+        "cherry",
+        "studio",
+        "app",
+        "animation",
+        "dot",
+        "matrix",
+        "loaders",
+        "1620"
+      ],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React Native 0.88.1",
+        "Expo 58",
+        "Reanimated 4.7.1",
+        "Gesture Handler",
+        "Skia",
+        "Uniwind"
+      ],
+      "doc_path": "projects/cherry-studio-app/animations/dot-matrix-loaders/README.md",
+      "spec_path": "projects/cherry-studio-app/animations/dot-matrix-loaders/spec.json",
+      "example_paths": [
+        "projects/cherry-studio-app/animations/dot-matrix-loaders/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio-app.animation.rotating-text",
+        "cherry-studio-app.example.motion-dot-matrix-loaders",
+        "cherry-studio-app.reference.motion-review"
+      ],
+      "license": "AGPL-3.0",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio-app/animations/dot-matrix-loaders/implementation.md",
+        "projects/cherry-studio-app/animations/dot-matrix-loaders/README.md",
+        "projects/cherry-studio-app/animations/dot-matrix-loaders/source-reference.md",
+        "projects/cherry-studio-app/animations/dot-matrix-loaders/spec.json",
+        "previews/cherry-studio-app/1620.gif"
+      ],
+      "code": "1620",
+      "preview_path": "projects/cherry-studio-app/animations/dot-matrix-loaders/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#1620",
+      "source_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "recording_path": "previews/cherry-studio-app/1620.gif"
     },
     {
       "id": "cherry-studio-app.animation.effort-slider",
@@ -3345,7 +3578,9 @@
         "cherry-studio-app.animation.native-bottom-sheet",
         "cherry-studio-app.animation.rotating-text",
         "cherry-studio-app.animation.icon-swap",
-        "cherry-studio-app.animation.avatar-quota"
+        "cherry-studio-app.animation.avatar-quota",
+        "cherry-studio-app.animation.bottom-tab-loupe-shader",
+        "cherry-studio-app.animation.dot-matrix-loaders"
       ],
       "license": "AGPL-3.0",
       "verification": [
@@ -3826,6 +4061,60 @@
       "recording_path": "previews/cyime/9812.gif"
     },
     {
+      "id": "cyime.animation.keyboard-background-motion",
+      "project": "cyime",
+      "resource_type": "animation",
+      "name": "自适应帧率键盘背景慢速运镜（9818）",
+      "description": "键盘壁纸在 1.0–1.12× 之间平滑放大、平移或三段轮播；依据最远角点移速自适应调整 50–400 ms 帧间隔以大幅省电。",
+      "keywords": [
+        "自适应帧率键盘背景慢速运镜",
+        "background",
+        "cyime",
+        "animation",
+        "keyboard",
+        "background",
+        "motion",
+        "9818"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin 2.4.20",
+        "Jetpack Compose BOM 2026.06.01",
+        "Material3",
+        "AGSL RuntimeShader (API 33+)",
+        "Android Window Blur",
+        "librime JNI",
+        "ONNX Runtime / sherpa-onnx"
+      ],
+      "doc_path": "projects/cyime/animations/keyboard-background-motion/README.md",
+      "spec_path": "projects/cyime/animations/keyboard-background-motion/spec.json",
+      "example_paths": [
+        "projects/cyime/animations/keyboard-background-motion/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cyime.example.motion-keyboard-background-motion",
+        "cyime.reference.motion-review"
+      ],
+      "license": "GPL-3.0",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/cyime/animations/keyboard-background-motion/implementation.md",
+        "projects/cyime/animations/keyboard-background-motion/README.md",
+        "projects/cyime/animations/keyboard-background-motion/source-reference.md",
+        "projects/cyime/animations/keyboard-background-motion/spec.json",
+        "previews/cyime/9818.gif"
+      ],
+      "code": "9818",
+      "preview_path": "projects/cyime/animations/keyboard-background-motion/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#9818",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "recording_path": "previews/cyime/9818.gif"
+    },
+    {
       "id": "cyime.animation.keycap-hermite-press-glow",
       "project": "cyime",
       "resource_type": "animation",
@@ -3879,6 +4168,60 @@
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#9811",
       "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
       "recording_path": "previews/cyime/9811.gif"
+    },
+    {
+      "id": "cyime.animation.sound-ribbon-spectrum",
+      "project": "cyime",
+      "resource_type": "animation",
+      "name": "32 频段梅尔镜像声带波形（9819）",
+      "description": "32 段对数梅尔频谱插值为 128 点水平镜像丝带波形，左低频右高频，快攻（32）慢放（7）包络让语音轮廓稳定可读。",
+      "keywords": [
+        "32 频段梅尔镜像声带波形",
+        "visualization",
+        "cyime",
+        "animation",
+        "sound",
+        "ribbon",
+        "spectrum",
+        "9819"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin 2.4.20",
+        "Jetpack Compose BOM 2026.06.01",
+        "Material3",
+        "AGSL RuntimeShader (API 33+)",
+        "Android Window Blur",
+        "librime JNI",
+        "ONNX Runtime / sherpa-onnx"
+      ],
+      "doc_path": "projects/cyime/animations/sound-ribbon-spectrum/README.md",
+      "spec_path": "projects/cyime/animations/sound-ribbon-spectrum/spec.json",
+      "example_paths": [
+        "projects/cyime/animations/sound-ribbon-spectrum/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cyime.example.motion-sound-ribbon-spectrum",
+        "cyime.reference.motion-review"
+      ],
+      "license": "GPL-3.0",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/cyime/animations/sound-ribbon-spectrum/implementation.md",
+        "projects/cyime/animations/sound-ribbon-spectrum/README.md",
+        "projects/cyime/animations/sound-ribbon-spectrum/source-reference.md",
+        "projects/cyime/animations/sound-ribbon-spectrum/spec.json",
+        "previews/cyime/9819.gif"
+      ],
+      "code": "9819",
+      "preview_path": "projects/cyime/animations/sound-ribbon-spectrum/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#9819",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "recording_path": "previews/cyime/9819.gif"
     },
     {
       "id": "cyime.animation.space-voice-lock-and-bottom-lift-charge",
@@ -5034,7 +5377,9 @@
         "cyime.animation.split-keyboard-join-spring",
         "cyime.animation.floating-lock-sweep-and-nudge",
         "cyime.animation.space-voice-lock-and-bottom-lift-charge",
-        "cyime.animation.candidate-rubberband-and-panel-curtain"
+        "cyime.animation.candidate-rubberband-and-panel-curtain",
+        "cyime.animation.keyboard-background-motion",
+        "cyime.animation.sound-ribbon-spectrum"
       ],
       "license": "GPL-3.0",
       "verification": [
@@ -5376,6 +5721,168 @@
       "recording_path": "previews/droiddeck/4612.gif"
     },
     {
+      "id": "droiddeck.animation.drop-sheet",
+      "project": "droiddeck",
+      "resource_type": "animation",
+      "name": "顶部幕帘面板与解耦弹性按钮（4623）",
+      "description": "从屏幕顶部拉下带 12 个错峰内容项的快捷控制幕帘，底部手柄按钮通过独立 ride 弹簧与幕帘脱钩微微上弹跟随。",
+      "keywords": [
+        "顶部幕帘面板与解耦弹性按钮",
+        "gesture-sheet",
+        "droiddeck",
+        "animation",
+        "drop",
+        "sheet",
+        "4623"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin 2.1.0",
+        "Jetpack Compose BOM 2024.02.00",
+        "Material3",
+        "Compose Canvas",
+        "Android View Animation",
+        "Coil 2.6.0"
+      ],
+      "doc_path": "projects/droiddeck/animations/drop-sheet/README.md",
+      "spec_path": "projects/droiddeck/animations/drop-sheet/spec.json",
+      "example_paths": [
+        "projects/droiddeck/animations/drop-sheet/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.animation.lift-sheet",
+        "droiddeck.example.motion-drop-sheet",
+        "droiddeck.reference.motion-review"
+      ],
+      "license": "GPL-3.0",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/droiddeck/animations/drop-sheet/implementation.md",
+        "projects/droiddeck/animations/drop-sheet/README.md",
+        "projects/droiddeck/animations/drop-sheet/source-reference.md",
+        "projects/droiddeck/animations/drop-sheet/spec.json",
+        "previews/droiddeck/4623.gif"
+      ],
+      "code": "4623",
+      "preview_path": "projects/droiddeck/animations/drop-sheet/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#4623",
+      "source_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "recording_path": "previews/droiddeck/4623.gif"
+    },
+    {
+      "id": "droiddeck.animation.empty-library-coin-ripple",
+      "project": "droiddeck",
+      "resource_type": "animation",
+      "name": "斜向封面墙波纹与 3D 弹跳硬币（4622）",
+      "description": "-13° 斜向无尽漂移封面墙上，一枚金属硬币飞入砸击屏幕产生 1250 ms 径向涟漪波纹；之后任意点击墙面均可再次激起水波与 3D 翻转硬币。",
+      "keywords": [
+        "斜向封面墙波纹与 3D 弹跳硬币",
+        "canvas-effects",
+        "droiddeck",
+        "animation",
+        "empty",
+        "library",
+        "coin",
+        "ripple",
+        "4622"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin 2.1.0",
+        "Jetpack Compose BOM 2024.02.00",
+        "Material3",
+        "Compose Canvas",
+        "Android View Animation",
+        "Coil 2.6.0"
+      ],
+      "doc_path": "projects/droiddeck/animations/empty-library-coin-ripple/README.md",
+      "spec_path": "projects/droiddeck/animations/empty-library-coin-ripple/spec.json",
+      "example_paths": [
+        "projects/droiddeck/animations/empty-library-coin-ripple/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.animation.logo-throbber",
+        "droiddeck.example.motion-empty-library-coin-ripple",
+        "droiddeck.reference.motion-review"
+      ],
+      "license": "GPL-3.0",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/droiddeck/animations/empty-library-coin-ripple/implementation.md",
+        "projects/droiddeck/animations/empty-library-coin-ripple/README.md",
+        "projects/droiddeck/animations/empty-library-coin-ripple/source-reference.md",
+        "projects/droiddeck/animations/empty-library-coin-ripple/spec.json",
+        "previews/droiddeck/4622.gif"
+      ],
+      "code": "4622",
+      "preview_path": "projects/droiddeck/animations/empty-library-coin-ripple/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#4622",
+      "source_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "recording_path": "previews/droiddeck/4622.gif"
+    },
+    {
+      "id": "droiddeck.animation.flight-dot-hop",
+      "project": "droiddeck",
+      "resource_type": "animation",
+      "name": "胶囊坍缩与速度拉伸飞点交接（4624）",
+      "description": "点击源胶囊后先压扁坍缩为圆点，再沿上方拱起 80 px 的二次贝塞尔抛物线按速度切线方向拉伸飞行，半程回调唤醒目标槽位高亮。",
+      "keywords": [
+        "胶囊坍缩与速度拉伸飞点交接",
+        "container-transform",
+        "droiddeck",
+        "animation",
+        "flight",
+        "dot",
+        "hop",
+        "4624"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin 2.1.0",
+        "Jetpack Compose BOM 2024.02.00",
+        "Material3",
+        "Compose Canvas",
+        "Android View Animation",
+        "Coil 2.6.0"
+      ],
+      "doc_path": "projects/droiddeck/animations/flight-dot-hop/README.md",
+      "spec_path": "projects/droiddeck/animations/flight-dot-hop/spec.json",
+      "example_paths": [
+        "projects/droiddeck/animations/flight-dot-hop/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.animation.page-flood",
+        "droiddeck.example.motion-flight-dot-hop",
+        "droiddeck.reference.motion-review"
+      ],
+      "license": "GPL-3.0",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/droiddeck/animations/flight-dot-hop/implementation.md",
+        "projects/droiddeck/animations/flight-dot-hop/README.md",
+        "projects/droiddeck/animations/flight-dot-hop/source-reference.md",
+        "projects/droiddeck/animations/flight-dot-hop/spec.json",
+        "previews/droiddeck/4624.gif"
+      ],
+      "code": "4624",
+      "preview_path": "projects/droiddeck/animations/flight-dot-hop/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#4624",
+      "source_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "recording_path": "previews/droiddeck/4624.gif"
+    },
+    {
       "id": "droiddeck.animation.focus-glide",
       "project": "droiddeck",
       "resource_type": "animation",
@@ -5428,6 +5935,60 @@
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#4613",
       "source_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
       "recording_path": "previews/droiddeck/4613.gif"
+    },
+    {
+      "id": "droiddeck.animation.frost-freeze-thaw",
+      "project": "droiddeck",
+      "resource_type": "animation",
+      "name": "34 枚分形冰晶与 46 片碎冰崩落（4621）",
+      "description": "冻结会话时卡片缩至 0.82× 并沿四边凝结生长出 34 枚分形雪花冰晶，同时叠加冷色滤镜矩阵；解冻时冰层碎裂为 46 片受重力与旋转驱动的三角冰渣崩落。",
+      "keywords": [
+        "34 枚分形冰晶与 46 片碎冰崩落",
+        "canvas-effects",
+        "droiddeck",
+        "animation",
+        "frost",
+        "freeze",
+        "thaw",
+        "4621"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin 2.1.0",
+        "Jetpack Compose BOM 2024.02.00",
+        "Material3",
+        "Compose Canvas",
+        "Android View Animation",
+        "Coil 2.6.0"
+      ],
+      "doc_path": "projects/droiddeck/animations/frost-freeze-thaw/README.md",
+      "spec_path": "projects/droiddeck/animations/frost-freeze-thaw/spec.json",
+      "example_paths": [
+        "projects/droiddeck/animations/frost-freeze-thaw/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.animation.session-activity",
+        "droiddeck.example.motion-frost-freeze-thaw",
+        "droiddeck.reference.motion-review"
+      ],
+      "license": "GPL-3.0",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/droiddeck/animations/frost-freeze-thaw/implementation.md",
+        "projects/droiddeck/animations/frost-freeze-thaw/README.md",
+        "projects/droiddeck/animations/frost-freeze-thaw/source-reference.md",
+        "projects/droiddeck/animations/frost-freeze-thaw/spec.json",
+        "previews/droiddeck/4621.gif"
+      ],
+      "code": "4621",
+      "preview_path": "projects/droiddeck/animations/frost-freeze-thaw/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#4621",
+      "source_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "recording_path": "previews/droiddeck/4621.gif"
     },
     {
       "id": "droiddeck.animation.inner-gamer",
@@ -7025,7 +7586,11 @@
         "droiddeck.animation.logo-throbber",
         "droiddeck.animation.page-flood",
         "droiddeck.animation.session-activity",
-        "droiddeck.animation.step-out"
+        "droiddeck.animation.step-out",
+        "droiddeck.animation.frost-freeze-thaw",
+        "droiddeck.animation.empty-library-coin-ripple",
+        "droiddeck.animation.drop-sheet",
+        "droiddeck.animation.flight-dot-hop"
       ],
       "license": "GPL-3.0",
       "verification": [
@@ -12419,6 +12984,59 @@
       "recording_path": "previews/mihon/2612.gif"
     },
     {
+      "id": "mihon.animation.chapter-download-wavy",
+      "project": "mihon",
+      "resource_type": "animation",
+      "name": "多态波浪章节下载指示器（2619）",
+      "description": "用同一圆环振幅零额外图标区分状态：排队态振幅 0（静止细环）、下载态振幅 0.6f（7 dp 波长波动），并支持确定进度与完成勾/重试四态切换。",
+      "keywords": [
+        "多态波浪章节下载指示器",
+        "loading",
+        "mihon",
+        "animation",
+        "chapter",
+        "download",
+        "wavy",
+        "2619"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Material3 Expressive",
+        "Voyager",
+        "Android Views"
+      ],
+      "doc_path": "projects/mihon/animations/chapter-download-wavy/README.md",
+      "spec_path": "projects/mihon/animations/chapter-download-wavy/spec.json",
+      "example_paths": [
+        "projects/mihon/animations/chapter-download-wavy/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "mihon.animation.combined-progress",
+        "mihon.example.motion-chapter-download-wavy",
+        "mihon.reference.motion-review"
+      ],
+      "license": "Apache-2.0",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/mihon/animations/chapter-download-wavy/implementation.md",
+        "projects/mihon/animations/chapter-download-wavy/README.md",
+        "projects/mihon/animations/chapter-download-wavy/source-reference.md",
+        "projects/mihon/animations/chapter-download-wavy/spec.json",
+        "previews/mihon/2619.gif"
+      ],
+      "code": "2619",
+      "preview_path": "projects/mihon/animations/chapter-download-wavy/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#2619",
+      "source_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "recording_path": "previews/mihon/2619.gif"
+    },
+    {
       "id": "mihon.animation.combined-progress",
       "project": "mihon",
       "resource_type": "animation",
@@ -12521,6 +13139,59 @@
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#2614",
       "source_commit": "4823ba69ca65fa707fb89406f3a4c43c9e0053dd",
       "recording_path": "previews/mihon/2614.gif"
+    },
+    {
+      "id": "mihon.animation.nav-avd-morph",
+      "project": "mihon",
+      "resource_type": "animation",
+      "name": "导航矢量变形与三圆点波浪（2620）",
+      "description": "聚合三枚经典矢量动画：两段圆头胶囊反向旋转 ±45° 的 300 ms 折叠箭头、67 ms 阶梯错峰蓄力跳动的三圆点以及 300/600 ms 双轨过冲旋转导航图标。",
+      "keywords": [
+        "导航矢量变形与三圆点波浪",
+        "icon-morph",
+        "mihon",
+        "animation",
+        "nav",
+        "avd",
+        "morph",
+        "2620"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Material3 Expressive",
+        "Voyager",
+        "Android Views"
+      ],
+      "doc_path": "projects/mihon/animations/nav-avd-morph/README.md",
+      "spec_path": "projects/mihon/animations/nav-avd-morph/spec.json",
+      "example_paths": [
+        "projects/mihon/animations/nav-avd-morph/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "mihon.animation.reader-bars",
+        "mihon.example.motion-nav-avd-morph",
+        "mihon.reference.motion-review"
+      ],
+      "license": "Apache-2.0",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/mihon/animations/nav-avd-morph/implementation.md",
+        "projects/mihon/animations/nav-avd-morph/README.md",
+        "projects/mihon/animations/nav-avd-morph/source-reference.md",
+        "projects/mihon/animations/nav-avd-morph/spec.json",
+        "previews/mihon/2620.gif"
+      ],
+      "code": "2620",
+      "preview_path": "projects/mihon/animations/nav-avd-morph/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#2620",
+      "source_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "recording_path": "previews/mihon/2620.gif"
     },
     {
       "id": "mihon.animation.notes-reflow",
@@ -13607,7 +14278,9 @@
         "mihon.animation.reader-bars",
         "mihon.animation.shared-axis-navigation",
         "mihon.animation.predictive-back",
-        "mihon.animation.notes-reflow"
+        "mihon.animation.notes-reflow",
+        "mihon.animation.chapter-download-wavy",
+        "mihon.animation.nav-avd-morph"
       ],
       "license": "Apache-2.0",
       "verification": [
@@ -14940,6 +15613,64 @@
       ]
     },
     {
+      "id": "token-monitor.animation.activity-skyline-3d",
+      "project": "token-monitor",
+      "resource_type": "animation",
+      "name": "软 3D 熏黑水晶活跃天际线（9919）",
+      "description": "零 WebGL 依赖纯 Canvas 2D 投影 53×7 柱状晶体活跃天际线，支持惯性轨道拖拽、滚轮缩放与三机位（等轴/天际/俯视）平滑切换。",
+      "keywords": [
+        "软 3D 熏黑水晶活跃天际线",
+        "visualization",
+        "token",
+        "monitor",
+        "animation",
+        "activity",
+        "skyline",
+        "3d",
+        "9919"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "original_stack": [
+        "Electron 45.8.2",
+        "Node >=22.22.0",
+        "Vanilla HTML/CSS/JS (zero UI framework)",
+        "Web Animations API",
+        "CSS Popover & Anchor Positioning",
+        "Canvas 2D & SVG Filters",
+        "koffi FFI (macOS Liquid Glass / Win32)",
+        "Windows Direct2D HostBackdrop (C#/.NET)"
+      ],
+      "doc_path": "projects/token-monitor/animations/activity-skyline-3d/README.md",
+      "spec_path": "projects/token-monitor/animations/activity-skyline-3d/spec.json",
+      "example_paths": [
+        "projects/token-monitor/animations/activity-skyline-3d/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "token-monitor.example.motion-activity-skyline-3d",
+        "token-monitor.reference.motion-review"
+      ],
+      "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/token-monitor/animations/activity-skyline-3d/implementation.md",
+        "projects/token-monitor/animations/activity-skyline-3d/README.md",
+        "projects/token-monitor/animations/activity-skyline-3d/source-reference.md",
+        "projects/token-monitor/animations/activity-skyline-3d/spec.json",
+        "previews/token-monitor/9919.gif"
+      ],
+      "code": "9919",
+      "preview_path": "projects/token-monitor/animations/activity-skyline-3d/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#9919",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "recording_path": "previews/token-monitor/9919.gif"
+    },
+    {
       "id": "token-monitor.animation.breakdown-flip-reorder",
       "project": "token-monitor",
       "resource_type": "animation",
@@ -15291,6 +16022,242 @@
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#9911",
       "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
       "recording_path": "previews/token-monitor/9911.gif"
+    },
+    {
+      "id": "token-monitor.animation.pointer-drag-reorder-engine",
+      "project": "token-monitor",
+      "resource_type": "animation",
+      "name": "三模式指针拖拽重排引擎（9922）",
+      "description": "同一套纯几何指针求解器同时驱动纵向列表、横向条带与折行 Flex 网格三模式平滑拖拽重排，超过 4 px 门槛才激活以免误吞点击。",
+      "keywords": [
+        "三模式指针拖拽重排引擎",
+        "gesture",
+        "token",
+        "monitor",
+        "animation",
+        "pointer",
+        "drag",
+        "reorder",
+        "engine",
+        "9922"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "original_stack": [
+        "Electron 45.8.2",
+        "Node >=22.22.0",
+        "Vanilla HTML/CSS/JS (zero UI framework)",
+        "Web Animations API",
+        "CSS Popover & Anchor Positioning",
+        "Canvas 2D & SVG Filters",
+        "koffi FFI (macOS Liquid Glass / Win32)",
+        "Windows Direct2D HostBackdrop (C#/.NET)"
+      ],
+      "doc_path": "projects/token-monitor/animations/pointer-drag-reorder-engine/README.md",
+      "spec_path": "projects/token-monitor/animations/pointer-drag-reorder-engine/spec.json",
+      "example_paths": [
+        "projects/token-monitor/animations/pointer-drag-reorder-engine/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "token-monitor.example.motion-pointer-drag-reorder-engine",
+        "token-monitor.reference.motion-review"
+      ],
+      "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/token-monitor/animations/pointer-drag-reorder-engine/implementation.md",
+        "projects/token-monitor/animations/pointer-drag-reorder-engine/README.md",
+        "projects/token-monitor/animations/pointer-drag-reorder-engine/source-reference.md",
+        "projects/token-monitor/animations/pointer-drag-reorder-engine/spec.json",
+        "previews/token-monitor/9922.gif"
+      ],
+      "code": "9922",
+      "preview_path": "projects/token-monitor/animations/pointer-drag-reorder-engine/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#9922",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "recording_path": "previews/token-monitor/9922.gif"
+    },
+    {
+      "id": "token-monitor.animation.quota-reset-and-ghost-drain",
+      "project": "token-monitor",
+      "resource_type": "animation",
+      "name": "配额同步回满与幽灵残影衰减（9921）",
+      "description": "扣减配额时留下一条缓慢追赶的幽灵残影条直观表达消耗量；周期重置时多行同步按动态时长（900 + 7×Δ）平滑回满并在到达前 252 ms 点亮完成辉光。",
+      "keywords": [
+        "配额同步回满与幽灵残影衰减",
+        "progress",
+        "token",
+        "monitor",
+        "animation",
+        "quota",
+        "reset",
+        "and",
+        "ghost",
+        "drain",
+        "9921"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "original_stack": [
+        "Electron 45.8.2",
+        "Node >=22.22.0",
+        "Vanilla HTML/CSS/JS (zero UI framework)",
+        "Web Animations API",
+        "CSS Popover & Anchor Positioning",
+        "Canvas 2D & SVG Filters",
+        "koffi FFI (macOS Liquid Glass / Win32)",
+        "Windows Direct2D HostBackdrop (C#/.NET)"
+      ],
+      "doc_path": "projects/token-monitor/animations/quota-reset-and-ghost-drain/README.md",
+      "spec_path": "projects/token-monitor/animations/quota-reset-and-ghost-drain/spec.json",
+      "example_paths": [
+        "projects/token-monitor/animations/quota-reset-and-ghost-drain/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "token-monitor.example.motion-quota-reset-and-ghost-drain",
+        "token-monitor.reference.motion-review"
+      ],
+      "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/token-monitor/animations/quota-reset-and-ghost-drain/implementation.md",
+        "projects/token-monitor/animations/quota-reset-and-ghost-drain/README.md",
+        "projects/token-monitor/animations/quota-reset-and-ghost-drain/source-reference.md",
+        "projects/token-monitor/animations/quota-reset-and-ghost-drain/spec.json",
+        "previews/token-monitor/9921.gif"
+      ],
+      "code": "9921",
+      "preview_path": "projects/token-monitor/animations/quota-reset-and-ghost-drain/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#9921",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "recording_path": "previews/token-monitor/9921.gif"
+    },
+    {
+      "id": "token-monitor.animation.recap-invite-particle-gather",
+      "project": "token-monitor",
+      "resource_type": "animation",
+      "name": "字形六边形点阵聚拢粒子（9920）",
+      "description": "以 4× 离屏画布采样目标字形生成六边形晶格点阵与边缘高亮，数千微粒在 1800 ms 内带正弦漂移汇聚成清晰发光字符。",
+      "keywords": [
+        "字形六边形点阵聚拢粒子",
+        "canvas-particles",
+        "token",
+        "monitor",
+        "animation",
+        "recap",
+        "invite",
+        "particle",
+        "gather",
+        "9920"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "original_stack": [
+        "Electron 45.8.2",
+        "Node >=22.22.0",
+        "Vanilla HTML/CSS/JS (zero UI framework)",
+        "Web Animations API",
+        "CSS Popover & Anchor Positioning",
+        "Canvas 2D & SVG Filters",
+        "koffi FFI (macOS Liquid Glass / Win32)",
+        "Windows Direct2D HostBackdrop (C#/.NET)"
+      ],
+      "doc_path": "projects/token-monitor/animations/recap-invite-particle-gather/README.md",
+      "spec_path": "projects/token-monitor/animations/recap-invite-particle-gather/spec.json",
+      "example_paths": [
+        "projects/token-monitor/animations/recap-invite-particle-gather/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "token-monitor.example.motion-recap-invite-particle-gather",
+        "token-monitor.reference.motion-review"
+      ],
+      "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/token-monitor/animations/recap-invite-particle-gather/implementation.md",
+        "projects/token-monitor/animations/recap-invite-particle-gather/README.md",
+        "projects/token-monitor/animations/recap-invite-particle-gather/source-reference.md",
+        "projects/token-monitor/animations/recap-invite-particle-gather/spec.json",
+        "previews/token-monitor/9920.gif"
+      ],
+      "code": "9920",
+      "preview_path": "projects/token-monitor/animations/recap-invite-particle-gather/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#9920",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "recording_path": "previews/token-monitor/9920.gif"
+    },
+    {
+      "id": "token-monitor.animation.recap-particle-theatre",
+      "project": "token-monitor",
+      "resource_type": "animation",
+      "name": "GPU 粒子星云变形剧场（9918）",
+      "description": "数千发光粒子在星云球体、数据环轨、螺旋星系与高速隧道四幕间无积分纯函数变形飞行，叠加多层辉光扩散与速度拖影。",
+      "keywords": [
+        "GPU 粒子星云变形剧场",
+        "webgl-particles",
+        "token",
+        "monitor",
+        "animation",
+        "recap",
+        "particle",
+        "theatre",
+        "9918"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "original_stack": [
+        "Electron 45.8.2",
+        "Node >=22.22.0",
+        "Vanilla HTML/CSS/JS (zero UI framework)",
+        "Web Animations API",
+        "CSS Popover & Anchor Positioning",
+        "Canvas 2D & SVG Filters",
+        "koffi FFI (macOS Liquid Glass / Win32)",
+        "Windows Direct2D HostBackdrop (C#/.NET)"
+      ],
+      "doc_path": "projects/token-monitor/animations/recap-particle-theatre/README.md",
+      "spec_path": "projects/token-monitor/animations/recap-particle-theatre/spec.json",
+      "example_paths": [
+        "projects/token-monitor/animations/recap-particle-theatre/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "token-monitor.example.motion-recap-particle-theatre",
+        "token-monitor.reference.motion-review"
+      ],
+      "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/token-monitor/animations/recap-particle-theatre/implementation.md",
+        "projects/token-monitor/animations/recap-particle-theatre/README.md",
+        "projects/token-monitor/animations/recap-particle-theatre/source-reference.md",
+        "projects/token-monitor/animations/recap-particle-theatre/spec.json",
+        "previews/token-monitor/9918.gif"
+      ],
+      "code": "9918",
+      "preview_path": "projects/token-monitor/animations/recap-particle-theatre/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#9918",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "recording_path": "previews/token-monitor/9918.gif"
     },
     {
       "id": "token-monitor.animation.topology-waveguide-pulse",
@@ -16379,7 +17346,12 @@
         "token-monitor.animation.breakdown-flip-reorder",
         "token-monitor.animation.topology-waveguide-pulse",
         "token-monitor.animation.live-rate-sparkline-morph",
-        "token-monitor.animation.hover-overflow-marquee"
+        "token-monitor.animation.hover-overflow-marquee",
+        "token-monitor.animation.recap-particle-theatre",
+        "token-monitor.animation.activity-skyline-3d",
+        "token-monitor.animation.recap-invite-particle-gather",
+        "token-monitor.animation.quota-reset-and-ghost-drain",
+        "token-monitor.animation.pointer-drag-reorder-engine"
       ],
       "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
       "verification": [
@@ -16694,6 +17666,60 @@
       "recording_path": "previews/ui-moments/8612.gif"
     },
     {
+      "id": "ui-moments.animation.elastic-string",
+      "project": "ui-moments",
+      "resource_type": "animation",
+      "name": "Elastic String 弹性拨动琴弦（8623）",
+      "description": "拨动或点击拉扯 SVG 二次贝塞尔琴弦后，琴弦继承释放速度产生高频欠阻尼往复余震直至平静。",
+      "keywords": [
+        "Elastic String 弹性拨动琴弦",
+        "gesture",
+        "ui",
+        "moments",
+        "animation",
+        "elastic",
+        "string",
+        "8623"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Vanilla ES Modules",
+        "Web Animations API",
+        "CSS Container Queries",
+        "Shadow DOM",
+        "View Transitions API"
+      ],
+      "doc_path": "projects/ui-moments/animations/elastic-string/README.md",
+      "spec_path": "projects/ui-moments/animations/elastic-string/spec.json",
+      "example_paths": [
+        "projects/ui-moments/animations/elastic-string/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "ui-moments.example.motion-elastic-string",
+        "ui-moments.reference.motion-review"
+      ],
+      "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/ui-moments/animations/elastic-string/implementation.md",
+        "projects/ui-moments/animations/elastic-string/README.md",
+        "projects/ui-moments/animations/elastic-string/source-reference.md",
+        "projects/ui-moments/animations/elastic-string/spec.json",
+        "previews/ui-moments/8623.gif"
+      ],
+      "code": "8623",
+      "preview_path": "projects/ui-moments/animations/elastic-string/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#8623",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "recording_path": "previews/ui-moments/8623.gif"
+    },
+    {
       "id": "ui-moments.animation.hold-tremble-confirm",
       "project": "ui-moments",
       "resource_type": "animation",
@@ -16861,6 +17887,60 @@
       "recording_path": "previews/ui-moments/8615.gif"
     },
     {
+      "id": "ui-moments.animation.leaf-tabs",
+      "project": "ui-moments",
+      "resource_type": "animation",
+      "name": "Leaf Tabs 3D 翻页选项卡（8620）",
+      "description": "切换 D/W/M 周期时指示叶片在 3D 透视下抬升 translateZ(14px) 并绕 Y 轴翻转，联动柱状数据错峰重排。",
+      "keywords": [
+        "Leaf Tabs 3D 翻页选项卡",
+        "navigation",
+        "ui",
+        "moments",
+        "animation",
+        "leaf",
+        "tabs",
+        "8620"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Vanilla ES Modules",
+        "Web Animations API",
+        "CSS Container Queries",
+        "Shadow DOM",
+        "View Transitions API"
+      ],
+      "doc_path": "projects/ui-moments/animations/leaf-tabs/README.md",
+      "spec_path": "projects/ui-moments/animations/leaf-tabs/spec.json",
+      "example_paths": [
+        "projects/ui-moments/animations/leaf-tabs/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "ui-moments.example.motion-leaf-tabs",
+        "ui-moments.reference.motion-review"
+      ],
+      "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/ui-moments/animations/leaf-tabs/implementation.md",
+        "projects/ui-moments/animations/leaf-tabs/README.md",
+        "projects/ui-moments/animations/leaf-tabs/source-reference.md",
+        "projects/ui-moments/animations/leaf-tabs/spec.json",
+        "previews/ui-moments/8620.gif"
+      ],
+      "code": "8620",
+      "preview_path": "projects/ui-moments/animations/leaf-tabs/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#8620",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "recording_path": "previews/ui-moments/8620.gif"
+    },
+    {
       "id": "ui-moments.animation.like-burst-feedback",
       "project": "ui-moments",
       "resource_type": "animation",
@@ -16914,6 +17994,60 @@
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#8617",
       "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
       "recording_path": "previews/ui-moments/8617.gif"
+    },
+    {
+      "id": "ui-moments.animation.merge-drops",
+      "project": "ui-moments",
+      "resource_type": "animation",
+      "name": "Merge Drops 磁吸融球液滴（8622）",
+      "description": "拖动小液滴靠近主液滴时通过 SVG Gooey 滤镜实时拉丝融合，拉远后橡皮筋拉断并回弹合并。",
+      "keywords": [
+        "Merge Drops 磁吸融球液滴",
+        "gesture",
+        "ui",
+        "moments",
+        "animation",
+        "merge",
+        "drops",
+        "8622"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Vanilla ES Modules",
+        "Web Animations API",
+        "CSS Container Queries",
+        "Shadow DOM",
+        "View Transitions API"
+      ],
+      "doc_path": "projects/ui-moments/animations/merge-drops/README.md",
+      "spec_path": "projects/ui-moments/animations/merge-drops/spec.json",
+      "example_paths": [
+        "projects/ui-moments/animations/merge-drops/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "ui-moments.example.motion-merge-drops",
+        "ui-moments.reference.motion-review"
+      ],
+      "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/ui-moments/animations/merge-drops/implementation.md",
+        "projects/ui-moments/animations/merge-drops/README.md",
+        "projects/ui-moments/animations/merge-drops/source-reference.md",
+        "projects/ui-moments/animations/merge-drops/spec.json",
+        "previews/ui-moments/8622.gif"
+      ],
+      "code": "8622",
+      "preview_path": "projects/ui-moments/animations/merge-drops/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#8622",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "recording_path": "previews/ui-moments/8622.gif"
     },
     {
       "id": "ui-moments.animation.odometer-digit-roll",
@@ -17027,6 +18161,60 @@
       "recording_path": "previews/ui-moments/8618.gif"
     },
     {
+      "id": "ui-moments.animation.pull-cord",
+      "project": "ui-moments",
+      "resource_type": "animation",
+      "name": "Pull Cord 阻尼拉绳开关（8621）",
+      "description": "向下拖拽或点击灯绳触发物理开关灯，松手后绳结沿阻尼弹簧纵向回弹并伴随微摆。",
+      "keywords": [
+        "Pull Cord 阻尼拉绳开关",
+        "gesture",
+        "ui",
+        "moments",
+        "animation",
+        "pull",
+        "cord",
+        "8621"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Vanilla ES Modules",
+        "Web Animations API",
+        "CSS Container Queries",
+        "Shadow DOM",
+        "View Transitions API"
+      ],
+      "doc_path": "projects/ui-moments/animations/pull-cord/README.md",
+      "spec_path": "projects/ui-moments/animations/pull-cord/spec.json",
+      "example_paths": [
+        "projects/ui-moments/animations/pull-cord/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "ui-moments.example.motion-pull-cord",
+        "ui-moments.reference.motion-review"
+      ],
+      "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/ui-moments/animations/pull-cord/implementation.md",
+        "projects/ui-moments/animations/pull-cord/README.md",
+        "projects/ui-moments/animations/pull-cord/source-reference.md",
+        "projects/ui-moments/animations/pull-cord/spec.json",
+        "previews/ui-moments/8621.gif"
+      ],
+      "code": "8621",
+      "preview_path": "projects/ui-moments/animations/pull-cord/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#8621",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "recording_path": "previews/ui-moments/8621.gif"
+    },
+    {
       "id": "ui-moments.animation.swipe-velocity-confirm",
       "project": "ui-moments",
       "resource_type": "animation",
@@ -17080,6 +18268,60 @@
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#8616",
       "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
       "recording_path": "previews/ui-moments/8616.gif"
+    },
+    {
+      "id": "ui-moments.animation.tide-progress",
+      "project": "ui-moments",
+      "resource_type": "animation",
+      "name": "Tide Progress 潮汐液面进度（8619）",
+      "description": "液面随进度升降并伴随物理晃动波浪，进度文字通过双色裁剪在液面内外实时反相显示。",
+      "keywords": [
+        "Tide Progress 潮汐液面进度",
+        "progress",
+        "ui",
+        "moments",
+        "animation",
+        "tide",
+        "progress",
+        "8619"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Vanilla ES Modules",
+        "Web Animations API",
+        "CSS Container Queries",
+        "Shadow DOM",
+        "View Transitions API"
+      ],
+      "doc_path": "projects/ui-moments/animations/tide-progress/README.md",
+      "spec_path": "projects/ui-moments/animations/tide-progress/spec.json",
+      "example_paths": [
+        "projects/ui-moments/animations/tide-progress/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "ui-moments.example.motion-tide-progress",
+        "ui-moments.reference.motion-review"
+      ],
+      "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/ui-moments/animations/tide-progress/implementation.md",
+        "projects/ui-moments/animations/tide-progress/README.md",
+        "projects/ui-moments/animations/tide-progress/source-reference.md",
+        "projects/ui-moments/animations/tide-progress/spec.json",
+        "previews/ui-moments/8619.gif"
+      ],
+      "code": "8619",
+      "preview_path": "projects/ui-moments/animations/tide-progress/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#8619",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "recording_path": "previews/ui-moments/8619.gif"
     },
     {
       "id": "ui-moments.component.detent-dial",
@@ -18126,7 +19368,12 @@
         "ui-moments.animation.jelly-directional-stretch",
         "ui-moments.animation.swipe-velocity-confirm",
         "ui-moments.animation.like-burst-feedback",
-        "ui-moments.animation.paper-fold-loader"
+        "ui-moments.animation.paper-fold-loader",
+        "ui-moments.animation.tide-progress",
+        "ui-moments.animation.leaf-tabs",
+        "ui-moments.animation.pull-cord",
+        "ui-moments.animation.merge-drops",
+        "ui-moments.animation.elastic-string"
       ],
       "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
       "verification": [
@@ -18527,6 +19774,58 @@
       "recording_path": "previews/uiverse-galaxy/7615.gif"
     },
     {
+      "id": "uiverse-galaxy.animation.crystal-pyramid-3d",
+      "project": "uiverse-galaxy",
+      "resource_type": "animation",
+      "name": "虹彩 3D 水晶四棱锥（7618）",
+      "description": "4 片 clip-path 等腰三角面以 rotateX/Z 折出中空四棱锥，4 s 连续 Y 轴自旋并投射底部柔光模糊阴影。",
+      "keywords": [
+        "虹彩 3D 水晶四棱锥",
+        "loading",
+        "uiverse",
+        "galaxy",
+        "animation",
+        "crystal",
+        "pyramid",
+        "3d",
+        "7618"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/crystal-pyramid-3d/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/crystal-pyramid-3d/spec.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/crystal-pyramid-3d/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.example.motion-crystal-pyramid-3d",
+        "uiverse-galaxy.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/crystal-pyramid-3d/implementation.md",
+        "projects/uiverse-galaxy/animations/crystal-pyramid-3d/README.md",
+        "projects/uiverse-galaxy/animations/crystal-pyramid-3d/source-reference.md",
+        "projects/uiverse-galaxy/animations/crystal-pyramid-3d/spec.json",
+        "previews/uiverse-galaxy/7618.gif"
+      ],
+      "code": "7618",
+      "preview_path": "projects/uiverse-galaxy/animations/crystal-pyramid-3d/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#7618",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "recording_path": "previews/uiverse-galaxy/7618.gif"
+    },
+    {
       "id": "uiverse-galaxy.animation.dual-block-chase-loader",
       "project": "uiverse-galaxy",
       "resource_type": "animation",
@@ -18578,6 +19877,58 @@
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#7617",
       "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
       "recording_path": "previews/uiverse-galaxy/7617.gif"
+    },
+    {
+      "id": "uiverse-galaxy.animation.gooey-liquid-ring",
+      "project": "uiverse-galaxy",
+      "resource_type": "animation",
+      "name": "Gooey 液态融球加载环（7619）",
+      "description": "同心双差速圆弧（10 s / 3 s）挂载真实 SVG 高斯模糊 + 透明阈值矩阵滤镜，产生液态拉丝与融断环动效。",
+      "keywords": [
+        "Gooey 液态融球加载环",
+        "loading",
+        "uiverse",
+        "galaxy",
+        "animation",
+        "gooey",
+        "liquid",
+        "ring",
+        "7619"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/gooey-liquid-ring/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/gooey-liquid-ring/spec.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/gooey-liquid-ring/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.example.motion-gooey-liquid-ring",
+        "uiverse-galaxy.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/gooey-liquid-ring/implementation.md",
+        "projects/uiverse-galaxy/animations/gooey-liquid-ring/README.md",
+        "projects/uiverse-galaxy/animations/gooey-liquid-ring/source-reference.md",
+        "projects/uiverse-galaxy/animations/gooey-liquid-ring/spec.json",
+        "previews/uiverse-galaxy/7619.gif"
+      ],
+      "code": "7619",
+      "preview_path": "projects/uiverse-galaxy/animations/gooey-liquid-ring/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#7619",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "recording_path": "previews/uiverse-galaxy/7619.gif"
     },
     {
       "id": "uiverse-galaxy.animation.pushable-depth-press",
@@ -19718,7 +21069,9 @@
         "uiverse-galaxy.animation.card-3d-y-flip",
         "uiverse-galaxy.animation.checkbox-stroke-ripple",
         "uiverse-galaxy.animation.tooltip-elastic-popup",
-        "uiverse-galaxy.animation.dual-block-chase-loader"
+        "uiverse-galaxy.animation.dual-block-chase-loader",
+        "uiverse-galaxy.animation.crystal-pyramid-3d",
+        "uiverse-galaxy.animation.gooey-liquid-ring"
       ],
       "license": "MIT",
       "verification": [
@@ -19909,6 +21262,54 @@
       ]
     },
     {
+      "id": "cherry-studio.example.motion-browser-cursor-spring",
+      "project": "cherry-studio",
+      "resource_type": "example",
+      "name": "8 弹簧解析弧线 AI 指针（3619） · HTML",
+      "description": "点击画板内任意位置或点自动巡航，观察 8 枚闭式阻尼弹簧驱动的智能光标沿三次弧线飞行、速度拉伸与抵达脉冲。",
+      "keywords": [
+        "cherry",
+        "studio",
+        "example",
+        "motion",
+        "browser",
+        "cursor",
+        "spring",
+        "example",
+        "8 弹簧解析弧线 AI 指针（3619） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React 19",
+        "Electron 45",
+        "Tailwind CSS 4",
+        "Radix UI",
+        "Motion React"
+      ],
+      "doc_path": "projects/cherry-studio/animations/browser-cursor-spring/README.md",
+      "spec_path": "projects/cherry-studio/animations/browser-cursor-spring/preview/example.json",
+      "example_paths": [
+        "projects/cherry-studio/animations/browser-cursor-spring/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio.animation.browser-cursor-spring"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio/animations/browser-cursor-spring/README.md",
+        "projects/cherry-studio/animations/browser-cursor-spring/preview/example.json"
+      ],
+      "upstream_license": "AGPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 8 弹簧解析弧线飞行与抵达脉冲"
+    },
+    {
       "id": "cherry-studio.example.motion-composer-dock",
       "project": "cherry-studio",
       "resource_type": "example",
@@ -20001,6 +21402,54 @@
       ],
       "upstream_license": "AGPL-3.0",
       "runtime_scope": "Chromium 156.0.8078.4 · 方格数量与入场动画"
+    },
+    {
+      "id": "cherry-studio.example.motion-painting-skeleton-reveal",
+      "project": "cherry-studio",
+      "resource_type": "example",
+      "name": "马赛克色块骨架溶解显现（3620） · HTML",
+      "description": "点击重播观察最多 256 格圆角骨架块闪烁占位、采样实拍山景色值、闭合缝隙并错峰溶解显现完整照片。",
+      "keywords": [
+        "cherry",
+        "studio",
+        "example",
+        "motion",
+        "painting",
+        "skeleton",
+        "reveal",
+        "example",
+        "马赛克色块骨架溶解显现（3620） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React 19",
+        "Electron 45",
+        "Tailwind CSS 4",
+        "Radix UI",
+        "Motion React"
+      ],
+      "doc_path": "projects/cherry-studio/animations/painting-skeleton-reveal/README.md",
+      "spec_path": "projects/cherry-studio/animations/painting-skeleton-reveal/preview/example.json",
+      "example_paths": [
+        "projects/cherry-studio/animations/painting-skeleton-reveal/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio.animation.painting-skeleton-reveal"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio/animations/painting-skeleton-reveal/README.md",
+        "projects/cherry-studio/animations/painting-skeleton-reveal/preview/example.json"
+      ],
+      "upstream_license": "AGPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 256 格采样色块溶解显现实拍图"
     },
     {
       "id": "cherry-studio.example.motion-search-reveal",
@@ -20238,6 +21687,107 @@
       ],
       "upstream_license": "AGPL-3.0",
       "runtime_scope": "Chromium 156.0.8078.4 · 高光启动、额度弧终点、退回未知状态"
+    },
+    {
+      "id": "cherry-studio-app.example.motion-bottom-tab-loupe-shader",
+      "project": "cherry-studio-app",
+      "resource_type": "example",
+      "name": "底部标签栏液态玻璃放大镜 Shader（1619） · HTML",
+      "description": "拖动液态玻璃放大镜滑过标签栏或点击任意导航项，观察 WebGL2 实时光学折射畸变与 RGB 色散边缘。",
+      "keywords": [
+        "cherry",
+        "studio",
+        "app",
+        "example",
+        "motion",
+        "bottom",
+        "tab",
+        "loupe",
+        "shader",
+        "example",
+        "底部标签栏液态玻璃放大镜 Shader（1619） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React Native 0.88.1",
+        "Expo 58",
+        "Reanimated 4.7.1",
+        "Gesture Handler",
+        "Skia",
+        "Uniwind"
+      ],
+      "doc_path": "projects/cherry-studio-app/animations/bottom-tab-loupe-shader/README.md",
+      "spec_path": "projects/cherry-studio-app/animations/bottom-tab-loupe-shader/preview/example.json",
+      "example_paths": [
+        "projects/cherry-studio-app/animations/bottom-tab-loupe-shader/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio-app.animation.bottom-tab-loupe-shader"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio-app/animations/bottom-tab-loupe-shader/README.md",
+        "projects/cherry-studio-app/animations/bottom-tab-loupe-shader/preview/example.json"
+      ],
+      "upstream_license": "AGPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · WebGL2 放大镜切换标签与折射色散"
+    },
+    {
+      "id": "cherry-studio-app.example.motion-dot-matrix-loaders",
+      "project": "cherry-studio-app",
+      "resource_type": "example",
+      "name": "5×5 程序化点阵加载器（1620） · HTML",
+      "description": "切换三套 5×5 数学点阵波形（Square19 Lissajous / Square20 周界扭转 / PrismSweep 棱镜扫光）或暂停检视单帧。",
+      "keywords": [
+        "cherry",
+        "studio",
+        "app",
+        "example",
+        "motion",
+        "dot",
+        "matrix",
+        "loaders",
+        "example",
+        "5×5 程序化点阵加载器（1620） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "React Native 0.88.1",
+        "Expo 58",
+        "Reanimated 4.7.1",
+        "Gesture Handler",
+        "Skia",
+        "Uniwind"
+      ],
+      "doc_path": "projects/cherry-studio-app/animations/dot-matrix-loaders/README.md",
+      "spec_path": "projects/cherry-studio-app/animations/dot-matrix-loaders/preview/example.json",
+      "example_paths": [
+        "projects/cherry-studio-app/animations/dot-matrix-loaders/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cherry-studio-app.animation.dot-matrix-loaders"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cherry-studio-app/animations/dot-matrix-loaders/README.md",
+        "projects/cherry-studio-app/animations/dot-matrix-loaders/preview/example.json"
+      ],
+      "upstream_license": "AGPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 5×5 点阵模式切换与暂停"
     },
     {
       "id": "cherry-studio-app.example.motion-effort-slider",
@@ -20535,6 +22085,54 @@
       "runtime_scope": "Chromium 156.0.8078.4 · 键缝脉冲与回车 260 ms 全盘横扫"
     },
     {
+      "id": "cyime.example.motion-keyboard-background-motion",
+      "project": "cyime",
+      "resource_type": "example",
+      "name": "自适应帧率键盘背景慢速运镜（9818） · HTML",
+      "description": "切换缩放/平移/三段轮换运镜，观察实时 1.0–1.12× 缩放轨迹与慢速期自动拉长至 400 ms 的省电帧间隔 HUD。",
+      "keywords": [
+        "cyime",
+        "example",
+        "motion",
+        "keyboard",
+        "background",
+        "motion",
+        "example",
+        "自适应帧率键盘背景慢速运镜（9818） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin 2.4.20",
+        "Jetpack Compose BOM 2026.06.01",
+        "Material3",
+        "AGSL RuntimeShader (API 33+)",
+        "Android Window Blur",
+        "librime JNI",
+        "ONNX Runtime / sherpa-onnx"
+      ],
+      "doc_path": "projects/cyime/animations/keyboard-background-motion/README.md",
+      "spec_path": "projects/cyime/animations/keyboard-background-motion/preview/example.json",
+      "example_paths": [
+        "projects/cyime/animations/keyboard-background-motion/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cyime.animation.keyboard-background-motion"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cyime/animations/keyboard-background-motion/README.md",
+        "projects/cyime/animations/keyboard-background-motion/preview/example.json"
+      ],
+      "upstream_license": "GPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 自适应帧间隔背景运镜与模式切换"
+    },
+    {
       "id": "cyime.example.motion-keycap-hermite-press-glow",
       "project": "cyime",
       "resource_type": "example",
@@ -20582,6 +22180,54 @@
       ],
       "upstream_license": "GPL-3.0",
       "runtime_scope": "Chromium 156.0.8078.4 · 15 帧 Hermite 压弹与四象限旋转粒子"
+    },
+    {
+      "id": "cyime.example.motion-sound-ribbon-spectrum",
+      "project": "cyime",
+      "resource_type": "example",
+      "name": "32 频段梅尔镜像声带波形（9819） · HTML",
+      "description": "切换元音/齿音/爆破音或静音，观察 32 频段梅尔镜像 128 点丝带波形按 ATTACK=32 / RELEASE=7 攻放包络起伏。",
+      "keywords": [
+        "cyime",
+        "example",
+        "motion",
+        "sound",
+        "ribbon",
+        "spectrum",
+        "example",
+        "32 频段梅尔镜像声带波形（9819） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin 2.4.20",
+        "Jetpack Compose BOM 2026.06.01",
+        "Material3",
+        "AGSL RuntimeShader (API 33+)",
+        "Android Window Blur",
+        "librime JNI",
+        "ONNX Runtime / sherpa-onnx"
+      ],
+      "doc_path": "projects/cyime/animations/sound-ribbon-spectrum/README.md",
+      "spec_path": "projects/cyime/animations/sound-ribbon-spectrum/preview/example.json",
+      "example_paths": [
+        "projects/cyime/animations/sound-ribbon-spectrum/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "cyime.animation.sound-ribbon-spectrum"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/cyime/animations/sound-ribbon-spectrum/README.md",
+        "projects/cyime/animations/sound-ribbon-spectrum/preview/example.json"
+      ],
+      "upstream_license": "GPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 32 频段梅尔镜像声带波形切换"
     },
     {
       "id": "cyime.example.motion-space-voice-lock-and-bottom-lift-charge",
@@ -20729,6 +22375,194 @@
       ],
       "upstream_license": "GPL-3.0",
       "runtime_scope": "Chromium 156.0.8078.4 · 前后缘位移与反选"
+    },
+    {
+      "id": "droiddeck.example.motion-drop-sheet",
+      "project": "droiddeck",
+      "resource_type": "example",
+      "name": "顶部幕帘面板与解耦弹性按钮（4623） · HTML",
+      "description": "点击或向下拉下顶部幕帘抽屉，观察 12 项快捷开关错峰显现以及底部按钮独立的 ride 弹性回弹。",
+      "keywords": [
+        "droiddeck",
+        "example",
+        "motion",
+        "drop",
+        "sheet",
+        "example",
+        "顶部幕帘面板与解耦弹性按钮（4623） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin 2.1.0",
+        "Jetpack Compose BOM 2024.02.00",
+        "Material3",
+        "Compose Canvas",
+        "Android View Animation",
+        "Coil 2.6.0"
+      ],
+      "doc_path": "projects/droiddeck/animations/drop-sheet/README.md",
+      "spec_path": "projects/droiddeck/animations/drop-sheet/preview/example.json",
+      "example_paths": [
+        "projects/droiddeck/animations/drop-sheet/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.animation.drop-sheet"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/droiddeck/animations/drop-sheet/README.md",
+        "projects/droiddeck/animations/drop-sheet/preview/example.json"
+      ],
+      "upstream_license": "GPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 顶部幕帘展开错峰与收起 inert"
+    },
+    {
+      "id": "droiddeck.example.motion-empty-library-coin-ripple",
+      "project": "droiddeck",
+      "resource_type": "example",
+      "name": "斜向封面墙波纹与 3D 弹跳硬币（4622） · HTML",
+      "description": "在 -13° 斜向滚动封面墙任意位置点击，激起 1250 ms 径向水波纹并让 3D 金属硬币翻转砸落弹跳。",
+      "keywords": [
+        "droiddeck",
+        "example",
+        "motion",
+        "empty",
+        "library",
+        "coin",
+        "ripple",
+        "example",
+        "斜向封面墙波纹与 3D 弹跳硬币（4622） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin 2.1.0",
+        "Jetpack Compose BOM 2024.02.00",
+        "Material3",
+        "Compose Canvas",
+        "Android View Animation",
+        "Coil 2.6.0"
+      ],
+      "doc_path": "projects/droiddeck/animations/empty-library-coin-ripple/README.md",
+      "spec_path": "projects/droiddeck/animations/empty-library-coin-ripple/preview/example.json",
+      "example_paths": [
+        "projects/droiddeck/animations/empty-library-coin-ripple/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.animation.empty-library-coin-ripple"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/droiddeck/animations/empty-library-coin-ripple/README.md",
+        "projects/droiddeck/animations/empty-library-coin-ripple/preview/example.json"
+      ],
+      "upstream_license": "GPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 斜向封面墙涟漪与 3D 弹跳硬币"
+    },
+    {
+      "id": "droiddeck.example.motion-flight-dot-hop",
+      "project": "droiddeck",
+      "resource_type": "example",
+      "name": "胶囊坍缩与速度拉伸飞点交接（4624） · HTML",
+      "description": "点击任意来源胶囊或播放按钮，观察胶囊先 150 ms 坍缩为圆点再沿高 80 px 二次贝塞尔弧线速度拉伸飞向目标槽。",
+      "keywords": [
+        "droiddeck",
+        "example",
+        "motion",
+        "flight",
+        "dot",
+        "hop",
+        "example",
+        "胶囊坍缩与速度拉伸飞点交接（4624） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin 2.1.0",
+        "Jetpack Compose BOM 2024.02.00",
+        "Material3",
+        "Compose Canvas",
+        "Android View Animation",
+        "Coil 2.6.0"
+      ],
+      "doc_path": "projects/droiddeck/animations/flight-dot-hop/README.md",
+      "spec_path": "projects/droiddeck/animations/flight-dot-hop/preview/example.json",
+      "example_paths": [
+        "projects/droiddeck/animations/flight-dot-hop/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.animation.flight-dot-hop"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/droiddeck/animations/flight-dot-hop/README.md",
+        "projects/droiddeck/animations/flight-dot-hop/preview/example.json"
+      ],
+      "upstream_license": "GPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 胶囊坍缩与二次贝塞尔拉伸飞点交接"
+    },
+    {
+      "id": "droiddeck.example.motion-frost-freeze-thaw",
+      "project": "droiddeck",
+      "resource_type": "example",
+      "name": "34 枚分形冰晶与 46 片碎冰崩落（4621） · HTML",
+      "description": "点击冻结/解冻按钮，观察卡片缩至 0.82× 并生长 34 枚分形冰晶，解冻瞬间碎裂为 46 片受重力旋转的冰渣崩落。",
+      "keywords": [
+        "droiddeck",
+        "example",
+        "motion",
+        "frost",
+        "freeze",
+        "thaw",
+        "example",
+        "34 枚分形冰晶与 46 片碎冰崩落（4621） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin 2.1.0",
+        "Jetpack Compose BOM 2024.02.00",
+        "Material3",
+        "Compose Canvas",
+        "Android View Animation",
+        "Coil 2.6.0"
+      ],
+      "doc_path": "projects/droiddeck/animations/frost-freeze-thaw/README.md",
+      "spec_path": "projects/droiddeck/animations/frost-freeze-thaw/preview/example.json",
+      "example_paths": [
+        "projects/droiddeck/animations/frost-freeze-thaw/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "droiddeck.animation.frost-freeze-thaw"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/droiddeck/animations/frost-freeze-thaw/README.md",
+        "projects/droiddeck/animations/frost-freeze-thaw/preview/example.json"
+      ],
+      "upstream_license": "GPL-3.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 冻结缩放冰晶凝结与解冻碎冰崩落"
     },
     {
       "id": "droiddeck.example.motion-inner-gamer",
@@ -21195,6 +23029,52 @@
       "runtime_scope": "Chromium 156.0.8078.4 · 悬停、退出状态"
     },
     {
+      "id": "mihon.example.motion-chapter-download-wavy",
+      "project": "mihon",
+      "resource_type": "example",
+      "name": "多态波浪章节下载指示器（2619） · HTML",
+      "description": "点击波浪下载徽章在「未下载 → 排队(振幅0) → 下载中(振幅0.6) → 完成 → 错误」间切换，对比静止排队与波动传输。",
+      "keywords": [
+        "mihon",
+        "example",
+        "motion",
+        "chapter",
+        "download",
+        "wavy",
+        "example",
+        "多态波浪章节下载指示器（2619） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Material3 Expressive",
+        "Voyager",
+        "Android Views"
+      ],
+      "doc_path": "projects/mihon/animations/chapter-download-wavy/README.md",
+      "spec_path": "projects/mihon/animations/chapter-download-wavy/preview/example.json",
+      "example_paths": [
+        "projects/mihon/animations/chapter-download-wavy/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "mihon.animation.chapter-download-wavy"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/mihon/animations/chapter-download-wavy/README.md",
+        "projects/mihon/animations/chapter-download-wavy/preview/example.json"
+      ],
+      "upstream_license": "Apache-2.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 波浪指示器五态循环"
+    },
+    {
       "id": "mihon.example.motion-fast-scroller",
       "project": "mihon",
       "resource_type": "example",
@@ -21238,6 +23118,52 @@
       ],
       "upstream_license": "Apache-2.0",
       "runtime_scope": "Chromium 156.0.8078.4 · 滚动位置与延迟淡出"
+    },
+    {
+      "id": "mihon.example.motion-nav-avd-morph",
+      "project": "mihon",
+      "resource_type": "example",
+      "name": "导航矢量变形与三圆点波浪（2620） · HTML",
+      "description": "点击任意图标或“重播全部”，观察 ±45° 反向旋转折叠箭头（300 ms）、三圆点 67 ms 错峰弹跳与双轨旋转图标。",
+      "keywords": [
+        "mihon",
+        "example",
+        "motion",
+        "nav",
+        "avd",
+        "morph",
+        "example",
+        "导航矢量变形与三圆点波浪（2620） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Material3 Expressive",
+        "Voyager",
+        "Android Views"
+      ],
+      "doc_path": "projects/mihon/animations/nav-avd-morph/README.md",
+      "spec_path": "projects/mihon/animations/nav-avd-morph/preview/example.json",
+      "example_paths": [
+        "projects/mihon/animations/nav-avd-morph/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "mihon.animation.nav-avd-morph"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/mihon/animations/nav-avd-morph/README.md",
+        "projects/mihon/animations/nav-avd-morph/preview/example.json"
+      ],
+      "upstream_license": "Apache-2.0",
+      "runtime_scope": "Chromium 156.0.8078.4 · 折叠箭头 ±45°、三圆点 67 ms 错峰与旋转图标"
     },
     {
       "id": "mihon.example.motion-notes-reflow",
@@ -21421,6 +23347,56 @@
       "runtime_scope": "Chromium 156.0.8078.4 · 下一页和立即返回"
     },
     {
+      "id": "token-monitor.example.motion-activity-skyline-3d",
+      "project": "token-monitor",
+      "resource_type": "example",
+      "name": "软 3D 熏黑水晶活跃天际线（9919） · HTML",
+      "description": "在画布内拖动旋转 3D 水晶活跃天际线，或一键切换等轴/低角度天际线/俯视三机位。零 WebGL 纯 Canvas 2D 投影实现。",
+      "keywords": [
+        "token",
+        "monitor",
+        "example",
+        "motion",
+        "activity",
+        "skyline",
+        "3d",
+        "example",
+        "软 3D 熏黑水晶活跃天际线（9919） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Electron 45.8.2",
+        "Node >=22.22.0",
+        "Vanilla HTML/CSS/JS (zero UI framework)",
+        "Web Animations API",
+        "CSS Popover & Anchor Positioning",
+        "Canvas 2D & SVG Filters",
+        "koffi FFI (macOS Liquid Glass / Win32)",
+        "Windows Direct2D HostBackdrop (C#/.NET)"
+      ],
+      "doc_path": "projects/token-monitor/animations/activity-skyline-3d/README.md",
+      "spec_path": "projects/token-monitor/animations/activity-skyline-3d/preview/example.json",
+      "example_paths": [
+        "projects/token-monitor/animations/activity-skyline-3d/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "token-monitor.animation.activity-skyline-3d"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/token-monitor/animations/activity-skyline-3d/README.md",
+        "projects/token-monitor/animations/activity-skyline-3d/preview/example.json"
+      ],
+      "upstream_license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+      "runtime_scope": "Chromium 156.0.8078.4 · 纯 Canvas 2D 软 3D 水晶活跃天际线机位切换"
+    },
+    {
       "id": "token-monitor.example.motion-breakdown-flip-reorder",
       "project": "token-monitor",
       "resource_type": "example",
@@ -21571,6 +23547,210 @@
       "runtime_scope": "Chromium 156.0.8078.4 · 四通道物理滚轮与 420 ms 缓出计数切换"
     },
     {
+      "id": "token-monitor.example.motion-pointer-drag-reorder-engine",
+      "project": "token-monitor",
+      "resource_type": "example",
+      "name": "三模式指针拖拽重排引擎（9922） · HTML",
+      "description": "切换纵向 / 横向 / 折行网格三模式，直接拖动卡片完成无抖动排序，支持按钮一键洗牌。",
+      "keywords": [
+        "token",
+        "monitor",
+        "example",
+        "motion",
+        "pointer",
+        "drag",
+        "reorder",
+        "engine",
+        "example",
+        "三模式指针拖拽重排引擎（9922） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Electron 45.8.2",
+        "Node >=22.22.0",
+        "Vanilla HTML/CSS/JS (zero UI framework)",
+        "Web Animations API",
+        "CSS Popover & Anchor Positioning",
+        "Canvas 2D & SVG Filters",
+        "koffi FFI (macOS Liquid Glass / Win32)",
+        "Windows Direct2D HostBackdrop (C#/.NET)"
+      ],
+      "doc_path": "projects/token-monitor/animations/pointer-drag-reorder-engine/README.md",
+      "spec_path": "projects/token-monitor/animations/pointer-drag-reorder-engine/preview/example.json",
+      "example_paths": [
+        "projects/token-monitor/animations/pointer-drag-reorder-engine/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "token-monitor.animation.pointer-drag-reorder-engine"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/token-monitor/animations/pointer-drag-reorder-engine/README.md",
+        "projects/token-monitor/animations/pointer-drag-reorder-engine/preview/example.json"
+      ],
+      "upstream_license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+      "runtime_scope": "Chromium 156.0.8078.4 · 三模式指针拖拽排序与模式切换"
+    },
+    {
+      "id": "token-monitor.example.motion-quota-reset-and-ghost-drain",
+      "project": "token-monitor",
+      "resource_type": "example",
+      "name": "配额同步回满与幽灵残影衰减（9921） · HTML",
+      "description": "点击模拟消耗观察滞后收拢的幽灵残影条；点击周期重置体验多行同步 900+7Δ ms 平滑回满并在落地前 252 ms 点亮辉光。",
+      "keywords": [
+        "token",
+        "monitor",
+        "example",
+        "motion",
+        "quota",
+        "reset",
+        "and",
+        "ghost",
+        "drain",
+        "example",
+        "配额同步回满与幽灵残影衰减（9921） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Electron 45.8.2",
+        "Node >=22.22.0",
+        "Vanilla HTML/CSS/JS (zero UI framework)",
+        "Web Animations API",
+        "CSS Popover & Anchor Positioning",
+        "Canvas 2D & SVG Filters",
+        "koffi FFI (macOS Liquid Glass / Win32)",
+        "Windows Direct2D HostBackdrop (C#/.NET)"
+      ],
+      "doc_path": "projects/token-monitor/animations/quota-reset-and-ghost-drain/README.md",
+      "spec_path": "projects/token-monitor/animations/quota-reset-and-ghost-drain/preview/example.json",
+      "example_paths": [
+        "projects/token-monitor/animations/quota-reset-and-ghost-drain/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "token-monitor.animation.quota-reset-and-ghost-drain"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/token-monitor/animations/quota-reset-and-ghost-drain/README.md",
+        "projects/token-monitor/animations/quota-reset-and-ghost-drain/preview/example.json"
+      ],
+      "upstream_license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+      "runtime_scope": "Chromium 156.0.8078.4 · 同步回满辉光与幽灵残影衰减"
+    },
+    {
+      "id": "token-monitor.example.motion-recap-invite-particle-gather",
+      "project": "token-monitor",
+      "resource_type": "example",
+      "name": "字形六边形点阵聚拢粒子（9920） · HTML",
+      "description": "点击重播观察 4× 超采样字形晶格微粒在 1800 ms 内带正弦漂移聚拢成形，鼠标划过画布可轻轻吹散邻近粒子。",
+      "keywords": [
+        "token",
+        "monitor",
+        "example",
+        "motion",
+        "recap",
+        "invite",
+        "particle",
+        "gather",
+        "example",
+        "字形六边形点阵聚拢粒子（9920） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Electron 45.8.2",
+        "Node >=22.22.0",
+        "Vanilla HTML/CSS/JS (zero UI framework)",
+        "Web Animations API",
+        "CSS Popover & Anchor Positioning",
+        "Canvas 2D & SVG Filters",
+        "koffi FFI (macOS Liquid Glass / Win32)",
+        "Windows Direct2D HostBackdrop (C#/.NET)"
+      ],
+      "doc_path": "projects/token-monitor/animations/recap-invite-particle-gather/README.md",
+      "spec_path": "projects/token-monitor/animations/recap-invite-particle-gather/preview/example.json",
+      "example_paths": [
+        "projects/token-monitor/animations/recap-invite-particle-gather/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "token-monitor.animation.recap-invite-particle-gather"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/token-monitor/animations/recap-invite-particle-gather/README.md",
+        "projects/token-monitor/animations/recap-invite-particle-gather/preview/example.json"
+      ],
+      "upstream_license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+      "runtime_scope": "Chromium 156.0.8078.4 · 1800 ms 字形晶格微粒聚拢"
+    },
+    {
+      "id": "token-monitor.example.motion-recap-particle-theatre",
+      "project": "token-monitor",
+      "resource_type": "example",
+      "name": "GPU 粒子星云变形剧场（9918） · HTML",
+      "description": "点击切换四幕阵型（星云球体 / 数据环轨 / 螺旋星系 / 高速隧道）并拖动旋转视角，体验 WebGL2 无积分纯函数粒子剧场。",
+      "keywords": [
+        "token",
+        "monitor",
+        "example",
+        "motion",
+        "recap",
+        "particle",
+        "theatre",
+        "example",
+        "GPU 粒子星云变形剧场（9918） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Electron 45.8.2",
+        "Node >=22.22.0",
+        "Vanilla HTML/CSS/JS (zero UI framework)",
+        "Web Animations API",
+        "CSS Popover & Anchor Positioning",
+        "Canvas 2D & SVG Filters",
+        "koffi FFI (macOS Liquid Glass / Win32)",
+        "Windows Direct2D HostBackdrop (C#/.NET)"
+      ],
+      "doc_path": "projects/token-monitor/animations/recap-particle-theatre/README.md",
+      "spec_path": "projects/token-monitor/animations/recap-particle-theatre/preview/example.json",
+      "example_paths": [
+        "projects/token-monitor/animations/recap-particle-theatre/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "token-monitor.animation.recap-particle-theatre"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/token-monitor/animations/recap-particle-theatre/README.md",
+        "projects/token-monitor/animations/recap-particle-theatre/preview/example.json"
+      ],
+      "upstream_license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+      "runtime_scope": "Chromium 156.0.8078.4 · WebGL2 无积分粒子阵型变形剧场"
+    },
+    {
       "id": "token-monitor.example.motion-topology-waveguide-pulse",
       "project": "token-monitor",
       "resource_type": "example",
@@ -21619,6 +23799,54 @@
       ],
       "upstream_license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
       "runtime_scope": "Chromium 156.0.8078.4 · 2.9 s 拓扑波导光束暂停与恢复"
+    },
+    {
+      "id": "ui-moments.example.motion-elastic-string",
+      "project": "ui-moments",
+      "resource_type": "example",
+      "name": "Elastic String 弹性拨动琴弦（8623） · HTML",
+      "description": "在画板上上下拖拽琴弦或点击拨弦按钮，松手后体验继承速度的高频欠阻尼往复余震。",
+      "keywords": [
+        "ui",
+        "moments",
+        "example",
+        "motion",
+        "elastic",
+        "string",
+        "example",
+        "Elastic String 弹性拨动琴弦（8623） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Vanilla ES Modules",
+        "Web Animations API",
+        "CSS Container Queries",
+        "Shadow DOM",
+        "View Transitions API"
+      ],
+      "doc_path": "projects/ui-moments/animations/elastic-string/README.md",
+      "spec_path": "projects/ui-moments/animations/elastic-string/preview/example.json",
+      "example_paths": [
+        "projects/ui-moments/animations/elastic-string/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "ui-moments.animation.elastic-string"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/ui-moments/animations/elastic-string/README.md",
+        "projects/ui-moments/animations/elastic-string/preview/example.json"
+      ],
+      "upstream_license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+      "runtime_scope": "Chromium 156.0.8078.4 · 二次贝塞尔琴弦欠阻尼余震"
     },
     {
       "id": "ui-moments.example.motion-jelly-directional-stretch",
@@ -21670,6 +23898,54 @@
       "runtime_scope": "Chromium 156.0.8078.4 · 按钮冲击与方向键定向拉伸回弹"
     },
     {
+      "id": "ui-moments.example.motion-leaf-tabs",
+      "project": "ui-moments",
+      "resource_type": "example",
+      "name": "Leaf Tabs 3D 翻页选项卡（8620） · HTML",
+      "description": "切换 D / W / M 选项卡，观察 3D 翻页叶片在透视中抬升 translateZ(14px) 并联动柱状统计错峰起伏。",
+      "keywords": [
+        "ui",
+        "moments",
+        "example",
+        "motion",
+        "leaf",
+        "tabs",
+        "example",
+        "Leaf Tabs 3D 翻页选项卡（8620） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Vanilla ES Modules",
+        "Web Animations API",
+        "CSS Container Queries",
+        "Shadow DOM",
+        "View Transitions API"
+      ],
+      "doc_path": "projects/ui-moments/animations/leaf-tabs/README.md",
+      "spec_path": "projects/ui-moments/animations/leaf-tabs/preview/example.json",
+      "example_paths": [
+        "projects/ui-moments/animations/leaf-tabs/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "ui-moments.animation.leaf-tabs"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/ui-moments/animations/leaf-tabs/README.md",
+        "projects/ui-moments/animations/leaf-tabs/preview/example.json"
+      ],
+      "upstream_license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+      "runtime_scope": "Chromium 156.0.8078.4 · 3D 翻页选项卡与柱图错峰重排"
+    },
+    {
       "id": "ui-moments.example.motion-like-burst-feedback",
       "project": "ui-moments",
       "resource_type": "example",
@@ -21717,6 +23993,54 @@
       ],
       "upstream_license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
       "runtime_scope": "Chromium 156.0.8078.4 · 四轨爆发滚数 128→129 与取消回弹"
+    },
+    {
+      "id": "ui-moments.example.motion-merge-drops",
+      "project": "ui-moments",
+      "resource_type": "example",
+      "name": "Merge Drops 磁吸融球液滴（8622） · HTML",
+      "description": "拖动右侧小液滴靠近主液滴观察 Gooey 高斯滤镜代谢融合，拉远后橡皮筋拉断并自动回弹。",
+      "keywords": [
+        "ui",
+        "moments",
+        "example",
+        "motion",
+        "merge",
+        "drops",
+        "example",
+        "Merge Drops 磁吸融球液滴（8622） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Vanilla ES Modules",
+        "Web Animations API",
+        "CSS Container Queries",
+        "Shadow DOM",
+        "View Transitions API"
+      ],
+      "doc_path": "projects/ui-moments/animations/merge-drops/README.md",
+      "spec_path": "projects/ui-moments/animations/merge-drops/preview/example.json",
+      "example_paths": [
+        "projects/ui-moments/animations/merge-drops/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "ui-moments.animation.merge-drops"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/ui-moments/animations/merge-drops/README.md",
+        "projects/ui-moments/animations/merge-drops/preview/example.json"
+      ],
+      "upstream_license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+      "runtime_scope": "Chromium 156.0.8078.4 · Gooey 滤镜融球磁吸融合与分离"
     },
     {
       "id": "ui-moments.example.motion-paper-fold-loader",
@@ -21768,6 +24092,54 @@
       "runtime_scope": "Chromium 156.0.8078.4 · 负相位 3D 折页暂停与恢复"
     },
     {
+      "id": "ui-moments.example.motion-pull-cord",
+      "project": "ui-moments",
+      "resource_type": "example",
+      "name": "Pull Cord 阻尼拉绳开关（8621） · HTML",
+      "description": "向下拖动金属拉珠或点击切换按钮，释放触发阻尼弹簧回弹并点亮/熄灭暗夜台灯柔和辉光。",
+      "keywords": [
+        "ui",
+        "moments",
+        "example",
+        "motion",
+        "pull",
+        "cord",
+        "example",
+        "Pull Cord 阻尼拉绳开关（8621） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Vanilla ES Modules",
+        "Web Animations API",
+        "CSS Container Queries",
+        "Shadow DOM",
+        "View Transitions API"
+      ],
+      "doc_path": "projects/ui-moments/animations/pull-cord/README.md",
+      "spec_path": "projects/ui-moments/animations/pull-cord/preview/example.json",
+      "example_paths": [
+        "projects/ui-moments/animations/pull-cord/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "ui-moments.animation.pull-cord"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/ui-moments/animations/pull-cord/README.md",
+        "projects/ui-moments/animations/pull-cord/preview/example.json"
+      ],
+      "upstream_license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+      "runtime_scope": "Chromium 156.0.8078.4 · 阻尼弹簧拉绳开关灯切换"
+    },
+    {
       "id": "ui-moments.example.motion-swipe-velocity-confirm",
       "project": "ui-moments",
       "resource_type": "example",
@@ -21817,6 +24189,100 @@
       "runtime_scope": "Chromium 156.0.8078.4 · 滑动推进至确认提交"
     },
     {
+      "id": "ui-moments.example.motion-tide-progress",
+      "project": "ui-moments",
+      "resource_type": "example",
+      "name": "Tide Progress 潮汐液面进度（8619） · HTML",
+      "description": "拖动进度滑杆或点击灌注脉冲，观察液体随水位变化物理晃动并在液面上下以反相双色清晰穿透显示百分比。",
+      "keywords": [
+        "ui",
+        "moments",
+        "example",
+        "motion",
+        "tide",
+        "progress",
+        "example",
+        "Tide Progress 潮汐液面进度（8619） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Vanilla ES Modules",
+        "Web Animations API",
+        "CSS Container Queries",
+        "Shadow DOM",
+        "View Transitions API"
+      ],
+      "doc_path": "projects/ui-moments/animations/tide-progress/README.md",
+      "spec_path": "projects/ui-moments/animations/tide-progress/preview/example.json",
+      "example_paths": [
+        "projects/ui-moments/animations/tide-progress/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "ui-moments.animation.tide-progress"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/ui-moments/animations/tide-progress/README.md",
+        "projects/ui-moments/animations/tide-progress/preview/example.json"
+      ],
+      "upstream_license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+      "runtime_scope": "Chromium 156.0.8078.4 · 潮汐液面晃动与反相裁剪数字"
+    },
+    {
+      "id": "uiverse-galaxy.example.motion-crystal-pyramid-3d",
+      "project": "uiverse-galaxy",
+      "resource_type": "example",
+      "name": "虹彩 3D 水晶四棱锥（7618） · HTML",
+      "description": "暂停/继续或调速观察 4 片 clip-path 等腰三角面片折出的虹彩水晶四棱锥 4 s Y 轴自旋与底部模糊投影。",
+      "keywords": [
+        "uiverse",
+        "galaxy",
+        "example",
+        "motion",
+        "crystal",
+        "pyramid",
+        "3d",
+        "example",
+        "虹彩 3D 水晶四棱锥（7618） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/crystal-pyramid-3d/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/crystal-pyramid-3d/preview/example.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/crystal-pyramid-3d/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.animation.crystal-pyramid-3d"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/crystal-pyramid-3d/README.md",
+        "projects/uiverse-galaxy/animations/crystal-pyramid-3d/preview/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 4 片虹彩水晶四棱锥暂停恢复"
+    },
+    {
       "id": "uiverse-galaxy.example.motion-dual-block-chase-loader",
       "project": "uiverse-galaxy",
       "resource_type": "example",
@@ -21864,6 +24330,52 @@
       "runtime_scope": "Chromium 156.0.8078.4 · 暂停保持与恢复 2.4 s 对角追逐"
     },
     {
+      "id": "uiverse-galaxy.example.motion-gooey-liquid-ring",
+      "project": "uiverse-galaxy",
+      "resource_type": "example",
+      "name": "Gooey 液态融球加载环（7619） · HTML",
+      "description": "观察真挂载 SVG Gooey 高斯融球滤镜（stdDeviation=7）下的双差速圆弧（10 s / 3 s）拉丝融合与无缝闭环。",
+      "keywords": [
+        "uiverse",
+        "galaxy",
+        "example",
+        "motion",
+        "gooey",
+        "liquid",
+        "ring",
+        "example",
+        "Gooey 液态融球加载环（7619） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/gooey-liquid-ring/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/gooey-liquid-ring/preview/example.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/gooey-liquid-ring/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.animation.gooey-liquid-ring"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/gooey-liquid-ring/README.md",
+        "projects/uiverse-galaxy/animations/gooey-liquid-ring/preview/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 真挂载 SVG Gooey 融球环暂停恢复"
+    },
+    {
       "id": "cherry-studio-app.reference.previews",
       "project": "cherry-studio-app",
       "resource_type": "guide",
@@ -21907,7 +24419,9 @@
         "cherry-studio-app.animation.native-bottom-sheet",
         "cherry-studio-app.animation.rotating-text",
         "cherry-studio-app.animation.icon-swap",
-        "cherry-studio-app.animation.avatar-quota"
+        "cherry-studio-app.animation.avatar-quota",
+        "cherry-studio-app.animation.bottom-tab-loupe-shader",
+        "cherry-studio-app.animation.dot-matrix-loaders"
       ],
       "license": "AGPL-3.0",
       "verification": [
@@ -21955,7 +24469,9 @@
         "mihon.animation.reader-bars",
         "mihon.animation.shared-axis-navigation",
         "mihon.animation.predictive-back",
-        "mihon.animation.notes-reflow"
+        "mihon.animation.notes-reflow",
+        "mihon.animation.chapter-download-wavy",
+        "mihon.animation.nav-avd-morph"
       ],
       "license": "Apache-2.0",
       "verification": [
@@ -22007,7 +24523,9 @@
         "cherry-studio.animation.selector-shell",
         "cherry-studio.animation.smooth-scroll",
         "cherry-studio.animation.text-shimmer",
-        "cherry-studio.animation.search-reveal"
+        "cherry-studio.animation.search-reveal",
+        "cherry-studio.animation.browser-cursor-spring",
+        "cherry-studio.animation.painting-skeleton-reveal"
       ],
       "license": "AGPL-3.0",
       "verification": [
@@ -22061,7 +24579,11 @@
         "droiddeck.animation.logo-throbber",
         "droiddeck.animation.page-flood",
         "droiddeck.animation.session-activity",
-        "droiddeck.animation.step-out"
+        "droiddeck.animation.step-out",
+        "droiddeck.animation.frost-freeze-thaw",
+        "droiddeck.animation.empty-library-coin-ripple",
+        "droiddeck.animation.drop-sheet",
+        "droiddeck.animation.flight-dot-hop"
       ],
       "license": "GPL-3.0",
       "verification": [
@@ -22223,7 +24745,9 @@
         "uiverse-galaxy.animation.card-3d-y-flip",
         "uiverse-galaxy.animation.checkbox-stroke-ripple",
         "uiverse-galaxy.animation.tooltip-elastic-popup",
-        "uiverse-galaxy.animation.dual-block-chase-loader"
+        "uiverse-galaxy.animation.dual-block-chase-loader",
+        "uiverse-galaxy.animation.crystal-pyramid-3d",
+        "uiverse-galaxy.animation.gooey-liquid-ring"
       ],
       "license": "MIT",
       "verification": [
@@ -22276,7 +24800,12 @@
         "ui-moments.animation.jelly-directional-stretch",
         "ui-moments.animation.swipe-velocity-confirm",
         "ui-moments.animation.like-burst-feedback",
-        "ui-moments.animation.paper-fold-loader"
+        "ui-moments.animation.paper-fold-loader",
+        "ui-moments.animation.tide-progress",
+        "ui-moments.animation.leaf-tabs",
+        "ui-moments.animation.pull-cord",
+        "ui-moments.animation.merge-drops",
+        "ui-moments.animation.elastic-string"
       ],
       "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
       "verification": [
@@ -22379,7 +24908,9 @@
         "cyime.animation.split-keyboard-join-spring",
         "cyime.animation.floating-lock-sweep-and-nudge",
         "cyime.animation.space-voice-lock-and-bottom-lift-charge",
-        "cyime.animation.candidate-rubberband-and-panel-curtain"
+        "cyime.animation.candidate-rubberband-and-panel-curtain",
+        "cyime.animation.keyboard-background-motion",
+        "cyime.animation.sound-ribbon-spectrum"
       ],
       "license": "GPL-3.0",
       "verification": [
@@ -22434,7 +24965,12 @@
         "token-monitor.animation.breakdown-flip-reorder",
         "token-monitor.animation.topology-waveguide-pulse",
         "token-monitor.animation.live-rate-sparkline-morph",
-        "token-monitor.animation.hover-overflow-marquee"
+        "token-monitor.animation.hover-overflow-marquee",
+        "token-monitor.animation.recap-particle-theatre",
+        "token-monitor.animation.activity-skyline-3d",
+        "token-monitor.animation.recap-invite-particle-gather",
+        "token-monitor.animation.quota-reset-and-ghost-drain",
+        "token-monitor.animation.pointer-drag-reorder-engine"
       ],
       "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
       "verification": [

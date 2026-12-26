@@ -30,6 +30,8 @@
 - [页面共享轴过渡（2616）](animations/shared-axis-navigation/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#2616) · [HTML 演示](animations/shared-axis-navigation/preview/demo.html)
 - [双边预测返回与取消回落（2617）](animations/predictive-back/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#2617) · [HTML 演示](animations/predictive-back/preview/demo.html)
 - [笔记更新时淡入与自适应高度（2618）](animations/notes-reflow/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#2618) · [HTML 演示](animations/notes-reflow/preview/demo.html)
+- [多态波浪章节下载指示器（2619）](animations/chapter-download-wavy/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#2619) · [HTML 演示](animations/chapter-download-wavy/preview/demo.html)
+- [导航矢量变形与三圆点波浪（2620）](animations/nav-avd-morph/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#2620) · [HTML 演示](animations/nav-avd-morph/preview/demo.html)
 
 ## 完成边界
 

@@ -13,7 +13,7 @@
   "upstream_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
   "upstream_license": "Apache-2.0",
   "scope": "从画面左侧或右侧向内拖，可上下偏移。短拖回弹，长拖返回。也可用下方按钮重播。",
-  "differences": "独立 Web 重写。浏览器以拖过宽度 32% 模拟路由变化，24 px 模拟设备圆角，1 dp 映射为 1 px。系统本身按导航栈决定结果。取消使用近似缓动，未接入 Android 返回栈。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "differences": "独立 Web 重写。浏览器以拖过宽度 32% 模拟路由变化，24 px 模拟设备圆角，1 dp 映射为 1 px。系统本身按导航栈决定结果。演示内使用本地实拍山景图，取消使用近似缓动，未接入 Android 返回栈。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
   "requirements": "本地打开 demo.html，使用现代浏览器。",
   "verification": [
     "original-reimplementation",

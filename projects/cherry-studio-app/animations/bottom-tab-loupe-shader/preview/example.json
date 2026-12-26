@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "cherry-studio-app",
+  "animation_id": "cherry-studio-app.animation.bottom-tab-loupe-shader",
+  "id": "cherry-studio-app.example.motion-bottom-tab-loupe-shader",
+  "name": "底部标签栏液态玻璃放大镜 Shader（1619）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+  "upstream_license": "AGPL-3.0",
+  "scope": "拖动液态玻璃放大镜滑过标签栏或点击任意导航项，观察 WebGL2 实时光学折射畸变与 RGB 色散边缘。",
+  "differences": "独立 Web 重写。独立 WebGL2 GLSL ES 3.00 片元着色器重建底部标签栏胶囊放大镜光学折射（无 WebGL2 自动回退 Canvas 2D）；未调用 Skia RuntimeShader。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · WebGL2 放大镜切换标签与折射色散",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "packages/ui/src/components/bottom-tab-bar/bottom-tab-bar-lens-frame/bottom-tab-bar-loupe-shader.ts",
+      "symbol": "LOUPE_CANVAS_BLEED_X",
+      "line": 3,
+      "commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "sha256": "23594ae52cf8ba45dc3fe9db10d08c5253a24e36b1ffef7cc1b8625f1c0322d6",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/components/bottom-tab-bar/bottom-tab-bar-lens-frame/bottom-tab-bar-loupe-shader.ts#L3"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "token-monitor",
+  "animation_id": "token-monitor.animation.pointer-drag-reorder-engine",
+  "id": "token-monitor.example.motion-pointer-drag-reorder-engine",
+  "name": "三模式指针拖拽重排引擎（9922）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+  "upstream_license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+  "scope": "切换纵向 / 横向 / 折行网格三模式，直接拖动卡片完成无抖动排序，支持按钮一键洗牌。",
+  "differences": "独立 Web 重写。独立复现 rowDragController.js 的 DEFAULT_DRAG_THRESHOLD=4 px 激活门槛与三模式（y / x / grid）统一拖拽排序。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 三模式指针拖拽排序与模式切换",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "src/electron/renderer/rowDragController.js",
+      "symbol": "DEFAULT_DRAG_THRESHOLD",
+      "line": 15,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "f144a458059983d3da4cc26467419d7b9bd9909478466fcf12a00a6d3942494d",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/rowDragController.js#L15"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "id": "ui-moments.animation.leaf-tabs",
+  "name": "Leaf Tabs 3D 翻页选项卡",
+  "project": "ui-moments",
+  "category": "navigation",
+  "effect": "切换 D/W/M 周期时指示叶片在 3D 透视下抬升 translateZ(14px) 并绕 Y 轴翻转，联动柱状数据错峰重排。",
+  "applicable": "周/月/年统计切换、分段视图卡片。",
+  "not_applicable": "选项过多（超过 5 项）或垂直堆叠窄列表。",
+  "trigger": "点击或按左右方向键切换 Tab。",
+  "start_state": {
+    "rotateY_deg": 0,
+    "translateZ_px": 0
+  },
+  "end_state": {
+    "rotateY_deg": 180,
+    "translateZ_px": 14
+  },
+  "timing": {
+    "duration_ms": null,
+    "easing": null,
+    "delay_ms": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "lift_z_px": 14,
+    "flip_deg": 180
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "rotateY_deg": 0,
+      "translateZ_px": 0
+    },
+    "to": {
+      "rotateY_deg": 180,
+      "translateZ_px": 14
+    }
+  },
+  "synchronization": "指示页签与各柱条独立绑定 3D 旋转与高度缩放轨道，保持文字始终可读同时突出切换空间层次。",
+  "interruption": "快速连续切换直接重定向到目标槽位与新数据集。",
+  "gesture": null,
+  "accessibility": "完整 role=\"tablist\"/role=\"tab\" 与方向键导航，减动下瞬时切换高度与高亮。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Vanilla ES Modules",
+    "Web Animations API",
+    "CSS Container Queries",
+    "Shadow DOM",
+    "View Transitions API"
+  ],
+  "sources": [
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "#leaf-tabs",
+      "line": 445,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L445"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "纯合成层 transform，重排成本为零。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "8620",
+  "display_name": "Leaf Tabs 3D 翻页选项卡（8620）",
+  "example_paths": [
+    "projects/ui-moments/animations/leaf-tabs/preview/demo.html"
+  ],
+  "related_resources": [
+    "ui-moments.example.motion-leaf-tabs"
+  ],
+  "preview_path": "projects/ui-moments/animations/leaf-tabs/preview/demo.html"
+}

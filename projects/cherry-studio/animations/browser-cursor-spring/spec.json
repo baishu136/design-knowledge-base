@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "cherry-studio.animation.browser-cursor-spring",
+  "name": "8 弹簧解析弧线 AI 指针",
+  "project": "cherry-studio",
+  "category": "physics",
+  "effect": "由 x/y/heading/stretch/scoot/rotation/visibility/progress 八枚解析阻尼弹簧驱动智能指针，沿三次弧线飞行并随速度拉伸朝向，抵达后模拟点击压弹。",
+  "applicable": "AI 浏览器代理自动化演示、教学引导光标与协同指针。",
+  "not_applicable": "替代真实用户原生鼠标光标。",
+  "trigger": "点击画板内任意目标点或按钮自动巡航，观察速度拉伸、转角惯性与抵达脉动。",
+  "start_state": {
+    "x": 80,
+    "y": 120
+  },
+  "end_state": {
+    "x": "target",
+    "y": "target"
+  },
+  "timing": {
+    "duration_ms": null,
+    "spring": {
+      "response_s": 0.13,
+      "damping_fraction": 0.85
+    },
+    "delay_ms": null,
+    "easing": null,
+    "repeat": null
+  },
+  "properties": {
+    "spring_count": 8
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "x": 80,
+      "y": 120
+    },
+    "to": {
+      "x": "target",
+      "y": "target"
+    }
+  },
+  "synchronization": "每帧采用闭式欠阻尼解析公式步进 8 组状态量，避免掉帧发散；长距离飞行自动抬高弧线曲率并按切线旋转指针朝向。",
+  "interruption": "飞行中途点击新目标直接携带现有速度无缝转向。",
+  "gesture": null,
+  "accessibility": "提供按钮触发巡航站点，减动模式下直接定位并显示抵达环。",
+  "dependencies": [
+    "TypeScript",
+    "React 19",
+    "Electron 45",
+    "Tailwind CSS 4",
+    "Radix UI",
+    "Motion React"
+  ],
+  "sources": [
+    {
+      "path": "src/renderer/components/BrowserCursorAnimation.ts",
+      "symbol": "Spring",
+      "line": 8,
+      "commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+      "sha256": "6c2e485dc94dc253dfae3d1a67c9d243eb8c18444b2222b4d21f903d973e9bdd",
+      "url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/src/renderer/components/BrowserCursorAnimation.ts#L8"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "纯 Canvas/DOM 轻量变换，无布局抖动。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "AGPL-3.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "source_commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+  "review_date": "2026-12-14",
+  "related_resources": [
+    "cherry-studio.animation.composer-dock",
+    "cherry-studio.example.motion-browser-cursor-spring"
+  ],
+  "code": "3619",
+  "display_name": "8 弹簧解析弧线 AI 指针（3619）",
+  "example_paths": [
+    "projects/cherry-studio/animations/browser-cursor-spring/preview/demo.html"
+  ],
+  "preview_path": "projects/cherry-studio/animations/browser-cursor-spring/preview/demo.html"
+}

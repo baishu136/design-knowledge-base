@@ -16,3 +16,8 @@
 | [滑动确认末端磁吸与速度阈值判定（8616）](../animations/swipe-velocity-confirm/README.md) | `a82d4693aa96` | 相同 | 复现 12 px 平方根磁吸、88% 位移或 >32% 且 >450 px/s 速度双门槛与 0.4× 速度弹簧回弹。 |
 | [点赞爆发四轨联动与无重叠滚数（8617）](../animations/like-burst-feedback/README.md) | `a82d4693aa96` | 相同 | 复现 520/240 ms 心形弹跳、冲击环、延迟 60 ms 的 8 粒奇偶半径火花（560 ms）与 380 ms 无重叠滚数。 |
 | [纸张折叠 3D 透视折页加载器（8618）](../animations/paper-fold-loader/README.md) | `a82d4693aa96` | 相同 | 复现 2.4 s 三页负相位 3D 折纸循环（86 px、perspective 1.7×、-30 ms/-0.065/-0.13 延迟），补暂停与减动降级。 |
+| [Tide Progress 潮汐液面进度（8619）](../animations/tide-progress/README.md) | `a82d4693aa96` | 相同 | 液面随进度升降并伴随物理晃动波浪，进度文字通过双色裁剪在液面内外实时反相显示。 |
+| [Leaf Tabs 3D 翻页选项卡（8620）](../animations/leaf-tabs/README.md) | `a82d4693aa96` | 相同 | 切换 D/W/M 周期时指示叶片在 3D 透视下抬升 translateZ(14px) 并绕 Y 轴翻转，联动柱状数据错峰重排。 |
+| [Pull Cord 阻尼拉绳开关（8621）](../animations/pull-cord/README.md) | `a82d4693aa96` | 相同 | 向下拖拽或点击灯绳触发物理开关灯，松手后绳结沿阻尼弹簧纵向回弹并伴随微摆。 |
+| [Merge Drops 磁吸融球液滴（8622）](../animations/merge-drops/README.md) | `a82d4693aa96` | 相同 | 拖动小液滴靠近主液滴时通过 SVG Gooey 滤镜实时拉丝融合，拉远后橡皮筋拉断并回弹合并。 |
+| [Elastic String 弹性拨动琴弦（8623）](../animations/elastic-string/README.md) | `a82d4693aa96` | 相同 | 拨动或点击拉扯 SVG 二次贝塞尔琴弦后，琴弦继承释放速度产生高频欠阻尼往复余震直至平静。 |

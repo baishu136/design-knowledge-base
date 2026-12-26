@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "id": "ui-moments.animation.tide-progress",
+  "name": "Tide Progress 潮汐液面进度",
+  "project": "ui-moments",
+  "category": "progress",
+  "effect": "液面随进度升降并伴随物理晃动波浪，进度文字通过双色裁剪在液面内外实时反相显示。",
+  "applicable": "存储用量、电池电量、水波下载进度等具象化仪表。",
+  "not_applicable": "极小徽章尺寸或严禁动态纹理的金融报表。",
+  "trigger": "拖动进度滑杆、点击预设档位或触发注水脉冲。",
+  "start_state": {
+    "progress": 0.55
+  },
+  "end_state": {
+    "progress": "target [0, 1]"
+  },
+  "timing": {
+    "duration_ms": null,
+    "easing": null,
+    "delay_ms": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "wave_mode": "dual-sine slosh",
+    "text_inversion": "clipped dual-layer"
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "progress": 0.55
+    },
+    "to": {
+      "progress": "target [0, 1]"
+    }
+  },
+  "synchronization": "使用实时正弦叠加波浪与阻尼晃动角速度，当目标进度突变时注入额外波幅并在液面上下绘制两层同位反相百分比文字实现高对比穿透效果。",
+  "interruption": "连续调节进度直接累加能量并平滑收敛，无需中断重建。",
+  "gesture": null,
+  "accessibility": "原生 range/按钮同步 aria-valuenow，减动模式下保持平整液面静止。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Vanilla ES Modules",
+    "Web Animations API",
+    "CSS Container Queries",
+    "Shadow DOM",
+    "View Transitions API"
+  ],
+  "sources": [
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "#tide-progress",
+      "line": 461,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L461"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "Canvas 单层轻量波形裁剪，60 FPS 压力极低。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "8619",
+  "display_name": "Tide Progress 潮汐液面进度（8619）",
+  "example_paths": [
+    "projects/ui-moments/animations/tide-progress/preview/demo.html"
+  ],
+  "related_resources": [
+    "ui-moments.example.motion-tide-progress"
+  ],
+  "preview_path": "projects/ui-moments/animations/tide-progress/preview/demo.html"
+}

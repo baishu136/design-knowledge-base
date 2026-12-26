@@ -21,8 +21,8 @@ def register(add):
           <label><input type="checkbox" id="lock">禁用</label>
         </div>""",
         """
-        #ink-stage{--rail:#e2e2e6;--ink:#18181b;--raised:#fff;--spr:cubic-bezier(.3,1.45,.5,1)}
-        #ink-stage.dark{background:#111113;--rail:#27272b;--ink:#fafafa;--raised:#232326}
+        #ink-stage{--rail:#2b2d36;--ink:#f4f4f6;--raised:#17181d;--spr:cubic-bezier(.3,1.45,.5,1)}
+        #ink-stage.dark{background:#0b0c10;--rail:#23252d;--ink:#ffffff;--raised:#14151a}
         .ink{position:relative;width:84px;height:46px;min-height:0;padding:0;border:0;border-radius:23px;background:var(--rail);overflow:hidden;isolation:isolate;cursor:pointer}
         .ink:hover:enabled{background:var(--rail)}
         .ink-fill{position:absolute;inset:0;background:var(--ink);clip-path:circle(0 at 23px 50%)}
@@ -83,12 +83,12 @@ def register(add):
         </div>""",
         """
         .dial{position:relative;width:152px;height:152px;user-select:none;touch-action:none}
-        .dial-ticks i{position:absolute;left:50%;top:50%;width:3px;height:8px;border-radius:2px;background:#b9bcc4;transform-origin:center;transform:translate(-50%,-50%) rotate(var(--a)) translateY(-66px);transition:height 300ms cubic-bezier(.3,1.45,.5,1),background 200ms}
-        .dial-ticks i[data-on]{height:12px;background:var(--ink)}
-        .dial-knob{position:absolute;inset:28px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#eceef2);border:1px solid var(--line);box-shadow:0 2px 6px #0002,0 8px 20px #0001;transform:rotate(var(--turn));cursor:grab;transition:scale 130ms cubic-bezier(.2,.9,.34,1.16)}
+        .dial-ticks i{position:absolute;left:50%;top:50%;width:3px;height:8px;border-radius:2px;background:#454958;transform-origin:center;transform:translate(-50%,-50%) rotate(var(--a)) translateY(-66px);transition:height 300ms cubic-bezier(.3,1.45,.5,1),background 200ms}
+        .dial-ticks i[data-on]{height:12px;background:#f4f4f6}
+        .dial-knob{position:absolute;inset:28px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#2e313b,#1b1d24);border:1px solid #3a3e4d;box-shadow:0 4px 14px #0006,inset 0 1px 0 #ffffff1a;transform:rotate(var(--turn));cursor:grab;transition:scale 130ms cubic-bezier(.2,.9,.34,1.16)}
         .dial[data-drag] .dial-knob{scale:.96;cursor:grabbing;transition:scale 45ms cubic-bezier(.2,.8,.2,1)}
-        .dial-notch{position:absolute;left:50%;top:10px;width:4px;height:14px;border-radius:2px;background:var(--ink);translate:-50% 0}
-        .dial-value{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;font:650 22px/1 var(--font,sans-serif);font-variant-numeric:tabular-nums;color:var(--ink)}""",
+        .dial-notch{position:absolute;left:50%;top:10px;width:4px;height:14px;border-radius:2px;background:#f4f4f6;translate:-50% 0}
+        .dial-value{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;font:650 22px/1 var(--font,sans-serif);font-variant-numeric:tabular-nums;color:#f4f4f6}""",
         """
         const dial=$('#dial'),knob=$('#knob'),out=$('#val'),ticksEl=$('#ticks');
         const min=0,max=10,sweep=135,step=27,ticks=[];
@@ -164,10 +164,10 @@ def register(add):
         </div>""",
         """
         .hold-wrap{display:grid;place-items:center;gap:14px}
-        .hold{position:relative;width:168px;height:50px;border-radius:25px;border:1px solid #18181b52;background:var(--card);color:var(--ink);overflow:hidden;padding:0;transition:width 550ms cubic-bezier(.3,1.45,.5,1),scale 250ms cubic-bezier(.3,1.45,.5,1),background 300ms,color 300ms}
+        .hold{position:relative;width:168px;height:50px;border-radius:25px;border:1px solid #484c5c;background:#20222a;color:#f4f4f6;overflow:hidden;padding:0;transition:width 550ms cubic-bezier(.3,1.45,.5,1),scale 250ms cubic-bezier(.3,1.45,.5,1),background 300ms,color 300ms}
         .hold[data-holding]{scale:.965}
-        .hold[data-done]{width:50px;background:var(--ink);color:white;border-color:var(--ink)}
-        .hold-fill{position:absolute;inset:0;background:#18181b1a;transform-origin:left center;transform:scaleX(0)}
+        .hold[data-done]{width:50px;background:#f4f4f6;color:#111318;border-color:#f4f4f6}
+        .hold-fill{position:absolute;inset:0;background:#ffffff24;transform-origin:left center;transform:scaleX(0)}
         .hold-label{position:relative;z-index:1;font-weight:600;transition:opacity 200ms,filter 200ms}
         .hold[data-done] .hold-label{opacity:0;filter:blur(3px)}
         .hold-check{position:absolute;inset:0;margin:auto;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:24;stroke-dashoffset:24;transition:stroke-dashoffset 400ms cubic-bezier(.16,1,.3,1) 200ms}
@@ -330,11 +330,11 @@ def register(add):
         .n-labels span{transition:translate 350ms var(--spr),color 200ms}
         .n-labels span[data-on]{color:var(--ink);font-weight:650;translate:0 -3px}
         .notch input[type=range]{position:absolute;left:0;right:0;bottom:0;width:100%;height:34px;margin:0;opacity:0;cursor:pointer;z-index:2}
-        .n-track{position:relative;height:34px;border-radius:17px;background:#e4e5e9}
+        .n-track{position:relative;height:34px;border-radius:17px;background:#282a34;border:1px solid #383b4a}
         .notch input:focus-visible + .n-track{outline:2px solid var(--accent);outline-offset:3px}
-        .n-fill{position:absolute;left:0;top:0;bottom:0;border-radius:17px;background:#18181b18;width:calc(var(--v)*(100% - 40px)/4 + 37px);transition:width 450ms var(--spr)}
-        .n-track i{position:absolute;top:50%;left:calc(20px + var(--n)*(100% - 40px)/4);width:4px;height:4px;border-radius:50%;background:#989ba3;translate:-50% -50%}
-        .n-thumb{position:absolute;top:3px;left:calc(var(--v)*(100% - 40px)/4 + 3px);width:34px;height:28px;border-radius:14px;background:var(--card);box-shadow:0 1px 3px #0003;transition:left 450ms var(--spr),width 300ms var(--spr),margin-left 300ms var(--spr),scale 120ms}
+        .n-fill{position:absolute;left:0;top:0;bottom:0;border-radius:17px;background:#ffffff1c;width:calc(var(--v)*(100% - 40px)/4 + 37px);transition:width 450ms var(--spr)}
+        .n-track i{position:absolute;top:50%;left:calc(20px + var(--n)*(100% - 40px)/4);width:4px;height:4px;border-radius:50%;background:#6e7488;translate:-50% -50%}
+        .n-thumb{position:absolute;top:2px;left:calc(var(--v)*(100% - 40px)/4 + 2px);width:34px;height:28px;border-radius:14px;background:#f4f4f6;box-shadow:0 2px 6px #0006;transition:left 450ms var(--spr),width 300ms var(--spr),margin-left 300ms var(--spr),scale 120ms}
         .notch[data-drag] .n-thumb{width:44px;margin-left:-5px;scale:.96}""",
         """
         const wrap=$('#notch'),rng=$('#rng'),labs=all('.n-labels span'),names=['XS','S','M','L','XL'];

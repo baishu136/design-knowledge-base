@@ -21,7 +21,7 @@ act.onclick=button.onclick=()=>{
         """<section class="sample"><div id="face"><b>森</b><svg viewBox="0 0 44 44" aria-hidden="true">
           <defs><linearGradient id="rain"><stop stop-color="#13bd80"/><stop offset=".5" stop-color="#addb82"/><stop offset="1" stop-color="#1f9c98"/></linearGradient></defs>
           <g transform="rotate(-90 22 22)"><g id="art"><circle stroke="url(#rain)"/><circle id="glow" stroke="white" opacity="0"/></g>
-          <g id="quota" opacity="0"><circle stroke="#dedede"/><circle id="arc" stroke="#087244"/></g></g></svg></div><h2 id="count">本期额度</h2></section>""",
+          <g id="quota" opacity="0"><circle stroke="#2f3545"/><circle id="arc" stroke="#34d399"/></g></g></svg></div><h2 id="count">本期额度</h2></section>""",
         '重播交接',"""
 .sample{text-align:center}.sample h2{font-size:16px;margin:14px 0 0}
 #face{width:132px;aspect-ratio:1;margin:auto;position:relative;display:grid;place-items:center}
@@ -94,14 +94,14 @@ act.onclick=()=>{
 };
 """)
     demo(M,'predictive-back','从画面左侧或右侧向内拖，可上下偏移。短拖回弹，长拖返回。也可用下方按钮重播。',
-        '浏览器以拖过宽度 32% 模拟路由变化，24 px 模拟设备圆角，1 dp 映射为 1 px。系统本身按导航栈决定结果。取消使用近似缓动，未接入 Android 返回栈。',
+        '浏览器以拖过宽度 32% 模拟路由变化，24 px 模拟设备圆角，1 dp 映射为 1 px。系统本身按导航栈决定结果。演示内使用本地实拍山景图，取消使用近似缓动，未接入 Android 返回栈。',
         """<div id="book"><section><small>我的书架</small><h2>最近阅读</h2><p>山间来信</p><p>沿岸的夏天</p><p>低空飞行</p></section>
         <i id="dim"></i><article id="sheet"><small>山间来信　/　07</small><h2>夜班列车</h2><div></div><p>从两侧向内滑动返回</p></article></div>""",'演示返回',"""
-#book{position:relative;width:min(100%,322px);height:302px;border-radius:22px;overflow:hidden;touch-action:none;user-select:none;cursor:grab}
-#book>*{position:absolute;inset:0;padding:22px;background:var(--card)}
-#book #dim{background:black;opacity:0}#book h2{margin-top:6px}#book p{padding:10px 0;border-bottom:1px solid var(--line)}
-#sheet{background:#f6f1e7}#sheet div{height:133px;border-radius:8px;background:radial-gradient(circle at 66% 32%,#ffe49c 0 8%,transparent 8.5%),linear-gradient(150deg,transparent 58%,#284e62 58%),linear-gradient(205deg,transparent 48%,#567987 48%),linear-gradient(#253364,#dfa78f)}
-#sheet p{border:0;text-align:center}#book section.dark{background:#171b22;color:white}#book .dark p,#book .dark small{color:#cedcf2}
+#book{position:relative;width:min(100%,322px);height:296px;border-radius:18px;overflow:hidden;touch-action:none;user-select:none;cursor:grab;border:1px solid #ffffff1a}
+#book>*{position:absolute;inset:0;padding:20px;background:var(--card)}
+#book #dim{background:black;opacity:0}#book h2{margin-top:6px;color:var(--ink)}#book p{padding:10px 0;border-bottom:1px solid var(--line)}
+#sheet{background:#1b1e26;color:#f3f5fa}#sheet div{height:132px;border-radius:10px;background:url("../../../../../assets/demo-images/mountain-sunset.jpg") center/cover;border:1px solid #ffffff14}
+#sheet p{border:0;text-align:center;color:#a9b2c4}#book section.dark{background:#101319;color:white}#book .dark p,#book .dark small{color:#cedcf2}
 ""","""
 const host=$('#book'),sheet=$('#sheet'),dim=$('#dim');
 let job,edge=1,dy=0,progress=0,origin,commit=0;
@@ -144,7 +144,7 @@ document.onkeydown=e=>{if(e.key==='Escape'){begin();say('已取消')}};
         <svg viewBox="0 0 340 260" aria-hidden="true"><path id="outline" stroke-width="1.4"/></svg>
         <button id="opts" aria-expanded="false">选项　···</button>
         <div id="list" inert><button>加入收藏</button><button>管理快捷方式</button><button>查看详细信息</button></div></div>""",'切换选项',"""
-#deck{position:relative;isolation:isolate;width:min(100%,340px);aspect-ratio:340/260;border-radius:18px;overflow:hidden;padding:6% 4%;background:linear-gradient(132deg,#244965,#102236 65%,#343347)}
+#deck{position:relative;isolation:isolate;width:min(100%,340px);aspect-ratio:340/260;border-radius:16px;overflow:hidden;padding:6% 4%;background:linear-gradient(to top,#090d16dc,#090d1628),url("../../../../../assets/demo-images/dusk-valley.jpg") center/cover;border:1px solid #ffffff1c}
 #deck h2{position:absolute;bottom:22%}#deck:has([aria-expanded=true]) :is(h2,p){visibility:hidden}#deck p{position:absolute;bottom:12%;color:#bcc9d7}
 #deck svg,#deck i{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 #deck i{opacity:0;background:#00000059}

@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "id": "token-monitor.animation.pointer-drag-reorder-engine",
+  "name": "三模式指针拖拽重排引擎",
+  "project": "token-monitor",
+  "category": "gesture",
+  "effect": "同一套纯几何指针求解器同时驱动纵向列表、横向条带与折行 Flex 网格三模式平滑拖拽重排，超过 4 px 门槛才激活以免误吞点击。",
+  "applicable": "仪表盘卡片编排、设置列表优先级排序与快捷栏自定义。",
+  "not_applicable": "万级虚拟列表未分页场景。",
+  "trigger": "切换排列模式（纵向/横向/折行网格），直接拖拽卡片重新排序或点击随机洗牌。",
+  "start_state": {
+    "order": "initial"
+  },
+  "end_state": {
+    "order": "reordered"
+  },
+  "timing": {
+    "duration_ms": null,
+    "easing": null,
+    "delay_ms": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "drag_threshold_px": 4,
+    "modes": [
+      "y",
+      "x",
+      "grid"
+    ]
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "order": "initial"
+    },
+    "to": {
+      "order": "reordered"
+    }
+  },
+  "synchronization": "在滚动容器内容空间内一次快照全部条目矩形与 grabOffset，避免展开行折叠或自动滚动导致光标偏移；非拖拽兄弟项以 transform 实时让位。",
+  "interruption": "松手、Cancel 或 Esc 即刻提交或无损回滚到快照顺序。",
+  "gesture": null,
+  "accessibility": "每项支持键盘方向键调序并实时播报新序号，减动模式下无过渡瞬移。",
+  "dependencies": [
+    "Electron 45.8.2",
+    "Node >=22.22.0",
+    "Vanilla HTML/CSS/JS (zero UI framework)",
+    "Web Animations API",
+    "CSS Popover & Anchor Positioning",
+    "Canvas 2D & SVG Filters",
+    "koffi FFI (macOS Liquid Glass / Win32)",
+    "Windows Direct2D HostBackdrop (C#/.NET)"
+  ],
+  "sources": [
+    {
+      "path": "src/electron/renderer/rowDragController.js",
+      "symbol": "DEFAULT_DRAG_THRESHOLD",
+      "line": 15,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "f144a458059983d3da4cc26467419d7b9bd9909478466fcf12a00a6d3942494d",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/rowDragController.js#L15"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "快照仅在 drag start 读取一次布局，拖拽中纯 transform 零回流。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "9922",
+  "display_name": "三模式指针拖拽重排引擎（9922）",
+  "example_paths": [
+    "projects/token-monitor/animations/pointer-drag-reorder-engine/preview/demo.html"
+  ],
+  "related_resources": [
+    "token-monitor.example.motion-pointer-drag-reorder-engine"
+  ],
+  "preview_path": "projects/token-monitor/animations/pointer-drag-reorder-engine/preview/demo.html"
+}

@@ -9,11 +9,11 @@ def register(add):
     <div class="stack"><button>按添加时间</button><button>按最近阅读</button><button>按标题排序</button></div></dialog>""",
     """
     .card h2{margin-top:18px}button{border-radius:30px}
-    dialog{width:min(100%,460px);max-width:100%;background:#fcf7ff;inset:auto 0 0;margin:auto auto 0;border-radius:28px 28px 0 0;padding:12px 24px 26px;transition:transform .35s;animation:slide .35s}
-    dialog.tablet{inset:0;margin:auto;border-radius:28px;max-height:calc(100dvh - 32px);animation:fade .35s}
-    dialog .stack{margin-top:22px;gap:6px}dialog .stack button{background:transparent;text-align:left;justify-content:start;border:0;padding:14px 18px}
-    dialog .stack [aria-pressed=true]{background:#d9e2ff;color:#001945}
-    #grip{padding:10px;cursor:ns-resize;display:grid;place-items:center}#grip:after{content:"";height:4px;width:36px;border-radius:8px;background:#c6c5cf}
+    dialog{width:min(100%,460px);max-width:100%;background:#1e212a;inset:auto 0 0;margin:auto auto 0;border-radius:24px 24px 0 0;padding:12px 24px 26px;transition:transform .35s;animation:slide .35s;color:#f1f3f8;border:1px solid #303542}
+    dialog.tablet{inset:0;margin:auto;border-radius:24px;max-height:calc(100dvh - 32px);animation:fade .35s}
+    dialog .stack{margin-top:20px;gap:6px}dialog .stack button{background:transparent;text-align:left;justify-content:start;border:0;padding:12px 16px;color:#d6dce8}
+    dialog .stack [aria-pressed=true]{background:#1f3359;color:#93c5fd}
+    #grip{padding:10px;cursor:ns-resize;display:grid;place-items:center}#grip:after{content:"";height:4px;width:36px;border-radius:8px;background:#4b5263}
     @keyframes slide{from{transform:translateY(100%)}}@keyframes fade{from{opacity:0}}""",
     """
     const sheet=$('dialog'),grip=$('#grip'),tablet=$('#tablet'),implicit=$('#implicit');
@@ -44,7 +44,7 @@ def register(add):
     </section></div>""",
     """
     .card{overflow:hidden;padding:0}.book{justify-content:start;gap:18px;padding:24px}
-    .cover{width:78px;height:102px;border-radius:9px;background:radial-gradient(circle at 65% 33%,#ffefc4 0 12%,transparent 13%),linear-gradient(155deg,transparent 0 52%,#245786 53% 65%,transparent 66%),linear-gradient(15deg,#143362 32%,#80bce9 33% 55%,#b7ddf7 56%)}
+    .cover{width:78px;height:102px;border-radius:9px;background:url("../../../../../assets/demo-images/coastal-train.jpg") center/cover;border:1px solid #ffffff1c;flex:none}
     #heading{display:flex;width:100%;justify-content:space-between;border:none;border-radius:0;padding:12px 24px;background:var(--soft);font-size:14px;font-weight:600}
     #heading:focus-visible{outline-offset:-4px}
     #info{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .24s,opacity .24s}
@@ -64,7 +64,7 @@ def register(add):
     """
     <div class="stage"><section class="card"><div class="row"><div><h3>下载离线章节</h3><p id="state">正在下载</p></div>
       <div id="meter" role="progressbar" aria-label="章节下载进度"><svg width="96" height="96" viewBox="0 0 100 100" aria-hidden="true">
-        <circle r="43" cx="50" cy="50" stroke="#d9e2ff"/><circle id="arc" r="43" cx="50" cy="50" stroke="#0058ca" pathLength="100" stroke-linecap="round"/>
+        <circle r="43" cx="50" cy="50" stroke="#24344d"/><circle id="arc" r="43" cx="50" cy="50" stroke="#60a5fa" pathLength="100" stroke-linecap="round"/>
       </svg><strong></strong></div></div>
       <input aria-label="模拟进度" id="progress" type="range" min="0" max="100" value="38">
       <div class="actions"><button data-value="0">未知</button><button data-value="65">65%</button><button data-value="100">完成</button></div>
@@ -92,11 +92,11 @@ def register(add):
     <div class="tools"><label>窗口<input aria-label="窗口宽度" id="width" type="range" min="400" max="1400" step="10" value="1100"></label>
     <label>单边留空<input aria-label="单侧边距" id="inset" type="range" min="0" max="80" value="20"></label><label><input id="rtl" type="checkbox">RTL</label></div>""",
     """
-    .frame{background:#c3d3f4;outline:1px solid #aab8d6;border-radius:20px;overflow:hidden;width:100%}
+    .frame{background:#12151d;outline:1px solid #2b3140;border-radius:16px;overflow:hidden;width:100%}
     .panes{display:grid;background:var(--card);min-height:236px}
     .panes>*{padding:clamp(8px,2vw,22px);min-width:0}.panes h2{margin:8px 0 24px;color:var(--accent);font-size:clamp(15px,3vw,23px)}
-    section{background:var(--soft)}section p{margin-top:12px}.covers{display:flex;gap:6%}i{background:linear-gradient(145deg,#79ace0,#234179);aspect-ratio:.72;width:29%;max-width:84px;border-radius:7px}
-    i:nth-child(2){background:linear-gradient(30deg,#b47458,#f1d3af)}i:nth-child(3){background:linear-gradient(60deg,#214757,#b4d9d3)}
+    section{background:var(--soft)}section p{margin-top:12px}.covers{display:flex;gap:6%}i{background:url("../../../../../assets/demo-images/coastal-train.jpg") center/cover;aspect-ratio:.72;width:29%;max-width:84px;border-radius:7px;border:1px solid #ffffff1c}
+    i:nth-child(2){background-image:url("../../../../../assets/demo-images/ocean-arch.jpg")}i:nth-child(3){background-image:url("../../../../../assets/demo-images/ember-canyon.jpg")}
     .tools label{max-width:100%}""",
     """
     function layout(){

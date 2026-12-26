@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "droiddeck",
+  "animation_id": "droiddeck.animation.frost-freeze-thaw",
+  "id": "droiddeck.example.motion-frost-freeze-thaw",
+  "name": "34 枚分形冰晶与 46 片碎冰崩落（4621）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+  "upstream_license": "GPL-3.0",
+  "scope": "点击冻结/解冻按钮，观察卡片缩至 0.82× 并生长 34 枚分形冰晶，解冻瞬间碎裂为 46 片受重力旋转的冰渣崩落。",
+  "differences": "独立 Web 重写。独立复现 SessionFrost.kt 的 CRYSTALS=34、SHARDS=46、FROST_CARD_SCALE=0.82f 与冷色矩阵滤镜；背景使用本地游戏插画 dusk-valley.jpg。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 冻结缩放冰晶凝结与解冻碎冰崩落",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/SessionFrost.kt",
+      "symbol": "CRYSTALS",
+      "line": 78,
+      "commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "sha256": "63aaa8b3a392d643223cc5f3c554bde571be1516d3f284deea546c48aadac998",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/SessionFrost.kt#L78"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

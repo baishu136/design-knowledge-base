@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "id": "cherry-studio.animation.painting-skeleton-reveal",
+  "name": "马赛克色块骨架溶解显现",
+  "project": "cherry-studio",
+  "category": "image-reveal",
+  "effect": "生图占位闪烁最多 256 格圆角骨架块；真实图片就绪后各格瞬时采样对应区域均色，闭合缝隙并在 600 ms 内随机错峰溶解显现完整实拍图。",
+  "applicable": "AI 绘图结果显现、高清图库渐进揭幕。",
+  "not_applicable": "极小缩略图或无实图色值的纯文字列表。",
+  "trigger": "点击“开始生图→显现”观察闪烁占位、色块取样与溶解揭幕，可随时重播。",
+  "start_state": {
+    "phase": "blinking-skeleton"
+  },
+  "end_state": {
+    "phase": "revealed-photo"
+  },
+  "timing": {
+    "duration_ms": {
+      "blink": 2000,
+      "fade": 600
+    },
+    "delay_ms": null,
+    "easing": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "max_grid_cells": 256
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "phase": "blinking-skeleton"
+    },
+    "to": {
+      "phase": "revealed-photo"
+    }
+  },
+  "synchronization": "基于图像离屏缩略像素计算每格平均 RGB 颜色，再用哈希噪声为最多 256 个方块分配不同淡出延迟，形成宛如马赛克融化般的丝滑揭示。演示使用本地实拍山景图。",
+  "interruption": "重播或换图立即重置相位并重新采样当前图片。",
+  "gesture": null,
+  "accessibility": "状态变更播报阶段文本；减动模式下跳过闪烁直接显现清晰图片。",
+  "dependencies": [
+    "TypeScript",
+    "React 19",
+    "Electron 45",
+    "Tailwind CSS 4",
+    "Radix UI",
+    "Motion React"
+  ],
+  "sources": [
+    {
+      "path": "src/renderer/pages/paintings/components/PaintingSkeletonSurface.tsx",
+      "symbol": "MAX_GRID_CELLS",
+      "line": 24,
+      "commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+      "sha256": "d97387dfc2bdf5a423b0363d149e7d9c23b4b00f6e9035dd2f6d4677ee5d5319",
+      "url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/src/renderer/pages/paintings/components/PaintingSkeletonSurface.tsx#L24"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "离屏采样仅执行一次，单 Canvas 绘制零节点爆炸。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "AGPL-3.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "source_commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+  "review_date": "2026-12-14",
+  "related_resources": [
+    "cherry-studio.animation.heatmap-entry",
+    "cherry-studio.example.motion-painting-skeleton-reveal"
+  ],
+  "code": "3620",
+  "display_name": "马赛克色块骨架溶解显现（3620）",
+  "example_paths": [
+    "projects/cherry-studio/animations/painting-skeleton-reveal/preview/demo.html"
+  ],
+  "preview_path": "projects/cherry-studio/animations/painting-skeleton-reveal/preview/demo.html"
+}

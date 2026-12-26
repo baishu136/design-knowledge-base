@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "id": "droiddeck.animation.drop-sheet",
+  "name": "顶部幕帘面板与解耦弹性按钮",
+  "project": "droiddeck",
+  "category": "gesture-sheet",
+  "effect": "从屏幕顶部拉下带 12 个错峰内容项的快捷控制幕帘，底部手柄按钮通过独立 ride 弹簧与幕帘脱钩微微上弹跟随。",
+  "applicable": "掌机/移动端顶部快捷控制栏、下拉工具抽屉。",
+  "not_applicable": "长篇复杂多层嵌套表单。",
+  "trigger": "点击拉下/收起按钮或直接上下拖拽手柄测试过门槛吸附。",
+  "start_state": {
+    "open": false,
+    "progress": 0
+  },
+  "end_state": {
+    "open": true,
+    "progress": 1
+  },
+  "timing": {
+    "duration_ms": null,
+    "easing": null,
+    "delay_ms": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "pieces": 12
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "open": false,
+      "progress": 0
+    },
+    "to": {
+      "open": true,
+      "progress": 1
+    }
+  },
+  "synchronization": "将面板位移 pull、内部内容错峰 pieces(12) 与触发按钮弹跳 ride 拆为独立弹簧变量，使开合瞬间具有鲜明的重量与缓冲层次。",
+  "interruption": "开合途中反向点击或拖拽即时中断接管。",
+  "gesture": null,
+  "accessibility": "收起时内容区 inert 防误聚焦，Esc 快捷收起。",
+  "dependencies": [
+    "Kotlin 2.1.0",
+    "Jetpack Compose BOM 2024.02.00",
+    "Material3",
+    "Compose Canvas",
+    "Android View Animation",
+    "Coil 2.6.0"
+  ],
+  "sources": [
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/DropSheet.kt",
+      "symbol": "DROP_PIECES",
+      "line": 94,
+      "commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "sha256": "541cd14734e152a2da6682cbd17965a389ce4817c485bde93bc394219c05f7b9",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/DropSheet.kt#L94"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "纯 transform/opacity 驱动，无反复测量高度。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "GPL-3.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "source_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+  "review_date": "2026-12-14",
+  "related_resources": [
+    "droiddeck.animation.lift-sheet",
+    "droiddeck.example.motion-drop-sheet"
+  ],
+  "code": "4623",
+  "display_name": "顶部幕帘面板与解耦弹性按钮（4623）",
+  "example_paths": [
+    "projects/droiddeck/animations/drop-sheet/preview/demo.html"
+  ],
+  "preview_path": "projects/droiddeck/animations/drop-sheet/preview/demo.html"
+}

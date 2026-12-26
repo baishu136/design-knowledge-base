@@ -10,7 +10,7 @@ def register(add):
     <label><input id="disable" type="checkbox">禁用</label><label><input id="invalid" type="checkbox">无效状态</label></div>""",
     """
     #save{font-size:13px;gap:6px;min-height:30px;padding:5px 10px;border-radius:6px;box-shadow:0 1px 2px #0001}
-    #save.default{color:white;background:#171717}#save.default:hover{background:#303030}
+    #save.default{color:#101216;background:#e8ebf2;border-color:#e8ebf2}#save.default:hover{background:#fff}
     #save.danger{background:#c62832;color:white}#save.link{border-color:transparent;box-shadow:none;text-decoration:underline}
     #save[aria-invalid=true]{border-color:#e33b3b;box-shadow:0 0 0 3px #e33b3b33}""",
     """
@@ -71,16 +71,16 @@ def register(add):
     <div class="tools"><label><input type="checkbox" id="narrow">模拟窄窗 520px</label><button id="restore">恢复 240px</button></div>""",
     """
     .stage{display:block;overflow-x:auto;min-height:0;padding:16px}
-    .window{min-width:540px;overflow:hidden;background:white;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+    .window{min-width:540px;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
     .window.small{min-width:0;width:min(520px,100%)}
     .bar{padding:10px;border-bottom:1px solid var(--line)}.workspace{display:flex;height:275px;overflow:hidden}
-    #pane{position:relative;flex:none;background:var(--soft);transition:width .3s ease-in-out,opacity .3s}
+    #pane{position:relative;flex:none;background:#15171e;transition:width .3s ease-in-out,opacity .3s}
     #inside{overflow:hidden;height:100%;padding-block:14px}#inside input,.list{margin:0 12px;width:calc(100% - 24px)}
-    .list button{border:0;display:flex;width:100%;margin-top:6px;background:transparent;justify-content:start}
-    .list button:hover{background:#e8e9ec}.list button[hidden]{display:none}
+    .list button{border:0;display:flex;width:100%;margin-top:6px;background:transparent;justify-content:start;color:#d6dbe6}
+    .list button:hover{background:#252936}.list button[hidden]{display:none}
     #handle{position:absolute;inset:0 -5px 0 auto;width:10px;cursor:col-resize;background:linear-gradient(90deg,transparent 46%,var(--line) 46% 57%,transparent 57%)}
-    #handle:hover,#handle:focus{background:#16976255}
-    article{padding:22px;flex:1;min-width:138px}i{display:block;height:9px;background:#edeff2;margin-top:18px;border-radius:5px}i:last-child{width:70%}""",
+    #handle:hover,#handle:focus{background:#34d39955}
+    article{padding:22px;flex:1;min-width:138px}i{display:block;height:9px;background:#262a36;margin-top:18px;border-radius:5px}i:last-child{width:70%}""",
     """
     let width=240,open=true,startX,initial,collapse=false;
     const pane=$('#pane'),handle=$('#handle'),toggle=$('#toggle');
@@ -108,8 +108,8 @@ def register(add):
       <section><small>布局模式</small><h2 id="kind"></h2><p id="read"></p></section></div></div>
     <div class="tools"><button id="hide">隐藏</button><input type="range" id="width" aria-label="侧栏宽度" min="0" max="280" value="164"><button id="icons">图标</button><button id="full">完整</button></div>""",
     """
-    .shell{display:flex;background:white;border-radius:16px;overflow:auto;width:100%;border:1px solid var(--line)}
-    aside{background:#f3f4f6;flex:none;overflow:hidden;padding-block:14px}aside div{display:flex;align-items:center;height:45px;white-space:nowrap}aside b{font-size:21px;width:50px;text-align:center;flex:none}
+    .shell{display:flex;background:var(--card);border-radius:16px;overflow:auto;width:100%;border:1px solid var(--line)}
+    aside{background:#14161c;flex:none;overflow:hidden;padding-block:14px;border-right:1px solid var(--line)}aside div{display:flex;align-items:center;height:45px;white-space:nowrap;color:#d6dce8}aside b{font-size:21px;width:50px;text-align:center;flex:none}
     section{min-width:130px;align-self:center;text-align:center;flex:1;padding:12px}section h2{margin:8px 0}""",
     """
     let saved=164;

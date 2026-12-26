@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "id": "ui-moments.animation.merge-drops",
+  "name": "Merge Drops 磁吸融球液滴",
+  "project": "ui-moments",
+  "category": "gesture",
+  "effect": "拖动小液滴靠近主液滴时通过 SVG Gooey 滤镜实时拉丝融合，拉远后橡皮筋拉断并回弹合并。",
+  "applicable": "上传投放区、拖放组合与趣味微交互演示。",
+  "not_applicable": "精确对齐网格或大量并发粒子融球。",
+  "trigger": "拖动小液滴或点击演示融合/分离。",
+  "start_state": {
+    "merged": false
+  },
+  "end_state": {
+    "merged": true
+  },
+  "timing": {
+    "duration_ms": null,
+    "easing": null,
+    "delay_ms": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "blur_std_dev": 7,
+    "alpha_matrix": "22 -9"
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "merged": false
+    },
+    "to": {
+      "merged": true
+    }
+  },
+  "synchronization": "feGaussianBlur(stdDeviation=\"7\") 与 feColorMatrix alpha 斜率 22、偏移 -9 将两枚圆形合成光滑代谢融球，外层叠加二维橡皮筋阻尼与磁吸。",
+  "interruption": "拖拽随时接管位置；松手根据距离阈值决定吸附合并或弹回待机位。",
+  "gesture": null,
+  "accessibility": "提供键盘/按钮切换合并分离态与状态提示。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Vanilla ES Modules",
+    "Web Animations API",
+    "CSS Container Queries",
+    "Shadow DOM",
+    "View Transitions API"
+  ],
+  "sources": [
+    {
+      "path": "gallery/originals/visual.html",
+      "symbol": "#merge-drops",
+      "line": 234,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "11bb5ddb78928ac0e2ed87a8d67a71d78f5fe0f02ce1155d555b30018e0e4999",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/visual.html#L234"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "小画幅 SVG 滤镜渲染轻盈，避免放大至整屏。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "8622",
+  "display_name": "Merge Drops 磁吸融球液滴（8622）",
+  "example_paths": [
+    "projects/ui-moments/animations/merge-drops/preview/demo.html"
+  ],
+  "related_resources": [
+    "ui-moments.example.motion-merge-drops"
+  ],
+  "preview_path": "projects/ui-moments/animations/merge-drops/preview/demo.html"
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "ui-moments",
+  "animation_id": "ui-moments.animation.tide-progress",
+  "id": "ui-moments.example.motion-tide-progress",
+  "name": "Tide Progress 潮汐液面进度（8619）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+  "upstream_license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "scope": "拖动进度滑杆或点击灌注脉冲，观察液体随水位变化物理晃动并在液面上下以反相双色清晰穿透显示百分比。",
+  "differences": "独立 Web 重写。独立复现 UI Moments tide-progress 流体晃动裁剪与双色反相数字。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 潮汐液面晃动与反相裁剪数字",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "#tide-progress",
+      "line": 461,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L461"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

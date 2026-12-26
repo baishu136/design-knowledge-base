@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "id": "mihon.animation.chapter-download-wavy",
+  "name": "多态波浪章节下载指示器",
+  "project": "mihon",
+  "category": "loading",
+  "effect": "用同一圆环振幅零额外图标区分状态：排队态振幅 0（静止细环）、下载态振幅 0.6f（7 dp 波长波动），并支持确定进度与完成勾/重试四态切换。",
+  "applicable": "列表行离线下载队列、批处理任务状态徽章。",
+  "not_applicable": "无文字辅助说明且必须区分精细字节速率的场景。",
+  "trigger": "点击指示器在未下载→排队→下载中（波动）→已完成→错误间循环，或调节进度滑杆。",
+  "start_state": {
+    "state": "idle"
+  },
+  "end_state": {
+    "state": "queue / downloading / done / error"
+  },
+  "timing": {
+    "duration_ms": null,
+    "easing": null,
+    "delay_ms": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "indicator_size_dp": 26,
+    "wavelength_dp": 7,
+    "amplitude": 0.6
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "state": "idle"
+    },
+    "to": {
+      "state": "queue / downloading / done / error"
+    }
+  },
+  "synchronization": "基于 Material3 Expressive CircularWavyProgressIndicator；振幅 0 与 0.6f 让用户在高速滚动列表中瞬间辨别活跃传输与排队项。",
+  "interruption": "状态切换即时生效，确定进度平滑追踪目标值。",
+  "gesture": null,
+  "accessibility": "提供明确状态文本与可点击切换；减动模式下保持平整圆弧无波动。",
+  "dependencies": [
+    "Kotlin",
+    "Jetpack Compose",
+    "Material3 Expressive",
+    "Voyager",
+    "Android Views"
+  ],
+  "sources": [
+    {
+      "path": "app/src/main/java/eu/kanade/presentation/manga/components/ChapterDownloadIndicator.kt",
+      "symbol": "INDICATOR_AMPLITUDE",
+      "line": 276,
+      "commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "sha256": "7542b2941d9761a0bc97d3cc9ed82dc2fef8a1d6b87cd3b7f7c913587539c152",
+      "url": "https://github.com/mihonapp/mihon/blob/2cf5477dd03632af1ba30b5a1a5da0dfaedb8637/app/src/main/java/eu/kanade/presentation/manga/components/ChapterDownloadIndicator.kt#L276"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "列表行内轻量 26 dp 路径，避免过密行同时高速重绘。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "Apache-2.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "source_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+  "review_date": "2026-12-14",
+  "related_resources": [
+    "mihon.animation.combined-progress",
+    "mihon.example.motion-chapter-download-wavy"
+  ],
+  "code": "2619",
+  "display_name": "多态波浪章节下载指示器（2619）",
+  "example_paths": [
+    "projects/mihon/animations/chapter-download-wavy/preview/demo.html"
+  ],
+  "preview_path": "projects/mihon/animations/chapter-download-wavy/preview/demo.html"
+}

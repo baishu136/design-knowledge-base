@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "project": "token-monitor",
+  "animation_id": "token-monitor.animation.quota-reset-and-ghost-drain",
+  "id": "token-monitor.example.motion-quota-reset-and-ghost-drain",
+  "name": "配额同步回满与幽灵残影衰减（9921）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+  "upstream_license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+  "scope": "点击模拟消耗观察滞后收拢的幽灵残影条；点击周期重置体验多行同步 900+7Δ ms 平滑回满并在落地前 252 ms 点亮辉光。",
+  "differences": "独立 Web 重写。独立复现 resetMotion.js（FULL_PERCENT=99.5、slope=7）与 resetAnimator.js（GLOW_MS=700、GLOW_LEAD_MS=252）。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 同步回满辉光与幽灵残影衰减",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "src/electron/renderer/limits/resetMotion.js",
+      "symbol": "FULL_PERCENT",
+      "line": 8,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "6ceda8a18dd7acd1a2f6b05ec182bf674ecb0bd6ccda4c466c005490a6c8c2b4",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/limits/resetMotion.js#L8"
+    },
+    {
+      "path": "src/electron/renderer/limits/resetAnimator.js",
+      "symbol": "GLOW_MS",
+      "line": 12,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "dd529e06a1f6dc2f53bbcbe12b4451d34de3ee7ed55535a5bf05e8289f4f2e90",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/limits/resetAnimator.js#L12"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

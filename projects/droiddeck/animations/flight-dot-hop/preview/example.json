@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "droiddeck",
+  "animation_id": "droiddeck.animation.flight-dot-hop",
+  "id": "droiddeck.example.motion-flight-dot-hop",
+  "name": "胶囊坍缩与速度拉伸飞点交接（4624）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+  "upstream_license": "GPL-3.0",
+  "scope": "点击任意来源胶囊或播放按钮，观察胶囊先 150 ms 坍缩为圆点再沿高 80 px 二次贝塞尔弧线速度拉伸飞向目标槽。",
+  "differences": "独立 Web 重写。独立复现 SharedMotion.kt FlightDot 的 150/300 ms 两阶段动画、正弦拉伸椭圆 (1+0.5·sin, 1-0.25·sin) 与半程回调高亮。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 胶囊坍缩与二次贝塞尔拉伸飞点交接",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/SharedMotion.kt",
+      "symbol": "FlightDot",
+      "line": 124,
+      "commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "sha256": "fa7c9a3deff81b6cb7dd1f8c1c9f9609029ba7f9d8b937e91d6587d9ed2a7795",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/SharedMotion.kt#L124"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

@@ -30,6 +30,8 @@
 - [文字流光等待态（3617）](animations/text-shimmer/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#3617) · [HTML 演示](animations/text-shimmer/preview/demo.html)
 - [用量格子入场（3613）](animations/heatmap-entry/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#3613) · [HTML 演示](animations/heatmap-entry/preview/demo.html)
 - [搜索框展开与延后交还入口（3618）](animations/search-reveal/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#3618) · [HTML 演示](animations/search-reveal/preview/demo.html)
+- [8 弹簧解析弧线 AI 指针（3619）](animations/browser-cursor-spring/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#3619) · [HTML 演示](animations/browser-cursor-spring/preview/demo.html)
+- [马赛克色块骨架溶解显现（3620）](animations/painting-skeleton-reveal/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#3620) · [HTML 演示](animations/painting-skeleton-reveal/preview/demo.html)
 
 ## 完成边界
 

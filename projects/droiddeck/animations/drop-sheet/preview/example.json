@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "droiddeck",
+  "animation_id": "droiddeck.animation.drop-sheet",
+  "id": "droiddeck.example.motion-drop-sheet",
+  "name": "顶部幕帘面板与解耦弹性按钮（4623）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+  "upstream_license": "GPL-3.0",
+  "scope": "点击或向下拉下顶部幕帘抽屉，观察 12 项快捷开关错峰显现以及底部按钮独立的 ride 弹性回弹。",
+  "differences": "独立 Web 重写。独立复现 DropSheet.kt 的 DROP_PIECES=12 错峰显现与解耦弹性按钮；收起态内容 inert 防误聚焦。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 顶部幕帘展开错峰与收起 inert",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/DropSheet.kt",
+      "symbol": "DROP_PIECES",
+      "line": 94,
+      "commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "sha256": "541cd14734e152a2da6682cbd17965a389ce4817c485bde93bc394219c05f7b9",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/DropSheet.kt#L94"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

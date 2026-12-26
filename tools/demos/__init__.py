@@ -49,6 +49,11 @@ def render(template, data):
     body = (HERE / template).read_text(encoding='utf8')
     for name, value in data.items():
         body = body.replace('@'+name.upper()+'@', value.strip())
+    # 内联本地优化实拍/插画 data-URI，避免 file:// 沙箱 iframe 拦截跨文件图片与 Canvas getImageData 污染
+    if template == 'frame.html' and '../../../../../assets/demo-images/' in body:
+        from .img_data import IMAGES
+        for fname, uri in IMAGES.items():
+            body = body.replace('../../../../../assets/demo-images/' + fname, uri)
     return body.rstrip()+'\n'
 
 

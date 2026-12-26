@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "id": "cherry-studio-app.animation.dot-matrix-loaders",
+  "name": "5×5 程序化点阵加载器",
+  "project": "cherry-studio-app",
+  "category": "loading",
+  "effect": "三套 5×5 点阵数学波形循环：Square19（1700 ms Lissajous 轨迹）、Square20（1600 ms 周界扭转）与 PrismSweep（1400 ms 对角棱镜扫光）。",
+  "applicable": "AI 思考状态、微型工具指示与硬件风格加载态。",
+  "not_applicable": "需要精确完成百分比的传输任务。",
+  "trigger": "切换波形模式或暂停播放，对比单套网格下的不同相位场函数。",
+  "start_state": {
+    "phase": 0
+  },
+  "end_state": {
+    "phase": 1
+  },
+  "timing": {
+    "duration_ms": {
+      "square19": 1700,
+      "square20": 1600,
+      "prism": 1400
+    },
+    "repeat": "infinite",
+    "delay_ms": null,
+    "easing": null,
+    "spring": null
+  },
+  "properties": {
+    "grid": "5x5"
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": [
+    "按归一化周期相位计算 25 个点的亮度与半径",
+    "在固定画布内单次批量绘制无 DOM 抖动"
+  ],
+  "synchronization": "仅通过三角函数与距离场驱动 25 个像素格亮度，零图片资源且极易适配深浅主题。",
+  "interruption": "随时切换模式立即平滑按当前时钟相位求值。",
+  "gesture": null,
+  "accessibility": "补充 role=\"status\" 与暂停按钮，减动模式下展示静止代表帧。",
+  "dependencies": [
+    "TypeScript",
+    "React Native 0.88.1",
+    "Expo 58",
+    "Reanimated 4.7.1",
+    "Gesture Handler",
+    "Skia",
+    "Uniwind"
+  ],
+  "sources": [
+    {
+      "path": "packages/ui/src/components/loading/dot-matrix-square-19.tsx",
+      "symbol": "CYCLE_DURATION_MS",
+      "line": 8,
+      "commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "sha256": "d7b259c2cbc54c2bfcdca3f7076a0da2b7faedb598f2bfd812745f127e223e49",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/components/loading/dot-matrix-square-19.tsx#L8"
+    },
+    {
+      "path": "packages/ui/src/components/loading/dot-matrix-square-20.tsx",
+      "symbol": "CYCLE_DURATION_MS",
+      "line": 8,
+      "commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "sha256": "3e8eb2ae59b3ba6accc421cc9f79db9b2d01b480e90d9b5d75e0c423315cdaa4",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/components/loading/dot-matrix-square-20.tsx#L8"
+    },
+    {
+      "path": "packages/ui/src/components/loading/prism-sweep.tsx",
+      "symbol": "CYCLE_DURATION_MS",
+      "line": 4,
+      "commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "sha256": "3f5a164c35a5d5b2b19ad71de1f31b1125f0818e831fb68e1270bb8554dd9864",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/components/loading/prism-sweep.tsx#L4"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "单层 Canvas 25 个圆点，CPU 占用极低。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "AGPL-3.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "source_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+  "review_date": "2026-12-14",
+  "related_resources": [
+    "cherry-studio-app.animation.rotating-text",
+    "cherry-studio-app.example.motion-dot-matrix-loaders"
+  ],
+  "code": "1620",
+  "display_name": "5×5 程序化点阵加载器（1620）",
+  "example_paths": [
+    "projects/cherry-studio-app/animations/dot-matrix-loaders/preview/demo.html"
+  ],
+  "preview_path": "projects/cherry-studio-app/animations/dot-matrix-loaders/preview/demo.html"
+}

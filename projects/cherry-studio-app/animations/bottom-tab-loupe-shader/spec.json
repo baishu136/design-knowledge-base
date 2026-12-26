@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "id": "cherry-studio-app.animation.bottom-tab-loupe-shader",
+  "name": "底部标签栏液态玻璃放大镜 Shader",
+  "project": "cherry-studio-app",
+  "category": "shader",
+  "effect": "可拖拽液态玻璃放大镜滑过底部导航栏，沿透镜边缘产生光学折射畸变、微弱色散与高光镶边，左右保留 24 px 溢出画布避免光晕裁切。",
+  "applicable": "移动端主导航栏、工具栏分段指示器与光学浮镜。",
+  "not_applicable": "低端 WebView 大量多层叠加实时模糊。",
+  "trigger": "拖动滑镜或点击任意导航项，观察镜面惯性追踪与 WebGL2 折射/色散边缘。",
+  "start_state": {
+    "tab": 0
+  },
+  "end_state": {
+    "tab": "selected"
+  },
+  "timing": {
+    "duration_ms": null,
+    "easing": null,
+    "delay_ms": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "canvas_bleed_x_px": 24
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": [
+    "指针拖拽或切换标签触发目标槽位更新",
+    "实时片元着色器沿胶囊 SDF 计算法线与 RGB 折射偏移",
+    "停靠时收拢速度高光并保持清晰字形"
+  ],
+  "synchronization": "上游使用 Skia SkSL RuntimeShader 对底部图标纹理做实时采样畸变，本库用 WebGL2 GLSL ES 3.00 独立重建胶囊透镜折射与 RGB 色散（无 GPU 自动回退 Canvas 2D）。",
+  "interruption": "拖拽随时接管透镜位置并阻尼吸附至最近导航槽。",
+  "gesture": null,
+  "accessibility": "保留原生 tablist/tab 键盘聚焦与 aria-selected，减动模式下透镜无延迟直达。",
+  "dependencies": [
+    "TypeScript",
+    "React Native 0.88.1",
+    "Expo 58",
+    "Reanimated 4.7.1",
+    "Gesture Handler",
+    "Skia",
+    "Uniwind"
+  ],
+  "sources": [
+    {
+      "path": "packages/ui/src/components/bottom-tab-bar/bottom-tab-bar-lens-frame/bottom-tab-bar-loupe-shader.ts",
+      "symbol": "LOUPE_CANVAS_BLEED_X",
+      "line": 3,
+      "commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "sha256": "23594ae52cf8ba45dc3fe9db10d08c5253a24e36b1ffef7cc1b8625f1c0322d6",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/components/bottom-tab-bar/bottom-tab-bar-lens-frame/bottom-tab-bar-loupe-shader.ts#L3"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "单张全宽低高画布片元着色，成本可控；隐藏页停帧。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "AGPL-3.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "source_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+  "review_date": "2026-12-14",
+  "related_resources": [
+    "cherry-studio-app.animation.foil-loader",
+    "cherry-studio-app.example.motion-bottom-tab-loupe-shader"
+  ],
+  "code": "1619",
+  "display_name": "底部标签栏液态玻璃放大镜 Shader（1619）",
+  "example_paths": [
+    "projects/cherry-studio-app/animations/bottom-tab-loupe-shader/preview/demo.html"
+  ],
+  "preview_path": "projects/cherry-studio-app/animations/bottom-tab-loupe-shader/preview/demo.html"
+}

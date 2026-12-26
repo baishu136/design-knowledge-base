@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "cyime",
+  "animation_id": "cyime.animation.keyboard-background-motion",
+  "id": "cyime.example.motion-keyboard-background-motion",
+  "name": "自适应帧率键盘背景慢速运镜（9818）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+  "upstream_license": "GPL-3.0",
+  "scope": "切换缩放/平移/三段轮换运镜，观察实时 1.0–1.12× 缩放轨迹与慢速期自动拉长至 400 ms 的省电帧间隔 HUD。",
+  "differences": "独立 Web 重写。独立复现 KeyboardBackgroundMotion.kt 的 MAX_SCALE=1.12f、FRAME_INTERVAL_MS=50L、MAX_FRAME_INTERVAL_MS=400L 与 RETURN_FADE_MS=800L；壁纸采用本地插画零外链。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 自适应帧间隔背景运镜与模式切换",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/KeyboardBackgroundMotion.kt",
+      "symbol": "BackgroundMotionPath",
+      "line": 77,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "d9bdd0ae80b83be52f0d7fbcd1cc889b1163bb721c1c1388a2629b9bed7a66aa",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/KeyboardBackgroundMotion.kt#L77"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

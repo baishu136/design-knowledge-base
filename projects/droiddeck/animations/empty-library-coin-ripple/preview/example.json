@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "droiddeck",
+  "animation_id": "droiddeck.animation.empty-library-coin-ripple",
+  "id": "droiddeck.example.motion-empty-library-coin-ripple",
+  "name": "斜向封面墙波纹与 3D 弹跳硬币（4622）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+  "upstream_license": "GPL-3.0",
+  "scope": "在 -13° 斜向滚动封面墙任意位置点击，激起 1250 ms 径向水波纹并让 3D 金属硬币翻转砸落弹跳。",
+  "differences": "独立 Web 重写。独立复现 EmptyLibrary.kt 的 RIPPLE_MS=1250f、-13° 斜向漂移网格与硬币弹跳冲击；封面采用本地游戏插画零外链。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 斜向封面墙涟漪与 3D 弹跳硬币",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/EmptyLibrary.kt",
+      "symbol": "RIPPLE_MS",
+      "line": 67,
+      "commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "sha256": "51a2cef45c614e732ac0c8ab3d628f2e9d146734cd4764d1dc140c98b2009d0f",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/EmptyLibrary.kt#L67"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

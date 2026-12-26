@@ -35,7 +35,7 @@ demo(DESK,'heatmap-entry','重新播放用量方格的缩放和淡入。','格�
     '<div class="sample"><small>过去十二周</small><h2>每日使用量</h2><div id="grid"></div></div>','重新入场',
     '#grid{display:grid;grid-template-columns:repeat(12,1fr);gap:4px}#grid i{border-radius:3px;aspect-ratio:1}',"""
 for(let i=0;i<84;i++){
-  const cell=document.createElement('i');cell.style.background=['#edf2ef','#c7e9d5','#75ca98','#35976e','#196245'][(i*i+3*i+Math.floor(i/7))%5];$('#grid').append(cell);
+  const cell=document.createElement('i');cell.style.background=['#20242c','#143d2d','#1b6e4b','#26a870','#4ee29f'][(i*i+3*i+Math.floor(i/7))%5];$('#grid').append(cell);
 }
 let count=0;act.onclick=()=>{for(const c of all('#grid i'))animate(c,[{opacity:0,transform:'scale(.7)'},{opacity:1,transform:'scale(1)'}],520,'cubic-bezier(.22,1,.36,1)');say('已播放 · '+(++count)+' 次')};
 """)
@@ -97,8 +97,8 @@ demo(DESK,'text-shimmer','暂停和继续文字流光，观察文字区域以外
 demo(PHONE,'effort-slider','拖动滑杆后释放，或点击下一档。左右键也能切换。','五档为示例。半档范围内按 smoothstep 磁吸。默认跨档提交，可勾选新版策略比较成功释放与取消。',
     '<section class="sample"><small>推理强度</small><h2 id="level">标准</h2><div id="rail"><i></i><input type="range" aria-label="推理强度" min="0" max="100" value="50"></div></section>',
     '下一档',"""
-#rail{position:relative;height:40px;background:linear-gradient(#e0e4e2,#e0e4e2) center/100% 5px no-repeat}
-#rail i{position:absolute;top:50%;left:50%;translate:-50% -50%;background:#16845d;border:3px solid white;width:24px;height:24px;box-shadow:0 2px 5px #0003;border-radius:50%}
+#rail{position:relative;height:40px;background:linear-gradient(#2e333f,#2e333f) center/100% 5px no-repeat}
+#rail i{position:absolute;top:50%;left:50%;translate:-50% -50%;background:#10b981;border:3px solid #f4f6fa;width:24px;height:24px;box-shadow:0 2px 10px #0008;border-radius:50%}
 #rail input[type=range]{width:100%;margin:0;height:100%;position:absolute;opacity:0}
 #rail:focus-within{outline:2px solid var(--accent);outline-offset:3px}
 ""","""
@@ -232,12 +232,10 @@ $('#night').checked=true;$('#foil').classList.add('dark');
 act.addEventListener('click',restart);motion.addEventListener('change',restart);document.addEventListener('visibilitychange',restart);restart();
 """,'<label><input type="checkbox" id="night" checked>深色底</label>')
 
-demo(PHONE,'image-zoom','双击指定位置放大或复位。双指捏合调整倍率，放大后可拖动。','基线未指定时长，浏览器选用 240 ms。松开双指后按最终倍率限制平移，避免越界。未模拟分页手势竞争及解码。',
-    '<div id="picture" role="img" aria-label="山与落日"><div><i></i></div></div>','切换缩放',"""
-#picture{touch-action:none;user-select:none;width:min(100%,360px);aspect-ratio:1.45;overflow:hidden;border-radius:23px;cursor:zoom-in}
-#picture div{height:100%;background:linear-gradient(#96bbd0,#ffdbb0 70%);position:relative;transition:transform .24s}
-#picture i{position:absolute;top:17%;right:20%;background:#fff6d0;width:20%;aspect-ratio:1;border-radius:50%}
-#picture div:after{content:'';position:absolute;inset:20% 0 0;background:linear-gradient(145deg,#497987,#153346);clip-path:polygon(0 65%,32% 25%,67% 72%,82% 57%,100% 79%,100% 100%,0 100%)}""","""
+demo(PHONE,'image-zoom','双击指定位置放大或复位。双指捏合调整倍率，放大后可拖动。','基线未指定时长，浏览器选用 240 ms。松开双指后按最终倍率限制平移，避免越界。演示使用本地高清实拍山景图（assets/demo-images/mountain-sunset.jpg），未模拟分页手势竞争及解码。',
+    '<div id="picture" role="img" aria-label="落日雪山摄影"><img src="../../../../../assets/demo-images/mountain-sunset.jpg" alt="落日雪山" draggable="false"></div>','切换缩放',"""
+#picture{touch-action:none;user-select:none;width:min(100%,360px);aspect-ratio:1.5;overflow:hidden;border-radius:18px;cursor:zoom-in;border:1px solid #ffffff1c;background:#111318}
+#picture img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .24s;user-select:none;-webkit-user-drag:none}""","""
 const box=$('#picture'),photo=box.firstElementChild,points=new Map();
 let scale=1,x=0,y=0,anchor,base,distance;
 function renderZoom(immediate){
@@ -321,15 +319,15 @@ drag(thumb,e=>{down=true;base=view.scrollTop;start=e.clientY;sync()},e=>view.scr
 view.onscroll=sync;act.onclick=()=>view.scrollTop=view.scrollTop>=limit()-1?0:view.scrollTop+350;
 thumb.onkeydown=e=>{if(['ArrowDown','ArrowUp'].includes(e.key)){e.preventDefault();view.scrollTop+=e.key==='ArrowDown'?100:-100}};sync();
 """)
-demo(M,'reader-bars','点按阅读区或下方按钮隐藏工具栏，再次点按恢复。','可切换横向与左右侧章节栏。默认缓动由浏览器近似，未模拟系统栏及漫画内容。',
-    '<button id="reader"><span>第 07 话</span><i>山间来信</i><em>12 │ 32</em><span>←　 12 / 32　 →</span></button>','切换工具栏',"""
-#reader{background:repeating-linear-gradient(130deg,#dde1f0 0 12px,#e9ecf5 12px 28px);width:min(100%,342px);height:290px;flex-flow:column;overflow:hidden;justify-content:space-between;padding:0}
-#reader{position:relative}
-#reader em{position:absolute;top:26%;height:48%;padding:12px;background:#1b1b1fef;color:white;writing-mode:vertical-rl;border-radius:14px;font-style:normal;display:none;transition:transform .2s,opacity .15s}
+demo(M,'reader-bars','点按阅读区或下方按钮隐藏工具栏，再次点按恢复。','可切换横向与左右侧章节栏。默认缓动由浏览器近似，使用本地漫画风插画作为阅读页示意，未模拟系统栏。',
+    '<button id="reader"><img class="rd-bg" src="../../../../../assets/demo-images/coastal-train.jpg" alt="" draggable="false"><span>第 07 话</span><i>山间来信</i><em>12 │ 32</em><span>←　 12 / 32　 →</span></button>','切换工具栏',"""
+#reader{position:relative;background:#101218;width:min(100%,342px);height:290px;flex-flow:column;overflow:hidden;justify-content:space-between;padding:0;border:1px solid #ffffff1c}
+#reader .rd-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;opacity:.88}
+#reader em{position:absolute;z-index:2;top:26%;height:48%;padding:12px;background:#0e1015e8;color:#f3f6fc;writing-mode:vertical-rl;border-radius:14px;font-style:normal;display:none;transition:transform .2s,opacity .15s;backdrop-filter:blur(8px)}
 #reader[data-dir=left] em{display:block;left:0}#reader[data-dir=right] em{display:block;right:0}
 #reader.hide em{opacity:0;transform:translateX(-100%)}#reader.hide[data-dir=right] em{transform:translateX(100%)}
-#reader span{width:100%;background:#1b1b1fef;color:white;padding:14px;transition:transform .2s,opacity .15s}
-#reader i{font:600 25px serif;letter-spacing:.12em;color:#282e48}#reader.hide span{opacity:0;transform:translateY(-100%)}#reader.hide span:last-child{transform:translateY(100%)}""","""
+#reader span{position:relative;z-index:2;width:100%;background:#0e1015e0;color:#f3f6fc;padding:12px 14px;transition:transform .2s,opacity .15s;backdrop-filter:blur(8px)}
+#reader i{position:relative;z-index:1;font:700 22px serif;letter-spacing:.1em;color:#fff;text-shadow:0 2px 12px #000b}#reader.hide span{opacity:0;transform:translateY(-100%)}#reader.hide span:last-child{transform:translateY(100%)}""","""
 $('#axis').onchange=e=>{
   $('#reader').dataset.dir=e.target.value;$('#reader span:last-child').textContent=e.target.value==='bottom'?'←　 12 / 32　 →':'目录　　　　设置';
 };
@@ -464,8 +462,8 @@ demo(DECK,'launch-flood','从按钮位置展开到整个模拟屏。四边首次
     '四边根据距离分别延时，以解析弹簧重建扩张。按平均进度计算背景、圆角与渐变合并。色值为示例，首次覆盖后隐藏越界部分。不启动任何应用。',
     '<div id="scene"><article><small>本地游戏库</small><h2>星际远航</h2><button id="launch">开始体验</button></article><div id="flood"></div></div>',
     '播放交接',"""
-#scene{position:relative;overflow:hidden;border-radius:22px;width:min(100%,440px);height:252px;background:linear-gradient(145deg,#143d67,#111923 80%)}
-#scene article{position:absolute;inset:0;padding:32px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:12px}
+#scene{position:relative;overflow:hidden;border-radius:18px;width:min(100%,440px);height:248px;background:linear-gradient(to top,#080d18d8,#080d1838),url("../../../../../assets/demo-images/ocean-arch.jpg") center/cover;border:1px solid #ffffff1c}
+#scene article{position:absolute;inset:0;padding:28px;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:10px;color:#fff}
 #launch,#flood{background:linear-gradient(115deg,#42cbb8,#52b5ff);color:#06151c;font-weight:650;border:0}
 #flood{position:absolute;display:grid;place-items:center;pointer-events:none;overflow:hidden;white-space:nowrap}
 ""","""
@@ -504,3 +502,6 @@ from .review import register
 register(demo,PHONE,M,DESK,DECK)
 from . import motion_new
 motion_new.register(demo)
+from . import motion_expand_a, motion_expand_b
+motion_expand_a.register(demo)
+motion_expand_b.register(demo)

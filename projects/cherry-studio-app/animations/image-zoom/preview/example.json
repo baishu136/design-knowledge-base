@@ -13,7 +13,7 @@
   "upstream_commit": "e6d157d2ea604ef65d38ca14e88ba92de706ad8a",
   "upstream_license": "AGPL-3.0",
   "scope": "双击指定位置放大或复位。双指捏合调整倍率，放大后可拖动。",
-  "differences": "独立 Web 重写。基线未指定时长，浏览器选用 240 ms。松开双指后按最终倍率限制平移，避免越界。未模拟分页手势竞争及解码。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "differences": "独立 Web 重写。基线未指定时长，浏览器选用 240 ms。松开双指后按最终倍率限制平移，避免越界。演示使用本地高清实拍山景图（assets/demo-images/mountain-sunset.jpg），未模拟分页手势竞争及解码。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
   "requirements": "本地打开 demo.html，使用现代浏览器。",
   "verification": [
     "original-reimplementation",

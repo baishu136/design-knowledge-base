@@ -24,12 +24,12 @@ def register(add):
         .gd-stage{display:flex;flex-direction:column;gap:12px;align-items:stretch;justify-content:center;position:relative}
         .gd-list{display:grid;gap:8px;width:100%}
         .t-card{position:relative;min-height:60px;padding:8px 12px 12px;border-radius:8px;background:var(--card);border:1px solid var(--line);display:flex;align-items:center;gap:10px;cursor:pointer;overflow:hidden}
-        .t-card.sel{border-color:#0067c0;box-shadow:inset 0 0 0 1px #0067c0;background:#0067c00c}
+        .t-card.sel{border-color:#4cc2ff;box-shadow:inset 0 0 0 1px #4cc2ff;background:#4cc2ff14}
         .t-chk{width:18px;height:18px;flex:none}
-        .t-ico{width:34px;height:34px;border-radius:7px;background:#e6f0fb;color:#0067c0;display:grid;place-items:center;font-weight:700;font-size:12px;flex:none}
+        .t-ico{width:34px;height:34px;border-radius:7px;background:#142c42;color:#7dd3fc;display:grid;place-items:center;font-weight:700;font-size:12px;flex:none}
         .t-meta{min-width:0;flex:1;display:grid;gap:2px}
-        .t-name{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;justify-self:start;background:none;border:0;min-height:0;padding:0;cursor:pointer}
-        .t-name.done:hover{text-decoration:underline;color:#0067c0}
+        .t-name{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;justify-self:start;background:none;border:0;min-height:0;padding:0;cursor:pointer;color:var(--ink)}
+        .t-name.done:hover{text-decoration:underline;color:#7dd3fc}
         .t-info{font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;justify-self:start;background:none;border:0;min-height:0;padding:0;font-weight:400}
         .t-acts{display:flex;gap:6px;flex:none}
         .t-acts button{width:32px;height:32px;min-height:0;padding:0;border-radius:6px;position:relative}
@@ -103,7 +103,7 @@ def register(add):
         </div>""",
         """
         .seg-card{width:min(100%,420px)}
-        .bar-track{width:100%;height:8px;border-radius:4px;background:#e8eaef;overflow:hidden;padding:2px 0}
+        .bar-track{width:100%;height:8px;border-radius:4px;background:#292e3b;overflow:hidden;padding:2px 0}
         #seg-cv{display:block;width:100%;height:4px}""",
         """
         const cv=$('#seg-cv'),ctx=cv.getContext('2d'),TOTAL=1000;
@@ -261,10 +261,10 @@ def register(add):
           <button id="swap" class="action">切换为独立窗口</button>
         </div>""",
         """
-        .drf-stage{background:#181c2214}
-        .drf-shell{width:min(100%,460px);background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 42px #0002;overflow:hidden}
-        .drf-shell.standalone{border-radius:4px;border-color:#0067c080}
-        .drf-shell.pinned{box-shadow:0 0 0 2px #0067c0,0 16px 40px #0003}
+        .drf-stage{background:transparent}
+        .drf-shell{width:min(100%,460px);background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 16px 46px #0006;overflow:hidden}
+        .drf-shell.standalone{border-radius:4px;border-color:#4cc2ff88}
+        .drf-shell.pinned{box-shadow:0 0 0 2px #4cc2ff,0 16px 40px #0006}
         .drf-tb{display:flex;align-items:center;justify-content:space-between;height:34px;padding:0 10px;background:var(--soft);border-bottom:1px solid var(--line);font-size:12px;font-weight:600}
         #pin{min-height:24px;padding:2px 8px;font-size:12px}
         .drf-body{padding:14px;display:grid;gap:10px}
@@ -414,10 +414,10 @@ def register(add):
         .rs-bub{position:absolute;top:0;min-height:24px;height:24px;padding:0 8px;font-size:12px;border-radius:4px;font-variant-numeric:tabular-nums}
         #b-ed{position:absolute;top:0;width:58px;height:24px;padding:0 6px;font-size:12px;border-radius:4px;z-index:3}
         .rs-rail{position:relative;height:22px;display:flex;align-items:center;cursor:pointer;touch-action:none}
-        .rs-rail::before{content:"";width:100%;height:4px;border-radius:2px;background:#00000030}
-        .rs-act{position:absolute;height:4px;border-radius:2px;background:#0067c0}
-        .rs-h{position:absolute;top:0;width:22px;height:22px;border-radius:50%;background:white;border:1px solid #0003;box-shadow:0 1px 4px #0003;display:grid;place-items:center;translate:-50% 0;cursor:grab}
-        .rs-h i{width:10px;height:10px;border-radius:50%;background:#0067c0}""",
+        .rs-rail::before{content:"";width:100%;height:4px;border-radius:2px;background:#3a3f4f}
+        .rs-act{position:absolute;height:4px;border-radius:2px;background:#4cc2ff}
+        .rs-h{position:absolute;top:0;width:22px;height:22px;border-radius:50%;background:#1f232e;border:1px solid #4d546a;box-shadow:0 2px 6px #0007;display:grid;place-items:center;translate:-50% 0;cursor:grab}
+        .rs-h i{width:10px;height:10px;border-radius:50%;background:#4cc2ff}""",
         """
         const MAX=180,rail=$('#rs-rail'),h0=$('#h0'),h1=$('#h1'),b0=$('#b0'),b1=$('#b1'),bed=$('#b-ed'),prev=$('#rs-prev'),ctx=$('#pv-cv').getContext('2d');
         let s=30,e=130,editing=-1,lastFrame=-1;

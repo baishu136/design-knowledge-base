@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "cyime",
+  "animation_id": "cyime.animation.sound-ribbon-spectrum",
+  "id": "cyime.example.motion-sound-ribbon-spectrum",
+  "name": "32 频段梅尔镜像声带波形（9819）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+  "upstream_license": "GPL-3.0",
+  "scope": "切换元音/齿音/爆破音或静音，观察 32 频段梅尔镜像 128 点丝带波形按 ATTACK=32 / RELEASE=7 攻放包络起伏。",
+  "differences": "独立 Web 重写。独立复现 SoundRibbon.kt 的 ATTACK=32f、RELEASE=7f、POINTS=128、FLOOR=0.06f 与 sqrt 曲线。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 32 频段梅尔镜像声带波形切换",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/caption/SoundRibbon.kt",
+      "symbol": "SoundRibbon",
+      "line": 22,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "d314af2ea7d1a5aa5e55f504eda1dbfca1f17543d642828c20b9d08aa5f19b0b",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/caption/SoundRibbon.kt#L22"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

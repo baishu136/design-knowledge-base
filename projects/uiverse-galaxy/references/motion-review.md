@@ -15,3 +15,5 @@
 | [非对称 SVG 路径描边与波纹扩散（7615）](../animations/checkbox-stroke-ripple/README.md) | `adbd2adde0a2` | 相同 | 保留 400 ms 勾选 / 200 ms 取消非对称 SVG 描边与 1500 ms 外圈波纹（scale 20），补齐 :focus-visible 与紧凑波纹开关。 |
 | [回拉过冲弹性气泡弹出（7616）](../animations/tooltip-elastic-popup/README.md) | `adbd2adde0a2` | 相同 | 保留 300 ms cubic-bezier(0.68,-0.55,0.27,1.55) 回拉过冲弹出，改用原生按钮 + 纯 transform/opacity 并补 Esc 关闭。 |
 | [双色块对角追逐四象限加载器（7617）](../animations/dual-block-chase-loader/README.md) | `adbd2adde0a2` | 相同 | 保留 2.4 s 双色块对角追逐周期与 cubic-bezier(0,0,0.24,1.21) 过冲，补齐暂停与 reduced-motion 静态显示。 |
+| [虹彩 3D 水晶四棱锥（7618）](../animations/crystal-pyramid-3d/README.md) | `adbd2adde0a2` | 相同 | 4 片 clip-path 等腰三角面以 rotateX/Z 折出中空四棱锥，4 s 连续 Y 轴自旋并投射底部柔光模糊阴影。 |
+| [Gooey 液态融球加载环（7619）](../animations/gooey-liquid-ring/README.md) | `adbd2adde0a2` | 相同 | 同心双差速圆弧（10 s / 3 s）挂载真实 SVG 高斯模糊 + 透明阈值矩阵滤镜，产生液态拉丝与融断环动效。 |

@@ -123,6 +123,38 @@
         }
       ],
       "review": "保留 2.4 s 双色块对角追逐周期与 cubic-bezier(0,0,0.24,1.21) 过冲，补齐暂停与 reduced-motion 静态显示。"
+    },
+    {
+      "code": "7618",
+      "id": "uiverse-galaxy.animation.crystal-pyramid-3d",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "added": false,
+      "files": [
+        {
+          "path": "loaders/andrew-demchenk0_orange-monkey-2.html",
+          "source_sha256": "a67808ad87418a3eec83a99f58f2c0c3b8c6bebba49d8d82c04f7d15a5dd6b56",
+          "review_sha256": "a67808ad87418a3eec83a99f58f2c0c3b8c6bebba49d8d82c04f7d15a5dd6b56",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/andrew-demchenk0_orange-monkey-2.html"
+        }
+      ],
+      "review": "4 片 clip-path 等腰三角面以 rotateX/Z 折出中空四棱锥，4 s 连续 Y 轴自旋并投射底部柔光模糊阴影。"
+    },
+    {
+      "code": "7619",
+      "id": "uiverse-galaxy.animation.gooey-liquid-ring",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "added": false,
+      "files": [
+        {
+          "path": "loaders/fanishah_wicked-wasp-20.html",
+          "source_sha256": "45e52ace6b026c2d734914c41933b0ce96d342462d847b14a29aef067d6f70cd",
+          "review_sha256": "45e52ace6b026c2d734914c41933b0ce96d342462d847b14a29aef067d6f70cd",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/fanishah_wicked-wasp-20.html"
+        }
+      ],
+      "review": "同心双差速圆弧（10 s / 3 s）挂载真实 SVG 高斯模糊 + 透明阈值矩阵滤镜，产生液态拉丝与融断环动效。"
     }
   ],
   "candidates": []

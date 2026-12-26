@@ -31,6 +31,8 @@
 - [悬浮锁边双弧扫掠、拒拖抖动与贴底停靠（9815）](animations/floating-lock-sweep-and-nudge/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#9815) · [HTML 演示](components/tri-state-floating-keyboard-container/examples/demo.html)
 - [空格语音双锁磁吸与底栏蓄力选字（9816）](animations/space-voice-lock-and-bottom-lift-charge/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#9816) · [HTML 演示](animations/space-voice-lock-and-bottom-lift-charge/preview/demo.html)
 - [候选栏橡皮筋、高摩擦惯性与面板向下揭幕（9817）](animations/candidate-rubberband-and-panel-curtain/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#9817) · [HTML 演示](components/adaptive-candidate-bar/examples/demo.html)
+- [自适应帧率键盘背景慢速运镜（9818）](animations/keyboard-background-motion/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#9818) · [HTML 演示](animations/keyboard-background-motion/preview/demo.html)
+- [32 频段梅尔镜像声带波形（9819）](animations/sound-ribbon-spectrum/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#9819) · [HTML 演示](animations/sound-ribbon-spectrum/preview/demo.html)
 
 ## 完成边界
 

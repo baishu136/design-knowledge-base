@@ -211,6 +211,52 @@
         }
       ],
       "review": "装饰环上短高光只掠过一次。数据到达后装饰层淡去，同一圈线退到剩余额度。"
+    },
+    {
+      "code": "1619",
+      "id": "cherry-studio-app.animation.bottom-tab-loupe-shader",
+      "source_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "added": true,
+      "files": [
+        {
+          "path": "packages/ui/src/components/bottom-tab-bar/bottom-tab-bar-lens-frame/bottom-tab-bar-loupe-shader.ts",
+          "source_sha256": "23594ae52cf8ba45dc3fe9db10d08c5253a24e36b1ffef7cc1b8625f1c0322d6",
+          "review_sha256": "23594ae52cf8ba45dc3fe9db10d08c5253a24e36b1ffef7cc1b8625f1c0322d6",
+          "status": "supplement",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/components/bottom-tab-bar/bottom-tab-bar-lens-frame/bottom-tab-bar-loupe-shader.ts"
+        }
+      ],
+      "review": "可拖拽液态玻璃放大镜滑过底部导航栏，沿透镜边缘产生光学折射畸变、微弱色散与高光镶边，左右保留 24 px 溢出画布避免光晕裁切。"
+    },
+    {
+      "code": "1620",
+      "id": "cherry-studio-app.animation.dot-matrix-loaders",
+      "source_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "added": true,
+      "files": [
+        {
+          "path": "packages/ui/src/components/loading/dot-matrix-square-19.tsx",
+          "source_sha256": "d7b259c2cbc54c2bfcdca3f7076a0da2b7faedb598f2bfd812745f127e223e49",
+          "review_sha256": "d7b259c2cbc54c2bfcdca3f7076a0da2b7faedb598f2bfd812745f127e223e49",
+          "status": "supplement",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/components/loading/dot-matrix-square-19.tsx"
+        },
+        {
+          "path": "packages/ui/src/components/loading/dot-matrix-square-20.tsx",
+          "source_sha256": "3e8eb2ae59b3ba6accc421cc9f79db9b2d01b480e90d9b5d75e0c423315cdaa4",
+          "review_sha256": "3e8eb2ae59b3ba6accc421cc9f79db9b2d01b480e90d9b5d75e0c423315cdaa4",
+          "status": "supplement",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/components/loading/dot-matrix-square-20.tsx"
+        },
+        {
+          "path": "packages/ui/src/components/loading/prism-sweep.tsx",
+          "source_sha256": "3f5a164c35a5d5b2b19ad71de1f31b1125f0818e831fb68e1270bb8554dd9864",
+          "review_sha256": "3f5a164c35a5d5b2b19ad71de1f31b1125f0818e831fb68e1270bb8554dd9864",
+          "status": "supplement",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/components/loading/prism-sweep.tsx"
+        }
+      ],
+      "review": "三套 5×5 点阵数学波形循环：Square19（1700 ms Lissajous 轨迹）、Square20（1600 ms 周界扭转）与 PrismSweep（1400 ms 对角棱镜扫光）。"
     }
   ],
   "candidates": [

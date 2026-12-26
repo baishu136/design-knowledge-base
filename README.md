@@ -26,17 +26,17 @@
 
 | 项目 | 预览 | 分析版本 | 组件 | 动画 | 核心特征 |
 |---|---|---|---:|---:|---|
-| [cherry-studio-app](projects/cherry-studio-app/README.md) | [预览](previews/cherry-studio-app/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#cherry-studio-app) | 0.5.5 / e6d157d2ea60 | 5 | 8 | 移动端中性优先、绿色动作强调、红色仅作品牌；移动自有Vercel/Geist Token，并不继续镜像桌面数值。CherryUI统一跨平台组件外壳，局部原生适配和可中断动效。 |
-| [mihon](projects/mihon/README.md) | [预览](previews/mihon/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#mihon) | 0.21.3 / 4823ba69ca65 | 4 | 8 | 以书库与沉浸阅读为中心 |
-| [cherry-studio](projects/cherry-studio/README.md) | [预览](previews/cherry-studio/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#cherry-studio) | 2.2.2 / c3263227592a | 4 | 8 | 内容优先的多栏AI工作台 |
-| [droiddeck](projects/droiddeck/README.md) | [预览](previews/droiddeck/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#droiddeck) | 0.7.1 / f65e7a3d436b | 7 | 10 | 面向触摸、鼠标与手柄焦点的游戏启动器 |
+| [cherry-studio-app](projects/cherry-studio-app/README.md) | [预览](previews/cherry-studio-app/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#cherry-studio-app) | 0.5.5 / e6d157d2ea60 | 5 | 10 | 移动端中性优先、绿色动作强调、红色仅作品牌；移动自有Vercel/Geist Token，并不继续镜像桌面数值。CherryUI统一跨平台组件外壳，局部原生适配和可中断动效。 |
+| [mihon](projects/mihon/README.md) | [预览](previews/mihon/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#mihon) | 0.21.3 / 4823ba69ca65 | 4 | 10 | 以书库与沉浸阅读为中心 |
+| [cherry-studio](projects/cherry-studio/README.md) | [预览](previews/cherry-studio/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#cherry-studio) | 2.2.2 / c3263227592a | 4 | 10 | 内容优先的多栏AI工作台 |
+| [droiddeck](projects/droiddeck/README.md) | [预览](previews/droiddeck/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#droiddeck) | 0.7.1 / f65e7a3d436b | 7 | 14 | 面向触摸、鼠标与手柄焦点的游戏启动器 |
 | [smooth-option-switcher](projects/smooth-option-switcher/README.md) | [预览](previews/smooth-option-switcher/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#smooth-option-switcher) | 1.0.0 / 190a9fca0dca | 2 | 3 | 双层互斥选项与常驻滑块 |
 | [lilt](projects/lilt/README.md) | [预览](previews/lilt/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#lilt) | v0.2.0 / 3dbdc3fa3826 | 16 | 14 | 面向微控制器与桌面模拟器的 Go GUI 框架。以 128×64 为逻辑基准，位图字形、单个反色焦点框与可重定向的弹簧共同表达导航和操作结果。 |
-| [uiverse-galaxy](projects/uiverse-galaxy/README.md) | [预览](previews/uiverse-galaxy/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#uiverse-galaxy) | archive-adbd2adde0a2 / adbd2adde0a2 | 6 | 7 | 社区开源纯声明式 UI 片段归档库 |
-| [ui-moments](projects/ui-moments/README.md) | [预览](previews/ui-moments/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#ui-moments) | 0.1.0 / a82d4693aa96 | 6 | 8 | 无彩极简交互 UI 与动效图鉴 |
+| [uiverse-galaxy](projects/uiverse-galaxy/README.md) | [预览](previews/uiverse-galaxy/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#uiverse-galaxy) | archive-adbd2adde0a2 / adbd2adde0a2 | 6 | 9 | 社区开源纯声明式 UI 片段归档库 |
+| [ui-moments](projects/ui-moments/README.md) | [预览](previews/ui-moments/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#ui-moments) | 0.1.0 / a82d4693aa96 | 6 | 13 | 无彩极简交互 UI 与动效图鉴 |
 | [ghost-downloader-3](projects/ghost-downloader-3/README.md) | [预览](previews/ghost-downloader-3/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#ghost-downloader-3) | 4.7.1 / 17b7576163af | 6 | 6 | 面向多协议高速下载的跨平台 Fluent Design 桌面工作台 |
-| [cyime](projects/cyime/README.md) | [预览](previews/cyime/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#cyime) | 1.16.13 / d989f28c0360 | 6 | 7 | 基于 Rime 引擎的 Android 多形态离线中文输入法 |
-| [token-monitor](projects/token-monitor/README.md) | [预览](previews/token-monitor/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#token-monitor) | 0.114.0 / 3b2f86ce0143 | 6 | 7 | 本地优先多形态 AI Token 与成本监控桌面应用 |
+| [cyime](projects/cyime/README.md) | [预览](previews/cyime/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#cyime) | 1.16.13 / d989f28c0360 | 6 | 9 | 基于 Rime 引擎的 Android 多形态离线中文输入法 |
+| [token-monitor](projects/token-monitor/README.md) | [预览](previews/token-monitor/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#token-monitor) | 0.114.0 / 3b2f86ce0143 | 6 | 12 | 本地优先多形态 AI Token 与成本监控桌面应用 |
 
 分析版本列为设计系统基线。补充动画的实际提交见单项规格和各项目的[动画复核](shared/comparisons/motion-review-20261214.md)。
 

@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "cherry-studio",
+  "animation_id": "cherry-studio.animation.browser-cursor-spring",
+  "id": "cherry-studio.example.motion-browser-cursor-spring",
+  "name": "8 弹簧解析弧线 AI 指针（3619）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+  "upstream_license": "AGPL-3.0",
+  "scope": "点击画板内任意位置或点自动巡航，观察 8 枚闭式阻尼弹簧驱动的智能光标沿三次弧线飞行、速度拉伸与抵达脉冲。",
+  "differences": "独立 Web 重写。独立复现 BrowserCursorAnimation.ts 的闭式欠阻尼解析弹簧求解器（response 0.13 / damping 0.85），避免掉帧失稳。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 8 弹簧解析弧线飞行与抵达脉冲",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "src/renderer/components/BrowserCursorAnimation.ts",
+      "symbol": "Spring",
+      "line": 8,
+      "commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+      "sha256": "6c2e485dc94dc253dfae3d1a67c9d243eb8c18444b2222b4d21f903d973e9bdd",
+      "url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/src/renderer/components/BrowserCursorAnimation.ts#L8"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

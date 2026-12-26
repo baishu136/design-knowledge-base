@@ -1,10 +1,10 @@
 """Independent, local HTML simulations. No game, platform runtime or external assets."""
 ART="""
-.art{--sky:#7e6de6;--land:#161733;position:relative;isolation:isolate;overflow:hidden;color:white;
-background-image:radial-gradient(circle at 73% 29%,#ffefba 0 7%,#ffcb8230 7.5%,transparent 24%),linear-gradient(164deg,var(--sky),#e9a17f 62%,var(--land))!important}
-.art:before,.art:after{content:"";position:absolute;inset:19% 0 0;background:linear-gradient(150deg,#ffffff45,transparent 60%),var(--land);clip-path:polygon(0 34%,12% 24%,23% 43%,41% 12%,54% 36%,61% 28%,76% 54%,100% 12%,100% 100%,0 100%);z-index:-1}
-.art:after{inset:50% 0 0;background:linear-gradient(transparent,#050c16),var(--land);clip-path:polygon(0 15%,18% 2%,56% 44%,84% 20%,100% 32%,100% 100%,0 100%)}
-.art:nth-child(2){--sky:#19769c;--land:#0a3347}.art:nth-child(3){--sky:#dd693b;--land:#512e32}.art:nth-child(4){--sky:#359085;--land:#093f37}
+.art{--sky:#7e6de6;--land:#161733;--img:url("../../../../../assets/demo-images/dusk-valley.jpg");position:relative;isolation:isolate;overflow:hidden;color:white;
+background-image:linear-gradient(to top,rgba(8,11,18,.82),rgba(8,11,18,.12) 60%,rgba(8,11,18,.2)),var(--img)!important;background-size:cover!important;background-position:center!important}
+.art:nth-child(2){--sky:#19769c;--land:#0a3347;--img:url("../../../../../assets/demo-images/ocean-arch.jpg")}
+.art:nth-child(3){--sky:#dd693b;--land:#512e32;--img:url("../../../../../assets/demo-images/ember-canyon.jpg")}
+.art:nth-child(4){--sky:#359085;--land:#093f37;--img:url("../../../../../assets/demo-images/mountain-sunset.jpg")}
 """
 def register(add):
     add('primary-button','主按钮与启动原点','悬停、按住再松开。切换尺寸，观察按钮记录的起始矩形。','保留按压和聚焦缩放目标、300ms 阴影轨道。CSS 近似弹性，遮盖为局部演示，用矩形记录替代游戏启动与跨窗口交接。',
@@ -259,7 +259,7 @@ def register(add):
     all('#tiles button').forEach(tile=>tile.onclick=()=>{
       source=tile;measure();edges=[0,0,0,0];alpha=0;tileAlpha=1;
       $('#title').textContent=tile.textContent;
-      for(const prop of ['--sky','--land'])for(const node of [page,skin])node.style.setProperty(prop,getComputedStyle(tile).getPropertyValue(prop));
+      for(const prop of ['--sky','--land','--img'])for(const node of [page,skin])node.style.setProperty(prop,getComputedStyle(tile).getPropertyValue(prop));
       page.hidden=false;page.inert=false;library.inert=true;animateCard(true);
       back.focus({preventScroll:true});say('详情 · '+tile.textContent+' · 网格已暂停输入');
     });

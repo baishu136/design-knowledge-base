@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "id": "ui-moments.animation.elastic-string",
+  "name": "Elastic String 弹性拨动琴弦",
+  "project": "ui-moments",
+  "category": "gesture",
+  "effect": "拨动或点击拉扯 SVG 二次贝塞尔琴弦后，琴弦继承释放速度产生高频欠阻尼往复余震直至平静。",
+  "applicable": "分隔线微交互、音频调节反馈与玩具感阻尼控件。",
+  "not_applicable": "干扰文字阅读或常驻重要操作区。",
+  "trigger": "拖拽弦身任一点释放或按空格/按钮拨弦。",
+  "start_state": {
+    "deflection_px": 0
+  },
+  "end_state": {
+    "deflection_px": 0
+  },
+  "timing": {
+    "duration_ms": null,
+    "easing": null,
+    "delay_ms": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "anchor_path": "M14 60 Q110 60 206 60",
+    "model": "underdamped oscillator"
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "deflection_px": 0
+    },
+    "to": {
+      "deflection_px": 0
+    }
+  },
+  "synchronization": "控制点随指针横纵移动并在松手后按二阶欠阻尼谐振方程衰减归零，真实呈现拉得越偏、余震越久的物理反馈。",
+  "interruption": "余震中再次按下立即钳制控制点，绝不产生突变跳变。",
+  "gesture": null,
+  "accessibility": "支持焦点后空格键拨弦，减动模式下静态展示基准弦。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Vanilla ES Modules",
+    "Web Animations API",
+    "CSS Container Queries",
+    "Shadow DOM",
+    "View Transitions API"
+  ],
+  "sources": [
+    {
+      "path": "gallery/originals/gestures.html",
+      "symbol": "#elastic-string",
+      "line": 274,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html#L274"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "仅更新单条 path d 属性，开销可忽略。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "8623",
+  "display_name": "Elastic String 弹性拨动琴弦（8623）",
+  "example_paths": [
+    "projects/ui-moments/animations/elastic-string/preview/demo.html"
+  ],
+  "related_resources": [
+    "ui-moments.example.motion-elastic-string"
+  ],
+  "preview_path": "projects/ui-moments/animations/elastic-string/preview/demo.html"
+}

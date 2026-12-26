@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "token-monitor",
+  "animation_id": "token-monitor.animation.activity-skyline-3d",
+  "id": "token-monitor.example.motion-activity-skyline-3d",
+  "name": "软 3D 熏黑水晶活跃天际线（9919）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+  "upstream_license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+  "scope": "在画布内拖动旋转 3D 水晶活跃天际线，或一键切换等轴/低角度天际线/俯视三机位。零 WebGL 纯 Canvas 2D 投影实现。",
+  "differences": "独立 Web 重写。独立复现 dashboard/activitySkyline3d.js 的 MIN_PITCH=0.22、MAX_PITCH=1.34、MAX_H=3.55 与四档水晶通透高光。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 纯 Canvas 2D 软 3D 水晶活跃天际线机位切换",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "src/electron/renderer/dashboard/activitySkyline3d.js",
+      "symbol": "exposeActivitySkyline3d",
+      "line": 12,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "c189fbcf153afac3ef45d135e79b46e0dd6b35d4b1a39f644a01cb3170a98cb9",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/dashboard/activitySkyline3d.js#L12"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

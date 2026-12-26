@@ -32,6 +32,11 @@
 - [滑动确认末端磁吸与速度阈值判定（8616）](animations/swipe-velocity-confirm/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#8616) · [HTML 演示](animations/swipe-velocity-confirm/preview/demo.html)
 - [点赞爆发四轨联动与无重叠滚数（8617）](animations/like-burst-feedback/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#8617) · [HTML 演示](animations/like-burst-feedback/preview/demo.html)
 - [纸张折叠 3D 透视折页加载器（8618）](animations/paper-fold-loader/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#8618) · [HTML 演示](animations/paper-fold-loader/preview/demo.html)
+- [Tide Progress 潮汐液面进度（8619）](animations/tide-progress/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#8619) · [HTML 演示](animations/tide-progress/preview/demo.html)
+- [Leaf Tabs 3D 翻页选项卡（8620）](animations/leaf-tabs/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#8620) · [HTML 演示](animations/leaf-tabs/preview/demo.html)
+- [Pull Cord 阻尼拉绳开关（8621）](animations/pull-cord/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#8621) · [HTML 演示](animations/pull-cord/preview/demo.html)
+- [Merge Drops 磁吸融球液滴（8622）](animations/merge-drops/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#8622) · [HTML 演示](animations/merge-drops/preview/demo.html)
+- [Elastic String 弹性拨动琴弦（8623）](animations/elastic-string/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#8623) · [HTML 演示](animations/elastic-string/preview/demo.html)
 
 ## 完成边界
 

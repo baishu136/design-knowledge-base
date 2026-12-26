@@ -127,6 +127,30 @@ async function exercise(page,id){
     case 'breakdown-flip-reorder':await has('快照 #2');assert.equal(await page.locator('.bd-row').count(),4);await act();await has('快照 #3');return '280 ms FLIP 排名重排与 240 ms 错峰入场';
     case 'topology-waveguide-pulse':await has('已暂停');await act();await has('继续播放');return '2.9 s 拓扑波导光束暂停与恢复';
     case 'hover-overflow-marquee':await pause(300);await has('100 px/s');await act();await has('已复位');return '240 ms 延迟起动、100 px/s 恒速左移与立即复位';
+    case 'bottom-tab-loupe-shader':await has('助手');await act();await has('知识库');return 'WebGL2 放大镜切换标签与折射色散';
+    case 'dot-matrix-loaders':await has('已暂停');await page.selectOption('#dm-mode','prism');await has('PrismSweep');return '5×5 点阵模式切换与暂停';
+    case 'chapter-download-wavy':await has('已下载完成');await act();await has('出错');return '波浪指示器五态循环';
+    case 'nav-avd-morph':await has('三轨矢量变形');return '折叠箭头 ±45°、三圆点 67 ms 错峰与旋转图标';
+    case 'browser-cursor-spring':await has('8 弹簧');return '8 弹簧解析弧线飞行与抵达脉冲';
+    case 'painting-skeleton-reveal':await page.waitForFunction(()=>document.querySelector('#status').textContent.includes('显现完成'));return '256 格采样色块溶解显现实拍图';
+    case 'frost-freeze-thaw':await has('34 枚分形冰晶');await act();await has('46 片重力碎冰');return '冻结缩放冰晶凝结与解冻碎冰崩落';
+    case 'empty-library-coin-ripple':await has('1250 ms');return '斜向封面墙涟漪与 3D 弹跳硬币';
+    case 'drop-sheet':await has('12 项错峰');await act();await has('已 inert');return '顶部幕帘展开错峰与收起 inert';
+    case 'flight-dot-hop':await pause(520);assert((await page.textContent('#fh-target')).includes('已接收'));return '胶囊坍缩与二次贝塞尔拉伸飞点交接';
+    case 'crystal-pyramid-3d':await has('已暂停');await act();await has('继续 4 s');return '4 片虹彩水晶四棱锥暂停恢复';
+    case 'gooey-liquid-ring':await has('已暂停');await act();await has('继续液态融球');return '真挂载 SVG Gooey 融球环暂停恢复';
+    case 'tide-progress':await has('注水脉冲');return '潮汐液面晃动与反相裁剪数字';
+    case 'leaf-tabs':await has('translateZ(14px)');return '3D 翻页选项卡与柱图错峰重排';
+    case 'pull-cord':await has('已点亮');await act();await has('已熄灭');return '阻尼弹簧拉绳开关灯切换';
+    case 'merge-drops':await has('融合态');await act();await has('分离态');return 'Gooey 滤镜融球磁吸融合与分离';
+    case 'elastic-string':await has('拨动琴弦');return '二次贝塞尔琴弦欠阻尼余震';
+    case 'keyboard-background-motion':await has('已暂停');await page.selectOption('#km-mode','pan');await has('水平平移');return '自适应帧间隔背景运镜与模式切换';
+    case 'sound-ribbon-spectrum':await has('高频齿音');await act();await has('爆破音');return '32 频段梅尔镜像声带波形切换';
+    case 'recap-particle-theatre':await has('RING');await act();await has('SPIRAL');return 'WebGL2 无积分粒子阵型变形剧场';
+    case 'activity-skyline-3d':await has('SKYLINE');await act();await has('TOP');return '纯 Canvas 2D 软 3D 水晶活跃天际线机位切换';
+    case 'recap-invite-particle-gather':await has('RECAP');return '1800 ms 字形晶格微粒聚拢';
+    case 'quota-reset-and-ghost-drain':await has('同步回满');await page.click('#qr-drain');await has('幽灵残影条');return '同步回满辉光与幽灵残影衰减';
+    case 'pointer-drag-reorder-engine':await has('随机洗牌');await page.selectOption('#dr-mode','y');await has('纵向列表');return '三模式指针拖拽排序与模式切换';
     default:throw new Error('Missing scenario '+id);
   }
 }
@@ -150,6 +174,12 @@ async function exercise(page,id){
     const projects=[...new Set(data.map(e=>e.project))];
     assert.equal(await page.locator('.project').count(),projects.length);
     assert.equal(data.length,Object.keys(codes).length);assert.equal(new Set(data.map(e=>e.code)).size,data.length);
+    // Verify UI cleanup annotations: no .topnav, no .toolbar, no .eng-badge, no .stage-hover-bar, code badge visible
+    assert.equal(await page.locator('.topnav').count(),0,'topnav should be removed');
+    assert.equal(await page.locator('.toolbar').count(),0,'toolbar should be removed');
+    assert.equal(await page.locator('.eng-badge').count(),0,'eng-badge should be removed');
+    assert.equal(await page.locator('.stage-hover-bar').count(),0,'stage-hover-bar should be removed');
+    assert.equal(await page.locator('.el-card:has([data-code="8101"]) .stage-code-badge').textContent(),'8101');
     // Verify ZERO GIF images on the gallery and direct live interaction inside gallery cards
     assert.equal(await page.locator('img').count(),0,'Gallery should render live interactive cards without GIFs');
     const switchCardFrame=page.locator('.el-card:has([data-code="8101"]) iframe.card-live.ready');
@@ -157,6 +187,7 @@ async function exercise(page,id){
     const switchInner=page.frameLocator('.el-card:has([data-code="8101"]) iframe.card-live.ready');
     await switchInner.locator('#sw').click();
     assert.equal(await switchInner.locator('#sw').getAttribute('aria-checked'),'true');
+    assert.equal(await switchInner.locator('#status').evaluate(n=>getComputedStyle(n).opacity),'0','card status toast must be hidden');
     // Verify control-type category sidebar filtering (按键, 开关, 下拉与菜单, 卡片)
     for(const cat of ['按键','开关','下拉与菜单','卡片']){
       await page.click('#sb-cats [data-cat="'+cat+'"]');
@@ -165,13 +196,6 @@ async function exercise(page,id){
     }
     await page.click('#sb-cats [data-cat="全部"]');
     await page.waitForFunction(n=>document.querySelectorAll('.demo').length===n,data.length);
-    // Verify Uiverse-style engine filter chips
-    await page.click('#engine-chips [data-engine="webgl2"]');
-    const glCount=data.filter(e=>e.engine==='webgl2').length;
-    assert.equal(await page.locator('.demo').count(),glCount);
-    await page.click('#engine-chips [data-engine="native-qt"]');
-    assert.equal(await page.locator('.demo').count(),data.filter(e=>e.native).length);
-    await page.click('#engine-chips [data-engine="all"]');
     await demo.bringToFront();
     for(const pid of projects){
       await page.locator('.project[href="#'+pid+'"]').click();
@@ -182,7 +206,8 @@ async function exercise(page,id){
         try{
           const link=page.locator('[data-code="'+e.code+'"]');
           assert.equal(e.code,codes[e.id]);assert(e.name.endsWith('（'+e.code+'）'));
-          assert.equal(await link.locator('b').textContent(),e.name);
+          assert.equal(await link.locator('b').textContent(),e.name.replace(/（\d{4}）$/,''));
+          assert.equal(await link.locator('..').locator('..').locator('.stage-code-badge').textContent(),e.code);
           assert.equal(await link.getAttribute('href'),'#'+e.code);
           assert.equal(await link.locator('..').locator('.doc').getAttribute('href'),'../'+e.doc);
           await demo.goto(url(e.path));
@@ -220,7 +245,8 @@ async function exercise(page,id){
     // Simulate Pages under its project subpath without sending requests off the machine.
     const site='https://baishu136.github.io/design-knowledge-base/';
     const gifs=data.filter(e=>e.gif).map(e=>'previews/'+e.gif);
-    const known=new Set(['index.html','previews/index.html',...data.map(e=>e.path),...gifs]);
+    const demoImages=fs.readdirSync(file('assets/demo-images')).map(n=>'assets/demo-images/'+n);
+    const known=new Set(['index.html','previews/index.html',...data.map(e=>e.path),...gifs,...demoImages]);
     const web=await context.newPage();web.setDefaultTimeout(4500);
     web.on('pageerror',err=>errors.push(err.message));
     await web.route('**/*',route=>{
@@ -230,7 +256,7 @@ async function exercise(page,id){
       if(!request.startsWith(site)||!known.has(entry)){
         errors.push('Unexpected online dependency '+request);return route.abort();
       }
-      const ctype=entry.endsWith('.gif')?'image/gif':'text/html; charset=utf-8';
+      const ctype=entry.endsWith('.gif')?'image/gif':entry.endsWith('.jpg')?'image/jpeg':'text/html; charset=utf-8';
       return route.fulfill({path:file(entry),contentType:ctype});
     });
     await web.goto(site);await web.waitForSelector('.project');

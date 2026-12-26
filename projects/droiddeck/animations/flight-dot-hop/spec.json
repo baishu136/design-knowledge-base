@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "id": "droiddeck.animation.flight-dot-hop",
+  "name": "胶囊坍缩与速度拉伸飞点交接",
+  "project": "droiddeck",
+  "category": "container-transform",
+  "effect": "点击源胶囊后先压扁坍缩为圆点，再沿上方拱起 80 px 的二次贝塞尔抛物线按速度切线方向拉伸飞行，半程回调唤醒目标槽位高亮。",
+  "applicable": "跨区收藏加入、导航切换视觉锚点与消息投递反馈。",
+  "not_applicable": "无空间方位关系的同位原地切换。",
+  "trigger": "点击任意源标签或播放按钮，观察 150 ms 坍缩 + 300 ms 飞点弧线 + 半程交接点亮。",
+  "start_state": {
+    "source": "capsule"
+  },
+  "end_state": {
+    "target": "rail-slot"
+  },
+  "timing": {
+    "duration_ms": {
+      "collapse": 150,
+      "flight": 300
+    },
+    "delay_ms": {
+      "half_handoff": 150
+    },
+    "easing": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "arc_lift_px": 80
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "source": "capsule"
+    },
+    "to": {
+      "target": "rail-slot"
+    }
+  },
+  "synchronization": "两阶段插值：v∈[0,1) 令宽高收敛至直径 2r 且叠加正弦挤压；v∈[1,2] 按二次贝塞尔求切线角并将椭圆拉长 (1+0.5·sin(πp))、压扁 (1-0.25·sin(πp))。",
+  "interruption": "快速连续点击并发管理多枚飞行点互不阻断。",
+  "gesture": null,
+  "accessibility": "状态变化即时可达，减动模式下直接跳过飞行激活目标。",
+  "dependencies": [
+    "Kotlin 2.1.0",
+    "Jetpack Compose BOM 2024.02.00",
+    "Material3",
+    "Compose Canvas",
+    "Android View Animation",
+    "Coil 2.6.0"
+  ],
+  "sources": [
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/SharedMotion.kt",
+      "symbol": "FlightDot",
+      "line": 124,
+      "commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "sha256": "fa7c9a3deff81b6cb7dd1f8c1c9f9609029ba7f9d8b937e91d6587d9ed2a7795",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/SharedMotion.kt#L124"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "单层覆层 Canvas 仅绘单椭圆，开销极低。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "GPL-3.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "source_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+  "review_date": "2026-12-14",
+  "related_resources": [
+    "droiddeck.animation.page-flood",
+    "droiddeck.example.motion-flight-dot-hop"
+  ],
+  "code": "4624",
+  "display_name": "胶囊坍缩与速度拉伸飞点交接（4624）",
+  "example_paths": [
+    "projects/droiddeck/animations/flight-dot-hop/preview/demo.html"
+  ],
+  "preview_path": "projects/droiddeck/animations/flight-dot-hop/preview/demo.html"
+}

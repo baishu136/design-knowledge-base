@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "project": "cherry-studio-app",
+  "animation_id": "cherry-studio-app.animation.dot-matrix-loaders",
+  "id": "cherry-studio-app.example.motion-dot-matrix-loaders",
+  "name": "5×5 程序化点阵加载器（1620）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "905e795884ae816040b55c0031b11c92b4407d87",
+  "upstream_license": "AGPL-3.0",
+  "scope": "切换三套 5×5 数学点阵波形（Square19 Lissajous / Square20 周界扭转 / PrismSweep 棱镜扫光）或暂停检视单帧。",
+  "differences": "独立 Web 重写。独立复现 dot-matrix-square-19 (1700 ms)、square-20 (1600 ms) 与 prism-sweep (1400 ms) 三套 5×5 程序化加载器。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 5×5 点阵模式切换与暂停",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "packages/ui/src/components/loading/dot-matrix-square-19.tsx",
+      "symbol": "CYCLE_DURATION_MS",
+      "line": 8,
+      "commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "sha256": "d7b259c2cbc54c2bfcdca3f7076a0da2b7faedb598f2bfd812745f127e223e49",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/components/loading/dot-matrix-square-19.tsx#L8"
+    },
+    {
+      "path": "packages/ui/src/components/loading/dot-matrix-square-20.tsx",
+      "symbol": "CYCLE_DURATION_MS",
+      "line": 8,
+      "commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "sha256": "3e8eb2ae59b3ba6accc421cc9f79db9b2d01b480e90d9b5d75e0c423315cdaa4",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/components/loading/dot-matrix-square-20.tsx#L8"
+    },
+    {
+      "path": "packages/ui/src/components/loading/prism-sweep.tsx",
+      "symbol": "CYCLE_DURATION_MS",
+      "line": 4,
+      "commit": "905e795884ae816040b55c0031b11c92b4407d87",
+      "sha256": "3f5a164c35a5d5b2b19ad71de1f31b1125f0818e831fb68e1270bb8554dd9864",
+      "url": "https://github.com/CherryHQ/cherry-studio-app/blob/905e795884ae816040b55c0031b11c92b4407d87/packages/ui/src/components/loading/prism-sweep.tsx#L4"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

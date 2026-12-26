@@ -307,6 +307,8 @@ def register(add):
         </div>""",
         """
         .sel-card{overflow:visible}
+        html.is-card .stage{align-items:start;padding-top:16px}
+        html.is-card .sel-card{padding:16px}
         .sel-wrap{position:relative}
         .sel-trig{width:100%;justify-content:space-between;padding:7px 10px;border-radius:8px;text-align:left}
         .sel-trig[aria-invalid=true]{border-color:#f4a073;box-shadow:0 0 0 2px #f4a07333}
@@ -478,8 +480,8 @@ def register(add):
         .osb-row{display:flex;justify-content:space-between;padding:8px 4px;border-bottom:1px solid var(--line);font:12px/1.3 ui-monospace,Consolas,monospace;font-variant-numeric:tabular-nums}
         .osb-track{position:absolute;top:1px;right:1px;bottom:1px;width:10px;opacity:0;transition:opacity 160ms ease}
         .osb-track.vis{opacity:1}
-        .osb-thumb{position:absolute;right:1px;width:40%;border-radius:999px;background:rgba(31,30,28,.34);transition:width 120ms ease,background-color 120ms ease;cursor:grab;touch-action:none}
-        .osb-track.hov .osb-thumb,.osb-track.drag .osb-thumb{width:65%;background:rgba(31,30,28,.6)}""",
+        .osb-thumb{position:absolute;right:1px;width:40%;border-radius:999px;background:rgba(183,234,212,.38);transition:width 120ms ease,background-color 120ms ease;cursor:grab;touch-action:none}
+        .osb-track.hov .osb-thumb,.osb-track.drag .osb-thumb{width:65%;background:rgba(183,234,212,.72)}""",
         """
         const view=$('#osb-view'),track=$('#osb-track'),thumb=$('#osb-thumb');
         for(let i=1;i<=28;i++){const r=document.createElement('div');r.className='osb-row';r.innerHTML=`<span>Session #${String(i).padStart(2,'0')}</span><b>${(i*3.4).toFixed(1)}K</b>`;view.append(r)}

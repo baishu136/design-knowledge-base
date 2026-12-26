@@ -27,7 +27,12 @@ def add(p, slug, title, kind, locators, **kwargs):
     if slug=='search-reveal':spec['dependencies']=['React ^19.3.1','motion ^12.42.0','CSS container units']
     if slug=='step-out':spec['dependencies']=['Kotlin','Jetpack Compose BOM 2024.02.00','Compose Canvas','Material3']
     links={'cursor-leap':'page-stack','predictive-back':'shared-axis-navigation','notes-reflow':'reader-bars',
-           'step-out':'lift-sheet','icon-swap':'rotating-text','avatar-quota':'foil-loader','search-reveal':'resource-pane'}
+           'step-out':'lift-sheet','icon-swap':'rotating-text','avatar-quota':'foil-loader','search-reveal':'resource-pane',
+           'bottom-tab-loupe-shader':'foil-loader','dot-matrix-loaders':'rotating-text',
+           'chapter-download-wavy':'combined-progress','nav-avd-morph':'reader-bars',
+           'browser-cursor-spring':'composer-dock','painting-skeleton-reveal':'heatmap-entry',
+           'frost-freeze-thaw':'session-activity','empty-library-coin-ripple':'logo-throbber',
+           'drop-sheet':'lift-sheet','flight-dot-hop':'page-flood'}
     spec['related_resources']=[p['id']+'.animation.'+links[slug]]
     return spec
 
@@ -56,6 +61,34 @@ def phone(p):
         accessibility='原环 aria-hidden 且不接收触摸，未看到局部减动判断。建议在独立文本中提供剩余额度。',
         performance='两组 SVG 叠绘且会重绘描边。固定圆周，离屏停止效果，避免每帧重新解码装饰图。',
         use='订阅额度异步到达，头像保留。',avoid='精确读数仅靠细描边表达，或输入比例未归一化。')
+    add(p,'bottom-tab-loupe-shader','底部标签栏液态玻璃放大镜 Shader','shader',
+        [('packages/ui/src/components/bottom-tab-bar/bottom-tab-bar-lens-frame/bottom-tab-bar-loupe-shader.ts','LOUPE_CANVAS_BLEED_X','LOUPE_CANVAS_BLEED_X = 24')],
+        effect='可拖拽液态玻璃放大镜滑过底部导航栏，沿透镜边缘产生光学折射畸变、微弱色散与高光镶边，左右保留 24 px 溢出画布避免光晕裁切。',
+        trigger='拖动滑镜或点击任意导航项，观察镜面惯性追踪与 WebGL2 折射/色散边缘。',
+        start={'tab':0},end={'tab':'selected'},
+        timing={'duration_ms':None,'easing':None},
+        properties={'canvas_bleed_x_px':24},
+        sequence=['指针拖拽或切换标签触发目标槽位更新','实时片元着色器沿胶囊 SDF 计算法线与 RGB 折射偏移','停靠时收拢速度高光并保持清晰字形'],
+        mechanism='上游使用 Skia SkSL RuntimeShader 对底部图标纹理做实时采样畸变，本库用 WebGL2 GLSL ES 3.00 独立重建胶囊透镜折射与 RGB 色散（无 GPU 自动回退 Canvas 2D）。',
+        interrupt='拖拽随时接管透镜位置并阻尼吸附至最近导航槽。',
+        accessibility='保留原生 tablist/tab 键盘聚焦与 aria-selected，减动模式下透镜无延迟直达。',
+        performance='单张全宽低高画布片元着色，成本可控；隐藏页停帧。',
+        use='移动端主导航栏、工具栏分段指示器与光学浮镜。',avoid='低端 WebView 大量多层叠加实时模糊。')
+    add(p,'dot-matrix-loaders','5×5 程序化点阵加载器','loading',
+        [('packages/ui/src/components/loading/dot-matrix-square-19.tsx','CYCLE_DURATION_MS','CYCLE_DURATION_MS = 1700'),
+         ('packages/ui/src/components/loading/dot-matrix-square-20.tsx','CYCLE_DURATION_MS','CYCLE_DURATION_MS = 1600'),
+         ('packages/ui/src/components/loading/prism-sweep.tsx','CYCLE_DURATION_MS','CYCLE_DURATION_MS = 1400')],
+        effect='三套 5×5 点阵数学波形循环：Square19（1700 ms Lissajous 轨迹）、Square20（1600 ms 周界扭转）与 PrismSweep（1400 ms 对角棱镜扫光）。',
+        trigger='切换波形模式或暂停播放，对比单套网格下的不同相位场函数。',
+        start={'phase':0},end={'phase':1},
+        timing={'duration_ms':{'square19':1700,'square20':1600,'prism':1400},'repeat':'infinite'},
+        properties={'grid':'5x5'},
+        sequence=['按归一化周期相位计算 25 个点的亮度与半径','在固定画布内单次批量绘制无 DOM 抖动'],
+        mechanism='仅通过三角函数与距离场驱动 25 个像素格亮度，零图片资源且极易适配深浅主题。',
+        interrupt='随时切换模式立即平滑按当前时钟相位求值。',
+        accessibility='补充 role="status" 与暂停按钮，减动模式下展示静止代表帧。',
+        performance='单层 Canvas 25 个圆点，CPU 占用极低。',
+        use='AI 思考状态、微型工具指示与硬件风格加载态。',avoid='需要精确完成百分比的传输任务。')
 
 def mihon(p):
     add(p,'predictive-back','双边预测返回与取消回落','gesture-navigation',
@@ -83,6 +116,31 @@ def mihon(p):
         accessibility='保留 SelectionContainer，未见局部减动分支。建议减动时直达终值，不打断读屏焦点。',
         performance='改变高度会重新布局相邻项，解析 Markdown 也有开销。避免把每个流式字符当一轮完整更新。',
         use='手动保存后的说明、备注替换。',avoid='逐字流式输出或旧内容必须保留可读的对比视图。')
+    add(p,'chapter-download-wavy','多态波浪章节下载指示器','loading',
+        [('app/src/main/java/eu/kanade/presentation/manga/components/ChapterDownloadIndicator.kt','INDICATOR_AMPLITUDE','INDICATOR_AMPLITUDE = 0.6f')],
+        effect='用同一圆环振幅零额外图标区分状态：排队态振幅 0（静止细环）、下载态振幅 0.6f（7 dp 波长波动），并支持确定进度与完成勾/重试四态切换。',
+        trigger='点击指示器在未下载→排队→下载中（波动）→已完成→错误间循环，或调节进度滑杆。',
+        start={'state':'idle'},end={'state':'queue / downloading / done / error'},
+        timing={'duration_ms':None,'easing':None},
+        properties={'indicator_size_dp':26,'wavelength_dp':7,'amplitude':0.6},
+        mechanism='基于 Material3 Expressive CircularWavyProgressIndicator；振幅 0 与 0.6f 让用户在高速滚动列表中瞬间辨别活跃传输与排队项。',
+        interrupt='状态切换即时生效，确定进度平滑追踪目标值。',
+        accessibility='提供明确状态文本与可点击切换；减动模式下保持平整圆弧无波动。',
+        performance='列表行内轻量 26 dp 路径，避免过密行同时高速重绘。',
+        use='列表行离线下载队列、批处理任务状态徽章。',avoid='无文字辅助说明且必须区分精细字节速率的场景。')
+    add(p,'nav-avd-morph','导航矢量变形与三圆点波浪','icon-morph',
+        [('app/src/main/res/drawable/animated_caret_flip.xml','duration','android:duration="300"'),
+         ('app/src/main/res/drawable/animated_more_enter.xml','duration','android:duration="83"')],
+        effect='聚合三枚经典矢量动画：两段圆头胶囊反向旋转 ±45° 的 300 ms 折叠箭头、67 ms 阶梯错峰蓄力跳动的三圆点以及 300/600 ms 双轨过冲旋转导航图标。',
+        trigger='点击任一图标或一键重播全部三轨矢量动画。',
+        start={'active':False},end={'active':True},
+        timing={'duration_ms':{'caret':300,'dot_hop':83},'delay_ms':{'dot_stagger':67}},
+        properties={'caret_angle_deg':45},
+        mechanism='将复杂 path morph 替换为双段旋转、帧对齐路径位移与旋转过冲双轨解耦，兼顾零卡顿与鲜明节奏感。',
+        interrupt='重复触发反向收拢或从首帧重启，不堆积冗余节点。',
+        accessibility='图标作为装饰配清晰按钮语义标签，减动模式下直达目标姿态。',
+        performance='纯矢量变换，清晰度随 DPR 无损缩放。',
+        use='底部导航栏激活态、折叠标题箭头与菜单溢出按钮。',avoid='需要写实插画或复杂位图过渡。')
 
 def desktop(p):
     add(p,'search-reveal','搜索框展开与延后交还入口','layout',
@@ -98,6 +156,30 @@ def desktop(p):
         accessibility='aria-hidden 按可见性切换。animated=false 时延迟与时长都归零。',
         performance='两层 width 会引发布局，工具栏中检查兄弟节点挤压。避免把搜索请求绑定到宽度帧。',
         use='设置页、有限宽度的列表工具栏。',avoid='一直依赖多条件搜索的工作区。')
+    add(p,'browser-cursor-spring','8 弹簧解析弧线 AI 指针','physics',
+        [('src/renderer/components/BrowserCursorAnimation.ts','Spring','response = 0.13')],
+        effect='由 x/y/heading/stretch/scoot/rotation/visibility/progress 八枚解析阻尼弹簧驱动智能指针，沿三次弧线飞行并随速度拉伸朝向，抵达后模拟点击压弹。',
+        trigger='点击画板内任意目标点或按钮自动巡航，观察速度拉伸、转角惯性与抵达脉动。',
+        start={'x':80,'y':120},end={'x':'target','y':'target'},
+        timing={'duration_ms':None,'spring':{'response_s':0.13,'damping_fraction':0.85}},
+        properties={'spring_count':8},
+        mechanism='每帧采用闭式欠阻尼解析公式步进 8 组状态量，避免掉帧发散；长距离飞行自动抬高弧线曲率并按切线旋转指针朝向。',
+        interrupt='飞行中途点击新目标直接携带现有速度无缝转向。',
+        accessibility='提供按钮触发巡航站点，减动模式下直接定位并显示抵达环。',
+        performance='纯 Canvas/DOM 轻量变换，无布局抖动。',
+        use='AI 浏览器代理自动化演示、教学引导光标与协同指针。',avoid='替代真实用户原生鼠标光标。')
+    add(p,'painting-skeleton-reveal','马赛克色块骨架溶解显现','image-reveal',
+        [('src/renderer/pages/paintings/components/PaintingSkeletonSurface.tsx','MAX_GRID_CELLS','MAX_GRID_CELLS = 256')],
+        effect='生图占位闪烁最多 256 格圆角骨架块；真实图片就绪后各格瞬时采样对应区域均色，闭合缝隙并在 600 ms 内随机错峰溶解显现完整实拍图。',
+        trigger='点击“开始生图→显现”观察闪烁占位、色块取样与溶解揭幕，可随时重播。',
+        start={'phase':'blinking-skeleton'},end={'phase':'revealed-photo'},
+        timing={'duration_ms':{'blink':2000,'fade':600}},
+        properties={'max_grid_cells':256},
+        mechanism='基于图像离屏缩略像素计算每格平均 RGB 颜色，再用哈希噪声为最多 256 个方块分配不同淡出延迟，形成宛如马赛克融化般的丝滑揭示。演示使用本地实拍山景图。',
+        interrupt='重播或换图立即重置相位并重新采样当前图片。',
+        accessibility='状态变更播报阶段文本；减动模式下跳过闪烁直接显现清晰图片。',
+        performance='离屏采样仅执行一次，单 Canvas 绘制零节点爆炸。',
+        use='AI 绘图结果显现、高清图库渐进揭幕。',avoid='极小缩略图或无实图色值的纯文字列表。')
 
 def deck(p):
     add(p,'step-out','胶囊按钮延展为阶梯菜单','container-transform',
@@ -116,6 +198,54 @@ def deck(p):
         accessibility='项目关闭动画或系统比例为 0 时 Motion.tw/sp 使用 snap，显式延时由 Motion.ms 缩放。键盘模式会重试首项聚焦。',
         performance='Canvas 路径和描边逐帧更新，内容测量是额外成本。复用路径并限制每行独立动画对象数量，跟页面离开时直接整体淡出。',
         use='贴合手柄焦点的少量操作。',avoid='没有稳定锚点的全屏表单。')
+    add(p,'frost-freeze-thaw','34 枚分形冰晶与 46 片碎冰崩落','canvas-effects',
+        [('app/src/main/java/com/droiddeck/launcher/ui/SessionFrost.kt','CRYSTALS','CRYSTALS = 34')],
+        effect='冻结会话时卡片缩至 0.82× 并沿四边凝结生长出 34 枚分形雪花冰晶，同时叠加冷色滤镜矩阵；解冻时冰层碎裂为 46 片受重力与旋转驱动的三角冰渣崩落。',
+        trigger='点击冻结/解冻按钮随时打断并切换冰晶凝结与碎冰崩落。',
+        start={'frost':0,'scale':1.0},end={'frost':1,'scale':0.82},
+        timing={'duration_ms':None,'easing':None},
+        properties={'crystals':34,'shards':46,'card_scale':0.82},
+        mechanism='为卡片尺寸预生成分形针状晶体与三角碎片表；冻结期按晶体延迟逐笔绘制生长，解冻期为碎片赋予外爆初速度、重力加速度与旋转角速度。背景使用本地实景插画。',
+        interrupt='冰封或崩落途中反向点击直接重算下一阶段，无资源泄漏。',
+        accessibility='提供明确语义按钮状态与文字提示；减动模式下仅切换静态冷色调与文字徽章。',
+        performance='预生成晶体表避免每帧分配对象，单 Canvas 高效绘制。',
+        use='挂起/冻结应用会话、休眠状态反馈与创意游戏 UI。',avoid='高频刷新的金融图表或严重强调低能耗的常驻微件。')
+    add(p,'empty-library-coin-ripple','斜向封面墙波纹与 3D 弹跳硬币','canvas-effects',
+        [('app/src/main/java/com/droiddeck/launcher/ui/EmptyLibrary.kt','RIPPLE_MS','RIPPLE_MS = 1250f')],
+        effect='-13° 斜向无尽漂移封面墙上，一枚金属硬币飞入砸击屏幕产生 1250 ms 径向涟漪波纹；之后任意点击墙面均可再次激起水波与 3D 翻转硬币。',
+        trigger='点击画布任意位置触发水波冲击波与硬币翻滚弹跳，或点重播完整入场。',
+        start={'phase':'idle-drift'},end={'phase':'ripple-and-coin-bounce'},
+        timing={'duration_ms':{'ripple':1250,'impact':2200,'drift':75000}},
+        properties={'tilt_deg':-13},
+        mechanism='结合斜向矩阵漂移封面、基于半径距离差的正弦波衰减环与硬币投影压扁缩放，赋予空状态极强互动生命力。封面使用本地实景图。',
+        interrupt='多次点击可并发叠加最多 4 道涟漪环而不卡顿。',
+        accessibility='提供按钮触发交互与空状态文字说明，减动模式下静止呈现。',
+        performance='单 Canvas 绘制且限制并发波纹数，保证 60 FPS 流畅度。',
+        use='游戏库/画廊空状态彩蛋、欢迎页背景与品牌展示。',avoid='强干扰正文阅读的后台长驻高饱和滚动墙。')
+    add(p,'drop-sheet','顶部幕帘面板与解耦弹性按钮','gesture-sheet',
+        [('app/src/main/java/com/droiddeck/launcher/ui/DropSheet.kt','DROP_PIECES','DROP_PIECES = 12')],
+        effect='从屏幕顶部拉下带 12 个错峰内容项的快捷控制幕帘，底部手柄按钮通过独立 ride 弹簧与幕帘脱钩微微上弹跟随。',
+        trigger='点击拉下/收起按钮或直接上下拖拽手柄测试过门槛吸附。',
+        start={'open':False,'progress':0},end={'open':True,'progress':1},
+        timing={'duration_ms':None,'easing':None},
+        properties={'pieces':12},
+        mechanism='将面板位移 pull、内部内容错峰 pieces(12) 与触发按钮弹跳 ride 拆为独立弹簧变量，使开合瞬间具有鲜明的重量与缓冲层次。',
+        interrupt='开合途中反向点击或拖拽即时中断接管。',
+        accessibility='收起时内容区 inert 防误聚焦，Esc 快捷收起。',
+        performance='纯 transform/opacity 驱动，无反复测量高度。',
+        use='掌机/移动端顶部快捷控制栏、下拉工具抽屉。',avoid='长篇复杂多层嵌套表单。')
+    add(p,'flight-dot-hop','胶囊坍缩与速度拉伸飞点交接','container-transform',
+        [('app/src/main/java/com/droiddeck/launcher/ui/SharedMotion.kt','FlightDot','val t = 3')],
+        effect='点击源胶囊后先压扁坍缩为圆点，再沿上方拱起 80 px 的二次贝塞尔抛物线按速度切线方向拉伸飞行，半程回调唤醒目标槽位高亮。',
+        trigger='点击任意源标签或播放按钮，观察 150 ms 坍缩 + 300 ms 飞点弧线 + 半程交接点亮。',
+        start={'source':'capsule'},end={'target':'rail-slot'},
+        timing={'duration_ms':{'collapse':150,'flight':300},'delay_ms':{'half_handoff':150}},
+        properties={'arc_lift_px':80},
+        mechanism='两阶段插值：v∈[0,1) 令宽高收敛至直径 2r 且叠加正弦挤压；v∈[1,2] 按二次贝塞尔求切线角并将椭圆拉长 (1+0.5·sin(πp))、压扁 (1-0.25·sin(πp))。',
+        interrupt='快速连续点击并发管理多枚飞行点互不阻断。',
+        accessibility='状态变化即时可达，减动模式下直接跳过飞行激活目标。',
+        performance='单层覆层 Canvas 仅绘单椭圆，开销极低。',
+        use='跨区收藏加入、导航切换视觉锚点与消息投递反馈。',avoid='无空间方位关系的同位原地切换。')
 
 def lilt(p):
     add(p,'cursor-leap','跨层焦点起跳与落地压缩','spring',

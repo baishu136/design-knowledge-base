@@ -35,6 +35,10 @@
 - [品牌形变旋转加载器（4617）](animations/logo-throbber/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#4617) · [HTML 演示](animations/logo-throbber/preview/demo.html)
 - [会话Activity上下交接（4619）](animations/session-activity/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#4619) · [HTML 演示](animations/session-activity/preview/demo.html)
 - [胶囊按钮延展为阶梯菜单（4620）](animations/step-out/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#4620) · [HTML 演示](animations/step-out/preview/demo.html)
+- [34 枚分形冰晶与 46 片碎冰崩落（4621）](animations/frost-freeze-thaw/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#4621) · [HTML 演示](animations/frost-freeze-thaw/preview/demo.html)
+- [斜向封面墙波纹与 3D 弹跳硬币（4622）](animations/empty-library-coin-ripple/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#4622) · [HTML 演示](animations/empty-library-coin-ripple/preview/demo.html)
+- [顶部幕帘面板与解耦弹性按钮（4623）](animations/drop-sheet/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#4623) · [HTML 演示](animations/drop-sheet/preview/demo.html)
+- [胶囊坍缩与速度拉伸飞点交接（4624）](animations/flight-dot-hop/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#4624) · [HTML 演示](animations/flight-dot-hop/preview/demo.html)
 
 ## 完成边界
 

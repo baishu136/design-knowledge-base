@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "id": "cyime.animation.sound-ribbon-spectrum",
+  "name": "32 频段梅尔镜像声带波形",
+  "project": "cyime",
+  "category": "visualization",
+  "effect": "32 段对数梅尔频谱插值为 128 点水平镜像丝带波形，左低频右高频，快攻（32）慢放（7）包络让语音轮廓稳定可读。",
+  "applicable": "实时语音字幕条、语音输入 HUD 与无障碍发声反馈。",
+  "not_applicable": "需精确 dB 读数的专业音频示波仪。",
+  "trigger": "点击切换模拟人声/齿音/爆破音或静音待机，观察频带能量衰减与静默零重绘休眠。",
+  "start_state": {
+    "bands": "flat floor"
+  },
+  "end_state": {
+    "bands": "128-point mirrored ribbon"
+  },
+  "timing": {
+    "duration_ms": null,
+    "easing": null,
+    "delay_ms": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "attack_rate": 32,
+    "release_rate": 7,
+    "points": 128,
+    "floor": 0.06,
+    "loud": 0.55,
+    "reach": 0.92
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "bands": "flat floor"
+    },
+    "to": {
+      "bands": "128-point mirrored ribbon"
+    }
+  },
+  "synchronization": "能量高于 FLOOR=0.06 才经 sqrt 曲线抬升至半高 92%，上升按 exp(-ATTACK*dt) 快速响应、下降按 exp(-RELEASE*dt) 柔和托尾；完全静音自动停表避免空耗。",
+  "interruption": "新音频帧直接覆盖目标包络，攻放滤波器天然连续不跳变。",
+  "gesture": null,
+  "accessibility": "纯装饰性可视化，字幕文本承担全部可访问语义；减动模式下保持基准细线。",
+  "dependencies": [
+    "Kotlin 2.4.20",
+    "Jetpack Compose BOM 2026.06.01",
+    "Material3",
+    "AGSL RuntimeShader (API 33+)",
+    "Android Window Blur",
+    "librime JNI",
+    "ONNX Runtime / sherpa-onnx"
+  ],
+  "sources": [
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/caption/SoundRibbon.kt",
+      "symbol": "SoundRibbon",
+      "line": 22,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "d314af2ea7d1a5aa5e55f504eda1dbfca1f17543d642828c20b9d08aa5f19b0b",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/caption/SoundRibbon.kt#L22"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "单条闭环填充路径，低功耗设备轻松保持 30 Hz。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "GPL-3.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "9819",
+  "display_name": "32 频段梅尔镜像声带波形（9819）",
+  "example_paths": [
+    "projects/cyime/animations/sound-ribbon-spectrum/preview/demo.html"
+  ],
+  "related_resources": [
+    "cyime.example.motion-sound-ribbon-spectrum"
+  ],
+  "preview_path": "projects/cyime/animations/sound-ribbon-spectrum/preview/demo.html"
+}

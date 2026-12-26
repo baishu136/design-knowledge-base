@@ -33,9 +33,9 @@ def register(demo):
         '<div id="jpad" class="jpad" tabindex="0" aria-label="果冻画板（方向键可轻推）"><div id="jcube" class="jcube"><div id="jsurf" class="jsurf"></div></div></div>',
         '施加轻推冲击',
         """
-        .jpad{position:relative;width:min(100%,240px);height:160px;border-radius:18px;background:var(--soft);border:1px solid var(--line);display:grid;place-items:center;touch-action:none;user-select:none;cursor:grab}
+        .jpad{position:relative;width:min(100%,240px);height:160px;border-radius:18px;background:#1d1f28;border:1px solid var(--line);display:grid;place-items:center;touch-action:none;user-select:none;cursor:grab}
         .jcube{width:62px;height:62px;will-change:transform}
-        .jsurf{width:100%;height:100%;border-radius:18px;background:radial-gradient(circle at 30% 25%,#3b3b42,#18181b);box-shadow:0 8px 20px #0003}""",
+        .jsurf{width:100%;height:100%;border-radius:18px;background:radial-gradient(circle at 30% 25%,#ffffff,#c9ced9);box-shadow:0 10px 26px #0007}""",
         """
         const pad=$('#jpad'),cube=$('#jcube'),surf=$('#jsurf');
         let x=0,y=0,job=0,sx=0,sy=0,ox=0,oy=0,dragging=false,vx=0,vy=0,lt=0;
@@ -73,11 +73,11 @@ def register(demo):
         '<div id="swp" class="swp"><span id="sfill" class="swp-fill"></span><span class="swp-txt">右滑确认付款 › › ›</span><button id="sknob" class="swp-knob" type="button" aria-label="右滑确认">→</button></div>',
         '演示滑动确认',
         """
-        .swp{position:relative;width:min(100%,240px);height:52px;border-radius:26px;background:#e4e5e9;overflow:hidden;user-select:none;display:flex;align-items:center;justify-content:center}
-        .swp-fill{position:absolute;inset:0;background:#18181b;transform-origin:left;transform:scaleX(.23);opacity:.12}
-        .swp-txt{font-size:13px;font-weight:600;color:var(--muted);padding-left:28px;pointer-events:none;transition:opacity 180ms}
+        .swp{position:relative;width:min(100%,240px);height:52px;border-radius:26px;background:#262833;border:1px solid #393d4d;overflow:hidden;user-select:none;display:flex;align-items:center;justify-content:center}
+        .swp-fill{position:absolute;inset:0;background:#f4f4f6;transform-origin:left;transform:scaleX(.23);opacity:.12}
+        .swp-txt{font-size:13px;font-weight:600;color:#b2b8c7;padding-left:28px;pointer-events:none;transition:opacity 180ms}
         .swp.done .swp-txt{opacity:0}
-        .swp-knob{position:absolute;left:4px;top:4px;width:44px;height:44px;min-height:0;padding:0;border:0;border-radius:50%;background:#18181b;color:white;font-size:18px;cursor:grab;touch-action:none}
+        .swp-knob{position:absolute;left:4px;top:4px;width:44px;height:44px;min-height:0;padding:0;border:0;border-radius:50%;background:#f4f4f6;color:#111318;font-size:18px;cursor:grab;touch-action:none}
         .swp.done .swp-fill{opacity:1;transform:scaleX(1)!important}""",
         """
         const wrap=$('#swp'),knob=$('#sknob'),fill=$('#sfill');
@@ -163,7 +163,7 @@ def register(demo):
         '<div id="pf" class="pf" role="status" aria-label="加载中"><span class="leaf l1"></span><span class="leaf l2"></span><span class="leaf l3"></span></div>',
         '暂停',
         """
-        .pf{--size:86px;--color:#a44333;--period:2.4s;position:relative;width:var(--size);height:var(--size);perspective:calc(var(--size)*1.7);transform-style:preserve-3d}
+        .pf{--size:86px;--color:#e06c55;--period:2.4s;position:relative;width:var(--size);height:var(--size);perspective:calc(var(--size)*1.7);transform-style:preserve-3d}
         .leaf{position:absolute;left:22%;top:18%;width:55%;height:65%;border-radius:5px;transform-origin:8% 88%;background:color-mix(in srgb,var(--color) var(--ink),transparent);animation:pf-open var(--period) cubic-bezier(.58,.03,.24,.99) var(--delay) infinite}
         .l1{--shift:14%;--delay:-30ms;--ink:20%}
         .l2{--shift:0%;--delay:calc(var(--period)*-.065);--ink:37%}
@@ -437,9 +437,9 @@ def register(demo):
         '<div id="sp-box" class="sp-box"><div id="sp-l" class="sp-half"><i>Q</i><i>W</i><i>E</i><i>A</i><i>S</i><i>D</i></div><div id="sp-r" class="sp-half"><i>Y</i><i>U</i><i>I</i><i>H</i><i>J</i><i>K</i></div></div>',
         '触发吸合回弹',
         """
-        .sp-box{display:flex;align-items:center;justify-content:center;gap:var(--gap,56px);width:min(100%,350px);padding:12px;border-radius:14px;background:#eef1f6;border:1px solid var(--line)}
-        .sp-half{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;flex:1;padding:6px;border-radius:10px;background:white;border:1px solid #d5dbe6;transform-origin:center}
-        .sp-half i{font-style:normal;height:34px;border-radius:6px;background:#f3f5f9;display:grid;place-items:center;font-weight:600;font-size:13px}""",
+        .sp-box{display:flex;align-items:center;justify-content:center;gap:var(--gap,56px);width:min(100%,350px);padding:12px;border-radius:14px;background:#13161f;border:1px solid var(--line)}
+        .sp-half{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;flex:1;padding:6px;border-radius:10px;background:#1d212c;border:1px solid #303647;transform-origin:center}
+        .sp-half i{font-style:normal;height:34px;border-radius:6px;background:#262b3a;color:#eef2fb;display:grid;place-items:center;font-weight:600;font-size:13px}""",
         """
         const box=$('#sp-box'),rng=$('#gap');let joined=false,job=0;
         function animateJoin(){
@@ -487,11 +487,11 @@ def register(demo):
         .vl-orb.ready{transform:scale(1.12) translateX(6px)!important;background:#42639c;border-color:#42639c;color:white;box-shadow:0 0 0 8px #42639c33}
         .vl-orb.flash{box-shadow:0 0 0 16px #42639c00;transition:box-shadow 380ms ease-out}
         .vl-orb.cancel{border-color:#c6283244;color:#c62832}
-        .vl-sp{height:44px;border-radius:10px;background:#eef1f6;font-weight:650}
-        .vl-sp.on{background:#42639c;color:white}
-        .vl-bt{position:relative;height:36px;border-radius:10px;background:#eef1f6;border:1px solid var(--line);display:grid;place-items:center;font-size:12px;font-weight:600;overflow:hidden;cursor:pointer;user-select:none}
-        .vl-bt i{position:absolute;inset:0;background:#42639c2b;transform:scaleX(0);transform-origin:center}
-        .vl-bt.sel{background:#42639c;color:white;transform:scaleY(1.08);transition:transform 320ms cubic-bezier(.2,1.6,.4,1)}""",
+        .vl-sp{height:44px;border-radius:10px;background:#232734;border:1px solid #363c4f;color:#eef2fb;font-weight:650}
+        .vl-sp.on{background:#4f78c4;border-color:#4f78c4;color:white}
+        .vl-bt{position:relative;height:36px;border-radius:10px;background:#1b1f2a;border:1px solid var(--line);color:#dce4f4;display:grid;place-items:center;font-size:12px;font-weight:600;overflow:hidden;cursor:pointer;user-select:none}
+        .vl-bt i{position:absolute;inset:0;background:#7daeff33;transform:scaleX(0);transform-origin:center}
+        .vl-bt.sel{background:#4f78c4;color:white;transform:scaleY(1.08);transition:transform 320ms cubic-bezier(.2,1.6,.4,1)}""",
         """
         const area=$('#vl-area'),sp=$('#vl-sp'),left=$('#vl-l'),bt=$('#vl-bt'),fill=bt.querySelector('i');
         let cTimer=0,cAnim=null,step=0;

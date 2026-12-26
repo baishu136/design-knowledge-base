@@ -397,6 +397,7 @@ async function exercise(page,key){
     page.on('pageerror',e=>errors.push(e.message));
     page.on('console',m=>{if(m.type()==='error')errors.push(m.text())});
     await page.goto(url('demos.html'));
+    await page.bringToFront();
     const entries=await page.evaluate(()=>Array.from(document.querySelectorAll('select option'),n=>n.value));
     assert(entries.length&&entries.length===new Set(entries).size);
     const report={browser:browser.version(),probe_sha256:hash(__filename),gallery_sha256:hash('demos.html'),components:{},
@@ -406,7 +407,7 @@ async function exercise(page,key){
     await page.locator('nav a[href="#cherry-studio.component.dialog"]').click();
     const demo=page.frameLocator('iframe');
     await demo.locator('#modal').waitFor({state:'attached'});
-    await demo.locator('#open').click();await page.waitForTimeout(290);
+    await demo.locator('#open').click();await demo.locator('#cancel').waitFor({state:'visible'});await page.waitForTimeout(290);
     assert(await demo.locator('#cancel').evaluate(n=>document.activeElement===n));
     await page.keyboard.press('Escape');await page.waitForTimeout(230);
     assert(await demo.locator('#open').evaluate(n=>document.activeElement===n));

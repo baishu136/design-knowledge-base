@@ -16,3 +16,5 @@
 | [可取消的阅读定位滚动（3616）](../animations/smooth-scroll/README.md) | `c3263227592a` | 相同 | 保留逐帧目标与 50 帧时钟，不能推算为固定时长。 |
 | [文字流光等待态（3617）](../animations/text-shimmer/README.md) | `c3263227592a` | 有变化 | 仅对文字施加裁切渐变，保留线性循环。字体与颜色由示例环境提供。 |
 | [搜索框展开与延后交还入口（3618）](../animations/search-reveal/README.md) | `1fa4611dbb5a` | 新增 | 按钮隐去，容器横向伸展，输入区同时增宽和显现。收回到按钮大小后图标才淡入。 |
+| [8 弹簧解析弧线 AI 指针（3619）](../animations/browser-cursor-spring/README.md) | `1fa4611dbb5a` | 新增 | 由 x/y/heading/stretch/scoot/rotation/visibility/progress 八枚解析阻尼弹簧驱动智能指针，沿三次弧线飞行并随速度拉伸朝向，抵达后模拟点击压弹。 |
+| [马赛克色块骨架溶解显现（3620）](../animations/painting-skeleton-reveal/README.md) | `1fa4611dbb5a` | 新增 | 生图占位闪烁最多 256 格圆角骨架块；真实图片就绪后各格瞬时采样对应区域均色，闭合缝隙并在 600 ms 内随机错峰溶解显现完整实拍图。 |

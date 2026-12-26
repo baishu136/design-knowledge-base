@@ -7,7 +7,7 @@ def register(add):
     </section></div>
     <div class="tools"><label><input id="pill" type="checkbox">胶囊外形</label><label><input id="disabled" type="checkbox">禁用</label></div>""",
     """
-    #export{background:var(--ink);color:white;gap:8px;padding:10px 16px;font-size:16px;width:100%;border:0;border-radius:12px;line-height:24px}
+    #export{background:#e8ebf2;color:#101216;gap:8px;padding:10px 16px;font-size:16px;width:100%;border:0;border-radius:12px;line-height:24px}
     #export:active:enabled{opacity:.8}#export.pill{border-radius:999px}""",
     """
     let loading=false,n=0;const button=$('#export');
@@ -27,12 +27,12 @@ def register(add):
     <div class="stage"><section class="card"><h3>对话偏好</h3><div id="switches"></div></section></div>
     <div class="tools"><label><input id="bounds" type="checkbox">标出点击范围</label><label><input id="lock" type="checkbox">禁用全部</label></div>""",
     """
-    #switches .row{padding:13px 0 7px}#switches .row+.row{border-top:1px solid #eee;margin-top:6px}
+    #switches .row{padding:13px 0 7px}#switches .row+.row{border-top:1px solid var(--line);margin-top:6px}
     button[role=switch]{padding:8px;border:0;background:none!important;border-radius:12px}
-    .show button[role=switch]{outline:1px dashed #108559}
-    .track{display:flex;background:#c9c9cc;border-radius:40px;padding:2px}
-    [aria-checked=true] .track{justify-content:flex-end;background:oklch(.67 .192 146)}
-    .thumb{border-radius:50%;background:white;border:1px solid #1111;box-shadow:0 1px 2px #1112;aspect-ratio:1;height:100%}""",
+    .show button[role=switch]{outline:1px dashed #34d399}
+    .track{display:flex;background:#3a3e4d;border-radius:40px;padding:2px}
+    [aria-checked=true] .track{justify-content:flex-end;background:#10b981}
+    .thumb{border-radius:50%;background:#f4f6fa;border:1px solid #0004;box-shadow:0 1px 3px #0006;aspect-ratio:1;height:100%}""",
     """
     for(const [i,[name,w,h]] of [['自动生成标题',44,24],['发送前确认',48,28],['显示时间',36,20]].entries()){
       const row=document.createElement('div');row.className='row';
@@ -58,11 +58,11 @@ def register(add):
       </div></div></section></div>""",
     """
     .stage{min-height:410px;align-items:start;padding-top:48px}.card{position:relative}
-    #anchor{border-radius:50%;width:38px;height:38px;border:0;background:#f3f3f3}
-    #panel{--p:0;position:absolute;top:calc(100% - 8px);right:14px;overflow:hidden;border-radius:18px;background:white;box-shadow:0 10px 34px #19191c20,0 0 0 1px #0001}
+    #anchor{border-radius:50%;width:38px;height:38px;border:1px solid var(--line);background:var(--soft);color:var(--ink)}
+    #panel{--p:0;position:absolute;top:calc(100% - 8px);right:14px;overflow:hidden;border-radius:18px;background:#22252f;box-shadow:0 14px 40px #0008,0 0 0 1px #ffffff1c;z-index:5}
     #items{--p:inherit;display:grid;gap:2px;width:min(208px,calc(100vw - 80px));padding:8px;max-height:480px;overflow:auto}
-    #items button{justify-content:flex-start;border:0;min-height:42px}#items b{width:20px;font-size:18px}
-    #items [aria-checked=true]:after{content:"✓";margin-left:auto;color:var(--accent)}#remove{color:#bd282d}
+    #items button{justify-content:flex-start;border:0;background:transparent;color:var(--ink);min-height:42px}#items button:hover:enabled{background:#ffffff12}#items b{width:20px;font-size:18px}
+    #items [aria-checked=true]:after{content:"✓";margin-left:auto;color:var(--accent)}#remove{color:#f87171}
     @property --p{syntax:"<number>";inherits:true;initial-value:0}
     #panel{width:calc(32px + (var(--w) - 32px)*var(--p));height:calc(32px + (var(--h) - 32px)*var(--p));opacity:calc(4 * var(--p));transition:--p 250ms cubic-bezier(.22,1,.36,1)}
     #panel.on{--p:1;transition:--p 350ms cubic-bezier(.34,1.25,.64,1)}
@@ -110,7 +110,7 @@ def register(add):
     """
     dialog[open]{display:flex;flex-direction:column;gap:10px;position:fixed;inset:auto 0 0;margin:auto auto 0;width:min(100%,720px);max-width:none;max-height:calc(100dvh - 12px);padding:8px 20px 20px;border-radius:32px 32px 0 0;transition:height .24s ease-out;animation:rise .24s ease-out}
     @keyframes rise{from{transform:translateY(100%)}}
-    #grip{width:70px;align-self:center;background:none;min-height:22px;cursor:ns-resize;border:none}#grip:after{content:"";width:34px;height:4px;background:#ccc;border-radius:5px}
+    #grip{width:70px;align-self:center;background:none;min-height:22px;cursor:ns-resize;border:none}#grip:after{content:"";width:34px;height:4px;background:#555a6a;border-radius:5px}
     dialog section{flex:1;overflow:auto;align-content:start;padding:4px}dialog header{margin:0}
     #stops{justify-content:start}#done{min-height:42px}""",
     """
@@ -142,11 +142,11 @@ def register(add):
     </div></div>
     <div class="tools"><label><input type="checkbox" id="wide" checked>宽窗</label><label><input type="checkbox" id="collapsed">偏好收起</label><label><input type="checkbox" id="fold">竖向铰链</label><label><input type="checkbox" id="files">文件占列</label></div>""",
     """
-    .screen{width:100%;display:flex;position:relative;background:white;overflow:hidden;border:1px solid var(--line);border-radius:20px;min-height:290px}
-    aside{flex:none;background:#f6f6f6;padding:16px 10px;overflow:hidden;white-space:nowrap}
-    aside p{margin:18px 0 8px}aside b{display:block;padding:6px 0;font-weight:400}
-    article{flex:1;min-width:0;text-align:center;padding:12px;display:flex;flex-direction:column}article button{align-self:flex-start}article .chat{margin:auto 0}article span{display:block;margin-top:24px;border:1px solid var(--line);padding:10px;text-align:left;color:#888;border-radius:18px}
-    .small{max-width:380px}.small aside{position:absolute;inset:0 auto 0 0;box-shadow:0 0 0 500px #0003}.small article button{align-self:flex-end}""",
+    .screen{width:100%;display:flex;position:relative;background:var(--card);overflow:hidden;border:1px solid var(--line);border-radius:20px;min-height:290px}
+    aside{flex:none;background:#14161c;padding:16px 10px;overflow:hidden;white-space:nowrap;border-right:1px solid var(--line)}
+    aside p{margin:18px 0 8px}aside b{display:block;padding:6px 0;font-weight:400;color:#d6dce8}
+    article{flex:1;min-width:0;text-align:center;padding:12px;display:flex;flex-direction:column}article button{align-self:flex-start}article .chat{margin:auto 0}article span{display:block;margin-top:24px;border:1px solid var(--line);background:#14161c;padding:10px;text-align:left;color:var(--muted);border-radius:18px}
+    .small{max-width:380px}.small aside{position:absolute;inset:0 auto 0 0;box-shadow:0 0 0 500px #0007}.small article button{align-self:flex-end}""",
     """
     const wide=$('#wide'),collapsed=$('#collapsed'),files=$('#files'),fold=$('#fold'),side=$('aside'),toggle=$('#toggle');
     let overlay=false;

@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "mihon",
+  "animation_id": "mihon.animation.chapter-download-wavy",
+  "id": "mihon.example.motion-chapter-download-wavy",
+  "name": "多态波浪章节下载指示器（2619）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+  "upstream_license": "Apache-2.0",
+  "scope": "点击波浪下载徽章在「未下载 → 排队(振幅0) → 下载中(振幅0.6) → 完成 → 错误」间切换，对比静止排队与波动传输。",
+  "differences": "独立 Web 重写。独立复现 ChapterDownloadIndicator.kt 的 26 dp 指示环、7 dp 波长与 0 / 0.6f 振幅差异；外部 Material3 Expressive 细节按近似曲线演示。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 波浪指示器五态循环",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "app/src/main/java/eu/kanade/presentation/manga/components/ChapterDownloadIndicator.kt",
+      "symbol": "INDICATOR_AMPLITUDE",
+      "line": 276,
+      "commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "sha256": "7542b2941d9761a0bc97d3cc9ed82dc2fef8a1d6b87cd3b7f7c913587539c152",
+      "url": "https://github.com/mihonapp/mihon/blob/2cf5477dd03632af1ba30b5a1a5da0dfaedb8637/app/src/main/java/eu/kanade/presentation/manga/components/ChapterDownloadIndicator.kt#L276"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

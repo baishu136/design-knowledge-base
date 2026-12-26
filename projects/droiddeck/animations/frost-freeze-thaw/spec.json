@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "id": "droiddeck.animation.frost-freeze-thaw",
+  "name": "34 枚分形冰晶与 46 片碎冰崩落",
+  "project": "droiddeck",
+  "category": "canvas-effects",
+  "effect": "冻结会话时卡片缩至 0.82× 并沿四边凝结生长出 34 枚分形雪花冰晶，同时叠加冷色滤镜矩阵；解冻时冰层碎裂为 46 片受重力与旋转驱动的三角冰渣崩落。",
+  "applicable": "挂起/冻结应用会话、休眠状态反馈与创意游戏 UI。",
+  "not_applicable": "高频刷新的金融图表或严重强调低能耗的常驻微件。",
+  "trigger": "点击冻结/解冻按钮随时打断并切换冰晶凝结与碎冰崩落。",
+  "start_state": {
+    "frost": 0,
+    "scale": 1.0
+  },
+  "end_state": {
+    "frost": 1,
+    "scale": 0.82
+  },
+  "timing": {
+    "duration_ms": null,
+    "easing": null,
+    "delay_ms": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "crystals": 34,
+    "shards": 46,
+    "card_scale": 0.82
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "frost": 0,
+      "scale": 1.0
+    },
+    "to": {
+      "frost": 1,
+      "scale": 0.82
+    }
+  },
+  "synchronization": "为卡片尺寸预生成分形针状晶体与三角碎片表；冻结期按晶体延迟逐笔绘制生长，解冻期为碎片赋予外爆初速度、重力加速度与旋转角速度。背景使用本地实景插画。",
+  "interruption": "冰封或崩落途中反向点击直接重算下一阶段，无资源泄漏。",
+  "gesture": null,
+  "accessibility": "提供明确语义按钮状态与文字提示；减动模式下仅切换静态冷色调与文字徽章。",
+  "dependencies": [
+    "Kotlin 2.1.0",
+    "Jetpack Compose BOM 2024.02.00",
+    "Material3",
+    "Compose Canvas",
+    "Android View Animation",
+    "Coil 2.6.0"
+  ],
+  "sources": [
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/SessionFrost.kt",
+      "symbol": "CRYSTALS",
+      "line": 78,
+      "commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "sha256": "63aaa8b3a392d643223cc5f3c554bde571be1516d3f284deea546c48aadac998",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/SessionFrost.kt#L78"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "预生成晶体表避免每帧分配对象，单 Canvas 高效绘制。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "GPL-3.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "source_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+  "review_date": "2026-12-14",
+  "related_resources": [
+    "droiddeck.animation.session-activity",
+    "droiddeck.example.motion-frost-freeze-thaw"
+  ],
+  "code": "4621",
+  "display_name": "34 枚分形冰晶与 46 片碎冰崩落（4621）",
+  "example_paths": [
+    "projects/droiddeck/animations/frost-freeze-thaw/preview/demo.html"
+  ],
+  "preview_path": "projects/droiddeck/animations/frost-freeze-thaw/preview/demo.html"
+}

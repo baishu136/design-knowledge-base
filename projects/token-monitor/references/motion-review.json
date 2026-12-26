@@ -228,6 +228,93 @@
         }
       ],
       "review": "复现 240 ms 悬停起动、100 px/s 恒速左移、尾端自动撤除 24 px 渐隐遮罩与减动下手动横滑降级。"
+    },
+    {
+      "code": "9918",
+      "id": "token-monitor.animation.recap-particle-theatre",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "added": false,
+      "files": [
+        {
+          "path": "src/electron/renderer/dashboard/recap/engine.js",
+          "source_sha256": "970b939b47e66041b551a92b715836e0e81a71e2cc5a519a763faf3fe8885ba6",
+          "review_sha256": "970b939b47e66041b551a92b715836e0e81a71e2cc5a519a763faf3fe8885ba6",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/dashboard/recap/engine.js"
+        }
+      ],
+      "review": "数千发光粒子在星云球体、数据环轨、螺旋星系与高速隧道四幕间无积分纯函数变形飞行，叠加多层辉光扩散与速度拖影。"
+    },
+    {
+      "code": "9919",
+      "id": "token-monitor.animation.activity-skyline-3d",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "added": false,
+      "files": [
+        {
+          "path": "src/electron/renderer/dashboard/activitySkyline3d.js",
+          "source_sha256": "c189fbcf153afac3ef45d135e79b46e0dd6b35d4b1a39f644a01cb3170a98cb9",
+          "review_sha256": "c189fbcf153afac3ef45d135e79b46e0dd6b35d4b1a39f644a01cb3170a98cb9",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/dashboard/activitySkyline3d.js"
+        }
+      ],
+      "review": "零 WebGL 依赖纯 Canvas 2D 投影 53×7 柱状晶体活跃天际线，支持惯性轨道拖拽、滚轮缩放与三机位（等轴/天际/俯视）平滑切换。"
+    },
+    {
+      "code": "9920",
+      "id": "token-monitor.animation.recap-invite-particle-gather",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "added": false,
+      "files": [
+        {
+          "path": "src/electron/renderer/recapInvite.js",
+          "source_sha256": "360e9aed45c9413eec09fb29bbbc83cf048e2b65a0ab5bf740362fc3325dc803",
+          "review_sha256": "360e9aed45c9413eec09fb29bbbc83cf048e2b65a0ab5bf740362fc3325dc803",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/recapInvite.js"
+        }
+      ],
+      "review": "以 4× 离屏画布采样目标字形生成六边形晶格点阵与边缘高亮，数千微粒在 1800 ms 内带正弦漂移汇聚成清晰发光字符。"
+    },
+    {
+      "code": "9921",
+      "id": "token-monitor.animation.quota-reset-and-ghost-drain",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "added": false,
+      "files": [
+        {
+          "path": "src/electron/renderer/limits/resetMotion.js",
+          "source_sha256": "6ceda8a18dd7acd1a2f6b05ec182bf674ecb0bd6ccda4c466c005490a6c8c2b4",
+          "review_sha256": "6ceda8a18dd7acd1a2f6b05ec182bf674ecb0bd6ccda4c466c005490a6c8c2b4",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/limits/resetMotion.js"
+        },
+        {
+          "path": "src/electron/renderer/limits/resetAnimator.js",
+          "source_sha256": "dd529e06a1f6dc2f53bbcbe12b4451d34de3ee7ed55535a5bf05e8289f4f2e90",
+          "review_sha256": "dd529e06a1f6dc2f53bbcbe12b4451d34de3ee7ed55535a5bf05e8289f4f2e90",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/limits/resetAnimator.js"
+        }
+      ],
+      "review": "扣减配额时留下一条缓慢追赶的幽灵残影条直观表达消耗量；周期重置时多行同步按动态时长（900 + 7×Δ）平滑回满并在到达前 252 ms 点亮完成辉光。"
+    },
+    {
+      "code": "9922",
+      "id": "token-monitor.animation.pointer-drag-reorder-engine",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "added": false,
+      "files": [
+        {
+          "path": "src/electron/renderer/rowDragController.js",
+          "source_sha256": "f144a458059983d3da4cc26467419d7b9bd9909478466fcf12a00a6d3942494d",
+          "review_sha256": "f144a458059983d3da4cc26467419d7b9bd9909478466fcf12a00a6d3942494d",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/rowDragController.js"
+        }
+      ],
+      "review": "同一套纯几何指针求解器同时驱动纵向列表、横向条带与折行 Flex 网格三模式平滑拖拽重排，超过 4 px 门槛才激活以免误吞点击。"
     }
   ],
   "candidates": []

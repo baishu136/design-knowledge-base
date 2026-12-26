@@ -181,6 +181,86 @@
         }
       ],
       "review": "复现 2.4 s 三页负相位 3D 折纸循环（86 px、perspective 1.7×、-30 ms/-0.065/-0.13 延迟），补暂停与减动降级。"
+    },
+    {
+      "code": "8619",
+      "id": "ui-moments.animation.tide-progress",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "added": false,
+      "files": [
+        {
+          "path": "gallery/originals/index.html",
+          "source_sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+          "review_sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html"
+        }
+      ],
+      "review": "液面随进度升降并伴随物理晃动波浪，进度文字通过双色裁剪在液面内外实时反相显示。"
+    },
+    {
+      "code": "8620",
+      "id": "ui-moments.animation.leaf-tabs",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "added": false,
+      "files": [
+        {
+          "path": "gallery/originals/index.html",
+          "source_sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+          "review_sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html"
+        }
+      ],
+      "review": "切换 D/W/M 周期时指示叶片在 3D 透视下抬升 translateZ(14px) 并绕 Y 轴翻转，联动柱状数据错峰重排。"
+    },
+    {
+      "code": "8621",
+      "id": "ui-moments.animation.pull-cord",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "added": false,
+      "files": [
+        {
+          "path": "gallery/originals/color.html",
+          "source_sha256": "613916d75eb32da7b404ebb0b164bcce24461d04a2c0990dcfe79384c2447271",
+          "review_sha256": "613916d75eb32da7b404ebb0b164bcce24461d04a2c0990dcfe79384c2447271",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/color.html"
+        }
+      ],
+      "review": "向下拖拽或点击灯绳触发物理开关灯，松手后绳结沿阻尼弹簧纵向回弹并伴随微摆。"
+    },
+    {
+      "code": "8622",
+      "id": "ui-moments.animation.merge-drops",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "added": false,
+      "files": [
+        {
+          "path": "gallery/originals/visual.html",
+          "source_sha256": "11bb5ddb78928ac0e2ed87a8d67a71d78f5fe0f02ce1155d555b30018e0e4999",
+          "review_sha256": "11bb5ddb78928ac0e2ed87a8d67a71d78f5fe0f02ce1155d555b30018e0e4999",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/visual.html"
+        }
+      ],
+      "review": "拖动小液滴靠近主液滴时通过 SVG Gooey 滤镜实时拉丝融合，拉远后橡皮筋拉断并回弹合并。"
+    },
+    {
+      "code": "8623",
+      "id": "ui-moments.animation.elastic-string",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "added": false,
+      "files": [
+        {
+          "path": "gallery/originals/gestures.html",
+          "source_sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+          "review_sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html"
+        }
+      ],
+      "review": "拨动或点击拉扯 SVG 二次贝塞尔琴弦后，琴弦继承释放速度产生高频欠阻尼往复余震直至平静。"
     }
   ],
   "candidates": []

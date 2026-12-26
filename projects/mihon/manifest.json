@@ -41,7 +41,7 @@
     "scanned_text_files": 1188,
     "discovery_hits": 202,
     "components": 4,
-    "animations": 8,
+    "animations": 10,
     "original_app_runtime": false
   },
   "design_features": "以书库与沉浸阅读为中心：Material 语义配色、多套主题和 AMOLED 覆盖；内容密集的列表/网格与可隐藏阅读工具栏共存。阅读器仍包含 Android View 路径，不能将项目整体视为纯 Compose。",

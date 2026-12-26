@@ -2,20 +2,20 @@
 
 **[打开 Uiverse 风格交互工作台](https://baishu136.github.io/design-knowledge-base/)** · 支持按引擎（WebGL2 着色器 / 硬件与物理画布 / Web 原生 / 原生 PyQt6）、分类、项目与四位代号检索，进入 50/50 实时舞台与规格面板。
 
-[下载仓库 ZIP](https://github.com/baishu136/design-knowledge-base/archive/refs/heads/main.zip) 并解压后，双击 [离线预览](index.html) 即可离线体验全部 154 项；Windows/macOS/Linux 本地还可通过 PyQt6 启动 [Ghost Downloader 3 原生桌面动效程序](../projects/ghost-downloader-3/native-demos/README.md)。
+[下载仓库 ZIP](https://github.com/baishu136/design-knowledge-base/archive/refs/heads/main.zip) 并解压后，双击 [离线预览](index.html) 即可离线体验全部 178 项；Windows/macOS/Linux 本地还可通过 PyQt6 启动 [Ghost Downloader 3 原生桌面动效程序](../projects/ghost-downloader-3/native-demos/README.md)。
 
 已知代号时可在下表找到对应项目，或在 Skill 中执行 `python scripts/kb.py resolve 4615`。另见[代号映射](codes.json)、[完整清单](index.json)和[仓库首页](../README.md)。
 
 | 项目 | 在线体验 | 组件代号 | 动画代号 | 演示入口数 |
 |---|---|---|---|---:|
-| [Cherry Studio Mobile](cherry-studio-app/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#cherry-studio-app) | 1101–1105 | 1611–1618 | 13 |
-| [Mihon](mihon/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#mihon) | 2101–2104 | 2611–2618 | 12 |
-| [Cherry Studio Desktop](cherry-studio/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#cherry-studio) | 3101–3104 | 3611–3618 | 12 |
-| [DroidDeck](droiddeck/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#droiddeck) | 4101–4107 | 4611–4620 | 17 |
+| [Cherry Studio Mobile](cherry-studio-app/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#cherry-studio-app) | 1101–1105 | 1611–1620 | 15 |
+| [Mihon](mihon/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#mihon) | 2101–2104 | 2611–2620 | 14 |
+| [Cherry Studio Desktop](cherry-studio/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#cherry-studio) | 3101–3104 | 3611–3620 | 14 |
+| [DroidDeck](droiddeck/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#droiddeck) | 4101–4107 | 4611–4624 | 21 |
 | [Smooth Option Switcher](smooth-option-switcher/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#smooth-option-switcher) | 5101–5102 | 5611–5613 | 5 |
 | [Lilt](lilt/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#lilt) | 6101–6116 | 6611–6624 | 30 |
-| [Uiverse Galaxy](uiverse-galaxy/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#uiverse-galaxy) | 7101–7106 | 7611–7617 | 13 |
-| [UI Moments](ui-moments/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#ui-moments) | 8101–8106 | 8611–8618 | 14 |
+| [Uiverse Galaxy](uiverse-galaxy/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#uiverse-galaxy) | 7101–7106 | 7611–7619 | 15 |
+| [UI Moments](ui-moments/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#ui-moments) | 8101–8106 | 8611–8623 | 19 |
 | [Ghost Downloader 3](ghost-downloader-3/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#ghost-downloader-3) | 9101–9106 | 9311–9316 | 12 |
-| [CyIME](cyime/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#cyime) | 9501–9506 | 9811–9817 | 13 |
-| [Token Monitor](token-monitor/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#token-monitor) | 9601–9606 | 9911–9917 | 13 |
+| [CyIME](cyime/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#cyime) | 9501–9506 | 9811–9819 | 15 |
+| [Token Monitor](token-monitor/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#token-monitor) | 9601–9606 | 9911–9922 | 18 |

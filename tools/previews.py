@@ -54,19 +54,43 @@ SHARED = {
 # Interactive rendering engine classification for non-HTML-friendly animations & hardware/shader studies.
 WEBGL_IDS = {
     'cherry-studio-app.animation.foil-loader',
+    'cherry-studio-app.animation.bottom-tab-loupe-shader',
     'droiddeck.animation.inner-gamer',
     'cyime.component.liquid-glass-material-keycap',
     'cyime.animation.keycap-hermite-press-glow',
     'cyime.animation.key-gap-light-network-pulse',
+    'token-monitor.animation.recap-particle-theatre',
 }
 CANVAS_HW_IDS = {
     'token-monitor.animation.topology-waveguide-pulse',
+    'token-monitor.animation.activity-skyline-3d',
+    'token-monitor.animation.recap-invite-particle-gather',
+    'cherry-studio-app.animation.dot-matrix-loaders',
+    'cherry-studio.animation.browser-cursor-spring',
+    'cherry-studio.animation.painting-skeleton-reveal',
+    'droiddeck.animation.frost-freeze-thaw',
+    'droiddeck.animation.empty-library-coin-ripple',
+    'ui-moments.animation.tide-progress',
     'cyime.component.dual-ink-handwriting-canvas',
     'cyime.component.realtime-caption-bar-and-ribbon',
+    'cyime.animation.keyboard-background-motion',
+    'cyime.animation.sound-ribbon-spectrum',
     'ghost-downloader-3.component.segmented-progress-bar',
     'ghost-downloader-3.animation.segmented-progress-easing',
     'ghost-downloader-3.animation.install-button-spinner',
     'ghost-downloader-3.component.range-trim-slider',
+}
+
+# 允许部分需要展开或作为旗舰画布的卡片占用更大体积（tall: 396px 高; wide: 跨 2 列宽 + 352px 高）
+CARD_SIZES = {
+    '9603': 'tall', '1103': 'tall', '1614': 'tall', '3615': 'tall', '4620': 'tall',
+    '4101': 'tall', '4618': 'tall', '4105': 'tall', '4616': 'tall', '9101': 'tall',
+    '9103': 'tall', '9311': 'tall', '9105': 'tall', '9314': 'tall', '9501': 'tall',
+    '9503': 'tall', '9602': 'tall', '9912': 'tall', '9606': 'tall', '1104': 'tall',
+    '3103': 'tall', '3614': 'tall', '4623': 'tall', '1613': 'tall', '2615': 'tall',
+    '2617': 'tall',
+    '9918': 'wide', '9919': 'wide', '9922': 'wide', '4621': 'wide', '4622': 'wide',
+    '9818': 'wide',
 }
 DARK_STAGE_IDS = {
     'cherry-studio-app.animation.foil-loader',
@@ -299,6 +323,31 @@ CATEGORY_MAP = {
     'token-monitor.animation.numeric-glyph-roll': '文本与视觉',
     'token-monitor.animation.topology-waveguide-pulse': '文本与视觉',
     'token-monitor.animation.hover-overflow-marquee': '文本与视觉',
+    # 2026-12-27 扩展批次（24 项高价值复杂动画）
+    'cherry-studio-app.animation.bottom-tab-loupe-shader': '导航与布局',
+    'cherry-studio-app.animation.dot-matrix-loaders': '加载与进度',
+    'mihon.animation.chapter-download-wavy': '加载与进度',
+    'mihon.animation.nav-avd-morph': '导航与布局',
+    'cherry-studio.animation.browser-cursor-spring': '文本与视觉',
+    'cherry-studio.animation.painting-skeleton-reveal': '卡片',
+    'droiddeck.animation.frost-freeze-thaw': '卡片',
+    'droiddeck.animation.empty-library-coin-ripple': '文本与视觉',
+    'droiddeck.animation.drop-sheet': '弹窗与面板',
+    'droiddeck.animation.flight-dot-hop': '导航与布局',
+    'uiverse-galaxy.animation.crystal-pyramid-3d': '加载与进度',
+    'uiverse-galaxy.animation.gooey-liquid-ring': '加载与进度',
+    'ui-moments.animation.tide-progress': '加载与进度',
+    'ui-moments.animation.leaf-tabs': '导航与布局',
+    'ui-moments.animation.pull-cord': '开关',
+    'ui-moments.animation.merge-drops': '文本与视觉',
+    'ui-moments.animation.elastic-string': '滑块与旋钮',
+    'cyime.animation.keyboard-background-motion': '文本与视觉',
+    'cyime.animation.sound-ribbon-spectrum': '提示与通知',
+    'token-monitor.animation.recap-particle-theatre': '文本与视觉',
+    'token-monitor.animation.activity-skyline-3d': '卡片',
+    'token-monitor.animation.recap-invite-particle-gather': '文本与视觉',
+    'token-monitor.animation.quota-reset-and-ghost-drain': '加载与进度',
+    'token-monitor.animation.pointer-drag-reorder-engine': '列表与滚动',
 }
 
 if set(CATEGORY_MAP) != set(CODES):
@@ -315,7 +364,7 @@ def classify_entry(key, pid, slug):
     else:
         engine = 'web-native'
 
-    stage = 'dark' if (pid in ('droiddeck', 'lilt') or key in DARK_STAGE_IDS) else 'light'
+    stage = 'dark'
     cat = CATEGORY_MAP[key]
 
     native = None
@@ -501,7 +550,7 @@ def publish_previews(order, resources, add, dump, write, date):
         )
         entries.append(dict(
             code=code,id=key,project=pid,brand=BRANDS[pid],type=kind,name=name,hint=hint,path=path,doc=r['doc_path'],
-            engine=engine,stage=stage,cat=cat,gif=gif_rel,
+            engine=engine,stage=stage,cat=cat,card_size=CARD_SIZES.get(code),gif=gif_rel,
             summary=summarize_timing(spec,kind),
             license=spec['license'],commit=spec['sources'][0]['commit'][:12],
             diff=diff_text,native=native,spec=spec_brief,
@@ -510,12 +559,12 @@ def publish_previews(order, resources, add, dump, write, date):
     if {e['id'] for e in entries} != set(CODES):
         raise ValueError('Preview registry and resource catalog disagree')
     # Keep index.json compact and schema-friendly while passing rich studio metadata to previews/index.html.
-    index_rows=[{k:e[k] for k in ('code','id','project','brand','type','name','hint','path','doc','engine','stage','cat','gif','summary','license','commit','native') if e.get(k) is not None} for e in entries]
+    index_rows=[{k:e[k] for k in ('code','id','project','brand','type','name','hint','path','doc','engine','stage','cat','card_size','gif','summary','license','commit','native') if e.get(k) is not None} for e in entries]
     payload=json.dumps(dict(schema_version='1.0',date=date,entries=index_rows),ensure_ascii=False,indent=2)
     (ROOT/'previews/index.json').write_bytes((payload+'\n').encode('utf8'))
     index=['# 预览引导清单','',
            f'**[打开 Uiverse 风格交互工作台]({SITE})** · 支持按引擎（WebGL2 着色器 / 硬件与物理画布 / Web 原生 / 原生 PyQt6）、分类、项目与四位代号检索，进入 50/50 实时舞台与规格面板。','',
-           '[下载仓库 ZIP](https://github.com/baishu136/design-knowledge-base/archive/refs/heads/main.zip) 并解压后，双击 [离线预览](index.html) 即可离线体验全部 154 项；Windows/macOS/Linux 本地还可通过 PyQt6 启动 [Ghost Downloader 3 原生桌面动效程序](../projects/ghost-downloader-3/native-demos/README.md)。','',
+           f'[下载仓库 ZIP](https://github.com/baishu136/design-knowledge-base/archive/refs/heads/main.zip) 并解压后，双击 [离线预览](index.html) 即可离线体验全部 {len(entries)} 项；Windows/macOS/Linux 本地还可通过 PyQt6 启动 [Ghost Downloader 3 原生桌面动效程序](../projects/ghost-downloader-3/native-demos/README.md)。','',
            '已知代号时可在下表找到对应项目，或在 Skill 中执行 `python scripts/kb.py resolve 4615`。另见[代号映射](codes.json)、[完整清单](index.json)和[仓库首页](../README.md)。','',
            '| 项目 | 在线体验 | 组件代号 | 动画代号 | 演示入口数 |','|---|---|---|---|---:|']
     guide='knowledge-base.preview-guide'

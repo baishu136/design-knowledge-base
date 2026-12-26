@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "ui-moments",
+  "animation_id": "ui-moments.animation.merge-drops",
+  "id": "ui-moments.example.motion-merge-drops",
+  "name": "Merge Drops 磁吸融球液滴（8622）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+  "upstream_license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "scope": "拖动右侧小液滴靠近主液滴观察 Gooey 高斯滤镜代谢融合，拉远后橡皮筋拉断并自动回弹。",
+  "differences": "独立 Web 重写。独立复现 UI Moments merge-drops 的 stdDeviation=7 与 alpha×22-9 阈值滤镜。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · Gooey 滤镜融球磁吸融合与分离",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "gallery/originals/visual.html",
+      "symbol": "#merge-drops",
+      "line": 234,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "11bb5ddb78928ac0e2ed87a8d67a71d78f5fe0f02ce1155d555b30018e0e4999",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/visual.html#L234"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

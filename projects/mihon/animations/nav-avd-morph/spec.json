@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "id": "mihon.animation.nav-avd-morph",
+  "name": "导航矢量变形与三圆点波浪",
+  "project": "mihon",
+  "category": "icon-morph",
+  "effect": "聚合三枚经典矢量动画：两段圆头胶囊反向旋转 ±45° 的 300 ms 折叠箭头、67 ms 阶梯错峰蓄力跳动的三圆点以及 300/600 ms 双轨过冲旋转导航图标。",
+  "applicable": "底部导航栏激活态、折叠标题箭头与菜单溢出按钮。",
+  "not_applicable": "需要写实插画或复杂位图过渡。",
+  "trigger": "点击任一图标或一键重播全部三轨矢量动画。",
+  "start_state": {
+    "active": false
+  },
+  "end_state": {
+    "active": true
+  },
+  "timing": {
+    "duration_ms": {
+      "caret": 300,
+      "dot_hop": 83
+    },
+    "delay_ms": {
+      "dot_stagger": 67
+    },
+    "easing": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "caret_angle_deg": 45
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "active": false
+    },
+    "to": {
+      "active": true
+    }
+  },
+  "synchronization": "将复杂 path morph 替换为双段旋转、帧对齐路径位移与旋转过冲双轨解耦，兼顾零卡顿与鲜明节奏感。",
+  "interruption": "重复触发反向收拢或从首帧重启，不堆积冗余节点。",
+  "gesture": null,
+  "accessibility": "图标作为装饰配清晰按钮语义标签，减动模式下直达目标姿态。",
+  "dependencies": [
+    "Kotlin",
+    "Jetpack Compose",
+    "Material3 Expressive",
+    "Voyager",
+    "Android Views"
+  ],
+  "sources": [
+    {
+      "path": "app/src/main/res/drawable/animated_caret_flip.xml",
+      "symbol": "duration",
+      "line": 55,
+      "commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "sha256": "528f819e86838b6727458e9907a3e1f1d700654b3a5b6b709a4636c75fc6cbd4",
+      "url": "https://github.com/mihonapp/mihon/blob/2cf5477dd03632af1ba30b5a1a5da0dfaedb8637/app/src/main/res/drawable/animated_caret_flip.xml#L55"
+    },
+    {
+      "path": "app/src/main/res/drawable/animated_more_enter.xml",
+      "symbol": "duration",
+      "line": 42,
+      "commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+      "sha256": "9aff8a9d49efebf0c1accd7a082ed9e7558e040202a8afd872e41e161e9e102d",
+      "url": "https://github.com/mihonapp/mihon/blob/2cf5477dd03632af1ba30b5a1a5da0dfaedb8637/app/src/main/res/drawable/animated_more_enter.xml#L42"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "纯矢量变换，清晰度随 DPR 无损缩放。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "Apache-2.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "source_commit": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
+  "review_date": "2026-12-14",
+  "related_resources": [
+    "mihon.animation.reader-bars",
+    "mihon.example.motion-nav-avd-morph"
+  ],
+  "code": "2620",
+  "display_name": "导航矢量变形与三圆点波浪（2620）",
+  "example_paths": [
+    "projects/mihon/animations/nav-avd-morph/preview/demo.html"
+  ],
+  "preview_path": "projects/mihon/animations/nav-avd-morph/preview/demo.html"
+}

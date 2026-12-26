@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "id": "droiddeck.animation.empty-library-coin-ripple",
+  "name": "斜向封面墙波纹与 3D 弹跳硬币",
+  "project": "droiddeck",
+  "category": "canvas-effects",
+  "effect": "-13° 斜向无尽漂移封面墙上，一枚金属硬币飞入砸击屏幕产生 1250 ms 径向涟漪波纹；之后任意点击墙面均可再次激起水波与 3D 翻转硬币。",
+  "applicable": "游戏库/画廊空状态彩蛋、欢迎页背景与品牌展示。",
+  "not_applicable": "强干扰正文阅读的后台长驻高饱和滚动墙。",
+  "trigger": "点击画布任意位置触发水波冲击波与硬币翻滚弹跳，或点重播完整入场。",
+  "start_state": {
+    "phase": "idle-drift"
+  },
+  "end_state": {
+    "phase": "ripple-and-coin-bounce"
+  },
+  "timing": {
+    "duration_ms": {
+      "ripple": 1250,
+      "impact": 2200,
+      "drift": 75000
+    },
+    "delay_ms": null,
+    "easing": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "tilt_deg": -13
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "phase": "idle-drift"
+    },
+    "to": {
+      "phase": "ripple-and-coin-bounce"
+    }
+  },
+  "synchronization": "结合斜向矩阵漂移封面、基于半径距离差的正弦波衰减环与硬币投影压扁缩放，赋予空状态极强互动生命力。封面使用本地实景图。",
+  "interruption": "多次点击可并发叠加最多 4 道涟漪环而不卡顿。",
+  "gesture": null,
+  "accessibility": "提供按钮触发交互与空状态文字说明，减动模式下静止呈现。",
+  "dependencies": [
+    "Kotlin 2.1.0",
+    "Jetpack Compose BOM 2024.02.00",
+    "Material3",
+    "Compose Canvas",
+    "Android View Animation",
+    "Coil 2.6.0"
+  ],
+  "sources": [
+    {
+      "path": "app/src/main/java/com/droiddeck/launcher/ui/EmptyLibrary.kt",
+      "symbol": "RIPPLE_MS",
+      "line": 67,
+      "commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "sha256": "51a2cef45c614e732ac0c8ab3d628f2e9d146734cd4764d1dc140c98b2009d0f",
+      "url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/EmptyLibrary.kt#L67"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "单 Canvas 绘制且限制并发波纹数，保证 60 FPS 流畅度。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "GPL-3.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "source_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+  "review_date": "2026-12-14",
+  "related_resources": [
+    "droiddeck.animation.logo-throbber",
+    "droiddeck.example.motion-empty-library-coin-ripple"
+  ],
+  "code": "4622",
+  "display_name": "斜向封面墙波纹与 3D 弹跳硬币（4622）",
+  "example_paths": [
+    "projects/droiddeck/animations/empty-library-coin-ripple/preview/demo.html"
+  ],
+  "preview_path": "projects/droiddeck/animations/empty-library-coin-ripple/preview/demo.html"
+}

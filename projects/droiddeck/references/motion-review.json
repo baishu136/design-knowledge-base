@@ -271,6 +271,70 @@
         }
       ],
       "review": "保留按钮顶边，侧边和底边拉出一块带内凹圆角的面板，选项逐行上移浮现。"
+    },
+    {
+      "code": "4621",
+      "id": "droiddeck.animation.frost-freeze-thaw",
+      "source_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "added": true,
+      "files": [
+        {
+          "path": "app/src/main/java/com/droiddeck/launcher/ui/SessionFrost.kt",
+          "source_sha256": "63aaa8b3a392d643223cc5f3c554bde571be1516d3f284deea546c48aadac998",
+          "review_sha256": "63aaa8b3a392d643223cc5f3c554bde571be1516d3f284deea546c48aadac998",
+          "status": "supplement",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/SessionFrost.kt"
+        }
+      ],
+      "review": "冻结会话时卡片缩至 0.82× 并沿四边凝结生长出 34 枚分形雪花冰晶，同时叠加冷色滤镜矩阵；解冻时冰层碎裂为 46 片受重力与旋转驱动的三角冰渣崩落。"
+    },
+    {
+      "code": "4622",
+      "id": "droiddeck.animation.empty-library-coin-ripple",
+      "source_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "added": true,
+      "files": [
+        {
+          "path": "app/src/main/java/com/droiddeck/launcher/ui/EmptyLibrary.kt",
+          "source_sha256": "51a2cef45c614e732ac0c8ab3d628f2e9d146734cd4764d1dc140c98b2009d0f",
+          "review_sha256": "51a2cef45c614e732ac0c8ab3d628f2e9d146734cd4764d1dc140c98b2009d0f",
+          "status": "supplement",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/EmptyLibrary.kt"
+        }
+      ],
+      "review": "-13° 斜向无尽漂移封面墙上，一枚金属硬币飞入砸击屏幕产生 1250 ms 径向涟漪波纹；之后任意点击墙面均可再次激起水波与 3D 翻转硬币。"
+    },
+    {
+      "code": "4623",
+      "id": "droiddeck.animation.drop-sheet",
+      "source_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "added": true,
+      "files": [
+        {
+          "path": "app/src/main/java/com/droiddeck/launcher/ui/DropSheet.kt",
+          "source_sha256": "541cd14734e152a2da6682cbd17965a389ce4817c485bde93bc394219c05f7b9",
+          "review_sha256": "541cd14734e152a2da6682cbd17965a389ce4817c485bde93bc394219c05f7b9",
+          "status": "supplement",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/DropSheet.kt"
+        }
+      ],
+      "review": "从屏幕顶部拉下带 12 个错峰内容项的快捷控制幕帘，底部手柄按钮通过独立 ride 弹簧与幕帘脱钩微微上弹跟随。"
+    },
+    {
+      "code": "4624",
+      "id": "droiddeck.animation.flight-dot-hop",
+      "source_commit": "bbb058a675f9b524969ab00c447fa83fe8f944ef",
+      "added": true,
+      "files": [
+        {
+          "path": "app/src/main/java/com/droiddeck/launcher/ui/SharedMotion.kt",
+          "source_sha256": "fa7c9a3deff81b6cb7dd1f8c1c9f9609029ba7f9d8b937e91d6587d9ed2a7795",
+          "review_sha256": "fa7c9a3deff81b6cb7dd1f8c1c9f9609029ba7f9d8b937e91d6587d9ed2a7795",
+          "status": "supplement",
+          "reviewed_url": "https://github.com/Droid-Deck/DroidDeck/blob/bbb058a675f9b524969ab00c447fa83fe8f944ef/app/src/main/java/com/droiddeck/launcher/ui/SharedMotion.kt"
+        }
+      ],
+      "review": "点击源胶囊后先压扁坍缩为圆点，再沿上方拱起 80 px 的二次贝塞尔抛物线按速度切线方向拉伸飞行，半程回调唤醒目标槽位高亮。"
     }
   ],
   "candidates": [

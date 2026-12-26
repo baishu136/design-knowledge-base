@@ -16,6 +16,8 @@
 | [短语弹簧切换（1616）](../animations/rotating-text/README.md) | `e6d157d2ea60` | 有变化 | 由临界阻尼近似改为 k=248、c=31.5、m=1 的双实根解。600 ms 只限定采样窗口。 |
 | [固定槽位的图标替换弹簧（1617）](../animations/icon-swap/README.md) | `905e795884ae` | 新增 | 外框与命中区固定，替换字形从 85% 弹入。透明度封顶后，大小仍可越过 100%。 |
 | [头像描边闪光与额度弧交接（1618）](../animations/avatar-quota/README.md) | `905e795884ae` | 新增 | 装饰环上短高光只掠过一次。数据到达后装饰层淡去，同一圈线退到剩余额度。 |
+| [底部标签栏液态玻璃放大镜 Shader（1619）](../animations/bottom-tab-loupe-shader/README.md) | `905e795884ae` | 新增 | 可拖拽液态玻璃放大镜滑过底部导航栏，沿透镜边缘产生光学折射畸变、微弱色散与高光镶边，左右保留 24 px 溢出画布避免光晕裁切。 |
+| [5×5 程序化点阵加载器（1620）](../animations/dot-matrix-loaders/README.md) | `905e795884ae` | 新增 | 三套 5×5 点阵数学波形循环：Square19（1700 ms Lissajous 轨迹）、Square20（1600 ms 周界扭转）与 PrismSweep（1400 ms 对角棱镜扫光）。 |
 
 ### 补充源码
 

@@ -31,6 +31,8 @@
 - [图片生成珠光 Shader（1612）](animations/foil-loader/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#1612) · [HTML 演示](animations/foil-loader/preview/demo.html)
 - [固定槽位的图标替换弹簧（1617）](animations/icon-swap/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#1617) · [HTML 演示](animations/icon-swap/preview/demo.html)
 - [头像描边闪光与额度弧交接（1618）](animations/avatar-quota/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#1618) · [HTML 演示](animations/avatar-quota/preview/demo.html)
+- [底部标签栏液态玻璃放大镜 Shader（1619）](animations/bottom-tab-loupe-shader/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#1619) · [HTML 演示](animations/bottom-tab-loupe-shader/preview/demo.html)
+- [5×5 程序化点阵加载器（1620）](animations/dot-matrix-loaders/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#1620) · [HTML 演示](animations/dot-matrix-loaders/preview/demo.html)
 
 ## 完成边界
 

@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "uiverse-galaxy",
+  "animation_id": "uiverse-galaxy.animation.gooey-liquid-ring",
+  "id": "uiverse-galaxy.example.motion-gooey-liquid-ring",
+  "name": "Gooey 液态融球加载环（7619）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "upstream_license": "MIT",
+  "scope": "观察真挂载 SVG Gooey 高斯融球滤镜（stdDeviation=7）下的双差速圆弧（10 s / 3 s）拉丝融合与无缝闭环。",
+  "differences": "独立 Web 重写。隔离重写自 loaders/fanishah_wicked-wasp-20.html，保留 r=64、offset=-403px 与 alpha×20-10 阈值矩阵；补减动静态回退。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 真挂载 SVG Gooey 融球环暂停恢复",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "loaders/fanishah_wicked-wasp-20.html",
+      "symbol": "filter#gegga",
+      "line": 4,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "45e52ace6b026c2d734914c41933b0ce96d342462d847b14a29aef067d6f70cd",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/fanishah_wicked-wasp-20.html#L4"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

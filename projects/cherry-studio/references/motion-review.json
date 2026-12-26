@@ -169,6 +169,38 @@
         }
       ],
       "review": "按钮隐去，容器横向伸展，输入区同时增宽和显现。收回到按钮大小后图标才淡入。"
+    },
+    {
+      "code": "3619",
+      "id": "cherry-studio.animation.browser-cursor-spring",
+      "source_commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+      "added": true,
+      "files": [
+        {
+          "path": "src/renderer/components/BrowserCursorAnimation.ts",
+          "source_sha256": "6c2e485dc94dc253dfae3d1a67c9d243eb8c18444b2222b4d21f903d973e9bdd",
+          "review_sha256": "6c2e485dc94dc253dfae3d1a67c9d243eb8c18444b2222b4d21f903d973e9bdd",
+          "status": "supplement",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/src/renderer/components/BrowserCursorAnimation.ts"
+        }
+      ],
+      "review": "由 x/y/heading/stretch/scoot/rotation/visibility/progress 八枚解析阻尼弹簧驱动智能指针，沿三次弧线飞行并随速度拉伸朝向，抵达后模拟点击压弹。"
+    },
+    {
+      "code": "3620",
+      "id": "cherry-studio.animation.painting-skeleton-reveal",
+      "source_commit": "1fa4611dbb5ad63a71de45b3086f9963d8ec29a0",
+      "added": true,
+      "files": [
+        {
+          "path": "src/renderer/pages/paintings/components/PaintingSkeletonSurface.tsx",
+          "source_sha256": "d97387dfc2bdf5a423b0363d149e7d9c23b4b00f6e9035dd2f6d4677ee5d5319",
+          "review_sha256": "d97387dfc2bdf5a423b0363d149e7d9c23b4b00f6e9035dd2f6d4677ee5d5319",
+          "status": "supplement",
+          "reviewed_url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/src/renderer/pages/paintings/components/PaintingSkeletonSurface.tsx"
+        }
+      ],
+      "review": "生图占位闪烁最多 256 格圆角骨架块；真实图片就绪后各格瞬时采样对应区域均色，闭合缝隙并在 600 ms 内随机错峰溶解显现完整实拍图。"
     }
   ],
   "candidates": [
