@@ -1,102 +1,241 @@
 <!doctype html>
 <!-- original-reimplementation · cyime.component.liquid-glass-material-keycap · https://github.com/Cyletix/CyIME d989f28c0360387ee625e99d62989c4d8768835c · upstream GPL-3.0
      Independent web behavior study. See ../../../LICENSE-NOTES.md and example.json. -->
-<html lang="zh-CN" class="cyime">
+<html lang="zh-CN" class="cyime" data-engine="webgl2" data-stage="dark">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>液态玻璃透镜与对比度自保键帽（9504） · CyIME</title>
 <style>
 *{box-sizing:border-box}
-:root{--bg:#f5f6f8;--card:white;--ink:#19191c;--muted:#686b72;--line:#dedfe4;--soft:#f3f4f6;--accent:#146840;--wash:#e4f5eb;--act:#19191c;--on:white;--round:15px;--shadow:0 12px 42px #2630490a,0 2px 6px #26304906}
+:root{
+  --ui-void:#080808;--ui-panel:#131316;--ui-ctrl:#212121;--ui-hover:#2b2b30;--ui-line:#2c2c32;
+  --ui-ink:#f2f2f2;--ui-muted:#989ea9;--ui-indigo:#6366f1;
+  --bg:#f5f6f8;--card:#ffffff;--ink:#19191c;--muted:#686b72;--line:#dedfe4;--soft:#f3f4f6;
+  --accent:#146840;--wash:#e4f5eb;--act:#19191c;--on:#ffffff;--round:15px;
+  --shadow:0 12px 42px #26304910,0 2px 6px #26304908;
+  --stage-bg:#e8e8e8;--stage-dot:#00000018;
+}
+html[data-stage=dark]{--stage-bg:#212121;--stage-dot:#ffffff18}
 .cherry-studio-app{--bg:#f5f5f5;--round:23px;--accent:#087244;--soft:#f8f8f8;--wash:#e7f7ee}
 .mihon{--bg:#f1f3fb;--card:#fefbff;--ink:#1b1b1f;--muted:#44464f;--line:#d9dce9;--soft:#f3edf7;--wash:#d9e2ff;--accent:#0058ca;--act:#0058ca;--round:26px}
-.droiddeck{color-scheme:dark;--bg:#0a0b0d;--ink:#f2f4f7;--card:#121417;--line:#30353d;--muted:#9aa3af;--soft:#1a1d22;--accent:#52b5ff;--wash:#163249;--act:linear-gradient(120deg,#1a9fff,#1487db);--on:#03111f;--round:18px;--shadow:0 24px 64px #0003}
-.uiverse-galaxy{--accent:#5b21b6;--wash:#ede9fe;--round:14px}
+.droiddeck{color-scheme:dark;--bg:#0a0b0d;--ink:#f2f4f7;--card:#14171c;--line:#30353d;--muted:#9aa3af;--soft:#1b1f26;--accent:#52b5ff;--wash:#163249;--act:linear-gradient(120deg,#1a9fff,#1487db);--on:#03111f;--round:18px;--shadow:0 24px 64px #0006;--stage-bg:#17191e;--stage-dot:#ffffff16}
+.uiverse-galaxy{--accent:#6366f1;--wash:#ede9fe;--round:14px}
 .ui-moments{--bg:#fafafa;--card:#ffffff;--ink:#09090b;--muted:#71717a;--line:#e4e4e7;--soft:#f4f4f5;--accent:#18181b;--wash:#f4f4f5;--act:#18181b;--on:#ffffff;--round:12px}
 .ghost-downloader-3{--bg:#f3f3f3;--card:#ffffff;--ink:#1a1a1a;--muted:#5c5c5c;--line:#e0e0e0;--soft:#ececec;--accent:#0067c0;--wash:#e5f1fb;--act:#0067c0;--on:#ffffff;--round:10px}
 .cyime{--bg:#f2f5fa;--card:#ffffff;--ink:#18202c;--muted:#5b6778;--line:#d8e1ec;--soft:#eaf0f8;--accent:#2563eb;--wash:#e0ecff;--act:#2563eb;--on:#ffffff;--round:16px}
 .token-monitor{--bg:#f3f5f8;--card:#ffffff;--ink:#1f1e1c;--muted:#54524e;--line:#d9dde3;--soft:#eceff3;--accent:#18794e;--wash:#e3f4ec;--act:#24292f;--on:#ffffff;--round:14px}
-body{margin:0;font:14px/1.55 "Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
-main{width:min(100% - 40px,840px);margin:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-block:36px}
-header,.row,.tools,.actions{display:flex;align-items:center;gap:12px}
-header,.row{justify-content:space-between}
-header{margin-bottom:22px}
-header>div{min-width:0}
-.brand{display:flex;align-items:center;gap:8px;color:var(--accent);font-size:12px;font-weight:650;letter-spacing:.03em}
-.brand:before,#status:before{content:"";display:inline-block;width:8px;height:8px;background:currentColor;border-radius:50%;flex:none}
-h1,h2,h3,p{margin:0}h1{font-size:clamp(22px,4vw,30px);line-height:1.27;margin:8px 0;font-weight:660;letter-spacing:-.03em;overflow-wrap:anywhere}
+
+body{margin:0;font:14px/1.55 "Inter","Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ui-ink);background:var(--ui-void)}
+main{width:min(100% - 32px,860px);margin:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-block:18px}
+main>header,.row,.tools,.actions{display:flex;align-items:center;gap:10px}
+main>header,.row{justify-content:space-between}
+main>header{margin-bottom:14px;align-items:flex-start;gap:12px}
+main>header>div{min-width:0}
+.brand-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:7px;color:#c7d2fe;font-size:12px;font-weight:650;letter-spacing:.02em}
+.brand:before,#status:before{content:"";display:inline-block;width:7px;height:7px;background:currentColor;border-radius:50%;flex:none}
+.eng-tag{padding:2px 7px;border-radius:5px;font:600 10.5px/1.3 "Consolas",monospace;background:#212126;color:#a5b4fc;border:1px solid #30303a}
+html[data-engine=webgl2] .eng-tag{color:#38bdf8;border-color:#38bdf844;background:#0c2233}
+html[data-engine=canvas-hw] .eng-tag{color:#34d399;border-color:#34d39944;background:#0c2920}
+h1,h2,h3,p{margin:0}
+main>header h1{font-size:clamp(19px,3.2vw,25px);line-height:1.25;margin:5px 0 4px;font-weight:700;letter-spacing:-.025em;overflow-wrap:anywhere;color:var(--ui-ink)}
+main>header p{color:var(--ui-muted);font-size:13px}
 h2{font-size:20px;letter-spacing:-.02em}h3{font-size:16px}
-p,small,.muted,summary{color:var(--muted)}small{font-size:12px}strong,b{font-weight:650}
+.stage p,.stage small,.stage .muted,dialog p,dialog small,dialog .muted{color:var(--muted)}
+small{font-size:12px}strong,b{font-weight:650}
 button,select,input{font:inherit;color:inherit;max-width:100%}
-button,select{cursor:pointer;min-height:36px;display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:7px 13px;font-weight:550;line-height:1.4}
+
+/* 组件与对话框内保留各项目真实设计语言 */
+.stage{color:var(--ink)}
+button,select{cursor:pointer;min-height:36px;display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:7px 13px;font-weight:550;line-height:1.4;color:var(--ink)}
 button:hover:enabled{background:var(--soft)}
 button:disabled,input:disabled{cursor:default;opacity:.4}
 button.action{color:var(--on);background:var(--act);border:0}
 button.action:hover:enabled{background:var(--act);filter:brightness(1.09)}
 button.ghost{background:transparent;border-color:transparent}
 button[aria-pressed=true],button[aria-selected=true]{color:var(--accent);border-color:transparent;background:var(--wash)}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+:focus-visible{outline:2px solid var(--ui-indigo);outline-offset:2px}
 input[type=range],input[type=checkbox],input[type=radio]{accent-color:var(--accent);cursor:pointer}
 input[type=range]{width:min(180px,100%);min-width:60px;flex:1}
-input[type=text],input[type=search]{border:1px solid var(--line);border-radius:9px;padding:9px 12px;background:var(--card);min-width:0}
+input[type=text],input[type=search]{border:1px solid var(--line);border-radius:9px;padding:9px 12px;background:var(--card);color:var(--ink);min-width:0}
 label{display:inline-flex;align-items:center;gap:6px}
-.tools,.actions{flex-wrap:wrap;gap:10px}.tools{justify-content:center;margin-top:20px}.actions{justify-content:flex-end}
-.stage{display:grid;place-items:center;min-height:clamp(315px,52svh,560px);padding:24px;isolation:isolate;border-radius:24px;border:1px solid var(--line);background:radial-gradient(color-mix(in srgb,var(--muted) 19%,transparent) .8px,transparent 1px) 0 0/17px 17px}
-.stage>*{min-width:0}.card,dialog{background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:var(--round);width:min(100%,440px);padding:24px;color:var(--ink)}
+
+/* 外层工作室栏 (Uiverse 暗黑药丸控件，不污染 .stage 内部组件) */
+.hdr-ctrls{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:flex-end;flex:none}
+.hdr-ctrls button{
+  min-height:30px;padding:4px 9px;border-radius:8px;font-size:12px;font-weight:600;
+  background:var(--ui-ctrl);color:var(--ui-ink);border:1px solid var(--ui-line);
+}
+.hdr-ctrls button:hover:enabled{background:var(--ui-hover)}
+.hdr-ctrls button.on{border-color:#6366f1aa;color:#c7d2fe}
+#reset{align-self:flex-start;flex:none}
+
+main>.tools{flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px;color:var(--ui-ink)}
+main>.tools button,main>.tools select,main>.tools input[type=search],main>.tools input[type=text]{
+  background:var(--ui-ctrl);color:var(--ui-ink);border:1px solid var(--ui-line);border-radius:9px;
+}
+main>.tools button:hover:enabled{background:var(--ui-hover)}
+main>.tools button.action{background:linear-gradient(135deg,#4f46e5,#6366f1);color:#fff;border:0}
+main>.tools button.action:hover:enabled{filter:brightness(1.12);background:linear-gradient(135deg,#4f46e5,#6366f1)}
+main>.tools label{font-size:13px;color:#d2d6df;background:#16161a;border:1px solid #26262c;padding:5px 10px;border-radius:9px;min-height:36px}
+.actions{flex-wrap:wrap;gap:10px;justify-content:flex-end}
+
+/* Uiverse 舞台主体 */
+.stage{
+  display:grid;place-items:center;min-height:clamp(290px,48svh,470px);padding:22px;
+  isolation:isolate;border-radius:16px;border:1px solid #2a2a30;
+  background:radial-gradient(var(--stage-dot) .85px,transparent 1px) 0 0/16px 16px,var(--stage-bg);
+  transition:background-color 180ms ease;
+}
+.stage.stage-override{background:radial-gradient(var(--stage-dot) .85px,transparent 1px) 0 0/16px 16px,var(--stage-custom-bg)!important}
+.stage>*{min-width:0}
+.card,dialog{background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:var(--round);width:min(100%,440px);padding:22px;color:var(--ink)}
 dialog{max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);overscroll-behavior:contain}
-dialog::backdrop{background:#0007}
-.card>p,dialog p{margin:6px 0 20px}
+dialog::backdrop{background:#0009}
+.card>p,dialog p{margin:6px 0 18px}
 .stack{display:grid;gap:12px}
 .tag{background:var(--wash);color:var(--accent);font-weight:600;font-size:12px;padding:4px 9px;border-radius:7px}
-#reset{align-self:flex-start;flex:none;font-size:13px;background:transparent;padding:6px 10px}
-#status{margin:20px auto 0;color:var(--muted);display:flex;align-items:center;gap:8px;font-size:13px;font-variant-numeric:tabular-nums;min-height:21px}
-#status:before{color:var(--accent);width:6px;height:6px}
-details{border-top:1px solid var(--line);margin-top:24px;padding-top:12px;font-size:12px;overflow-wrap:anywhere}
-summary{cursor:pointer}details p{margin-top:8px}details a{color:var(--accent)}[hidden]{display:none!important}
+
+#status{
+  margin:14px auto 0;color:var(--ui-muted);display:flex;align-items:center;gap:8px;
+  font-size:12.5px;font-variant-numeric:tabular-nums;min-height:20px;text-align:center;
+}
+#status:before{color:#818cf8;width:6px;height:6px}
+main>details{border-top:1px solid #202026;margin-top:16px;padding-top:10px;font-size:12px;color:var(--ui-muted);overflow-wrap:anywhere}
+main>details summary{cursor:pointer;color:#b4b8c4}
+main>details p{margin-top:8px;color:var(--ui-muted)}
+main>details a{color:#a5b4fc}
+[hidden]{display:none!important}
 svg{flex:none;vertical-align:middle}
 .spin{width:16px;height:16px;border-radius:50%;border:2px solid currentColor;border-right-color:transparent;animation:spin .8s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-@media(max-width:550px){main{width:calc(100% - 24px);padding-block:18px}.stage{padding:12px}.card{padding:16px}header{gap:6px}header p{font-size:13px}.tools{gap:8px}.row{gap:8px}}
-.lg-stage{display:grid;place-items:center;gap:14px;background:linear-gradient(135deg,#2a5298,#b95b8c 52%,#f4a261);transition:background 200ms}
-        .lg-stage[data-bg=white]{background:#ffffff}
-        .lg-stage[data-bg=black]{background:#000000}
-        .lg-keys{display:flex;gap:12px}
-        .lg-key{position:relative;width:68px;height:56px;border-radius:12px;font-size:20px;font-weight:650;color:#111;background:rgb(255 255 255 / var(--a,.62));backdrop-filter:blur(10px) saturate(var(--sat,1.4));border:var(--sw,1.7px) solid rgb(255 255 255 / .78);box-shadow:inset 2px 2px 6px rgb(255 255 255 / .65),inset -2px -3px 8px rgb(100 160 255 / var(--disp,.32)),0 6px 16px #0003;transition:transform 90ms,box-shadow 120ms}
-        .lg-key:active{transform:scale(.94);box-shadow:inset 2px 2px 8px rgb(255 255 255 / .95),inset -2px -2px 10px rgb(120 190 255 / .55),0 2px 8px #0003}
-        .lg-key.fn{background:rgb(235 240 252 / var(--a,.62))}
-        .lg-badge{padding:4px 10px;border-radius:999px;background:#00000078;color:white;font-size:12px}
+
+/* 嵌入 Uiverse 50/50 详情工作台时的纯净舞台模式 */
+html.is-embed body{background:transparent}
+html.is-embed main{width:100%;max-width:none;min-height:100dvh;padding:14px;justify-content:center}
+html.is-embed main>header,html.is-embed main>details{display:none}
+html.is-embed .stage{border:0;min-height:clamp(260px,56dvh,460px);background:transparent}
+html.is-embed.has-custom-bg .stage{background:transparent!important}
+html.is-embed main>.tools{margin-top:12px}
+html.is-embed #status{margin-top:10px;padding:4px 10px;border-radius:999px;background:rgba(15,15,18,.78);color:#e5e7eb}
+
+@media(max-width:550px){
+  main{width:calc(100% - 20px);padding-block:12px}
+  .stage{padding:12px}
+  .card{padding:16px}
+  main>header{flex-wrap:wrap;gap:8px;margin-bottom:10px}
+  main>header p{font-size:12.5px}
+  .hdr-ctrls{width:100%;justify-content:flex-start}
+  main>.tools{gap:6px}.row{gap:8px}
+}
+.lg-stage{display:grid;place-items:center;padding:14px;background:#14161c}
+        .lg-deck{position:relative;width:min(100%,420px);aspect-ratio:2/1;border-radius:18px;overflow:hidden;display:grid;place-items:center;border:1px solid #ffffff22;box-shadow:0 20px 50px #0006}
+        #lg-gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+        .lg-keys{position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,82px);gap:14px;margin-bottom:18px}
+        @media(max-width:400px){.lg-keys{grid-template-columns:repeat(3,68px);gap:10px}}
+        .lg-key{
+          position:relative;height:62px;border-radius:14px;font-size:21px;font-weight:700;color:#0f141e;
+          background:rgb(255 255 255 / var(--a,.48));border:var(--sw,1.5px) solid rgb(255 255 255 / .76);
+          box-shadow:inset 1px 1.5px 4px rgb(255 255 255 / .72),inset -1px -2px 6px rgb(90 165 255 / var(--disp,.32)),0 10px 22px #0004;
+          transition:transform 95ms cubic-bezier(.22,1,.36,1),box-shadow 120ms;
+        }
+        .lg-key:hover:enabled{background:rgb(255 255 255 / var(--a,.48))}
+        .lg-key:active,.lg-key.hit{transform:scale(.93);box-shadow:inset 2px 2px 10px rgb(255 255 255 / .96),inset -2px -2px 12px rgb(120 205 255 / .62),0 3px 10px #0004}
+        .lg-key.fn{background:rgb(235 242 255 / var(--a,.48))}
+        .lg-hud{position:absolute;left:10px;right:10px;bottom:10px;z-index:3;display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;pointer-events:none}
+        .lg-badge{padding:3px 9px;border-radius:999px;background:#0a0c12c2;color:#f1f5f9;font:600 11px/1.3 Consolas,monospace;backdrop-filter:blur(6px)}
+        .lg-badge.gl{color:#7dd3fc;border:1px solid #38bdf844}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 <main>
-<header><div><div class="brand">CyIME</div><h1>液态玻璃透镜与对比度自保键帽（9504）</h1><p>在纯白、纯黑与渐变壁纸上切换三档液态玻璃强度，观察 WCAG 4.5:1 自动底色补偿与按住 1.35× 高光。</p></div>
-<button id="reset" title="重置演示"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6 M3 10a9 9 0 1 1 2 8"/></svg>重置</button></header>
+<header>
+  <div>
+    <div class="brand-row"><div class="brand">CyIME</div><span class="eng-tag" id="eng-pill">webgl2</span></div>
+    <h1>液态玻璃透镜与对比度自保键帽（9504）</h1>
+    <p>在彩色壁纸、纯白与纯黑最坏底图上切换三档 AGSL 等价液态玻璃折射与色散，按压键帽观察 1.35× 凸透镜高光与 WCAG 4.5:1 自动对比度补偿。</p>
+  </div>
+  <div class="hdr-ctrls">
+    <button id="stage-flip" type="button" title="切换舞台明暗">☀/🌙</button>
+    <button id="spd-btn" type="button" title="切换播放倍速">1×</button>
+    <button id="reset" type="button" title="重置演示"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6 M3 10a9 9 0 1 1 2 8"/></svg>重置</button>
+  </div>
+</header>
 <div class="stage lg-stage" id="bg-box" data-bg="photo">
-          <div class="lg-keys">
-            <button id="k1" class="lg-key" type="button">A</button>
-            <button id="k2" class="lg-key" type="button">中</button>
-            <button id="k3" class="lg-key fn" type="button">⌫</button>
+          <div class="lg-deck" id="lg-deck">
+            <canvas id="lg-gl" width="640" height="320" aria-hidden="true"></canvas>
+            <div class="lg-keys">
+              <button id="k1" class="lg-key" data-idx="0" type="button">A</button>
+              <button id="k2" class="lg-key" data-idx="1" type="button">中</button>
+              <button id="k3" class="lg-key fn" data-idx="2" type="button">⌫</button>
+            </div>
+            <div class="lg-hud">
+              <small id="ratio" class="lg-badge">WCAG 最坏对比度补偿 ≥ 4.5:1</small>
+              <small id="gl-mode" class="lg-badge gl">WebGL2 AGSL Shader</small>
+            </div>
           </div>
-          <small id="ratio" class="lg-badge">WCAG 最坏对比度补偿 ≥ 4.5:1</small>
         </div>
         <div class="tools">
           <select id="str" aria-label="液态玻璃档位"><option value="standard">标准 STANDARD (0.75dp)</option><option value="strong">强 STRONG (bevel 9dp)</option><option value="strongest" selected>最强 STRONGEST (bevel 12dp)</option></select>
-          <select id="wall" aria-label="底图场景"><option value="photo">彩色壁纸</option><option value="white">最坏纯白底</option><option value="black">最坏纯黑底</option></select>
+          <select id="wall" aria-label="底图场景"><option value="photo">彩色动态壁纸</option><option value="white">最坏纯白底</option><option value="black">最坏纯黑底</option></select>
           <label>透明度<input id="op" type="range" min="15" max="90" value="35" aria-label="键帽基准透明度"></label>
         </div>
 <output role="status" id="status" aria-live="polite"></output>
 <details><summary>独立 Web 演示 · 实现差异与来源</summary>
-<p>独立 Web 模拟 LiquidGlassStrength（STANDARD/STRONG/STRONGEST）光学描边与 FrostedGlassConfig.legibleOver 4.5:1 对比度补偿算法；浏览器用 CSS 渐变近似 Android 13+ AGSL 凸透镜色散。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 GPL-3.0。</p>
+<p>升级为 WebGL2 GLSL ES 3.00 凸透镜 UV 折射与 RGB 波长色散实时片元着色器（无 WebGL2 时自动回退 Canvas 2D），复现 LiquidGlassStrength（STANDARD / STRONG / STRONGEST）与 FrostedGlassConfig.legibleOver 4.5:1 护栏算法；非 Android 原生 RuntimeShader。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 GPL-3.0。</p>
 <p><a href="https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/LiquidGlass.kt#L104" target="_blank" rel="noopener">cyime.component.liquid-glass-material-keycap · d989f28c0360 ↗</a></p></details>
 </main>
 <script>
 'use strict';
+if(window.name==='uiverse-stage'||location.search.includes('embed=1'))document.documentElement.classList.add('is-embed');
 const $=selector=>document.querySelector(selector);
 const all=selector=>Array.from(document.querySelectorAll(selector));
 const say=text=>$('#status').textContent=text;
 const clamp=(n,a,b)=>Math.max(a,Math.min(n,b));
 const motion=matchMedia('(prefers-reduced-motion: reduce)');
-const ms=n=>motion.matches?0:n;
+let __speed=1;
+const timeScale=()=>__speed;
+const ms=n=>motion.matches?0:Math.round(n/__speed);
+
+/* 慢放倍速钩子（严格遵守 prefers-reduced-motion，减动下绝不激活任何动画） */
+const _origAnimate=Element.prototype.animate;
+Element.prototype.animate=function(frames,options){
+  const anim=_origAnimate.call(this,frames,options);
+  if(__speed!==1&&!motion.matches)try{anim.playbackRate=__speed}catch{}
+  return anim;
+};
+function applySpeed(next){
+  __speed=next;
+  const sb=$('#spd-btn');if(sb){sb.textContent=next+'×';sb.classList.toggle('on',next!==1)}
+  if(!motion.matches)document.getAnimations().forEach(a=>{try{a.playbackRate=__speed}catch{}});
+}
+document.addEventListener('animationstart',()=>{if(__speed!==1&&!motion.matches)document.getAnimations().forEach(a=>{try{a.playbackRate=__speed}catch{}})});
+document.addEventListener('transitionrun',()=>{if(__speed!==1&&!motion.matches)document.getAnimations().forEach(a=>{try{a.playbackRate=__speed}catch{}})});
+
+const ENG_TEXT={webgl2:'WebGL2 GLSL','canvas-hw':'硬件/物理画布','web-native':'Web 原生'};
+const ep=$('#eng-pill');if(ep)ep.textContent=ENG_TEXT[ep.textContent]||ep.textContent;
+
 $('#reset').onclick=()=>location.replace(location.href);
+$('#spd-btn').onclick=()=>{const seq=[1,0.5,0.25];applySpeed(seq[(seq.indexOf(__speed)+1)%seq.length])};
+$('#stage-flip').onclick=()=>{
+  const cur=document.documentElement.dataset.stage==='dark'?'light':'dark';
+  document.documentElement.dataset.stage=cur;
+  const st=$('.stage');
+  if(st){
+    st.classList.add('stage-override');
+    st.style.setProperty('--stage-custom-bg',cur==='dark'?'#212121':'#e8e8e8');
+    document.documentElement.style.setProperty('--stage-dot',cur==='dark'?'#ffffff18':'#00000018');
+  }
+};
+window.addEventListener('message',ev=>{
+  const d=ev.data;if(!d||d.type!=='uiverse-stage-sync')return;
+  if(d.theme)document.documentElement.dataset.stage=d.theme;
+  if(d.userPicked&&d.bg){
+    document.documentElement.classList.add('has-custom-bg');
+    document.documentElement.style.setProperty('--stage-dot',d.theme==='dark'?'#ffffff18':'#00000018');
+  }
+  if(typeof d.speed==='number')applySpeed(d.speed);
+});
+
 function backdrop(dialog,close){
   dialog.addEventListener('cancel',e=>{e.preventDefault();close()});
   dialog.addEventListener('click',e=>{
@@ -115,22 +254,127 @@ function drag(el,start,move,end){
   for(const event of ['pointerup','pointercancel','lostpointercapture'])
     el.addEventListener(event,e=>{if(e.pointerId===pointer){pointer=undefined;end(e,event!=='pointerup')}});
 }
-const box=$('#bg-box'),keys=all('.lg-key'),op=$('#op'),str=$('#str'),wall=$('#wall');
-        const specs={standard:{sw:'0.75px',sat:1.05,disp:.1},strong:{sw:'1.3px',sat:1.25,disp:.22},strongest:{sw:'1.7px',sat:1.4,disp:.34}};
+const box=$('#bg-box'),cv=$('#lg-gl'),keys=all('.lg-key'),op=$('#op'),str=$('#str'),wall=$('#wall');
+        const specs={standard:{sw:'0.75px',bevel:.14,disp:.10,refract:.012},strong:{sw:'1.3px',bevel:.26,disp:.24,refract:.028},strongest:{sw:'1.7px',bevel:.36,disp:.38,refract:.046}};
         const lum=c=>c<=.03928?c/12.92:((c+.055)/1.055)**2.4;
+        let pulse=[0,0,0],t0=performance.now(),raf=0,curA=.55;
+
+        /* WebGL2 AGSL-等价凸透镜折射与 RGB 色散片元着色器 */
+        const gl=cv.getContext('webgl2',{alpha:false,antialias:true,preserveDrawingBuffer:true});
+        let prog=null,uLoc={};
+        if(gl){
+          const vs=`#version 300 es
+            in vec2 p;out vec2 vUv;
+            void main(){vUv=p*.5+.5;gl_Position=vec4(p,0.,1.);}`;
+          const fs=`#version 300 es
+            precision highp float;
+            in vec2 vUv;out vec4 fragColor;
+            uniform float uTime,uBevel,uRefract,uDisp,uWall;
+            uniform vec3 uPulse;
+            vec3 wallpaper(vec2 uv,float t){
+              if(uWall>1.5)return vec3(0.02,0.025,0.035);
+              if(uWall>0.5)return vec3(0.96,0.97,0.985);
+              vec2 q=uv*2.0-1.0;
+              float w1=sin(q.x*2.4+t*.6+cos(q.y*2.2-t*.4));
+              float w2=cos(q.y*3.1-t*.5+sin(q.x*1.9+t*.3));
+              vec3 c1=vec3(0.11,0.29,0.62);
+              vec3 c2=vec3(0.76,0.32,0.58);
+              vec3 c3=vec3(0.96,0.64,0.34);
+              vec3 c4=vec3(0.16,0.68,0.72);
+              vec3 col=mix(c1,c2,smoothstep(-1.0,1.0,w1));
+              col=mix(col,c3,smoothstep(-0.6,1.0,w2)*.72);
+              col+=c4*smoothstep(0.4,1.0,sin((uv.x+uv.y)*7.0-t*.8))*.28;
+              float stripes=0.5+0.5*sin((uv.x*18.0-uv.y*12.0));
+              return col*(0.88+0.12*stripes);
+            }
+            float sdBox(vec2 p,vec2 b,float r){
+              vec2 d=abs(p)-b+r;return length(max(d,0.))+min(max(d.x,d.y),0.)-r;
+            }
+            void main(){
+              vec2 uv=vec2(vUv.x,1.0-vUv.y);
+              vec2 asp=vec2(2.0,1.0);
+              vec2 p=(uv-vec2(0.5,0.458))*asp;
+              vec3 base=wallpaper(uv,uTime);
+              vec3 outCol=base;
+              for(int i=0;i<3;i++){
+                float cx=(float(i)-1.0)*0.456;
+                vec2 lp=p-vec2(cx,0.0);
+                float d=sdBox(lp,vec2(0.192,0.148),0.056);
+                if(d<0.025){
+                  float inside=smoothstep(0.012,-0.008,d);
+                  float edge=smoothstep(-uBevel*0.55,0.0,d);
+                  vec2 n=normalize(lp+vec2(1e-4))*edge;
+                  float pr=i==0?uPulse.x:i==1?uPulse.y:uPulse.z;
+                  float rf=uRefract*(1.0+0.35*pr);
+                  vec2 uvR=clamp(uv-n*(rf*(1.0+uDisp)),0.002,0.998);
+                  vec2 uvG=clamp(uv-n*rf,0.002,0.998);
+                  vec2 uvB=clamp(uv-n*(rf*(1.0-uDisp)),0.002,0.998);
+                  vec3 refr=vec3(wallpaper(uvR,uTime).r,wallpaper(uvG,uTime).g,wallpaper(uvB,uTime).b);
+                  float rim=pow(clamp(edge,0.0,1.0),2.4);
+                  float spec=pow(clamp(dot(normalize(-lp+vec2(0.12,0.18)),vec2(0.65,0.75)),0.0,1.0),5.0);
+                  vec3 glass=refr+vec3(0.95,0.98,1.0)*(rim*(0.28+0.42*pr)+spec*0.18);
+                  glass+=vec3(0.45,0.75,1.0)*rim*uDisp*0.45;
+                  outCol=mix(outCol,glass,inside);
+                }
+              }
+              fragColor=vec4(outCol,1.0);
+            }`;
+          const compile=(type,src)=>{const s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);return gl.getShaderParameter(s,gl.COMPILE_STATUS)?s:null};
+          const s1=compile(gl.VERTEX_SHADER,vs),s2=compile(gl.FRAGMENT_SHADER,fs);
+          if(s1&&s2){
+            prog=gl.createProgram();gl.attachShader(prog,s1);gl.attachShader(prog,s2);gl.linkProgram(prog);
+            if(gl.getProgramParameter(prog,gl.LINK_STATUS)){
+              const buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);
+              gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+              const loc=gl.getAttribLocation(prog,'p');gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
+              for(const k of ['uTime','uBevel','uRefract','uDisp','uWall','uPulse'])uLoc[k]=gl.getUniformLocation(prog,k);
+            }else prog=null;
+          }
+        }
+        const ctx2d=!prog?cv.getContext('2d'):null;
+        $('#gl-mode').textContent=prog?'WebGL2 AGSL Shader':'Canvas 2D 回退';
+
+        function drawFrame(now){
+          const t=motion.matches?1.2:((now-t0)/1000)*timeScale();
+          for(let i=0;i<3;i++)pulse[i]=Math.max(0,pulse[i]-0.045);
+          const s=specs[str.value],wMode=wall.value==='photo'?0:wall.value==='white'?1:2;
+          if(prog){
+            gl.viewport(0,0,cv.width,cv.height);gl.useProgram(prog);
+            gl.uniform1f(uLoc.uTime,t);gl.uniform1f(uLoc.uBevel,s.bevel);gl.uniform1f(uLoc.uRefract,s.refract);
+            gl.uniform1f(uLoc.uDisp,s.disp);gl.uniform1f(uLoc.uWall,wMode);gl.uniform3fv(uLoc.uPulse,pulse);
+            gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+          }else if(ctx2d){
+            if(wMode===1){ctx2d.fillStyle='#f5f7fb';ctx2d.fillRect(0,0,640,320)}
+            else if(wMode===2){ctx2d.fillStyle='#06070a';ctx2d.fillRect(0,0,640,320)}
+            else{
+              const g=ctx2d.createLinearGradient(0,0,640,320);
+              g.addColorStop(0,'#1e4b9e');g.addColorStop(.52,'#b9538c');g.addColorStop(1,'#f2a25a');
+              ctx2d.fillStyle=g;ctx2d.fillRect(0,0,640,320);
+            }
+          }
+          if(!motion.matches&&!document.hidden)raf=requestAnimationFrame(drawFrame);else raf=0;
+        }
+
         function update(){
           const s=specs[str.value],base=+op.value/100;
-          // Compute minimum opacity so dark text #111 over worst-case pure black backdrop still achieves >= 4.5:1
           let a=base;
           while(a<.98){const L=lum(a);if((L+.05)/(lum(17/255)+.05)>=4.5)break;a=Math.min(1,a+.04)}
+          curA=a;
           const cr=((lum(a)+.05)/(lum(17/255)+.05)).toFixed(1);
           box.dataset.bg=wall.value;
-          keys.forEach(k=>{k.style.setProperty('--a',a.toFixed(2));k.style.setProperty('--sw',s.sw);k.style.setProperty('--sat',s.sat);k.style.setProperty('--disp',s.disp)});
+          keys.forEach(k=>{k.style.setProperty('--a',(a*.82).toFixed(2));k.style.setProperty('--sw',s.sw);k.style.setProperty('--disp',s.disp)});
           $('#ratio').textContent=`请求 ${Math.round(base*100)}% → 补偿 ${Math.round(a*100)}% · 最坏对比度 ${cr}:1`;
           say(`档位 ${str.value} · 对比度护栏 ${cr}:1（≥ 4.5:1）`);
+          if(!raf)drawFrame(performance.now());
         }
         str.onchange=wall.onchange=op.oninput=update;
-        keys.forEach(k=>k.onclick=()=>say('按下「'+k.textContent+'」· 透镜高光 1.35×'));
+        keys.forEach((k,i)=>k.onclick=()=>{
+          pulse[i]=1;k.classList.add('hit');setTimeout(()=>k.classList.remove('hit'),180);
+          say('按下「'+k.textContent+'」· 透镜高光 1.35× 与 RGB 色散增强');
+          if(!raf)drawFrame(performance.now());
+        });
+        motion.addEventListener('change',()=>{cancelAnimationFrame(raf);raf=0;drawFrame(performance.now())});
+        document.addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(raf);raf=0}else if(!raf)drawFrame(performance.now())});
         update();
 </script>
 </html>

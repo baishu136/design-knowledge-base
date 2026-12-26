@@ -1,89 +1,215 @@
 <!doctype html>
 <!-- original-reimplementation · cherry-studio-app.animation.foil-loader · https://github.com/CherryHQ/cherry-studio-app e6d157d2ea604ef65d38ca14e88ba92de706ad8a · upstream AGPL-3.0
      Independent web behavior study. See ../../../LICENSE-NOTES.md and example.json. -->
-<html lang="zh-CN" class="cherry-studio-app">
+<html lang="zh-CN" class="cherry-studio-app" data-engine="webgl2" data-stage="dark">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>图片生成珠光 Shader（1612） · Cherry Studio Mobile</title>
 <style>
 *{box-sizing:border-box}
-:root{--bg:#f5f6f8;--card:white;--ink:#19191c;--muted:#686b72;--line:#dedfe4;--soft:#f3f4f6;--accent:#146840;--wash:#e4f5eb;--act:#19191c;--on:white;--round:15px;--shadow:0 12px 42px #2630490a,0 2px 6px #26304906}
+:root{
+  --ui-void:#080808;--ui-panel:#131316;--ui-ctrl:#212121;--ui-hover:#2b2b30;--ui-line:#2c2c32;
+  --ui-ink:#f2f2f2;--ui-muted:#989ea9;--ui-indigo:#6366f1;
+  --bg:#f5f6f8;--card:#ffffff;--ink:#19191c;--muted:#686b72;--line:#dedfe4;--soft:#f3f4f6;
+  --accent:#146840;--wash:#e4f5eb;--act:#19191c;--on:#ffffff;--round:15px;
+  --shadow:0 12px 42px #26304910,0 2px 6px #26304908;
+  --stage-bg:#e8e8e8;--stage-dot:#00000018;
+}
+html[data-stage=dark]{--stage-bg:#212121;--stage-dot:#ffffff18}
 .cherry-studio-app{--bg:#f5f5f5;--round:23px;--accent:#087244;--soft:#f8f8f8;--wash:#e7f7ee}
 .mihon{--bg:#f1f3fb;--card:#fefbff;--ink:#1b1b1f;--muted:#44464f;--line:#d9dce9;--soft:#f3edf7;--wash:#d9e2ff;--accent:#0058ca;--act:#0058ca;--round:26px}
-.droiddeck{color-scheme:dark;--bg:#0a0b0d;--ink:#f2f4f7;--card:#121417;--line:#30353d;--muted:#9aa3af;--soft:#1a1d22;--accent:#52b5ff;--wash:#163249;--act:linear-gradient(120deg,#1a9fff,#1487db);--on:#03111f;--round:18px;--shadow:0 24px 64px #0003}
-.uiverse-galaxy{--accent:#5b21b6;--wash:#ede9fe;--round:14px}
+.droiddeck{color-scheme:dark;--bg:#0a0b0d;--ink:#f2f4f7;--card:#14171c;--line:#30353d;--muted:#9aa3af;--soft:#1b1f26;--accent:#52b5ff;--wash:#163249;--act:linear-gradient(120deg,#1a9fff,#1487db);--on:#03111f;--round:18px;--shadow:0 24px 64px #0006;--stage-bg:#17191e;--stage-dot:#ffffff16}
+.uiverse-galaxy{--accent:#6366f1;--wash:#ede9fe;--round:14px}
 .ui-moments{--bg:#fafafa;--card:#ffffff;--ink:#09090b;--muted:#71717a;--line:#e4e4e7;--soft:#f4f4f5;--accent:#18181b;--wash:#f4f4f5;--act:#18181b;--on:#ffffff;--round:12px}
 .ghost-downloader-3{--bg:#f3f3f3;--card:#ffffff;--ink:#1a1a1a;--muted:#5c5c5c;--line:#e0e0e0;--soft:#ececec;--accent:#0067c0;--wash:#e5f1fb;--act:#0067c0;--on:#ffffff;--round:10px}
 .cyime{--bg:#f2f5fa;--card:#ffffff;--ink:#18202c;--muted:#5b6778;--line:#d8e1ec;--soft:#eaf0f8;--accent:#2563eb;--wash:#e0ecff;--act:#2563eb;--on:#ffffff;--round:16px}
 .token-monitor{--bg:#f3f5f8;--card:#ffffff;--ink:#1f1e1c;--muted:#54524e;--line:#d9dde3;--soft:#eceff3;--accent:#18794e;--wash:#e3f4ec;--act:#24292f;--on:#ffffff;--round:14px}
-body{margin:0;font:14px/1.55 "Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
-main{width:min(100% - 40px,840px);margin:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-block:36px}
-header,.row,.tools,.actions{display:flex;align-items:center;gap:12px}
-header,.row{justify-content:space-between}
-header{margin-bottom:22px}
-header>div{min-width:0}
-.brand{display:flex;align-items:center;gap:8px;color:var(--accent);font-size:12px;font-weight:650;letter-spacing:.03em}
-.brand:before,#status:before{content:"";display:inline-block;width:8px;height:8px;background:currentColor;border-radius:50%;flex:none}
-h1,h2,h3,p{margin:0}h1{font-size:clamp(22px,4vw,30px);line-height:1.27;margin:8px 0;font-weight:660;letter-spacing:-.03em;overflow-wrap:anywhere}
+
+body{margin:0;font:14px/1.55 "Inter","Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ui-ink);background:var(--ui-void)}
+main{width:min(100% - 32px,860px);margin:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-block:18px}
+main>header,.row,.tools,.actions{display:flex;align-items:center;gap:10px}
+main>header,.row{justify-content:space-between}
+main>header{margin-bottom:14px;align-items:flex-start;gap:12px}
+main>header>div{min-width:0}
+.brand-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:7px;color:#c7d2fe;font-size:12px;font-weight:650;letter-spacing:.02em}
+.brand:before,#status:before{content:"";display:inline-block;width:7px;height:7px;background:currentColor;border-radius:50%;flex:none}
+.eng-tag{padding:2px 7px;border-radius:5px;font:600 10.5px/1.3 "Consolas",monospace;background:#212126;color:#a5b4fc;border:1px solid #30303a}
+html[data-engine=webgl2] .eng-tag{color:#38bdf8;border-color:#38bdf844;background:#0c2233}
+html[data-engine=canvas-hw] .eng-tag{color:#34d399;border-color:#34d39944;background:#0c2920}
+h1,h2,h3,p{margin:0}
+main>header h1{font-size:clamp(19px,3.2vw,25px);line-height:1.25;margin:5px 0 4px;font-weight:700;letter-spacing:-.025em;overflow-wrap:anywhere;color:var(--ui-ink)}
+main>header p{color:var(--ui-muted);font-size:13px}
 h2{font-size:20px;letter-spacing:-.02em}h3{font-size:16px}
-p,small,.muted,summary{color:var(--muted)}small{font-size:12px}strong,b{font-weight:650}
+.stage p,.stage small,.stage .muted,dialog p,dialog small,dialog .muted{color:var(--muted)}
+small{font-size:12px}strong,b{font-weight:650}
 button,select,input{font:inherit;color:inherit;max-width:100%}
-button,select{cursor:pointer;min-height:36px;display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:7px 13px;font-weight:550;line-height:1.4}
+
+/* 组件与对话框内保留各项目真实设计语言 */
+.stage{color:var(--ink)}
+button,select{cursor:pointer;min-height:36px;display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:7px 13px;font-weight:550;line-height:1.4;color:var(--ink)}
 button:hover:enabled{background:var(--soft)}
 button:disabled,input:disabled{cursor:default;opacity:.4}
 button.action{color:var(--on);background:var(--act);border:0}
 button.action:hover:enabled{background:var(--act);filter:brightness(1.09)}
 button.ghost{background:transparent;border-color:transparent}
 button[aria-pressed=true],button[aria-selected=true]{color:var(--accent);border-color:transparent;background:var(--wash)}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+:focus-visible{outline:2px solid var(--ui-indigo);outline-offset:2px}
 input[type=range],input[type=checkbox],input[type=radio]{accent-color:var(--accent);cursor:pointer}
 input[type=range]{width:min(180px,100%);min-width:60px;flex:1}
-input[type=text],input[type=search]{border:1px solid var(--line);border-radius:9px;padding:9px 12px;background:var(--card);min-width:0}
+input[type=text],input[type=search]{border:1px solid var(--line);border-radius:9px;padding:9px 12px;background:var(--card);color:var(--ink);min-width:0}
 label{display:inline-flex;align-items:center;gap:6px}
-.tools,.actions{flex-wrap:wrap;gap:10px}.tools{justify-content:center;margin-top:20px}.actions{justify-content:flex-end}
-.stage{display:grid;place-items:center;min-height:clamp(315px,52svh,560px);padding:24px;isolation:isolate;border-radius:24px;border:1px solid var(--line);background:radial-gradient(color-mix(in srgb,var(--muted) 19%,transparent) .8px,transparent 1px) 0 0/17px 17px}
-.stage>*{min-width:0}.card,dialog{background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:var(--round);width:min(100%,440px);padding:24px;color:var(--ink)}
+
+/* 外层工作室栏 (Uiverse 暗黑药丸控件，不污染 .stage 内部组件) */
+.hdr-ctrls{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:flex-end;flex:none}
+.hdr-ctrls button{
+  min-height:30px;padding:4px 9px;border-radius:8px;font-size:12px;font-weight:600;
+  background:var(--ui-ctrl);color:var(--ui-ink);border:1px solid var(--ui-line);
+}
+.hdr-ctrls button:hover:enabled{background:var(--ui-hover)}
+.hdr-ctrls button.on{border-color:#6366f1aa;color:#c7d2fe}
+#reset{align-self:flex-start;flex:none}
+
+main>.tools{flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px;color:var(--ui-ink)}
+main>.tools button,main>.tools select,main>.tools input[type=search],main>.tools input[type=text]{
+  background:var(--ui-ctrl);color:var(--ui-ink);border:1px solid var(--ui-line);border-radius:9px;
+}
+main>.tools button:hover:enabled{background:var(--ui-hover)}
+main>.tools button.action{background:linear-gradient(135deg,#4f46e5,#6366f1);color:#fff;border:0}
+main>.tools button.action:hover:enabled{filter:brightness(1.12);background:linear-gradient(135deg,#4f46e5,#6366f1)}
+main>.tools label{font-size:13px;color:#d2d6df;background:#16161a;border:1px solid #26262c;padding:5px 10px;border-radius:9px;min-height:36px}
+.actions{flex-wrap:wrap;gap:10px;justify-content:flex-end}
+
+/* Uiverse 舞台主体 */
+.stage{
+  display:grid;place-items:center;min-height:clamp(290px,48svh,470px);padding:22px;
+  isolation:isolate;border-radius:16px;border:1px solid #2a2a30;
+  background:radial-gradient(var(--stage-dot) .85px,transparent 1px) 0 0/16px 16px,var(--stage-bg);
+  transition:background-color 180ms ease;
+}
+.stage.stage-override{background:radial-gradient(var(--stage-dot) .85px,transparent 1px) 0 0/16px 16px,var(--stage-custom-bg)!important}
+.stage>*{min-width:0}
+.card,dialog{background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:var(--round);width:min(100%,440px);padding:22px;color:var(--ink)}
 dialog{max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);overscroll-behavior:contain}
-dialog::backdrop{background:#0007}
-.card>p,dialog p{margin:6px 0 20px}
+dialog::backdrop{background:#0009}
+.card>p,dialog p{margin:6px 0 18px}
 .stack{display:grid;gap:12px}
 .tag{background:var(--wash);color:var(--accent);font-weight:600;font-size:12px;padding:4px 9px;border-radius:7px}
-#reset{align-self:flex-start;flex:none;font-size:13px;background:transparent;padding:6px 10px}
-#status{margin:20px auto 0;color:var(--muted);display:flex;align-items:center;gap:8px;font-size:13px;font-variant-numeric:tabular-nums;min-height:21px}
-#status:before{color:var(--accent);width:6px;height:6px}
-details{border-top:1px solid var(--line);margin-top:24px;padding-top:12px;font-size:12px;overflow-wrap:anywhere}
-summary{cursor:pointer}details p{margin-top:8px}details a{color:var(--accent)}[hidden]{display:none!important}
+
+#status{
+  margin:14px auto 0;color:var(--ui-muted);display:flex;align-items:center;gap:8px;
+  font-size:12.5px;font-variant-numeric:tabular-nums;min-height:20px;text-align:center;
+}
+#status:before{color:#818cf8;width:6px;height:6px}
+main>details{border-top:1px solid #202026;margin-top:16px;padding-top:10px;font-size:12px;color:var(--ui-muted);overflow-wrap:anywhere}
+main>details summary{cursor:pointer;color:#b4b8c4}
+main>details p{margin-top:8px;color:var(--ui-muted)}
+main>details a{color:#a5b4fc}
+[hidden]{display:none!important}
 svg{flex:none;vertical-align:middle}
 .spin{width:16px;height:16px;border-radius:50%;border:2px solid currentColor;border-right-color:transparent;animation:spin .8s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-@media(max-width:550px){main{width:calc(100% - 24px);padding-block:18px}.stage{padding:12px}.card{padding:16px}header{gap:6px}header p{font-size:13px}.tools{gap:8px}.row{gap:8px}}
+
+/* 嵌入 Uiverse 50/50 详情工作台时的纯净舞台模式 */
+html.is-embed body{background:transparent}
+html.is-embed main{width:100%;max-width:none;min-height:100dvh;padding:14px;justify-content:center}
+html.is-embed main>header,html.is-embed main>details{display:none}
+html.is-embed .stage{border:0;min-height:clamp(260px,56dvh,460px);background:transparent}
+html.is-embed.has-custom-bg .stage{background:transparent!important}
+html.is-embed main>.tools{margin-top:12px}
+html.is-embed #status{margin-top:10px;padding:4px 10px;border-radius:999px;background:rgba(15,15,18,.78);color:#e5e7eb}
+
+@media(max-width:550px){
+  main{width:calc(100% - 20px);padding-block:12px}
+  .stage{padding:12px}
+  .card{padding:16px}
+  main>header{flex-wrap:wrap;gap:8px;margin-bottom:10px}
+  main>header p{font-size:12.5px}
+  .hdr-ctrls{width:100%;justify-content:flex-start}
+  main>.tools{gap:6px}.row{gap:8px}
+}
 .stage{grid-template-columns:minmax(0,1fr);overflow:clip}
 .sample{width:min(100%,400px);padding:24px;border-radius:var(--round);background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow)}
 .sample h2{margin:4px 0 16px}.sample p{margin-block:8px}
 #act{min-width:112px}
 
-#foil{width:min(208px,86%);aspect-ratio:1;border-radius:18px;overflow:hidden;background:#ededed;border:1px solid var(--line)}
-#foil.dark{background:#202020}#foil canvas{display:block;width:100%;height:100%}
+#foil{position:relative;width:min(248px,88%);aspect-ratio:1;border-radius:22px;overflow:hidden;background:#ededed;border:1px solid #ffffff26;box-shadow:0 20px 44px #0005}
+#foil.dark{background:#18191e;border-color:#ffffff1f}
+#foil canvas{display:block;width:100%;height:100%}
+.foil-eng{position:absolute;right:10px;bottom:10px;padding:3px 8px;border-radius:999px;background:#090b10b8;color:#7dd3fc;border:1px solid #38bdf844;font:600 10.5px/1.2 Consolas,monospace;pointer-events:none}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 <main>
-<header><div><div class="brand">Cherry Studio Mobile</div><h1>图片生成珠光 Shader（1612）</h1><p>暂停高光或切换深浅底色，比较珠光、光谱条纹与闪点。</p></div>
-<button id="reset" title="重置演示"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6 M3 10a9 9 0 1 1 2 8"/></svg>重置</button></header>
-<div class="stage"><div id="foil" role="progressbar" aria-label="生成图像"><canvas width="208" height="208"></canvas></div></div><div class="tools"><label><input type="checkbox" id="night">深色底</label><button class="action" id="act">暂停</button></div>
+<header>
+  <div>
+    <div class="brand-row"><div class="brand">Cherry Studio Mobile</div><span class="eng-tag" id="eng-pill">webgl2</span></div>
+    <h1>图片生成珠光 Shader（1612）</h1>
+    <p>暂停高光或切换深浅底色，比较 WebGL2 GLSL 实时渲染的珠光、光谱条纹与微闪点。</p>
+  </div>
+  <div class="hdr-ctrls">
+    <button id="stage-flip" type="button" title="切换舞台明暗">☀/🌙</button>
+    <button id="spd-btn" type="button" title="切换播放倍速">1×</button>
+    <button id="reset" type="button" title="重置演示"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6 M3 10a9 9 0 1 1 2 8"/></svg>重置</button>
+  </div>
+</header>
+<div class="stage"><div id="foil" role="progressbar" aria-label="生成图像"><canvas width="416" height="416"></canvas><span id="foil-eng" class="foil-eng">WebGL2 GLSL</span></div></div><div class="tools"><label><input type="checkbox" id="night" checked>深色底</label><button class="action" id="act">暂停</button></div>
 <output role="status" id="status" aria-live="polite"></output>
 <details><summary>独立 Web 演示 · 实现差异与来源</summary>
-<p>独立 Web 重写。按固定规格用 Canvas 2D 重建光场。独立噪声种子、208 方形采样和 sRGB 色彩近似，未运行 Skia。暂停用于检查当前帧，减少动态时不绘制光层。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 AGPL-3.0。</p>
+<p>独立 Web 重写。升级为 WebGL2 GLSL ES 3.00 实时片元着色器重建光场（精确还原 normalize(1.0, 0.55)、5/30/260 高斯衰减、0.12 相位淡入与 0.985 闪点，无 GPU 时自动无缝回退 Canvas 2D），未运行原 Skia 引擎。暂停用于检查当前帧，减少动态时不绘制光层。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 AGPL-3.0。</p>
 <p><a href="https://github.com/CherryHQ/cherry-studio-app/blob/e6d157d2ea604ef65d38ca14e88ba92de706ad8a/packages/ui/src/components/loading/image-generation-loader.tsx#L106" target="_blank" rel="noopener">cherry-studio-app.animation.foil-loader · e6d157d2ea60 ↗</a></p></details>
 </main>
 <script>
 'use strict';
+if(window.name==='uiverse-stage'||location.search.includes('embed=1'))document.documentElement.classList.add('is-embed');
 const $=selector=>document.querySelector(selector);
 const all=selector=>Array.from(document.querySelectorAll(selector));
 const say=text=>$('#status').textContent=text;
 const clamp=(n,a,b)=>Math.max(a,Math.min(n,b));
 const motion=matchMedia('(prefers-reduced-motion: reduce)');
-const ms=n=>motion.matches?0:n;
+let __speed=1;
+const timeScale=()=>__speed;
+const ms=n=>motion.matches?0:Math.round(n/__speed);
+
+/* 慢放倍速钩子（严格遵守 prefers-reduced-motion，减动下绝不激活任何动画） */
+const _origAnimate=Element.prototype.animate;
+Element.prototype.animate=function(frames,options){
+  const anim=_origAnimate.call(this,frames,options);
+  if(__speed!==1&&!motion.matches)try{anim.playbackRate=__speed}catch{}
+  return anim;
+};
+function applySpeed(next){
+  __speed=next;
+  const sb=$('#spd-btn');if(sb){sb.textContent=next+'×';sb.classList.toggle('on',next!==1)}
+  if(!motion.matches)document.getAnimations().forEach(a=>{try{a.playbackRate=__speed}catch{}});
+}
+document.addEventListener('animationstart',()=>{if(__speed!==1&&!motion.matches)document.getAnimations().forEach(a=>{try{a.playbackRate=__speed}catch{}})});
+document.addEventListener('transitionrun',()=>{if(__speed!==1&&!motion.matches)document.getAnimations().forEach(a=>{try{a.playbackRate=__speed}catch{}})});
+
+const ENG_TEXT={webgl2:'WebGL2 GLSL','canvas-hw':'硬件/物理画布','web-native':'Web 原生'};
+const ep=$('#eng-pill');if(ep)ep.textContent=ENG_TEXT[ep.textContent]||ep.textContent;
+
 $('#reset').onclick=()=>location.replace(location.href);
+$('#spd-btn').onclick=()=>{const seq=[1,0.5,0.25];applySpeed(seq[(seq.indexOf(__speed)+1)%seq.length])};
+$('#stage-flip').onclick=()=>{
+  const cur=document.documentElement.dataset.stage==='dark'?'light':'dark';
+  document.documentElement.dataset.stage=cur;
+  const st=$('.stage');
+  if(st){
+    st.classList.add('stage-override');
+    st.style.setProperty('--stage-custom-bg',cur==='dark'?'#212121':'#e8e8e8');
+    document.documentElement.style.setProperty('--stage-dot',cur==='dark'?'#ffffff18':'#00000018');
+  }
+};
+window.addEventListener('message',ev=>{
+  const d=ev.data;if(!d||d.type!=='uiverse-stage-sync')return;
+  if(d.theme)document.documentElement.dataset.stage=d.theme;
+  if(d.userPicked&&d.bg){
+    document.documentElement.classList.add('has-custom-bg');
+    document.documentElement.style.setProperty('--stage-dot',d.theme==='dark'?'#ffffff18':'#00000018');
+  }
+  if(typeof d.speed==='number')applySpeed(d.speed);
+});
+
 function backdrop(dialog,close){
   dialog.addEventListener('cancel',e=>{e.preventDefault();close()});
   dialog.addEventListener('click',e=>{
@@ -114,40 +240,108 @@ let running=true;
 act.onclick=()=>{running=!running;stage.classList.toggle('paused',!running);act.textContent=running?'暂停':'继续';say(running?'继续播放':'已暂停')};
 say(motion.matches?'减少动态 · 静态显示':'循环播放');
 
-const canvas=$('#foil canvas'),ctx=canvas.getContext('2d'),N=208,buf=ctx.createImageData(N,N);
+const canvas=$('#foil canvas'),N=416;
 let time=0,last=0,job;
-const smooth=v=>{const u=clamp(v,0,1);return u*u*(3-2*u)};
-const lightAxis=1/Math.hypot(1,.55),span=lightAxis*.775+.35;
-const fields=Array.from({length:5},()=>new Float32Array(N*N));
-const [across,along,grain,base,lines]=fields;
-for(let i=0;i<N*N;i++){
-  const x=(i%N+.5)/N-.5,y=(Math.floor(i/N)+.5)/N-.5;
-  along[i]=(y-.55*x)*lightAxis;across[i]=(x+.55*y)*lightAxis+.06*along[i]**2;
-  base[i]=x*.45+y*.3;lines[i]=14*(.9*x-.42*y);
-  const rnd=(Math.imul(i+91,2654435761)>>>0)/4294967296;grain[i]=smooth((rnd-.985)/.015);
-}
-const spectrum=Array.from([0,.33,.67],phase=>Float32Array.from({length:2048},(_,i)=>127.5*(1+Math.cos(2*Math.PI*(i/2048+phase)))));
-function draw(){
-  if(motion.matches){ctx.clearRect(0,0,N,N);return}
-  const t=time%2400/2400,e=(t+smooth(t))/2,pos=span*(2*e-1),gate=smooth(t/.12)*smooth((1-t)/.12);
-  const dark=$('#night').checked,bg=dark?32:237,drift=.08*Math.sin(2*Math.PI*t);
-  for(let i=0;i<N*N;i++){
-    const r=(across[i]-pos)**2,spot=Math.exp(-2.5*(along[i]+.4*(e-.5))**2);
-    const wash=gate*Math.exp(-5*r),band=gate*Math.exp(-30*r),core=gate*Math.exp(-260*r);
-    const pearl=(dark?.1:.2)*(.4+.6*wash),line=(dark?.32:.5)*band*(.5+.5*spot);
-    const bright=Math.min(1,core*(dark?.65:.8)*(.3+.7*spot)+wash*(dark?.06:.1)+.7*grain[i]*band);
-    const a=Math.floor(2048*(base[i]+drift))&2047,b=Math.floor(2048*(lines[i]+2*pos))&2047;
-    for(let j=0;j<3;j++){
-      const p=bg+(spectrum[j][a]-bg)*pearl,f=p+(spectrum[j][b]-p)*line;
-      buf.data[i*4+j]=f+(255-f)*bright;
+const gl=canvas.getContext('webgl2',{alpha:false,antialias:true,preserveDrawingBuffer:true});
+let prog=null,uTime,uDark,uReduced;
+if(gl){
+  const vs=`#version 300 es
+    in vec2 p;out vec2 vUv;
+    void main(){vUv=p*.5+.5;gl_Position=vec4(p,0.,1.);}`;
+  const fs=`#version 300 es
+    precision highp float;
+    in vec2 vUv;out vec4 fragColor;
+    uniform float uTime,uDark,uReduced;
+    vec3 spectrum(float x){return 0.5+0.5*cos(6.2831853*(x+vec3(0.0,0.33,0.67)));}
+    float hash21(vec2 p){
+      p=fract(p*vec2(123.34,456.21));
+      p+=dot(p,p+45.32);
+      return fract(p.x*p.y);
     }
-    buf.data[i*4+3]=255;
+    void main(){
+      vec3 bg=uDark>0.5?vec3(0.11,0.115,0.135):vec3(0.93,0.933,0.942);
+      if(uReduced>0.5){fragColor=vec4(bg,1.0);return;}
+      vec2 uv=vec2(vUv.x,1.0-vUv.y)-0.5;
+      vec2 axis=normalize(vec2(1.0,0.55));
+      float along=dot(uv,vec2(-axis.y,axis.x));
+      float across=dot(uv,axis)+0.06*along*along;
+      float t=fract(uTime/2.4);
+      float e=0.5*(t+smoothstep(0.0,1.0,t));
+      float span=dot(vec2(0.5,0.5),axis)+0.35;
+      float pos=span*(2.0*e-1.0);
+      float gate=smoothstep(0.0,0.12,t)*smoothstep(0.0,0.12,1.0-t);
+      float r=(across-pos)*(across-pos);
+      float spot=exp(-2.5*pow(along+0.4*(e-0.5),2.0));
+      float wash=gate*exp(-5.0*r);
+      float band=gate*exp(-30.0*r);
+      float core=gate*exp(-260.0*r);
+      float drift=0.08*sin(6.2831853*t);
+      vec3 baseSpec=spectrum(uv.x*0.45+uv.y*0.3+drift);
+      vec3 lineSpec=spectrum(14.0*(0.9*uv.x-0.42*uv.y)+2.0*pos);
+      float grain=smoothstep(0.985,1.0,hash21(floor(vUv*208.0)+0.5));
+      float pearl=(uDark>0.5?0.14:0.22)*(0.4+0.6*wash);
+      float line=(uDark>0.5?0.38:0.52)*band*(0.5+0.5*spot);
+      float bright=clamp(core*(uDark>0.5?0.72:0.84)*(0.3+0.7*spot)+wash*(uDark>0.5?0.07:0.11)+0.75*grain*band,0.0,1.0);
+      vec3 col=mix(bg,baseSpec,pearl);
+      col=mix(col,lineSpec,line);
+      col=mix(col,vec3(1.0),bright);
+      fragColor=vec4(col,1.0);
+    }`;
+  const compile=(type,src)=>{const s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);return gl.getShaderParameter(s,gl.COMPILE_STATUS)?s:null};
+  const s1=compile(gl.VERTEX_SHADER,vs),s2=compile(gl.FRAGMENT_SHADER,fs);
+  if(s1&&s2){
+    prog=gl.createProgram();gl.attachShader(prog,s1);gl.attachShader(prog,s2);gl.linkProgram(prog);
+    if(gl.getProgramParameter(prog,gl.LINK_STATUS)){
+      const buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);
+      gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+      const loc=gl.getAttribLocation(prog,'p');gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
+      uTime=gl.getUniformLocation(prog,'uTime');uDark=gl.getUniformLocation(prog,'uDark');uReduced=gl.getUniformLocation(prog,'uReduced');
+    }else prog=null;
   }
-  ctx.putImageData(buf,0,0);
 }
-function frame(t){time=(time+clamp(t-last,0,64))%1200000;last=t;draw();job=requestAnimationFrame(frame)}
+$('#foil-eng').textContent=prog?'WebGL2 GLSL':'Canvas 2D 回退';
+/* Canvas 2D 回退管线（仅在无 WebGL2 环境启用） */
+let ctx2d=null,buf2d=null,fields2d=null,spec2d=null;
+if(!prog){
+  canvas.width=canvas.height=208;ctx2d=canvas.getContext('2d');buf2d=ctx2d.createImageData(208,208);
+  const M=208,smooth=v=>{const u=clamp(v,0,1);return u*u*(3-2*u)},la=1/Math.hypot(1,.55);
+  fields2d=Array.from({length:5},()=>new Float32Array(M*M));
+  const [ac,al,gr,ba,li]=fields2d;
+  for(let i=0;i<M*M;i++){
+    const x=(i%M+.5)/M-.5,y=(Math.floor(i/M)+.5)/M-.5;
+    al[i]=(y-.55*x)*la;ac[i]=(x+.55*y)*la+.06*al[i]**2;ba[i]=x*.45+y*.3;li[i]=14*(.9*x-.42*y);
+    gr[i]=smooth((((Math.imul(i+91,2654435761)>>>0)/4294967296)-.985)/.015);
+  }
+  spec2d=Array.from([0,.33,.67],ph=>Float32Array.from({length:2048},(_,i)=>127.5*(1+Math.cos(2*Math.PI*(i/2048+ph)))));
+}
+function draw(){
+  const dark=$('#night').checked;
+  if(prog){
+    gl.viewport(0,0,N,N);gl.useProgram(prog);
+    gl.uniform1f(uTime,time/1000);gl.uniform1f(uDark,dark?1:0);gl.uniform1f(uReduced,motion.matches?1:0);
+    gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+    return;
+  }
+  if(motion.matches){ctx2d.clearRect(0,0,208,208);return}
+  const M=208,smooth=v=>{const u=clamp(v,0,1);return u*u*(3-2*u)},la=1/Math.hypot(1,.55),span=la*.775+.35;
+  const [ac,al,gr,ba,li]=fields2d;
+  const t=time%2400/2400,e=(t+smooth(t))/2,pos=span*(2*e-1),gate=smooth(t/.12)*smooth((1-t)/.12);
+  const bg=dark?30:237,drift=.08*Math.sin(2*Math.PI*t);
+  for(let i=0;i<M*M;i++){
+    const r=(ac[i]-pos)**2,spot=Math.exp(-2.5*(al[i]+.4*(e-.5))**2);
+    const wash=gate*Math.exp(-5*r),band=gate*Math.exp(-30*r),core=gate*Math.exp(-260*r);
+    const pearl=(dark?.14:.22)*(.4+.6*wash),line=(dark?.38:.52)*band*(.5+.5*spot);
+    const bright=Math.min(1,core*(dark?.72:.84)*(.3+.7*spot)+wash*(dark?.07:.11)+.75*gr[i]*band);
+    const a=Math.floor(2048*(ba[i]+drift))&2047,b=Math.floor(2048*(li[i]+2*pos))&2047;
+    for(let j=0;j<3;j++){const p=bg+(spec2d[j][a]-bg)*pearl,f=p+(spec2d[j][b]-p)*line;buf2d.data[i*4+j]=f+(255-f)*bright}
+    buf2d.data[i*4+3]=255;
+  }
+  ctx2d.putImageData(buf2d,0,0);
+}
+function frame(t){time=(time+clamp(t-last,0,64)*timeScale())%1200000;last=t;draw();job=requestAnimationFrame(frame)}
 function restart(){cancelAnimationFrame(job);last=performance.now();draw();if(running&&!motion.matches&&!document.hidden)job=requestAnimationFrame(frame)}
 $('#night').onchange=e=>{$('#foil').classList.toggle('dark',e.target.checked);draw()};
+$('#night').checked=true;$('#foil').classList.add('dark');
 act.addEventListener('click',restart);motion.addEventListener('change',restart);document.addEventListener('visibilitychange',restart);restart();
 </script>
 </html>

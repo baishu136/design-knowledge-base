@@ -55,8 +55,8 @@
       "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FrostedKeyColors.kt#L132"
     }
   ],
-  "scope": "在纯白、纯黑与渐变壁纸上切换三档液态玻璃强度，观察 WCAG 4.5:1 自动底色补偿与按住 1.35× 高光。",
-  "differences": "独立 Web 模拟 LiquidGlassStrength（STANDARD/STRONG/STRONGEST）光学描边与 FrostedGlassConfig.legibleOver 4.5:1 对比度补偿算法；浏览器用 CSS 渐变近似 Android 13+ AGSL 凸透镜色散。",
+  "scope": "在彩色壁纸、纯白与纯黑最坏底图上切换三档 AGSL 等价液态玻璃折射与色散，按压键帽观察 1.35× 凸透镜高光与 WCAG 4.5:1 自动对比度补偿。",
+  "differences": "升级为 WebGL2 GLSL ES 3.00 凸透镜 UV 折射与 RGB 波长色散实时片元着色器（无 WebGL2 时自动回退 Canvas 2D），复现 LiquidGlassStrength（STANDARD / STRONG / STRONGEST）与 FrostedGlassConfig.legibleOver 4.5:1 护栏算法；非 Android 原生 RuntimeShader。",
   "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
   "verification": [
     "original-reimplementation",

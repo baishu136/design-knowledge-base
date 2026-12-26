@@ -1,87 +1,211 @@
 <!doctype html>
 <!-- original-reimplementation · token-monitor.animation.topology-waveguide-pulse · https://github.com/Javis603/token-monitor 3b2f86ce0143827fde93683bbb5ed8d81727efe7 · upstream MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)
      Independent web behavior study. See ../../../LICENSE-NOTES.md and example.json. -->
-<html lang="zh-CN" class="token-monitor">
+<html lang="zh-CN" class="token-monitor" data-engine="canvas-hw" data-stage="dark">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>仪表盘多设备拓扑波导光束与节点接力扫光（9915） · Token Monitor</title>
 <style>
 *{box-sizing:border-box}
-:root{--bg:#f5f6f8;--card:white;--ink:#19191c;--muted:#686b72;--line:#dedfe4;--soft:#f3f4f6;--accent:#146840;--wash:#e4f5eb;--act:#19191c;--on:white;--round:15px;--shadow:0 12px 42px #2630490a,0 2px 6px #26304906}
+:root{
+  --ui-void:#080808;--ui-panel:#131316;--ui-ctrl:#212121;--ui-hover:#2b2b30;--ui-line:#2c2c32;
+  --ui-ink:#f2f2f2;--ui-muted:#989ea9;--ui-indigo:#6366f1;
+  --bg:#f5f6f8;--card:#ffffff;--ink:#19191c;--muted:#686b72;--line:#dedfe4;--soft:#f3f4f6;
+  --accent:#146840;--wash:#e4f5eb;--act:#19191c;--on:#ffffff;--round:15px;
+  --shadow:0 12px 42px #26304910,0 2px 6px #26304908;
+  --stage-bg:#e8e8e8;--stage-dot:#00000018;
+}
+html[data-stage=dark]{--stage-bg:#212121;--stage-dot:#ffffff18}
 .cherry-studio-app{--bg:#f5f5f5;--round:23px;--accent:#087244;--soft:#f8f8f8;--wash:#e7f7ee}
 .mihon{--bg:#f1f3fb;--card:#fefbff;--ink:#1b1b1f;--muted:#44464f;--line:#d9dce9;--soft:#f3edf7;--wash:#d9e2ff;--accent:#0058ca;--act:#0058ca;--round:26px}
-.droiddeck{color-scheme:dark;--bg:#0a0b0d;--ink:#f2f4f7;--card:#121417;--line:#30353d;--muted:#9aa3af;--soft:#1a1d22;--accent:#52b5ff;--wash:#163249;--act:linear-gradient(120deg,#1a9fff,#1487db);--on:#03111f;--round:18px;--shadow:0 24px 64px #0003}
-.uiverse-galaxy{--accent:#5b21b6;--wash:#ede9fe;--round:14px}
+.droiddeck{color-scheme:dark;--bg:#0a0b0d;--ink:#f2f4f7;--card:#14171c;--line:#30353d;--muted:#9aa3af;--soft:#1b1f26;--accent:#52b5ff;--wash:#163249;--act:linear-gradient(120deg,#1a9fff,#1487db);--on:#03111f;--round:18px;--shadow:0 24px 64px #0006;--stage-bg:#17191e;--stage-dot:#ffffff16}
+.uiverse-galaxy{--accent:#6366f1;--wash:#ede9fe;--round:14px}
 .ui-moments{--bg:#fafafa;--card:#ffffff;--ink:#09090b;--muted:#71717a;--line:#e4e4e7;--soft:#f4f4f5;--accent:#18181b;--wash:#f4f4f5;--act:#18181b;--on:#ffffff;--round:12px}
 .ghost-downloader-3{--bg:#f3f3f3;--card:#ffffff;--ink:#1a1a1a;--muted:#5c5c5c;--line:#e0e0e0;--soft:#ececec;--accent:#0067c0;--wash:#e5f1fb;--act:#0067c0;--on:#ffffff;--round:10px}
 .cyime{--bg:#f2f5fa;--card:#ffffff;--ink:#18202c;--muted:#5b6778;--line:#d8e1ec;--soft:#eaf0f8;--accent:#2563eb;--wash:#e0ecff;--act:#2563eb;--on:#ffffff;--round:16px}
 .token-monitor{--bg:#f3f5f8;--card:#ffffff;--ink:#1f1e1c;--muted:#54524e;--line:#d9dde3;--soft:#eceff3;--accent:#18794e;--wash:#e3f4ec;--act:#24292f;--on:#ffffff;--round:14px}
-body{margin:0;font:14px/1.55 "Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
-main{width:min(100% - 40px,840px);margin:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-block:36px}
-header,.row,.tools,.actions{display:flex;align-items:center;gap:12px}
-header,.row{justify-content:space-between}
-header{margin-bottom:22px}
-header>div{min-width:0}
-.brand{display:flex;align-items:center;gap:8px;color:var(--accent);font-size:12px;font-weight:650;letter-spacing:.03em}
-.brand:before,#status:before{content:"";display:inline-block;width:8px;height:8px;background:currentColor;border-radius:50%;flex:none}
-h1,h2,h3,p{margin:0}h1{font-size:clamp(22px,4vw,30px);line-height:1.27;margin:8px 0;font-weight:660;letter-spacing:-.03em;overflow-wrap:anywhere}
+
+body{margin:0;font:14px/1.55 "Inter","Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ui-ink);background:var(--ui-void)}
+main{width:min(100% - 32px,860px);margin:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-block:18px}
+main>header,.row,.tools,.actions{display:flex;align-items:center;gap:10px}
+main>header,.row{justify-content:space-between}
+main>header{margin-bottom:14px;align-items:flex-start;gap:12px}
+main>header>div{min-width:0}
+.brand-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:7px;color:#c7d2fe;font-size:12px;font-weight:650;letter-spacing:.02em}
+.brand:before,#status:before{content:"";display:inline-block;width:7px;height:7px;background:currentColor;border-radius:50%;flex:none}
+.eng-tag{padding:2px 7px;border-radius:5px;font:600 10.5px/1.3 "Consolas",monospace;background:#212126;color:#a5b4fc;border:1px solid #30303a}
+html[data-engine=webgl2] .eng-tag{color:#38bdf8;border-color:#38bdf844;background:#0c2233}
+html[data-engine=canvas-hw] .eng-tag{color:#34d399;border-color:#34d39944;background:#0c2920}
+h1,h2,h3,p{margin:0}
+main>header h1{font-size:clamp(19px,3.2vw,25px);line-height:1.25;margin:5px 0 4px;font-weight:700;letter-spacing:-.025em;overflow-wrap:anywhere;color:var(--ui-ink)}
+main>header p{color:var(--ui-muted);font-size:13px}
 h2{font-size:20px;letter-spacing:-.02em}h3{font-size:16px}
-p,small,.muted,summary{color:var(--muted)}small{font-size:12px}strong,b{font-weight:650}
+.stage p,.stage small,.stage .muted,dialog p,dialog small,dialog .muted{color:var(--muted)}
+small{font-size:12px}strong,b{font-weight:650}
 button,select,input{font:inherit;color:inherit;max-width:100%}
-button,select{cursor:pointer;min-height:36px;display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:7px 13px;font-weight:550;line-height:1.4}
+
+/* 组件与对话框内保留各项目真实设计语言 */
+.stage{color:var(--ink)}
+button,select{cursor:pointer;min-height:36px;display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:7px 13px;font-weight:550;line-height:1.4;color:var(--ink)}
 button:hover:enabled{background:var(--soft)}
 button:disabled,input:disabled{cursor:default;opacity:.4}
 button.action{color:var(--on);background:var(--act);border:0}
 button.action:hover:enabled{background:var(--act);filter:brightness(1.09)}
 button.ghost{background:transparent;border-color:transparent}
 button[aria-pressed=true],button[aria-selected=true]{color:var(--accent);border-color:transparent;background:var(--wash)}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+:focus-visible{outline:2px solid var(--ui-indigo);outline-offset:2px}
 input[type=range],input[type=checkbox],input[type=radio]{accent-color:var(--accent);cursor:pointer}
 input[type=range]{width:min(180px,100%);min-width:60px;flex:1}
-input[type=text],input[type=search]{border:1px solid var(--line);border-radius:9px;padding:9px 12px;background:var(--card);min-width:0}
+input[type=text],input[type=search]{border:1px solid var(--line);border-radius:9px;padding:9px 12px;background:var(--card);color:var(--ink);min-width:0}
 label{display:inline-flex;align-items:center;gap:6px}
-.tools,.actions{flex-wrap:wrap;gap:10px}.tools{justify-content:center;margin-top:20px}.actions{justify-content:flex-end}
-.stage{display:grid;place-items:center;min-height:clamp(315px,52svh,560px);padding:24px;isolation:isolate;border-radius:24px;border:1px solid var(--line);background:radial-gradient(color-mix(in srgb,var(--muted) 19%,transparent) .8px,transparent 1px) 0 0/17px 17px}
-.stage>*{min-width:0}.card,dialog{background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:var(--round);width:min(100%,440px);padding:24px;color:var(--ink)}
+
+/* 外层工作室栏 (Uiverse 暗黑药丸控件，不污染 .stage 内部组件) */
+.hdr-ctrls{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:flex-end;flex:none}
+.hdr-ctrls button{
+  min-height:30px;padding:4px 9px;border-radius:8px;font-size:12px;font-weight:600;
+  background:var(--ui-ctrl);color:var(--ui-ink);border:1px solid var(--ui-line);
+}
+.hdr-ctrls button:hover:enabled{background:var(--ui-hover)}
+.hdr-ctrls button.on{border-color:#6366f1aa;color:#c7d2fe}
+#reset{align-self:flex-start;flex:none}
+
+main>.tools{flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px;color:var(--ui-ink)}
+main>.tools button,main>.tools select,main>.tools input[type=search],main>.tools input[type=text]{
+  background:var(--ui-ctrl);color:var(--ui-ink);border:1px solid var(--ui-line);border-radius:9px;
+}
+main>.tools button:hover:enabled{background:var(--ui-hover)}
+main>.tools button.action{background:linear-gradient(135deg,#4f46e5,#6366f1);color:#fff;border:0}
+main>.tools button.action:hover:enabled{filter:brightness(1.12);background:linear-gradient(135deg,#4f46e5,#6366f1)}
+main>.tools label{font-size:13px;color:#d2d6df;background:#16161a;border:1px solid #26262c;padding:5px 10px;border-radius:9px;min-height:36px}
+.actions{flex-wrap:wrap;gap:10px;justify-content:flex-end}
+
+/* Uiverse 舞台主体 */
+.stage{
+  display:grid;place-items:center;min-height:clamp(290px,48svh,470px);padding:22px;
+  isolation:isolate;border-radius:16px;border:1px solid #2a2a30;
+  background:radial-gradient(var(--stage-dot) .85px,transparent 1px) 0 0/16px 16px,var(--stage-bg);
+  transition:background-color 180ms ease;
+}
+.stage.stage-override{background:radial-gradient(var(--stage-dot) .85px,transparent 1px) 0 0/16px 16px,var(--stage-custom-bg)!important}
+.stage>*{min-width:0}
+.card,dialog{background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:var(--round);width:min(100%,440px);padding:22px;color:var(--ink)}
 dialog{max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);overscroll-behavior:contain}
-dialog::backdrop{background:#0007}
-.card>p,dialog p{margin:6px 0 20px}
+dialog::backdrop{background:#0009}
+.card>p,dialog p{margin:6px 0 18px}
 .stack{display:grid;gap:12px}
 .tag{background:var(--wash);color:var(--accent);font-weight:600;font-size:12px;padding:4px 9px;border-radius:7px}
-#reset{align-self:flex-start;flex:none;font-size:13px;background:transparent;padding:6px 10px}
-#status{margin:20px auto 0;color:var(--muted);display:flex;align-items:center;gap:8px;font-size:13px;font-variant-numeric:tabular-nums;min-height:21px}
-#status:before{color:var(--accent);width:6px;height:6px}
-details{border-top:1px solid var(--line);margin-top:24px;padding-top:12px;font-size:12px;overflow-wrap:anywhere}
-summary{cursor:pointer}details p{margin-top:8px}details a{color:var(--accent)}[hidden]{display:none!important}
+
+#status{
+  margin:14px auto 0;color:var(--ui-muted);display:flex;align-items:center;gap:8px;
+  font-size:12.5px;font-variant-numeric:tabular-nums;min-height:20px;text-align:center;
+}
+#status:before{color:#818cf8;width:6px;height:6px}
+main>details{border-top:1px solid #202026;margin-top:16px;padding-top:10px;font-size:12px;color:var(--ui-muted);overflow-wrap:anywhere}
+main>details summary{cursor:pointer;color:#b4b8c4}
+main>details p{margin-top:8px;color:var(--ui-muted)}
+main>details a{color:#a5b4fc}
+[hidden]{display:none!important}
 svg{flex:none;vertical-align:middle}
 .spin{width:16px;height:16px;border-radius:50%;border:2px solid currentColor;border-right-color:transparent;animation:spin .8s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-@media(max-width:550px){main{width:calc(100% - 24px);padding-block:18px}.stage{padding:12px}.card{padding:16px}header{gap:6px}header p{font-size:13px}.tools{gap:8px}.row{gap:8px}}
+
+/* 嵌入 Uiverse 50/50 详情工作台时的纯净舞台模式 */
+html.is-embed body{background:transparent}
+html.is-embed main{width:100%;max-width:none;min-height:100dvh;padding:14px;justify-content:center}
+html.is-embed main>header,html.is-embed main>details{display:none}
+html.is-embed .stage{border:0;min-height:clamp(260px,56dvh,460px);background:transparent}
+html.is-embed.has-custom-bg .stage{background:transparent!important}
+html.is-embed main>.tools{margin-top:12px}
+html.is-embed #status{margin-top:10px;padding:4px 10px;border-radius:999px;background:rgba(15,15,18,.78);color:#e5e7eb}
+
+@media(max-width:550px){
+  main{width:calc(100% - 20px);padding-block:12px}
+  .stage{padding:12px}
+  .card{padding:16px}
+  main>header{flex-wrap:wrap;gap:8px;margin-bottom:10px}
+  main>header p{font-size:12.5px}
+  .hdr-ctrls{width:100%;justify-content:flex-start}
+  main>.tools{gap:6px}.row{gap:8px}
+}
 .stage{grid-template-columns:minmax(0,1fr);overflow:clip}
 .sample{width:min(100%,400px);padding:24px;border-radius:var(--round);background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow)}
 .sample h2{margin:4px 0 16px}.sample p{margin-block:8px}
 #act{min-width:112px}
-.tp-wrap{width:min(100%,380px);border-radius:14px;background:#14181e;border:1px solid #2b323d;padding:8px}#tp-cv{display:block;width:100%;height:auto}
+.tp-wrap{width:min(100%,410px);border-radius:16px;background:radial-gradient(circle at 50% 45%,#1a212c,#101319 78%);border:1px solid #2b3444;padding:8px;box-shadow:0 18px 42px #0006}#tp-cv{display:block;width:100%;height:auto}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 <main>
-<header><div><div class="brand">Token Monitor</div><h1>仪表盘多设备拓扑波导光束与节点接力扫光（9915）</h1><p>观察 2.9 s 周期内 4 层无模糊波导脉冲沿贝塞尔连线掠过并在 22% 相位点亮节点，随后进入节能休眠；可暂停或调节实时速率。</p></div>
-<button id="reset" title="重置演示"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6 M3 10a9 9 0 1 1 2 8"/></svg>重置</button></header>
-<div class="stage"><div class="tp-wrap"><canvas id="tp-cv" width="380" height="176" aria-label="多设备拓扑波导图"></canvas></div></div><div class="tools"><label>速率<input id="tps" type="range" min="10" max="160" value="110" aria-label="实时速率"></label><button class="action" id="act">暂停</button></div>
+<header>
+  <div>
+    <div class="brand-row"><div class="brand">Token Monitor</div><span class="eng-tag" id="eng-pill">canvas-hw</span></div>
+    <h1>仪表盘多设备拓扑波导光束与节点接力扫光（9915）</h1>
+    <p>观察 2.9 s 周期内 4 层无模糊波导脉冲沿贝塞尔连线掠过并在 22% 相位点亮节点，随后进入节能休眠；可暂停或调节实时速率。</p>
+  </div>
+  <div class="hdr-ctrls">
+    <button id="stage-flip" type="button" title="切换舞台明暗">☀/🌙</button>
+    <button id="spd-btn" type="button" title="切换播放倍速">1×</button>
+    <button id="reset" type="button" title="重置演示"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6 M3 10a9 9 0 1 1 2 8"/></svg>重置</button>
+  </div>
+</header>
+<div class="stage"><div class="tp-wrap"><canvas id="tp-cv" width="760" height="352" aria-label="多设备拓扑波导图"></canvas></div></div><div class="tools"><label>速率<input id="tps" type="range" min="10" max="160" value="110" aria-label="实时速率"></label><button class="action" id="act">暂停</button></div>
 <output role="status" id="status" aria-live="polite"></output>
 <details><summary>独立 Web 演示 · 实现差异与来源</summary>
-<p>独立 Web 重写。精确复现 dashboard/topologyBeams.js 的 2900 ms 周期、TRAVEL_END=0.22、BEAM_END=0.25、偏态钟形波峰 sin(π·u^0.88)^1.65、160 tok/s 饱和调制与 4 层同轴无 shadowBlur 描边。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)。</p>
+<p>独立 Web 重写。高 DPI 精确复现 dashboard/topologyBeams.js 的 2900 ms 周期、TRAVEL_END=0.22、BEAM_END=0.25、偏态钟形波峰 sin(π·u^0.88)^1.65、160 tok/s 饱和调制与 4 层同轴无 shadowBlur 描边。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)。</p>
 <p><a href="https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/dashboard/topologyBeams.js#L20" target="_blank" rel="noopener">token-monitor.animation.topology-waveguide-pulse · 3b2f86ce0143 ↗</a></p></details>
 </main>
 <script>
 'use strict';
+if(window.name==='uiverse-stage'||location.search.includes('embed=1'))document.documentElement.classList.add('is-embed');
 const $=selector=>document.querySelector(selector);
 const all=selector=>Array.from(document.querySelectorAll(selector));
 const say=text=>$('#status').textContent=text;
 const clamp=(n,a,b)=>Math.max(a,Math.min(n,b));
 const motion=matchMedia('(prefers-reduced-motion: reduce)');
-const ms=n=>motion.matches?0:n;
+let __speed=1;
+const timeScale=()=>__speed;
+const ms=n=>motion.matches?0:Math.round(n/__speed);
+
+/* 慢放倍速钩子（严格遵守 prefers-reduced-motion，减动下绝不激活任何动画） */
+const _origAnimate=Element.prototype.animate;
+Element.prototype.animate=function(frames,options){
+  const anim=_origAnimate.call(this,frames,options);
+  if(__speed!==1&&!motion.matches)try{anim.playbackRate=__speed}catch{}
+  return anim;
+};
+function applySpeed(next){
+  __speed=next;
+  const sb=$('#spd-btn');if(sb){sb.textContent=next+'×';sb.classList.toggle('on',next!==1)}
+  if(!motion.matches)document.getAnimations().forEach(a=>{try{a.playbackRate=__speed}catch{}});
+}
+document.addEventListener('animationstart',()=>{if(__speed!==1&&!motion.matches)document.getAnimations().forEach(a=>{try{a.playbackRate=__speed}catch{}})});
+document.addEventListener('transitionrun',()=>{if(__speed!==1&&!motion.matches)document.getAnimations().forEach(a=>{try{a.playbackRate=__speed}catch{}})});
+
+const ENG_TEXT={webgl2:'WebGL2 GLSL','canvas-hw':'硬件/物理画布','web-native':'Web 原生'};
+const ep=$('#eng-pill');if(ep)ep.textContent=ENG_TEXT[ep.textContent]||ep.textContent;
+
 $('#reset').onclick=()=>location.replace(location.href);
+$('#spd-btn').onclick=()=>{const seq=[1,0.5,0.25];applySpeed(seq[(seq.indexOf(__speed)+1)%seq.length])};
+$('#stage-flip').onclick=()=>{
+  const cur=document.documentElement.dataset.stage==='dark'?'light':'dark';
+  document.documentElement.dataset.stage=cur;
+  const st=$('.stage');
+  if(st){
+    st.classList.add('stage-override');
+    st.style.setProperty('--stage-custom-bg',cur==='dark'?'#212121':'#e8e8e8');
+    document.documentElement.style.setProperty('--stage-dot',cur==='dark'?'#ffffff18':'#00000018');
+  }
+};
+window.addEventListener('message',ev=>{
+  const d=ev.data;if(!d||d.type!=='uiverse-stage-sync')return;
+  if(d.theme)document.documentElement.dataset.stage=d.theme;
+  if(d.userPicked&&d.bg){
+    document.documentElement.classList.add('has-custom-bg');
+    document.documentElement.style.setProperty('--stage-dot',d.theme==='dark'?'#ffffff18':'#00000018');
+  }
+  if(typeof d.speed==='number')applySpeed(d.speed);
+});
+
 function backdrop(dialog,close){
   dialog.addEventListener('cancel',e=>{e.preventDefault();close()});
   dialog.addEventListener('click',e=>{
@@ -109,20 +233,23 @@ motion.addEventListener('change',()=>{if(motion.matches)document.getAnimations()
 say('可开始体验');
 
         const cv=$('#tp-cv'),ctx=cv.getContext('2d');
-        const nodes=[{x:46,y:44,l:'Mac',c:'#b7ead4'},{x:46,y:132,l:'Win',c:'#73bdf5'},{x:190,y:88,l:'Hub',c:'#eef5fb'},{x:334,y:44,l:'Claude',c:'#cc7c5e'},{x:334,y:132,l:'Codex',c:'#49a3b0'}];
+        const nodes=[{x:92,y:88,l:'Mac',c:'#b7ead4'},{x:92,y:264,l:'Win',c:'#73bdf5'},{x:380,y:176,l:'Hub',c:'#eef5fb'},{x:668,y:88,l:'Claude',c:'#cc7c5e'},{x:668,y:264,l:'Codex',c:'#49a3b0'}];
         const edges=[[0,2,0,'#b7ead4'],[1,2,.04,'#73bdf5'],[2,3,.22,'#cc7c5e'],[2,4,.26,'#49a3b0']];
         function bez(a,b,t){const mx=(a.x+b.x)/2,u=1-t;return {x:u*u*u*a.x+3*u*u*t*mx+3*u*t*t*mx+t*t*t*b.x,y:u*u*u*a.y+3*u*u*t*a.y+3*u*t*t*b.y+t*t*t*b.y}}
-        const luts=edges.map(([i,j])=>Array.from({length:49},(_,k)=>bez(nodes[i],nodes[j],k/48)));
+        const luts=edges.map(([i,j])=>Array.from({length:65},(_,k)=>bez(nodes[i],nodes[j],k/64)));
         let running=true,job=0,t0=performance.now(),pausedAt=0;
         function draw(now){
           ctx.clearRect(0,0,cv.width,cv.height);
+          /* 细密工程点阵网格 */
+          ctx.fillStyle='rgba(255,255,255,.06)';
+          for(let gx=24;gx<cv.width;gx+=32)for(let gy=24;gy<cv.height;gy+=32)ctx.fillRect(gx,gy,2,2);
           const rate=Number($('#tps').value),sat=clamp(rate/160,0,1),s3=sat*sat*(3-2*sat);
           const span=.18*(.85+.3*s3),energy=.82+.3*s3;
-          const phase=motion.matches?0:((now-t0)%2900)/2900;
+          const phase=motion.matches?0:(((now-t0)*timeScale())%2900)/2900;
           const hit=new Float32Array(nodes.length);
           edges.forEach(([i,j,delay,col],ei)=>{
             const pts=luts[ei];
-            ctx.strokeStyle='rgba(238,245,251,.14)';ctx.lineWidth=1.5;ctx.beginPath();
+            ctx.strokeStyle='rgba(238,245,251,.14)';ctx.lineWidth=2.5;ctx.beginPath();
             pts.forEach((p,k)=>k?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y));ctx.stroke();
             if(motion.matches)return;
             const lp=(phase-delay+1)%1;
@@ -130,11 +257,11 @@ say('可开始体验');
             const fade=lp<.025?lp/.025:lp>.22?1-(lp-.22)/.03:1;
             const head=lp<=.22?1-(1-lp/.22)**2.2:1+((lp-.22)/.03)*.23*span;
             if(lp>.19&&lp<.25)hit[j]=Math.max(hit[j],fade);
-            ctx.save();ctx.globalCompositeOperation='lighter';
-            for(const [w,al] of [[8.5,.11],[5.1,.22],[2.5,.45],[1.3,.92]]){
+            ctx.save();ctx.globalCompositeOperation='lighter';ctx.lineCap='round';
+            for(const [w,al] of [[18,.12],[10.5,.24],[5.2,.48],[2.4,.95]]){
               ctx.lineWidth=w;
-              for(let k=0;k<48;k++){
-                const u0=k/48,rel=(head-u0)/span;
+              for(let k=0;k<64;k++){
+                const u0=k/64,rel=(head-u0)/span;
                 if(rel<=0||rel>=1)continue;
                 const prof=Math.pow(Math.sin(Math.PI*Math.pow(1-rel,.88)),1.65)*fade*energy;
                 ctx.strokeStyle=col;ctx.globalAlpha=clamp(prof*al,0,1);
@@ -145,11 +272,18 @@ say('可开始体验');
           });
           nodes.forEach((n,i)=>{
             const g=hit[i];
-            ctx.fillStyle='#1f252e';ctx.strokeStyle=g>.05?n.c:'rgba(238,245,251,.25)';ctx.lineWidth=1.5+g*1.4;
-            ctx.beginPath();ctx.roundRect(n.x-28,n.y-16,56,32,8);ctx.fill();ctx.stroke();
-            ctx.fillStyle='#eef5fb';ctx.font='600 11px ui-monospace,Consolas,monospace';ctx.textAlign='center';ctx.textBaseline='middle';
+            if(g>.04){
+              const rad=ctx.createRadialGradient(n.x,n.y,12,n.x,n.y,78);
+              rad.addColorStop(0,n.c+'55');rad.addColorStop(1,'transparent');
+              ctx.fillStyle=rad;ctx.fillRect(n.x-80,n.y-80,160,160);
+            }
+            ctx.fillStyle='#1c222c';ctx.strokeStyle=g>.05?n.c:'rgba(238,245,251,.26)';ctx.lineWidth=2.4+g*2.6;
+            ctx.beginPath();ctx.roundRect(n.x-58,n.y-30,116,60,14);ctx.fill();ctx.stroke();
+            ctx.fillStyle='#eef5fb';ctx.font='600 22px ui-monospace,Consolas,monospace';ctx.textAlign='center';ctx.textBaseline='middle';
             ctx.fillText(n.l,n.x,n.y);
           });
+          ctx.fillStyle='rgba(183,234,212,.8)';ctx.font='600 18px ui-monospace,Consolas,monospace';ctx.textAlign='left';
+          ctx.fillText(rate+' tok/s · '+(phase<=.52?'WAVEGUIDE ACTIVE':'SLEEP WINDOW'),18,28);
           if(running&&!motion.matches&&!document.hidden)job=requestAnimationFrame(draw);else job=0;
         }
         function restart(){cancelAnimationFrame(job);draw(performance.now())}

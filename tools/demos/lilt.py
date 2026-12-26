@@ -1,19 +1,40 @@
-"""Independent, self-contained Lilt web studies. Only embed the helpers used by each page."""
+"""Independent, self-contained Lilt web studies with 128x64 1-bit OLED pixel-matrix chassis simulation."""
 CSS = """
-.lilt{--bg:#f4f6f4;--accent:#14634e;--line:#cfd8d3;--muted:#4e625a;--ink:#162820;--wash:#d2efdf;--card:#fff;--soft:#edf5ef}
-.stage{width:100%;grid-template-columns:minmax(0,1fr);background:linear-gradient(135deg,#e1e8e2,#dae2dc);min-height:clamp(320px,55vh,480px)}
-.unit{width:min(100%,556px);padding:clamp(10px,2.3vw,22px);border-radius:20px;background:#232927;color:#e3ebe5;box-shadow:0 20px 32px #17241b26,0 3px 0 #101311,inset 0 1px 0 #ffffff38}
-.plate{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 2px 12px;font:600 11px/1.3 Consolas,monospace;letter-spacing:.08em}
-.plate span{display:flex;align-items:center;gap:7px}.plate span:before{content:"";width:6px;height:6px;background:#9ef7ac;border-radius:50%}
-.panel{container-type:inline-size;border-radius:6px;overflow:hidden;background:black;outline:1px solid #39443f}
-.lcd{--u:.78125cqw;--r:calc(3 * var(--u));width:100%;aspect-ratio:2;position:relative;overflow:clip;isolation:isolate;background:black;color:white;font:500 7.7cqw/1.15 Arial,sans-serif;font-variant-numeric:tabular-nums;display:grid;place-items:center;user-select:none}
-.lcd :is(button,input[type=text]),.lcd button:hover:enabled{background:black;color:white;padding:0 3.125cqw;font:inherit;border:0;border-radius:var(--r);gap:1.5625cqw;min-height:0;white-space:nowrap;display:flex;align-items:center;justify-content:space-between;height:12.5cqw;outline:0}
-.lcd :is(button,input[type=text]):focus,.lcd button:hover:enabled,.lcd .lit{background:white;color:black}
+.lilt{--bg:#151817;--accent:#34d399;--line:#2d3632;--muted:#8fa399;--ink:#e5efe9;--wash:#133529;--card:#1b201e;--soft:#232a27}
+.stage{width:100%;grid-template-columns:minmax(0,1fr);background:radial-gradient(circle at 50% 24%,#232b28,#141716 74%);min-height:clamp(310px,52vh,460px)}
+.unit{
+  position:relative;width:min(100%,556px);padding:clamp(12px,2.5vw,22px);border-radius:20px;
+  background:linear-gradient(168deg,#2a302e,#1b1f1e 55%,#141716);color:#dce8e1;
+  border:1px solid #3c4642;
+  box-shadow:0 24px 48px #00000075,0 3px 0 #0a0c0b,inset 0 1px 0 #ffffff22,inset 0 -2px 6px #00000055;
+}
+.plate{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 2px 12px;font:600 11px/1.3 Consolas,monospace;letter-spacing:.09em;color:#a4b8ae}
+.plate span{display:flex;align-items:center;gap:7px;color:#e5f3eb}
+.plate span:before{content:"";width:7px;height:7px;background:#5ef2a5;border-radius:50%;box-shadow:0 0 8px #5ef2a5cc,0 0 2px #fff}
+.panel{
+  position:relative;container-type:inline-size;border-radius:8px;overflow:hidden;background:#030504;
+  border:2px solid #0e1110;box-shadow:inset 0 0 0 1px #42504966,0 1px 0 #ffffff18;
+}
+/* 整数步距 4px OLED 物理微像素网格与玻璃镀膜（无摩尔纹干涉，不拦截交互） */
+.panel::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:20;
+  background:
+    repeating-linear-gradient(90deg,transparent 0 3px,rgba(0,0,0,.15) 3px 4px),
+    repeating-linear-gradient(0deg,transparent 0 3px,rgba(0,0,0,.15) 3px 4px),
+    linear-gradient(155deg,rgba(255,255,255,.055),transparent 36%,transparent 78%,rgba(120,255,210,.03));
+}
+.lcd{
+  --u:.78125cqw;--r:calc(3 * var(--u));width:100%;aspect-ratio:2;position:relative;overflow:clip;isolation:isolate;
+  background:#040605;color:#f3faf6;text-shadow:0 0 4px rgba(215,255,235,.22);
+  font:500 7.7cqw/1.15 Arial,sans-serif;font-variant-numeric:tabular-nums;display:grid;place-items:center;user-select:none;
+}
+.lcd :is(button,input[type=text]),.lcd button:hover:enabled{background:#040605;color:#f3faf6;padding:0 3.125cqw;font:inherit;border:0;border-radius:var(--r);gap:1.5625cqw;min-height:0;white-space:nowrap;display:flex;align-items:center;justify-content:space-between;height:12.5cqw;outline:0}
+.lcd :is(button,input[type=text]):focus,.lcd button:hover:enabled,.lcd .lit{background:#f3faf6;color:#040605;text-shadow:none}
 .lcd button:active{scale:.95}.lcd :is(button,input[type=text]):focus-visible{outline:1px dashed currentColor;outline-offset:-3px}
-.lcd button.box,.lcd input[type=text]{border:var(--u) solid white;min-height:15.625cqw;padding-inline:4.6875cqw;justify-content:center;position:relative;overflow:hidden}
+.lcd button.box,.lcd input[type=text]{border:var(--u) solid #f3faf6;min-height:15.625cqw;padding-inline:4.6875cqw;justify-content:center;position:relative;overflow:hidden}
 .lcd button.box:focus-visible{outline-offset:-5px}
 .lcd .cap,.lcd small{font:600 5.6cqw/1.2 Consolas,monospace;letter-spacing:.01em;color:inherit}
-.lcd .cap{color:#999;padding-left:3.125cqw;margin-bottom:1cqw;text-transform:uppercase}
+.lcd .cap{color:#8fa399;padding-left:3.125cqw;margin-bottom:1cqw;text-transform:uppercase}
 .lcd .rows{display:grid;width:100%;gap:0}
 .lcd .rows button{width:100%}
 .tools select{font-size:14px}

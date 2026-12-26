@@ -12,8 +12,8 @@
   "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
   "upstream_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
   "upstream_license": "GPL-3.0",
-  "scope": "点击任意键或点按钮，观察底层键缝按图最短路向外扩散脉冲与 5 级硬边拖尾；回车触发 260 ms 全盘横扫。",
-  "differences": "独立 Web 重写。独立复现 KeyGapLight.kt / GapLightNet.kt 的 200 ms 键缝脉冲、260 ms 回车横扫、5 级硬边拖尾与键帽遮罩隔离；字符保持在光网之上。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "scope": "点击任意键或点按钮，观察底层键缝按严格网格通道向外扩散的 5 级硬边拖尾脉冲与交叉点加亮；回车触发 260 ms 全盘横扫。",
+  "differences": "独立 Web 重写。高 DPI 加法键缝光网重建 KeyGapLight.kt / GapLightNet.kt 的 200 ms 键缝最短路脉冲、260 ms 回车横扫、5 级硬边拖尾与键帽遮罩隔离；字符保持在光网之上。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
   "requirements": "本地打开 demo.html，使用现代浏览器。",
   "verification": [
     "original-reimplementation",

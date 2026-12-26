@@ -4444,7 +4444,7 @@
       "project": "cyime",
       "resource_type": "example",
       "name": "液态玻璃透镜与对比度自保键帽 · HTML 演示",
-      "description": "在纯白、纯黑与渐变壁纸上切换三档液态玻璃强度，观察 WCAG 4.5:1 自动底色补偿与按住 1.35× 高光。",
+      "description": "在彩色壁纸、纯白与纯黑最坏底图上切换三档 AGSL 等价液态玻璃折射与色散，按压键帽观察 1.35× 凸透镜高光与 WCAG 4.5:1 自动对比度补偿。",
       "keywords": [
         "液态玻璃透镜与对比度自保键帽 · HTML 演示",
         "HTML",
@@ -8822,6 +8822,54 @@
       "documents": [
         "projects/ghost-downloader-3/references/file-inventory.json"
       ]
+    },
+    {
+      "id": "ghost-downloader-3.example.native-pyqt6-studio",
+      "project": "ghost-downloader-3",
+      "resource_type": "example",
+      "name": "Ghost Downloader 3 原生 PyQt6 动效工作台",
+      "description": "补齐无边框顶层桌面通知栈、右滑关闭与 Qt QPainter / QPropertyAnimation 原生交互演示",
+      "keywords": [
+        "PyQt6",
+        "Qt6",
+        "原生桌面",
+        "PopupStack",
+        "QPainter",
+        "QPropertyAnimation",
+        "ghost-downloader-3"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "original_stack": [
+        "Python",
+        "PyQt6"
+      ],
+      "doc_path": "projects/ghost-downloader-3/native-demos/README.md",
+      "spec_path": null,
+      "example_paths": [
+        "projects/ghost-downloader-3/native-demos/qt_motion_studio.py"
+      ],
+      "related_resource_ids": [
+        "ghost-downloader-3.animation.popup-slide-stack",
+        "ghost-downloader-3.animation.segmented-progress-easing",
+        "ghost-downloader-3.animation.install-button-spinner",
+        "ghost-downloader-3.animation.setting-group-collapse",
+        "ghost-downloader-3.animation.editable-label-underline",
+        "ghost-downloader-3.animation.progress-toast-fill"
+      ],
+      "license": "GPL-3.0",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/ghost-downloader-3/native-demos/README.md",
+        "projects/ghost-downloader-3/native-demos/qt_motion_studio.py"
+      ],
+      "runtime_scope": "PyQt6 6.11.0 / Qt 6.11.0 离屏自检（QT_QPA_PLATFORM=offscreen --self-test）验证全部 6 组原生动效实例化、动画触发与 QPixmap 渲染；不替代上游原应用实机测试。"
     },
     {
       "id": "ghost-downloader-3.reference.acquisition",
@@ -20245,7 +20293,7 @@
       "project": "cherry-studio-app",
       "resource_type": "example",
       "name": "图片生成珠光 Shader（1612） · HTML",
-      "description": "暂停高光或切换深浅底色，比较珠光、光谱条纹与闪点。",
+      "description": "暂停高光或切换深浅底色，比较 WebGL2 GLSL 实时渲染的珠光、光谱条纹与微闪点。",
       "keywords": [
         "cherry",
         "studio",
@@ -20441,7 +20489,7 @@
       "project": "cyime",
       "resource_type": "example",
       "name": "键缝最短路光网脉冲与多态交互波纹（9812） · HTML",
-      "description": "点击任意键或点按钮，观察底层键缝按图最短路向外扩散脉冲与 5 级硬边拖尾；回车触发 260 ms 全盘横扫。",
+      "description": "点击任意键或点按钮，观察底层键缝按严格网格通道向外扩散的 5 级硬边拖尾脉冲与交叉点加亮；回车触发 260 ms 全盘横扫。",
       "keywords": [
         "cyime",
         "example",
@@ -20491,7 +20539,7 @@
       "project": "cyime",
       "resource_type": "example",
       "name": "按键实测 Hermite 压弹与方形粒子炫光（9811） · HTML",
-      "description": "按下任意键或点按钮，观察 235 ms 实测 15 帧 Hermite 压弹（最低 0.667、超调 1.052）与 4 枚 500 ms 旋转方片粒子。",
+      "description": "按下任意键或点按钮，观察 235 ms 实测 15 帧 Hermite 压弹（最低 0.667、超调 1.052）、实时曲线示波器与 4 枚 500 ms 旋转光粒。",
       "keywords": [
         "cyime",
         "example",
@@ -20687,7 +20735,7 @@
       "project": "droiddeck",
       "resource_type": "example",
       "name": "量化更新的动态RGB主题（4614） · HTML",
-      "description": "拖动速度滑杆或暂停主题色变化。",
+      "description": "拖动速度滑杆或暂停主题色变化，观察 3° 量化步进与 60° 伴生渐变在 WebGL2 流光表面的同步响应。",
       "keywords": [
         "droiddeck",
         "example",

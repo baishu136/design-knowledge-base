@@ -176,11 +176,25 @@ def register(add):
         </div>""",
         """
         .nt-stage{display:block;padding:12px;min-height:0}
-        .nt-screen{position:relative;height:256px;width:100%;border-radius:16px;background:linear-gradient(180deg,#cfd9e6,#e4eaf2);overflow:hidden;display:flex;justify-content:center;align-items:flex-start}
-        .nt-shell{position:relative;width:calc(184px + (min(100% - 20px, 396px) - 184px) * var(--p));height:calc(34px + 186px * var(--p));border-radius:0 0 calc(12px + 22px * var(--p)) calc(12px + 22px * var(--p));background:#101215;color:#eef5fb;box-shadow:0 calc(6.5px * var(--p)) calc(19.5px * var(--p)) rgba(0,0,0,.38);overflow:hidden}
+        .nt-screen{
+          position:relative;height:256px;width:100%;border-radius:16px;overflow:hidden;
+          display:flex;justify-content:center;align-items:flex-start;border:1px solid #ffffff1c;
+          background:
+            radial-gradient(circle at 20% 85%,#3b599855,transparent 48%),
+            radial-gradient(circle at 82% 28%,#8b478944,transparent 44%),
+            radial-gradient(circle at 52% 96%,#1e7b7040,transparent 50%),
+            linear-gradient(160deg,#121826,#1d2438 52%,#0f131d);
+        }
+        .nt-screen::before{
+          content:"   Token Monitor     File   View                                      98%  22:14";
+          position:absolute;inset:0 14px auto;height:26px;display:flex;align-items:center;
+          font:600 10.5px/1 "SF Pro Text","Segoe UI",sans-serif;color:#dbe4f3b5;white-space:pre;
+          overflow:hidden;pointer-events:none;background:linear-gradient(180deg,#080a1055,transparent);
+        }
+        .nt-shell{position:relative;width:calc(184px + (min(100% - 20px, 396px) - 184px) * var(--p));height:calc(34px + 186px * var(--p));border-radius:0 0 calc(12px + 22px * var(--p)) calc(12px + 22px * var(--p));background:#090b0f;color:#eef5fb;border:0.75px solid rgba(255,255,255,.16);border-top:0;box-shadow:0 calc(8px * var(--p)) calc(26px * var(--p)) rgba(0,0,0,.62),inset 0 -0.75px 0 rgba(255,255,255,.12);overflow:hidden}
         .nt-summary{position:absolute;inset:0 12px auto;height:34px;display:grid;grid-template-columns:1fr 34px 1fr;align-items:center;font:600 11px/1 ui-monospace,Consolas,monospace;font-variant-numeric:tabular-nums;opacity:calc(1 - var(--op));transform:translateY(calc(-3px * var(--op)));pointer-events:none}
         .nt-ear i{font-style:normal;color:#b7ead4}.nt-ear.r{text-align:right}
-        .nt-cam{width:12px;height:12px;border-radius:50%;background:#1e232a;margin:auto}
+        .nt-cam{width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 38% 35%,#354b6e,#0d1118 65%);box-shadow:inset 0 0 0 1px #ffffff1f;margin:auto}
         .nt-body{position:absolute;inset:12px 16px 14px;display:grid;grid-template-rows:32px 1fr;gap:10px;opacity:var(--op);filter:blur(calc((1 - var(--cp,0)) * 10px));transform:scale(calc(.94 + .06 * var(--cp,0)));transform-origin:top center}
         .nt-band{display:flex;gap:6px;align-items:center}
         .nt-band button{min-height:26px;padding:3px 10px;border:0;border-radius:999px;background:transparent;color:#a3adbb;font-size:12px}

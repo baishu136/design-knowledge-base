@@ -119,48 +119,118 @@ slider.onkeydown=e=>{if(e.key.startsWith('Arrow')){e.preventDefault();set(+slide
 act.onclick=()=>set((+slider.value+25)%125,true);
 """,'<label><input type="checkbox" id="latest">新版 · 松手提交</label>')
 
-demo(PHONE,'foil-loader','暂停高光或切换深浅底色，比较珠光、光谱条纹与闪点。',
-    '按固定规格用 Canvas 2D 重建光场。独立噪声种子、208 方形采样和 sRGB 色彩近似，未运行 Skia。暂停用于检查当前帧，减少动态时不绘制光层。',
-    '<div id="foil" role="progressbar" aria-label="生成图像"><canvas width="208" height="208"></canvas></div>','暂停',"""
-#foil{width:min(208px,86%);aspect-ratio:1;border-radius:18px;overflow:hidden;background:#ededed;border:1px solid var(--line)}
-#foil.dark{background:#202020}#foil canvas{display:block;width:100%;height:100%}
+demo(PHONE,'foil-loader','暂停高光或切换深浅底色，比较 WebGL2 GLSL 实时渲染的珠光、光谱条纹与微闪点。',
+    '升级为 WebGL2 GLSL ES 3.00 实时片元着色器重建光场（精确还原 normalize(1.0, 0.55)、5/30/260 高斯衰减、0.12 相位淡入与 0.985 闪点，无 GPU 时自动无缝回退 Canvas 2D），未运行原 Skia 引擎。暂停用于检查当前帧，减少动态时不绘制光层。',
+    '<div id="foil" role="progressbar" aria-label="生成图像"><canvas width="416" height="416"></canvas><span id="foil-eng" class="foil-eng">WebGL2 GLSL</span></div>','暂停',"""
+#foil{position:relative;width:min(248px,88%);aspect-ratio:1;border-radius:22px;overflow:hidden;background:#ededed;border:1px solid #ffffff26;box-shadow:0 20px 44px #0005}
+#foil.dark{background:#18191e;border-color:#ffffff1f}
+#foil canvas{display:block;width:100%;height:100%}
+.foil-eng{position:absolute;right:10px;bottom:10px;padding:3px 8px;border-radius:999px;background:#090b10b8;color:#7dd3fc;border:1px solid #38bdf844;font:600 10.5px/1.2 Consolas,monospace;pointer-events:none}
 """,PAUSE+"""
-const canvas=$('#foil canvas'),ctx=canvas.getContext('2d'),N=208,buf=ctx.createImageData(N,N);
+const canvas=$('#foil canvas'),N=416;
 let time=0,last=0,job;
-const smooth=v=>{const u=clamp(v,0,1);return u*u*(3-2*u)};
-const lightAxis=1/Math.hypot(1,.55),span=lightAxis*.775+.35;
-const fields=Array.from({length:5},()=>new Float32Array(N*N));
-const [across,along,grain,base,lines]=fields;
-for(let i=0;i<N*N;i++){
-  const x=(i%N+.5)/N-.5,y=(Math.floor(i/N)+.5)/N-.5;
-  along[i]=(y-.55*x)*lightAxis;across[i]=(x+.55*y)*lightAxis+.06*along[i]**2;
-  base[i]=x*.45+y*.3;lines[i]=14*(.9*x-.42*y);
-  const rnd=(Math.imul(i+91,2654435761)>>>0)/4294967296;grain[i]=smooth((rnd-.985)/.015);
-}
-const spectrum=Array.from([0,.33,.67],phase=>Float32Array.from({length:2048},(_,i)=>127.5*(1+Math.cos(2*Math.PI*(i/2048+phase)))));
-function draw(){
-  if(motion.matches){ctx.clearRect(0,0,N,N);return}
-  const t=time%2400/2400,e=(t+smooth(t))/2,pos=span*(2*e-1),gate=smooth(t/.12)*smooth((1-t)/.12);
-  const dark=$('#night').checked,bg=dark?32:237,drift=.08*Math.sin(2*Math.PI*t);
-  for(let i=0;i<N*N;i++){
-    const r=(across[i]-pos)**2,spot=Math.exp(-2.5*(along[i]+.4*(e-.5))**2);
-    const wash=gate*Math.exp(-5*r),band=gate*Math.exp(-30*r),core=gate*Math.exp(-260*r);
-    const pearl=(dark?.1:.2)*(.4+.6*wash),line=(dark?.32:.5)*band*(.5+.5*spot);
-    const bright=Math.min(1,core*(dark?.65:.8)*(.3+.7*spot)+wash*(dark?.06:.1)+.7*grain[i]*band);
-    const a=Math.floor(2048*(base[i]+drift))&2047,b=Math.floor(2048*(lines[i]+2*pos))&2047;
-    for(let j=0;j<3;j++){
-      const p=bg+(spectrum[j][a]-bg)*pearl,f=p+(spectrum[j][b]-p)*line;
-      buf.data[i*4+j]=f+(255-f)*bright;
+const gl=canvas.getContext('webgl2',{alpha:false,antialias:true,preserveDrawingBuffer:true});
+let prog=null,uTime,uDark,uReduced;
+if(gl){
+  const vs=`#version 300 es
+    in vec2 p;out vec2 vUv;
+    void main(){vUv=p*.5+.5;gl_Position=vec4(p,0.,1.);}`;
+  const fs=`#version 300 es
+    precision highp float;
+    in vec2 vUv;out vec4 fragColor;
+    uniform float uTime,uDark,uReduced;
+    vec3 spectrum(float x){return 0.5+0.5*cos(6.2831853*(x+vec3(0.0,0.33,0.67)));}
+    float hash21(vec2 p){
+      p=fract(p*vec2(123.34,456.21));
+      p+=dot(p,p+45.32);
+      return fract(p.x*p.y);
     }
-    buf.data[i*4+3]=255;
+    void main(){
+      vec3 bg=uDark>0.5?vec3(0.11,0.115,0.135):vec3(0.93,0.933,0.942);
+      if(uReduced>0.5){fragColor=vec4(bg,1.0);return;}
+      vec2 uv=vec2(vUv.x,1.0-vUv.y)-0.5;
+      vec2 axis=normalize(vec2(1.0,0.55));
+      float along=dot(uv,vec2(-axis.y,axis.x));
+      float across=dot(uv,axis)+0.06*along*along;
+      float t=fract(uTime/2.4);
+      float e=0.5*(t+smoothstep(0.0,1.0,t));
+      float span=dot(vec2(0.5,0.5),axis)+0.35;
+      float pos=span*(2.0*e-1.0);
+      float gate=smoothstep(0.0,0.12,t)*smoothstep(0.0,0.12,1.0-t);
+      float r=(across-pos)*(across-pos);
+      float spot=exp(-2.5*pow(along+0.4*(e-0.5),2.0));
+      float wash=gate*exp(-5.0*r);
+      float band=gate*exp(-30.0*r);
+      float core=gate*exp(-260.0*r);
+      float drift=0.08*sin(6.2831853*t);
+      vec3 baseSpec=spectrum(uv.x*0.45+uv.y*0.3+drift);
+      vec3 lineSpec=spectrum(14.0*(0.9*uv.x-0.42*uv.y)+2.0*pos);
+      float grain=smoothstep(0.985,1.0,hash21(floor(vUv*208.0)+0.5));
+      float pearl=(uDark>0.5?0.14:0.22)*(0.4+0.6*wash);
+      float line=(uDark>0.5?0.38:0.52)*band*(0.5+0.5*spot);
+      float bright=clamp(core*(uDark>0.5?0.72:0.84)*(0.3+0.7*spot)+wash*(uDark>0.5?0.07:0.11)+0.75*grain*band,0.0,1.0);
+      vec3 col=mix(bg,baseSpec,pearl);
+      col=mix(col,lineSpec,line);
+      col=mix(col,vec3(1.0),bright);
+      fragColor=vec4(col,1.0);
+    }`;
+  const compile=(type,src)=>{const s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);return gl.getShaderParameter(s,gl.COMPILE_STATUS)?s:null};
+  const s1=compile(gl.VERTEX_SHADER,vs),s2=compile(gl.FRAGMENT_SHADER,fs);
+  if(s1&&s2){
+    prog=gl.createProgram();gl.attachShader(prog,s1);gl.attachShader(prog,s2);gl.linkProgram(prog);
+    if(gl.getProgramParameter(prog,gl.LINK_STATUS)){
+      const buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);
+      gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+      const loc=gl.getAttribLocation(prog,'p');gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
+      uTime=gl.getUniformLocation(prog,'uTime');uDark=gl.getUniformLocation(prog,'uDark');uReduced=gl.getUniformLocation(prog,'uReduced');
+    }else prog=null;
   }
-  ctx.putImageData(buf,0,0);
 }
-function frame(t){time=(time+clamp(t-last,0,64))%1200000;last=t;draw();job=requestAnimationFrame(frame)}
+$('#foil-eng').textContent=prog?'WebGL2 GLSL':'Canvas 2D 回退';
+/* Canvas 2D 回退管线（仅在无 WebGL2 环境启用） */
+let ctx2d=null,buf2d=null,fields2d=null,spec2d=null;
+if(!prog){
+  canvas.width=canvas.height=208;ctx2d=canvas.getContext('2d');buf2d=ctx2d.createImageData(208,208);
+  const M=208,smooth=v=>{const u=clamp(v,0,1);return u*u*(3-2*u)},la=1/Math.hypot(1,.55);
+  fields2d=Array.from({length:5},()=>new Float32Array(M*M));
+  const [ac,al,gr,ba,li]=fields2d;
+  for(let i=0;i<M*M;i++){
+    const x=(i%M+.5)/M-.5,y=(Math.floor(i/M)+.5)/M-.5;
+    al[i]=(y-.55*x)*la;ac[i]=(x+.55*y)*la+.06*al[i]**2;ba[i]=x*.45+y*.3;li[i]=14*(.9*x-.42*y);
+    gr[i]=smooth((((Math.imul(i+91,2654435761)>>>0)/4294967296)-.985)/.015);
+  }
+  spec2d=Array.from([0,.33,.67],ph=>Float32Array.from({length:2048},(_,i)=>127.5*(1+Math.cos(2*Math.PI*(i/2048+ph)))));
+}
+function draw(){
+  const dark=$('#night').checked;
+  if(prog){
+    gl.viewport(0,0,N,N);gl.useProgram(prog);
+    gl.uniform1f(uTime,time/1000);gl.uniform1f(uDark,dark?1:0);gl.uniform1f(uReduced,motion.matches?1:0);
+    gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+    return;
+  }
+  if(motion.matches){ctx2d.clearRect(0,0,208,208);return}
+  const M=208,smooth=v=>{const u=clamp(v,0,1);return u*u*(3-2*u)},la=1/Math.hypot(1,.55),span=la*.775+.35;
+  const [ac,al,gr,ba,li]=fields2d;
+  const t=time%2400/2400,e=(t+smooth(t))/2,pos=span*(2*e-1),gate=smooth(t/.12)*smooth((1-t)/.12);
+  const bg=dark?30:237,drift=.08*Math.sin(2*Math.PI*t);
+  for(let i=0;i<M*M;i++){
+    const r=(ac[i]-pos)**2,spot=Math.exp(-2.5*(al[i]+.4*(e-.5))**2);
+    const wash=gate*Math.exp(-5*r),band=gate*Math.exp(-30*r),core=gate*Math.exp(-260*r);
+    const pearl=(dark?.14:.22)*(.4+.6*wash),line=(dark?.38:.52)*band*(.5+.5*spot);
+    const bright=Math.min(1,core*(dark?.72:.84)*(.3+.7*spot)+wash*(dark?.07:.11)+.75*gr[i]*band);
+    const a=Math.floor(2048*(ba[i]+drift))&2047,b=Math.floor(2048*(li[i]+2*pos))&2047;
+    for(let j=0;j<3;j++){const p=bg+(spec2d[j][a]-bg)*pearl,f=p+(spec2d[j][b]-p)*line;buf2d.data[i*4+j]=f+(255-f)*bright}
+    buf2d.data[i*4+3]=255;
+  }
+  ctx2d.putImageData(buf2d,0,0);
+}
+function frame(t){time=(time+clamp(t-last,0,64)*timeScale())%1200000;last=t;draw();job=requestAnimationFrame(frame)}
 function restart(){cancelAnimationFrame(job);last=performance.now();draw();if(running&&!motion.matches&&!document.hidden)job=requestAnimationFrame(frame)}
 $('#night').onchange=e=>{$('#foil').classList.toggle('dark',e.target.checked);draw()};
+$('#night').checked=true;$('#foil').classList.add('dark');
 act.addEventListener('click',restart);motion.addEventListener('change',restart);document.addEventListener('visibilitychange',restart);restart();
-""",'<label><input type="checkbox" id="night">深色底</label>')
+""",'<label><input type="checkbox" id="night" checked>深色底</label>')
 
 demo(PHONE,'image-zoom','双击指定位置放大或复位。双指捏合调整倍率，放大后可拖动。','基线未指定时长，浏览器选用 240 ms。松开双指后按最终倍率限制平移，避免越界。未模拟分页手势竞争及解码。',
     '<div id="picture" role="img" aria-label="山与落日"><div><i></i></div></div>','切换缩放',"""
@@ -309,21 +379,68 @@ function choose(i,init=false){
 list.forEach((b,i)=>b.onclick=()=>choose(i));act.onclick=()=>choose((active+1)%3);
 window.onresize=()=>choose(active,true);choose(0,true);
 """)
-demo(DECK,'inner-gamer','拖动速度滑杆或暂停主题色变化。','按 3 度量化和 60 度偏移绘制局部色样，使用 HSV 原始色对，未加入调色板的可读性修正。',
-    '<div class="sample"><small>动态主题</small><h2>浮光</h2><div id="swatch"></div></div>','暂停',
-    '#swatch{height:110px;border-radius:14px}.sample h2{color:var(--tone)}',PAUSE+"""
+demo(DECK,'inner-gamer','拖动速度滑杆或暂停主题色变化，观察 3° 量化步进与 60° 伴生渐变在 WebGL2 流光表面的同步响应。','升级为 WebGL2 GLSL 动态 HSV 表面着色器（同步 CSS 渐变降级），严格保持 3° 量化步进与 +60° 伴生色对，未加入调色板对比度修正。',
+    '<div class="sample"><div class="row"><div><small>动态主题 · 3° 量化</small><h2>浮光</h2></div><code id="ig-read" class="ig-read">H 000° / 060°</code></div><div id="swatch"><canvas id="ig-gl" width="380" height="140" aria-hidden="true"></canvas></div></div>','暂停',
+    """
+    #swatch{position:relative;height:132px;border-radius:14px;overflow:hidden;border:1px solid #ffffff1c;box-shadow:0 12px 30px #0005}
+    #ig-gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+    .sample h2{color:var(--tone);margin:4px 0 12px}
+    .ig-read{font:600 11.5px/1 Consolas,monospace;padding:5px 8px;border-radius:7px;background:#1d212a;color:#dce5f5;border:1px solid #303642}
+    """,PAUSE+"""
 let hue=0,task,last;
-function paint(){
-  const h=Math.floor(hue/3)*3;
+const igCv=$('#ig-gl'),gl=igCv.getContext('webgl2',{alpha:false,antialias:true,preserveDrawingBuffer:true});
+let prog=null,uHue,uTime;
+if(gl){
+  const vs=`#version 300 es
+    in vec2 p;out vec2 vUv;void main(){vUv=p*.5+.5;gl_Position=vec4(p,0.,1.);}`;
+  const fs=`#version 300 es
+    precision highp float;in vec2 vUv;out vec4 fragColor;
+    uniform float uHue,uTime;
+    vec3 hsv2rgb(vec3 c){
+      vec4 K=vec4(1.,2./3.,1./3.,3.);
+      vec3 p=abs(fract(c.xxx+K.xyz)*6.-K.www);
+      return c.z*mix(K.xxx,clamp(p-K.xxx,0.,1.),c.y);
+    }
+    void main(){
+      float h1=fract(uHue/360.0),h2=fract((uHue+60.0)/360.0);
+      vec3 c1=hsv2rgb(vec3(h1,0.9,1.0));
+      vec3 c2=hsv2rgb(vec3(h2,0.9,1.0));
+      float wave=0.5+0.5*sin(vUv.x*3.4-vUv.y*2.1+uTime*1.3);
+      float diag=clamp(vUv.x*0.78+vUv.y*0.32+0.14*(wave-0.5),0.0,1.0);
+      vec3 col=mix(c1,c2,smoothstep(0.05,0.95,diag));
+      float sheen=exp(-18.0*pow((vUv.x*0.7+vUv.y*0.5)-(0.35+0.3*sin(uTime*.9)),2.0))*0.28;
+      col=mix(col,vec3(1.0),sheen);
+      fragColor=vec4(col,1.0);
+    }`;
+  const compile=(t,s)=>{const sh=gl.createShader(t);gl.shaderSource(sh,s);gl.compileShader(sh);return gl.getShaderParameter(sh,gl.COMPILE_STATUS)?sh:null};
+  const s1=compile(gl.VERTEX_SHADER,vs),s2=compile(gl.FRAGMENT_SHADER,fs);
+  if(s1&&s2){
+    prog=gl.createProgram();gl.attachShader(prog,s1);gl.attachShader(prog,s2);gl.linkProgram(prog);
+    if(gl.getProgramParameter(prog,gl.LINK_STATUS)){
+      const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+      const l=gl.getAttribLocation(prog,'p');gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,2,gl.FLOAT,false,0,0);
+      uHue=gl.getUniformLocation(prog,'uHue');uTime=gl.getUniformLocation(prog,'uTime');
+    }else prog=null;
+  }
+}
+if(!prog)igCv.hidden=true;
+function paint(now=0){
+  const h=Math.floor(hue/3)*3,h2=(h+60)%360;
   function hsv(angle){
     const channel=n=>{const k=(n+angle/60)%6;return Math.round(255*(1-.9*clamp(Math.min(k,4-k),0,1)))};
     return 'rgb('+[5,3,1].map(channel).join(',')+')';
   }
-  $('.sample').style.setProperty('--tone',hsv(h));$('#swatch').style.background='linear-gradient(115deg,var(--tone),'+hsv(h+60)+')';
+  $('.sample').style.setProperty('--tone',hsv(h));
+  $('#swatch').style.background='linear-gradient(115deg,'+hsv(h)+','+hsv(h2)+')';
+  $('#ig-read').textContent='H '+String(h).padStart(3,'0')+'° / '+String(h2).padStart(3,'0')+'°';
+  if(prog){
+    gl.viewport(0,0,igCv.width,igCv.height);gl.useProgram(prog);
+    gl.uniform1f(uHue,h);gl.uniform1f(uTime,now/1000);gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+  }
 }
-function frame(now){hue=(hue+(now-last)*360*Number($('#speed').value)/30000)%360;last=now;paint();task=requestAnimationFrame(frame)}
+function frame(now){hue=(hue+(now-last)*360*Number($('#speed').value)*timeScale()/30000)%360;last=now;paint(now);task=requestAnimationFrame(frame)}
 function resume(){cancelAnimationFrame(task);last=performance.now();if(running&&!motion.matches&&!document.hidden)task=requestAnimationFrame(frame)}
-$('#speed').oninput=()=>say('速度 · '+$('#speed').value);act.addEventListener('click',resume);motion.onchange=resume;document.onvisibilitychange=resume;paint();resume();
+$('#speed').oninput=()=>say('速度 · '+$('#speed').value);act.addEventListener('click',resume);motion.onchange=resume;document.onvisibilitychange=resume;paint(0);resume();
 """,'<label>速度<input type="range" min="1" max="10" value="3" id="speed"></label>')
 demo(DECK,'logo-throbber','暂停或继续旋转，观察转动、弯折和中心点的相位。','采用独立绘制的弧线与圆点示意时间分段，未使用上游 Logo 轮廓或品牌素材。',
     '<div id="orbit"><i></i><b></b><i></i></div>','暂停',"""

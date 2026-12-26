@@ -493,6 +493,18 @@ validate.py执行这些Schema所使用关键词的标准库子集校验（type/r
 
 write('CHANGELOG.md','''# 变更记录
 
+## 2026-12-26 — v0.11 Uiverse 暗黑工作室重做与多引擎交互升维
+
+- **预览门户与组件画廊全面重做（深度对标 Uiverse.io `/elements`）**：
+  - 将 [previews/index.html](previews/index.html) 升级为 `#080808` 暗黑工作室架构：无边框通栏顶栏、固定左侧分类与 11 项目导航栏、类型/渲染引擎（WebGL2 着色器 / 硬件与物理画布 / Web 原生 / 含原生 PyQt6）/舞台极性多维筛选、无边框动态卡片网格（动画卡片直接播放循环动图，悬停可原地展开实时交互试玩）。
+  - 详情页升级为 **50% / 50% 分栏交互工作台**：左侧实时舞台支持 HEX 背景读数、暗/亮舞台切换（`#212121` / `#E8E8E8`）、自定义取色器与 `0.25× / 0.5× / 1×` 实时慢放联调；右侧 `#171717` 检视器提供带行号 AI Agent 迁移提示词一键复制、高亮 Spec JSON 规格与原生 PyQt6 启动指引。
+  - 同步将 [demos.html](demos.html) 与全部 108 份独立演示外壳（`tools/demos/frame.html`）升级为暗黑工作室视觉，内置慢放倍速与舞台明暗切换，严守零外部依赖、320 px 窄屏无溢出与 `prefers-reduced-motion` 减动零动画约束。
+- **非 HTML 友好动画多引擎升维**：
+  - **WebGL2 GLSL ES 3.00 实时片元着色器**（内置自动 Canvas 2D 回退）：升级 Cherry Mobile 珠光扫光（`1612`）、CyIME 液态玻璃凸透镜折射与 RGB 色散（`9504`）、DroidDeck 动态 HSV 表面（`4614`）。
+  - **高精物理画布与 128×64 硬件屏仿真**：升级全部 17 项 Lilt 为 1-bit OLED 物理点阵荧光屏外壳，升级 CyIME Hermite 压弹示波器（`9811`）、严格网格通道键缝光网（`9812`）、Token Monitor 高 DPI 拓扑波导（`9915`）与 macOS 暗色刘海（`9912`）、Ghost Downloader 3 桌面 Bloom 亚克力背景（`9311`）。
+  - **原生 PyQt6 桌面交互程序**：新增 [projects/ghost-downloader-3/native-demos/qt_motion_studio.py](projects/ghost-downloader-3/native-demos/qt_motion_studio.py)，以本机 `PyQt6 6.11.0` 真无边框顶层浮窗与 `QPainter / QPropertyAnimation / QVariantAnimation` 完整覆盖 Ghost Downloader 3 全部 6 组桌面动效（通过离屏 `--self-test` 验证，不改变上游应用 `runtime_verified=false`）。
+- 保留全部 154 个四位固定代号不变，重新录制全库 86 组动图并通过全量 Chromium 实测与 `validate.py` 审计。
+
 ## 2026-12-26 — v0.10 收录 Uiverse Galaxy、UI Moments、Ghost Downloader 3、CyIME 与 Token Monitor
 
 - 新增五个固定提交只读快照（全部通过 Git Blob SHA-1 完整校验）：
@@ -625,6 +637,18 @@ for pid,p in projects.items():
         add(pid+'.reference.browser-checks',pid,'reference','浏览器验证与快速切换误命中','无头 Chromium 的中间帧、层叠点击、键盘及减少动态实验',report,probe,
             ['tools/check-switcher.cjs'],[pid+'.animation.submenu-expand',pid+'.example.nested-selector'],[report,probe],['runtime-verified'])
         resources[-1]['runtime_scope']=p['runtime_scope']
+    if pid=='ghost-downloader-3' and (ROOT/base/'native-demos/qt_motion_studio.py').is_file():
+        nd_doc=base+'/native-demos/README.md'
+        nd_py=base+'/native-demos/qt_motion_studio.py'
+        add(pid+'.example.native-pyqt6-studio',pid,'example','Ghost Downloader 3 原生 PyQt6 动效工作台',
+            '补齐无边框顶层桌面通知栈、右滑关闭与 Qt QPainter / QPropertyAnimation 原生交互演示',
+            nd_doc,None,[nd_py],
+            [pid+'.animation.popup-slide-stack',pid+'.animation.segmented-progress-easing',pid+'.animation.install-button-spinner',
+             pid+'.animation.setting-group-collapse',pid+'.animation.editable-label-underline',pid+'.animation.progress-toast-fill'],
+            [nd_doc,nd_py],['original-reimplementation','runtime-verified'],
+            ['PyQt6','Qt6','原生桌面','PopupStack','QPainter','QPropertyAnimation','ghost-downloader-3'])
+        resources[-1].update(platforms=['Windows','macOS','Linux'],original_stack=['Python','PyQt6'],
+            runtime_scope='PyQt6 6.11.0 / Qt 6.11.0 离屏自检（QT_QPA_PLATFORM=offscreen --self-test）验证全部 6 组原生动效实例化、动画触发与 QPixmap 渲染；不替代上游原应用实机测试。')
     for name in ['acquisition.json','repository-tree.json','UPSTREAM-LICENSE.txt']:
         path=base+'/references/'+name
         if (ROOT/path).exists():

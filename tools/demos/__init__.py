@@ -56,10 +56,13 @@ def attach(p, spec, folder):
     """Existing shared HTML studies may supply their own paths and metadata."""
     study = STUDIES.get(spec['id'])
     if study:
+        from previews import classify_entry
+        _, _, slug = spec['id'].split('.')
+        engine, stage, _, _ = classify_entry(spec['id'], p['id'], slug)
         directory = ROOT / folder / 'examples'
         directory.mkdir(exist_ok=True, parents=True)
         page = render('frame.html', dict(study, title=study['title']+'（'+spec['code']+'）', project=p['id'], id=spec['id'], brand=BRANDS[p['id']],
-                      source=escape(spec['sources'][0]['url']), repo=p['repo'], sha=p['commit'],
+                      engine=engine, stage=stage, source=escape(spec['sources'][0]['url']), repo=p['repo'], sha=p['commit'],
                       short=p['commit'][:12], license=p['license']))
         (directory / 'demo.html').write_bytes(page.encode('utf8'))
         spec['example_paths'] = [folder+'/examples/demo.html']

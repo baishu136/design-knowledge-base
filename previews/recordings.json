@@ -6,11 +6,11 @@
       "code": "1611",
       "path": "previews/cherry-studio-app/1611.gif",
       "demo": "projects/cherry-studio-app/animations/effort-slider/preview/demo.html",
-      "source_sha256": "aa1be43c2542ed06c14d9f19f80fca2a18576b8d52d4307b67cd4d69fab9a6b8",
-      "sha256": "81af8792df49cdc40711c9a3b13489877e87480e65f0696acac8971381bd2aef",
+      "source_sha256": "ad226b629546553a0f10dc66431d15d23edadda85b73697a9eb85596eaed3f22",
+      "sha256": "8cde40df13dd1d019e8b9dc7e47fb1d105d3410b81baaf40c56f5997cbb8790d",
       "width": 340,
-      "height": 267,
-      "frames": 10,
+      "height": 245,
+      "frames": 12,
       "actions": [
         "#act",
         420,
@@ -22,24 +22,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 149,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "1612": {
       "id": "cherry-studio-app.animation.foil-loader",
       "code": "1612",
       "path": "previews/cherry-studio-app/1612.gif",
       "demo": "projects/cherry-studio-app/animations/foil-loader/preview/demo.html",
-      "source_sha256": "fa5c0122e51d24fd9bf150ae59c143592aaf0bc03d6b22a42cfa746d43f620f5",
-      "sha256": "c6e10c1218fb4caead871ea30268b37d38d1903f210a43ef30716c828fb65e2c",
+      "source_sha256": "442c0b4f88128a7d10b27953aacf050fb466113b0cd5dfcb32383008b2cce732",
+      "sha256": "7a416d82c08693d52858f34258499a652d0aea5529550505303cb9c4b37d3f6c",
       "width": 340,
-      "height": 267,
-      "frames": 26,
+      "height": 245,
+      "frames": 19,
       "actions": [
         2400
       ],
@@ -48,23 +48,23 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 149,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "1613": {
       "id": "cherry-studio-app.animation.image-zoom",
       "code": "1613",
       "path": "previews/cherry-studio-app/1613.gif",
       "demo": "projects/cherry-studio-app/animations/image-zoom/preview/demo.html",
-      "source_sha256": "ce3b6aa05d29df997c1c180b9632d448ec95e7b3be8b57d9a78a43b43de278a3",
-      "sha256": "7557c791f1dfbc4060079577b1eeaefd90c0b9435617e62735daa0f9ce9bc760",
+      "source_sha256": "55c6bb61fd54db1834af31f55bc1af55bd11f74b9f60ba4a9fb9ec66b29d5c49",
+      "sha256": "7c03b83e6f9b7f110c6d67ba0326e8f4265b7b48b512ede8e6f2b8bd9b4fcae9",
       "width": 340,
-      "height": 267,
+      "height": 245,
       "frames": 13,
       "actions": [
         "#act",
@@ -77,24 +77,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 149,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "1614": {
       "id": "cherry-studio-app.animation.menu-panel",
       "code": "1614",
       "path": "previews/cherry-studio-app/1614.gif",
       "demo": "projects/cherry-studio-app/components/menu/examples/demo.html",
-      "source_sha256": "9c5b94f18ada48dc34bcbed1ebcc1bce94a717a9c86dbe4fc0513fcff4b97d59",
-      "sha256": "4e53648c53326ec5d3b1b138ad4477ab4036b6d4c80723894dee5b44ff4b2c88",
+      "source_sha256": "49ba0dcc5a1281b09a264d93750053d06fff6b41369a53a0690e972c866f5caa",
+      "sha256": "dafb3170ed3955d263ae20a3335f19c6390d59bd5a9aa38a6b115617df767aec",
       "width": 340,
-      "height": 293,
-      "frames": 14,
+      "height": 290,
+      "frames": 6,
       "actions": [
         "#anchor",
         650,
@@ -106,21 +106,21 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 159,
-        "width": 476,
+        "x": 10,
+        "y": 175,
+        "width": 480,
         "height": 410
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "1615": {
       "id": "cherry-studio-app.animation.native-bottom-sheet",
       "code": "1615",
       "path": "previews/cherry-studio-app/1615.gif",
       "demo": "projects/cherry-studio-app/components/bottom-sheet/examples/demo.html",
-      "source_sha256": "9e7205a2bb3b71a0567e951206e99cf64092f2ab1de15c4a983ede3ddda6de4c",
-      "sha256": "5f5aae0b87c15e61d1cea8d2add997571d53e755c95615834698fac188c059a7",
+      "source_sha256": "ac7e542547b94b52fe1514fc55370b881bef1d082e5c3ec255b356a4afa4da1e",
+      "sha256": "c2c84c808d674f93c9e7efa8f4f245401e10d2ef50a7d9cce117debeb02851be",
       "width": 340,
       "height": 360,
       "frames": 14,
@@ -143,18 +143,18 @@
         "height": 530
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "1616": {
       "id": "cherry-studio-app.animation.rotating-text",
       "code": "1616",
       "path": "previews/cherry-studio-app/1616.gif",
       "demo": "projects/cherry-studio-app/animations/rotating-text/preview/demo.html",
-      "source_sha256": "3eaec572efd8845dff0a28952f7dd957767ecaf07d3a8a8db734d339d7fa891c",
-      "sha256": "6afa2d75b59b69197de81d7f17f58759b2f2b7ed320bb9f1dfa704e1e65fcc78",
+      "source_sha256": "07daea38c9ab7f76cf8da96af3016c22a05b82d630e6e89132b3613b5a18edae",
+      "sha256": "7f9424bd70aca0ee567a437e5478ffd55d3513ba362236af99f5a03f71802d06",
       "width": 340,
-      "height": 267,
-      "frames": 27,
+      "height": 245,
+      "frames": 26,
       "actions": [
         "#act",
         600,
@@ -166,24 +166,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 149,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "1617": {
       "id": "cherry-studio-app.animation.icon-swap",
       "code": "1617",
       "path": "previews/cherry-studio-app/1617.gif",
       "demo": "projects/cherry-studio-app/animations/icon-swap/preview/demo.html",
-      "source_sha256": "a13fae2fc2fa17b34afca63eeb73d5f59c304af9c0969ac229635936de262a47",
-      "sha256": "ca071df2568092c2d241770304c557f01ed16421a84b86e0339d53205f1566f7",
+      "source_sha256": "e55c13a9e91a446e6b35aad25d3d64400f446adc2a71cd7d02d490d879e83e18",
+      "sha256": "b83a4379b66f7dc162f278b917653e53a428e043a9517a0a0cd56674f817b1bb",
       "width": 340,
-      "height": 267,
-      "frames": 26,
+      "height": 245,
+      "frames": 27,
       "actions": [
         "#act",
         710,
@@ -195,24 +195,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 149,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "1618": {
       "id": "cherry-studio-app.animation.avatar-quota",
       "code": "1618",
       "path": "previews/cherry-studio-app/1618.gif",
       "demo": "projects/cherry-studio-app/animations/avatar-quota/preview/demo.html",
-      "source_sha256": "c9277af99be978f6e07926d345d9849e9afbb3748598492a9d7668bb9ced70c8",
-      "sha256": "cd88caac1e3cf38ae1fc504e7c9ca7ce213b71b661eee972bfe36c4cc04874aa",
+      "source_sha256": "c57aa751ce20050cbe26332879b4f81a1d32ee11e399f140a0e017dd43314a94",
+      "sha256": "06b02d78df1f97a546704aac99ca9c053414895aa35219ca046d67cd1bec53a9",
       "width": 340,
-      "height": 267,
-      "frames": 19,
+      "height": 245,
+      "frames": 16,
       "actions": [
         "#act",
         1470,
@@ -224,21 +224,21 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 159,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "2611": {
       "id": "mihon.animation.adaptive-sheet",
       "code": "2611",
       "path": "previews/mihon/2611.gif",
       "demo": "projects/mihon/components/adaptive-sheet/examples/demo.html",
-      "source_sha256": "40c8165195065b96003b0f79311088af21fc883bb1c062a2525aaf396c7c1e2e",
-      "sha256": "53fee38e734f8419705262a61225dcfb8ee7de1c77a7cf60b318f028352254fd",
+      "source_sha256": "8d889bdf623d3b7992ef2a787e70389c77ae4aa85aea76e7711e50ba059dd4b2",
+      "sha256": "4d73c569fb57cd26e7da853b5ef77098daea25665f16480ee27505fe32e8fee2",
       "width": 340,
       "height": 360,
       "frames": 19,
@@ -259,18 +259,18 @@
         "height": 530
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "2612": {
       "id": "mihon.animation.button-elevation",
       "code": "2612",
       "path": "previews/mihon/2612.gif",
       "demo": "projects/mihon/animations/button-elevation/preview/demo.html",
-      "source_sha256": "5bd4a207641f91222f096538449be6dfb7013396bbda265553dc596562183a91",
-      "sha256": "8b6d5f9872af5ac6d5e2a212a954305113664acc7bf467b1789ca7bbdbc55343",
+      "source_sha256": "76d49edefee82fb0a7d572b801340789bfdca20d770bdcb18ed2604fc4c6dc60",
+      "sha256": "3f5aae55d7ba3f7c44a81b04ed7a02c7ff626e699b13bcf80cad17e50f2e337c",
       "width": 340,
-      "height": 267,
-      "frames": 9,
+      "height": 245,
+      "frames": 8,
       "actions": [
         "#act",
         550,
@@ -282,23 +282,23 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 149,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "2613": {
       "id": "mihon.animation.combined-progress",
       "code": "2613",
       "path": "previews/mihon/2613.gif",
       "demo": "projects/mihon/components/combined-progress/examples/demo.html",
-      "source_sha256": "e6089f28a3c8b9a0e212a6d20cbcc8ff82885f1df863a9c23dd3e08f3611afc7",
-      "sha256": "0fae560876e1045238216d427b80852d2805c001961a79acfcf1d521881d9d07",
+      "source_sha256": "52cf283b92d919ea464b53b5b750666e2b5b647aad39e958ff28917c58192ba0",
+      "sha256": "c4ca2ae438fbd6aaad44697219f4e39e52a0871296d4395ca4498208b1d97843",
       "width": 340,
-      "height": 267,
+      "height": 245,
       "frames": 22,
       "actions": [
         2000
@@ -308,24 +308,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 177,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 207,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "2614": {
       "id": "mihon.animation.fast-scroller",
       "code": "2614",
       "path": "previews/mihon/2614.gif",
       "demo": "projects/mihon/animations/fast-scroller/preview/demo.html",
-      "source_sha256": "dd4fe4a8c1854435bcfd8ec2cfb2b6d000619617dad516f49e0e30427fe0f52d",
-      "sha256": "189985b6d4188461c5b738b47404dd3de2c94adedc9969137f9123820fd826fc",
+      "source_sha256": "020c4e9267e681b3684b5869795efe7b7c965bc6b16520b0c8e1ec0411bb0190",
+      "sha256": "8cf1b3a0b03314544b6916a2b6614dcb58ebcd044fe3a61f695fe4462a6cd3e8",
       "width": 340,
-      "height": 267,
-      "frames": 5,
+      "height": 245,
+      "frames": 3,
       "actions": [
         "#act",
         440,
@@ -337,24 +337,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 149,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "2615": {
       "id": "mihon.animation.reader-bars",
       "code": "2615",
       "path": "previews/mihon/2615.gif",
       "demo": "projects/mihon/animations/reader-bars/preview/demo.html",
-      "source_sha256": "2b13e9ca1ddfb6abf0d4926392685e9a0ea5435e947e4f2865e424811ffb9237",
-      "sha256": "827c2c51fc9754e761ea9e6606baed73026b41e8f2888e9068106003d2b3af2a",
+      "source_sha256": "7fea57af2cdbd8ebb4cbf2a5ab4baa4c136f82f1643d8f7346723b5a2668a3be",
+      "sha256": "1713d21dfcac002967b0b66a4ac3dfb7dca90ab458cd9f2f02f170067eb3d376",
       "width": 340,
-      "height": 267,
-      "frames": 15,
+      "height": 245,
+      "frames": 11,
       "actions": [
         "#act",
         650,
@@ -366,24 +366,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 148,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "2616": {
       "id": "mihon.animation.shared-axis-navigation",
       "code": "2616",
       "path": "previews/mihon/2616.gif",
       "demo": "projects/mihon/animations/shared-axis-navigation/preview/demo.html",
-      "source_sha256": "8e6855602a23e02e7a6d24d65d095b1bf601af4df7859259bb3358bdbfc75c46",
-      "sha256": "c05053cf6f7fef1b3dfcc237ede4905a8da8a61ff17f268b91290f47261b8532",
+      "source_sha256": "5280a2d508acd7ffbf0f0a4694b19f76510f8130fb93bd2ee59ae32237b73cfd",
+      "sha256": "ffaefdc5ae0a04b0b047d098c7f7779bf599b093c38aa1b549d824bd8964270f",
       "width": 340,
-      "height": 267,
-      "frames": 12,
+      "height": 245,
+      "frames": 14,
       "actions": [
         "#act",
         620,
@@ -395,24 +395,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 149,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "2617": {
       "id": "mihon.animation.predictive-back",
       "code": "2617",
       "path": "previews/mihon/2617.gif",
       "demo": "projects/mihon/animations/predictive-back/preview/demo.html",
-      "source_sha256": "48ae196f907344b2fab7d5a6e1f64530897d10e06c5bf559097be1caa9d8ef2d",
-      "sha256": "72f4c108d911d7158018c2e0fff0c585a9b440fccf17eeab986a1586c253bca5",
+      "source_sha256": "cd8ec59624959fa601a0cf5dfe1c9cfc0d9f5b9ab1f931de838cc54db2e99022",
+      "sha256": "91c9810ccba1f2cc560d830486badd2273e7030af25d1dd3a616b47794d202e1",
       "width": 340,
-      "height": 267,
-      "frames": 28,
+      "height": 245,
+      "frames": 25,
       "actions": [
         "#abort",
         925,
@@ -424,24 +424,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 159,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "2618": {
       "id": "mihon.animation.notes-reflow",
       "code": "2618",
       "path": "previews/mihon/2618.gif",
       "demo": "projects/mihon/animations/notes-reflow/preview/demo.html",
-      "source_sha256": "ec6734d02d7502b0590c65446c85b4381a5ae2fab70f2b1c57291c74ace196c6",
-      "sha256": "3873b1faee20d31a2bb14689560695224f9f0c13b51aade365cebdeba07a7b04",
+      "source_sha256": "d27d0333c08ed2b2e8b60872091dc26d5737fe34de1fa11bb3110e1b192cb41d",
+      "sha256": "f43c71cc548ac9846aa0071021094a4fa31bcfb4f331a9e9fb47abb76a971a26",
       "width": 340,
-      "height": 267,
-      "frames": 19,
+      "height": 245,
+      "frames": 23,
       "actions": [
         "#act",
         825,
@@ -453,24 +453,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 149,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "3611": {
       "id": "cherry-studio.animation.composer-dock",
       "code": "3611",
       "path": "previews/cherry-studio/3611.gif",
       "demo": "projects/cherry-studio/animations/composer-dock/preview/demo.html",
-      "source_sha256": "98012e372caf01ab92b85b707a6e4d6b37594f54a6fa34b8457ca47842298d18",
-      "sha256": "3e20dd80e7eaf975f9f0d92bed12183f3f0a5b74211103b872750c25cc5b28ec",
+      "source_sha256": "eda8f281d6e0e312fcbe0df56399153950702eb8f035a76a253be5e26117da35",
+      "sha256": "b97c94df447facfe0be421c6a3040e64fd0dffec5273a0ca3cd4a9e084d4bdb8",
       "width": 340,
-      "height": 267,
-      "frames": 7,
+      "height": 245,
+      "frames": 4,
       "actions": [
         "#act",
         480
@@ -480,24 +480,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 149,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "3612": {
       "id": "cherry-studio.animation.dialog",
       "code": "3612",
       "path": "previews/cherry-studio/3612.gif",
       "demo": "projects/cherry-studio/components/dialog/examples/demo.html",
-      "source_sha256": "38e7e7c673c0cef27034812ee7ccf4b124f682de7c8ea674cf1ada01f4476b5b",
-      "sha256": "9fc0096e9eece7768f477e80e33eebf49923801ef48b7d17a89637c8558ad459",
+      "source_sha256": "0bb4e4d415637b69a4b52e2ea18f2a377b513ccd6d21f7c888c2d70a58f19503",
+      "sha256": "cfc8788c2696d0f1323ddc514730344d3f333fd57a709126974f9bf8d9538f87",
       "width": 340,
       "height": 245,
-      "frames": 8,
+      "frames": 13,
       "actions": [
         "#open",
         700,
@@ -515,18 +515,18 @@
         "height": 360
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "3613": {
       "id": "cherry-studio.animation.heatmap-entry",
       "code": "3613",
       "path": "previews/cherry-studio/3613.gif",
       "demo": "projects/cherry-studio/animations/heatmap-entry/preview/demo.html",
-      "source_sha256": "a0782ca1041c7a6ce6c2a0e355c1e13c7d98c6f6a4df1d106c7292d96cbc70ab",
-      "sha256": "5eb992fb0d240dcb2c1f27a78d2b95abea52eeb3b4392edb69d6bc5765a3f2f4",
+      "source_sha256": "20da5ebc20a17a124b25e7c9e145b2b5ccfc6c1324579f576e99cab67b4eae63",
+      "sha256": "1eb67e0e9ae28cf0d9f1c8c9e17ca429f55ba25140c6e05d4c7da647490cb41e",
       "width": 340,
-      "height": 267,
-      "frames": 8,
+      "height": 249,
+      "frames": 12,
       "actions": [
         "#act",
         610
@@ -536,24 +536,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 149,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 179,
+        "width": 480,
+        "height": 351
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "3614": {
       "id": "cherry-studio.animation.resource-pane",
       "code": "3614",
       "path": "previews/cherry-studio/3614.gif",
       "demo": "projects/cherry-studio/components/resource-pane/examples/demo.html",
-      "source_sha256": "763330cc491e0121304c350924e01421525ff8141ba71f03514df897073dde6f",
-      "sha256": "96b292375d2634f6771451aa247035ceedf88d309b57291cf438c53dda2394b2",
+      "source_sha256": "5acbee0e8a613e63d86905666dee0d3d818539cb88df27fc28c4ba86058fa8b4",
+      "sha256": "b86ece4d73711095e5a0b2e99cf3cdd26fc29a1c070cc646c3ea573609927e3a",
       "width": 340,
-      "height": 199,
-      "frames": 12,
+      "height": 196,
+      "frames": 13,
       "actions": [
         "#toggle",
         630,
@@ -565,24 +565,24 @@
         "height": 720
       },
       "clip": {
-        "x": 20,
+        "x": 16,
         "y": 156,
-        "width": 630,
+        "width": 638,
         "height": 368
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "3615": {
       "id": "cherry-studio.animation.selector-shell",
       "code": "3615",
       "path": "previews/cherry-studio/3615.gif",
       "demo": "projects/cherry-studio/animations/selector-shell/preview/demo.html",
-      "source_sha256": "a8e0d912738d8f5dfa8c2472f07d62da00353a194d4b4b76da97b499f4c3e183",
-      "sha256": "d9c610ede0db50594aa25d009f26e2cc80b2acc31d705590e9d7c756db4fd0b5",
+      "source_sha256": "f488e93fa44fa22637686dfd301fd75274f94b4af032e8cd2600b0b9882b32ef",
+      "sha256": "c9c6378dce6b31ab45ac7579a205b66c9b488089d929039d4fc2d4b61bf5e501",
       "width": 340,
-      "height": 267,
-      "frames": 5,
+      "height": 245,
+      "frames": 10,
       "actions": [
         "#act",
         620,
@@ -594,23 +594,23 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 148,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "3616": {
       "id": "cherry-studio.animation.smooth-scroll",
       "code": "3616",
       "path": "previews/cherry-studio/3616.gif",
       "demo": "projects/cherry-studio/animations/smooth-scroll/preview/demo.html",
-      "source_sha256": "7a60727643bf8de26ac16330342cf5aa1464229b9b1c69a2f69e125898df1292",
-      "sha256": "77e4c0fa67bd9fde2758cc1ddf74fe6f454dbb368409af73bc66f722bf5cc9f3",
+      "source_sha256": "cd0b7c19ac8749010ca24b8896f90218323be21c7d30dd726a39c6b5545ee9ed",
+      "sha256": "91605d0ef144649a9b9627785b69cd49d9d8c8f2a79e072ea8b1dbdd77003bc4",
       "width": 340,
-      "height": 267,
+      "height": 245,
       "frames": 9,
       "actions": [
         "#act",
@@ -623,24 +623,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 149,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "3617": {
       "id": "cherry-studio.animation.text-shimmer",
       "code": "3617",
       "path": "previews/cherry-studio/3617.gif",
       "demo": "projects/cherry-studio/animations/text-shimmer/preview/demo.html",
-      "source_sha256": "790c07ec496681ae02cf03d25e520d6f3d29f4351c7b6b3aacaafe8c146f3fc1",
-      "sha256": "946c51b27398adaecadca2289d4c79d9a48da4df6a5d561739513a4d02d3109c",
+      "source_sha256": "7a42dfac8e6402b9e2b22c9210aa9a92d64b7721a1f70072534a225b5cd2b525",
+      "sha256": "e4cab5d3920dc5ff4a2485208ca149c8914fe6e7c80fcb81bf1e0657b1d2636f",
       "width": 340,
-      "height": 267,
-      "frames": 17,
+      "height": 245,
+      "frames": 16,
       "actions": [
         3000
       ],
@@ -649,23 +649,23 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 149,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "3618": {
       "id": "cherry-studio.animation.search-reveal",
       "code": "3618",
       "path": "previews/cherry-studio/3618.gif",
       "demo": "projects/cherry-studio/animations/search-reveal/preview/demo.html",
-      "source_sha256": "3830dd1774084720418ce97403541cdf3abb62eaf612aba1fec375144192b5e0",
-      "sha256": "771731da9a854f707013b215798324d0936cbff369cd314611c6de48600a955f",
+      "source_sha256": "9bf53ff0a00e67f3f64bba0d21d8e3d4f69158dc13d87fcf6b5ea0c524d660d6",
+      "sha256": "765f97f482df210a1676b95c3810065183a7a831ee939ece2cf7c75e8126a5e0",
       "width": 340,
-      "height": 267,
+      "height": 245,
       "frames": 19,
       "actions": [
         "#act",
@@ -678,24 +678,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 159,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "4611": {
       "id": "droiddeck.animation.button-press",
       "code": "4611",
       "path": "previews/droiddeck/4611.gif",
       "demo": "projects/droiddeck/components/primary-button/examples/demo.html",
-      "source_sha256": "9c94a6848c76a3618fef0cd351b6c4bce4af21c7db842d9a272b5ce439c5d0f1",
-      "sha256": "6caefbaa8b1d70276926e26cd5bd812a86b75c8b4766a660ed46773bcca24c94",
+      "source_sha256": "6934c5e31f374cd34537d8c86654613f963c88f26f0804e88139c452c78117cd",
+      "sha256": "4ac0e310ec8d9ef6976e3c7b6da386321c1695608d40ebc5ece69241bedce2f6",
       "width": 340,
-      "height": 267,
-      "frames": 9,
+      "height": 245,
+      "frames": 8,
       "actions": [
         "down:#play",
         400,
@@ -707,24 +707,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 148,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 176,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "4612": {
       "id": "droiddeck.animation.chip-glide",
       "code": "4612",
       "path": "previews/droiddeck/4612.gif",
       "demo": "projects/droiddeck/animations/chip-glide/preview/demo.html",
-      "source_sha256": "66b1e32863b19fab21f6cdca9c503580deef449a3d869fb120753029110de77e",
-      "sha256": "89279ec15eb3ff79780dfd1193b6d6277f1049141025c0516bc4f342cb57b3d3",
+      "source_sha256": "af66bf2ed6021dddd51237085e074f672cdaa818c4b2879719f697de74e274eb",
+      "sha256": "a110075962971d7d1b5f185ed9b4cb5407484010a860acf79e948a6da0bb1bfa",
       "width": 340,
-      "height": 267,
-      "frames": 27,
+      "height": 245,
+      "frames": 25,
       "actions": [
         "#act",
         650,
@@ -738,24 +738,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 149,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "4613": {
       "id": "droiddeck.animation.focus-glide",
       "code": "4613",
       "path": "previews/droiddeck/4613.gif",
       "demo": "projects/droiddeck/components/focus-host/examples/demo.html",
-      "source_sha256": "da30d909869b5a974b98196531b8fa74fae702b39e11534bb2d3d7f637473935",
-      "sha256": "bca33bd55bfabfd2c0f06f4b69c4bb6456380109416fa00019d17c9c1de334f4",
+      "source_sha256": "ec9d3e486edb2bd53c66e78d42bf8d2137dcd4a55ec2c19feb1e89e4d21002c2",
+      "sha256": "2c07fcc47919a3dda6f9677adcc730f765e80c088e6e015146acbb540b4889c1",
       "width": 340,
-      "height": 267,
-      "frames": 18,
+      "height": 245,
+      "frames": 15,
       "actions": [
         "focus:#grid button:nth-child(2)",
         590,
@@ -769,24 +769,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 166,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "4614": {
       "id": "droiddeck.animation.inner-gamer",
       "code": "4614",
       "path": "previews/droiddeck/4614.gif",
       "demo": "projects/droiddeck/animations/inner-gamer/preview/demo.html",
-      "source_sha256": "c2a0a7bfa4626e42cd92efadc8b8f7512138b55b3ca359890c8ac462784f6e4f",
-      "sha256": "1026498c4e1a24b96086247e3e0d12ebc956b85eeac3462af64740e55de8d6ed",
+      "source_sha256": "32ae156e1df11924e1746e59175fa4dbdcbf8342ece73fb943e275e884045fc2",
+      "sha256": "c1a09c79c69a7f86a93afe2072d51410cf009ece75f89b4af9304d3af4c9a3ac",
       "width": 340,
-      "height": 267,
-      "frames": 34,
+      "height": 245,
+      "frames": 33,
       "actions": [
         3150
       ],
@@ -795,24 +795,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 149,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 192,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "4615": {
       "id": "droiddeck.animation.launch-flood",
       "code": "4615",
       "path": "previews/droiddeck/4615.gif",
       "demo": "projects/droiddeck/animations/launch-flood/preview/demo.html",
-      "source_sha256": "a84e80c4f89c05e77b25d1d5b94ed7fd02e3a0b67d6e1e2ef6c691df530fee9d",
-      "sha256": "1b8b32ee05be5d047e248c92efc974efdb579f4bf11a231f2e84471dea942f2f",
+      "source_sha256": "554a71c1cdd091d79b7ee08f8e295fbca8637896a0cc6022852a012c29de2fe3",
+      "sha256": "5031fd55141b29d35f3f5f30be2a795674a8a6aa1a23d7e5643cf158ece5a578",
       "width": 340,
-      "height": 267,
-      "frames": 8,
+      "height": 245,
+      "frames": 6,
       "actions": [
         "#act",
         720
@@ -822,24 +822,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 159,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "4616": {
       "id": "droiddeck.animation.lift-sheet",
       "code": "4616",
       "path": "previews/droiddeck/4616.gif",
       "demo": "projects/droiddeck/components/lift-hero/examples/demo.html",
-      "source_sha256": "a6a65cb6670753450ce01b82b910f63b655a0237a7529985fdde2034dd5d6008",
-      "sha256": "ba171b550f04e6785902b59626b004bfa346b81ca32b03a9c1cb40ee57728696",
+      "source_sha256": "2d86f917d91d195aefeafc8b724dab3a8473bbf26bc40652a5bf748e5de97363",
+      "sha256": "624dfe24e7429673987203a9bcf3bcf955dd6e771946fbac971084b7cf287500",
       "width": 340,
-      "height": 302,
-      "frames": 26,
+      "height": 300,
+      "frames": 17,
       "actions": [
         "#handle",
         1160,
@@ -851,24 +851,24 @@
         "height": 720
       },
       "clip": {
-        "x": 25,
-        "y": 164,
-        "width": 450,
+        "x": 23,
+        "y": 180,
+        "width": 454,
         "height": 400
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "4617": {
       "id": "droiddeck.animation.logo-throbber",
       "code": "4617",
       "path": "previews/droiddeck/4617.gif",
       "demo": "projects/droiddeck/animations/logo-throbber/preview/demo.html",
-      "source_sha256": "506a50510564e17b0d904015dd7f7912970e46ffb9dc5fc0f8535adba4c08f7a",
-      "sha256": "db545a83120dc3d50cd3e6345f9d2001d0190e9dbe1bdd5f70faed33d921cc2a",
+      "source_sha256": "50923dd1ec9aeb86f33683c267ff5976749aff020df831fab8dac0d6193a0ea3",
+      "sha256": "59c19a64d4496b9c72a33a016988eed7cd09910a858ecf4a77ddade13d19a58c",
       "width": 340,
-      "height": 267,
-      "frames": 12,
+      "height": 245,
+      "frames": 19,
       "actions": [
         1900
       ],
@@ -877,24 +877,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 149,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "4618": {
       "id": "droiddeck.animation.page-flood",
       "code": "4618",
       "path": "previews/droiddeck/4618.gif",
       "demo": "projects/droiddeck/components/card-detail-host/examples/demo.html",
-      "source_sha256": "9f39fe3daae9cd9eedd05ff98f626c02d9963b90997cd7e2180989fc2aa3f51f",
-      "sha256": "9835ac077d14c0140f91679fd34c316349f16d5f07adcb9c5a22669bb782b971",
+      "source_sha256": "f5ddf4262ee8c395303884ab5d80e2ee400a8c13a54f2eadc7eb7a2989f73c25",
+      "sha256": "89f8d14f8a82f1dad125a74181f01bff70de7661d07fc209c14babc8113e7a4c",
       "width": 340,
-      "height": 267,
-      "frames": 22,
+      "height": 245,
+      "frames": 9,
       "actions": [
         "#tiles button:first-child",
         980,
@@ -906,23 +906,23 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 187,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 207,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "4619": {
       "id": "droiddeck.animation.session-activity",
       "code": "4619",
       "path": "previews/droiddeck/4619.gif",
       "demo": "projects/droiddeck/animations/session-activity/preview/demo.html",
-      "source_sha256": "0683f88130c430a608b81d087fbde0e1225c48f5549172e1c15cf2203f1b09db",
-      "sha256": "ca3be4afdac136489e3c763189b6fc2f427623caf0e22985ad9d76067e4d6f5e",
+      "source_sha256": "a387b37fc5bcb0ba276e7177eb06fa1871a7bfb4b540ee446a051bc2bf2d6320",
+      "sha256": "5ee3adf0be0386153c5aafbddf5941aff5c08aade5fba30504db9e9a971a5d4a",
       "width": 340,
-      "height": 267,
+      "height": 245,
       "frames": 16,
       "actions": [
         "#act",
@@ -935,24 +935,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 149,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "4620": {
       "id": "droiddeck.animation.step-out",
       "code": "4620",
       "path": "previews/droiddeck/4620.gif",
       "demo": "projects/droiddeck/animations/step-out/preview/demo.html",
-      "source_sha256": "3689db9d08636c2477da5e64bdbd2e88c8f1b7a836f488dd823a6ae8a66d8b9c",
-      "sha256": "3905874cc6478cb0aec310ced1edcde3fcc478a193f9256a59cf4ec24fbaca12",
+      "source_sha256": "4d25b2a0cf7992df38aca6c18a2d9068bb3094b8799e66b10aa9326f205d1325",
+      "sha256": "02707f8de4cf3e2536435c05edafbdc6a9ca69253f2019625922ba8dfe79b489",
       "width": 340,
-      "height": 267,
-      "frames": 23,
+      "height": 245,
+      "frames": 15,
       "actions": [
         "#act",
         1150,
@@ -964,13 +964,13 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 159,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "5611": {
       "id": "smooth-option-switcher.animation.billing-glide",
@@ -978,10 +978,10 @@
       "path": "previews/smooth-option-switcher/5611.gif",
       "demo": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
       "source_sha256": "43c6a03662ca16dc342d888fddce3df70b87a11860727561ba6787760da2704a",
-      "sha256": "b77ec49f0f5232793922111b38dd7e3b1863ad2a7d84a87444e966369cff33ff",
+      "sha256": "444d47320a9aa56b88504f3e4ae2ccc565fdaa8087876b06e85b0895729414f8",
       "width": 340,
       "height": 65,
-      "frames": 23,
+      "frames": 24,
       "actions": [
         ".period label:last-child",
         650,
@@ -999,7 +999,7 @@
         "height": 82
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "5612": {
       "id": "smooth-option-switcher.animation.primary-glide",
@@ -1007,10 +1007,10 @@
       "path": "previews/smooth-option-switcher/5612.gif",
       "demo": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
       "source_sha256": "43c6a03662ca16dc342d888fddce3df70b87a11860727561ba6787760da2704a",
-      "sha256": "3a2b1edabbefae176772c65c58f8cff0ca97293a06f98812380b14a99f313f54",
+      "sha256": "18fb667080fddf3be5691cea1968a01fccaaef70fe988fcc8fa8ff6275dd304c",
       "width": 340,
       "height": 65,
-      "frames": 24,
+      "frames": 17,
       "actions": [
         ".plus",
         760,
@@ -1028,7 +1028,7 @@
         "height": 82
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "5613": {
       "id": "smooth-option-switcher.animation.submenu-expand",
@@ -1036,10 +1036,10 @@
       "path": "previews/smooth-option-switcher/5613.gif",
       "demo": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
       "source_sha256": "43c6a03662ca16dc342d888fddce3df70b87a11860727561ba6787760da2704a",
-      "sha256": "e60dd551e06739b29a1a504f2fffda74a01448a477b0831f8e17e1806d7a265b",
+      "sha256": "e8ea0238a525de624eaa90fc36be2cefffc88b0c5823460cf3395fa757c85d6c",
       "width": 340,
       "height": 65,
-      "frames": 31,
+      "frames": 37,
       "actions": [
         ".plus",
         650,
@@ -1059,18 +1059,18 @@
         "height": 82
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "6611": {
       "id": "lilt.animation.busy-result",
       "code": "6611",
       "path": "previews/lilt/6611.gif",
       "demo": "projects/lilt/components/button/examples/demo.html",
-      "source_sha256": "1635cf30adfd06a555c3762e3d64fe02a05b638d909b764dd391da3d238facf5",
-      "sha256": "1469e34fa8b5ab2fd503b1fd7ce7bcdc0c4807282876817ddacb19cc2452074d",
+      "source_sha256": "6508e44cf508c53dce1047c41d1246b3ca24161b7455a5c77a9f2a9d02b0f421",
+      "sha256": "c31fc12dca751c74d23b7c174cd76c42fafbb455aef457f72079ac5dd739c3a4",
       "width": 340,
-      "height": 199,
-      "frames": 26,
+      "height": 201,
+      "frames": 11,
       "actions": [
         "#hold",
         "#fail",
@@ -1084,24 +1084,24 @@
         "height": 720
       },
       "clip": {
-        "x": 25,
-        "y": 212,
-        "width": 450,
-        "height": 263
+        "x": 23,
+        "y": 221,
+        "width": 454,
+        "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "6612": {
       "id": "lilt.animation.chip-fill",
       "code": "6612",
       "path": "previews/lilt/6612.gif",
       "demo": "projects/lilt/components/choice/examples/demo.html",
-      "source_sha256": "8090e8aa3122365d552f055922f185f80b7fa00b06f6022a648c5121b8410b04",
-      "sha256": "9f1c59f19aa232d0fb5b38dd8ef7a6a875f45c865c729acc4271fc4225893edd",
+      "source_sha256": "083727734d24dcf3bc88d839c472feb5558a467b684daa74448071f1d053b9b9",
+      "sha256": "9f3c0e9653ec828d390c7d90d2aadd1b084d6ac8a7d74ab80db5d1bf3e5f8864",
       "width": 340,
-      "height": 199,
-      "frames": 34,
+      "height": 201,
+      "frames": 32,
       "actions": [
         "#chips button:nth-child(2)",
         520,
@@ -1115,24 +1115,24 @@
         "height": 720
       },
       "clip": {
-        "x": 25,
-        "y": 223,
-        "width": 450,
-        "height": 263
+        "x": 23,
+        "y": 239,
+        "width": 454,
+        "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "6613": {
       "id": "lilt.animation.cursor-glide",
       "code": "6613",
       "path": "previews/lilt/6613.gif",
       "demo": "projects/lilt/components/list/examples/demo.html",
-      "source_sha256": "ff550ff9c443b5f18804abc4f48fa765038c5408cb516ee54862c6bf1e711c22",
-      "sha256": "575908d4dce3808f27c232319bdf132c7076eb4208da25c5e79e0db8170022af",
+      "source_sha256": "a1729153a7a32765b8cba516893c7525c35c10b1e92a63fcd4038762e677d51c",
+      "sha256": "02aef61bd7981b7d5c6b8302907c0d7d1c2fd5b7503eb7f0df77e962ddcf8eed",
       "width": 340,
-      "height": 199,
-      "frames": 23,
+      "height": 201,
+      "frames": 13,
       "actions": [
         "#down",
         380,
@@ -1148,24 +1148,24 @@
         "height": 720
       },
       "clip": {
-        "x": 25,
-        "y": 215,
-        "width": 450,
-        "height": 263
+        "x": 23,
+        "y": 221,
+        "width": 454,
+        "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "6614": {
       "id": "lilt.animation.cursor-press",
       "code": "6614",
       "path": "previews/lilt/6614.gif",
       "demo": "projects/lilt/components/button/examples/demo.html",
-      "source_sha256": "1635cf30adfd06a555c3762e3d64fe02a05b638d909b764dd391da3d238facf5",
-      "sha256": "af95a41240209b9557dd88368668f510b5b8346dcb553e81dd27bd4bbbeeeddc",
+      "source_sha256": "6508e44cf508c53dce1047c41d1246b3ca24161b7455a5c77a9f2a9d02b0f421",
+      "sha256": "d469f76735374642e91f28c55c75acd34adc883c7a3ea6c9e8436d1a7e4de93b",
       "width": 340,
-      "height": 199,
-      "frames": 12,
+      "height": 201,
+      "frames": 15,
       "actions": [
         "#hold",
         "down:#save",
@@ -1179,24 +1179,24 @@
         "height": 720
       },
       "clip": {
-        "x": 25,
-        "y": 212,
-        "width": 450,
-        "height": 263
+        "x": 23,
+        "y": 221,
+        "width": 454,
+        "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "6615": {
       "id": "lilt.animation.dialog-drop",
       "code": "6615",
       "path": "previews/lilt/6615.gif",
       "demo": "projects/lilt/components/dialog/examples/demo.html",
-      "source_sha256": "671cc341278c3e710714e6de8819db137c0be53b23ec531b1c8ee6e79ae91e11",
-      "sha256": "26ae44257c2437be04f189697286e3961a5361420eec5d9dda6922b26956631d",
+      "source_sha256": "0ef2a4e621a8cd02cfd626b624ab51dccc2bdd0e23f848bdeedfeee8fbd62525",
+      "sha256": "821fa0fb938997ee143aacf62970dd005c0478807193dd7d8275656b235173e6",
       "width": 340,
-      "height": 199,
-      "frames": 21,
+      "height": 201,
+      "frames": 19,
       "actions": [
         "#open",
         740,
@@ -1208,24 +1208,24 @@
         "height": 720
       },
       "clip": {
-        "x": 25,
-        "y": 222,
-        "width": 450,
-        "height": 263
+        "x": 23,
+        "y": 221,
+        "width": 454,
+        "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "6616": {
       "id": "lilt.animation.drag-fling",
       "code": "6616",
       "path": "previews/lilt/6616.gif",
       "demo": "projects/lilt/components/scroll/examples/demo.html",
-      "source_sha256": "7699af0d35495ab35398103113310801b43273a17c6cb7b70c7d526ef97d8f6a",
-      "sha256": "8a17e18802d89857e60d9d9c4e1a77e8e5ba1bfbb37360df8a2ecab2f0dc5e11",
+      "source_sha256": "642be5d60168e2e72ade8692677461474636e22a93d16ac2bbdd07bbf9cdb7af",
+      "sha256": "37987fb841965f87e89aad98f2eeee7cd4539e0024eb4547b05bae21dbd7ac41",
       "width": 340,
-      "height": 199,
-      "frames": 19,
+      "height": 201,
+      "frames": 14,
       "actions": [
         "drag",
         680,
@@ -1237,24 +1237,24 @@
         "height": 720
       },
       "clip": {
-        "x": 25,
-        "y": 205,
-        "width": 450,
-        "height": 263
+        "x": 23,
+        "y": 221,
+        "width": 454,
+        "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "6617": {
       "id": "lilt.animation.drawer-slide",
       "code": "6617",
       "path": "previews/lilt/6617.gif",
       "demo": "projects/lilt/components/drawer/examples/demo.html",
-      "source_sha256": "fac8f63baf70859dccf04c1c29a04e0212d8810a04a80729382b6c02ce1c5c4b",
-      "sha256": "3b27cb7cda7cbd5464334267f84a2caa1faff92164d06ece28b9f45131a39187",
+      "source_sha256": "19590a99d2fb08a823f25266942570c4802c12b13bbf01afab7b22404d2e52f3",
+      "sha256": "b3788793b7f7a6959192d158bedcd54692c789c34f6e53a3f0fd219c615906da",
       "width": 340,
-      "height": 199,
-      "frames": 22,
+      "height": 201,
+      "frames": 18,
       "actions": [
         "#open",
         750,
@@ -1266,24 +1266,24 @@
         "height": 720
       },
       "clip": {
-        "x": 25,
+        "x": 23,
         "y": 214,
-        "width": 450,
-        "height": 263
+        "width": 454,
+        "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "6618": {
       "id": "lilt.animation.hold-confirm",
       "code": "6618",
       "path": "previews/lilt/6618.gif",
       "demo": "projects/lilt/components/button/examples/demo.html",
-      "source_sha256": "1635cf30adfd06a555c3762e3d64fe02a05b638d909b764dd391da3d238facf5",
-      "sha256": "cc70e7713c6841bf53228e11193569a0c60d04d1388c7ed5f770cfd9dd658760",
+      "source_sha256": "6508e44cf508c53dce1047c41d1246b3ca24161b7455a5c77a9f2a9d02b0f421",
+      "sha256": "1a21b7260cb3b98b61461c9da127f4d4f820e6c05e68a53a5c403a97a56f3054",
       "width": 340,
-      "height": 199,
-      "frames": 18,
+      "height": 201,
+      "frames": 15,
       "actions": [
         "down:#save",
         850,
@@ -1295,24 +1295,24 @@
         "height": 720
       },
       "clip": {
-        "x": 25,
-        "y": 212,
-        "width": 450,
-        "height": 263
+        "x": 23,
+        "y": 221,
+        "width": 454,
+        "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "6619": {
       "id": "lilt.animation.mark-fill",
       "code": "6619",
       "path": "previews/lilt/6619.gif",
       "demo": "projects/lilt/components/checkbox/examples/demo.html",
-      "source_sha256": "ee80375568269c6b7665c538fb704709b1160fd48d1ff670690394a481f7e5b8",
-      "sha256": "12cdd8663c94fa5feaffe07269d7478a42d1909451245f59da1e988aec746a36",
+      "source_sha256": "564ccca72293a0868280a0e0d590f7f506514ba96be41b6bed9dc667e1ae57f9",
+      "sha256": "9b2126aff15f817276ac1ee5b7e2dff8d27d1a6bb6ae98c8ae13f121b0fd72cc",
       "width": 340,
-      "height": 199,
-      "frames": 11,
+      "height": 201,
+      "frames": 9,
       "actions": [
         "#marks button",
         630,
@@ -1324,24 +1324,24 @@
         "height": 720
       },
       "clip": {
-        "x": 25,
-        "y": 212,
-        "width": 450,
-        "height": 263
+        "x": 23,
+        "y": 221,
+        "width": 454,
+        "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "6620": {
       "id": "lilt.animation.marquee",
       "code": "6620",
       "path": "previews/lilt/6620.gif",
       "demo": "projects/lilt/components/label/examples/demo.html",
-      "source_sha256": "0c2f6f1571a9cbe0adb4503c5deca77804acf8c394deaf7f37fb950c0baf7f3d",
-      "sha256": "48ecba253956b84af875b7d0be0d2b18402eafc52aa563e34f1544b1cbcf1543",
+      "source_sha256": "7ab62560b1ad40cca6d4f80aa0d8b1b640c4aa05922d2c6c6a8250d33c770132",
+      "sha256": "32693924f4183b13ce8c0808d533b619807a6c0b06ef8d44475feca5924ac697",
       "width": 340,
-      "height": 199,
-      "frames": 29,
+      "height": 201,
+      "frames": 24,
       "actions": [
         "#read",
         5200
@@ -1351,24 +1351,24 @@
         "height": 720
       },
       "clip": {
-        "x": 25,
-        "y": 215,
-        "width": 450,
-        "height": 263
+        "x": 23,
+        "y": 221,
+        "width": 454,
+        "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "6621": {
       "id": "lilt.animation.page-stack",
       "code": "6621",
       "path": "previews/lilt/6621.gif",
       "demo": "projects/lilt/components/list/examples/demo.html",
-      "source_sha256": "ff550ff9c443b5f18804abc4f48fa765038c5408cb516ee54862c6bf1e711c22",
-      "sha256": "8cab72873402e25b6a713364e136e01ba6232934c81a2c322530f80e45be0c22",
+      "source_sha256": "a1729153a7a32765b8cba516893c7525c35c10b1e92a63fcd4038762e677d51c",
+      "sha256": "b939d0ecd073a62cd5fdbbf1279da80dcea46f108f43124f399513cdb9b260f4",
       "width": 340,
-      "height": 199,
-      "frames": 36,
+      "height": 201,
+      "frames": 34,
       "actions": [
         "#enter",
         680,
@@ -1382,24 +1382,24 @@
         "height": 720
       },
       "clip": {
-        "x": 25,
-        "y": 215,
-        "width": 450,
-        "height": 263
+        "x": 23,
+        "y": 221,
+        "width": 454,
+        "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "6622": {
       "id": "lilt.animation.scroll-wave",
       "code": "6622",
       "path": "previews/lilt/6622.gif",
       "demo": "projects/lilt/components/list/examples/demo.html",
-      "source_sha256": "ff550ff9c443b5f18804abc4f48fa765038c5408cb516ee54862c6bf1e711c22",
-      "sha256": "e390c4d2247380eba5f1f63448d64c3d8fbfc882a0410418d5835925e5cffb6d",
+      "source_sha256": "a1729153a7a32765b8cba516893c7525c35c10b1e92a63fcd4038762e677d51c",
+      "sha256": "83481a602d8ae6257f90a70a1244ead52a9cf3017fa006a5023676e64cf73fbd",
       "width": 340,
-      "height": 199,
-      "frames": 35,
+      "height": 201,
+      "frames": 33,
       "actions": [
         "#down",
         140,
@@ -1419,24 +1419,24 @@
         "height": 720
       },
       "clip": {
-        "x": 25,
-        "y": 215,
-        "width": 450,
-        "height": 263
+        "x": 23,
+        "y": 221,
+        "width": 454,
+        "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "6623": {
       "id": "lilt.animation.toast-slide",
       "code": "6623",
       "path": "previews/lilt/6623.gif",
       "demo": "projects/lilt/components/toast/examples/demo.html",
-      "source_sha256": "1e76d96ef735253276f3a4b79146cd9017266c57eba89d5584c5468fc6b9dc23",
-      "sha256": "64181b32e09bc274d03580fb658ed58bdba59e3cfe8749d5f45de8e43706932e",
+      "source_sha256": "6fa93b57caf1014c94473e1c7436da747d5c659206be485e687c258c2f9e4cd4",
+      "sha256": "f13767d7fe79a1003bffe0de6644f727c8c3a4dc77bf680a29523a91f71b336e",
       "width": 340,
-      "height": 199,
-      "frames": 24,
+      "height": 201,
+      "frames": 22,
       "actions": [
         "#choices button:first-child",
         760,
@@ -1448,24 +1448,24 @@
         "height": 720
       },
       "clip": {
-        "x": 25,
-        "y": 223,
-        "width": 450,
-        "height": 263
+        "x": 23,
+        "y": 239,
+        "width": 454,
+        "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "6624": {
       "id": "lilt.animation.cursor-leap",
       "code": "6624",
       "path": "previews/lilt/6624.gif",
       "demo": "projects/lilt/animations/cursor-leap/preview/demo.html",
-      "source_sha256": "d968d161e679d29b4794b6db5015b19b2d7579d40cacf49205d01698cdcc6987",
-      "sha256": "7c5f919daa43e2c33f5c7d75f557091eb729b7929b8d5b8dde4666a28a6e71c0",
+      "source_sha256": "def056381142f76e88cc85272e334848ca856485fb2682b4dfd6566c2ae64630",
+      "sha256": "095611eba2039d39c436378cab51c19329b062769a5a2365bba290b6d34ab73b",
       "width": 340,
-      "height": 199,
-      "frames": 31,
+      "height": 201,
+      "frames": 27,
       "actions": [
         "#act",
         1000,
@@ -1477,24 +1477,24 @@
         "height": 720
       },
       "clip": {
-        "x": 25,
-        "y": 215,
-        "width": 450,
-        "height": 263
+        "x": 23,
+        "y": 221,
+        "width": 454,
+        "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "7611": {
       "id": "uiverse-galaxy.animation.pushable-depth-press",
       "code": "7611",
       "path": "previews/uiverse-galaxy/7611.gif",
       "demo": "projects/uiverse-galaxy/components/pushable-3d-button/examples/demo.html",
-      "source_sha256": "0b6e78283e842b5350ba7a56d77f258b46bedb7133a953f6980b5fe922c24ccc",
-      "sha256": "e2e5e07f5f851c74e554cdcd9ed38f0abcddcfb512237d89299c92bd4a19a148",
+      "source_sha256": "66d0cc72d4796854b77edc1573d653fcac995bbbc1d9268258b206ef9353f7d3",
+      "sha256": "1aaea21e3c847a003fe81203334a0f1f90b4a018dab80e3e10db6adbc07a4dbb",
       "width": 340,
-      "height": 267,
-      "frames": 6,
+      "height": 245,
+      "frames": 15,
       "actions": [
         "#sim",
         950
@@ -1504,24 +1504,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 158,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 186,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "7612": {
       "id": "uiverse-galaxy.animation.bubble-toggle-overshoot",
       "code": "7612",
       "path": "previews/uiverse-galaxy/7612.gif",
       "demo": "projects/uiverse-galaxy/components/bubble-icon-toggle/examples/demo.html",
-      "source_sha256": "9632963347a9a6eac41d21ba8d941dc126b76923ab03249910b370a5aa7c3eee",
-      "sha256": "76e85a6f9860c2d4ae9a63e8585ff2b8d6e6f612bd23db2442ffde4d773618a9",
+      "source_sha256": "c1e6693ebc2ee3b66429ff126c94f4ed59d273e138f16cbbd8b729c1ecf8e8da",
+      "sha256": "e58909d024470b40226d6e218b9a0bc469cc9cb7093f8996bb288922536261fb",
       "width": 340,
-      "height": 267,
-      "frames": 13,
+      "height": 245,
+      "frames": 10,
       "actions": [
         "#flip",
         450,
@@ -1533,23 +1533,23 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 159,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "7613": {
       "id": "uiverse-galaxy.animation.wave-label-underline-reveal",
       "code": "7613",
       "path": "previews/uiverse-galaxy/7613.gif",
       "demo": "projects/uiverse-galaxy/components/wave-label-input/examples/demo.html",
-      "source_sha256": "d816751a73e0b7021c153c78bb4f64cf2f85e3aeba49af98e10f13c0f399ddc5",
-      "sha256": "62797beaffa3d086462a9778b357d0faf34adecb4b0dc9dadcbf450c62d99850",
+      "source_sha256": "4731c18b93a2dd05f19bb8101a4e2b47d33ec8aae2d8e9dc1a7bd89e753f28db",
+      "sha256": "4a291aa11c0ba89ffe6f53aeacb6ce90fa0395dcfdf467013f3c3649ad7d858f",
       "width": 340,
-      "height": 267,
+      "height": 245,
       "frames": 18,
       "actions": [
         "#fill",
@@ -1562,24 +1562,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 159,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "7614": {
       "id": "uiverse-galaxy.animation.card-3d-y-flip",
       "code": "7614",
       "path": "previews/uiverse-galaxy/7614.gif",
       "demo": "projects/uiverse-galaxy/components/flip-3d-card/examples/demo.html",
-      "source_sha256": "c079ab490a2cbe4be4e19a83efb5a5dcd2b7e1f671e557435a3871fe8726072c",
-      "sha256": "9d3ec40b50b1c145a2ff347ace46d0dfc97c2240ea283043d3cba17ae20ee356",
+      "source_sha256": "9fe8117b2eef07b7ac8297bf816d8ace9da095dd2d4c0cbf037a841f12ef05dc",
+      "sha256": "815618f9a81801e45acc0bf56fb24ffc85ddaed77b27fd49fe2f6da35b3972fa",
       "width": 340,
-      "height": 267,
-      "frames": 28,
+      "height": 245,
+      "frames": 19,
       "actions": [
         "#toggle",
         950,
@@ -1591,24 +1591,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 159,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "7615": {
       "id": "uiverse-galaxy.animation.checkbox-stroke-ripple",
       "code": "7615",
       "path": "previews/uiverse-galaxy/7615.gif",
       "demo": "projects/uiverse-galaxy/components/svg-ripple-checkbox/examples/demo.html",
-      "source_sha256": "b68ba5dd3797cf68442a9e69ed567dd91c98eaa2d3885e90979498ce01f562bc",
-      "sha256": "f4a6eef4a0ff30ac82e5bbe2346901123002c8c155f86c8ccd8ecd407db3fe76",
+      "source_sha256": "8b24b2b27e2e6db8ee60a1ec832023076fad670eddab43895b44ad6fe98c3449",
+      "sha256": "d2a553f965ab8451b0662df47e455fca56ee12cd71e565385b62c7aaec3c21e3",
       "width": 340,
-      "height": 267,
-      "frames": 22,
+      "height": 245,
+      "frames": 23,
       "actions": [
         "#toggle",
         1000,
@@ -1620,24 +1620,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 159,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 192,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "7616": {
       "id": "uiverse-galaxy.animation.tooltip-elastic-popup",
       "code": "7616",
       "path": "previews/uiverse-galaxy/7616.gif",
       "demo": "projects/uiverse-galaxy/components/elastic-popup-tooltip/examples/demo.html",
-      "source_sha256": "f2d7c8b4c364139a88c2612d1e5c32d3cb59d18b4329940e63d35061ec0a29bb",
-      "sha256": "4f5a038195765807da184f00496571d1b35bc1a1a0e9a13b49032ebb0db7c1b8",
+      "source_sha256": "f050afd8acd94bbff1c158d3057a04e4fdec18b2dcfa2c1e72777f946e30c8a9",
+      "sha256": "605075b3d3519d3f595efd7fe7ecf8ba316e6d8c1a158783431479d0fc519ae8",
       "width": 340,
-      "height": 267,
-      "frames": 15,
+      "height": 245,
+      "frames": 12,
       "actions": [
         "#pin",
         550,
@@ -1649,24 +1649,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 159,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "7617": {
       "id": "uiverse-galaxy.animation.dual-block-chase-loader",
       "code": "7617",
       "path": "previews/uiverse-galaxy/7617.gif",
       "demo": "projects/uiverse-galaxy/animations/dual-block-chase-loader/preview/demo.html",
-      "source_sha256": "951c64a52d462dcfef19c32f3a5bb717be7408506a45480314b55a86b557cee6",
-      "sha256": "d5f67da70b61d846a5a86084194365984f325519d0d080693cc4e1f16b352f62",
+      "source_sha256": "6b808d785b1808d624d6149982797c247da02512cfcb8e10ea7f8c9d421efa29",
+      "sha256": "d16d90875d7beaa92723e4b0e3e7eb67b2855d18dac0be8745a221172264e930",
       "width": 340,
-      "height": 267,
-      "frames": 24,
+      "height": 245,
+      "frames": 26,
       "actions": [
         2400
       ],
@@ -1675,24 +1675,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 159,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 182,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "8611": {
       "id": "ui-moments.animation.ink-bleed-switch",
       "code": "8611",
       "path": "previews/ui-moments/8611.gif",
       "demo": "projects/ui-moments/components/ink-switch/examples/demo.html",
-      "source_sha256": "838e88ce27324f0777de3d210bead86638c90aa3af9f8251a3c71bbaf4e3290b",
-      "sha256": "0a3241ae9a7013a729e751d70e9794ed7986a2996c0b6a801997b75447b04bd1",
+      "source_sha256": "3db5a9af994cb3d4591dcb4248c1d86d346f3f18ddd6300cadb03f0f8407b24a",
+      "sha256": "00a9087ae423fff786372b7e68f641a08f2b15bc582e9b575c185928bc7ad781",
       "width": 340,
-      "height": 267,
-      "frames": 29,
+      "height": 245,
+      "frames": 28,
       "actions": [
         "#flip",
         720,
@@ -1704,24 +1704,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 159,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 192,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "8612": {
       "id": "ui-moments.animation.detent-spring-dial",
       "code": "8612",
       "path": "previews/ui-moments/8612.gif",
       "demo": "projects/ui-moments/components/detent-dial/examples/demo.html",
-      "source_sha256": "1018d0a0753413c830ae214dcf4ecd4907745e16985a615a8386f84bb99777c7",
-      "sha256": "2e3e3b46e254f49c1f100d7d149b5be3929868b9d42e33257b7ea4e4a887a443",
+      "source_sha256": "70e431f05b8f64a2d5416999129c0e5f63a40f6df41403c75c15911d99ce8238",
+      "sha256": "85ca643de5f8b22e9e9a528e08330fb81da80fcb1eef729394f3233fdc1e68b3",
       "width": 340,
-      "height": 267,
-      "frames": 28,
+      "height": 245,
+      "frames": 12,
       "actions": [
         "#max",
         580,
@@ -1735,23 +1735,23 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 159,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 192,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "8613": {
       "id": "ui-moments.animation.hold-tremble-confirm",
       "code": "8613",
       "path": "previews/ui-moments/8613.gif",
       "demo": "projects/ui-moments/components/hold-confirm/examples/demo.html",
-      "source_sha256": "2a8f80366d67d0f25c27159a7dbbefc9f16bc457a1386908a05ee2319835dc13",
-      "sha256": "b1755b569ff8806d1b020b3f22c2af982dfd5ed98b9cbd4c62e7cf7af52dc714",
+      "source_sha256": "34503957bb0559cf4dad4a6842f883131956aa636ef7d141440d752470115daf",
+      "sha256": "0f8fcaf2f8dd3663e70c31e6dffcba2d13de56c6eaadc785e5e8c4ed86716aad",
       "width": 340,
-      "height": 267,
+      "height": 245,
       "frames": 37,
       "actions": [
         "down:#hold",
@@ -1766,24 +1766,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 159,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 192,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "8614": {
       "id": "ui-moments.animation.odometer-digit-roll",
       "code": "8614",
       "path": "previews/ui-moments/8614.gif",
       "demo": "projects/ui-moments/components/odometer-stepper/examples/demo.html",
-      "source_sha256": "714f3e6eede602d4815e936fb1e566c57218110639d39ef3c847e13ffc43b9ff",
-      "sha256": "d11491423bedff0d928e004ce8ec3a44e01b7764acb4fc3374047ca52014497d",
+      "source_sha256": "6ab2178249601cff6d4606ad4a28af28bc59bb05b32e3082d166b9df93f7cb91",
+      "sha256": "10f3c6e1233db1a8b0695d870dc1c56f58a6cf017c2d13c997b54e2bc550adea",
       "width": 340,
-      "height": 267,
-      "frames": 23,
+      "height": 245,
+      "frames": 19,
       "actions": [
         "#to9",
         160,
@@ -1801,24 +1801,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 159,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 192,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "8615": {
       "id": "ui-moments.animation.jelly-directional-stretch",
       "code": "8615",
       "path": "previews/ui-moments/8615.gif",
       "demo": "projects/ui-moments/animations/jelly-directional-stretch/preview/demo.html",
-      "source_sha256": "9a878cbc5cbbc61bda5d055e2d748d68f8cb9532c92663efc0ce86341ff5bde0",
-      "sha256": "0c81f80d5d9bef9a4369f0ec47a4fc586203e6578760bef28397d3919e417105",
+      "source_sha256": "833bab840489b0c3a8f15511d450fc39c244ede81330c54b0ea2c6b27507f32c",
+      "sha256": "16550c16366420613bd021bfdc8a04ef7669e951d020a042aaebd9316b6eff70",
       "width": 340,
-      "height": 267,
-      "frames": 21,
+      "height": 245,
+      "frames": 20,
       "actions": [
         "#act",
         540,
@@ -1830,23 +1830,23 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 173,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 192,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "8616": {
       "id": "ui-moments.animation.swipe-velocity-confirm",
       "code": "8616",
       "path": "previews/ui-moments/8616.gif",
       "demo": "projects/ui-moments/animations/swipe-velocity-confirm/preview/demo.html",
-      "source_sha256": "2ca89b1b85b3dab5a1d191c551d419129537317f01db16aea01904edc6372f18",
-      "sha256": "cc8f267ba78381e3da695d5e5f2b4fed2557d5122fc668340a73163a8ef4a5da",
+      "source_sha256": "fc15ee4fea8dc1ccfde4a3691233fa57ed8412581e854c19297fee72512966c5",
+      "sha256": "7d99a8e3c2a8b67489da89e240609aaa7af1cf4a86ba02621bcc928e49775210",
       "width": 340,
-      "height": 267,
+      "height": 245,
       "frames": 12,
       "actions": [
         "#act",
@@ -1857,23 +1857,23 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 173,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 192,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "8617": {
       "id": "ui-moments.animation.like-burst-feedback",
       "code": "8617",
       "path": "previews/ui-moments/8617.gif",
       "demo": "projects/ui-moments/animations/like-burst-feedback/preview/demo.html",
-      "source_sha256": "bb82f21ed22ce8622d12bb484f53a28db46ea38e0cd0b28f5e5b44576b96356a",
-      "sha256": "b4e30d32b57843fcc4288efc3d6e2ab1f094efe4616e237ef755762870ded529",
+      "source_sha256": "17d01894e181e3f258e40edf7a55bb1aa9ebed1420b9a429a9672f5339cdcc21",
+      "sha256": "95816089fce29b85b569d0c719b6b936d34d3f5975bc714663484fd4104e3dab",
       "width": 340,
-      "height": 267,
+      "height": 245,
       "frames": 23,
       "actions": [
         "#act",
@@ -1886,24 +1886,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 159,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 192,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "8618": {
       "id": "ui-moments.animation.paper-fold-loader",
       "code": "8618",
       "path": "previews/ui-moments/8618.gif",
       "demo": "projects/ui-moments/animations/paper-fold-loader/preview/demo.html",
-      "source_sha256": "a2b859b1d5ea84b70f6fde145d3312698df8c0331c116d731513e63ff1f09502",
-      "sha256": "830098ca8eceea8f83456797a388496a5ca441f6ebca52ad8900fd8d7ec36248",
+      "source_sha256": "697126e23e637cd40f12ce8ee8b05e48e89fd0b103d21bc7bffbd7d53f7f4776",
+      "sha256": "7fba2b90fee98aaef547cd4e6c6146587919b7b449c196d36caea66340139053",
       "width": 340,
-      "height": 267,
-      "frames": 20,
+      "height": 245,
+      "frames": 6,
       "actions": [
         2400
       ],
@@ -1912,24 +1912,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 159,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 192,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "9311": {
       "id": "ghost-downloader-3.animation.popup-slide-stack",
       "code": "9311",
       "path": "previews/ghost-downloader-3/9311.gif",
       "demo": "projects/ghost-downloader-3/components/acrylic-popup-stack/examples/demo.html",
-      "source_sha256": "cfd244d5c74dd9a340c51b647d1b368ac170c9655f06bb9e358883c557c53d13",
-      "sha256": "b1b9819e202ab640492b00cf6f136edfb0a1c70ca0d9ba02559a4a8cf9c3a870",
+      "source_sha256": "43a1b70483c3fa3aa714ddccd644621821d85b0ce62783cd2f0ee8beeecd754e",
+      "sha256": "d308a44072c591391c9251e09778a4116eb0e125da347f19664287baa3d85b89",
       "width": 340,
-      "height": 236,
-      "frames": 17,
+      "height": 234,
+      "frames": 10,
       "actions": [
         "#add-note",
         520,
@@ -1941,24 +1941,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 195,
-        "width": 476,
+        "x": 10,
+        "y": 200,
+        "width": 480,
         "height": 330
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "9312": {
       "id": "ghost-downloader-3.animation.segmented-progress-easing",
       "code": "9312",
       "path": "previews/ghost-downloader-3/9312.gif",
       "demo": "projects/ghost-downloader-3/components/segmented-progress-bar/examples/demo.html",
-      "source_sha256": "67ceeb3a66bdeef96415673f349c7b9df0c298214ab30f8de4045f14583f4c81",
-      "sha256": "da71f7267c40a1af089bc695af2bcb804c64c4502206f874fb48bca7ff637871",
+      "source_sha256": "4d45f6146cbd2b52d94e4ee52cd3bb66dc857f6140e70393646b9ec43a42ae6a",
+      "sha256": "bc7104a50884c67f2edfa67a9a4e028ae4296f6d7b0e1bfd58fe9c9580f0c998",
       "width": 340,
-      "height": 267,
-      "frames": 15,
+      "height": 245,
+      "frames": 18,
       "actions": [
         "#step",
         420,
@@ -1972,24 +1972,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 172,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 191,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "9313": {
       "id": "ghost-downloader-3.animation.install-button-spinner",
       "code": "9313",
       "path": "previews/ghost-downloader-3/9313.gif",
       "demo": "projects/ghost-downloader-3/animations/install-button-spinner/preview/demo.html",
-      "source_sha256": "7283829871f683f2fe8f7c6f7986b743841d7a57f59435efb3723ebc4347b3f0",
-      "sha256": "a626992bdabd50104a2c539cb7b547d10eae27de75f3374403902837af2c3866",
+      "source_sha256": "180bca002b61f492a990637be268729a82ce071fc93d443470f4e1e4ff6495f5",
+      "sha256": "ef9b3c362085454719dce9c9a1fa5fd9c4a7d074cab65af9eb516a5cd06a2d0b",
       "width": 340,
-      "height": 267,
-      "frames": 24,
+      "height": 245,
+      "frames": 17,
       "actions": [
         "#act",
         1300,
@@ -2003,24 +2003,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 159,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 192,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "9314": {
       "id": "ghost-downloader-3.animation.setting-group-collapse",
       "code": "9314",
       "path": "previews/ghost-downloader-3/9314.gif",
       "demo": "projects/ghost-downloader-3/components/collapsible-setting-group-nav/examples/demo.html",
-      "source_sha256": "03032e597f5ae1cfefc9d04a58eaee3ab47c8bd7fa474a92d54b698c5acb80af",
-      "sha256": "d19b2ebd976ca71246ee488be572d4b7bc7972f73991f274d7a3c1b177910933",
+      "source_sha256": "d76de28d6f49265aa6145e9b8eb2c74fdbe45b0f7e5d0ce1586189b941395e8b",
+      "sha256": "fac691784617d7a403fe8284340cd3dd893364048f1a85d67046335f5ef224ce",
       "width": 340,
-      "height": 180,
-      "frames": 11,
+      "height": 179,
+      "frames": 13,
       "actions": [
         ".sg-card:first-child .sg-title",
         380,
@@ -2032,23 +2032,23 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 231,
-        "width": 476,
+        "x": 10,
+        "y": 236,
+        "width": 480,
         "height": 252
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "9315": {
       "id": "ghost-downloader-3.animation.editable-label-underline",
       "code": "9315",
       "path": "previews/ghost-downloader-3/9315.gif",
       "demo": "projects/ghost-downloader-3/animations/editable-label-underline/preview/demo.html",
-      "source_sha256": "47045190f8c230a60654c1f17ef5c38038dcc4f8fd664615ba7988103290b529",
-      "sha256": "10e2e8b89169d2b33a31c04c25aab3e817f0de821ab17521a2f9a11c45469541",
+      "source_sha256": "61d26b33e2e9779c590533c426daeff5ea0748fc17e69da3d0efb7ef2c87a8e0",
+      "sha256": "fc5eb94fa9d26596e0b2da35813fe1c5bd681a3e6d81e5751be7f3649692d62f",
       "width": 340,
-      "height": 267,
+      "height": 245,
       "frames": 9,
       "actions": [
         "#act",
@@ -2061,24 +2061,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 159,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 192,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "9316": {
       "id": "ghost-downloader-3.animation.progress-toast-fill",
       "code": "9316",
       "path": "previews/ghost-downloader-3/9316.gif",
       "demo": "projects/ghost-downloader-3/animations/progress-toast-fill/preview/demo.html",
-      "source_sha256": "123356199d1dd40d1f837dd6e8f5bbd86512c3a142cfd1301d8499d83694db9c",
-      "sha256": "2b9a08b16e4e4b7dce0fa2d9f31ce5025aa859037a85172563d1b21441c9c2f0",
+      "source_sha256": "3825d7a3808d81674a877002537362775aba4c9c9b132376a33ba8afac846f8c",
+      "sha256": "a1737b4b36c7aa7577c50c001b6f3326fbeb01c6af7b21e4fd31dd7c07f03d59",
       "width": 340,
-      "height": 267,
-      "frames": 17,
+      "height": 245,
+      "frames": 12,
       "actions": [
         "#act",
         420,
@@ -2092,24 +2092,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 159,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 192,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "9811": {
       "id": "cyime.animation.keycap-hermite-press-glow",
       "code": "9811",
       "path": "previews/cyime/9811.gif",
       "demo": "projects/cyime/animations/keycap-hermite-press-glow/preview/demo.html",
-      "source_sha256": "dd3714dea0001b123ae2079f3ec6ddf80bda63007f656c55bad9b2ea28cf02ae",
-      "sha256": "01a3d7eb4720b7a0eb7e3b37cdf57f5efb899f6da495d946ee0273ca161a224d",
+      "source_sha256": "a89fcb2fb7f0213f14924875f405fe6e5c7ed3dbb02218bf2b9447e157371f6f",
+      "sha256": "5370d2a1912243fa8104be8f400cde34f5df4a8236644a07ccb6f6d039d7b202",
       "width": 340,
-      "height": 267,
-      "frames": 23,
+      "height": 245,
+      "frames": 20,
       "actions": [
         "#act",
         560,
@@ -2121,23 +2121,23 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 173,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 192,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "9812": {
       "id": "cyime.animation.key-gap-light-network-pulse",
       "code": "9812",
       "path": "previews/cyime/9812.gif",
       "demo": "projects/cyime/animations/key-gap-light-network-pulse/preview/demo.html",
-      "source_sha256": "1ccebb02c76e415701da5042e4037ea1e3cd62cc439f61ea6ca18eb005240730",
-      "sha256": "80c9513e722e7846936857c31359979b1103a545988af5ea4547e5f0ba36e13a",
+      "source_sha256": "b2a736d6072665ce22b7163f021365d70e0188ecab73e1ac535727171f18ca8d",
+      "sha256": "0c56a03702f310af6b2c171b965057632792ecc95127e78587f409b7a10f6350",
       "width": 340,
-      "height": 267,
+      "height": 245,
       "frames": 15,
       "actions": [
         "#act",
@@ -2152,23 +2152,23 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 173,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 192,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "9813": {
       "id": "cyime.animation.choice-bubble-spring-reveal-and-highlight",
       "code": "9813",
       "path": "previews/cyime/9813.gif",
       "demo": "projects/cyime/components/key-choice-bubble-overlay/examples/demo.html",
-      "source_sha256": "673ed569a89a5fd464a16c30d66c8487be7a914154654dc8fe84e35cd6615c90",
-      "sha256": "54ecd9ade7efdb8993f4cbc1650134b953d9193197b1f67e4e899141e28e3efa",
+      "source_sha256": "68b40a1fa6e7aa7f0b57817001db5a14f8b87a2537c3ad1b51b6ac22d5c1fff3",
+      "sha256": "0316069ea8a1bcd11e041bef2f48ced31eb3d8491be473bd454ed09ccbc07ccf",
       "width": 340,
-      "height": 267,
+      "height": 245,
       "frames": 28,
       "actions": [
         "#open-long",
@@ -2185,24 +2185,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 159,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 192,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "9814": {
       "id": "cyime.animation.split-keyboard-join-spring",
       "code": "9814",
       "path": "previews/cyime/9814.gif",
       "demo": "projects/cyime/animations/split-keyboard-join-spring/preview/demo.html",
-      "source_sha256": "d3d54208436285c4ee2359390dc1816b1b92a54e9431509d79d6faddc6cc2102",
-      "sha256": "58ceacb1a99cddfa6d7ca20eaf141fcff7bc49f22ac8e5887d199cc4aa619f29",
+      "source_sha256": "9464c83e8e9352d0f8131fb7d8544f475b772423bd008f2ee09adf62933518a5",
+      "sha256": "4ad23bfebecb477051e9427f9c5f55a55cd9a6878f7572f58875d00a9d38db78",
       "width": 340,
-      "height": 267,
-      "frames": 10,
+      "height": 245,
+      "frames": 9,
       "actions": [
         "#act",
         680,
@@ -2214,24 +2214,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 173,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 192,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "9815": {
       "id": "cyime.animation.floating-lock-sweep-and-nudge",
       "code": "9815",
       "path": "previews/cyime/9815.gif",
       "demo": "projects/cyime/components/tri-state-floating-keyboard-container/examples/demo.html",
-      "source_sha256": "45180d72340319b9826ebdfa40cec516f439df2015ec5b9e4b3049b9c1291a1f",
-      "sha256": "99f12164604a5f3baf76c3af8d4ecf3abe44232dbdfa0222d68492d7117a477b",
+      "source_sha256": "02daeb00a488d36162019c7b1746d0993e7f139f01d5cd3c4df462e35c73ba31",
+      "sha256": "33ea621097052673f2a6c64e807648408052494a6b6a94c3fec0316a5c3e1a44",
       "width": 340,
-      "height": 204,
-      "frames": 24,
+      "height": 203,
+      "frames": 23,
       "actions": [
         "#toggle-lock",
         1050,
@@ -2243,24 +2243,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 188,
-        "width": 476,
+        "x": 10,
+        "y": 200,
+        "width": 480,
         "height": 286
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "9816": {
       "id": "cyime.animation.space-voice-lock-and-bottom-lift-charge",
       "code": "9816",
       "path": "previews/cyime/9816.gif",
       "demo": "projects/cyime/animations/space-voice-lock-and-bottom-lift-charge/preview/demo.html",
-      "source_sha256": "49b8ce38498759133fe0b9c77f6cf0ad94b39d18650a9ca2bf65a2dc7a65c7dd",
-      "sha256": "675b4bcfb1c618f6f5ce099b69bf1b655e283ad734834979ef4b008ac391864d",
+      "source_sha256": "73ba9392237db25b349dd860ec3564a09608148283cfd18b4139e4346b39a635",
+      "sha256": "08443f05859d8cfbc3c6fe675c44676dfb519101ca46c94d2dae773e72155629",
       "width": 340,
-      "height": 267,
-      "frames": 39,
+      "height": 245,
+      "frames": 27,
       "actions": [
         "#act",
         420,
@@ -2274,23 +2274,23 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 173,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 192,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "9817": {
       "id": "cyime.animation.candidate-rubberband-and-panel-curtain",
       "code": "9817",
       "path": "previews/cyime/9817.gif",
       "demo": "projects/cyime/components/adaptive-candidate-bar/examples/demo.html",
-      "source_sha256": "f848f5cc7df81536fab44488108aa1a528853b8987cd8a12788fd67cac0cbf90",
-      "sha256": "8424ef3ad7c6ce87ba2e00a16fd0be501adc8bc9f7e69c1acbc332ade111e391",
+      "source_sha256": "dbb0c66d6dbba04ecea53a47889cf4efd65d51a19a850cb8bf4b0316db7405c4",
+      "sha256": "bb1e33f739b66f739bed1b1fcb89012c488730021523c8969358859303013f21",
       "width": 340,
-      "height": 267,
+      "height": 245,
       "frames": 19,
       "actions": [
         "#pull-sim",
@@ -2303,24 +2303,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 143,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 165,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "9911": {
       "id": "token-monitor.animation.numeric-glyph-roll",
       "code": "9911",
       "path": "previews/token-monitor/9911.gif",
       "demo": "projects/token-monitor/animations/numeric-glyph-roll/preview/demo.html",
-      "source_sha256": "e620150d6adb72478220a45d2839a0eae4429ed6b9606ade683fa3d0ff18ad6b",
-      "sha256": "26e1f160e20d1b4c49f5f5873f1807fbe69ebd1c611cb1dc8941a8b8e6860687",
+      "source_sha256": "ee2406cf9c68c2fc42ae6f707a29edbd8fcc77a6b95231f16c24ede220af12c2",
+      "sha256": "5a5ac693dc002ec8c56da01fad6798faf70c6bb9b73219ce8f2b46835b146440",
       "width": 340,
-      "height": 267,
-      "frames": 23,
+      "height": 245,
+      "frames": 34,
       "actions": [
         "#act",
         760,
@@ -2332,24 +2332,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 159,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 192,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "9912": {
       "id": "token-monitor.animation.notch-spring-morph",
       "code": "9912",
       "path": "previews/token-monitor/9912.gif",
       "demo": "projects/token-monitor/components/macos-notch-panel/examples/demo.html",
-      "source_sha256": "5b888f3077bead17e80e0a2f2cef022e4faec6469a9a0452d3887cf5280c93a8",
-      "sha256": "a8f3685987440bdf33e5bff134785def55f7d6aafbde5806be1d7473b40186d6",
+      "source_sha256": "6c53c4175dfb35b824fb6a24a77509737f6b7ca49f0925f5f65d6ef496d23611",
+      "sha256": "a3c67613b90a1b3a082b93e09c1b7d4d87e9cd58180a16cfc7467c5bd9de87a6",
       "width": 340,
-      "height": 201,
-      "frames": 32,
+      "height": 200,
+      "frames": 6,
       "actions": [
         "#btn-peek",
         380,
@@ -2365,24 +2365,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 205,
-        "width": 476,
+        "x": 10,
+        "y": 224,
+        "width": 480,
         "height": 282
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "9913": {
       "id": "token-monitor.animation.edge-dock-card-spring",
       "code": "9913",
       "path": "previews/token-monitor/9913.gif",
       "demo": "projects/token-monitor/components/edge-dock-rail-and-card/examples/demo.html",
-      "source_sha256": "23daac9bbc9dcdb285f5d8a7f28cc7cf755e1d76d6b0a9027e4335da52aad0d0",
-      "sha256": "663e688df3d2b106fd3d9c64ad173cd91ab36dcb677be65d4303f112702e2f26",
+      "source_sha256": "c3d6acb96e71d869604a852ff9ea72a0c6d726a21c6a8f60265ae5e5fc927c72",
+      "sha256": "00c53800f92ad4958adaf009a08b59b8c625bf4e3b86045aa952d5f59cf7def9",
       "width": 340,
-      "height": 217,
-      "frames": 24,
+      "height": 215,
+      "frames": 32,
       "actions": [
         "#next-cell",
         640,
@@ -2396,24 +2396,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 194,
-        "width": 476,
+        "x": 10,
+        "y": 213,
+        "width": 480,
         "height": 304
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "9914": {
       "id": "token-monitor.animation.breakdown-flip-reorder",
       "code": "9914",
       "path": "previews/token-monitor/9914.gif",
       "demo": "projects/token-monitor/animations/breakdown-flip-reorder/preview/demo.html",
-      "source_sha256": "a74df0cde1e11e98f978434436d2de2d84c4bf2c94d5aaaeabdf10bf71b72d56",
-      "sha256": "8944a49f243f642eb03ad39d73e69276d8997813da9c2a42b2ae84e8bf21f0ee",
+      "source_sha256": "f11f92704a20bf0c77a5e176fa88cbc2ac4dd2497b5b55d2fb076edeb80d4b4f",
+      "sha256": "fc7bff5e76bd0acd07db98833c278dace648175614cbeca033d291d2eefbdffb",
       "width": 340,
-      "height": 267,
-      "frames": 21,
+      "height": 245,
+      "frames": 17,
       "actions": [
         "#act",
         540,
@@ -2425,23 +2425,23 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 173,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 192,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "9915": {
       "id": "token-monitor.animation.topology-waveguide-pulse",
       "code": "9915",
       "path": "previews/token-monitor/9915.gif",
       "demo": "projects/token-monitor/animations/topology-waveguide-pulse/preview/demo.html",
-      "source_sha256": "121598158d9bb61a780a9d35dc8f0d70803256f01f31ae9570dab3157dbb8204",
-      "sha256": "876dc0f91d4faed2cc43a13304d6188d09b5cf3366567197e9ca92c47972053d",
+      "source_sha256": "50e84c7b29f263002801fe344b3ac392e6dd41c5830591474839c3433b0c14b5",
+      "sha256": "1003045751333c45b3f1ef2a9c7c9bd8ffbc899f5e6152f8b5abb644655f95ae",
       "width": 340,
-      "height": 267,
+      "height": 245,
       "frames": 16,
       "actions": [
         2900
@@ -2451,24 +2451,24 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 173,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 192,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "9916": {
       "id": "token-monitor.animation.live-rate-sparkline-morph",
       "code": "9916",
       "path": "previews/token-monitor/9916.gif",
       "demo": "projects/token-monitor/components/live-token-rate-card/examples/demo.html",
-      "source_sha256": "388e4d0dab515449ccf6a9490838ff8860f99bfcf3d9f3c8deb271c722a66029",
-      "sha256": "0de647ff76c62ddcae942dcf7eb41e7f18b114d0cd9213fc36704ca44be66669",
+      "source_sha256": "c1b0ae4f9c03f10a6a1575b16c0f9201d56265d727417553b12e4d428d0ec4fd",
+      "sha256": "ce8b608aa8a6f3e6a2fbd899c144084b290795958be81829ff992e088a434569",
       "width": 340,
-      "height": 267,
-      "frames": 26,
+      "height": 245,
+      "frames": 27,
       "actions": [
         "#sample-btn",
         640,
@@ -2482,23 +2482,23 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 159,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 192,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     },
     "9917": {
       "id": "token-monitor.animation.hover-overflow-marquee",
       "code": "9917",
       "path": "previews/token-monitor/9917.gif",
       "demo": "projects/token-monitor/animations/hover-overflow-marquee/preview/demo.html",
-      "source_sha256": "ee5558730100c5b303d8ff62d19b2524853c0bc58f2b4a27951c222d4bdaf301",
-      "sha256": "ff3ce4a978a4aef4fc9507f1c215132898ed34e9e1a75e4c513b075ff41ecac1",
+      "source_sha256": "59aad6d04711e25a7dfbcb304357627a49d3f7355a36a0c2efd312e9064dd602",
+      "sha256": "9d73a2136e06f8b1682bd8821dc115b532de70e8207a0690dc96be0fd91d41d2",
       "width": 340,
-      "height": 267,
+      "height": 245,
       "frames": 19,
       "actions": [
         "#act",
@@ -2511,13 +2511,13 @@
         "height": 720
       },
       "clip": {
-        "x": 12,
-        "y": 173,
-        "width": 476,
-        "height": 374
+        "x": 10,
+        "y": 192,
+        "width": 480,
+        "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "bbf03922c0f97d1d633710baa5d696d90263137b781bcaa3cd0a85581d443de5"
+      "recorder_sha256": "745856f2a231b53d7bad547ab53de351cf8a5626ad0939c00a30e2e8326f2aff"
     }
   }
 }

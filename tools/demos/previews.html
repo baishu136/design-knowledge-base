@@ -2,115 +2,935 @@
 <html lang="zh-CN">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>交互预览 · 设计知识库</title>
+<title>动效与设计语言工作台 · 设计知识库</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f7f8fa;color:#202a31;font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif}
-a{color:inherit;text-decoration:none}a:hover{color:#02684f}a:focus-visible,input:focus-visible{outline:3px solid #297b63;outline-offset:3px}
-main{width:min(1060px,92%);margin:auto;padding:6vh 0}nav,.heading,footer{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-nav{font-weight:600;color:#34594d;padding-bottom:18px;border-bottom:1px solid #d5dce0}
-.heading{margin:30px 0}h1{font-size:clamp(24px,4vw,38px);letter-spacing:-.03em;line-height:1.25;margin:0 0 6px}
-h2{font-size:17px;margin:24px 0 10px}input{border:1px solid #cfd6da;padding:12px 16px;width:min(100%,300px);background:white;border-radius:10px;color:inherit;font:inherit}
-#projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
-.project,.row{background:white;border:1px solid #dfe4e7;border-radius:14px;overflow-wrap:anywhere}
-.project{padding:20px;display:grid;gap:12px;position:relative}.project:after{content:'→';position:absolute;right:20px;top:17px;color:#42665c}
-.project b{font-size:19px}.project:hover,.row:focus-within,.row:hover{border-color:#6ea594}
-small,#info,footer{font-size:13px;color:#55646f}.sig{font:600 12px/1.5 Consolas,monospace;color:#116650}
-.row{display:flex;align-items:center;gap:12px;margin:9px 0;padding:0 18px;justify-content:space-between}
-.demo{display:grid;gap:3px;flex:1;padding:14px 0}.demo b{font-size:16px}.demo b:before{content:'▸ ';color:#177a60;font-weight:400}
-.doc{color:#17634e;flex:none;font-size:13px;padding:8px}footer{margin-top:30px;border-top:1px solid #d5dce0;padding-top:16px}
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --void:#080808;--panel:#121214;--inspector:#171717;--elev:#212121;--hover:#2a2a2e;
+  --line:#2b2b30;--divider:#35353a;--stage-dark:#212121;--stage-light:#e8e8e8;
+  --ink:#f2f2f2;--ink2:#c9cdd6;--muted:#8b909c;--weak:#636874;
+  --indigo:#6366f1;--indigo-bg:#4f46e5;--cta:linear-gradient(135deg,#6366f1,#a855f7 58%,#d946ef);
+  --gl:#38bdf8;--hw:#34d399;--web:#a78bfa;--qt:#fbbf24;
+  --sans:"Inter","Segoe UI Variable","Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  --mono:"JetBrains Mono","Cascadia Code","Consolas",monospace;
+}
+html,body{margin:0;background:var(--void);color:var(--ink);font:14px/1.55 var(--sans);min-height:100dvh;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:transparent}
+:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+[hidden]{display:none!important}
+
+/* 顶部无边框通栏 (仿 Uiverse 66px Header) */
+.topbar{
+  position:sticky;top:0;z-index:40;height:66px;padding:0 24px;
+  display:flex;align-items:center;gap:14px;background:rgba(8,8,8,.92);
+  backdrop-filter:blur(12px);
+}
+.logo{display:inline-flex;align-items:center;gap:10px;font-weight:750;font-size:16px;letter-spacing:-.02em;white-space:nowrap;flex:none}
+.logo-mark{
+  width:28px;height:28px;border-radius:8px;background:var(--cta);
+  display:grid;place-items:center;color:#fff;box-shadow:0 4px 18px #6366f145;flex:none;
+}
+.topnav{display:flex;align-items:center;gap:4px;margin-left:8px}
+.topnav a,.topnav button{
+  padding:7px 12px;border-radius:8px;font-size:13.5px;font-weight:550;color:var(--ink2);
+  transition:background 140ms,color 140ms;white-space:nowrap;
+}
+.topnav a:hover,.topnav button:hover,.topnav .active{background:var(--elev);color:var(--ink)}
+.search-wrap{margin-left:auto;position:relative;width:min(280px,100%);min-width:140px}
+.search-wrap svg{position:absolute;left:12px;top:50%;translate:0 -50%;color:var(--muted);pointer-events:none}
+#search{
+  width:100%;height:38px;padding:0 12px 0 36px;border-radius:9px;
+  border:1px solid transparent;background:var(--elev);color:var(--ink);font-size:13.5px;
+  transition:border-color 140ms,box-shadow 140ms,background 140ms;
+}
+#search::placeholder{color:var(--weak)}
+#search:focus{outline:none;border-color:#6366f1aa;box-shadow:0 0 0 3px #6366f130;background:#1b1b1f}
+
+/* 主体双栏壳 (208px 固定左侧栏 + 自适应画廊/工作台) */
+.shell{display:grid;grid-template-columns:208px minmax(0,1fr);min-height:calc(100dvh - 66px);padding:0 24px 36px;gap:22px}
+.sidebar{
+  position:sticky;top:66px;align-self:start;max-height:calc(100dvh - 78px);
+  overflow-y:auto;padding:8px 4px 24px 0;scrollbar-width:thin;scrollbar-color:#2c2c30 transparent;
+}
+.sb-group{margin-bottom:20px}
+.sb-label{padding:6px 12px;font-size:12px;font-weight:600;color:var(--weak)}
+.sb-item{
+  width:100%;display:flex;align-items:center;gap:9px;padding:8px 12px;margin:2px 0;
+  border-radius:8px;color:var(--ink2);font-size:13.5px;font-weight:500;text-align:left;
+  transition:background 120ms,color 120ms;
+}
+.sb-item:hover{background:#18181b;color:var(--ink)}
+.sb-item.active{background:var(--elev);color:var(--ink);font-weight:650}
+.sb-item .dot{width:7px;height:7px;border-radius:50%;flex:none;background:currentColor;opacity:.7}
+.sb-item .cnt{margin-left:auto;font:500 11.5px/1 var(--mono);color:var(--weak)}
+.sb-item.active .cnt{color:var(--ink2)}
+.sb-item .txt{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+.content{min-width:0;display:flex;flex-direction:column;gap:18px}
+#gallery-view,#player,.wb-left,.wb-right,.workbench,.meta-grid,.code-shell,.qt-card{min-width:0;max-width:100%}
+
+/* 画廊头部与多维筛选条 */
+.hero-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:6px}
+.hero-head h1{margin:0;font-size:clamp(22px,2.8vw,30px);font-weight:750;letter-spacing:-.03em;line-height:1.2}
+#info{font-size:13px;color:var(--muted);margin-top:4px;font-variant-numeric:tabular-nums}
+.type-tabs{display:inline-flex;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:3px;gap:2px}
+.type-tabs button{padding:6px 13px;border-radius:7px;font-size:13px;font-weight:600;color:var(--muted);transition:all 140ms}
+.type-tabs button.active{background:var(--elev);color:var(--ink)}
+
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.chip-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.fchip{
+  display:inline-flex;align-items:center;gap:6px;height:33px;padding:0 12px;border-radius:8px;
+  background:var(--panel);border:1px solid var(--line);color:var(--ink2);font-size:12.5px;font-weight:550;
+  transition:background 130ms,border-color 130ms,color 130ms;white-space:nowrap;
+}
+.fchip:hover{background:var(--elev);color:var(--ink)}
+.fchip.active{background:var(--elev);border-color:#6366f199;color:var(--ink)}
+.fchip i{width:7px;height:7px;border-radius:50%;display:inline-block}
+.tb-right{display:flex;align-items:center;gap:8px;flex-wrap:wrap;max-width:100%}
+.tb-select{
+  height:33px;padding:0 10px;border-radius:8px;background:var(--elev);border:1px solid var(--line);
+  color:var(--ink2);font-size:12.5px;cursor:pointer;max-width:100%;min-width:0;
+}
+
+/* 移动端紧凑选择器 */
+.mobile-nav{display:none;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.mobile-nav select{min-width:0;width:100%;height:38px;padding:0 8px;border-radius:9px;background:var(--elev);border:1px solid var(--line);color:var(--ink);font-size:12.5px}
+
+/* 项目快速入口单行丝带 (不截断项目名，释放首屏空间给动态卡片网格) */
+#projects{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin;scrollbar-color:#2c2c32 transparent}
+.project{
+  flex:none;display:grid;gap:3px;padding:9px 13px;border-radius:10px;background:var(--panel);
+  border:1px solid #1e1e22;transition:background 140ms,border-color 140ms;white-space:nowrap;
+}
+.project:hover{background:var(--elev);border-color:#444450}
+.project-top{display:flex;align-items:center;gap:10px}
+.project b{font-size:13px;font-weight:650}
+.project .sig{font:500 10.5px/1 var(--mono);color:var(--weak);flex:none}
+.project small{font-size:11.5px;color:var(--muted)}
+
+/* Uiverse 风格无边框高密卡片网格 */
+#items{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:20px 14px}
+.el-card{display:flex;flex-direction:column;gap:8px;min-width:0}
+.el-stage{
+  position:relative;height:236px;border-radius:9px;overflow:hidden;
+  display:grid;place-items:center;background:var(--stage-dark);cursor:pointer;
+  transition:transform 160ms ease;
+}
+.el-stage.is-light{background:var(--stage-light);color:#18181b}
+.el-stage.is-dark{background:var(--stage-dark);color:#f2f2f2}
+.el-stage img.gif-preview{
+  width:100%;height:100%;object-fit:contain;display:block;padding:10px;
+  transition:transform 220ms cubic-bezier(.22,1,.36,1);
+}
+.el-card:hover .el-stage img.gif-preview{transform:scale(1.025)}
+.el-stage iframe.inline-live{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3;background:transparent}
+
+/* 组件态高清矢量视觉卡片 (未展开实时 iframe 时呈现) */
+.comp-art{
+  width:100%;height:100%;padding:18px;display:flex;flex-direction:column;
+  justify-content:space-between;position:relative;overflow:hidden;
+}
+.comp-art-grid{
+  position:absolute;inset:0;opacity:.22;pointer-events:none;
+  background-image:radial-gradient(currentColor .85px,transparent .85px);background-size:14px 14px;
+}
+.comp-art-top{display:flex;align-items:center;justify-content:space-between;position:relative;z-index:1}
+.comp-code-pill{font:600 11px/1 var(--mono);padding:4px 8px;border-radius:6px;background:rgba(128,128,128,.16)}
+.comp-glyph{
+  position:relative;z-index:1;margin:auto;width:140px;height:78px;border-radius:12px;
+  display:grid;place-items:center;border:1px solid rgba(128,128,128,.24);
+  background:rgba(128,128,128,.08);box-shadow:0 8px 24px rgba(0,0,0,.14);
+}
+.el-stage.is-light .comp-glyph{background:#ffffffcc;border-color:#00000018;box-shadow:0 8px 20px #00000012}
+.comp-art-hint{
+  position:relative;z-index:1;font-size:12px;opacity:.76;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.45;
+}
+
+/* 卡片悬浮操作浮标 (完全仿 Uiverse 右下角 Get code + 引擎标记) */
+.stage-top-badges{
+  position:absolute;top:10px;left:10px;right:10px;z-index:4;
+  display:flex;align-items:center;justify-content:space-between;gap:6px;pointer-events:none;
+}
+.eng-badge{
+  display:inline-flex;align-items:center;gap:5px;padding:3px 8px;border-radius:6px;
+  background:rgba(14,14,17,.82);color:#e5e7eb;font:600 11px/1.2 var(--mono);
+  backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.08);
+}
+.eng-badge i{width:6px;height:6px;border-radius:50%;display:inline-block}
+.qt-badge{
+  padding:3px 7px;border-radius:6px;background:rgba(251,191,36,.16);color:#fcd34d;
+  border:1px solid rgba(251,191,36,.32);font:600 10.5px/1.2 var(--mono);backdrop-filter:blur(6px);
+}
+.stage-hover-bar{
+  position:absolute;right:10px;bottom:10px;left:10px;z-index:5;
+  display:flex;align-items:center;justify-content:flex-end;gap:6px;
+  opacity:0;transform:translateY(4px);transition:opacity 140ms,transform 140ms;pointer-events:none;
+}
+.el-card:hover .stage-hover-bar,.el-card:focus-within .stage-hover-bar,.el-stage.is-live .stage-hover-bar{
+  opacity:1;transform:none;pointer-events:auto;
+}
+.pill-btn{
+  display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 10px;border-radius:7px;
+  background:rgba(20,20,24,.92);color:#f2f2f2;border:1px solid rgba(255,255,255,.14);
+  font-size:12px;font-weight:600;backdrop-filter:blur(8px);transition:background 120ms,border-color 120ms;
+}
+.pill-btn:hover{background:#2d2d34;border-color:#6366f1aa}
+.pill-btn.primary{background:#4f46e5;border-color:#6366f1;color:#fff}
+.pill-btn.primary:hover{background:#6366f1}
+
+/* 卡片底栏 (28px 极简信息) */
+.el-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 2px;min-height:28px}
+.demo{display:flex;align-items:center;gap:6px;min-width:0;flex:1}
+.demo b{font-size:13.5px;font-weight:600;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.demo:hover b{color:#a5b4fc}
+.foot-meta{display:flex;align-items:center;gap:8px;flex:none}
+.foot-brand{font-size:12px;color:var(--muted);white-space:nowrap}
+.doc{font-size:11.5px;color:var(--weak);padding:2px 6px;border-radius:5px;background:#16161a}
+.doc:hover{color:var(--ink);background:var(--elev)}
+
+/* =========================================================================
+   50% / 50% Uiverse 详情工作台 (#<code>)
+   ========================================================================= */
 #player{display:none}
-.playing main{width:100%;padding:0}
-.playing nav,.playing .heading,.playing footer,.playing #items,.playing #projects{display:none}
-.playing #player{height:100dvh;display:grid;grid-template-rows:auto 1fr}
-#player iframe{width:100%;height:100%;border:0;min-height:0}
-#bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding:12px 4vw;border-bottom:1px solid #d9e2de;background:white;font-size:14px}
-#bar a{color:#116650;font-weight:600}#bar strong{flex:1 1 auto}#bar .step{border:1px solid #d1dcda;padding:3px 10px;border-radius:8px}
-#bar .step:hover{background:#e1f3eb}#bar small{flex-basis:100%}
-@media(max-width:660px){#bar{gap:6px 14px;font-size:13px}#bar strong{order:2;flex-basis:100%}#bar small{order:3}#previous{margin-left:auto}}
-@media(max-width:600px){.heading{margin:20px 0}input{width:100%}.row{padding:0 10px;gap:4px}.demo b{font-size:14px}}
+.playing #gallery-view{display:none}
+.playing #player{display:flex;flex-direction:column;gap:14px}
+
+#bar{
+  display:flex;align-items:center;gap:10px 12px;flex-wrap:wrap;
+  padding:10px 14px;border-radius:10px;background:var(--panel);border:1px solid var(--line);
+}
+#bar a.back-btn{
+  display:inline-flex;align-items:center;gap:6px;padding:6px 11px;border-radius:8px;
+  background:var(--elev);color:var(--ink);font-size:13px;font-weight:600;
+}
+#bar a.back-btn:hover{background:var(--hover)}
+#bar strong{font-size:18px;font-weight:750;letter-spacing:-.02em;margin-right:auto;min-width:0;overflow-wrap:anywhere}
+#bar .step{
+  display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;
+  border-radius:8px;background:var(--elev);color:var(--ink2);font-weight:650;
+}
+#bar .step:hover{background:var(--hover);color:var(--ink)}
+#bar a.bar-link{
+  padding:6px 11px;border-radius:8px;background:var(--elev);color:var(--ink2);font-size:12.5px;font-weight:600;
+}
+#bar a.bar-link:hover{background:var(--hover);color:var(--ink)}
+
+/* 50/50 分栏主体 */
+.workbench{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;
+  min-height:clamp(540px,70dvh,760px);
+}
+.wb-left{
+  display:flex;flex-direction:column;border-radius:12px;overflow:hidden;
+  background:var(--stage-dark);border:1px solid var(--line);position:relative;min-height:520px;
+}
+.wb-left.is-light{background:var(--stage-light)}
+.wb-stage-bar{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;
+  padding:10px 14px;background:rgba(14,14,17,.88);backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.08);z-index:2;
+}
+.wb-stage-left{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.wb-stage-right{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.hex-readout{font:600 12px/1 var(--mono);color:var(--ink2);padding:5px 8px;border-radius:6px;background:#1c1c20}
+.stage-ctrl{
+  height:28px;padding:0 9px;border-radius:6px;background:#242429;color:var(--ink2);
+  font-size:12px;font-weight:600;display:inline-flex;align-items:center;gap:5px;
+}
+.stage-ctrl:hover,.stage-ctrl.active{background:#34343c;color:var(--ink)}
+.stage-ctrl.active{box-shadow:inset 0 0 0 1px #6366f1aa}
+.color-pick{
+  width:28px;height:28px;padding:2px;border-radius:6px;border:1px solid #3c3c44;
+  background:#242429;cursor:pointer;
+}
+.wb-frame-wrap{flex:1;position:relative;min-height:460px}
+#player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+/* 右侧 50% Inspector (仿 Uiverse #171717 + 44px #212121 Tab 栏) */
+.wb-right{
+  display:flex;flex-direction:column;border-radius:12px;overflow:hidden;
+  background:var(--inspector);border:1px solid var(--line);min-height:520px;min-width:0;
+}
+.wb-tabs{
+  display:flex;align-items:center;height:44px;padding:0 10px;gap:4px;
+  background:var(--elev);border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none;
+}
+.wb-tab{
+  height:32px;padding:0 12px;border-radius:7px;font-size:13px;font-weight:600;
+  color:var(--muted);white-space:nowrap;display:inline-flex;align-items:center;gap:6px;
+}
+.wb-tab:hover{color:var(--ink);background:#2a2a30}
+.wb-tab.active{background:var(--inspector);color:var(--ink)}
+.wb-pane{flex:1;overflow:auto;padding:16px;display:flex;flex-direction:column;gap:14px;min-width:0}
+
+.meta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:8px}
+.meta-box{padding:10px 12px;border-radius:8px;background:#111114;border:1px solid #242429;min-width:0}
+.meta-box span{display:block;font-size:11.5px;color:var(--weak);margin-bottom:3px}
+.meta-box strong{display:block;font-size:12.5px;font-weight:600;color:var(--ink);overflow-wrap:anywhere}
+.note-card{padding:12px 14px;border-radius:9px;background:#111114;border:1px solid #242429;font-size:13px;color:var(--ink2);line-height:1.6}
+.note-card b{display:block;color:var(--ink);margin-bottom:4px;font-size:13px}
+
+/* 带行号的暗黑代码/规格块 */
+.code-shell{border-radius:9px;overflow:hidden;border:1px solid #26262c;background:#0e0e11;display:flex;flex-direction:column;min-width:0}
+.code-head{
+  display:flex;align-items:center;justify-content:space-between;padding:8px 12px;
+  background:#151519;border-bottom:1px solid #232329;font:600 12px/1 var(--mono);color:var(--muted);
+}
+.copy-btn{
+  padding:5px 11px;border-radius:7px;font:600 12px/1.2 var(--sans);color:#fff;
+  background:var(--indigo-bg);transition:filter 140ms;
+}
+.copy-btn.cta{background:var(--cta)}
+.copy-btn:hover{filter:brightness(1.12)}
+.code-pre{
+  margin:0;padding:12px 0;overflow:auto;max-height:360px;font:12.5px/1.65 var(--mono);
+  color:#d8dde7;tab-size:2;
+}
+.code-ln{display:grid;grid-template-columns:40px minmax(0,1fr);padding-right:14px}
+.code-ln .n{text-align:right;padding-right:12px;color:#4f5460;user-select:none}
+.code-ln .c{white-space:pre-wrap;word-break:break-word}
+.tok-k{color:#93c5fd}.tok-s{color:#86efac}.tok-num{color:#fca5a5}.tok-kw{color:#c4b5fd}
+
+/* 原生 PyQt6 高亮卡片 */
+.qt-card{
+  padding:14px;border-radius:10px;background:linear-gradient(135deg,#211c10,#151518);
+  border:1px solid #fbbf2445;display:grid;gap:10px;
+}
+.qt-card h3{margin:0;font-size:14px;color:#fde68a;display:flex;align-items:center;gap:8px}
+.qt-card p{margin:0;font-size:12.5px;color:#d6d3c8;line-height:1.55}
+
+/* 底部操作条 (仿 Uiverse #212121 药丸分组) */
+.wb-actions{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+  padding:10px 14px;border-radius:10px;background:var(--panel);border:1px solid var(--line);
+}
+.act-group{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.act-pill{
+  display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 12px;border-radius:8px;
+  background:var(--elev);color:var(--ink2);font-size:12.5px;font-weight:600;
+  transition:background 130ms,color 130ms;
+}
+.act-pill:hover{background:var(--hover);color:var(--ink)}
+.act-pill.saved{background:#312e81;color:#e0e7ff}
+.vdiv{width:1px;height:18px;background:var(--divider)}
+
+.empty-box{grid-column:1/-1;padding:48px 20px;text-align:center;border-radius:12px;background:var(--panel);border:1px solid var(--line);color:var(--muted)}
+footer{margin-top:16px;padding-top:16px;border-top:1px solid #1b1b1f;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12.5px;color:var(--weak)}
+footer a{color:var(--ink2)}footer a:hover{color:#a5b4fc}
+
+@media(max-width:1020px){
+  .workbench{grid-template-columns:minmax(0,1fr)}
+  .wb-left{min-height:460px}
+  .wb-right{min-height:400px}
+}
+@media(max-width:780px){
+  .topbar{padding:0 12px;height:auto;min-height:58px;flex-wrap:wrap;padding-block:10px;gap:8px}
+  .topnav{display:none}
+  .search-wrap{width:100%;margin-left:0;min-width:0}
+  .shell{grid-template-columns:minmax(0,1fr);padding:0 12px 28px;gap:14px}
+  .sidebar{display:none}
+  .mobile-nav{display:grid}
+  #items{grid-template-columns:minmax(0,1fr)}
+  .el-stage{height:212px}
+  .foot-brand{max-width:96px;overflow:hidden;text-overflow:ellipsis}
+  #bar{padding:10px}
+  #bar strong{font-size:15px;order:2;flex-basis:100%}
+  .wb-stage-bar{padding:8px 10px}
+}
 </style>
-<main>
-<section id="player" aria-label="在线演示"></section>
-<nav><a href="#" id="home">设计知识库 / 全部项目</a><a href="../demos.html">逐个浏览组件 ↗</a></nav>
-<section class="heading"><div><h1>交互预览</h1><div id="info" aria-live="polite"></div></div>
-<input type="search" placeholder="名称、项目或四位代号" aria-label="搜索全部项目"></section>
-<div id="projects"></div><div id="items"></div>
-<footer>独立 Web 演示 · 具体差异和验证范围见各项说明<a href="README.md">仓库引导清单</a></footer>
-</main>
+
+<header class="topbar">
+  <a href="#" id="home" class="logo">
+    <span class="logo-mark" aria-hidden="true">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3L21 8.2V15.8L12 21L3 15.8V8.2L12 3Z"/><circle cx="12" cy="12" r="2.6" fill="currentColor"/></svg>
+    </span>
+    <span>动效设计库</span>
+  </a>
+  <nav class="topnav" aria-label="主导航">
+    <a href="#" id="nav-all" class="active">元素画廊</a>
+    <a href="../demos.html">组件逐项浏览 ↗</a>
+    <a href="#ghost-downloader-3" id="nav-qt">原生 PyQt6</a>
+  </nav>
+  <div class="search-wrap">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    <input id="search" type="search" placeholder="搜索名称、项目、引擎或四位代号…" aria-label="搜索全部项目">
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="分类与项目筛选">
+    <div class="sb-group">
+      <div class="sb-label">按动效类型</div>
+      <div id="sb-cats"></div>
+    </div>
+    <div class="sb-group">
+      <div class="sb-label">按开源项目 (11)</div>
+      <div id="sb-projects"></div>
+    </div>
+  </aside>
+
+  <main class="content">
+    <section id="player" aria-label="在线交互工作台"></section>
+
+    <div id="gallery-view">
+      <div class="mobile-nav">
+        <select id="m-project" aria-label="选择项目"></select>
+        <select id="m-cat" aria-label="选择分类"></select>
+      </div>
+
+      <section class="hero-head">
+        <div>
+          <h1 id="page-title">全部元素</h1>
+          <div id="info" aria-live="polite"></div>
+        </div>
+        <div class="type-tabs" role="tablist" aria-label="资源类型">
+          <button type="button" data-type="all" class="active">全部</button>
+          <button type="button" data-type="animation">动画</button>
+          <button type="button" data-type="component">组件</button>
+        </div>
+      </section>
+
+      <section class="toolbar" aria-label="引擎与舞台筛选">
+        <div class="chip-row" id="engine-chips">
+          <button type="button" class="fchip active" data-engine="all">全部引擎</button>
+          <button type="button" class="fchip" data-engine="webgl2"><i style="background:var(--gl)"></i>WebGL2 着色器</button>
+          <button type="button" class="fchip" data-engine="canvas-hw"><i style="background:var(--hw)"></i>硬件与物理画布</button>
+          <button type="button" class="fchip" data-engine="web-native"><i style="background:var(--web)"></i>Web 原生</button>
+          <button type="button" class="fchip" data-engine="native-qt"><i style="background:var(--qt)"></i>含原生 PyQt6</button>
+        </div>
+        <div class="tb-right">
+          <select id="stage-filter" class="tb-select" aria-label="舞台极性">
+            <option value="auto">舞台：默认极性</option>
+            <option value="dark">舞台：统一暗色 #212121</option>
+            <option value="light">舞台：统一亮色 #E8E8E8</option>
+          </select>
+          <select id="sort-by" class="tb-select" aria-label="排序方式">
+            <option value="visual">排序：动图与着色器优先</option>
+            <option value="code">排序：按代号顺序</option>
+            <option value="engine">排序：高阶引擎优先</option>
+            <option value="saved">筛选：仅看已收藏</option>
+          </select>
+        </div>
+      </section>
+
+      <div id="projects" aria-label="项目快速入口"></div>
+      <div id="items" aria-label="交互元素卡片网格"></div>
+    </div>
+
+    <footer>
+      <span>11 个开源项目 · 154 个固定代号 · 离线零外部依赖 · 浏览器 WebGL2 / Canvas / WAAPI 与原生 PyQt6 协同演示</span>
+      <a id="guide-link" href="README.md">仓库引导清单</a>
+    </footer>
+  </main>
+</div>
+
 <script>
+'use strict';
 const entries=@ENTRIES@;
 const $=s=>document.querySelector(s);
-function add(parent,tag,cls,text,href){
-  const el=document.createElement(tag);el.className=cls;el.textContent=text;
-  if(href)el.href=href;
-  parent.append(el);return el;
-}
 const online=location.protocol==='https:'||location.protocol==='http:';
-const docUrl=path=>online?'https://github.com/baishu136/design-knowledge-base/blob/main/'+path:'../'+path;
-$('footer a').href=docUrl('previews/README.md');
+const docUrl=p=>online?'https://github.com/baishu136/design-knowledge-base/blob/main/'+p:'../'+p;
+$('#guide-link').href=docUrl('previews/README.md');
+
+const ENGINE_META={
+  webgl2:{label:'WebGL2 Shader',color:'#38bdf8',rank:0},
+  'canvas-hw':{label:'硬件 / 物理画布',color:'#34d399',rank:1},
+  'web-native':{label:'Web 原生',color:'#a78bfa',rank:2},
+};
+const PROJECT_ORDER=[...new Set(entries.map(e=>e.project))];
+const CATS=['全部','光学与着色器','弹簧与物理','浮层与手势','控件与微交互','加载与进度','嵌入式 OLED'];
+const STORE_KEY='dkb_uiverse_saved_v1';
+let savedSet=new Set();
+try{savedSet=new Set(JSON.parse(localStorage.getItem(STORE_KEY)||'[]'))}catch{}
+function persistSaved(){try{localStorage.setItem(STORE_KEY,JSON.stringify([...savedSet]))}catch{}}
+
+const state={type:'all',engine:'all',cat:'全部',stageMode:'auto',sort:'visual'};
+let liveCards=[];
+function closeOldLiveCards(limit=1){
+  while(liveCards.length>limit){
+    const old=liveCards.shift();
+    old.stage.classList.remove('is-live');
+    old.iframe.remove();
+    old.btn.textContent='▶ 卡片试玩';
+  }
+}
+
+function el(tag,cls,text){
+  const n=document.createElement(tag);
+  if(cls)n.className=cls;
+  if(text!==undefined)n.textContent=text;
+  return n;
+}
+
+function renderSidebar(activePid){
+  const sbCats=$('#sb-cats');sbCats.replaceChildren();
+  const mCat=$('#m-cat');mCat.replaceChildren();
+  CATS.forEach(cat=>{
+    const count=cat==='全部'?entries.length:entries.filter(e=>e.cat===cat).length;
+    const btn=el('button','sb-item'+(state.cat===cat&&!activePid?' active':''));
+    btn.type='button';
+    btn.innerHTML=`<span class="dot"></span><span class="txt">${cat}</span><span class="cnt">${count}</span>`;
+    btn.onclick=()=>{
+      state.cat=cat;
+      if(location.hash)location.hash='';
+      else render();
+    };
+    sbCats.append(btn);
+    mCat.add(new Option(cat+' ('+count+')',cat));
+  });
+  mCat.value=state.cat;
+
+  const sbProj=$('#sb-projects');sbProj.replaceChildren();
+  const mProj=$('#m-project');mProj.replaceChildren();
+  mProj.add(new Option('全部 11 个项目 ('+entries.length+')',''));
+  PROJECT_ORDER.forEach(pid=>{
+    const grp=entries.filter(e=>e.project===pid);
+    const a=el('a','sb-item'+(activePid===pid?' active':''));
+    a.href='#'+pid;
+    a.innerHTML=`<span class="dot"></span><span class="txt">${grp[0].brand}</span><span class="cnt">${grp.length}</span>`;
+    sbProj.append(a);
+    mProj.add(new Option(grp[0].brand+' ('+grp.length+')',pid));
+  });
+  mProj.value=activePid||'';
+}
+
+function componentGlyphSVG(item){
+  const p=item.project;
+  if(p==='lilt')return '<svg width="88" height="44" viewBox="0 0 88 44" fill="none"><rect x="2" y="2" width="84" height="40" rx="5" fill="#0b0d0c" stroke="#34d399" stroke-width="1.5"/><rect x="10" y="10" width="44" height="8" rx="2" fill="#f2f2f2"/><rect x="10" y="24" width="26" height="5" rx="1.5" fill="#4b5563"/><circle cx="72" cy="14" r="3" fill="#34d399"/></svg>';
+  if(p==='cyime')return '<svg width="88" height="44" viewBox="0 0 88 44" fill="none"><rect x="4" y="6" width="24" height="32" rx="7" fill="#38bdf822" stroke="#38bdf8" stroke-width="1.4"/><rect x="32" y="6" width="24" height="32" rx="7" fill="#818cf825" stroke="#818cf8" stroke-width="1.4"/><rect x="60" y="6" width="24" height="32" rx="7" fill="#38bdf818" stroke="#64748b" stroke-width="1.2"/></svg>';
+  if(p==='ghost-downloader-3')return '<svg width="88" height="44" viewBox="0 0 88 44" fill="none"><rect x="6" y="7" width="76" height="30" rx="7" fill="#0067c018" stroke="#38bdf8" stroke-width="1.4"/><rect x="14" y="28" width="22" height="4" rx="2" fill="#38bdf8"/><rect x="40" y="28" width="18" height="4" rx="2" fill="#fbbf24"/><rect x="14" y="14" width="38" height="5" rx="2" fill="currentColor" opacity=".45"/></svg>';
+  if(p==='token-monitor')return '<svg width="88" height="44" viewBox="0 0 88 44" fill="none"><path d="M18 4H70C70 14 66 20 56 20H32C22 20 18 14 18 4Z" fill="#0f1115" stroke="#34d399" stroke-width="1.3"/><path d="M14 35C26 35 30 26 42 29C54 32 62 22 74 26" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/><circle cx="74" cy="26" r="3" fill="#34d399"/></svg>';
+  if(p==='droiddeck')return '<svg width="88" height="44" viewBox="0 0 88 44" fill="none"><rect x="8" y="8" width="30" height="28" rx="6" stroke="#38bdf8" stroke-width="1.8" fill="#38bdf81a"/><rect x="46" y="8" width="34" height="28" rx="6" stroke="#64748b" stroke-width="1.2" fill="#ffffff0a"/></svg>';
+  if(p==='ui-moments')return '<svg width="88" height="44" viewBox="0 0 88 44" fill="none"><rect x="16" y="10" width="56" height="24" rx="12" fill="currentColor" opacity=".16"/><circle cx="58" cy="22" r="9" fill="currentColor"/></svg>';
+  return '<svg width="88" height="44" viewBox="0 0 88 44" fill="none"><rect x="10" y="8" width="68" height="28" rx="8" stroke="currentColor" stroke-opacity=".35" stroke-width="1.5"/><rect x="18" y="15" width="30" height="6" rx="3" fill="#6366f1"/><rect x="18" y="25" width="46" height="4" rx="2" fill="currentColor" opacity=".32"/></svg>';
+}
+
+function buildCard(item){
+  const card=el('article','el-card');
+  const effectiveStage=state.stageMode==='auto'?item.stage:state.stageMode;
+  const stage=el('div','el-stage '+(effectiveStage==='light'?'is-light':'is-dark'));
+  const eng=ENGINE_META[item.engine]||ENGINE_META['web-native'];
+
+  const badges=el('div','stage-top-badges');
+  badges.innerHTML=`<span class="eng-badge"><i style="background:${eng.color}"></i>${eng.label}</span>`+
+    (item.native?'<span class="qt-badge">PyQt6 原生</span>':'');
+  stage.append(badges);
+
+  if(item.gif){
+    const img=el('img','gif-preview');
+    img.src=item.gif;
+    img.alt=item.name;
+    img.loading='lazy';
+    stage.append(img);
+  }else{
+    const art=el('div','comp-art');
+    art.innerHTML=`<div class="comp-art-grid"></div>
+      <div class="comp-art-top"><span></span><span class="comp-code-pill">${item.cat}</span></div>
+      <div class="comp-glyph">${componentGlyphSVG(item)}</div>
+      <div class="comp-art-hint">${item.hint}</div>`;
+    stage.append(art);
+  }
+
+  const hoverBar=el('div','stage-hover-bar');
+  const tryBtn=el('button','pill-btn','▶ 卡片试玩');
+  tryBtn.type='button';
+  tryBtn.onclick=ev=>{
+    ev.stopPropagation();
+    const idx=liveCards.findIndex(x=>x.stage===stage);
+    if(idx>=0){
+      const cur=liveCards.splice(idx,1)[0];
+      cur.stage.classList.remove('is-live');cur.iframe.remove();tryBtn.textContent='▶ 卡片试玩';
+      return;
+    }
+    closeOldLiveCards(1);
+    const fr=el('iframe','inline-live');
+    fr.name='uiverse-stage';
+    fr.title=item.name+' 实时预览';
+    fr.setAttribute('sandbox','allow-scripts allow-popups allow-popups-to-escape-sandbox');
+    fr.src='../'+item.path;
+    stage.append(fr);stage.classList.add('is-live');tryBtn.textContent='✕ 退出试玩';
+    liveCards.push({stage,iframe:fr,btn:tryBtn});
+  };
+  const openBtn=el('a','pill-btn primary','</> 工作台');
+  openBtn.href='#'+item.code;
+  openBtn.onclick=ev=>ev.stopPropagation();
+  hoverBar.append(tryBtn,openBtn);
+  stage.append(hoverBar);
+
+  stage.onclick=()=>{location.hash='#'+item.code};
+
+  const foot=el('div','el-foot');
+  const link=el('a','demo');
+  link.href='#'+item.code;
+  link.dataset.code=item.code;
+  const b=el('b','',item.name);
+  link.append(b);
+
+  const meta=el('div','foot-meta');
+  meta.append(el('span','foot-brand',item.brand));
+  const doc=el('a','doc','规范');
+  doc.href=docUrl(item.doc);
+  doc.setAttribute('aria-label',item.name+'说明');
+  if(online){doc.target='_blank';doc.rel='noopener'}
+  meta.append(doc);
+
+  foot.append(link,meta);
+  card.append(stage,foot);
+  return card;
+}
+
+function escapeHtml(s){return String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]))}
+
+function highlightJsonLines(obj){
+  const text=JSON.stringify(obj,null,2);
+  return text.split('\n').map((line,i)=>{
+    const esc=escapeHtml(line)
+      .replace(/^(\s*&quot;[^&]+&quot;)(:)/,'<span class="tok-k">$1</span>$2')
+      .replace(/:\s*(&quot;[^&]*&quot;)/g,': <span class="tok-s">$1</span>')
+      .replace(/:\s*(-?\d+(?:\.\d+)?|true|false|null)/g,': <span class="tok-num">$1</span>');
+    return `<div class="code-ln"><span class="n">${i+1}</span><span class="c">${esc}</span></div>`;
+  }).join('');
+}
+
+function plainCodeLines(text){
+  return text.split('\n').map((line,i)=>`<div class="code-ln"><span class="n">${i+1}</span><span class="c">${escapeHtml(line)}</span></div>`).join('');
+}
+
+function copyText(text,btn,label){
+  const done=()=>{btn.textContent='已复制 ✓';setTimeout(()=>btn.textContent=label,1400)};
+  if(navigator.clipboard?.writeText)navigator.clipboard.writeText(text).then(done,()=>{fallbackCopy(text);done()});
+  else{fallbackCopy(text);done()}
+}
+function fallbackCopy(text){
+  const ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+  document.body.append(ta);ta.select();try{document.execCommand('copy')}catch{}ta.remove();
+}
+
+function buildAgentPrompt(item){
+  return [
+    `请参考 design-knowledge-base 中的设计规范迁移实现「${item.name}」：`,
+    `- 资源 ID：${item.id}（代号 ${item.code}，项目：${item.brand}）`,
+    `- 规格文档：${item.doc}`,
+    `- 交互演示：${item.path}（渲染引擎：${(ENGINE_META[item.engine]||{}).label||item.engine}）`,
+    `- 核心参数摘要：${item.summary}`,
+    `- 上游提交与许可：${item.commit} · ${item.license}`,
+    item.native?`- 本地原生 PyQt6 对照：${item.native.cmd}`:'',
+    `要求：先读取 ${item.doc} 与同目录 spec.json，严格保留未知参数 null 与上游许可边界，补齐键盘焦点与 prefers-reduced-motion 降级。`,
+  ].filter(Boolean).join('\n');
+}
+
 function play(item){
+  closeOldLiveCards(0);
   const group=entries.filter(e=>e.project===item.project);
   const at=group.indexOf(item);
-  const bar=add($('#player'),'div','','');bar.id='bar';
-  add(bar,'a','','← '+item.brand,'#'+item.project);
-  add(bar,'strong','',item.name);
-  const prev=add(bar,'a','step','←','#'+group[(at+group.length-1)%group.length].code);
-  prev.id='previous';prev.setAttribute('aria-label','上一个演示');
-  add(bar,'a','step','→','#'+group[(at+1)%group.length].code).setAttribute('aria-label','下一个演示');
-  add(bar,'a','','说明',docUrl(item.doc));
-  add(bar,'a','','全屏打开 ↗','../'+item.path);
-  add(bar,'small','',item.hint);
-  const frame=add($('#player'),'iframe','','');
+  const prevItem=group[(at+group.length-1)%group.length];
+  const nextItem=group[(at+1)%group.length];
+  const eng=ENGINE_META[item.engine]||ENGINE_META['web-native'];
+  const player=$('#player');
+  player.replaceChildren();
+
+  /* 顶部导航栏 (保持 check-previews.cjs 关键选择器语义) */
+  const bar=el('div');bar.id='bar';
+  const back=el('a','back-btn','← '+item.brand);back.href='#'+item.project;
+  const title=el('strong','',item.name);
+  const prev=el('a','step','←');prev.id='previous';prev.href='#'+prevItem.code;prev.setAttribute('aria-label','上一个演示');
+  const next=el('a','step','→');next.id='next';next.href='#'+nextItem.code;next.setAttribute('aria-label','下一个演示');
+  const docLink=el('a','bar-link','说明文档');docLink.href=docUrl(item.doc);
+  if(online){docLink.target='_blank';docLink.rel='noopener'}
+  const fullLink=el('a','bar-link','独立全屏 ↗');fullLink.href='../'+item.path;fullLink.target='_blank';fullLink.rel='noopener';
+  bar.append(back,title,prev,next,docLink,fullLink);
+  player.append(bar);
+
+  /* 50/50 Uiverse 工作台 */
+  const wb=el('section','workbench');
+  let stageTheme=item.stage;
+  let stageBg=stageTheme==='light'?'#E8E8E8':'#212121';
+  let speed=1;
+
+  const left=el('div','wb-left '+(stageTheme==='light'?'is-light':'is-dark'));
+  const sbar=el('div','wb-stage-bar');
+  const sLeft=el('div','wb-stage-left');
+  sLeft.innerHTML=`<span class="eng-badge"><i style="background:${eng.color}"></i>${eng.label}</span>`+
+    `<span class="hex-readout" id="hex-out">${stageBg}</span>`;
+  const sRight=el('div','wb-stage-right');
+
+  const themeBtn=el('button','stage-ctrl',stageTheme==='light'?'☀ 亮色舞台':'🌙 暗色舞台');
+  themeBtn.id='stage-theme-btn';themeBtn.type='button';
+  const colorInput=el('input','color-pick');
+  colorInput.type='color';colorInput.value=stageBg.toLowerCase();colorInput.setAttribute('aria-label','自定义舞台背景色');
+  const speedWrap=el('div','wb-stage-right');
+  const speedBtns=[0.25,0.5,1].map(s=>{
+    const b=el('button','stage-ctrl'+(s===1?' active':''),s+'×');
+    b.type='button';b.dataset.speed=String(s);
+    b.onclick=()=>{speed=s;speedBtns.forEach(x=>x.classList.toggle('active',x===b));pushStageState(false)};
+    speedWrap.append(b);return b;
+  });
+  sRight.append(themeBtn,colorInput,speedWrap);
+  sbar.append(sLeft,sRight);
+
+  const frameWrap=el('div','wb-frame-wrap');
+  const frame=el('iframe');
+  frame.name='uiverse-stage';
   frame.title=item.name;
   frame.setAttribute('sandbox','allow-scripts allow-popups allow-popups-to-escape-sandbox');
   frame.src='../'+item.path;
+  frameWrap.append(frame);
+  left.append(sbar,frameWrap);
+
+  function pushStageState(userPicked=false){
+    left.classList.toggle('is-light',stageTheme==='light');
+    left.classList.toggle('is-dark',stageTheme==='dark');
+    left.style.background=stageBg;
+    $('#hex-out').textContent=stageBg.toUpperCase();
+    themeBtn.textContent=stageTheme==='light'?'☀ 亮色舞台':'🌙 暗色舞台';
+    try{frame.contentWindow?.postMessage({type:'uiverse-stage-sync',theme:stageTheme,bg:stageBg,speed,userPicked},'*')}catch{}
+  }
+  themeBtn.onclick=()=>{
+    stageTheme=stageTheme==='light'?'dark':'light';
+    stageBg=stageTheme==='light'?'#E8E8E8':'#212121';
+    colorInput.value=stageBg.toLowerCase();
+    pushStageState(true);
+  };
+  colorInput.oninput=e=>{
+    stageBg=e.target.value.toUpperCase();
+    const r=parseInt(stageBg.slice(1,3),16),g=parseInt(stageBg.slice(3,5),16),b=parseInt(stageBg.slice(5,7),16);
+    stageTheme=(r*299+g*587+b*114)/1000>135?'light':'dark';
+    pushStageState(true);
+  };
+  frame.onload=()=>setTimeout(()=>pushStageState(false),40);
+
+  /* 右侧 50% Inspector */
+  const right=el('div','wb-right');
+  const tabsBar=el('div','wb-tabs');
+  tabsBar.setAttribute('role','tablist');
+  const pane=el('div','wb-pane');
+
+  const tabs=[
+    {id:'guide',label:'交互与 AI 提示词'},
+    {id:'spec',label:'规格 Spec JSON'},
+    {id:'engine',label:item.native?'原生 PyQt6 与引擎':'引擎与许可边界'},
+  ];
+  let activeTab='guide';
+
+  function renderPane(){
+    pane.replaceChildren();
+    if(activeTab==='guide'){
+      const meta=el('div','meta-grid');
+      meta.innerHTML=`
+        <div class="meta-box"><span>固定代号 / 类型</span><strong>#${item.code} · ${item.type==='animation'?'动画':'组件'} · ${item.cat}</strong></div>
+        <div class="meta-box"><span>渲染引擎</span><strong>${eng.label}${item.native?' + PyQt6 原生':''}</strong></div>
+        <div class="meta-box"><span>核心物理 / 时序</span><strong>${escapeHtml(item.summary)}</strong></div>
+        <div class="meta-box"><span>来源提交 / 许可</span><strong>${item.commit} · ${escapeHtml(item.license)}</strong></div>`;
+      const guideCard=el('div','note-card');
+      guideCard.innerHTML=`<b>如何体验与观察</b>${escapeHtml(item.hint)}`;
+      const diffCard=el('div','note-card');
+      diffCard.innerHTML=`<b>独立实现与原生边界</b>${escapeHtml(item.diff||'见项目文档与 example.json 验证范围。')}`;
+
+      const promptText=buildAgentPrompt(item);
+      const codeBox=el('div','code-shell');
+      const chead=el('div','code-head');
+      chead.append(el('span','','Agent 迁移提示词 · '+item.id));
+      const cbtn=el('button','copy-btn cta','复制 Agent 提示词');
+      cbtn.type='button';cbtn.onclick=()=>copyText(promptText,cbtn,'复制 Agent 提示词');
+      chead.append(cbtn);
+      const pre=el('pre','code-pre');
+      pre.innerHTML=plainCodeLines(promptText);
+      codeBox.append(chead,pre);
+      pane.append(meta,guideCard,diffCard,codeBox);
+    }else if(activeTab==='spec'){
+      const specObj={
+        id:item.id,code:item.code,project:item.project,type:item.type,
+        engine:item.engine,category:item.cat,license:item.license,commit:item.commit,
+        timing:item.spec?.timing,properties:item.spec?.properties,
+        states:item.spec?.states,accessibility:item.spec?.accessibility,
+        dependencies:item.spec?.dependencies,
+      };
+      const codeBox=el('div','code-shell');
+      const chead=el('div','code-head');
+      chead.append(el('span','','spec.json 关键规格摘要'));
+      const cbtn=el('button','copy-btn','复制 JSON');
+      cbtn.type='button';cbtn.onclick=()=>copyText(JSON.stringify(specObj,null,2),cbtn,'复制 JSON');
+      chead.append(cbtn);
+      const pre=el('pre','code-pre');
+      pre.innerHTML=highlightJsonLines(specObj);
+      codeBox.append(chead,pre);
+      pane.append(codeBox);
+    }else{
+      if(item.native){
+        const qt=el('div','qt-card');
+        qt.innerHTML=`<h3>🖥 原生 PyQt6 桌面实机交互程序</h3>
+          <p>Ghost Downloader 3 原始动效依赖桌面无边框浮窗、系统亚克力材质与 Qt <code>QPainter / QPropertyAnimation</code>。除左侧 Web 演示外，本库提供可直接在本机运行的原生 PyQt6 交互工作台（含真系统桌面通知栈、右滑关闭与 QPainter 矢量绘制）。</p>`;
+        const codeBox=el('div','code-shell');
+        const chead=el('div','code-head');
+        chead.append(el('span','','本地启动命令（需 Python + PyQt6）'));
+        const cbtn=el('button','copy-btn cta','复制启动命令');
+        cbtn.type='button';cbtn.onclick=()=>copyText(item.native.cmd,cbtn,'复制启动命令');
+        chead.append(cbtn);
+        const pre=el('pre','code-pre');
+        pre.innerHTML=plainCodeLines(item.native.cmd+'\n\n# 离线无头自检（不弹窗）：\nQT_QPA_PLATFORM=offscreen python projects/ghost-downloader-3/native-demos/qt_motion_studio.py --self-test');
+        codeBox.append(chead,pre);
+        const link=el('a','act-pill','查看原生 Qt6 说明文档 ↗');
+        link.href=docUrl(item.native.doc);if(online){link.target='_blank';link.rel='noopener'}
+        qt.append(codeBox,link);
+        pane.append(qt);
+      }
+      const engCard=el('div','note-card');
+      const desc={
+        webgl2:'本项原效果涉及像素级着色器、光学折射或高频发光粒子，已升级为 WebGL2 GLSL ES 3.00 实时片元着色器（无 GPU 环境下自动无缝回退至高精度 Canvas 2D），确保光场、色散与衰减公式高度保真。',
+        'canvas-hw':'本项原效果面向嵌入式 128×64 1-bit OLED 点阵屏或高精度矢量画布，已构建像素点阵荧光屏外壳或高 DPI 物理积分画布仿真，并保持键盘/鼠标与减动兼容。',
+        'web-native':'本项使用原生 HTML / CSS / WAAPI / SVG 闭式解析弹簧实现，无外部脚本与网络请求，可直接通过左侧慢放控制条（0.25× / 0.5× / 1×）逐帧观察曲线细节。',
+      }[item.engine];
+      engCard.innerHTML=`<b>为何选择「${eng.label}」引擎</b>${desc}`;
+      const srcCard=el('div','note-card');
+      srcCard.innerHTML=`<b>上游源码定位与许可提醒</b>上游固定提交 <code>${item.commit}</code> · 许可证 <code>${escapeHtml(item.license)}</code>。<br>本工作台演示属于独立重写研究（original-reimplementation），验证结果仅覆盖本库演示，不替代上游原生 App 实机测试。`;
+      pane.append(engCard,srcCard);
+    }
+  }
+
+  tabs.forEach(t=>{
+    const b=el('button','wb-tab'+(t.id===activeTab?' active':''),t.label);
+    b.type='button';b.role='tab';b.dataset.tab=t.id;
+    b.onclick=()=>{
+      activeTab=t.id;
+      tabsBar.querySelectorAll('.wb-tab').forEach(x=>x.classList.toggle('active',x===b));
+      renderPane();
+    };
+    tabsBar.append(b);
+  });
+  renderPane();
+  right.append(tabsBar,pane);
+  wb.append(left,right);
+  player.append(wb);
+
+  /* 底部药丸操作条 */
+  const actBar=el('div','wb-actions');
+  const g1=el('div','act-group');
+  const favBtn=el('button','act-pill'+(savedSet.has(item.code)?' saved':''),savedSet.has(item.code)?'★ 已收藏':'☆ 收藏元素');
+  favBtn.type='button';
+  favBtn.onclick=()=>{
+    if(savedSet.has(item.code))savedSet.delete(item.code);else savedSet.add(item.code);
+    persistSaved();
+    favBtn.classList.toggle('saved',savedSet.has(item.code));
+    favBtn.textContent=savedSet.has(item.code)?'★ 已收藏':'☆ 收藏元素';
+  };
+  const copyCodeBtn=el('button','act-pill','复制代号 '+item.code);
+  copyCodeBtn.type='button';
+  copyCodeBtn.onclick=()=>copyText(item.code,copyCodeBtn,'复制代号 '+item.code);
+  const reloadBtn=el('button','act-pill','↻ 重载舞台');
+  reloadBtn.type='button';
+  reloadBtn.onclick=()=>{frame.src='../'+item.path};
+  g1.append(favBtn,el('span','vdiv'),copyCodeBtn,reloadBtn);
+
+  const g2=el('div','act-group');
+  const docPill=el('a','act-pill','📄 完整规范');docPill.href=docUrl(item.doc);
+  if(online){docPill.target='_blank';docPill.rel='noopener'}
+  const openPill=el('a','act-pill','↗ 独立打开');openPill.href='../'+item.path;openPill.target='_blank';openPill.rel='noopener';
+  g2.append(docPill,openPill);
+  actBar.append(g1,g2);
+  player.append(actBar);
+
   document.title=item.name+' · '+item.brand;
 }
+
 function render(){
-  const query=$('input').value.trim().toLowerCase().replace(/[（）()]/g,'');
+  const query=$('#search').value.trim().toLowerCase().replace(/[（）()]/g,'');
   const hash=location.hash.slice(1);
-  const current=entries.find(e=>e.project===hash||e.code===hash);
-  $('#player').replaceChildren();
-  const viewing=!query&&current?.code===hash;
+  const byCode=entries.find(e=>e.code===hash);
+  const byProj=PROJECT_ORDER.includes(hash)?hash:null;
+  const viewing=!query&&Boolean(byCode);
+
   document.body.classList.toggle('playing',viewing);
-  if(viewing){play(current);return}
-  const rows=query?entries.filter(e=>[e.name,e.id,e.brand,e.code].join(' ').toLowerCase().includes(query)):
-    current?entries.filter(e=>e.project===hash||e.code===hash):entries;
-  const projects=$('#projects'),items=$('#items');
-  projects.replaceChildren();items.replaceChildren();
-  const title=query?'搜索结果':current?current.brand:'交互预览';
-  document.title=title+' · 设计知识库';$('h1').textContent=title;
-  $('#info').textContent=rows.length+' 个入口 · '+(query||current?'选择名称打开演示':'先选项目，再选择组件或动画');
-  if(!query&&!current){
-    for(const pid of new Set(entries.map(e=>e.project))){
-      const group=entries.filter(e=>e.project===pid),count=group.filter(e=>e.type==='component').length;
-      const card=add(projects,'a','project','','#'+pid);
-      const ranges=['component','animation'].map(k=>group.filter(e=>e.type===k)).filter(g=>g.length).map(g=>g[0].code+'–'+g.at(-1).code);
-      add(card,'span','sig',ranges.join(' / '));
-      add(card,'b','',group[0].brand);add(card,'small','',count+' 个组件 · '+(group.length-count)+' 组动画');
-    }
+  renderSidebar(viewing?byCode.project:byProj);
+
+  if(viewing){
+    play(byCode);
     return;
   }
-  for(const k of ['component','animation']){
-    const group=rows.filter(e=>e.type===k);if(!group.length)continue;
-    add(items,'h2','',(k==='component'?'组件':'动画')+' · '+group.length);
-    for(const item of group){
-      const row=add(items,'div','row',''),link=add(row,'a','demo','',online?'#'+item.code:'../'+item.path);
-      link.dataset.code=item.code;
-      add(link,'b','',item.name);add(link,'small','',(query?item.brand+' · ':'')+item.hint);
-      const doc=add(row,'a','doc','说明',docUrl(item.doc));doc.setAttribute('aria-label',item.name+'说明');
+  $('#player').replaceChildren();
+  closeOldLiveCards(0);
+
+  let rows=entries.filter(e=>{
+    if(byProj&&e.project!==byProj)return false;
+    if(!byProj&&state.cat!=='全部'&&e.cat!==state.cat)return false;
+    if(state.type!=='all'&&e.type!==state.type)return false;
+    if(state.engine==='native-qt'){if(!e.native)return false}
+    else if(state.engine!=='all'&&e.engine!==state.engine)return false;
+    if(state.sort==='saved'&&!savedSet.has(e.code))return false;
+    if(query){
+      const hay=[e.name,e.id,e.brand,e.code,e.cat,e.engine,e.hint,e.native?'pyqt6 qt':''].join(' ').toLowerCase();
+      return hay.includes(query);
     }
+    return true;
+  });
+
+  if(state.sort==='visual'){
+    const score=e=>(e.gif?0:10)+ENGINE_META[e.engine].rank;
+    rows=[...rows].sort((a,b)=>(score(a)-score(b))||(a.code.localeCompare(b.code)));
+  }else if(state.sort==='engine'){
+    rows=[...rows].sort((a,b)=>(ENGINE_META[a.engine].rank-ENGINE_META[b.engine].rank)||(a.code.localeCompare(b.code)));
   }
-  if(!rows.length)add(items,'p','','没有找到对应的名称或代号。');
+
+  const title=query?'搜索结果':byProj?entries.find(e=>e.project===byProj).brand:state.cat!=='全部'?state.cat:'全部元素';
+  $('#page-title').textContent=title;
+  document.title=title+' · 动效与设计语言工作台';
+  const animCnt=rows.filter(r=>r.type==='animation').length;
+  const compCnt=rows.length-animCnt;
+  $('#info').textContent=`共 ${rows.length} 项（${animCnt} 组动画 · ${compCnt} 个组件）· 点击卡片进入 50/50 实时工作台，悬停可卡片内试玩`;
+
+  const projBox=$('#projects');projBox.replaceChildren();
+  const showProjects=!query&&!byProj&&state.cat==='全部'&&state.engine==='all'&&state.type==='all'&&state.sort!=='saved';
+  projBox.hidden=!showProjects;
+  if(showProjects){
+    PROJECT_ORDER.forEach(pid=>{
+      const grp=entries.filter(e=>e.project===pid);
+      const cCnt=grp.filter(e=>e.type==='component').length;
+      const card=el('a','project');card.href='#'+pid;
+      const ranges=['component','animation'].map(k=>grp.filter(e=>e.type===k)).filter(g=>g.length).map(g=>g[0].code+'–'+g.at(-1).code);
+      card.innerHTML=`<div class="project-top"><b>${grp[0].brand}</b><span class="sig">${ranges.join('/')}</span></div><small>${cCnt} 组件 · ${grp.length-cCnt} 动画</small>`;
+      projBox.append(card);
+    });
+  }
+
+  const itemsBox=$('#items');itemsBox.replaceChildren();
+  if(!rows.length){
+    itemsBox.append(el('div','empty-box','没有匹配当前筛选条件的元素，可清空搜索词或切换「全部引擎」。'));
+    return;
+  }
+  const frag=document.createDocumentFragment();
+  rows.forEach(item=>frag.append(buildCard(item)));
+  itemsBox.append(frag);
 }
-$('input').oninput=render;
-$('#home').onclick=e=>{
+
+/* 事件绑定 */
+$('#search').oninput=render;
+$('#home').onclick=$('#nav-all').onclick=e=>{
   e.preventDefault();
-  $('input').value='';
-  if(location.hash)location.hash='';
-  else render();
+  $('#search').value='';
+  state.cat='全部';state.type='all';state.engine='all';state.sort='visual';
+  document.querySelectorAll('.type-tabs button').forEach(b=>b.classList.toggle('active',b.dataset.type==='all'));
+  document.querySelectorAll('#engine-chips .fchip').forEach(b=>b.classList.toggle('active',b.dataset.engine==='all'));
+  $('#sort-by').value='visual';
+  if(location.hash)location.hash='';else render();
 };
-window.onhashchange=()=>{$('input').value='';render();window.scrollTo(0,0)};
+document.querySelectorAll('.type-tabs button').forEach(b=>b.onclick=()=>{
+  state.type=b.dataset.type;
+  document.querySelectorAll('.type-tabs button').forEach(x=>x.classList.toggle('active',x===b));
+  render();
+});
+document.querySelectorAll('#engine-chips .fchip').forEach(b=>b.onclick=()=>{
+  state.engine=b.dataset.engine;
+  document.querySelectorAll('#engine-chips .fchip').forEach(x=>x.classList.toggle('active',x===b));
+  render();
+});
+$('#stage-filter').onchange=e=>{state.stageMode=e.target.value;render()};
+$('#sort-by').onchange=e=>{state.sort=e.target.value;render()};
+$('#m-project').onchange=e=>{location.hash=e.target.value?'#'+e.target.value:''};
+$('#m-cat').onchange=e=>{state.cat=e.target.value;if(location.hash)location.hash='';else render()};
+window.onhashchange=()=>{$('#search').value='';render();window.scrollTo(0,0)};
 render();
 </script>
 </html>

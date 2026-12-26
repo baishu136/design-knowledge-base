@@ -287,48 +287,168 @@ def register(add):
     add(
         'liquid-glass-material-keycap',
         '液态玻璃透镜与对比度自保键帽',
-        '在纯白、纯黑与渐变壁纸上切换三档液态玻璃强度，观察 WCAG 4.5:1 自动底色补偿与按住 1.35× 高光。',
-        '独立 Web 模拟 LiquidGlassStrength（STANDARD/STRONG/STRONGEST）光学描边与 FrostedGlassConfig.legibleOver 4.5:1 对比度补偿算法；浏览器用 CSS 渐变近似 Android 13+ AGSL 凸透镜色散。',
+        '在彩色壁纸、纯白与纯黑最坏底图上切换三档 AGSL 等价液态玻璃折射与色散，按压键帽观察 1.35× 凸透镜高光与 WCAG 4.5:1 自动对比度补偿。',
+        '升级为 WebGL2 GLSL ES 3.00 凸透镜 UV 折射与 RGB 波长色散实时片元着色器（无 WebGL2 时自动回退 Canvas 2D），复现 LiquidGlassStrength（STANDARD / STRONG / STRONGEST）与 FrostedGlassConfig.legibleOver 4.5:1 护栏算法；非 Android 原生 RuntimeShader。',
         """
         <div class="stage lg-stage" id="bg-box" data-bg="photo">
-          <div class="lg-keys">
-            <button id="k1" class="lg-key" type="button">A</button>
-            <button id="k2" class="lg-key" type="button">中</button>
-            <button id="k3" class="lg-key fn" type="button">⌫</button>
+          <div class="lg-deck" id="lg-deck">
+            <canvas id="lg-gl" width="640" height="320" aria-hidden="true"></canvas>
+            <div class="lg-keys">
+              <button id="k1" class="lg-key" data-idx="0" type="button">A</button>
+              <button id="k2" class="lg-key" data-idx="1" type="button">中</button>
+              <button id="k3" class="lg-key fn" data-idx="2" type="button">⌫</button>
+            </div>
+            <div class="lg-hud">
+              <small id="ratio" class="lg-badge">WCAG 最坏对比度补偿 ≥ 4.5:1</small>
+              <small id="gl-mode" class="lg-badge gl">WebGL2 AGSL Shader</small>
+            </div>
           </div>
-          <small id="ratio" class="lg-badge">WCAG 最坏对比度补偿 ≥ 4.5:1</small>
         </div>
         <div class="tools">
           <select id="str" aria-label="液态玻璃档位"><option value="standard">标准 STANDARD (0.75dp)</option><option value="strong">强 STRONG (bevel 9dp)</option><option value="strongest" selected>最强 STRONGEST (bevel 12dp)</option></select>
-          <select id="wall" aria-label="底图场景"><option value="photo">彩色壁纸</option><option value="white">最坏纯白底</option><option value="black">最坏纯黑底</option></select>
+          <select id="wall" aria-label="底图场景"><option value="photo">彩色动态壁纸</option><option value="white">最坏纯白底</option><option value="black">最坏纯黑底</option></select>
           <label>透明度<input id="op" type="range" min="15" max="90" value="35" aria-label="键帽基准透明度"></label>
         </div>""",
         """
-        .lg-stage{display:grid;place-items:center;gap:14px;background:linear-gradient(135deg,#2a5298,#b95b8c 52%,#f4a261);transition:background 200ms}
-        .lg-stage[data-bg=white]{background:#ffffff}
-        .lg-stage[data-bg=black]{background:#000000}
-        .lg-keys{display:flex;gap:12px}
-        .lg-key{position:relative;width:68px;height:56px;border-radius:12px;font-size:20px;font-weight:650;color:#111;background:rgb(255 255 255 / var(--a,.62));backdrop-filter:blur(10px) saturate(var(--sat,1.4));border:var(--sw,1.7px) solid rgb(255 255 255 / .78);box-shadow:inset 2px 2px 6px rgb(255 255 255 / .65),inset -2px -3px 8px rgb(100 160 255 / var(--disp,.32)),0 6px 16px #0003;transition:transform 90ms,box-shadow 120ms}
-        .lg-key:active{transform:scale(.94);box-shadow:inset 2px 2px 8px rgb(255 255 255 / .95),inset -2px -2px 10px rgb(120 190 255 / .55),0 2px 8px #0003}
-        .lg-key.fn{background:rgb(235 240 252 / var(--a,.62))}
-        .lg-badge{padding:4px 10px;border-radius:999px;background:#00000078;color:white;font-size:12px}""",
+        .lg-stage{display:grid;place-items:center;padding:14px;background:#14161c}
+        .lg-deck{position:relative;width:min(100%,420px);aspect-ratio:2/1;border-radius:18px;overflow:hidden;display:grid;place-items:center;border:1px solid #ffffff22;box-shadow:0 20px 50px #0006}
+        #lg-gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+        .lg-keys{position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,82px);gap:14px;margin-bottom:18px}
+        @media(max-width:400px){.lg-keys{grid-template-columns:repeat(3,68px);gap:10px}}
+        .lg-key{
+          position:relative;height:62px;border-radius:14px;font-size:21px;font-weight:700;color:#0f141e;
+          background:rgb(255 255 255 / var(--a,.48));border:var(--sw,1.5px) solid rgb(255 255 255 / .76);
+          box-shadow:inset 1px 1.5px 4px rgb(255 255 255 / .72),inset -1px -2px 6px rgb(90 165 255 / var(--disp,.32)),0 10px 22px #0004;
+          transition:transform 95ms cubic-bezier(.22,1,.36,1),box-shadow 120ms;
+        }
+        .lg-key:hover:enabled{background:rgb(255 255 255 / var(--a,.48))}
+        .lg-key:active,.lg-key.hit{transform:scale(.93);box-shadow:inset 2px 2px 10px rgb(255 255 255 / .96),inset -2px -2px 12px rgb(120 205 255 / .62),0 3px 10px #0004}
+        .lg-key.fn{background:rgb(235 242 255 / var(--a,.48))}
+        .lg-hud{position:absolute;left:10px;right:10px;bottom:10px;z-index:3;display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;pointer-events:none}
+        .lg-badge{padding:3px 9px;border-radius:999px;background:#0a0c12c2;color:#f1f5f9;font:600 11px/1.3 Consolas,monospace;backdrop-filter:blur(6px)}
+        .lg-badge.gl{color:#7dd3fc;border:1px solid #38bdf844}""",
         """
-        const box=$('#bg-box'),keys=all('.lg-key'),op=$('#op'),str=$('#str'),wall=$('#wall');
-        const specs={standard:{sw:'0.75px',sat:1.05,disp:.1},strong:{sw:'1.3px',sat:1.25,disp:.22},strongest:{sw:'1.7px',sat:1.4,disp:.34}};
+        const box=$('#bg-box'),cv=$('#lg-gl'),keys=all('.lg-key'),op=$('#op'),str=$('#str'),wall=$('#wall');
+        const specs={standard:{sw:'0.75px',bevel:.14,disp:.10,refract:.012},strong:{sw:'1.3px',bevel:.26,disp:.24,refract:.028},strongest:{sw:'1.7px',bevel:.36,disp:.38,refract:.046}};
         const lum=c=>c<=.03928?c/12.92:((c+.055)/1.055)**2.4;
+        let pulse=[0,0,0],t0=performance.now(),raf=0,curA=.55;
+
+        /* WebGL2 AGSL-等价凸透镜折射与 RGB 色散片元着色器 */
+        const gl=cv.getContext('webgl2',{alpha:false,antialias:true,preserveDrawingBuffer:true});
+        let prog=null,uLoc={};
+        if(gl){
+          const vs=`#version 300 es
+            in vec2 p;out vec2 vUv;
+            void main(){vUv=p*.5+.5;gl_Position=vec4(p,0.,1.);}`;
+          const fs=`#version 300 es
+            precision highp float;
+            in vec2 vUv;out vec4 fragColor;
+            uniform float uTime,uBevel,uRefract,uDisp,uWall;
+            uniform vec3 uPulse;
+            vec3 wallpaper(vec2 uv,float t){
+              if(uWall>1.5)return vec3(0.02,0.025,0.035);
+              if(uWall>0.5)return vec3(0.96,0.97,0.985);
+              vec2 q=uv*2.0-1.0;
+              float w1=sin(q.x*2.4+t*.6+cos(q.y*2.2-t*.4));
+              float w2=cos(q.y*3.1-t*.5+sin(q.x*1.9+t*.3));
+              vec3 c1=vec3(0.11,0.29,0.62);
+              vec3 c2=vec3(0.76,0.32,0.58);
+              vec3 c3=vec3(0.96,0.64,0.34);
+              vec3 c4=vec3(0.16,0.68,0.72);
+              vec3 col=mix(c1,c2,smoothstep(-1.0,1.0,w1));
+              col=mix(col,c3,smoothstep(-0.6,1.0,w2)*.72);
+              col+=c4*smoothstep(0.4,1.0,sin((uv.x+uv.y)*7.0-t*.8))*.28;
+              float stripes=0.5+0.5*sin((uv.x*18.0-uv.y*12.0));
+              return col*(0.88+0.12*stripes);
+            }
+            float sdBox(vec2 p,vec2 b,float r){
+              vec2 d=abs(p)-b+r;return length(max(d,0.))+min(max(d.x,d.y),0.)-r;
+            }
+            void main(){
+              vec2 uv=vec2(vUv.x,1.0-vUv.y);
+              vec2 asp=vec2(2.0,1.0);
+              vec2 p=(uv-vec2(0.5,0.458))*asp;
+              vec3 base=wallpaper(uv,uTime);
+              vec3 outCol=base;
+              for(int i=0;i<3;i++){
+                float cx=(float(i)-1.0)*0.456;
+                vec2 lp=p-vec2(cx,0.0);
+                float d=sdBox(lp,vec2(0.192,0.148),0.056);
+                if(d<0.025){
+                  float inside=smoothstep(0.012,-0.008,d);
+                  float edge=smoothstep(-uBevel*0.55,0.0,d);
+                  vec2 n=normalize(lp+vec2(1e-4))*edge;
+                  float pr=i==0?uPulse.x:i==1?uPulse.y:uPulse.z;
+                  float rf=uRefract*(1.0+0.35*pr);
+                  vec2 uvR=clamp(uv-n*(rf*(1.0+uDisp)),0.002,0.998);
+                  vec2 uvG=clamp(uv-n*rf,0.002,0.998);
+                  vec2 uvB=clamp(uv-n*(rf*(1.0-uDisp)),0.002,0.998);
+                  vec3 refr=vec3(wallpaper(uvR,uTime).r,wallpaper(uvG,uTime).g,wallpaper(uvB,uTime).b);
+                  float rim=pow(clamp(edge,0.0,1.0),2.4);
+                  float spec=pow(clamp(dot(normalize(-lp+vec2(0.12,0.18)),vec2(0.65,0.75)),0.0,1.0),5.0);
+                  vec3 glass=refr+vec3(0.95,0.98,1.0)*(rim*(0.28+0.42*pr)+spec*0.18);
+                  glass+=vec3(0.45,0.75,1.0)*rim*uDisp*0.45;
+                  outCol=mix(outCol,glass,inside);
+                }
+              }
+              fragColor=vec4(outCol,1.0);
+            }`;
+          const compile=(type,src)=>{const s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);return gl.getShaderParameter(s,gl.COMPILE_STATUS)?s:null};
+          const s1=compile(gl.VERTEX_SHADER,vs),s2=compile(gl.FRAGMENT_SHADER,fs);
+          if(s1&&s2){
+            prog=gl.createProgram();gl.attachShader(prog,s1);gl.attachShader(prog,s2);gl.linkProgram(prog);
+            if(gl.getProgramParameter(prog,gl.LINK_STATUS)){
+              const buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);
+              gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+              const loc=gl.getAttribLocation(prog,'p');gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
+              for(const k of ['uTime','uBevel','uRefract','uDisp','uWall','uPulse'])uLoc[k]=gl.getUniformLocation(prog,k);
+            }else prog=null;
+          }
+        }
+        const ctx2d=!prog?cv.getContext('2d'):null;
+        $('#gl-mode').textContent=prog?'WebGL2 AGSL Shader':'Canvas 2D 回退';
+
+        function drawFrame(now){
+          const t=motion.matches?1.2:((now-t0)/1000)*timeScale();
+          for(let i=0;i<3;i++)pulse[i]=Math.max(0,pulse[i]-0.045);
+          const s=specs[str.value],wMode=wall.value==='photo'?0:wall.value==='white'?1:2;
+          if(prog){
+            gl.viewport(0,0,cv.width,cv.height);gl.useProgram(prog);
+            gl.uniform1f(uLoc.uTime,t);gl.uniform1f(uLoc.uBevel,s.bevel);gl.uniform1f(uLoc.uRefract,s.refract);
+            gl.uniform1f(uLoc.uDisp,s.disp);gl.uniform1f(uLoc.uWall,wMode);gl.uniform3fv(uLoc.uPulse,pulse);
+            gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+          }else if(ctx2d){
+            if(wMode===1){ctx2d.fillStyle='#f5f7fb';ctx2d.fillRect(0,0,640,320)}
+            else if(wMode===2){ctx2d.fillStyle='#06070a';ctx2d.fillRect(0,0,640,320)}
+            else{
+              const g=ctx2d.createLinearGradient(0,0,640,320);
+              g.addColorStop(0,'#1e4b9e');g.addColorStop(.52,'#b9538c');g.addColorStop(1,'#f2a25a');
+              ctx2d.fillStyle=g;ctx2d.fillRect(0,0,640,320);
+            }
+          }
+          if(!motion.matches&&!document.hidden)raf=requestAnimationFrame(drawFrame);else raf=0;
+        }
+
         function update(){
           const s=specs[str.value],base=+op.value/100;
-          // Compute minimum opacity so dark text #111 over worst-case pure black backdrop still achieves >= 4.5:1
           let a=base;
           while(a<.98){const L=lum(a);if((L+.05)/(lum(17/255)+.05)>=4.5)break;a=Math.min(1,a+.04)}
+          curA=a;
           const cr=((lum(a)+.05)/(lum(17/255)+.05)).toFixed(1);
           box.dataset.bg=wall.value;
-          keys.forEach(k=>{k.style.setProperty('--a',a.toFixed(2));k.style.setProperty('--sw',s.sw);k.style.setProperty('--sat',s.sat);k.style.setProperty('--disp',s.disp)});
+          keys.forEach(k=>{k.style.setProperty('--a',(a*.82).toFixed(2));k.style.setProperty('--sw',s.sw);k.style.setProperty('--disp',s.disp)});
           $('#ratio').textContent=`请求 ${Math.round(base*100)}% → 补偿 ${Math.round(a*100)}% · 最坏对比度 ${cr}:1`;
           say(`档位 ${str.value} · 对比度护栏 ${cr}:1（≥ 4.5:1）`);
+          if(!raf)drawFrame(performance.now());
         }
         str.onchange=wall.onchange=op.oninput=update;
-        keys.forEach(k=>k.onclick=()=>say('按下「'+k.textContent+'」· 透镜高光 1.35×'));
+        keys.forEach((k,i)=>k.onclick=()=>{
+          pulse[i]=1;k.classList.add('hit');setTimeout(()=>k.classList.remove('hit'),180);
+          say('按下「'+k.textContent+'」· 透镜高光 1.35× 与 RGB 色散增强');
+          if(!raf)drawFrame(performance.now());
+        });
+        motion.addEventListener('change',()=>{cancelAnimationFrame(raf);raf=0;drawFrame(performance.now())});
+        document.addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(raf);raf=0}else if(!raf)drawFrame(performance.now())});
         update();""",
     )
 

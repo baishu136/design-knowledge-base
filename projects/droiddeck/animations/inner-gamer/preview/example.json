@@ -12,8 +12,8 @@
   "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
   "upstream_commit": "f65e7a3d436bee56f32626dc3536708d12e43162",
   "upstream_license": "GPL-3.0",
-  "scope": "拖动速度滑杆或暂停主题色变化。",
-  "differences": "独立 Web 重写。按 3 度量化和 60 度偏移绘制局部色样，使用 HSV 原始色对，未加入调色板的可读性修正。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "scope": "拖动速度滑杆或暂停主题色变化，观察 3° 量化步进与 60° 伴生渐变在 WebGL2 流光表面的同步响应。",
+  "differences": "独立 Web 重写。升级为 WebGL2 GLSL 动态 HSV 表面着色器（同步 CSS 渐变降级），严格保持 3° 量化步进与 +60° 伴生色对，未加入调色板对比度修正。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
   "requirements": "本地打开 demo.html，使用现代浏览器。",
   "verification": [
     "original-reimplementation",

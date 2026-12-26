@@ -11,7 +11,13 @@
       "name": "CherryUI BottomSheet（1101）",
       "hint": "打开面板，拖动把手或选择高度档位。按 Esc 或点击遮罩退出。",
       "path": "projects/cherry-studio-app/components/bottom-sheet/examples/demo.html",
-      "doc": "projects/cherry-studio-app/components/bottom-sheet/README.md"
+      "doc": "projects/cherry-studio-app/components/bottom-sheet/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "浮层与手势",
+      "summary": "统一移动面板壳",
+      "license": "AGPL-3.0",
+      "commit": "e6d157d2ea60"
     },
     {
       "code": "1102",
@@ -22,7 +28,13 @@
       "name": "CherryUI Button（1102）",
       "hint": "按住按钮观察透明度，松开启动加载。试试切换外形或禁用。",
       "path": "projects/cherry-studio-app/components/button/examples/demo.html",
-      "doc": "projects/cherry-studio-app/components/button/README.md"
+      "doc": "projects/cherry-studio-app/components/button/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "summary": "动作按钮与文字/图标动作",
+      "license": "AGPL-3.0",
+      "commit": "e6d157d2ea60"
     },
     {
       "code": "1103",
@@ -33,7 +45,13 @@
       "name": "MenuContent / MenuPanel（1103）",
       "hint": "点击右侧更多按钮，切换置顶状态。可在展开过程中快速再次点击。",
       "path": "projects/cherry-studio-app/components/menu/examples/demo.html",
-      "doc": "projects/cherry-studio-app/components/menu/README.md"
+      "doc": "projects/cherry-studio-app/components/menu/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "浮层与手势",
+      "summary": "锚定操作、分组菜单及勾选项",
+      "license": "AGPL-3.0",
+      "commit": "e6d157d2ea60"
     },
     {
       "code": "1104",
@@ -44,7 +62,13 @@
       "name": "自适应Sidebar列策略（1104）",
       "hint": "切换窗口条件，观察文件栏、折叠铰链和收起偏好的优先级。",
       "path": "projects/cherry-studio-app/components/sidebar-column/examples/demo.html",
-      "doc": "projects/cherry-studio-app/components/sidebar-column/README.md"
+      "doc": "projects/cherry-studio-app/components/sidebar-column/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "浮层与手势",
+      "summary": "手机抽屉、宽窗常驻列与折叠屏布局",
+      "license": "AGPL-3.0",
+      "commit": "e6d157d2ea60"
     },
     {
       "code": "1105",
@@ -55,7 +79,13 @@
       "name": "SwitchControl（Android/Web）（1105）",
       "hint": "切换任一选项，观察三种尺寸的开关。打开辅助线可查看额外的点击范围。",
       "path": "projects/cherry-studio-app/components/switch/examples/demo.html",
-      "doc": "projects/cherry-studio-app/components/switch/README.md"
+      "doc": "projects/cherry-studio-app/components/switch/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "summary": "布尔偏好控制",
+      "license": "AGPL-3.0",
+      "commit": "e6d157d2ea60"
     },
     {
       "code": "1611",
@@ -66,7 +96,14 @@
       "name": "离散滑杆磁吸（1611）",
       "hint": "拖动滑杆后释放，或点击下一档。左右键也能切换。",
       "path": "projects/cherry-studio-app/animations/effort-slider/preview/demo.html",
-      "doc": "projects/cherry-studio-app/animations/effort-slider/README.md"
+      "doc": "projects/cherry-studio-app/animations/effort-slider/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "gif": "cherry-studio-app/1611.gif",
+      "summary": "200 ms · Easing.out(Easing.cubic)",
+      "license": "AGPL-3.0",
+      "commit": "e6d157d2ea60"
     },
     {
       "code": "1612",
@@ -75,9 +112,16 @@
       "brand": "Cherry Studio Mobile",
       "type": "animation",
       "name": "图片生成珠光 Shader（1612）",
-      "hint": "暂停高光或切换深浅底色，比较珠光、光谱条纹与闪点。",
+      "hint": "暂停高光或切换深浅底色，比较 WebGL2 GLSL 实时渲染的珠光、光谱条纹与微闪点。",
       "path": "projects/cherry-studio-app/animations/foil-loader/preview/demo.html",
-      "doc": "projects/cherry-studio-app/animations/foil-loader/README.md"
+      "doc": "projects/cherry-studio-app/animations/foil-loader/README.md",
+      "engine": "webgl2",
+      "stage": "dark",
+      "cat": "光学与着色器",
+      "gif": "cherry-studio-app/1612.gif",
+      "summary": "2400 ms",
+      "license": "AGPL-3.0",
+      "commit": "e6d157d2ea60"
     },
     {
       "code": "1613",
@@ -88,7 +132,14 @@
       "name": "图片捏合/双击缩放（1613）",
       "hint": "双击指定位置放大或复位。双指捏合调整倍率，放大后可拖动。",
       "path": "projects/cherry-studio-app/animations/image-zoom/preview/demo.html",
-      "doc": "projects/cherry-studio-app/animations/image-zoom/README.md"
+      "doc": "projects/cherry-studio-app/animations/image-zoom/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "gif": "cherry-studio-app/1613.gif",
+      "summary": "动态物理时长",
+      "license": "AGPL-3.0",
+      "commit": "e6d157d2ea60"
     },
     {
       "code": "1614",
@@ -99,7 +150,14 @@
       "name": "可中断展开菜单（1614）",
       "hint": "点击右侧更多按钮，切换置顶状态。可在展开过程中快速再次点击。",
       "path": "projects/cherry-studio-app/components/menu/examples/demo.html",
-      "doc": "projects/cherry-studio-app/animations/menu-panel/README.md"
+      "doc": "projects/cherry-studio-app/animations/menu-panel/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "浮层与手势",
+      "gif": "cherry-studio-app/1614.gif",
+      "summary": "open:350ms / close:250ms",
+      "license": "AGPL-3.0",
+      "commit": "e6d157d2ea60"
     },
     {
       "code": "1615",
@@ -110,7 +168,14 @@
       "name": "原生底部面板高度跟随（1615）",
       "hint": "打开面板，拖动把手或选择高度档位。按 Esc 或点击遮罩退出。",
       "path": "projects/cherry-studio-app/components/bottom-sheet/examples/demo.html",
-      "doc": "projects/cherry-studio-app/animations/native-bottom-sheet/README.md"
+      "doc": "projects/cherry-studio-app/animations/native-bottom-sheet/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "浮层与手势",
+      "gif": "cherry-studio-app/1615.gif",
+      "summary": "动态物理时长",
+      "license": "AGPL-3.0",
+      "commit": "e6d157d2ea60"
     },
     {
       "code": "1616",
@@ -121,7 +186,14 @@
       "name": "短语弹簧切换（1616）",
       "hint": "切换短语，反向播放比较进入和离开轨道。",
       "path": "projects/cherry-studio-app/animations/rotating-text/preview/demo.html",
-      "doc": "projects/cherry-studio-app/animations/rotating-text/README.md"
+      "doc": "projects/cherry-studio-app/animations/rotating-text/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "弹簧与物理",
+      "gif": "cherry-studio-app/1616.gif",
+      "summary": "enter_fade:200ms / exit_fade:120ms · Spring(damping=31.5, mass=1, stiffness=248)",
+      "license": "AGPL-3.0",
+      "commit": "e6d157d2ea60"
     },
     {
       "code": "1617",
@@ -132,7 +204,14 @@
       "name": "固定槽位的图标替换弹簧（1617）",
       "hint": "点击消息旁的复制图标，再点一次切回。观察按钮的边框是否移动。",
       "path": "projects/cherry-studio-app/animations/icon-swap/preview/demo.html",
-      "doc": "projects/cherry-studio-app/animations/icon-swap/README.md"
+      "doc": "projects/cherry-studio-app/animations/icon-swap/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "弹簧与物理",
+      "gif": "cherry-studio-app/1617.gif",
+      "summary": "动态物理时长 · Spring(stiffness=320, damping=24, mass=0.85)",
+      "license": "AGPL-3.0",
+      "commit": "905e795884ae"
     },
     {
       "code": "1618",
@@ -143,7 +222,14 @@
       "name": "头像描边闪光与额度弧交接（1618）",
       "hint": "先播放高光，再调节额度或暂时隐藏数据。观察圆弧从正上方开始退让。",
       "path": "projects/cherry-studio-app/animations/avatar-quota/preview/demo.html",
-      "doc": "projects/cherry-studio-app/animations/avatar-quota/README.md"
+      "doc": "projects/cherry-studio-app/animations/avatar-quota/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "加载与进度",
+      "gif": "cherry-studio-app/1618.gif",
+      "summary": "morph:350ms / glint:700ms",
+      "license": "AGPL-3.0",
+      "commit": "905e795884ae"
     },
     {
       "code": "2101",
@@ -154,7 +240,13 @@
       "name": "AdaptiveSheet（2101）",
       "hint": "比较手机底部滑入和平板居中淡入。手机模式可下拖关闭。",
       "path": "projects/mihon/components/adaptive-sheet/examples/demo.html",
-      "doc": "projects/mihon/components/adaptive-sheet/README.md"
+      "doc": "projects/mihon/components/adaptive-sheet/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "浮层与手势",
+      "summary": "手机底部面板/平板居中面板",
+      "license": "Apache-2.0",
+      "commit": "4823ba69ca65"
     },
     {
       "code": "2102",
@@ -165,7 +257,13 @@
       "name": "CollapsibleBox（2102）",
       "hint": "点击行标题或用空格展开，再次操作时可反向收起。",
       "path": "projects/mihon/components/collapsible-box/examples/demo.html",
-      "doc": "projects/mihon/components/collapsible-box/README.md"
+      "doc": "projects/mihon/components/collapsible-box/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "summary": "设置/说明组的渐进披露",
+      "license": "Apache-2.0",
+      "commit": "4823ba69ca65"
     },
     {
       "code": "2103",
@@ -176,7 +274,13 @@
       "name": "CombinedCircularProgressIndicator（2103）",
       "hint": "拖动进度条。数值为零显示未知进度，达到 100% 后环仍继续旋转。",
       "path": "projects/mihon/components/combined-progress/examples/demo.html",
-      "doc": "projects/mihon/components/combined-progress/README.md"
+      "doc": "projects/mihon/components/combined-progress/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "加载与进度",
+      "summary": "下载等任务进度反馈",
+      "license": "Apache-2.0",
+      "commit": "4823ba69ca65"
     },
     {
       "code": "2104",
@@ -187,7 +291,13 @@
       "name": "TwoPanelBox（2104）",
       "hint": "改变模拟窗口宽度与安全边距，或切换从右到左的布局方向。",
       "path": "projects/mihon/components/two-panel/examples/demo.html",
-      "doc": "projects/mihon/components/two-panel/README.md"
+      "doc": "projects/mihon/components/two-panel/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "summary": "大屏主从信息并列",
+      "license": "Apache-2.0",
+      "commit": "4823ba69ca65"
     },
     {
       "code": "2611",
@@ -198,7 +308,14 @@
       "name": "自适应面板锚点进出（2611）",
       "hint": "比较手机底部滑入和平板居中淡入。手机模式可下拖关闭。",
       "path": "projects/mihon/components/adaptive-sheet/examples/demo.html",
-      "doc": "projects/mihon/animations/adaptive-sheet/README.md"
+      "doc": "projects/mihon/animations/adaptive-sheet/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "浮层与手势",
+      "gif": "mihon/2611.gif",
+      "summary": "350 ms · tween default",
+      "license": "Apache-2.0",
+      "commit": "4823ba69ca65"
     },
     {
       "code": "2612",
@@ -209,7 +326,14 @@
       "name": "交互驱动的按钮高度过渡（2612）",
       "hint": "悬停、按住或用 Tab 聚焦，观察阴影变化。",
       "path": "projects/mihon/animations/button-elevation/preview/demo.html",
-      "doc": "projects/mihon/animations/button-elevation/README.md"
+      "doc": "projects/mihon/animations/button-elevation/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "gif": "mihon/2612.gif",
+      "summary": "incoming:120ms / press_or_focus_outgoing:150ms / hover_outgoing:120ms",
+      "license": "Apache-2.0",
+      "commit": "4823ba69ca65"
     },
     {
       "code": "2613",
@@ -220,7 +344,14 @@
       "name": "持续旋转的确定进度（2613）",
       "hint": "拖动进度条。数值为零显示未知进度，达到 100% 后环仍继续旋转。",
       "path": "projects/mihon/components/combined-progress/examples/demo.html",
-      "doc": "projects/mihon/animations/combined-progress/README.md"
+      "doc": "projects/mihon/animations/combined-progress/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "加载与进度",
+      "gif": "mihon/2613.gif",
+      "summary": "rotation:2000ms",
+      "license": "Apache-2.0",
+      "commit": "4823ba69ca65"
     },
     {
       "code": "2614",
@@ -231,7 +362,14 @@
       "name": "快滚条显隐与拖动（2614）",
       "hint": "滚动章节，拖动右侧滑块，停下两秒观察淡出。",
       "path": "projects/mihon/animations/fast-scroller/preview/demo.html",
-      "doc": "projects/mihon/animations/fast-scroller/README.md"
+      "doc": "projects/mihon/animations/fast-scroller/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "gif": "mihon/2614.gif",
+      "summary": "动态物理时长 · tween default",
+      "license": "Apache-2.0",
+      "commit": "4823ba69ca65"
     },
     {
       "code": "2615",
@@ -242,7 +380,14 @@
       "name": "沉浸阅读控制层（2615）",
       "hint": "点按阅读区或下方按钮隐藏工具栏，再次点按恢复。",
       "path": "projects/mihon/animations/reader-bars/preview/demo.html",
-      "doc": "projects/mihon/animations/reader-bars/README.md"
+      "doc": "projects/mihon/animations/reader-bars/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "浮层与手势",
+      "gif": "mihon/2615.gif",
+      "summary": "slide:200ms / fade:150ms · tween default",
+      "license": "Apache-2.0",
+      "commit": "4823ba69ca65"
     },
     {
       "code": "2616",
@@ -253,7 +398,14 @@
       "name": "页面共享轴过渡（2616）",
       "hint": "进入下一页，再返回。比较同一水平轴上的运动方向。",
       "path": "projects/mihon/animations/shared-axis-navigation/preview/demo.html",
-      "doc": "projects/mihon/animations/shared-axis-navigation/README.md"
+      "doc": "projects/mihon/animations/shared-axis-navigation/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "浮层与手势",
+      "gif": "mihon/2616.gif",
+      "summary": "动态物理时长",
+      "license": "Apache-2.0",
+      "commit": "4823ba69ca65"
     },
     {
       "code": "2617",
@@ -264,7 +416,14 @@
       "name": "双边预测返回与取消回落（2617）",
       "hint": "从画面左侧或右侧向内拖，可上下偏移。短拖回弹，长拖返回。也可用下方按钮重播。",
       "path": "projects/mihon/animations/predictive-back/preview/demo.html",
-      "doc": "projects/mihon/animations/predictive-back/README.md"
+      "doc": "projects/mihon/animations/predictive-back/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "浮层与手势",
+      "gif": "mihon/2617.gif",
+      "summary": "commit:250ms / scrim:233ms / cancel_base:1000ms",
+      "license": "Apache-2.0",
+      "commit": "2cf5477dd036"
     },
     {
       "code": "2618",
@@ -275,7 +434,14 @@
       "name": "笔记更新时淡入与自适应高度（2618）",
       "hint": "反复切换长短笔记。留意第一屏直接显示，更新后只有新文字淡入。",
       "path": "projects/mihon/animations/notes-reflow/preview/demo.html",
-      "doc": "projects/mihon/animations/notes-reflow/README.md"
+      "doc": "projects/mihon/animations/notes-reflow/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "gif": "mihon/2618.gif",
+      "summary": "fade:500ms",
+      "license": "Apache-2.0",
+      "commit": "2cf5477dd036"
     },
     {
       "code": "3101",
@@ -286,7 +452,13 @@
       "name": "Shadcn Button（3101）",
       "hint": "切换按钮样式，提交后再试一次点击。",
       "path": "projects/cherry-studio/components/button/examples/demo.html",
-      "doc": "projects/cherry-studio/components/button/README.md"
+      "doc": "projects/cherry-studio/components/button/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "summary": "桌面工具栏和表单动作",
+      "license": "AGPL-3.0",
+      "commit": "c3263227592a"
     },
     {
       "code": "3102",
@@ -297,7 +469,13 @@
       "name": "Radix Dialog（3102）",
       "hint": "打开对话框，试试 Tab、Esc 和点击遮罩。",
       "path": "projects/cherry-studio/components/dialog/examples/demo.html",
-      "doc": "projects/cherry-studio/components/dialog/README.md"
+      "doc": "projects/cherry-studio/components/dialog/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "浮层与手势",
+      "summary": "模态窗口与嵌套交互层",
+      "license": "AGPL-3.0",
+      "commit": "c3263227592a"
     },
     {
       "code": "3103",
@@ -308,7 +486,13 @@
       "name": "PageSidebar（3103）",
       "hint": "拖动分隔线或按左右方向键调整宽度。输入筛选词后收起再展开。",
       "path": "projects/cherry-studio/components/resource-pane/examples/demo.html",
-      "doc": "projects/cherry-studio/components/resource-pane/README.md"
+      "doc": "projects/cherry-studio/components/resource-pane/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "浮层与手势",
+      "summary": "聊天资源/会话列表栏",
+      "license": "AGPL-3.0",
+      "commit": "c3263227592a"
     },
     {
       "code": "3104",
@@ -319,7 +503,13 @@
       "name": "应用Sidebar宽度策略（3104）",
       "hint": "慢慢拖动到 50 与 120 之间，观察松手前后的宽度。",
       "path": "projects/cherry-studio/components/sidebar-width-policy/examples/demo.html",
-      "doc": "projects/cherry-studio/components/sidebar-width-policy/README.md"
+      "doc": "projects/cherry-studio/components/sidebar-width-policy/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "summary": "导航栏hidden/icon/full三态",
+      "license": "AGPL-3.0",
+      "commit": "c3263227592a"
     },
     {
       "code": "3611",
@@ -330,7 +520,14 @@
       "name": "输入框归位反馈（3611）",
       "hint": "输入一段文字再点归位。可以反复触发，文本保持不变。",
       "path": "projects/cherry-studio/animations/composer-dock/preview/demo.html",
-      "doc": "projects/cherry-studio/animations/composer-dock/README.md"
+      "doc": "projects/cherry-studio/animations/composer-dock/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "浮层与手势",
+      "gif": "cherry-studio/3611.gif",
+      "summary": "220 ms",
+      "license": "AGPL-3.0",
+      "commit": "c3263227592a"
     },
     {
       "code": "3612",
@@ -341,7 +538,14 @@
       "name": "Dialog内容与遮罩（3612）",
       "hint": "打开对话框，试试 Tab、Esc 和点击遮罩。",
       "path": "projects/cherry-studio/components/dialog/examples/demo.html",
-      "doc": "projects/cherry-studio/animations/dialog/README.md"
+      "doc": "projects/cherry-studio/animations/dialog/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "浮层与手势",
+      "gif": "cherry-studio/3612.gif",
+      "summary": "overlay_open:220ms / content_open:260ms / close:200ms",
+      "license": "AGPL-3.0",
+      "commit": "c3263227592a"
     },
     {
       "code": "3613",
@@ -352,7 +556,14 @@
       "name": "用量格子入场（3613）",
       "hint": "重新播放用量方格的缩放和淡入。",
       "path": "projects/cherry-studio/animations/heatmap-entry/preview/demo.html",
-      "doc": "projects/cherry-studio/animations/heatmap-entry/README.md"
+      "doc": "projects/cherry-studio/animations/heatmap-entry/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "加载与进度",
+      "gif": "cherry-studio/3613.gif",
+      "summary": "520 ms",
+      "license": "AGPL-3.0",
+      "commit": "c3263227592a"
     },
     {
       "code": "3614",
@@ -363,7 +574,14 @@
       "name": "资源栏宽度展开（3614）",
       "hint": "拖动分隔线或按左右方向键调整宽度。输入筛选词后收起再展开。",
       "path": "projects/cherry-studio/components/resource-pane/examples/demo.html",
-      "doc": "projects/cherry-studio/animations/resource-pane/README.md"
+      "doc": "projects/cherry-studio/animations/resource-pane/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "浮层与手势",
+      "gif": "cherry-studio/3614.gif",
+      "summary": "300 ms · Motion easeInOut",
+      "license": "AGPL-3.0",
+      "commit": "c3263227592a"
     },
     {
       "code": "3615",
@@ -374,7 +592,14 @@
       "name": "方向感知选择浮层（3615）",
       "hint": "选择展开方向，点开浮层。再次点击或按 Esc 收起。",
       "path": "projects/cherry-studio/animations/selector-shell/preview/demo.html",
-      "doc": "projects/cherry-studio/animations/selector-shell/README.md"
+      "doc": "projects/cherry-studio/animations/selector-shell/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "浮层与手势",
+      "gif": "cherry-studio/3615.gif",
+      "summary": "open:150ms / close:120ms",
+      "license": "AGPL-3.0",
+      "commit": "c3263227592a"
     },
     {
       "code": "3616",
@@ -385,7 +610,14 @@
       "name": "可取消的阅读定位滚动（3616）",
       "hint": "跳到另一端，途中反向点击或用滚轮打断。",
       "path": "projects/cherry-studio/animations/smooth-scroll/preview/demo.html",
-      "doc": "projects/cherry-studio/animations/smooth-scroll/README.md"
+      "doc": "projects/cherry-studio/animations/smooth-scroll/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "gif": "cherry-studio/3616.gif",
+      "summary": "动态物理时长",
+      "license": "AGPL-3.0",
+      "commit": "c3263227592a"
     },
     {
       "code": "3617",
@@ -396,7 +628,14 @@
       "name": "文字流光等待态（3617）",
       "hint": "暂停和继续文字流光，观察文字区域以外的背景。",
       "path": "projects/cherry-studio/animations/text-shimmer/preview/demo.html",
-      "doc": "projects/cherry-studio/animations/text-shimmer/README.md"
+      "doc": "projects/cherry-studio/animations/text-shimmer/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "光学与着色器",
+      "gif": "cherry-studio/3617.gif",
+      "summary": "3000 ms · linear",
+      "license": "AGPL-3.0",
+      "commit": "c3263227592a"
     },
     {
       "code": "3618",
@@ -407,7 +646,14 @@
       "name": "搜索框展开与延后交还入口（3618）",
       "hint": "点放大镜或展开按钮，输入文字后按两次 Esc。第一次清空，第二次收起并返回焦点。",
       "path": "projects/cherry-studio/animations/search-reveal/preview/demo.html",
-      "doc": "projects/cherry-studio/animations/search-reveal/README.md"
+      "doc": "projects/cherry-studio/animations/search-reveal/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "浮层与手势",
+      "gif": "cherry-studio/3618.gif",
+      "summary": "width:300ms / input:300ms / button:100ms · Motion easeInOut，控制点未在组件中配置",
+      "license": "AGPL-3.0",
+      "commit": "1fa4611dbb5a"
     },
     {
       "code": "4101",
@@ -418,7 +664,13 @@
       "name": "CardDetailHost（4101）",
       "hint": "点击封面进入详情，再返回并立即打开另一张，检查内容是否被旧回调清除。",
       "path": "projects/droiddeck/components/card-detail-host/examples/demo.html",
-      "doc": "projects/droiddeck/components/card-detail-host/README.md"
+      "doc": "projects/droiddeck/components/card-detail-host/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "弹簧与物理",
+      "summary": "从游戏grid进入详情且保留返回画面",
+      "license": "GPL-3.0",
+      "commit": "f65e7a3d436b"
     },
     {
       "code": "4102",
@@ -429,7 +681,13 @@
       "name": "ColorPickerDialog（4102）",
       "hint": "点击编辑，拖动色轮或用方向键微调滑杆。试试输入 #fa6 和无效色值。",
       "path": "projects/droiddeck/components/color-picker/examples/demo.html",
-      "doc": "projects/droiddeck/components/color-picker/README.md"
+      "doc": "projects/droiddeck/components/color-picker/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "控件与微交互",
+      "summary": "自定义渐变和True Black强调色",
+      "license": "GPL-3.0",
+      "commit": "f65e7a3d436b"
     },
     {
       "code": "4103",
@@ -440,7 +698,13 @@
       "name": "FocusGlideHost与glideBorder（4103）",
       "hint": "鼠标移过卡片或按方向键切换焦点。按 Enter 选择，比较焦点与选中状态。",
       "path": "projects/droiddeck/components/focus-host/examples/demo.html",
-      "doc": "projects/droiddeck/components/focus-host/README.md"
+      "doc": "projects/droiddeck/components/focus-host/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "弹簧与物理",
+      "summary": "整窗口手柄/键盘焦点提示",
+      "license": "GPL-3.0",
+      "commit": "f65e7a3d436b"
     },
     {
       "code": "4104",
@@ -451,7 +715,13 @@
       "name": "LauncherLayout与AppScale（4104）",
       "hint": "更改导航方向和界面比例，观察实际可用区域。双屏模式优先使用侧栏。",
       "path": "projects/droiddeck/components/launcher-layout/examples/demo.html",
-      "doc": "projects/droiddeck/components/launcher-layout/README.md"
+      "doc": "projects/droiddeck/components/launcher-layout/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "控件与微交互",
+      "summary": "底部/侧边导航与用户界面缩放",
+      "license": "GPL-3.0",
+      "commit": "f65e7a3d436b"
     },
     {
       "code": "4105",
@@ -462,7 +732,13 @@
       "name": "LiftHero（4105）",
       "hint": "点击或向上拖动把手。试试慢拖、快速下甩和 Esc 返回。",
       "path": "projects/droiddeck/components/lift-hero/examples/demo.html",
-      "doc": "projects/droiddeck/components/lift-hero/README.md"
+      "doc": "projects/droiddeck/components/lift-hero/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "弹簧与物理",
+      "summary": "Hero页面的设置/启动复合层",
+      "license": "GPL-3.0",
+      "commit": "f65e7a3d436b"
     },
     {
       "code": "4106",
@@ -473,7 +749,13 @@
       "name": "PrimaryButton（4106）",
       "hint": "悬停、按住再松开。切换尺寸，观察按钮记录的起始矩形。",
       "path": "projects/droiddeck/components/primary-button/examples/demo.html",
-      "doc": "projects/droiddeck/components/primary-button/README.md"
+      "doc": "projects/droiddeck/components/primary-button/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "控件与微交互",
+      "summary": "手柄/触摸共用的启动主动作",
+      "license": "GPL-3.0",
+      "commit": "f65e7a3d436b"
     },
     {
       "code": "4107",
@@ -484,7 +766,13 @@
       "name": "TabStrip与BumperKey（4107）",
       "hint": "使用 LB / RB 或左右方向键环绕选择。缩小窗口，查看选中项自动滚入视野。",
       "path": "projects/droiddeck/components/tab-strip/examples/demo.html",
-      "doc": "projects/droiddeck/components/tab-strip/README.md"
+      "doc": "projects/droiddeck/components/tab-strip/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "控件与微交互",
+      "summary": "手柄LB/RB与触摸横向tab",
+      "license": "GPL-3.0",
+      "commit": "f65e7a3d436b"
     },
     {
       "code": "4611",
@@ -495,7 +783,14 @@
       "name": "主按钮按压与高亮光晕（4611）",
       "hint": "悬停、按住再松开。切换尺寸，观察按钮记录的起始矩形。",
       "path": "projects/droiddeck/components/primary-button/examples/demo.html",
-      "doc": "projects/droiddeck/animations/button-press/README.md"
+      "doc": "projects/droiddeck/animations/button-press/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "控件与微交互",
+      "gif": "droiddeck/4611.gif",
+      "summary": "shadow:300ms · Spring(dampingRatio=0.5, stiffness=Spring.StiffnessMedium (依赖常量未展开))",
+      "license": "GPL-3.0",
+      "commit": "f65e7a3d436b"
     },
     {
       "code": "4612",
@@ -506,7 +801,14 @@
       "name": "标签选中背景的先后缘弹性（4612）",
       "hint": "点选不同标签，或快速切换方向。观察背景的两侧如何追赶。",
       "path": "projects/droiddeck/animations/chip-glide/preview/demo.html",
-      "doc": "projects/droiddeck/animations/chip-glide/README.md"
+      "doc": "projects/droiddeck/animations/chip-glide/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "弹簧与物理",
+      "gif": "droiddeck/4612.gif",
+      "summary": "show:160ms / hide:120ms · Spring(lead, trail)",
+      "license": "GPL-3.0",
+      "commit": "f65e7a3d436b"
     },
     {
       "code": "4613",
@@ -517,7 +819,14 @@
       "name": "保留速度的焦点环追随（4613）",
       "hint": "鼠标移过卡片或按方向键切换焦点。按 Enter 选择，比较焦点与选中状态。",
       "path": "projects/droiddeck/components/focus-host/examples/demo.html",
-      "doc": "projects/droiddeck/animations/focus-glide/README.md"
+      "doc": "projects/droiddeck/animations/focus-glide/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "弹簧与物理",
+      "gif": "droiddeck/4613.gif",
+      "summary": "动态物理时长 · Spring(lead, trail)",
+      "license": "GPL-3.0",
+      "commit": "f65e7a3d436b"
     },
     {
       "code": "4614",
@@ -526,9 +835,16 @@
       "brand": "DroidDeck",
       "type": "animation",
       "name": "量化更新的动态RGB主题（4614）",
-      "hint": "拖动速度滑杆或暂停主题色变化。",
+      "hint": "拖动速度滑杆或暂停主题色变化，观察 3° 量化步进与 60° 伴生渐变在 WebGL2 流光表面的同步响应。",
       "path": "projects/droiddeck/animations/inner-gamer/preview/demo.html",
-      "doc": "projects/droiddeck/animations/inner-gamer/README.md"
+      "doc": "projects/droiddeck/animations/inner-gamer/README.md",
+      "engine": "webgl2",
+      "stage": "dark",
+      "cat": "光学与着色器",
+      "gif": "droiddeck/4614.gif",
+      "summary": "动态物理时长 · LinearEasing",
+      "license": "GPL-3.0",
+      "commit": "f65e7a3d436b"
     },
     {
       "code": "4615",
@@ -539,7 +855,14 @@
       "name": "按钮四边扩张到启动场景（4615）",
       "hint": "从按钮位置展开到整个模拟屏。四边首次覆盖后显示完成，重置可再次体验。",
       "path": "projects/droiddeck/animations/launch-flood/preview/demo.html",
-      "doc": "projects/droiddeck/animations/launch-flood/README.md"
+      "doc": "projects/droiddeck/animations/launch-flood/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "弹簧与物理",
+      "gif": "droiddeck/4615.gif",
+      "summary": "动态物理时长 · Spring(dampingRatio=0.48, stiffness=lerp(110,190,travel/far))",
+      "license": "GPL-3.0",
+      "commit": "f65e7a3d436b"
     },
     {
       "code": "4616",
@@ -550,7 +873,14 @@
       "name": "场景升降面板与内容错峰（4616）",
       "hint": "点击或向上拖动把手。试试慢拖、快速下甩和 Esc 返回。",
       "path": "projects/droiddeck/components/lift-hero/examples/demo.html",
-      "doc": "projects/droiddeck/animations/lift-sheet/README.md"
+      "doc": "projects/droiddeck/animations/lift-sheet/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "弹簧与物理",
+      "gif": "droiddeck/4616.gif",
+      "summary": "sink_open:260ms / piece_open:220ms / piece_exit:90ms · Spring(lift_open, lift_exit)",
+      "license": "GPL-3.0",
+      "commit": "f65e7a3d436b"
     },
     {
       "code": "4617",
@@ -561,7 +891,14 @@
       "name": "品牌形变旋转加载器（4617）",
       "hint": "暂停或继续旋转，观察转动、弯折和中心点的相位。",
       "path": "projects/droiddeck/animations/logo-throbber/preview/demo.html",
-      "doc": "projects/droiddeck/animations/logo-throbber/README.md"
+      "doc": "projects/droiddeck/animations/logo-throbber/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "加载与进度",
+      "gif": "droiddeck/4617.gif",
+      "summary": "1900 ms",
+      "license": "GPL-3.0",
+      "commit": "f65e7a3d436b"
     },
     {
       "code": "4618",
@@ -572,7 +909,14 @@
       "name": "卡片至详情容器过渡（4618）",
       "hint": "点击封面进入详情，再返回并立即打开另一张，检查内容是否被旧回调清除。",
       "path": "projects/droiddeck/components/card-detail-host/examples/demo.html",
-      "doc": "projects/droiddeck/animations/page-flood/README.md"
+      "doc": "projects/droiddeck/animations/page-flood/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "弹簧与物理",
+      "gif": "droiddeck/4618.gif",
+      "summary": "target_content_in:240ms / target_tile_out:220ms / ordinary_content_in:320ms · Spring(ordinary_enter_ratio=0.5, ordinary_enter_stiffness=lerp(150,260,lead))",
+      "license": "GPL-3.0",
+      "commit": "f65e7a3d436b"
     },
     {
       "code": "4619",
@@ -583,7 +927,14 @@
       "name": "会话Activity上下交接（4619）",
       "hint": "切换进入和退出，观察整屏的垂直交接。",
       "path": "projects/droiddeck/animations/session-activity/preview/demo.html",
-      "doc": "projects/droiddeck/animations/session-activity/README.md"
+      "doc": "projects/droiddeck/animations/session-activity/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "浮层与手势",
+      "gif": "droiddeck/4619.gif",
+      "summary": "enter:380ms / exit:320ms",
+      "license": "GPL-3.0",
+      "commit": "f65e7a3d436b"
     },
     {
       "code": "4620",
@@ -594,7 +945,14 @@
       "name": "胶囊按钮延展为阶梯菜单（4620）",
       "hint": "点击右上角的选项，观察胶囊下沿连成菜单。可快速反向或按 Esc 关闭。",
       "path": "projects/droiddeck/animations/step-out/preview/demo.html",
-      "doc": "projects/droiddeck/animations/step-out/README.md"
+      "doc": "projects/droiddeck/animations/step-out/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "浮层与手势",
+      "gif": "droiddeck/4620.gif",
+      "summary": "dim:260ms / tint:200ms / item:220ms · Spring(damping_ratio=0.8, stiffness=380)",
+      "license": "GPL-3.0",
+      "commit": "bbb058a675f9"
     },
     {
       "code": "5101",
@@ -605,7 +963,13 @@
       "name": "计费周期子选择器（5101）",
       "hint": "选择升级方案，再切换计费周期。",
       "path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
-      "doc": "projects/smooth-option-switcher/components/billing-menu/README.md"
+      "doc": "projects/smooth-option-switcher/components/billing-menu/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "summary": "依附于 Premium 的月付和年付选择，收起时保留当前值并作为预览。",
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "commit": "190a9fca0dca"
     },
     {
       "code": "5102",
@@ -616,7 +980,13 @@
       "name": "方案分段选择器（5102）",
       "hint": "切换主方案，观察选中区域。",
       "path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
-      "doc": "projects/smooth-option-switcher/components/plan-switcher/README.md"
+      "doc": "projects/smooth-option-switcher/components/plan-switcher/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "summary": "二选一方案，只有付费档需要周期。包含一个常驻的计费子组件。",
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "commit": "190a9fca0dca"
     },
     {
       "code": "5611",
@@ -627,7 +997,14 @@
       "name": "月付与年付次滑块切换（5611）",
       "hint": "进入升级方案，在月付与年付之间切换。",
       "path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
-      "doc": "projects/smooth-option-switcher/animations/billing-glide/README.md"
+      "doc": "projects/smooth-option-switcher/animations/billing-glide/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "gif": "smooth-option-switcher/5611.gif",
+      "summary": "left:500ms / selected_text:500ms / unselected_text:500ms · cubic-bezier",
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "commit": "190a9fca0dca"
     },
     {
       "code": "5612",
@@ -638,7 +1015,14 @@
       "name": "主滑块平移与 Free 文字变色（5612）",
       "hint": "在基础与升级之间切换。",
       "path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
-      "doc": "projects/smooth-option-switcher/animations/primary-glide/README.md"
+      "doc": "projects/smooth-option-switcher/animations/primary-glide/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "gif": "smooth-option-switcher/5612.gif",
+      "summary": "slider:500ms / free_text:100ms · cubic-bezier",
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "commit": "190a9fca0dca"
     },
     {
       "code": "5613",
@@ -649,7 +1033,14 @@
       "name": "计费子菜单原位展开与标题退场（5613）",
       "hint": "激活升级方案，观察计费选项展开。",
       "path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
-      "doc": "projects/smooth-option-switcher/animations/submenu-expand/README.md"
+      "doc": "projects/smooth-option-switcher/animations/submenu-expand/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "gif": "smooth-option-switcher/5613.gif",
+      "summary": "title:300ms / menu:500ms / dot:500ms · cubic-bezier",
+      "license": "MIT (upstream original contributions only; video excerpts excluded)",
+      "commit": "190a9fca0dca"
     },
     {
       "code": "6101",
@@ -660,7 +1051,13 @@
       "name": "Button 按钮与长按确认（6101）",
       "hint": "按住 Save 或空格，观察白色区域退去。提前松开可以取消。",
       "path": "projects/lilt/components/button/examples/demo.html",
-      "doc": "projects/lilt/components/button/README.md"
+      "doc": "projects/lilt/components/button/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "summary": "需要确认的设备命令或异步保存。",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6102",
@@ -671,7 +1068,13 @@
       "name": "CheckBox 复选行（6102）",
       "hint": "点按一行更改设置。开启模拟失败，观察旧值恢复与横向反馈。",
       "path": "projects/lilt/components/checkbox/examples/demo.html",
-      "doc": "projects/lilt/components/checkbox/README.md"
+      "doc": "projects/lilt/components/checkbox/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "summary": "一个独立开关。",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6103",
@@ -682,7 +1085,13 @@
       "name": "Chip 文字标记（6103）",
       "hint": "点击标签只发出事件。用屏外按钮调用 SetOn，改变横线。",
       "path": "projects/lilt/components/chip/examples/demo.html",
-      "doc": "projects/lilt/components/chip/README.md"
+      "doc": "projects/lilt/components/chip/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "summary": "在短标签下标出持久状态。",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6104",
@@ -693,7 +1102,13 @@
       "name": "Choice 横向单选（6104）",
       "hint": "选择一个均衡模式。左右方向键移动焦点，空格确认。",
       "path": "projects/lilt/components/choice/examples/demo.html",
-      "doc": "projects/lilt/components/choice/README.md"
+      "doc": "projects/lilt/components/choice/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "summary": "紧凑单行模式选择。",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6105",
@@ -704,7 +1119,13 @@
       "name": "Dialog 模态确认（6105）",
       "hint": "点按 Apply，尝试成功和失败两条路径。失败时保留对话框。 按 Esc 返回。",
       "path": "projects/lilt/components/dialog/examples/demo.html",
-      "doc": "projects/lilt/components/dialog/README.md"
+      "doc": "projects/lilt/components/dialog/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "summary": "少量互斥动作与短提示。",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6106",
@@ -715,7 +1136,13 @@
       "name": "Drawer 四边抽屉（6106）",
       "hint": "从屏外选择边缘，点按 Open。观察贴边一侧的轮廓与关闭方向。 按 Esc 返回。",
       "path": "projects/lilt/components/drawer/examples/demo.html",
-      "doc": "projects/lilt/components/drawer/README.md"
+      "doc": "projects/lilt/components/drawer/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "summary": "以屏边承载次级任务。",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6107",
@@ -726,7 +1153,13 @@
       "name": "Input 单行编辑（6107）",
       "hint": "输入短名称。在保存时继续输入，观察成功追报或失败回退。",
       "path": "projects/lilt/components/input/examples/demo.html",
-      "doc": "projects/lilt/components/input/README.md"
+      "doc": "projects/lilt/components/input/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "summary": "接收字符设备或屏上输入法的短文本。",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6108",
@@ -737,7 +1170,13 @@
       "name": "SoftKeyboard 软键盘（6108）",
       "hint": "打开键盘，试用 Shift、123、退格与 OK。确认前只改预览。 按 Esc 返回。",
       "path": "projects/lilt/components/keyboard/examples/demo.html",
-      "doc": "projects/lilt/components/keyboard/README.md"
+      "doc": "projects/lilt/components/keyboard/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "summary": "没有外接键盘时输入英文或符号。",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6109",
@@ -748,7 +1187,13 @@
       "name": "Label 溢出文字（6109）",
       "hint": "让长标题获得焦点，等一秒观察滚动。切换短标题或移开焦点使其归位。",
       "path": "projects/lilt/components/label/examples/demo.html",
-      "doc": "projects/lilt/components/label/README.md"
+      "doc": "projects/lilt/components/label/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "summary": "在狭窄区域内保留一行完整名称。",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6110",
@@ -759,7 +1204,13 @@
       "name": "List 垂直菜单（6110）",
       "hint": "用 ↑ ↓ 或屏外按键换行，回车打开详情，Esc 返回。试试连续反向移动。",
       "path": "projects/lilt/components/list/examples/demo.html",
-      "doc": "projects/lilt/components/list/README.md"
+      "doc": "projects/lilt/components/list/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "summary": "用方向键浏览长于视口的菜单。",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6111",
@@ -770,7 +1221,13 @@
       "name": "ListItem 设置行（6111）",
       "hint": "点按 Sync。比较快速完成和等待三点，或模拟一次失败。",
       "path": "projects/lilt/components/list-item/examples/demo.html",
-      "doc": "projects/lilt/components/list-item/README.md"
+      "doc": "projects/lilt/components/list-item/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "summary": "标题与一个尾值共同触发操作。",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6112",
@@ -781,7 +1238,13 @@
       "name": "Radio 单选行与 RadioGroup（6112）",
       "hint": "点按一行更改设置。开启模拟失败，观察旧值恢复与横向反馈。",
       "path": "projects/lilt/components/radio/examples/demo.html",
-      "doc": "projects/lilt/components/radio/README.md"
+      "doc": "projects/lilt/components/radio/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "summary": "多行中选一个持久值。",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6113",
@@ -792,7 +1255,13 @@
       "name": "Scroll 滚动视口（6113）",
       "hint": "在屏内上下拖动，到边缘继续拉。也能用方向键或屏外按钮滚动。",
       "path": "projects/lilt/components/scroll/examples/demo.html",
-      "doc": "projects/lilt/components/scroll/README.md"
+      "doc": "projects/lilt/components/scroll/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "summary": "单轴或双轴浏览超出视口的内容。",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6114",
@@ -803,7 +1272,13 @@
       "name": "Select 底部选项列表（6114）",
       "hint": "打开 Mode 更换速度。选中后自动收起，再次打开会定位当前项。 按 Esc 返回。",
       "path": "projects/lilt/components/select/examples/demo.html",
-      "doc": "projects/lilt/components/select/README.md"
+      "doc": "projects/lilt/components/select/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "summary": "主页面只显示当前值，进入二级界面单选。",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6115",
@@ -814,7 +1289,13 @@
       "name": "Toast 非模态提示（6115）",
       "hint": "连续按 Save 或 Copy。提示在底部替换，底层按钮保持可操作。",
       "path": "projects/lilt/components/toast/examples/demo.html",
-      "doc": "projects/lilt/components/toast/README.md"
+      "doc": "projects/lilt/components/toast/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "summary": "短暂反馈保存或切换结果。",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6116",
@@ -825,7 +1306,13 @@
       "name": "Toggles 横向多选（6116）",
       "hint": "分别开关三个音效，查看位掩码如何变化。",
       "path": "projects/lilt/components/toggles/examples/demo.html",
-      "doc": "projects/lilt/components/toggles/README.md"
+      "doc": "projects/lilt/components/toggles/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "summary": "同一行组合多个独立选项。",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6611",
@@ -836,7 +1323,14 @@
       "name": "Control 延迟等待与结果换位（6611）",
       "hint": "取消长按，开启模拟失败并点击 Save，等待结果换位。",
       "path": "projects/lilt/components/button/examples/demo.html",
-      "doc": "projects/lilt/animations/busy-result/README.md"
+      "doc": "projects/lilt/animations/busy-result/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "gif": "lilt/6611.gif",
+      "summary": "动态物理时长 · Spring(Snappy, Bouncy)",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6612",
@@ -847,7 +1341,14 @@
       "name": "Chip 居中弹性下划线（6612）",
       "hint": "选择一个均衡模式。左右方向键移动焦点，空格确认。",
       "path": "projects/lilt/components/choice/examples/demo.html",
-      "doc": "projects/lilt/animations/chip-fill/README.md"
+      "doc": "projects/lilt/animations/chip-fill/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "gif": "lilt/6612.gif",
+      "summary": "动态物理时长 · Spring(ChipSpring)",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6613",
@@ -858,7 +1359,14 @@
       "name": "Cursor 四边反色焦点（6613）",
       "hint": "按 ↑ ↓ 快速反向，观察反色框的两条边。",
       "path": "projects/lilt/components/list/examples/demo.html",
-      "doc": "projects/lilt/animations/cursor-glide/README.md"
+      "doc": "projects/lilt/animations/cursor-glide/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "gif": "lilt/6613.gif",
+      "summary": "动态物理时长",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6614",
@@ -869,7 +1377,14 @@
       "name": "Cursor 压缩、倾斜与跃迁（6614）",
       "hint": "按住 Save 再松开，观察焦点框被压缩。",
       "path": "projects/lilt/components/button/examples/demo.html",
-      "doc": "projects/lilt/animations/cursor-press/README.md"
+      "doc": "projects/lilt/animations/cursor-press/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "gif": "lilt/6614.gif",
+      "summary": "动态物理时长 · Spring(Interactive, CursorRelease)",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6615",
@@ -880,7 +1395,14 @@
       "name": "Dialog 上方落入（6615）",
       "hint": "点按 Apply，尝试成功和失败两条路径。失败时保留对话框。 按 Esc 返回。",
       "path": "projects/lilt/components/dialog/examples/demo.html",
-      "doc": "projects/lilt/animations/dialog-drop/README.md"
+      "doc": "projects/lilt/animations/dialog-drop/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "gif": "lilt/6615.gif",
+      "summary": "动态物理时长 · Spring(Default)",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6616",
@@ -891,7 +1413,14 @@
       "name": "Scroll 拖动、橡皮筋与外推（6616）",
       "hint": "在屏内上下拖动，到边缘继续拉。也能用方向键或屏外按钮滚动。",
       "path": "projects/lilt/components/scroll/examples/demo.html",
-      "doc": "projects/lilt/animations/drag-fling/README.md"
+      "doc": "projects/lilt/animations/drag-fling/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "gif": "lilt/6616.gif",
+      "summary": "动态物理时长 · Spring(Default, Snappy) · 跟手 Jump，释放走 wave",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6617",
@@ -902,7 +1431,14 @@
       "name": "Drawer 贴边滑入（6617）",
       "hint": "从屏外选择边缘，点按 Open。观察贴边一侧的轮廓与关闭方向。 按 Esc 返回。",
       "path": "projects/lilt/components/drawer/examples/demo.html",
-      "doc": "projects/lilt/animations/drawer-slide/README.md"
+      "doc": "projects/lilt/animations/drawer-slide/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "gif": "lilt/6617.gif",
+      "summary": "动态物理时长 · Spring(Smooth)",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6618",
@@ -913,7 +1449,14 @@
       "name": "Button 长按裁切确认（6618）",
       "hint": "按住 700 ms 或提前松开，比较提交和取消。",
       "path": "projects/lilt/components/button/examples/demo.html",
-      "doc": "projects/lilt/animations/hold-confirm/README.md"
+      "doc": "projects/lilt/animations/hold-confirm/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "gif": "lilt/6618.gif",
+      "summary": "动态物理时长 · Spring(Snappy) · 蓄力逐帧线性累加，回退 Snappy",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6619",
@@ -924,7 +1467,14 @@
       "name": "CheckBox 与 Radio 中心填充（6619）",
       "hint": "点按一行更改设置。开启模拟失败，观察旧值恢复与横向反馈。",
       "path": "projects/lilt/components/checkbox/examples/demo.html",
-      "doc": "projects/lilt/animations/mark-fill/README.md"
+      "doc": "projects/lilt/animations/mark-fill/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "gif": "lilt/6619.gif",
+      "summary": "动态物理时长 · Spring(Bouncy)",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6620",
@@ -935,7 +1485,14 @@
       "name": "Label 端点停留与弹性回读（6620）",
       "hint": "让长标题获得焦点，等一秒观察滚动。切换短标题或移开焦点使其归位。",
       "path": "projects/lilt/components/label/examples/demo.html",
-      "doc": "projects/lilt/animations/marquee/README.md"
+      "doc": "projects/lilt/animations/marquee/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "gif": "lilt/6620.gif",
+      "summary": "动态物理时长 · Spring(Default) · 前进线性，返回 Default",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6621",
@@ -946,7 +1503,14 @@
       "name": "Push 页面视差与返回预移（6621）",
       "hint": "打开详情，按下 Esc 预移，松开返回。",
       "path": "projects/lilt/components/list/examples/demo.html",
-      "doc": "projects/lilt/animations/page-stack/README.md"
+      "doc": "projects/lilt/animations/page-stack/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "gif": "lilt/6621.gif",
+      "summary": "动态物理时长 · Spring(Smooth, CursorLeap)",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6622",
@@ -957,7 +1521,14 @@
       "name": "Scroll 焦点距离错峰（6622）",
       "hint": "移动到第五行，观察列表各行到位的先后。",
       "path": "projects/lilt/components/list/examples/demo.html",
-      "doc": "projects/lilt/animations/scroll-wave/README.md"
+      "doc": "projects/lilt/animations/scroll-wave/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "gif": "lilt/6622.gif",
+      "summary": "动态物理时长 · Spring(Default, Snappy) · 按距离拉长 Response，同帧启动",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6623",
@@ -968,7 +1539,14 @@
       "name": "Toast 底部提示替换（6623）",
       "hint": "连续按 Save 或 Copy。提示在底部替换，底层按钮保持可操作。",
       "path": "projects/lilt/components/toast/examples/demo.html",
-      "doc": "projects/lilt/animations/toast-slide/README.md"
+      "doc": "projects/lilt/animations/toast-slide/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "gif": "lilt/6623.gif",
+      "summary": "动态物理时长 · Spring(Smooth)",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "6624",
@@ -979,7 +1557,14 @@
       "name": "跨层焦点起跳与落地压缩（6624）",
       "hint": "切换两层菜单，观察反色焦点框的上下沿。快速连续切换可叠加起跳速度。",
       "path": "projects/lilt/animations/cursor-leap/preview/demo.html",
-      "doc": "projects/lilt/animations/cursor-leap/README.md"
+      "doc": "projects/lilt/animations/cursor-leap/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "嵌入式 OLED",
+      "gif": "lilt/6624.gif",
+      "summary": "动态物理时长 · Spring(CursorLeap)",
+      "license": "MIT",
+      "commit": "3dbdc3fa3826"
     },
     {
       "code": "7101",
@@ -990,7 +1575,13 @@
       "name": "3D 立体按压按钮（7101）",
       "hint": "悬停观察顶面弹性预抬，按下体验 34 ms 瞬时下陷与 600 ms 柔缓回弹。可用空格键操作。",
       "path": "projects/uiverse-galaxy/components/pushable-3d-button/examples/demo.html",
-      "doc": "projects/uiverse-galaxy/components/pushable-3d-button/README.md"
+      "doc": "projects/uiverse-galaxy/components/pushable-3d-button/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "summary": "需要强烈物理按压反馈的主操作触发按钮（来源 Buttons/cssbuttons-io_evil-monkey-41.html，作者 cssbu",
+      "license": "MIT",
+      "commit": "adbd2adde0a2"
     },
     {
       "code": "7102",
@@ -1001,7 +1592,13 @@
       "name": "胶囊图标弹性切换开关（7102）",
       "hint": "点击或按空格切换开关，观察滑块 200 ms 过冲、拖尾短线与内部叉号/对勾互换。",
       "path": "projects/uiverse-galaxy/components/bubble-icon-toggle/examples/demo.html",
-      "doc": "projects/uiverse-galaxy/components/bubble-icon-toggle/README.md"
+      "doc": "projects/uiverse-galaxy/components/bubble-icon-toggle/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "summary": "以颜色、滑块位移、拖尾短线和内部叉号/对勾双图标互换表达二态偏好（来源 Toggle-switches/Galahhad_modern-quai",
+      "license": "MIT",
+      "commit": "adbd2adde0a2"
     },
     {
       "code": "7103",
@@ -1012,7 +1609,13 @@
       "name": "波浪浮动标签输入框（7103）",
       "hint": "点击输入框或输入内容，观察字符按 50 ms 级联上浮与底部高亮线从中心向两侧展开。",
       "path": "projects/uiverse-galaxy/components/wave-label-input/examples/demo.html",
-      "doc": "projects/uiverse-galaxy/components/wave-label-input/README.md"
+      "doc": "projects/uiverse-galaxy/components/wave-label-input/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "summary": "聚焦或有值时通过逐字波浪上浮标签与中心展开下划线强化输入引导（来源 Inputs/AbanoubMagdy1_afraid-yak-99.htm",
+      "license": "MIT",
+      "commit": "adbd2adde0a2"
     },
     {
       "code": "7104",
@@ -1023,7 +1626,13 @@
       "name": "双面 3D 翻转卡片（7104）",
       "hint": "悬停卡片、点击卡片或按下方按钮触发 800 ms 透视翻转，隐藏面自动禁用键盘焦点。",
       "path": "projects/uiverse-galaxy/components/flip-3d-card/examples/demo.html",
-      "doc": "projects/uiverse-galaxy/components/flip-3d-card/README.md"
+      "doc": "projects/uiverse-galaxy/components/flip-3d-card/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "summary": "在有限面积内承载正面摘要与背面详情双层内容（来源 Cards/joe-watson-sbf_little-goat-24.html，作者 joe",
+      "license": "MIT",
+      "commit": "adbd2adde0a2"
     },
     {
       "code": "7105",
@@ -1034,7 +1643,13 @@
       "name": "SVG 描边涟漪复选框（7105）",
       "hint": "勾选观察 400 ms 路径描边与波纹扩散；取消勾选对比 200 ms 快速擦除。支持 Tab 与空格。",
       "path": "projects/uiverse-galaxy/components/svg-ripple-checkbox/examples/demo.html",
-      "doc": "projects/uiverse-galaxy/components/svg-ripple-checkbox/README.md"
+      "doc": "projects/uiverse-galaxy/components/svg-ripple-checkbox/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "summary": "保留键盘可访问性并提供精致 SVG 描边与扩散波纹的多选框（来源 Checkboxes/Shoh2008_perfect-mouse-3.htm",
+      "license": "MIT",
+      "commit": "adbd2adde0a2"
     },
     {
       "code": "7106",
@@ -1045,7 +1660,13 @@
       "name": "弹性弹出气泡提示（7106）",
       "hint": "悬停、聚焦或点击触发器，观察 300 ms 回拉过冲气泡弹出；按 Esc 可关闭。",
       "path": "projects/uiverse-galaxy/components/elastic-popup-tooltip/examples/demo.html",
-      "doc": "projects/uiverse-galaxy/components/elastic-popup-tooltip/README.md"
+      "doc": "projects/uiverse-galaxy/components/elastic-popup-tooltip/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "summary": "为按钮或术语标签提供回拉过冲弹性跃出的简短提示气泡（来源 Tooltips/elijahgummer_slimy-bobcat-84.html，",
+      "license": "MIT",
+      "commit": "adbd2adde0a2"
     },
     {
       "code": "7611",
@@ -1056,7 +1677,14 @@
       "name": "3D 按钮三层非对称抬升与瞬时按压（7611）",
       "hint": "悬停、按住再松开按钮，对比 250 ms 悬停预抬、34 ms 按压下陷与 600 ms 回弹。",
       "path": "projects/uiverse-galaxy/components/pushable-3d-button/examples/demo.html",
-      "doc": "projects/uiverse-galaxy/animations/pushable-depth-press/README.md"
+      "doc": "projects/uiverse-galaxy/animations/pushable-depth-press/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "gif": "uiverse-galaxy/7611.gif",
+      "summary": "release:600ms / hover:250ms / press:34ms",
+      "license": "MIT",
+      "commit": "adbd2adde0a2"
     },
     {
       "code": "7612",
@@ -1067,7 +1695,14 @@
       "name": "胶囊开关弹性过冲滑移与双图标互换（7612）",
       "hint": "点击气泡开关并反复切换，观察 200 ms 轨道底色与滑块 1.51 弹性过冲及图标互换。",
       "path": "projects/uiverse-galaxy/components/bubble-icon-toggle/examples/demo.html",
-      "doc": "projects/uiverse-galaxy/animations/bubble-toggle-overshoot/README.md"
+      "doc": "projects/uiverse-galaxy/animations/bubble-toggle-overshoot/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "gif": "uiverse-galaxy/7612.gif",
+      "summary": "switch:200ms / circle:200ms / icon:200ms",
+      "license": "MIT",
+      "commit": "adbd2adde0a2"
     },
     {
       "code": "7613",
@@ -1078,7 +1713,14 @@
       "name": "逐字波浪浮动标签与中心双向展开下划线（7613）",
       "hint": "聚焦输入框并输入内容，观察字母 50 ms 阶梯波浪上浮与中心双线 200 ms 展开。",
       "path": "projects/uiverse-galaxy/components/wave-label-input/examples/demo.html",
-      "doc": "projects/uiverse-galaxy/animations/wave-label-underline-reveal/README.md"
+      "doc": "projects/uiverse-galaxy/animations/wave-label-underline-reveal/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "gif": "uiverse-galaxy/7613.gif",
+      "summary": "char:200ms / bar:200ms · ease",
+      "license": "MIT",
+      "commit": "adbd2adde0a2"
     },
     {
       "code": "7614",
@@ -1089,7 +1731,14 @@
       "name": "3D 透视 Y 轴 180° 双面翻转（7614）",
       "hint": "悬停或点击翻转卡片，观察 800 ms 180° Y 轴透视翻转与背面焦点隔离。",
       "path": "projects/uiverse-galaxy/components/flip-3d-card/examples/demo.html",
-      "doc": "projects/uiverse-galaxy/animations/card-3d-y-flip/README.md"
+      "doc": "projects/uiverse-galaxy/animations/card-3d-y-flip/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "gif": "uiverse-galaxy/7614.gif",
+      "summary": "800 ms · css-default-ease",
+      "license": "MIT",
+      "commit": "adbd2adde0a2"
     },
     {
       "code": "7615",
@@ -1100,7 +1749,14 @@
       "name": "非对称 SVG 路径描边与波纹扩散（7615）",
       "hint": "点击勾选框，观察 400 ms/200 ms 非对称 SVG 描边与 1500 ms 外圈波纹扩散。",
       "path": "projects/uiverse-galaxy/components/svg-ripple-checkbox/examples/demo.html",
-      "doc": "projects/uiverse-galaxy/animations/checkbox-stroke-ripple/README.md"
+      "doc": "projects/uiverse-galaxy/animations/checkbox-stroke-ripple/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "gif": "uiverse-galaxy/7615.gif",
+      "summary": "stroke_check:400ms / stroke_uncheck:200ms / ripple:1500ms",
+      "license": "MIT",
+      "commit": "adbd2adde0a2"
     },
     {
       "code": "7616",
@@ -1111,7 +1767,14 @@
       "name": "回拉过冲弹性气泡弹出（7616）",
       "hint": "悬停、聚焦或点击触发器，观察 300 ms 回拉过冲气泡弹出，按 Esc 隐藏。",
       "path": "projects/uiverse-galaxy/components/elastic-popup-tooltip/examples/demo.html",
-      "doc": "projects/uiverse-galaxy/animations/tooltip-elastic-popup/README.md"
+      "doc": "projects/uiverse-galaxy/animations/tooltip-elastic-popup/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "gif": "uiverse-galaxy/7616.gif",
+      "summary": "300 ms · cubic-bezier",
+      "license": "MIT",
+      "commit": "adbd2adde0a2"
     },
     {
       "code": "7617",
@@ -1122,7 +1785,14 @@
       "name": "双色块对角追逐四象限加载器（7617）",
       "hint": "暂停或继续 2.4 s 双色块对角追逐循环，观察每象限 600 ms 末端的过冲弹停。",
       "path": "projects/uiverse-galaxy/animations/dual-block-chase-loader/preview/demo.html",
-      "doc": "projects/uiverse-galaxy/animations/dual-block-chase-loader/README.md"
+      "doc": "projects/uiverse-galaxy/animations/dual-block-chase-loader/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "加载与进度",
+      "gif": "uiverse-galaxy/7617.gif",
+      "summary": "2400 ms · cubic-bezier",
+      "license": "MIT",
+      "commit": "adbd2adde0a2"
     },
     {
       "code": "8101",
@@ -1133,7 +1803,13 @@
       "name": "Ink Switch 墨滴开关（8101）",
       "hint": "点击或按空格切换，观察圆形墨滴从左侧圆心蔓延、三粒墨珠飞溅与滑块压扁回弹。可连续快点中断。",
       "path": "projects/ui-moments/components/ink-switch/examples/demo.html",
-      "doc": "projects/ui-moments/components/ink-switch/README.md"
+      "doc": "projects/ui-moments/components/ink-switch/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "summary": "强调触感与因果反馈的二元功能开关，支持单文件离线导出。",
+      "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+      "commit": "a82d4693aa96"
     },
     {
       "code": "8102",
@@ -1144,7 +1820,13 @@
       "name": "Detent Dial 刻度旋钮（8102）",
       "hint": "沿圆周拖动旋钮感受档位吸力与超界橡皮筋，或用方向键、PageUp/Down、Home/End 调节 0–10 档。",
       "path": "projects/ui-moments/components/detent-dial/examples/demo.html",
-      "doc": "projects/ui-moments/components/detent-dial/README.md"
+      "doc": "projects/ui-moments/components/detent-dial/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "弹簧与物理",
+      "summary": "0–10 离散档位旋转滑块，结合档位吸力、越界橡皮筋与解析阻尼弹簧落位。",
+      "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+      "commit": "a82d4693aa96"
     },
     {
       "code": "8103",
@@ -1155,7 +1837,13 @@
       "name": "Hold to Confirm 长按确认（8103）",
       "hint": "按住 700 ms 或提前松开，比较提交和取消。",
       "path": "projects/ui-moments/components/hold-confirm/examples/demo.html",
-      "doc": "projects/ui-moments/components/hold-confirm/README.md"
+      "doc": "projects/ui-moments/components/hold-confirm/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "summary": "删除等破坏性操作的防误触按住确认按钮，结合短按礼貌提示、后半微颤预警与收缩对勾。",
+      "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+      "commit": "a82d4693aa96"
     },
     {
       "code": "8104",
@@ -1166,7 +1854,13 @@
       "name": "Odometer Stepper 滚轮步进器（8104）",
       "hint": "点击或长按加减按钮，观察 9→0 / 0→9 同向滚动与长按几何加速；触达 0 或 99 时整体轻晃。",
       "path": "projects/ui-moments/components/odometer-stepper/examples/demo.html",
-      "doc": "projects/ui-moments/components/odometer-stepper/README.md"
+      "doc": "projects/ui-moments/components/odometer-stepper/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "弹簧与物理",
+      "summary": "0–99 机械里程表风格数字步进器，跨位方向一致且支持长按渐进加速与触边轻晃。",
+      "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+      "commit": "a82d4693aa96"
     },
     {
       "code": "8105",
@@ -1177,7 +1871,13 @@
       "name": "Notch Slider 档位滑块（8105）",
       "hint": "拖动滑块或用左右方向键在 XS–XL 间切换，观察拖动时滑块展宽（34→44 px）与选中标签上浮。",
       "path": "projects/ui-moments/components/notch-slider/examples/demo.html",
-      "doc": "projects/ui-moments/components/notch-slider/README.md"
+      "doc": "projects/ui-moments/components/notch-slider/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "summary": "基于原生 <input type=\"range\"> 渐进增强的 5 档离散滑块（XS–XL），保留完整原生表单与读屏能力。",
+      "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+      "commit": "a82d4693aa96"
     },
     {
       "code": "8106",
@@ -1188,7 +1888,13 @@
       "name": "Radial Menu 扇形菜单（8106）",
       "hint": "点击主按钮展开 4 个圆弧错峰动作；收起时子项自动 inert 屏蔽焦点，按 Esc 关闭并归还焦点。",
       "path": "projects/ui-moments/components/radial-menu/examples/demo.html",
-      "doc": "projects/ui-moments/components/radial-menu/README.md"
+      "doc": "projects/ui-moments/components/radial-menu/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "浮层与手势",
+      "summary": "浮动主按钮沿上方圆弧错峰展开 4 个快捷动作，并用原生 inert 隔离收起态子项。",
+      "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+      "commit": "a82d4693aa96"
     },
     {
       "code": "8611",
@@ -1199,7 +1905,14 @@
       "name": "墨滴开关扩散与滑块挤压（8611）",
       "hint": "点击切换开关，观察 640/460 ms 圆形墨滴蔓延、3 粒墨珠飞溅与 520 ms 滑块弹跳。",
       "path": "projects/ui-moments/components/ink-switch/examples/demo.html",
-      "doc": "projects/ui-moments/animations/ink-bleed-switch/README.md"
+      "doc": "projects/ui-moments/animations/ink-bleed-switch/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "gif": "ui-moments/8611.gif",
+      "summary": "knob_translate:520ms / knob_squash:520ms / fill_on:640ms",
+      "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+      "commit": "a82d4693aa96"
     },
     {
       "code": "8612",
@@ -1210,7 +1923,14 @@
       "name": "刻度旋钮解析阻尼弹簧与吸合（8612）",
       "hint": "拖动旋钮或按方向键，观察每 27° 档位吸力、22° 橡皮筋与 0.48 s 解析阻尼回弹。",
       "path": "projects/ui-moments/components/detent-dial/examples/demo.html",
-      "doc": "projects/ui-moments/animations/detent-spring-dial/README.md"
+      "doc": "projects/ui-moments/animations/detent-spring-dial/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "弹簧与物理",
+      "gif": "ui-moments/8612.gif",
+      "summary": "spring_cutoff:480ms / value_flip:260ms / tick_pop:300ms · Spring(model=closed-form damped harmonic oscillator, decay_rate=15, damped_freq_rad_s=13)",
+      "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+      "commit": "a82d4693aa96"
     },
     {
       "code": "8613",
@@ -1221,7 +1941,14 @@
       "name": "长按蓄力填充、预警微颤与收缩对勾（8613）",
       "hint": "持续按住 1100 ms 确认，观察 55% 起微颤、168→50 px 收缩描勾或提前松手回弹。",
       "path": "projects/ui-moments/components/hold-confirm/examples/demo.html",
-      "doc": "projects/ui-moments/animations/hold-tremble-confirm/README.md"
+      "doc": "projects/ui-moments/animations/hold-tremble-confirm/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "gif": "ui-moments/8613.gif",
+      "summary": "hold_fill:1100ms / tremble_cycle:110ms / width_morph:550ms · Spring(rewind)",
+      "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+      "commit": "a82d4693aa96"
     },
     {
       "code": "8614",
@@ -1232,7 +1959,14 @@
       "name": "机械滚轮数字循环与长按加速（8614）",
       "hint": "点击或长按增减数值，观察 420 ms 11 格滚轮同向进位、长按加速与 300 ms 触边轻晃。",
       "path": "projects/ui-moments/components/odometer-stepper/examples/demo.html",
-      "doc": "projects/ui-moments/animations/odometer-digit-roll/README.md"
+      "doc": "projects/ui-moments/animations/odometer-digit-roll/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "弹簧与物理",
+      "gif": "ui-moments/8614.gif",
+      "summary": "digit_roll:420ms / boundary_nudge:300ms / button_press:120ms",
+      "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+      "commit": "a82d4693aa96"
     },
     {
       "code": "8615",
@@ -1243,7 +1977,14 @@
       "name": "果冻方块二维橡皮筋与定向拉伸回弹（8615）",
       "hint": "在画板内朝任意方向拖动方块并松手，观察定向拉伸（0.6× 正交压窄）、18 px 二维橡皮筋与阻尼弹簧回弹；方向键可轻推。",
       "path": "projects/ui-moments/animations/jelly-directional-stretch/preview/demo.html",
-      "doc": "projects/ui-moments/animations/jelly-directional-stretch/README.md"
+      "doc": "projects/ui-moments/animations/jelly-directional-stretch/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "弹簧与物理",
+      "gif": "ui-moments/8615.gif",
+      "summary": "spring_cutoff:480ms / press_scale:45ms / reduced_motion_nudge_reset:150ms · Spring(model=closed-form damped harmonic oscillator, decay_rate=15, damped_freq_rad_s=13)",
+      "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+      "commit": "a82d4693aa96"
     },
     {
       "code": "8616",
@@ -1254,7 +1995,14 @@
       "name": "滑动确认末端磁吸与速度阈值判定（8616）",
       "hint": "向右拖动滑块过 88% 或快速甩过 32%（>450 px/s）提交确认，最后 12 px 呈平方根磁吸；中途取消携 0.4× 速度弹回。",
       "path": "projects/ui-moments/animations/swipe-velocity-confirm/preview/demo.html",
-      "doc": "projects/ui-moments/animations/swipe-velocity-confirm/README.md"
+      "doc": "projects/ui-moments/animations/swipe-velocity-confirm/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "弹簧与物理",
+      "gif": "ui-moments/8616.gif",
+      "summary": "completion_bounce:260ms / hint_wave:1600ms / knob_press:45ms · Spring(model=closed-form damped harmonic oscillator, decay_rate=15, damped_freq_rad_s=13)",
+      "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+      "commit": "a82d4693aa96"
     },
     {
       "code": "8617",
@@ -1265,7 +2013,14 @@
       "name": "点赞爆发四轨联动与无重叠滚数（8617）",
       "hint": "点击爱心观察 520 ms 心形弹跳、冲击环、8 粒奇偶半径火花与 380 ms 无重叠滚数；再次点击对比克制的 240 ms 取消态。",
       "path": "projects/ui-moments/animations/like-burst-feedback/preview/demo.html",
-      "doc": "projects/ui-moments/animations/like-burst-feedback/README.md"
+      "doc": "projects/ui-moments/animations/like-burst-feedback/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "弹簧与物理",
+      "gif": "ui-moments/8617.gif",
+      "summary": "heart_like:520ms / heart_unlike:240ms / ring:520ms",
+      "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+      "commit": "a82d4693aa96"
     },
     {
       "code": "8618",
@@ -1276,7 +2031,14 @@
       "name": "纸张折叠 3D 透视折页加载器（8618）",
       "hint": "暂停/继续或调节周期与尺寸，观察三张折页在 3D 透视内负相位依次掀起并 72% 轻微回摆。",
       "path": "projects/ui-moments/animations/paper-fold-loader/preview/demo.html",
-      "doc": "projects/ui-moments/animations/paper-fold-loader/README.md"
+      "doc": "projects/ui-moments/animations/paper-fold-loader/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "加载与进度",
+      "gif": "ui-moments/8618.gif",
+      "summary": "2400 ms",
+      "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+      "commit": "a82d4693aa96"
     },
     {
       "code": "9101",
@@ -1287,7 +2049,20 @@
       "name": "TaskCard 任务卡片与虚拟多选列表（9101）",
       "hint": "点击不同区域体验分热区语义（点已完成文件名打开、点详情行看信息、点空白选中）；支持 Shift 范围选与校验进度环。",
       "path": "projects/ghost-downloader-3/components/task-card/examples/demo.html",
-      "doc": "projects/ghost-downloader-3/components/task-card/README.md"
+      "doc": "projects/ghost-downloader-3/components/task-card/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "summary": "下载工作台核心列表行，在定高 60px 内承载进度、指标、多态按钮、分热区点击、框选批量操作与拖出文件。",
+      "license": "GPL-3.0",
+      "commit": "17b7576163af",
+      "native": {
+        "runtime": "PyQt6",
+        "script": "projects/ghost-downloader-3/native-demos/qt_motion_studio.py",
+        "doc": "projects/ghost-downloader-3/native-demos/README.md",
+        "cmd": "python projects/ghost-downloader-3/native-demos/qt_motion_studio.py --tab segmented-progress-easing",
+        "tab": "segmented-progress-easing"
+      }
     },
     {
       "code": "9102",
@@ -1298,7 +2073,20 @@
       "name": "SegmentedProgressBar 多线程分段进度条（9102）",
       "hint": "点击推进分段下载或拆分新线程，观察 16 ms 指数趋近（0.25）平滑生长与相邻分块自动融合。",
       "path": "projects/ghost-downloader-3/components/segmented-progress-bar/examples/demo.html",
-      "doc": "projects/ghost-downloader-3/components/segmented-progress-bar/README.md"
+      "doc": "projects/ghost-downloader-3/components/segmented-progress-bar/README.md",
+      "engine": "canvas-hw",
+      "stage": "light",
+      "cat": "加载与进度",
+      "summary": "可视化 HTTP Range 多线程各分块在文件字节空间上的实时下载区间与相邻融合进度。",
+      "license": "GPL-3.0",
+      "commit": "17b7576163af",
+      "native": {
+        "runtime": "PyQt6",
+        "script": "projects/ghost-downloader-3/native-demos/qt_motion_studio.py",
+        "doc": "projects/ghost-downloader-3/native-demos/README.md",
+        "cmd": "python projects/ghost-downloader-3/native-demos/qt_motion_studio.py --tab segmented-progress-easing",
+        "tab": "segmented-progress-easing"
+      }
     },
     {
       "code": "9103",
@@ -1309,7 +2097,20 @@
       "name": "PopupStack 桌面亚克力堆叠弹窗（9103）",
       "hint": "推送通知或任务卡片观察 333 ms 滑入、250 ms 队列重排与 167 ms 滑出；可向右拖拽卡片超过 1/3 宽度关闭。",
       "path": "projects/ghost-downloader-3/components/acrylic-popup-stack/examples/demo.html",
-      "doc": "projects/ghost-downloader-3/components/acrylic-popup-stack/README.md"
+      "doc": "projects/ghost-downloader-3/components/acrylic-popup-stack/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "浮层与手势",
+      "summary": "在主窗隐藏于后台时以不抢焦的右下角亚克力卡片呈现下载完成通知、交互请求与独立任务进度。",
+      "license": "GPL-3.0",
+      "commit": "17b7576163af",
+      "native": {
+        "runtime": "PyQt6",
+        "script": "projects/ghost-downloader-3/native-demos/qt_motion_studio.py",
+        "doc": "projects/ghost-downloader-3/native-demos/README.md",
+        "cmd": "python projects/ghost-downloader-3/native-demos/qt_motion_studio.py --tab popup-slide-stack",
+        "tab": "popup-slide-stack"
+      }
     },
     {
       "code": "9104",
@@ -1320,7 +2121,20 @@
       "name": "TaskDraftDialog 双模态任务草稿对话框（9104）",
       "hint": "在“主窗遮罩”与“独立置顶窗口”间热切换，保留已解析草稿；点击文件名可原位重命名（仅选主干不含扩展名）。",
       "path": "projects/ghost-downloader-3/components/dual-mode-task-draft-dialog/examples/demo.html",
-      "doc": "projects/ghost-downloader-3/components/dual-mode-task-draft-dialog/README.md"
+      "doc": "projects/ghost-downloader-3/components/dual-mode-task-draft-dialog/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "浮层与手势",
+      "summary": "统一承接新建、剪贴板、浏览器扩展与拖放链接的异步解析、行内重命名与批量确认，并支持遮罩模态与独立置顶浮窗无损热切换。",
+      "license": "GPL-3.0",
+      "commit": "17b7576163af",
+      "native": {
+        "runtime": "PyQt6",
+        "script": "projects/ghost-downloader-3/native-demos/qt_motion_studio.py",
+        "doc": "projects/ghost-downloader-3/native-demos/README.md",
+        "cmd": "python projects/ghost-downloader-3/native-demos/qt_motion_studio.py --tab editable-label-underline",
+        "tab": "editable-label-underline"
+      }
     },
     {
       "code": "9105",
@@ -1331,7 +2145,20 @@
       "name": "CollapsibleSettingCardGroup 设置组与联动目录（9105）",
       "hint": "点击组标题以 200 ms OutCubic 折叠展开，支持上移/下移调序、关键词跨组过滤与左侧目录锚点跳转。",
       "path": "projects/ghost-downloader-3/components/collapsible-setting-group-nav/examples/demo.html",
-      "doc": "projects/ghost-downloader-3/components/collapsible-setting-group-nav/README.md"
+      "doc": "projects/ghost-downloader-3/components/collapsible-setting-group-nav/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "summary": "组织系统与插件动态注入的海量设置项，支持手风琴折叠、悬停排序、跨组搜索穿透与左侧锚点目录联动。",
+      "license": "GPL-3.0",
+      "commit": "17b7576163af",
+      "native": {
+        "runtime": "PyQt6",
+        "script": "projects/ghost-downloader-3/native-demos/qt_motion_studio.py",
+        "doc": "projects/ghost-downloader-3/native-demos/README.md",
+        "cmd": "python projects/ghost-downloader-3/native-demos/qt_motion_studio.py --tab setting-group-collapse",
+        "tab": "setting-group-collapse"
+      }
     },
     {
       "code": "9106",
@@ -1342,7 +2169,20 @@
       "name": "RangeSlider 双柄视频裁剪滑块（9106）",
       "hint": "拖动两个手柄靠近观察气泡防碰撞避让；点击时间戳原位输入秒数；悬停轨道查看模拟帧预览。",
       "path": "projects/ghost-downloader-3/components/range-trim-slider/examples/demo.html",
-      "doc": "projects/ghost-downloader-3/components/range-trim-slider/README.md"
+      "doc": "projects/ghost-downloader-3/components/range-trim-slider/README.md",
+      "engine": "canvas-hw",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "summary": "音视频片段下载的时间区间裁剪，在 50px 紧凑高度内整合双柄粗拖、时间戳防碰撞气泡、行内精准输入与悬停帧预览。",
+      "license": "GPL-3.0",
+      "commit": "17b7576163af",
+      "native": {
+        "runtime": "PyQt6",
+        "script": "projects/ghost-downloader-3/native-demos/qt_motion_studio.py",
+        "doc": "projects/ghost-downloader-3/native-demos/README.md",
+        "cmd": "python projects/ghost-downloader-3/native-demos/qt_motion_studio.py --tab segmented-progress-easing",
+        "tab": "segmented-progress-easing"
+      }
     },
     {
       "code": "9311",
@@ -1353,7 +2193,21 @@
       "name": "桌面弹出卡片滑入滑出与队列重排（9311）",
       "hint": "推送或右滑关闭弹窗，观察 333 ms 滑入、167 ms 滑出与 250 ms 队列重排。",
       "path": "projects/ghost-downloader-3/components/acrylic-popup-stack/examples/demo.html",
-      "doc": "projects/ghost-downloader-3/animations/popup-slide-stack/README.md"
+      "doc": "projects/ghost-downloader-3/animations/popup-slide-stack/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "浮层与手势",
+      "gif": "ghost-downloader-3/9311.gif",
+      "summary": "enter:333ms / exit:167ms / move:250ms",
+      "license": "GPL-3.0",
+      "commit": "17b7576163af",
+      "native": {
+        "runtime": "PyQt6",
+        "script": "projects/ghost-downloader-3/native-demos/qt_motion_studio.py",
+        "doc": "projects/ghost-downloader-3/native-demos/README.md",
+        "cmd": "python projects/ghost-downloader-3/native-demos/qt_motion_studio.py --tab popup-slide-stack",
+        "tab": "popup-slide-stack"
+      }
     },
     {
       "code": "9312",
@@ -1364,7 +2218,21 @@
       "name": "多线程分块进度条指数平滑补间（9312）",
       "hint": "点击推进或拆分分块，观察 16 ms 指数趋近（0.25）平滑生长与相邻段自动融合。",
       "path": "projects/ghost-downloader-3/components/segmented-progress-bar/examples/demo.html",
-      "doc": "projects/ghost-downloader-3/animations/segmented-progress-easing/README.md"
+      "doc": "projects/ghost-downloader-3/animations/segmented-progress-easing/README.md",
+      "engine": "canvas-hw",
+      "stage": "light",
+      "cat": "加载与进度",
+      "gif": "ghost-downloader-3/9312.gif",
+      "summary": "动态物理时长 · exponential-decay-step",
+      "license": "GPL-3.0",
+      "commit": "17b7576163af",
+      "native": {
+        "runtime": "PyQt6",
+        "script": "projects/ghost-downloader-3/native-demos/qt_motion_studio.py",
+        "doc": "projects/ghost-downloader-3/native-demos/README.md",
+        "cmd": "python projects/ghost-downloader-3/native-demos/qt_motion_studio.py --tab segmented-progress-easing",
+        "tab": "segmented-progress-easing"
+      }
     },
     {
       "code": "9313",
@@ -1375,7 +2243,21 @@
       "name": "安装按钮内嵌双相伸缩旋转环（9313）",
       "hint": "点击切换“空闲 → 不确定双相伸缩旋转环（2000 ms）→ 确定进度扇弧 → 空闲”，观察按钮锁宽且内置 6 px 停止方块。",
       "path": "projects/ghost-downloader-3/animations/install-button-spinner/preview/demo.html",
-      "doc": "projects/ghost-downloader-3/animations/install-button-spinner/README.md"
+      "doc": "projects/ghost-downloader-3/animations/install-button-spinner/README.md",
+      "engine": "canvas-hw",
+      "stage": "light",
+      "cat": "加载与进度",
+      "gif": "ghost-downloader-3/9313.gif",
+      "summary": "2000 ms · linear QVariantAnimation driving piecewise",
+      "license": "GPL-3.0",
+      "commit": "17b7576163af",
+      "native": {
+        "runtime": "PyQt6",
+        "script": "projects/ghost-downloader-3/native-demos/qt_motion_studio.py",
+        "doc": "projects/ghost-downloader-3/native-demos/README.md",
+        "cmd": "python projects/ghost-downloader-3/native-demos/qt_motion_studio.py --tab install-button-spinner",
+        "tab": "install-button-spinner"
+      }
     },
     {
       "code": "9314",
@@ -1386,7 +2268,21 @@
       "name": "设置卡片组高度展开与收起（9314）",
       "hint": "点击分组标题或输入检索词，观察 200 ms OutCubic 折叠展开与目录联动。",
       "path": "projects/ghost-downloader-3/components/collapsible-setting-group-nav/examples/demo.html",
-      "doc": "projects/ghost-downloader-3/animations/setting-group-collapse/README.md"
+      "doc": "projects/ghost-downloader-3/animations/setting-group-collapse/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "gif": "ghost-downloader-3/9314.gif",
+      "summary": "height:200ms · qt-out-cubic",
+      "license": "GPL-3.0",
+      "commit": "17b7576163af",
+      "native": {
+        "runtime": "PyQt6",
+        "script": "projects/ghost-downloader-3/native-demos/qt_motion_studio.py",
+        "doc": "projects/ghost-downloader-3/native-demos/README.md",
+        "cmd": "python projects/ghost-downloader-3/native-demos/qt_motion_studio.py --tab setting-group-collapse",
+        "tab": "setting-group-collapse"
+      }
     },
     {
       "code": "9315",
@@ -1397,7 +2293,21 @@
       "name": "可编辑文件名悬停下划线滑展（9315）",
       "hint": "悬停或聚焦文件名，观察基线下 2 px 处 150 ms OutCubic 左至右滑展 1 px 下划线；点击可进入编辑并清除下划线。",
       "path": "projects/ghost-downloader-3/animations/editable-label-underline/preview/demo.html",
-      "doc": "projects/ghost-downloader-3/animations/editable-label-underline/README.md"
+      "doc": "projects/ghost-downloader-3/animations/editable-label-underline/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "gif": "ghost-downloader-3/9315.gif",
+      "summary": "150 ms · qt-out-cubic",
+      "license": "GPL-3.0",
+      "commit": "17b7576163af",
+      "native": {
+        "runtime": "PyQt6",
+        "script": "projects/ghost-downloader-3/native-demos/qt_motion_studio.py",
+        "doc": "projects/ghost-downloader-3/native-demos/README.md",
+        "cmd": "python projects/ghost-downloader-3/native-demos/qt_motion_studio.py --tab editable-label-underline",
+        "tab": "editable-label-underline"
+      }
     },
     {
       "code": "9316",
@@ -1408,7 +2318,21 @@
       "name": "自更新浮窗底部进度线平滑填充（9316）",
       "hint": "推进更新下载进度或切换就绪/失败，观察 6 px 圆角底边 3 px 语义色进度线按 16 ms / 0.25 系数平滑补间。",
       "path": "projects/ghost-downloader-3/animations/progress-toast-fill/preview/demo.html",
-      "doc": "projects/ghost-downloader-3/animations/progress-toast-fill/README.md"
+      "doc": "projects/ghost-downloader-3/animations/progress-toast-fill/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "加载与进度",
+      "gif": "ghost-downloader-3/9316.gif",
+      "summary": "exponential-decay-step",
+      "license": "GPL-3.0",
+      "commit": "17b7576163af",
+      "native": {
+        "runtime": "PyQt6",
+        "script": "projects/ghost-downloader-3/native-demos/qt_motion_studio.py",
+        "doc": "projects/ghost-downloader-3/native-demos/README.md",
+        "cmd": "python projects/ghost-downloader-3/native-demos/qt_motion_studio.py --tab progress-toast-fill",
+        "tab": "progress-toast-fill"
+      }
     },
     {
       "code": "9501",
@@ -1419,7 +2343,13 @@
       "name": "FloatingKeyboardContainer 三态自适应键盘容器（9501）",
       "hint": "切换固定/悬浮/分体三态；悬浮态拖动底条、按住底条 1000 ms 锁定（再按 500 ms 解锁），锁定时拖动触发 360 ms 拒拖抖动。",
       "path": "projects/cyime/components/tri-state-floating-keyboard-container/examples/demo.html",
-      "doc": "projects/cyime/components/tri-state-floating-keyboard-container/README.md"
+      "doc": "projects/cyime/components/tri-state-floating-keyboard-container/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "浮层与手势",
+      "summary": "统一托管固定、悬浮、分体三种键盘形态，覆盖单手侧栏、折叠屏对称避让、四角缩放、任意角旋转、贴底回归与锁定。",
+      "license": "GPL-3.0",
+      "commit": "d989f28c0360"
     },
     {
       "code": "9502",
@@ -1430,7 +2360,13 @@
       "name": "SwipeBubbleOverlay 双轨按键浮标与长按胶囊（9502）",
       "hint": "点击按键体验 60 ms 滞留 + 90 ms 淡出按压浮标；长按或点“展开长按胶囊”拖动选格，观察 0.7/1000 弹簧圆盘追踪。",
       "path": "projects/cyime/components/key-choice-bubble-overlay/examples/demo.html",
-      "doc": "projects/cyime/components/key-choice-bubble-overlay/README.md"
+      "doc": "projects/cyime/components/key-choice-bubble-overlay/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "浮层与手势",
+      "summary": "在不重组键盘行、不被卡片裁切的前提下提供零延迟单键按压浮标与 Gboard 三层视觉长按胶囊选择器。",
+      "license": "GPL-3.0",
+      "commit": "d989f28c0360"
     },
     {
       "code": "9503",
@@ -1441,7 +2377,13 @@
       "name": "CandidateBar 自适应候选栏与可重排工具栏（9503）",
       "hint": "在候选栏右拉越过 48 px 门槛展开更多候选，观察 0.5× 橡皮筋与 240/180 ms 向下揭幕（收起不挡下方按键）；支持字号自适应。",
       "path": "projects/cyime/components/adaptive-candidate-bar/examples/demo.html",
-      "doc": "projects/cyime/components/adaptive-candidate-bar/README.md"
+      "doc": "projects/cyime/components/adaptive-candidate-bar/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "浮层与手势",
+      "summary": "键盘顶栏统一承接空闲快捷工具栏/剪贴板预览，以及输入态候选词列表、拉动展开与长按拖选改局部。",
+      "license": "GPL-3.0",
+      "commit": "d989f28c0360"
     },
     {
       "code": "9504",
@@ -1450,9 +2392,15 @@
       "brand": "CyIME",
       "type": "component",
       "name": "LiquidGlassKeycap 液态玻璃透镜与对比度自保键帽（9504）",
-      "hint": "在纯白、纯黑与渐变壁纸上切换三档液态玻璃强度，观察 WCAG 4.5:1 自动底色补偿与按住 1.35× 高光。",
+      "hint": "在彩色壁纸、纯白与纯黑最坏底图上切换三档 AGSL 等价液态玻璃折射与色散，按压键帽观察 1.35× 凸透镜高光与 WCAG 4.5:1 自动对比度补偿。",
       "path": "projects/cyime/components/liquid-glass-material-keycap/examples/demo.html",
-      "doc": "projects/cyime/components/liquid-glass-material-keycap/README.md"
+      "doc": "projects/cyime/components/liquid-glass-material-keycap/README.md",
+      "engine": "webgl2",
+      "stage": "dark",
+      "cat": "光学与着色器",
+      "summary": "为键盘按键与面板提供原有/霓光/折面/磨砂玻璃/三档 AGSL 液态透镜表面，在复杂壁纸与透明底上恒保 4.5:1 可读。",
+      "license": "GPL-3.0",
+      "commit": "d989f28c0360"
     },
     {
       "code": "9505",
@@ -1463,7 +2411,13 @@
       "name": "HandwritingCanvas 双墨迹压感手写板（9505）",
       "hint": "在画布内连续书写体验手指柔肩墨迹或模拟 S Pen 压感二次贝塞尔细分，切换透明纸观察反色护底与半屏/全屏展开。",
       "path": "projects/cyime/components/dual-ink-handwriting-canvas/examples/demo.html",
-      "doc": "projects/cyime/components/dual-ink-handwriting-canvas/README.md"
+      "doc": "projects/cyime/components/dual-ink-handwriting-canvas/README.md",
+      "engine": "canvas-hw",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "summary": "支持中/英/日连写、叠写、LaTeX 公式手写与 S Pen 压感书写/橡皮擦，支持半屏与全屏透明书写层平滑切换。",
+      "license": "GPL-3.0",
+      "commit": "d989f28c0360"
     },
     {
       "code": "9506",
@@ -1474,7 +2428,13 @@
       "name": "CallCaptionBar 实时字幕浮条与对数梅尔声带（9506）",
       "hint": "模拟说话流式出字与二遍纠错高亮（强调色 1 秒渐稳），观察 30 Hz 对称频谱声带；静音时收折为右下角胶囊。",
       "path": "projects/cyime/components/realtime-caption-bar-and-ribbon/examples/demo.html",
-      "doc": "projects/cyime/components/realtime-caption-bar-and-ribbon/README.md"
+      "doc": "projects/cyime/components/realtime-caption-bar-and-ribbon/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "浮层与手势",
+      "summary": "面向听障与老年人群，将周围人声、手机媒体与免提通话离线转为低抖动实时字幕，并辅以说话人色点与频谱声带。",
+      "license": "GPL-3.0",
+      "commit": "d989f28c0360"
     },
     {
       "code": "9601",
@@ -1485,7 +2445,13 @@
       "name": "贴边凹弧停靠轨与弹出详情卡（9601）",
       "hint": "切换轨道单元格观察详情气泡与尖尾经闭式阻尼弹簧（0.5s / 0.86）定位与 160 ms 交叉淡入；支持切换悬浮胶囊与拉手收缩。",
       "path": "projects/token-monitor/components/edge-dock-rail-and-card/examples/demo.html",
-      "doc": "projects/token-monitor/components/edge-dock-rail-and-card/README.md"
+      "doc": "projects/token-monitor/components/edge-dock-rail-and-card/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "弹簧与物理",
+      "summary": "常驻屏幕左/右边缘的非激活监控停靠轨，默认缩为拉手或贴边常驻，悬停/点击提供商配额环或统计格时在内侧弹出带尖尾详情气泡卡，全程不抢夺当前 IDE",
+      "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+      "commit": "3b2f86ce0143"
     },
     {
       "code": "9602",
@@ -1496,7 +2462,13 @@
       "name": "灵动刘海交互面板（9602）",
       "hint": "在静默、悬停微探头与展开态间切换，观察欠阻尼展开（0.45 / 0.62）与临界阻尼收起（0.42 / 1.0）、10 px 渐清晰模糊与三页切换。",
       "path": "projects/token-monitor/components/macos-notch-panel/examples/demo.html",
-      "doc": "projects/token-monitor/components/macos-notch-panel/README.md"
+      "doc": "projects/token-monitor/components/macos-notch-panel/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "弹簧与物理",
+      "summary": "附着于 macOS 硬件刘海（或无刘海屏幕顶部居中胶囊）的单壳多页实时监控面板，静默态双耳展示活跃声波/配额摘要，展开后在同一轮廓内切换 Hom",
+      "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+      "commit": "3b2f86ce0143"
     },
     {
       "code": "9603",
@@ -1507,7 +2479,13 @@
       "name": "原生代理可搜索无障碍下拉选择器（9603）",
       "hint": "点击或按空格打开拥有 12 项的模型选择器（达 ≥12 阈值自动激活搜索），支持方向键、回车、Esc 与表单禁用/无效态。",
       "path": "projects/token-monitor/components/accessible-searchable-select/examples/demo.html",
-      "doc": "projects/token-monitor/components/accessible-searchable-select/README.md"
+      "doc": "projects/token-monitor/components/accessible-searchable-select/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "summary": "替换样式割裂的原生 `<select>`，同时严格保留原生 `<select>` 作为表单值、禁用态与 `input`/`change` 事件唯",
+      "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+      "commit": "3b2f86ce0143"
     },
     {
       "code": "9604",
@@ -1518,7 +2496,13 @@
       "name": "实时 Token 速率波形卡片（9604）",
       "hint": "推送新采样观察单调保形三次贝塞尔（inset 0.14）500 ms 路径平滑推进与 480 ms 终点脉冲；点击读数可在 tok/s 与 TPM 燃速间切换。",
       "path": "projects/token-monitor/components/live-token-rate-card/examples/demo.html",
-      "doc": "projects/token-monitor/components/live-token-rate-card/README.md"
+      "doc": "projects/token-monitor/components/live-token-rate-card/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "加载与进度",
+      "summary": "通过主小组件页脚实时速率按钮（或 Edge Dock 统计格）呼出，集中展示实时输出速率（`tok/s`）与燃速（`TPM`）、最近 1–5 分",
+      "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+      "commit": "3b2f86ce0143"
     },
     {
       "code": "9605",
@@ -1529,7 +2513,13 @@
       "name": "跨顶层叠层悬浮滚动条（9605）",
       "hint": "滚动列表或点击按钮，观察不占宽度的 10 px 叠层滚动条显现、悬停/拖拽 120 ms 由 40% 扩至 65% 与 800 ms 自动淡隐。",
       "path": "projects/token-monitor/components/top-layer-overlay-scrollbar/examples/demo.html",
-      "doc": "projects/token-monitor/components/top-layer-overlay-scrollbar/README.md"
+      "doc": "projects/token-monitor/components/top-layer-overlay-scrollbar/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "summary": "在窄桌面窗与 Top-Layer `popover`/`dialog` 环境中替代挤占宽度的原生滚动条，提供不占布局空间、自动隐退、悬停加粗与指",
+      "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+      "commit": "3b2f86ce0143"
     },
     {
       "code": "9606",
@@ -1540,7 +2530,13 @@
       "name": "顶层浮层局部 SVG 高斯模糊遮罩（9606）",
       "hint": "打开顶层菜单观察仅被浮层覆盖的下层卡片应用 stdDeviation=6 SVG 局部高斯模糊，未遮挡区域保持锐利；开启降透明即卸载滤镜。",
       "path": "projects/token-monitor/components/scoped-svg-content-blur/examples/demo.html",
-      "doc": "projects/token-monitor/components/scoped-svg-content-blur/README.md"
+      "doc": "projects/token-monitor/components/scoped-svg-content-blur/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "光学与着色器",
+      "summary": "在启用原生透明玻璃的 Electron 桌面窗中，按活跃 Top-Layer 浮层（下拉菜单、抽屉、帮助气泡等）矩形并集动态生成 SVG 滤镜，",
+      "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+      "commit": "3b2f86ce0143"
     },
     {
       "code": "9811",
@@ -1549,9 +2545,16 @@
       "brand": "CyIME",
       "type": "animation",
       "name": "按键实测 Hermite 压弹与方形粒子炫光（9811）",
-      "hint": "按下任意键或点按钮，观察 235 ms 实测 15 帧 Hermite 压弹（最低 0.667、超调 1.052）与 4 枚 500 ms 旋转方片粒子。",
+      "hint": "按下任意键或点按钮，观察 235 ms 实测 15 帧 Hermite 压弹（最低 0.667、超调 1.052）、实时曲线示波器与 4 枚 500 ms 旋转光粒。",
       "path": "projects/cyime/animations/keycap-hermite-press-glow/preview/demo.html",
-      "doc": "projects/cyime/animations/keycap-hermite-press-glow/README.md"
+      "doc": "projects/cyime/animations/keycap-hermite-press-glow/README.md",
+      "engine": "webgl2",
+      "stage": "dark",
+      "cat": "光学与着色器",
+      "gif": "cyime/9811.gif",
+      "summary": "cap:235ms / glow:500ms / release_fade:180ms",
+      "license": "GPL-3.0",
+      "commit": "d989f28c0360"
     },
     {
       "code": "9812",
@@ -1560,9 +2563,16 @@
       "brand": "CyIME",
       "type": "animation",
       "name": "键缝最短路光网脉冲与多态交互波纹（9812）",
-      "hint": "点击任意键或点按钮，观察底层键缝按图最短路向外扩散脉冲与 5 级硬边拖尾；回车触发 260 ms 全盘横扫。",
+      "hint": "点击任意键或点按钮，观察底层键缝按严格网格通道向外扩散的 5 级硬边拖尾脉冲与交叉点加亮；回车触发 260 ms 全盘横扫。",
       "path": "projects/cyime/animations/key-gap-light-network-pulse/preview/demo.html",
-      "doc": "projects/cyime/animations/key-gap-light-network-pulse/README.md"
+      "doc": "projects/cyime/animations/key-gap-light-network-pulse/README.md",
+      "engine": "webgl2",
+      "stage": "dark",
+      "cat": "光学与着色器",
+      "gif": "cyime/9812.gif",
+      "summary": "press:200ms / space_rise:190ms / enter_sweep:260ms",
+      "license": "GPL-3.0",
+      "commit": "d989f28c0360"
     },
     {
       "code": "9813",
@@ -1573,7 +2583,14 @@
       "name": "长按胶囊弹簧展开与跟手圆盘高亮（9813）",
       "hint": "点击按键或展开长按胶囊，观察 0.8/800 胶囊弹簧展开与 0.7/1000 高亮圆盘追踪。",
       "path": "projects/cyime/components/key-choice-bubble-overlay/examples/demo.html",
-      "doc": "projects/cyime/animations/choice-bubble-spring-reveal-and-highlight/README.md"
+      "doc": "projects/cyime/animations/choice-bubble-spring-reveal-and-highlight/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "浮层与手势",
+      "gif": "cyime/9813.gif",
+      "summary": "press_hold:60ms / fade_in:120ms / fade_out:90ms · Spring(pop, move)",
+      "license": "GPL-3.0",
+      "commit": "d989f28c0360"
     },
     {
       "code": "9814",
@@ -1584,7 +2601,14 @@
       "name": "分体键盘吸合双半拉伸与合拢回弹（9814）",
       "hint": "拉窄中缝滑杆越过 8% 门槛或点击按钮，观察两半以 0.64/480 欠阻尼弹簧合拢并在触碰后 12% 轻压回弹。",
       "path": "projects/cyime/animations/split-keyboard-join-spring/preview/demo.html",
-      "doc": "projects/cyime/animations/split-keyboard-join-spring/README.md"
+      "doc": "projects/cyime/animations/split-keyboard-join-spring/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "弹簧与物理",
+      "gif": "cyime/9814.gif",
+      "summary": "动态物理时长 · Spring(damping_ratio=0.64, stiffness=480.0, visibility_threshold=0.001)",
+      "license": "GPL-3.0",
+      "commit": "d989f28c0360"
     },
     {
       "code": "9815",
@@ -1595,7 +2619,14 @@
       "name": "悬浮锁边双弧扫掠、拒拖抖动与贴底停靠（9815）",
       "hint": "切换悬浮态测试锁边扫掠与锁定误拖，观察 1000/500 ms 对称双弧与 360 ms 三周期拒拖横抖。",
       "path": "projects/cyime/components/tri-state-floating-keyboard-container/examples/demo.html",
-      "doc": "projects/cyime/animations/floating-lock-sweep-and-nudge/README.md"
+      "doc": "projects/cyime/animations/floating-lock-sweep-and-nudge/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "浮层与手势",
+      "gif": "cyime/9815.gif",
+      "summary": "lock_hold:1000ms / unlock_hold:500ms / quiet:120ms",
+      "license": "GPL-3.0",
+      "commit": "d989f28c0360"
     },
     {
       "code": "9816",
@@ -1606,7 +2637,14 @@
       "name": "空格语音双锁磁吸与底栏蓄力选字（9816）",
       "hint": "按住空格切出左右双锁并滑入锁区体验磁吸闪环，或按住底栏满 1000 ms 触发 0.45 弹性扩选。",
       "path": "projects/cyime/animations/space-voice-lock-and-bottom-lift-charge/preview/demo.html",
-      "doc": "projects/cyime/animations/space-voice-lock-and-bottom-lift-charge/README.md"
+      "doc": "projects/cyime/animations/space-voice-lock-and-bottom-lift-charge/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "浮层与手势",
+      "gif": "cyime/9816.gif",
+      "summary": "space_fill:280ms / lock_close:140ms / flash_in:110ms · Spring(lock_pop, lock_ready)",
+      "license": "GPL-3.0",
+      "commit": "d989f28c0360"
     },
     {
       "code": "9817",
@@ -1617,7 +2655,14 @@
       "name": "候选栏橡皮筋、高摩擦惯性与面板向下揭幕（9817）",
       "hint": "拖动候选条尽头或切换揭幕面板，观察 0.5× 橡皮筋、150 ms 回弹与 240/180 ms 揭幕。",
       "path": "projects/cyime/components/adaptive-candidate-bar/examples/demo.html",
-      "doc": "projects/cyime/animations/candidate-rubberband-and-panel-curtain/README.md"
+      "doc": "projects/cyime/animations/candidate-rubberband-and-panel-curtain/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "浮层与手势",
+      "gif": "cyime/9817.gif",
+      "summary": "rubber_release:150ms / panel_open:240ms / panel_close:180ms · Spring(candidate_snap)",
+      "license": "GPL-3.0",
+      "commit": "d989f28c0360"
     },
     {
       "code": "9911",
@@ -1628,7 +2673,14 @@
       "name": "四通道二阶物理数字滚轮动效（9911）",
       "hint": "切换 Token 读数，观察左到右 150 ms 空间波浪、四通道二阶阻尼滚轮（位置 0.55/0.353 s 过冲 + 模糊缩放）与连续快切打断。",
       "path": "projects/token-monitor/animations/numeric-glyph-roll/preview/demo.html",
-      "doc": "projects/token-monitor/animations/numeric-glyph-roll/README.md"
+      "doc": "projects/token-monitor/animations/numeric-glyph-roll/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "弹簧与物理",
+      "gif": "token-monitor/9911.gif",
+      "summary": "glyph:650ms / layout:250ms / live_wave:150ms · Spring(position_damping=0.55, position_period_s=0.353, body_damping=1)",
+      "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+      "commit": "3b2f86ce0143"
     },
     {
       "code": "9912",
@@ -1639,7 +2691,14 @@
       "name": "刘海四态解析弹簧展开与焦散渐显（9912）",
       "hint": "切换静默/微探头/展开三态，观察欠阻尼展开（0.45/0.62）与临界阻尼收起（0.42/1.0）及 10 px 焦散渐显。",
       "path": "projects/token-monitor/components/macos-notch-panel/examples/demo.html",
-      "doc": "projects/token-monitor/animations/notch-spring-morph/README.md"
+      "doc": "projects/token-monitor/animations/notch-spring-morph/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "弹簧与物理",
+      "gif": "token-monitor/9912.gif",
+      "summary": "动态物理时长 · Spring(open, close)",
+      "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+      "commit": "3b2f86ce0143"
     },
     {
       "code": "9913",
@@ -1650,7 +2709,14 @@
       "name": "贴边停靠详情卡跨窗解析弹簧与幽灵交叉淡入（9913）",
       "hint": "切换停靠轨单元格或悬浮胶囊，观察 0.5 s / 0.86 解析弹簧滑移与 160 ms 幽灵交叉淡入。",
       "path": "projects/token-monitor/components/edge-dock-rail-and-card/examples/demo.html",
-      "doc": "projects/token-monitor/animations/edge-dock-card-spring/README.md"
+      "doc": "projects/token-monitor/animations/edge-dock-card-spring/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "弹簧与物理",
+      "gif": "token-monitor/9913.gif",
+      "summary": "move:650ms / crossfade:160ms / fade_in:150ms · Spring(response=0.5, damping=0.86)",
+      "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+      "commit": "3b2f86ce0143"
     },
     {
       "code": "9914",
@@ -1661,7 +2727,14 @@
       "name": "高密度明细行 FLIP 重排、错峰入场与条形缩放（9914）",
       "hint": "刷新排名快照，观察 280 ms WAAPI FLIP 换位、新行 7 px 上浮 18 ms 错峰入场与 GPU scaleX 占比条同步缩放。",
       "path": "projects/token-monitor/animations/breakdown-flip-reorder/preview/demo.html",
-      "doc": "projects/token-monitor/animations/breakdown-flip-reorder/README.md"
+      "doc": "projects/token-monitor/animations/breakdown-flip-reorder/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "弹簧与物理",
+      "gif": "token-monitor/9914.gif",
+      "summary": "reorder:280ms / enter:240ms / bar_and_count:420ms · cubic-bezier(0.22, 1, 0.36, 1)",
+      "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+      "commit": "3b2f86ce0143"
     },
     {
       "code": "9915",
@@ -1672,7 +2745,14 @@
       "name": "仪表盘多设备拓扑波导光束与节点接力扫光（9915）",
       "hint": "观察 2.9 s 周期内 4 层无模糊波导脉冲沿贝塞尔连线掠过并在 22% 相位点亮节点，随后进入节能休眠；可暂停或调节实时速率。",
       "path": "projects/token-monitor/animations/topology-waveguide-pulse/preview/demo.html",
-      "doc": "projects/token-monitor/animations/topology-waveguide-pulse/README.md"
+      "doc": "projects/token-monitor/animations/topology-waveguide-pulse/README.md",
+      "engine": "canvas-hw",
+      "stage": "dark",
+      "cat": "光学与着色器",
+      "gif": "token-monitor/9915.gif",
+      "summary": "2900 ms",
+      "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+      "commit": "3b2f86ce0143"
     },
     {
       "code": "9916",
@@ -1683,7 +2763,14 @@
       "name": "实时 Token 速率单调保形 SVG 路径插值与脉冲点（9916）",
       "hint": "推送新采样观察 500 ms 单调保形三次贝塞尔路径推进、480 ms 终点脉冲与 620 ms 闪电柔光。",
       "path": "projects/token-monitor/components/live-token-rate-card/examples/demo.html",
-      "doc": "projects/token-monitor/animations/live-rate-sparkline-morph/README.md"
+      "doc": "projects/token-monitor/animations/live-rate-sparkline-morph/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "加载与进度",
+      "gif": "token-monitor/9916.gif",
+      "summary": "path_morph:500ms / dot_pulse:480ms / dot_idle_fade:450ms",
+      "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+      "commit": "3b2f86ce0143"
     },
     {
       "code": "9917",
@@ -1694,7 +2781,14 @@
       "name": "恒速悬停溢出文字跑马灯与无障碍手动降级（9917）",
       "hint": "悬停或点击按钮触发 240 ms 延迟后的 100 px/s 恒速左移；抵达尾端自动撤去 24 px 渐隐遮罩。减动下改为手动横滑。",
       "path": "projects/token-monitor/animations/hover-overflow-marquee/preview/demo.html",
-      "doc": "projects/token-monitor/animations/hover-overflow-marquee/README.md"
+      "doc": "projects/token-monitor/animations/hover-overflow-marquee/README.md",
+      "engine": "web-native",
+      "stage": "light",
+      "cat": "控件与微交互",
+      "gif": "token-monitor/9917.gif",
+      "summary": "min:240ms / dynamic_formula:max(240, |distance - from| * 10) (100 px/s)ms · linear",
+      "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+      "commit": "3b2f86ce0143"
     }
   ]
 }

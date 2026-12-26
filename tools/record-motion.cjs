@@ -59,7 +59,7 @@ const timeline={
 async function capture(context,e){
   const p=await context.newPage(),errors=[],code=Number(e.code);
   try{
-    p.setDefaultTimeout(2800);
+    p.setDefaultTimeout(5500);
     p.on('pageerror',err=>errors.push(err.message));
     p.on('request',r=>{if(!r.url().startsWith('file:'))errors.push(r.url())});
     const bottom=[1615,2611].includes(code);

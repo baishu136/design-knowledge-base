@@ -167,17 +167,28 @@ def register(add):
           <button id="dismiss-top">关闭顶项</button>
         </div>""",
         """
-        .pop-stage{position:relative;display:block;min-height:330px;background:linear-gradient(135deg,#dce8f8,#eff2f7);overflow:hidden}
-        .pop-stack{position:absolute;right:12px;bottom:12px;width:min(calc(100% - 24px),340px);height:300px;pointer-events:none}
-        .pop{position:absolute;right:0;bottom:0;width:100%;padding:12px 14px;border-radius:8px;background:#ffffffd8;backdrop-filter:blur(12px);border:1px solid #0001;box-shadow:0 8px 24px #0002;pointer-events:auto;touch-action:pan-y;user-select:none;transition:transform 250ms cubic-bezier(.55,.55,0,1)}
+        .pop-stage{
+          position:relative;display:block;min-height:330px;overflow:hidden;
+          background:
+            radial-gradient(ellipse 68% 58% at 32% 45%,#2e7de9aa,transparent 65%),
+            radial-gradient(ellipse 52% 48% at 68% 60%,#7b52d999,transparent 62%),
+            radial-gradient(circle at 20% 82%,#38bdf866,transparent 48%),
+            linear-gradient(145deg,#0f1a33,#182b52 55%,#121c34);
+        }
+        .pop-stage::after{
+          content:"";position:absolute;inset:auto 0 0;height:28px;
+          background:rgba(16,20,30,.72);backdrop-filter:blur(10px);border-top:1px solid #ffffff1a;pointer-events:none;
+        }
+        .pop-stack{position:absolute;right:12px;bottom:34px;width:min(calc(100% - 24px),340px);height:280px;pointer-events:none}
+        .pop{position:absolute;right:0;bottom:0;width:100%;padding:12px 14px;border-radius:8px;background:rgba(28,33,44,.76);color:#f3f6fb;backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(255,255,255,.16);box-shadow:0 12px 32px #0006;pointer-events:auto;touch-action:pan-y;user-select:none;transition:transform 250ms cubic-bezier(.55,.55,0,1)}
         .pop.enter{transform:translateX(calc(100% + 16px))}
         .pop.in{transition:transform 333ms cubic-bezier(0,0,0,1)}
         .pop.out{transition:transform 167ms cubic-bezier(1,0,1,1);transform:translateX(calc(100% + 24px))!important;pointer-events:none}
-        .pop-hd{display:flex;align-items:center;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:4px}
-        .pop-x{width:24px;height:24px;min-height:0;padding:0;border:0;background:transparent;opacity:.55}
+        .pop-hd{display:flex;align-items:center;justify-content:space-between;font-size:12px;color:#b8c3d6;margin-bottom:4px}
+        .pop-x{width:24px;height:24px;min-height:0;padding:0;border:0;background:transparent;color:#d6deeb;opacity:.65}
         .pop:hover .pop-x,.pop:focus-within .pop-x{opacity:1}
-        .pop strong{display:block;font-size:13px}.pop small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-        .pop-bar{height:3px;border-radius:2px;background:#0067c0;margin-top:8px;width:62%}""",
+        .pop strong{display:block;font-size:13px;color:#fff}.pop small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#c3cede}
+        .pop-bar{height:3px;border-radius:2px;background:#4cc2ff;margin-top:8px;width:62%}""",
         """
         const stack=$('#stack');let seq=0;const items=[];
         function arrange(){

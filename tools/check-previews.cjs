@@ -149,16 +149,24 @@ async function exercise(page,id){
     const projects=[...new Set(data.map(e=>e.project))];
     assert.equal(await page.locator('.project').count(),projects.length);
     assert.equal(data.length,Object.keys(codes).length);assert.equal(new Set(data.map(e=>e.code)).size,data.length);
+    // Verify Uiverse-style engine filter chips and type tabs
+    await page.click('#engine-chips [data-engine="webgl2"]');
+    const glCount=data.filter(e=>e.engine==='webgl2').length;
+    assert.equal(await page.locator('.demo').count(),glCount);
+    await page.click('#engine-chips [data-engine="native-qt"]');
+    assert.equal(await page.locator('.demo').count(),data.filter(e=>e.native).length);
+    await page.click('#engine-chips [data-engine="all"]');
     for(const pid of projects){
       await page.locator('.project[href="#'+pid+'"]').click();
-      const group=data.filter(e=>e.project===pid);await page.waitForSelector('.demo');
+      const group=data.filter(e=>e.project===pid);
+      await page.waitForFunction(([h,n])=>location.hash==='#'+h&&document.querySelectorAll('.demo').length===n,[pid,group.length]);
       assert.equal(await page.locator('.demo').count(),group.length);
       for(const e of group){
         try{
           const link=page.locator('[data-code="'+e.code+'"]');
           assert.equal(e.code,codes[e.id]);assert(e.name.endsWith('（'+e.code+'）'));
           assert.equal(await link.locator('b').textContent(),e.name);
-          assert.equal(await link.getAttribute('href'),'../'+e.path);
+          assert.equal(await link.getAttribute('href'),'#'+e.code);
           assert.equal(await link.locator('..').locator('.doc').getAttribute('href'),'../'+e.doc);
           await demo.goto(url(e.path));
           let scope='核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。';
@@ -174,21 +182,28 @@ async function exercise(page,id){
           report.checks[e.id]={code:e.code,path:e.path,sha256:hash(e.path),scope,passed:true};
         }catch(err){errors.push(e.id+' '+err.message);console.error(errors.at(-1))}
       }
-      await page.click('#home');await page.waitForSelector('.project');
-      await page.fill('input',group[0].code);
+      await page.click('#home');
+      await page.waitForFunction(()=>!location.hash&&document.querySelectorAll('.project').length>0);
+      await page.fill('#search',group[0].code);
+      await page.waitForFunction(c=>document.querySelectorAll('.demo').length===1&&document.querySelector('.demo')?.dataset.code===c,group[0].code);
       assert.equal(await page.locator('.demo').getAttribute('data-code'),group[0].code);
-      await page.fill('input','');
+      await page.fill('#search','');
+      await page.waitForFunction(()=>document.querySelectorAll('.project').length>0);
     }
     await page.setViewportSize({width:320,height:700});await fits(page);
     for(const e of data){
-      await page.fill('input','（'+e.code+'）');
+      await page.fill('#search','（'+e.code+'）');
       assert.equal(await page.locator('.demo').count(),1);assert.equal(await page.locator('.demo').getAttribute('data-code'),e.code);
       await fits(page);
     }
-    await page.click('.demo');assert.equal(page.url(),url(data.at(-1).path));
+    await page.click('.demo');
+    await page.waitForFunction(name=>document.querySelector('#bar strong')?.textContent===name,data.at(-1).name);
+    assert.equal(await page.getAttribute('#player iframe','src'),'../'+data.at(-1).path);
+    await fits(page);
     // Simulate Pages under its project subpath without sending requests off the machine.
     const site='https://baishu136.github.io/design-knowledge-base/';
-    const known=new Set(['index.html','previews/index.html',...data.map(e=>e.path)]);
+    const gifs=data.filter(e=>e.gif).map(e=>'previews/'+e.gif);
+    const known=new Set(['index.html','previews/index.html',...data.map(e=>e.path),...gifs]);
     const web=await context.newPage();web.setDefaultTimeout(4500);
     web.on('pageerror',err=>errors.push(err.message));
     await web.route('**/*',route=>{
@@ -198,11 +213,18 @@ async function exercise(page,id){
       if(!request.startsWith(site)||!known.has(entry)){
         errors.push('Unexpected online dependency '+request);return route.abort();
       }
-      return route.fulfill({path:file(entry),contentType:'text/html; charset=utf-8'});
+      const ctype=entry.endsWith('.gif')?'image/gif':'text/html; charset=utf-8';
+      return route.fulfill({path:file(entry),contentType:ctype});
     });
     await web.goto(site);await web.waitForSelector('.project');
     await web.click('.project[href="#droiddeck"]');
     await web.click('[data-code="4615"]');await web.waitForSelector('#player iframe');
+    // Verify Uiverse 50/50 split workbench controls: dark/light stage toggle, slow-mo speed, and inspector tabs
+    await web.click('#stage-theme-btn');
+    await web.click('[data-speed="0.5"]');
+    await web.click('.wb-tab[data-tab="spec"]');
+    assert((await web.textContent('.wb-pane')).includes('launch-flood'));
+    await web.click('.wb-tab[data-tab="engine"]');
     const frame=web.frameLocator('#player iframe');
     await frame.locator('#act').click();
     await frame.locator('#flood').filter({hasText:'已覆盖'}).waitFor();

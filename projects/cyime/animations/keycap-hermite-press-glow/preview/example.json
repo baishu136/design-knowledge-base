@@ -12,8 +12,8 @@
   "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
   "upstream_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
   "upstream_license": "GPL-3.0",
-  "scope": "按下任意键或点按钮，观察 235 ms 实测 15 帧 Hermite 压弹（最低 0.667、超调 1.052）与 4 枚 500 ms 旋转方片粒子。",
-  "differences": "独立 Web 重写。精确复现 KeyGlow.kt 的 15 帧实测缩放数组 capScales、235 ms 压弹、500 ms 四象限粒子四次减速位移 1-(1-t)^4 与 180 ms 松手底光淡出。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "scope": "按下任意键或点按钮，观察 235 ms 实测 15 帧 Hermite 压弹（最低 0.667、超调 1.052）、实时曲线示波器与 4 枚 500 ms 旋转光粒。",
+  "differences": "独立 Web 重写。高 DPI 加法混合光场重建 KeyGlow.kt 的 15 帧实测缩放数组 capScales、235 ms 压弹、500 ms 四象限粒子四次减速位移 1-(1-t)^4 与 180 ms 松手底光淡出，并叠加实时 Hermite 示波器。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
   "requirements": "本地打开 demo.html，使用现代浏览器。",
   "verification": [
     "original-reimplementation",

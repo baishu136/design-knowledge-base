@@ -1,90 +1,217 @@
 <!doctype html>
 <!-- original-reimplementation · cyime.animation.keycap-hermite-press-glow · https://github.com/Cyletix/CyIME d989f28c0360387ee625e99d62989c4d8768835c · upstream GPL-3.0
      Independent web behavior study. See ../../../LICENSE-NOTES.md and example.json. -->
-<html lang="zh-CN" class="cyime">
+<html lang="zh-CN" class="cyime" data-engine="webgl2" data-stage="dark">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>按键实测 Hermite 压弹与方形粒子炫光（9811） · CyIME</title>
 <style>
 *{box-sizing:border-box}
-:root{--bg:#f5f6f8;--card:white;--ink:#19191c;--muted:#686b72;--line:#dedfe4;--soft:#f3f4f6;--accent:#146840;--wash:#e4f5eb;--act:#19191c;--on:white;--round:15px;--shadow:0 12px 42px #2630490a,0 2px 6px #26304906}
+:root{
+  --ui-void:#080808;--ui-panel:#131316;--ui-ctrl:#212121;--ui-hover:#2b2b30;--ui-line:#2c2c32;
+  --ui-ink:#f2f2f2;--ui-muted:#989ea9;--ui-indigo:#6366f1;
+  --bg:#f5f6f8;--card:#ffffff;--ink:#19191c;--muted:#686b72;--line:#dedfe4;--soft:#f3f4f6;
+  --accent:#146840;--wash:#e4f5eb;--act:#19191c;--on:#ffffff;--round:15px;
+  --shadow:0 12px 42px #26304910,0 2px 6px #26304908;
+  --stage-bg:#e8e8e8;--stage-dot:#00000018;
+}
+html[data-stage=dark]{--stage-bg:#212121;--stage-dot:#ffffff18}
 .cherry-studio-app{--bg:#f5f5f5;--round:23px;--accent:#087244;--soft:#f8f8f8;--wash:#e7f7ee}
 .mihon{--bg:#f1f3fb;--card:#fefbff;--ink:#1b1b1f;--muted:#44464f;--line:#d9dce9;--soft:#f3edf7;--wash:#d9e2ff;--accent:#0058ca;--act:#0058ca;--round:26px}
-.droiddeck{color-scheme:dark;--bg:#0a0b0d;--ink:#f2f4f7;--card:#121417;--line:#30353d;--muted:#9aa3af;--soft:#1a1d22;--accent:#52b5ff;--wash:#163249;--act:linear-gradient(120deg,#1a9fff,#1487db);--on:#03111f;--round:18px;--shadow:0 24px 64px #0003}
-.uiverse-galaxy{--accent:#5b21b6;--wash:#ede9fe;--round:14px}
+.droiddeck{color-scheme:dark;--bg:#0a0b0d;--ink:#f2f4f7;--card:#14171c;--line:#30353d;--muted:#9aa3af;--soft:#1b1f26;--accent:#52b5ff;--wash:#163249;--act:linear-gradient(120deg,#1a9fff,#1487db);--on:#03111f;--round:18px;--shadow:0 24px 64px #0006;--stage-bg:#17191e;--stage-dot:#ffffff16}
+.uiverse-galaxy{--accent:#6366f1;--wash:#ede9fe;--round:14px}
 .ui-moments{--bg:#fafafa;--card:#ffffff;--ink:#09090b;--muted:#71717a;--line:#e4e4e7;--soft:#f4f4f5;--accent:#18181b;--wash:#f4f4f5;--act:#18181b;--on:#ffffff;--round:12px}
 .ghost-downloader-3{--bg:#f3f3f3;--card:#ffffff;--ink:#1a1a1a;--muted:#5c5c5c;--line:#e0e0e0;--soft:#ececec;--accent:#0067c0;--wash:#e5f1fb;--act:#0067c0;--on:#ffffff;--round:10px}
 .cyime{--bg:#f2f5fa;--card:#ffffff;--ink:#18202c;--muted:#5b6778;--line:#d8e1ec;--soft:#eaf0f8;--accent:#2563eb;--wash:#e0ecff;--act:#2563eb;--on:#ffffff;--round:16px}
 .token-monitor{--bg:#f3f5f8;--card:#ffffff;--ink:#1f1e1c;--muted:#54524e;--line:#d9dde3;--soft:#eceff3;--accent:#18794e;--wash:#e3f4ec;--act:#24292f;--on:#ffffff;--round:14px}
-body{margin:0;font:14px/1.55 "Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
-main{width:min(100% - 40px,840px);margin:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-block:36px}
-header,.row,.tools,.actions{display:flex;align-items:center;gap:12px}
-header,.row{justify-content:space-between}
-header{margin-bottom:22px}
-header>div{min-width:0}
-.brand{display:flex;align-items:center;gap:8px;color:var(--accent);font-size:12px;font-weight:650;letter-spacing:.03em}
-.brand:before,#status:before{content:"";display:inline-block;width:8px;height:8px;background:currentColor;border-radius:50%;flex:none}
-h1,h2,h3,p{margin:0}h1{font-size:clamp(22px,4vw,30px);line-height:1.27;margin:8px 0;font-weight:660;letter-spacing:-.03em;overflow-wrap:anywhere}
+
+body{margin:0;font:14px/1.55 "Inter","Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ui-ink);background:var(--ui-void)}
+main{width:min(100% - 32px,860px);margin:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-block:18px}
+main>header,.row,.tools,.actions{display:flex;align-items:center;gap:10px}
+main>header,.row{justify-content:space-between}
+main>header{margin-bottom:14px;align-items:flex-start;gap:12px}
+main>header>div{min-width:0}
+.brand-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:7px;color:#c7d2fe;font-size:12px;font-weight:650;letter-spacing:.02em}
+.brand:before,#status:before{content:"";display:inline-block;width:7px;height:7px;background:currentColor;border-radius:50%;flex:none}
+.eng-tag{padding:2px 7px;border-radius:5px;font:600 10.5px/1.3 "Consolas",monospace;background:#212126;color:#a5b4fc;border:1px solid #30303a}
+html[data-engine=webgl2] .eng-tag{color:#38bdf8;border-color:#38bdf844;background:#0c2233}
+html[data-engine=canvas-hw] .eng-tag{color:#34d399;border-color:#34d39944;background:#0c2920}
+h1,h2,h3,p{margin:0}
+main>header h1{font-size:clamp(19px,3.2vw,25px);line-height:1.25;margin:5px 0 4px;font-weight:700;letter-spacing:-.025em;overflow-wrap:anywhere;color:var(--ui-ink)}
+main>header p{color:var(--ui-muted);font-size:13px}
 h2{font-size:20px;letter-spacing:-.02em}h3{font-size:16px}
-p,small,.muted,summary{color:var(--muted)}small{font-size:12px}strong,b{font-weight:650}
+.stage p,.stage small,.stage .muted,dialog p,dialog small,dialog .muted{color:var(--muted)}
+small{font-size:12px}strong,b{font-weight:650}
 button,select,input{font:inherit;color:inherit;max-width:100%}
-button,select{cursor:pointer;min-height:36px;display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:7px 13px;font-weight:550;line-height:1.4}
+
+/* 组件与对话框内保留各项目真实设计语言 */
+.stage{color:var(--ink)}
+button,select{cursor:pointer;min-height:36px;display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:7px 13px;font-weight:550;line-height:1.4;color:var(--ink)}
 button:hover:enabled{background:var(--soft)}
 button:disabled,input:disabled{cursor:default;opacity:.4}
 button.action{color:var(--on);background:var(--act);border:0}
 button.action:hover:enabled{background:var(--act);filter:brightness(1.09)}
 button.ghost{background:transparent;border-color:transparent}
 button[aria-pressed=true],button[aria-selected=true]{color:var(--accent);border-color:transparent;background:var(--wash)}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+:focus-visible{outline:2px solid var(--ui-indigo);outline-offset:2px}
 input[type=range],input[type=checkbox],input[type=radio]{accent-color:var(--accent);cursor:pointer}
 input[type=range]{width:min(180px,100%);min-width:60px;flex:1}
-input[type=text],input[type=search]{border:1px solid var(--line);border-radius:9px;padding:9px 12px;background:var(--card);min-width:0}
+input[type=text],input[type=search]{border:1px solid var(--line);border-radius:9px;padding:9px 12px;background:var(--card);color:var(--ink);min-width:0}
 label{display:inline-flex;align-items:center;gap:6px}
-.tools,.actions{flex-wrap:wrap;gap:10px}.tools{justify-content:center;margin-top:20px}.actions{justify-content:flex-end}
-.stage{display:grid;place-items:center;min-height:clamp(315px,52svh,560px);padding:24px;isolation:isolate;border-radius:24px;border:1px solid var(--line);background:radial-gradient(color-mix(in srgb,var(--muted) 19%,transparent) .8px,transparent 1px) 0 0/17px 17px}
-.stage>*{min-width:0}.card,dialog{background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:var(--round);width:min(100%,440px);padding:24px;color:var(--ink)}
+
+/* 外层工作室栏 (Uiverse 暗黑药丸控件，不污染 .stage 内部组件) */
+.hdr-ctrls{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:flex-end;flex:none}
+.hdr-ctrls button{
+  min-height:30px;padding:4px 9px;border-radius:8px;font-size:12px;font-weight:600;
+  background:var(--ui-ctrl);color:var(--ui-ink);border:1px solid var(--ui-line);
+}
+.hdr-ctrls button:hover:enabled{background:var(--ui-hover)}
+.hdr-ctrls button.on{border-color:#6366f1aa;color:#c7d2fe}
+#reset{align-self:flex-start;flex:none}
+
+main>.tools{flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px;color:var(--ui-ink)}
+main>.tools button,main>.tools select,main>.tools input[type=search],main>.tools input[type=text]{
+  background:var(--ui-ctrl);color:var(--ui-ink);border:1px solid var(--ui-line);border-radius:9px;
+}
+main>.tools button:hover:enabled{background:var(--ui-hover)}
+main>.tools button.action{background:linear-gradient(135deg,#4f46e5,#6366f1);color:#fff;border:0}
+main>.tools button.action:hover:enabled{filter:brightness(1.12);background:linear-gradient(135deg,#4f46e5,#6366f1)}
+main>.tools label{font-size:13px;color:#d2d6df;background:#16161a;border:1px solid #26262c;padding:5px 10px;border-radius:9px;min-height:36px}
+.actions{flex-wrap:wrap;gap:10px;justify-content:flex-end}
+
+/* Uiverse 舞台主体 */
+.stage{
+  display:grid;place-items:center;min-height:clamp(290px,48svh,470px);padding:22px;
+  isolation:isolate;border-radius:16px;border:1px solid #2a2a30;
+  background:radial-gradient(var(--stage-dot) .85px,transparent 1px) 0 0/16px 16px,var(--stage-bg);
+  transition:background-color 180ms ease;
+}
+.stage.stage-override{background:radial-gradient(var(--stage-dot) .85px,transparent 1px) 0 0/16px 16px,var(--stage-custom-bg)!important}
+.stage>*{min-width:0}
+.card,dialog{background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:var(--round);width:min(100%,440px);padding:22px;color:var(--ink)}
 dialog{max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);overscroll-behavior:contain}
-dialog::backdrop{background:#0007}
-.card>p,dialog p{margin:6px 0 20px}
+dialog::backdrop{background:#0009}
+.card>p,dialog p{margin:6px 0 18px}
 .stack{display:grid;gap:12px}
 .tag{background:var(--wash);color:var(--accent);font-weight:600;font-size:12px;padding:4px 9px;border-radius:7px}
-#reset{align-self:flex-start;flex:none;font-size:13px;background:transparent;padding:6px 10px}
-#status{margin:20px auto 0;color:var(--muted);display:flex;align-items:center;gap:8px;font-size:13px;font-variant-numeric:tabular-nums;min-height:21px}
-#status:before{color:var(--accent);width:6px;height:6px}
-details{border-top:1px solid var(--line);margin-top:24px;padding-top:12px;font-size:12px;overflow-wrap:anywhere}
-summary{cursor:pointer}details p{margin-top:8px}details a{color:var(--accent)}[hidden]{display:none!important}
+
+#status{
+  margin:14px auto 0;color:var(--ui-muted);display:flex;align-items:center;gap:8px;
+  font-size:12.5px;font-variant-numeric:tabular-nums;min-height:20px;text-align:center;
+}
+#status:before{color:#818cf8;width:6px;height:6px}
+main>details{border-top:1px solid #202026;margin-top:16px;padding-top:10px;font-size:12px;color:var(--ui-muted);overflow-wrap:anywhere}
+main>details summary{cursor:pointer;color:#b4b8c4}
+main>details p{margin-top:8px;color:var(--ui-muted)}
+main>details a{color:#a5b4fc}
+[hidden]{display:none!important}
 svg{flex:none;vertical-align:middle}
 .spin{width:16px;height:16px;border-radius:50%;border:2px solid currentColor;border-right-color:transparent;animation:spin .8s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-@media(max-width:550px){main{width:calc(100% - 24px);padding-block:18px}.stage{padding:12px}.card{padding:16px}header{gap:6px}header p{font-size:13px}.tools{gap:8px}.row{gap:8px}}
+
+/* 嵌入 Uiverse 50/50 详情工作台时的纯净舞台模式 */
+html.is-embed body{background:transparent}
+html.is-embed main{width:100%;max-width:none;min-height:100dvh;padding:14px;justify-content:center}
+html.is-embed main>header,html.is-embed main>details{display:none}
+html.is-embed .stage{border:0;min-height:clamp(260px,56dvh,460px);background:transparent}
+html.is-embed.has-custom-bg .stage{background:transparent!important}
+html.is-embed main>.tools{margin-top:12px}
+html.is-embed #status{margin-top:10px;padding:4px 10px;border-radius:999px;background:rgba(15,15,18,.78);color:#e5e7eb}
+
+@media(max-width:550px){
+  main{width:calc(100% - 20px);padding-block:12px}
+  .stage{padding:12px}
+  .card{padding:16px}
+  main>header{flex-wrap:wrap;gap:8px;margin-bottom:10px}
+  main>header p{font-size:12.5px}
+  .hdr-ctrls{width:100%;justify-content:flex-start}
+  main>.tools{gap:6px}.row{gap:8px}
+}
 .stage{grid-template-columns:minmax(0,1fr);overflow:clip}
 .sample{width:min(100%,400px);padding:24px;border-radius:var(--round);background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow)}
 .sample h2{margin:4px 0 16px}.sample p{margin-block:8px}
 #act{min-width:112px}
 
+        .kg-shell{display:grid;place-items:center;gap:14px;width:min(100%,320px);padding:20px 16px 14px;border-radius:18px;background:radial-gradient(circle at 50% 20%,#1b2030,#0e1017 78%);border:1px solid #2b3246;box-shadow:0 18px 42px #0006}
         .kg-row{display:flex;gap:12px}
-        .kg-k{position:relative;width:78px;height:64px;border-radius:10px;background:#1c1c1e;color:white;border:1px solid #3a3a40;font-size:20px;font-weight:650;overflow:visible}
+        .kg-k{position:relative;width:78px;height:64px;border-radius:12px;background:linear-gradient(180deg,#262b38,#181b24);color:#f3f6fc;border:1px solid #3f4860;box-shadow:0 4px 0 #0a0c12,inset 0 1px 0 #ffffff22;font-size:20px;font-weight:700;overflow:visible}
+        .kg-k:hover:enabled{background:linear-gradient(180deg,#2e3445,#1c202b)}
         .kg-k canvas{position:absolute;left:-16px;top:-13px;width:110px;height:90px;pointer-events:none}
+        #kg-osc{display:block;width:100%;height:38px;border-radius:8px;background:#0a0c11;border:1px solid #242a3a}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 <main>
-<header><div><div class="brand">CyIME</div><h1>按键实测 Hermite 压弹与方形粒子炫光（9811）</h1><p>按下任意键或点按钮，观察 235 ms 实测 15 帧 Hermite 压弹（最低 0.667、超调 1.052）与 4 枚 500 ms 旋转方片粒子。</p></div>
-<button id="reset" title="重置演示"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6 M3 10a9 9 0 1 1 2 8"/></svg>重置</button></header>
-<div class="stage"><div class="kg-row"><button class="kg-k" id="k-a" type="button">A<canvas width="110" height="90"></canvas></button><button class="kg-k" id="k-b" type="button">中<canvas width="110" height="90"></canvas></button><button class="kg-k" id="k-c" type="button">↵<canvas width="110" height="90"></canvas></button></div></div><div class="tools"><button class="action" id="act">触发按键压弹</button></div>
+<header>
+  <div>
+    <div class="brand-row"><div class="brand">CyIME</div><span class="eng-tag" id="eng-pill">webgl2</span></div>
+    <h1>按键实测 Hermite 压弹与方形粒子炫光（9811）</h1>
+    <p>按下任意键或点按钮，观察 235 ms 实测 15 帧 Hermite 压弹（最低 0.667、超调 1.052）、实时曲线示波器与 4 枚 500 ms 旋转光粒。</p>
+  </div>
+  <div class="hdr-ctrls">
+    <button id="stage-flip" type="button" title="切换舞台明暗">☀/🌙</button>
+    <button id="spd-btn" type="button" title="切换播放倍速">1×</button>
+    <button id="reset" type="button" title="重置演示"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6 M3 10a9 9 0 1 1 2 8"/></svg>重置</button>
+  </div>
+</header>
+<div class="stage"><div class="kg-shell"><div class="kg-row"><button class="kg-k" id="k-a" type="button">A<canvas width="220" height="180"></canvas></button><button class="kg-k" id="k-b" type="button">中<canvas width="220" height="180"></canvas></button><button class="kg-k" id="k-c" type="button">↵<canvas width="220" height="180"></canvas></button></div><canvas id="kg-osc" width="520" height="72" aria-hidden="true"></canvas></div></div><div class="tools"><button class="action" id="act">触发按键压弹</button></div>
 <output role="status" id="status" aria-live="polite"></output>
 <details><summary>独立 Web 演示 · 实现差异与来源</summary>
-<p>独立 Web 重写。精确复现 KeyGlow.kt 的 15 帧实测缩放数组 capScales、235 ms 压弹、500 ms 四象限粒子四次减速位移 1-(1-t)^4 与 180 ms 松手底光淡出。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 GPL-3.0。</p>
+<p>独立 Web 重写。高 DPI 加法混合光场重建 KeyGlow.kt 的 15 帧实测缩放数组 capScales、235 ms 压弹、500 ms 四象限粒子四次减速位移 1-(1-t)^4 与 180 ms 松手底光淡出，并叠加实时 Hermite 示波器。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 GPL-3.0。</p>
 <p><a href="https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt#L258" target="_blank" rel="noopener">cyime.animation.keycap-hermite-press-glow · d989f28c0360 ↗</a></p></details>
 </main>
 <script>
 'use strict';
+if(window.name==='uiverse-stage'||location.search.includes('embed=1'))document.documentElement.classList.add('is-embed');
 const $=selector=>document.querySelector(selector);
 const all=selector=>Array.from(document.querySelectorAll(selector));
 const say=text=>$('#status').textContent=text;
 const clamp=(n,a,b)=>Math.max(a,Math.min(n,b));
 const motion=matchMedia('(prefers-reduced-motion: reduce)');
-const ms=n=>motion.matches?0:n;
+let __speed=1;
+const timeScale=()=>__speed;
+const ms=n=>motion.matches?0:Math.round(n/__speed);
+
+/* 慢放倍速钩子（严格遵守 prefers-reduced-motion，减动下绝不激活任何动画） */
+const _origAnimate=Element.prototype.animate;
+Element.prototype.animate=function(frames,options){
+  const anim=_origAnimate.call(this,frames,options);
+  if(__speed!==1&&!motion.matches)try{anim.playbackRate=__speed}catch{}
+  return anim;
+};
+function applySpeed(next){
+  __speed=next;
+  const sb=$('#spd-btn');if(sb){sb.textContent=next+'×';sb.classList.toggle('on',next!==1)}
+  if(!motion.matches)document.getAnimations().forEach(a=>{try{a.playbackRate=__speed}catch{}});
+}
+document.addEventListener('animationstart',()=>{if(__speed!==1&&!motion.matches)document.getAnimations().forEach(a=>{try{a.playbackRate=__speed}catch{}})});
+document.addEventListener('transitionrun',()=>{if(__speed!==1&&!motion.matches)document.getAnimations().forEach(a=>{try{a.playbackRate=__speed}catch{}})});
+
+const ENG_TEXT={webgl2:'WebGL2 GLSL','canvas-hw':'硬件/物理画布','web-native':'Web 原生'};
+const ep=$('#eng-pill');if(ep)ep.textContent=ENG_TEXT[ep.textContent]||ep.textContent;
+
 $('#reset').onclick=()=>location.replace(location.href);
+$('#spd-btn').onclick=()=>{const seq=[1,0.5,0.25];applySpeed(seq[(seq.indexOf(__speed)+1)%seq.length])};
+$('#stage-flip').onclick=()=>{
+  const cur=document.documentElement.dataset.stage==='dark'?'light':'dark';
+  document.documentElement.dataset.stage=cur;
+  const st=$('.stage');
+  if(st){
+    st.classList.add('stage-override');
+    st.style.setProperty('--stage-custom-bg',cur==='dark'?'#212121':'#e8e8e8');
+    document.documentElement.style.setProperty('--stage-dot',cur==='dark'?'#ffffff18':'#00000018');
+  }
+};
+window.addEventListener('message',ev=>{
+  const d=ev.data;if(!d||d.type!=='uiverse-stage-sync')return;
+  if(d.theme)document.documentElement.dataset.stage=d.theme;
+  if(d.userPicked&&d.bg){
+    document.documentElement.classList.add('has-custom-bg');
+    document.documentElement.style.setProperty('--stage-dot',d.theme==='dark'?'#ffffff18':'#00000018');
+  }
+  if(typeof d.speed==='number')applySpeed(d.speed);
+});
+
 function backdrop(dialog,close){
   dialog.addEventListener('cancel',e=>{e.preventDefault();close()});
   dialog.addEventListener('click',e=>{
@@ -118,24 +245,56 @@ say('可开始体验');
           const m1=(p2-p0)/2,m2=(p3-p1)/2,u2=u*u,u3=u2*u;
           return (2*u3-3*u2+1)*p1+(u3-2*u2+u)*m1+(-2*u3+3*u2)*p2+(u3-u2)*m2;
         }
+        const osc=$('#kg-osc'),octx=osc.getContext('2d');
+        function drawOsc(progress=-1){
+          const W=osc.width,H=osc.height;octx.clearRect(0,0,W,H);
+          const mapY=s=>H-10-(s-0.62)/(1.10-0.62)*(H-20);
+          octx.strokeStyle='#262e42';octx.lineWidth=1.5;octx.setLineDash([5,5]);
+          octx.beginPath();octx.moveTo(12,mapY(1));octx.lineTo(W-12,mapY(1));octx.stroke();octx.setLineDash([]);
+          octx.strokeStyle='#60a5fa';octx.lineWidth=2.4;octx.beginPath();
+          for(let k=0;k<=80;k++){const t=k/80,px=12+t*(W-24),py=mapY(hermite(t));k?octx.lineTo(px,py):octx.moveTo(px,py)}
+          octx.stroke();
+          if(progress>=0&&progress<=1){
+            const s=hermite(progress),px=12+progress*(W-24),py=mapY(s);
+            octx.fillStyle='#38bdf833';octx.beginPath();octx.arc(px,py,11,0,Math.PI*2);octx.fill();
+            octx.fillStyle='#f0f9ff';octx.beginPath();octx.arc(px,py,4.5,0,Math.PI*2);octx.fill();
+          }
+          octx.fillStyle='#8b95ab';octx.font='600 17px Consolas,monospace';
+          octx.fillText('min 0.667',14,H-6);octx.fillText('peak 1.052',W-114,H-6);
+        }
+        drawOsc(-1);
         const keys=all('.kg-k');
         function fire(btn){
           const cv=btn.querySelector('canvas'),ctx=cv.getContext('2d');
           if(motion.matches){say('按键「'+btn.textContent+'」触发（减少动态跳过压弹与粒子）');return}
-          const t0=performance.now(),pts=[0,1,2,3].map(i=>({a:i*Math.PI/2+.4+Math.random()*.5,d:22+Math.random()*14,h:215+i*22,s:7+Math.random()*4}));
+          const t0=performance.now(),pts=[0,1,2,3].map(i=>({a:i*Math.PI/2+.35+Math.random()*.45,d:46+Math.random()*28,h:205+i*24,s:13+Math.random()*7}));
           cancelAnimationFrame(btn._job);
           function tick(now){
-            const msElapsed=now-t0;
-            btn.style.transform=msElapsed<=235?`scale(${hermite(msElapsed/235).toFixed(4)})`:'none';
-            ctx.clearRect(0,0,110,90);
+            const msElapsed=(now-t0)*timeScale();
+            if(msElapsed<=235){
+              const u=msElapsed/235;
+              btn.style.transform=`scale(${hermite(u).toFixed(4)})`;
+              drawOsc(u);
+            }else{btn.style.transform='none';drawOsc(-1)}
+            ctx.clearRect(0,0,220,180);
             if(msElapsed<=500){
               const p=msElapsed/500,r=1-p,fade=r*r*(3-2*r),tr=1-(1-p)**4;
-              const g=ctx.createRadialGradient(55,45,4,55,45,42);g.addColorStop(0,`rgba(145,184,255,${(.45*fade).toFixed(2)})`);g.addColorStop(1,'transparent');
-              ctx.fillStyle=g;ctx.fillRect(0,0,110,90);
+              ctx.save();ctx.globalCompositeOperation='lighter';
+              const g=ctx.createRadialGradient(110,90,8,110,90,92);
+              g.addColorStop(0,`rgba(165,205,255,${(.62*fade).toFixed(2)})`);
+              g.addColorStop(.5,`rgba(99,102,241,${(.28*fade).toFixed(2)})`);
+              g.addColorStop(1,'transparent');
+              ctx.fillStyle=g;ctx.fillRect(0,0,220,180);
               for(const q of pts){
-                ctx.save();ctx.translate(55+Math.cos(q.a)*q.d*tr,45+Math.sin(q.a)*q.d*tr);ctx.rotate(q.a+p*2.2);
-                ctx.fillStyle=`hsla(${q.h},85%,75%,${(.85*fade).toFixed(2)})`;ctx.fillRect(-q.s/2,-q.s/2,q.s,q.s);ctx.restore();
+                const dist=q.d*tr,px=110+Math.cos(q.a)*dist,py=90+Math.sin(q.a)*dist;
+                ctx.save();ctx.translate(px,py);ctx.rotate(q.a+p*2.6);
+                ctx.fillStyle=`hsla(${q.h},92%,78%,${(.92*fade).toFixed(2)})`;
+                ctx.fillRect(-q.s/2,-q.s/2,q.s,q.s);
+                ctx.fillStyle=`rgba(255,255,255,${(.7*fade).toFixed(2)})`;
+                ctx.fillRect(-q.s*.22,-q.s*.22,q.s*.44,q.s*.44);
+                ctx.restore();
               }
+              ctx.restore();
               btn._job=requestAnimationFrame(tick);
             }else btn.style.transform='none';
           }

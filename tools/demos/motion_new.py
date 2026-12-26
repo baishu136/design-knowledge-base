@@ -280,14 +280,17 @@ def register(demo):
     demo(
         'cyime',
         'keycap-hermite-press-glow',
-        '按下任意键或点按钮，观察 235 ms 实测 15 帧 Hermite 压弹（最低 0.667、超调 1.052）与 4 枚 500 ms 旋转方片粒子。',
-        '精确复现 KeyGlow.kt 的 15 帧实测缩放数组 capScales、235 ms 压弹、500 ms 四象限粒子四次减速位移 1-(1-t)^4 与 180 ms 松手底光淡出。',
-        '<div class="kg-row"><button class="kg-k" id="k-a" type="button">A<canvas width="110" height="90"></canvas></button><button class="kg-k" id="k-b" type="button">中<canvas width="110" height="90"></canvas></button><button class="kg-k" id="k-c" type="button">↵<canvas width="110" height="90"></canvas></button></div>',
+        '按下任意键或点按钮，观察 235 ms 实测 15 帧 Hermite 压弹（最低 0.667、超调 1.052）、实时曲线示波器与 4 枚 500 ms 旋转光粒。',
+        '高 DPI 加法混合光场重建 KeyGlow.kt 的 15 帧实测缩放数组 capScales、235 ms 压弹、500 ms 四象限粒子四次减速位移 1-(1-t)^4 与 180 ms 松手底光淡出，并叠加实时 Hermite 示波器。',
+        '<div class="kg-shell"><div class="kg-row"><button class="kg-k" id="k-a" type="button">A<canvas width="220" height="180"></canvas></button><button class="kg-k" id="k-b" type="button">中<canvas width="220" height="180"></canvas></button><button class="kg-k" id="k-c" type="button">↵<canvas width="220" height="180"></canvas></button></div><canvas id="kg-osc" width="520" height="72" aria-hidden="true"></canvas></div>',
         '触发按键压弹',
         """
+        .kg-shell{display:grid;place-items:center;gap:14px;width:min(100%,320px);padding:20px 16px 14px;border-radius:18px;background:radial-gradient(circle at 50% 20%,#1b2030,#0e1017 78%);border:1px solid #2b3246;box-shadow:0 18px 42px #0006}
         .kg-row{display:flex;gap:12px}
-        .kg-k{position:relative;width:78px;height:64px;border-radius:10px;background:#1c1c1e;color:white;border:1px solid #3a3a40;font-size:20px;font-weight:650;overflow:visible}
-        .kg-k canvas{position:absolute;left:-16px;top:-13px;width:110px;height:90px;pointer-events:none}""",
+        .kg-k{position:relative;width:78px;height:64px;border-radius:12px;background:linear-gradient(180deg,#262b38,#181b24);color:#f3f6fc;border:1px solid #3f4860;box-shadow:0 4px 0 #0a0c12,inset 0 1px 0 #ffffff22;font-size:20px;font-weight:700;overflow:visible}
+        .kg-k:hover:enabled{background:linear-gradient(180deg,#2e3445,#1c202b)}
+        .kg-k canvas{position:absolute;left:-16px;top:-13px;width:110px;height:90px;pointer-events:none}
+        #kg-osc{display:block;width:100%;height:38px;border-radius:8px;background:#0a0c11;border:1px solid #242a3a}""",
         """
         const SCALES=[1,.952,.852,.752,.686,.667,.743,.867,.967,1.029,1.052,1.052,1.033,1.014,1];
         function hermite(t){
@@ -296,24 +299,56 @@ def register(demo):
           const m1=(p2-p0)/2,m2=(p3-p1)/2,u2=u*u,u3=u2*u;
           return (2*u3-3*u2+1)*p1+(u3-2*u2+u)*m1+(-2*u3+3*u2)*p2+(u3-u2)*m2;
         }
+        const osc=$('#kg-osc'),octx=osc.getContext('2d');
+        function drawOsc(progress=-1){
+          const W=osc.width,H=osc.height;octx.clearRect(0,0,W,H);
+          const mapY=s=>H-10-(s-0.62)/(1.10-0.62)*(H-20);
+          octx.strokeStyle='#262e42';octx.lineWidth=1.5;octx.setLineDash([5,5]);
+          octx.beginPath();octx.moveTo(12,mapY(1));octx.lineTo(W-12,mapY(1));octx.stroke();octx.setLineDash([]);
+          octx.strokeStyle='#60a5fa';octx.lineWidth=2.4;octx.beginPath();
+          for(let k=0;k<=80;k++){const t=k/80,px=12+t*(W-24),py=mapY(hermite(t));k?octx.lineTo(px,py):octx.moveTo(px,py)}
+          octx.stroke();
+          if(progress>=0&&progress<=1){
+            const s=hermite(progress),px=12+progress*(W-24),py=mapY(s);
+            octx.fillStyle='#38bdf833';octx.beginPath();octx.arc(px,py,11,0,Math.PI*2);octx.fill();
+            octx.fillStyle='#f0f9ff';octx.beginPath();octx.arc(px,py,4.5,0,Math.PI*2);octx.fill();
+          }
+          octx.fillStyle='#8b95ab';octx.font='600 17px Consolas,monospace';
+          octx.fillText('min 0.667',14,H-6);octx.fillText('peak 1.052',W-114,H-6);
+        }
+        drawOsc(-1);
         const keys=all('.kg-k');
         function fire(btn){
           const cv=btn.querySelector('canvas'),ctx=cv.getContext('2d');
           if(motion.matches){say('按键「'+btn.textContent+'」触发（减少动态跳过压弹与粒子）');return}
-          const t0=performance.now(),pts=[0,1,2,3].map(i=>({a:i*Math.PI/2+.4+Math.random()*.5,d:22+Math.random()*14,h:215+i*22,s:7+Math.random()*4}));
+          const t0=performance.now(),pts=[0,1,2,3].map(i=>({a:i*Math.PI/2+.35+Math.random()*.45,d:46+Math.random()*28,h:205+i*24,s:13+Math.random()*7}));
           cancelAnimationFrame(btn._job);
           function tick(now){
-            const msElapsed=now-t0;
-            btn.style.transform=msElapsed<=235?`scale(${hermite(msElapsed/235).toFixed(4)})`:'none';
-            ctx.clearRect(0,0,110,90);
+            const msElapsed=(now-t0)*timeScale();
+            if(msElapsed<=235){
+              const u=msElapsed/235;
+              btn.style.transform=`scale(${hermite(u).toFixed(4)})`;
+              drawOsc(u);
+            }else{btn.style.transform='none';drawOsc(-1)}
+            ctx.clearRect(0,0,220,180);
             if(msElapsed<=500){
               const p=msElapsed/500,r=1-p,fade=r*r*(3-2*r),tr=1-(1-p)**4;
-              const g=ctx.createRadialGradient(55,45,4,55,45,42);g.addColorStop(0,`rgba(145,184,255,${(.45*fade).toFixed(2)})`);g.addColorStop(1,'transparent');
-              ctx.fillStyle=g;ctx.fillRect(0,0,110,90);
+              ctx.save();ctx.globalCompositeOperation='lighter';
+              const g=ctx.createRadialGradient(110,90,8,110,90,92);
+              g.addColorStop(0,`rgba(165,205,255,${(.62*fade).toFixed(2)})`);
+              g.addColorStop(.5,`rgba(99,102,241,${(.28*fade).toFixed(2)})`);
+              g.addColorStop(1,'transparent');
+              ctx.fillStyle=g;ctx.fillRect(0,0,220,180);
               for(const q of pts){
-                ctx.save();ctx.translate(55+Math.cos(q.a)*q.d*tr,45+Math.sin(q.a)*q.d*tr);ctx.rotate(q.a+p*2.2);
-                ctx.fillStyle=`hsla(${q.h},85%,75%,${(.85*fade).toFixed(2)})`;ctx.fillRect(-q.s/2,-q.s/2,q.s,q.s);ctx.restore();
+                const dist=q.d*tr,px=110+Math.cos(q.a)*dist,py=90+Math.sin(q.a)*dist;
+                ctx.save();ctx.translate(px,py);ctx.rotate(q.a+p*2.6);
+                ctx.fillStyle=`hsla(${q.h},92%,78%,${(.92*fade).toFixed(2)})`;
+                ctx.fillRect(-q.s/2,-q.s/2,q.s,q.s);
+                ctx.fillStyle=`rgba(255,255,255,${(.7*fade).toFixed(2)})`;
+                ctx.fillRect(-q.s*.22,-q.s*.22,q.s*.44,q.s*.44);
+                ctx.restore();
               }
+              ctx.restore();
               btn._job=requestAnimationFrame(tick);
             }else btn.style.transform='none';
           }
@@ -325,15 +360,16 @@ def register(demo):
     demo(
         'cyime',
         'key-gap-light-network-pulse',
-        '点击任意键或点按钮，观察底层键缝按图最短路向外扩散脉冲与 5 级硬边拖尾；回车触发 260 ms 全盘横扫。',
-        '独立复现 KeyGapLight.kt / GapLightNet.kt 的 200 ms 键缝脉冲、260 ms 回车横扫、5 级硬边拖尾与键帽遮罩隔离；字符保持在光网之上。',
-        '<div id="gl-board" class="gl-board"><canvas id="gl-cv" width="340" height="156"></canvas><div id="gl-grid" class="gl-grid"></div></div>',
+        '点击任意键或点按钮，观察底层键缝按严格网格通道向外扩散的 5 级硬边拖尾脉冲与交叉点加亮；回车触发 260 ms 全盘横扫。',
+        '高 DPI 加法键缝光网重建 KeyGapLight.kt / GapLightNet.kt 的 200 ms 键缝最短路脉冲、260 ms 回车横扫、5 级硬边拖尾与键帽遮罩隔离；字符保持在光网之上。',
+        '<div id="gl-board" class="gl-board"><canvas id="gl-cv" width="680" height="312"></canvas><div id="gl-grid" class="gl-grid"></div></div>',
         '发射键缝脉冲',
         """
-        .gl-board{position:relative;width:min(100%,340px);height:156px;border-radius:14px;background:#0e1015;padding:8px;overflow:hidden}
+        .gl-board{position:relative;width:min(100%,356px);height:164px;border-radius:16px;background:#090b10;padding:8px;overflow:hidden;border:1px solid #262e42;box-shadow:0 18px 42px #0006}
         #gl-cv{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-        .gl-grid{position:relative;z-index:1;display:grid;grid-template-columns:repeat(5,1fr);gap:6px;height:100%}
-        .gl-grid button{min-height:0;padding:0;border-radius:7px;background:#1b1f29;border:1px solid #2b3242;color:#e4e9f5;font-weight:650}""",
+        .gl-grid{position:relative;z-index:1;display:grid;grid-template-columns:repeat(5,1fr);gap:7px;height:100%}
+        .gl-grid button{min-height:0;padding:0;border-radius:8px;background:linear-gradient(180deg,#1c212d,#151822);border:1px solid #2a3348;color:#e5ecf8;font-weight:700;box-shadow:inset 0 1px 0 #ffffff14}
+        .gl-grid button:hover:enabled{background:linear-gradient(180deg,#252c3d,#1a1f2c)}""",
         """
         const grid=$('#gl-grid'),cv=$('#gl-cv'),ctx=cv.getContext('2d');
         const labels=['Q','W','E','R','T','A','S','D','F','G','Z','X','C','␣','↵'];
@@ -343,6 +379,11 @@ def register(demo):
           b.onclick=()=>emit(i%5,Math.floor(i/5),ch==='↵'?'sweep':'press',ch);
           grid.append(b);
         });
+        /* 计算 5x3 键盘键缝精确坐标通道（单位：680x312 高精画布） */
+        const pad=16,gap=14,W=cv.width,H=cv.height;
+        const cw=(W-pad*2-gap*4)/5,ch=(H-pad*2-gap*2)/3;
+        const vLines=Array.from({length:6},(_,i)=>i===0?pad/2:i===5?W-pad/2:pad+i*cw+(i-.5)*gap);
+        const hLines=Array.from({length:4},(_,i)=>i===0?pad/2:i===3?H-pad/2:pad+i*ch+(i-.5)*gap);
         function emit(cx,cy,kind,ch){
           if(motion.matches){say('触发「'+ch+'」（减少动态禁用光网帧钟）');return}
           pulses.push({cx,cy,kind,t0:performance.now(),dur:kind==='sweep'?260:200});
@@ -351,23 +392,38 @@ def register(demo):
           say(kind==='sweep'?'回车 260 ms 全盘键缝横扫':'键「'+ch+'」200 ms 键缝最短路脉冲（5 级拖尾）');
         }
         function draw(now){
-          ctx.clearRect(0,0,cv.width,cv.height);
+          ctx.clearRect(0,0,W,H);
+          ctx.save();ctx.globalCompositeOperation='lighter';
           for(let i=pulses.length-1;i>=0;i--){
-            const p=pulses[i],u=(now-p.t0)/p.dur;
+            const p=pulses[i],u=((now-p.t0)*timeScale())/p.dur;
             if(u>=1){pulses.splice(i,1);continue}
             const e=1-(1-u)**2;
             if(p.kind==='sweep'){
-              const y=cv.height*(1-e);
-              for(let s=0;s<5;s++){ctx.fillStyle=`rgba(120,175,255,${(.65*(1-s/5)*(1-u)).toFixed(2)})`;ctx.fillRect(0,y+s*5,cv.width,5)}
-            }else{
-              const ox=(p.cx+.5)/5*cv.width,oy=(p.cy+.5)/3*cv.height,rad=e*190;
+              const y=H*(1-e);
               for(let s=0;s<5;s++){
-                const r=Math.max(4,rad-s*11),a=.75*(1-s/5)*(1-u);
-                ctx.strokeStyle=`rgba(115,175,255,${a.toFixed(2)})`;ctx.lineWidth=6;
-                ctx.strokeRect(ox-r,oy-r*.65,r*2,r*1.3);
+                const a=.82*(1-s/5)*(1-u);
+                ctx.fillStyle=`rgba(120,185,255,${a.toFixed(2)})`;
+                ctx.fillRect(0,y+s*11,W,10);
+              }
+            }else{
+              const ox=pad+(p.cx+.5)*cw+p.cx*gap,oy=pad+(p.cy+.5)*ch+p.cy*gap,front=e*480;
+              for(let s=0;s<5;s++){
+                const dist=front-s*26;if(dist<8)continue;
+                const a=.9*(1-s/5)*(1-u);
+                ctx.strokeStyle=`rgba(110,185,255,${a.toFixed(2)})`;
+                ctx.lineWidth=11-s*1.2;
+                for(const vx of vLines){
+                  const rem=dist-Math.abs(vx-ox);if(rem<=0)continue;
+                  ctx.beginPath();ctx.moveTo(vx,Math.max(4,oy-rem));ctx.lineTo(vx,Math.min(H-4,oy+rem));ctx.stroke();
+                }
+                for(const hy of hLines){
+                  const rem=dist-Math.abs(hy-oy);if(rem<=0)continue;
+                  ctx.beginPath();ctx.moveTo(Math.max(4,ox-rem),hy);ctx.lineTo(Math.min(W-4,ox+rem),hy);ctx.stroke();
+                }
               }
             }
           }
+          ctx.restore();
           if(pulses.length)job=requestAnimationFrame(draw);else job=0;
         }
         let seq=0;act.onclick=()=>{const pts=[[2,1,'press','D'],[0,0,'press','Q'],[4,2,'sweep','↵']];emit(...pts[seq++%pts.length])};""",
@@ -597,26 +653,29 @@ def register(demo):
         'token-monitor',
         'topology-waveguide-pulse',
         '观察 2.9 s 周期内 4 层无模糊波导脉冲沿贝塞尔连线掠过并在 22% 相位点亮节点，随后进入节能休眠；可暂停或调节实时速率。',
-        '精确复现 dashboard/topologyBeams.js 的 2900 ms 周期、TRAVEL_END=0.22、BEAM_END=0.25、偏态钟形波峰 sin(π·u^0.88)^1.65、160 tok/s 饱和调制与 4 层同轴无 shadowBlur 描边。',
-        '<div class="tp-wrap"><canvas id="tp-cv" width="380" height="176" aria-label="多设备拓扑波导图"></canvas></div>',
+        '高 DPI 精确复现 dashboard/topologyBeams.js 的 2900 ms 周期、TRAVEL_END=0.22、BEAM_END=0.25、偏态钟形波峰 sin(π·u^0.88)^1.65、160 tok/s 饱和调制与 4 层同轴无 shadowBlur 描边。',
+        '<div class="tp-wrap"><canvas id="tp-cv" width="760" height="352" aria-label="多设备拓扑波导图"></canvas></div>',
         '暂停',
-        '.tp-wrap{width:min(100%,380px);border-radius:14px;background:#14181e;border:1px solid #2b323d;padding:8px}#tp-cv{display:block;width:100%;height:auto}',
+        '.tp-wrap{width:min(100%,410px);border-radius:16px;background:radial-gradient(circle at 50% 45%,#1a212c,#101319 78%);border:1px solid #2b3444;padding:8px;box-shadow:0 18px 42px #0006}#tp-cv{display:block;width:100%;height:auto}',
         """
         const cv=$('#tp-cv'),ctx=cv.getContext('2d');
-        const nodes=[{x:46,y:44,l:'Mac',c:'#b7ead4'},{x:46,y:132,l:'Win',c:'#73bdf5'},{x:190,y:88,l:'Hub',c:'#eef5fb'},{x:334,y:44,l:'Claude',c:'#cc7c5e'},{x:334,y:132,l:'Codex',c:'#49a3b0'}];
+        const nodes=[{x:92,y:88,l:'Mac',c:'#b7ead4'},{x:92,y:264,l:'Win',c:'#73bdf5'},{x:380,y:176,l:'Hub',c:'#eef5fb'},{x:668,y:88,l:'Claude',c:'#cc7c5e'},{x:668,y:264,l:'Codex',c:'#49a3b0'}];
         const edges=[[0,2,0,'#b7ead4'],[1,2,.04,'#73bdf5'],[2,3,.22,'#cc7c5e'],[2,4,.26,'#49a3b0']];
         function bez(a,b,t){const mx=(a.x+b.x)/2,u=1-t;return {x:u*u*u*a.x+3*u*u*t*mx+3*u*t*t*mx+t*t*t*b.x,y:u*u*u*a.y+3*u*u*t*a.y+3*u*t*t*b.y+t*t*t*b.y}}
-        const luts=edges.map(([i,j])=>Array.from({length:49},(_,k)=>bez(nodes[i],nodes[j],k/48)));
+        const luts=edges.map(([i,j])=>Array.from({length:65},(_,k)=>bez(nodes[i],nodes[j],k/64)));
         let running=true,job=0,t0=performance.now(),pausedAt=0;
         function draw(now){
           ctx.clearRect(0,0,cv.width,cv.height);
+          /* 细密工程点阵网格 */
+          ctx.fillStyle='rgba(255,255,255,.06)';
+          for(let gx=24;gx<cv.width;gx+=32)for(let gy=24;gy<cv.height;gy+=32)ctx.fillRect(gx,gy,2,2);
           const rate=Number($('#tps').value),sat=clamp(rate/160,0,1),s3=sat*sat*(3-2*sat);
           const span=.18*(.85+.3*s3),energy=.82+.3*s3;
-          const phase=motion.matches?0:((now-t0)%2900)/2900;
+          const phase=motion.matches?0:(((now-t0)*timeScale())%2900)/2900;
           const hit=new Float32Array(nodes.length);
           edges.forEach(([i,j,delay,col],ei)=>{
             const pts=luts[ei];
-            ctx.strokeStyle='rgba(238,245,251,.14)';ctx.lineWidth=1.5;ctx.beginPath();
+            ctx.strokeStyle='rgba(238,245,251,.14)';ctx.lineWidth=2.5;ctx.beginPath();
             pts.forEach((p,k)=>k?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y));ctx.stroke();
             if(motion.matches)return;
             const lp=(phase-delay+1)%1;
@@ -624,11 +683,11 @@ def register(demo):
             const fade=lp<.025?lp/.025:lp>.22?1-(lp-.22)/.03:1;
             const head=lp<=.22?1-(1-lp/.22)**2.2:1+((lp-.22)/.03)*.23*span;
             if(lp>.19&&lp<.25)hit[j]=Math.max(hit[j],fade);
-            ctx.save();ctx.globalCompositeOperation='lighter';
-            for(const [w,al] of [[8.5,.11],[5.1,.22],[2.5,.45],[1.3,.92]]){
+            ctx.save();ctx.globalCompositeOperation='lighter';ctx.lineCap='round';
+            for(const [w,al] of [[18,.12],[10.5,.24],[5.2,.48],[2.4,.95]]){
               ctx.lineWidth=w;
-              for(let k=0;k<48;k++){
-                const u0=k/48,rel=(head-u0)/span;
+              for(let k=0;k<64;k++){
+                const u0=k/64,rel=(head-u0)/span;
                 if(rel<=0||rel>=1)continue;
                 const prof=Math.pow(Math.sin(Math.PI*Math.pow(1-rel,.88)),1.65)*fade*energy;
                 ctx.strokeStyle=col;ctx.globalAlpha=clamp(prof*al,0,1);
@@ -639,11 +698,18 @@ def register(demo):
           });
           nodes.forEach((n,i)=>{
             const g=hit[i];
-            ctx.fillStyle='#1f252e';ctx.strokeStyle=g>.05?n.c:'rgba(238,245,251,.25)';ctx.lineWidth=1.5+g*1.4;
-            ctx.beginPath();ctx.roundRect(n.x-28,n.y-16,56,32,8);ctx.fill();ctx.stroke();
-            ctx.fillStyle='#eef5fb';ctx.font='600 11px ui-monospace,Consolas,monospace';ctx.textAlign='center';ctx.textBaseline='middle';
+            if(g>.04){
+              const rad=ctx.createRadialGradient(n.x,n.y,12,n.x,n.y,78);
+              rad.addColorStop(0,n.c+'55');rad.addColorStop(1,'transparent');
+              ctx.fillStyle=rad;ctx.fillRect(n.x-80,n.y-80,160,160);
+            }
+            ctx.fillStyle='#1c222c';ctx.strokeStyle=g>.05?n.c:'rgba(238,245,251,.26)';ctx.lineWidth=2.4+g*2.6;
+            ctx.beginPath();ctx.roundRect(n.x-58,n.y-30,116,60,14);ctx.fill();ctx.stroke();
+            ctx.fillStyle='#eef5fb';ctx.font='600 22px ui-monospace,Consolas,monospace';ctx.textAlign='center';ctx.textBaseline='middle';
             ctx.fillText(n.l,n.x,n.y);
           });
+          ctx.fillStyle='rgba(183,234,212,.8)';ctx.font='600 18px ui-monospace,Consolas,monospace';ctx.textAlign='left';
+          ctx.fillText(rate+' tok/s · '+(phase<=.52?'WAVEGUIDE ACTIVE':'SLEEP WINDOW'),18,28);
           if(running&&!motion.matches&&!document.hidden)job=requestAnimationFrame(draw);else job=0;
         }
         function restart(){cancelAnimationFrame(job);draw(performance.now())}

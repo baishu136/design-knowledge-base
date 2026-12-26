@@ -3,7 +3,7 @@
 状态：passed。
 
 - json_files_parsed：`372`
-- indexed_resources：`513`
+- indexed_resources：`514`
 - shouzhuo_skill_files：`35`
 - cherry-studio_reviewed_animations：`8`
 - cherry-studio_text_snapshot_files_checked：`9949`

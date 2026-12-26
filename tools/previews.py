@@ -1,4 +1,4 @@
-"""Stable aliases and two-level preview guides. Never derive codes from sort order."""
+"""Stable aliases, engine metadata, and Uiverse-inspired preview portal generator. Never derive codes from sort order."""
 from html import escape
 from pathlib import Path
 import json
@@ -50,6 +50,156 @@ SHARED = {
         'live-rate-sparkline-morph': 'live-token-rate-card',
     },
 }
+
+# Interactive rendering engine classification for non-HTML-friendly animations & hardware/shader studies.
+WEBGL_IDS = {
+    'cherry-studio-app.animation.foil-loader',
+    'droiddeck.animation.inner-gamer',
+    'cyime.component.liquid-glass-material-keycap',
+    'cyime.animation.keycap-hermite-press-glow',
+    'cyime.animation.key-gap-light-network-pulse',
+}
+CANVAS_HW_IDS = {
+    'token-monitor.animation.topology-waveguide-pulse',
+    'cyime.component.dual-ink-handwriting-canvas',
+    'cyime.component.realtime-caption-bar-and-ribbon',
+    'ghost-downloader-3.component.segmented-progress-bar',
+    'ghost-downloader-3.animation.segmented-progress-easing',
+    'ghost-downloader-3.animation.install-button-spinner',
+    'ghost-downloader-3.component.range-trim-slider',
+}
+DARK_STAGE_IDS = {
+    'cherry-studio-app.animation.foil-loader',
+    'cherry-studio.animation.text-shimmer',
+    'cyime.component.liquid-glass-material-keycap',
+    'cyime.component.realtime-caption-bar-and-ribbon',
+    'cyime.animation.keycap-hermite-press-glow',
+    'cyime.animation.key-gap-light-network-pulse',
+    'token-monitor.component.edge-dock-rail-and-card',
+    'token-monitor.component.macos-notch-panel',
+    'token-monitor.component.live-token-rate-card',
+    'token-monitor.component.scoped-svg-content-blur',
+    'token-monitor.animation.notch-spring-morph',
+    'token-monitor.animation.edge-dock-card-spring',
+    'token-monitor.animation.topology-waveguide-pulse',
+    'token-monitor.animation.live-rate-sparkline-morph',
+    'uiverse-galaxy.animation.dual-block-chase-loader',
+    'ghost-downloader-3.component.acrylic-popup-stack',
+    'ghost-downloader-3.animation.popup-slide-stack',
+}
+NATIVE_QT_TABS = {
+    'ghost-downloader-3.component.acrylic-popup-stack': 'popup-slide-stack',
+    'ghost-downloader-3.animation.popup-slide-stack': 'popup-slide-stack',
+    'ghost-downloader-3.component.segmented-progress-bar': 'segmented-progress-easing',
+    'ghost-downloader-3.animation.segmented-progress-easing': 'segmented-progress-easing',
+    'ghost-downloader-3.animation.install-button-spinner': 'install-button-spinner',
+    'ghost-downloader-3.component.collapsible-setting-group-nav': 'setting-group-collapse',
+    'ghost-downloader-3.animation.setting-group-collapse': 'setting-group-collapse',
+    'ghost-downloader-3.animation.editable-label-underline': 'editable-label-underline',
+    'ghost-downloader-3.animation.progress-toast-fill': 'progress-toast-fill',
+    'ghost-downloader-3.component.task-card': 'segmented-progress-easing',
+    'ghost-downloader-3.component.dual-mode-task-draft-dialog': 'editable-label-underline',
+    'ghost-downloader-3.component.range-trim-slider': 'segmented-progress-easing',
+}
+OPTICAL_SLUGS = {
+    'foil-loader','inner-gamer','liquid-glass-material-keycap','keycap-hermite-press-glow',
+    'key-gap-light-network-pulse','scoped-svg-content-blur','topology-waveguide-pulse','text-shimmer',
+}
+LOADER_SLUGS = {
+    'combined-progress','avatar-quota','logo-throbber','dual-block-chase-loader','paper-fold-loader',
+    'segmented-progress-bar','segmented-progress-easing','install-button-spinner','progress-toast-fill',
+    'live-token-rate-card','live-rate-sparkline-morph','heatmap-entry','busy-result',
+}
+SPRING_SLUGS = {
+    'focus-host','focus-glide','chip-glide','launch-flood','page-flood','card-detail-host','lift-hero','lift-sheet',
+    'rotating-text','icon-swap','detent-dial','detent-spring-dial','jelly-directional-stretch','swipe-velocity-confirm',
+    'like-burst-feedback','odometer-stepper','odometer-digit-roll','split-keyboard-join-spring','macos-notch-panel',
+    'notch-spring-morph','edge-dock-rail-and-card','edge-dock-card-spring','numeric-glyph-roll','breakdown-flip-reorder',
+    'cursor-glide','cursor-press','cursor-leap','scroll-wave','drag-fling',
+}
+OVERLAY_SLUGS = {
+    'bottom-sheet','native-bottom-sheet','menu','menu-panel','sidebar-column','adaptive-sheet','reader-bars',
+    'predictive-back','shared-axis-navigation','dialog','resource-pane','selector-shell','composer-dock',
+    'search-reveal','step-out','session-activity','acrylic-popup-stack','popup-slide-stack','dual-mode-task-draft-dialog',
+    'tri-state-floating-keyboard-container','floating-lock-sweep-and-nudge','key-choice-bubble-overlay',
+    'choice-bubble-spring-reveal-and-highlight','adaptive-candidate-bar','candidate-rubberband-and-panel-curtain',
+    'space-voice-lock-and-bottom-lift-charge','realtime-caption-bar-and-ribbon','radial-menu','drawer','drawer-slide',
+    'dialog-drop','toast','toast-slide','page-stack','select','keyboard',
+}
+
+
+def classify_entry(key, pid, slug):
+    if key in WEBGL_IDS:
+        engine = 'webgl2'
+    elif pid == 'lilt' or key in CANVAS_HW_IDS:
+        engine = 'canvas-hw'
+    else:
+        engine = 'web-native'
+
+    stage = 'dark' if (pid in ('droiddeck', 'lilt') or key in DARK_STAGE_IDS) else 'light'
+
+    if pid == 'lilt':
+        cat = '嵌入式 OLED'
+    elif slug in OPTICAL_SLUGS:
+        cat = '光学与着色器'
+    elif slug in LOADER_SLUGS:
+        cat = '加载与进度'
+    elif slug in SPRING_SLUGS:
+        cat = '弹簧与物理'
+    elif slug in OVERLAY_SLUGS:
+        cat = '浮层与手势'
+    else:
+        cat = '控件与微交互'
+
+    native = None
+    if key in NATIVE_QT_TABS:
+        tab = NATIVE_QT_TABS[key]
+        native = {
+            'runtime': 'PyQt6',
+            'script': 'projects/ghost-downloader-3/native-demos/qt_motion_studio.py',
+            'doc': 'projects/ghost-downloader-3/native-demos/README.md',
+            'cmd': f'python projects/ghost-downloader-3/native-demos/qt_motion_studio.py --tab {tab}',
+            'tab': tab,
+        }
+    return engine, stage, cat, native
+
+
+def summarize_timing(spec, kind):
+    if kind != 'animation':
+        states = spec.get('states')
+        if isinstance(states, list) and states:
+            return '状态：' + ' / '.join(str(s) for s in states[:5])
+        if isinstance(states, dict) and states:
+            return '状态：' + ' / '.join(str(k) for k in list(states.keys())[:5])
+        return spec.get('purpose', '')[:72]
+    timing = spec.get('timing') or {}
+    parts = []
+    dur = timing.get('duration_ms')
+    if isinstance(dur, (int, float)):
+        parts.append(f'{int(dur) if float(dur).is_integer() else dur} ms')
+    elif isinstance(dur, dict):
+        items = [f'{k}:{v}ms' for k, v in list(dur.items())[:3] if v is not None]
+        if items:
+            parts.append(' / '.join(items))
+    elif dur is None:
+        parts.append('动态物理时长')
+    sp = timing.get('spring')
+    if isinstance(sp, dict) and sp:
+        flat = [f'{k}={v}' for k, v in list(sp.items())[:3] if not isinstance(v, (dict, list)) and v is not None]
+        if flat:
+            parts.append('Spring(' + ', '.join(flat) + ')')
+        else:
+            parts.append('Spring(' + ', '.join(list(sp.keys())[:2]) + ')')
+    ea = timing.get('easing')
+    if isinstance(ea, str) and ea:
+        parts.append(ea[:42])
+    elif isinstance(ea, dict):
+        et = ea.get('type') or ea.get('name') or ea.get('curve')
+        if et:
+            parts.append(str(et)[:36])
+    return ' · '.join(parts) if parts else '见完整规格'
+
+
 HINTS = {
     'cursor-glide':'按 ↑ ↓ 快速反向，观察反色框的两条边。',
     'cursor-press':'按住 Save 再松开，观察焦点框被压缩。',
@@ -103,8 +253,9 @@ def animation_preview(p, spec, folder):
     if key in MOTION:
         hint,diff,html,css,js=MOTION[key]
         path=folder+'/preview/demo.html'
+        engine,stage,_,_=classify_entry(key,pid,slug)
         page=render('frame.html',dict(id=key,title=spec['display_name'],hint=hint,diff=diff,html=html,css=css,js=js,
-            project=pid,brand=BRANDS[pid],source=escape(spec['sources'][0]['url']),repo=p['repo'],
+            project=pid,brand=BRANDS[pid],engine=engine,stage=stage,source=escape(spec['sources'][0]['url']),repo=p['repo'],
             sha=spec['sources'][0]['commit'],short=spec['sources'][0]['commit'][:12],license=p['license']))
         (ROOT/path).parent.mkdir(parents=True,exist_ok=True)
         (ROOT/path).write_bytes(page.encode('utf8'))
@@ -139,6 +290,7 @@ def publish_previews(order, resources, add, dump, write, date):
             raise ValueError('Invalid preview link: '+key)
         name=spec['display_name']
         r.update(name=name,code=code,preview_path=path,preview_url=ONLINE+code)
+        gif_rel=None
         if kind=='animation':
             r.update(source_commit=spec['sources'][0]['commit'],original_stack=spec['dependencies'])
             r['related_resource_ids'].append(pid+'.reference.motion-review')
@@ -146,9 +298,11 @@ def publish_previews(order, resources, add, dump, write, date):
             if (ROOT/gif).is_file():
                 r['recording_path']=gif
                 r['documents'].append(gif)
+                gif_rel=f'{pid}/{code}.gif'
         r['keywords'].append(code)
+        diff_text=''
         if key in MOTION:
-            hint,diff,*_=MOTION[key]
+            hint,diff_text,*_=MOTION[key]
             entry=ROOT/path
             test=recorded.get(key,{})
             verified=probe_fresh and test.get('passed') and test.get('sha256')==digest(entry)
@@ -159,23 +313,42 @@ def publish_previews(order, resources, add, dump, write, date):
             license='Independent Web study. See project LICENSE-NOTES.md for upstream terms.'
             dump(meta,dict(schema_version='1.0',project=pid,animation_id=key,id=exid,name=name,entry_file='demo.html',
                 files=['demo.html'],classification='original-reimplementation',license=license,upstream_commit=spec['sources'][0]['commit'],
-                upstream_license=spec['license'],scope=hint,differences=diff,requirements='本地打开 demo.html，使用现代浏览器。',
+                upstream_license=spec['license'],scope=hint,differences=diff_text,requirements='本地打开 demo.html，使用现代浏览器。',
                 verification=status,runtime_scope=scope,visual_runtime_verified=bool(verified),sources=spec['sources'],
                 runtime_evidence='preview-validation.json' if verified else None))
             add(exid,pid,'example',name+' · HTML',hint,r['doc_path'],meta,[path],[key],docs=[r['doc_path'],meta],verification=status)
             resources[-1].update(platforms=['Web'],license=license,upstream_license=spec['license'],runtime_scope=scope)
         else:
             component=path.split('/components/')[-1].split('/')[0] if '/components/' in path else slug
-            hint=HINTS.get(slug) or STUDIES[pid+'.component.'+component]['hint']
-        entries.append(dict(code=code,id=key,project=pid,brand=BRANDS[pid],type=kind,name=name,hint=hint,path=path,doc=r['doc_path']))
+            study=STUDIES.get(pid+'.component.'+component)
+            hint=HINTS.get(slug) or (study['hint'] if study else spec.get('purpose',''))
+            diff_text=study['diff'] if study else '复用同项目独立 Web 演示。'
+        engine,stage,cat,native=classify_entry(key,pid,slug)
+        spec_brief=dict(
+            timing=spec.get('timing') if kind=='animation' else None,
+            properties=spec.get('properties') if kind=='animation' else spec.get('parameters'),
+            states=spec.get('states') if kind=='component' else {'start':spec.get('start_state'),'end':spec.get('end_state')},
+            accessibility=spec.get('accessibility'),
+            dependencies=spec.get('dependencies') or r.get('original_stack') or [],
+            source_url=spec['sources'][0]['url'],
+        )
+        entries.append(dict(
+            code=code,id=key,project=pid,brand=BRANDS[pid],type=kind,name=name,hint=hint,path=path,doc=r['doc_path'],
+            engine=engine,stage=stage,cat=cat,gif=gif_rel,
+            summary=summarize_timing(spec,kind),
+            license=spec['license'],commit=spec['sources'][0]['commit'][:12],
+            diff=diff_text,native=native,spec=spec_brief,
+        ))
     entries.sort(key=lambda e:e['code'])
     if {e['id'] for e in entries} != set(CODES):
         raise ValueError('Preview registry and resource catalog disagree')
-    payload=json.dumps(dict(schema_version='1.0',date=date,entries=entries),ensure_ascii=False,indent=2)
+    # Keep index.json compact and schema-friendly while passing rich studio metadata to previews/index.html.
+    index_rows=[{k:e[k] for k in ('code','id','project','brand','type','name','hint','path','doc','engine','stage','cat','gif','summary','license','commit','native') if e.get(k) is not None} for e in entries]
+    payload=json.dumps(dict(schema_version='1.0',date=date,entries=index_rows),ensure_ascii=False,indent=2)
     (ROOT/'previews/index.json').write_bytes((payload+'\n').encode('utf8'))
     index=['# 预览引导清单','',
-           f'**[打开交互预览]({SITE})** · 先选项目，再点带四位代号的名称或动图。动画来自本库独立 HTML 演示的浏览器录制，真实设备效果请看各自的验证范围。','',
-           '[下载仓库 ZIP](https://github.com/baishu136/design-knowledge-base/archive/refs/heads/main.zip) 并解压后，双击 [离线预览](index.html)，支持按代号、项目或名称搜索，也可直接打开各自的 HTML。','',
+           f'**[打开 Uiverse 风格交互工作台]({SITE})** · 支持按引擎（WebGL2 着色器 / 硬件与物理画布 / Web 原生 / 原生 PyQt6）、分类、项目与四位代号检索，进入 50/50 实时舞台与规格面板。','',
+           '[下载仓库 ZIP](https://github.com/baishu136/design-knowledge-base/archive/refs/heads/main.zip) 并解压后，双击 [离线预览](index.html) 即可离线体验全部 154 项；Windows/macOS/Linux 本地还可通过 PyQt6 启动 [Ghost Downloader 3 原生桌面动效程序](../projects/ghost-downloader-3/native-demos/README.md)。','',
            '已知代号时可在下表找到对应项目，或在 Skill 中执行 `python scripts/kb.py resolve 4615`。另见[代号映射](codes.json)、[完整清单](index.json)和[仓库首页](../README.md)。','',
            '| 项目 | 在线体验 | 组件代号 | 动画代号 | 演示入口数 |','|---|---|---|---|---:|']
     guide='knowledge-base.preview-guide'
@@ -207,7 +380,8 @@ def publish_previews(order, resources, add, dump, write, date):
         add(pid+'.reference.previews',pid,'guide',BRANDS[pid]+' 预览清单','按代号定位 HTML 演示和规格',page,
             related=[e['id'] for e in group],verification=['original-reimplementation'])
     write('previews/README.md','\n'.join(index))
-    html=render('previews.html',dict(entries=json.dumps(entries,ensure_ascii=False,indent=2)))
+    safe_entries=json.dumps(entries,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+    html=render('previews.html',dict(entries=safe_entries))
     (ROOT/'previews/index.html').write_bytes(html.encode('utf8'))
     add(guide,'shared','guide','预览引导清单','按项目和四位代号检索所有控件与动画','previews/README.md',
         'previews/index.json',['previews/index.html'],[pid+'.reference.previews' for pid in order],
