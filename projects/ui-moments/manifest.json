@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "id": "ui-moments",
+  "name": "UI Moments",
+  "description": "无彩极简交互 UI 与动效图鉴：由观默（Guanmo）维护，原创核心含 36 款零依赖触觉控件、18 款参数化纯 CSS 加载器与共享解析阻尼弹簧/手势容错引擎；另附 Fluent UI 与 Meta Astryx 第三方集成示例（不归入原创设计语言）。",
+  "repository": "https://github.com/guanmo-ai/ui-moments",
+  "branch": "main",
+  "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+  "version": "0.1.0",
+  "analysis_date": "2026-12-26",
+  "platforms": [
+    "Web"
+  ],
+  "stack": [
+    "HTML",
+    "CSS",
+    "Vanilla ES Modules",
+    "Web Animations API",
+    "CSS Container Queries",
+    "Shadow DOM",
+    "View Transitions API"
+  ],
+  "source_directories": {
+    "originals": [
+      "gallery/originals"
+    ],
+    "loaders": [
+      "gallery/loaders"
+    ],
+    "shell": [
+      "assets",
+      "index.html"
+    ],
+    "tooling": [
+      "tools"
+    ],
+    "third_party_examples": [
+      "gallery/fluent-ui",
+      "gallery/astryx"
+    ]
+  },
+  "source_snapshot": "source-repositories/ui-moments-a82d4693aa96",
+  "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "coverage": {
+    "status": "core-system-and-selected-high-value-resources",
+    "scanned_text_files": 122,
+    "discovery_hits": 369,
+    "components": 6,
+    "animations": 8,
+    "original_app_runtime": false
+  },
+  "design_features": "无彩极简交互 UI 与动效图鉴：由观默（Guanmo）维护，原创核心含 36 款零依赖触觉控件、18 款参数化纯 CSS 加载器与共享解析阻尼弹簧/手势容错引擎；另附 Fluent UI 与 Meta Astryx 第三方集成示例（不归入原创设计语言）。",
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "not_portable": [
+    "gallery/fluent-ui/（51 项）与 gallery/astryx/（220 项）为第三方框架示例，不属于 UI Moments 原创设计语言或零依赖实现",
+    "Geist / Geist Mono 字体为 SIL OFL 1.1 独立许可，不可直接按 MIT 再分发",
+    "原创演示中的自动复位定时器（如 Hold to Confirm 1800ms / Swipe 1600ms）仅用于画廊循环展示，生产须替换为真实业务回调"
+  ],
+  "backlog": "BACKLOG.md",
+  "version_source": "package.json",
+  "priority_modules": [
+    "gallery/originals/interaction.mjs",
+    "gallery/originals/interaction.css",
+    "gallery/originals/index.html",
+    "gallery/originals/visual.html",
+    "gallery/originals/gestures.html",
+    "gallery/originals/actions.html",
+    "gallery/originals/inputs.html",
+    "gallery/loaders/originals.mjs"
+  ],
+  "motion_review": {
+    "date": "2026-12-26",
+    "branch": "main",
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "commit_date": "2026-11-28T07:19:58Z",
+    "baseline": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "source_snapshot": null,
+    "verified_blobs": 148,
+    "archive_sha256": "f92e0f67a209dbce0e81112b4aee08269fd1deac4dacaf2116cc38db4472d1ac"
+  }
+}

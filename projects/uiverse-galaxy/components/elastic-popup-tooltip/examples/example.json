@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "project": "uiverse-galaxy",
+  "component_id": "uiverse-galaxy.component.elastic-popup-tooltip",
+  "id": "uiverse-galaxy.example.component-elastic-popup-tooltip",
+  "name": "弹性弹出气泡提示 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "upstream_repository": "https://github.com/uiverse-io/galaxy",
+  "upstream_license": "MIT",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "Tooltips/elijahgummer_slimy-bobcat-84.html",
+      "symbol": ".tooltip-container",
+      "line": 9,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "e89574a1e34385dbe19da103ccdb1720b49b570ed71ecf1307ae7097c6e826f4",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Tooltips/elijahgummer_slimy-bobcat-84.html#L9"
+    },
+    {
+      "path": "Tooltips/elijahgummer_slimy-bobcat-84.html",
+      "symbol": ".tooltip initial transform",
+      "line": 22,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "e89574a1e34385dbe19da103ccdb1720b49b570ed71ecf1307ae7097c6e826f4",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Tooltips/elijahgummer_slimy-bobcat-84.html#L22"
+    },
+    {
+      "path": "Tooltips/elijahgummer_slimy-bobcat-84.html",
+      "symbol": ".tooltip transition",
+      "line": 25,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "e89574a1e34385dbe19da103ccdb1720b49b570ed71ecf1307ae7097c6e826f4",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Tooltips/elijahgummer_slimy-bobcat-84.html#L25"
+    },
+    {
+      "path": "Tooltips/elijahgummer_slimy-bobcat-84.html",
+      "symbol": ".tooltip-container:hover .tooltip",
+      "line": 37,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "e89574a1e34385dbe19da103ccdb1720b49b570ed71ecf1307ae7097c6e826f4",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Tooltips/elijahgummer_slimy-bobcat-84.html#L37"
+    }
+  ],
+  "scope": "悬停、聚焦或点击触发器，观察 300 ms 回拉过冲气泡弹出；按 Esc 可关闭。",
+  "differences": "隔离重写自 Tooltips/elijahgummer_slimy-bobcat-84.html。保留 #22d3ee 主色与 cubic-bezier(0.68,-0.55,0.27,1.55) 弹性曲线；将触发器改为原生 button + aria-describedby + role=\"tooltip\"，并用纯 transform/opacity 消除原版 top 布局重排。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。点击弹出、Esc 关闭与状态同步",
+  "runtime_evidence": "component-validation.json"
+}

@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0",
+  "id": "cyime.animation.space-voice-lock-and-bottom-lift-charge",
+  "name": "空格语音双锁磁吸与底栏蓄力选字",
+  "project": "cyime",
+  "category": "gesture-feedback",
+  "effect": "长按空格以 0.62/520 弹簧浮出左右对称圆锁，滑入锁区时 0.55/700 弹簧涨大 1.12x 并向手指磁吸最多 8dp，松手闪环锁定；底栏原地按住 1000ms 加速蓄力满后 0.45 弹性鼓弹切扩选。",
+  "applicable": "按住说话录音锁、多分支长按确认与触控光标条。",
+  "not_applicable": "离散点击按钮。",
+  "trigger": "空格长按开麦与滑入锁区，或底部留白按住 1000ms。",
+  "start_state": {
+    "lock_shown": 0.0,
+    "charge": 0.0,
+    "select": 0.0
+  },
+  "end_state": {
+    "lock_shown": 1.0,
+    "lock_magnet_dp": 8,
+    "charge": 1.0,
+    "select": 1.0
+  },
+  "timing": {
+    "duration_ms": {
+      "space_fill": 280,
+      "lock_close": 140,
+      "flash_in": 110,
+      "flash_out": 380,
+      "bottom_charge": 1000,
+      "bottom_retreat": 160,
+      "finger_glow": 120,
+      "spring_settle": null
+    },
+    "delay_ms": 0,
+    "easing": {
+      "space_and_flash": "FastOutSlowInEasing",
+      "bottom_charge": "FastOutLinearInEasing",
+      "retreat": null
+    },
+    "spring": {
+      "lock_pop": {
+        "damping_ratio": 0.62,
+        "stiffness": 520.0
+      },
+      "lock_ready": {
+        "damping_ratio": 0.55,
+        "stiffness": 700.0
+      },
+      "bottom_select": {
+        "damping_ratio": 0.45,
+        "stiffness": "Spring.StiffnessMedium"
+      }
+    },
+    "repeat": false
+  },
+  "properties": {
+    "lock_pop_damping": 0.62,
+    "lock_pop_stiffness": 520.0,
+    "lock_ready_damping": 0.55,
+    "lock_ready_stiffness": 700.0,
+    "flash_in_ms": 110,
+    "flash_out_ms": 380,
+    "bottom_charge_ms": 1000,
+    "bottom_select_damping": 0.45
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "lock_shown": 0.0,
+      "charge": 0.0,
+      "select": 0.0
+    },
+    "to": {
+      "lock_shown": 1.0,
+      "lock_magnet_dp": 8,
+      "charge": 1.0,
+      "select": 1.0
+    }
+  },
+  "synchronization": "finger 仅在 drawBehind 读不重组；左右锁独立弹簧防换边打架；lockReady 为绘制、提示与松手三处唯一真源，杜绝视觉到位却未锁上。",
+  "interruption": "滑向取消区或回退平滑反向；底栏蓄力中途横滑过 touchSlop 立即取消 1000ms 计时切光标移动。",
+  "gesture": "锁区向外延伸至键区外沿防冲过头失锁，抬手防抖保留前一刻到位态。",
+  "accessibility": "保留完整语义标签，纯视觉覆盖不劫持焦点。",
+  "dependencies": [
+    "Kotlin 2.4.20",
+    "Jetpack Compose BOM 2026.06.01",
+    "Material3",
+    "AGSL RuntimeShader (API 33+)",
+    "Android Window Blur",
+    "librime JNI",
+    "ONNX Runtime / sherpa-onnx"
+  ],
+  "sources": [
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt",
+      "symbol": "SPACE_VOICE_LOCK_FLASH_IN_MS",
+      "line": 307,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "217df39e9464d8605768c7fb05e7fdf8d79b3cee59b74d2ddeb5e42469ee2433",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt#L307"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt",
+      "symbol": "SPACE_VOICE_LOCK_FLASH_OUT_MS",
+      "line": 308,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "217df39e9464d8605768c7fb05e7fdf8d79b3cee59b74d2ddeb5e42469ee2433",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt#L308"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt",
+      "symbol": "voiceLock pop spring",
+      "line": 191,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "217df39e9464d8605768c7fb05e7fdf8d79b3cee59b74d2ddeb5e42469ee2433",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt#L191"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt",
+      "symbol": "voiceLockLeft spring",
+      "line": 195,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "217df39e9464d8605768c7fb05e7fdf8d79b3cee59b74d2ddeb5e42469ee2433",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt#L195"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/BottomLiftFeel.kt",
+      "symbol": "BOTTOM_LIFT_SELECT_MS",
+      "line": 4,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "a2f5acea850f849cadd576c3057b65aff37edf07cf0592a8917b498ca3ff5430",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/BottomLiftFeel.kt#L4"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/BottomLiftCursorStrip.kt",
+      "symbol": "bottomLift select spring",
+      "line": 84,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "79b47377cbdb421e69f997930791073147088f783a486af5f313643c77766602",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/BottomLiftCursorStrip.kt#L84"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "全量 drawBehind 矢量绘制，静息态早退零开销。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "GPL-3.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "9816",
+  "display_name": "空格语音双锁磁吸与底栏蓄力选字（9816）",
+  "example_paths": [
+    "projects/cyime/animations/space-voice-lock-and-bottom-lift-charge/preview/demo.html"
+  ],
+  "related_resources": [
+    "cyime.example.motion-space-voice-lock-and-bottom-lift-charge"
+  ],
+  "preview_path": "projects/cyime/animations/space-voice-lock-and-bottom-lift-charge/preview/demo.html"
+}

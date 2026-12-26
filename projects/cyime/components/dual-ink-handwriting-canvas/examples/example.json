@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "project": "cyime",
+  "component_id": "cyime.component.dual-ink-handwriting-canvas",
+  "id": "cyime.example.component-dual-ink-handwriting-canvas",
+  "name": "双墨迹压感手写板 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+  "upstream_repository": "https://github.com/Cyletix/CyIME",
+  "upstream_license": "GPL-3.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/HandwritingKeyboardLayout.kt",
+      "symbol": "HandwritingKeyboardLayout",
+      "line": 126,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "812f237b400c6b37ef7833d0ce55281fafeab43aa207ee3181fe0f2407dab26b",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/HandwritingKeyboardLayout.kt#L126"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/handwriting/StrokeRenderer.kt",
+      "symbol": "sPenWidthFactor",
+      "line": 33,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "e1b223a056bfefea20324f85784e6608fcbe8a46fecb0634aad55a12e2654dc2",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/handwriting/StrokeRenderer.kt#L33"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardPanelMotion.kt",
+      "symbol": "rememberHandwritingExpansion",
+      "line": 20,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "1a5eec9553f2bdf38e749beadaf54d4483b3ee85ed01e98bfbb1e19e2581f07c",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardPanelMotion.kt#L20"
+    }
+  ],
+  "scope": "在画布内连续书写体验手指柔肩墨迹或模拟 S Pen 压感二次贝塞尔细分，切换透明纸观察反色护底与半屏/全屏展开。",
+  "differences": "独立复现 handwriting/StrokeRenderer.kt 的手指 3.5 dp 柔肩墨迹、S Pen 压感公式 0.62+0.72*p、一阶低通滤波 0.6/0.4 与透明底反色护底；不含 ONNX 离线手写识别引擎。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。清空、S Pen 压感切换、透明反色护底与展开高度",
+  "runtime_evidence": "component-validation.json"
+}

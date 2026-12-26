@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "project": "cyime",
+  "component_id": "cyime.component.tri-state-floating-keyboard-container",
+  "id": "cyime.example.component-tri-state-floating-keyboard-container",
+  "name": "三态自适应键盘容器 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+  "upstream_repository": "https://github.com/Cyletix/CyIME",
+  "upstream_license": "GPL-3.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingKeyboardContainer.kt",
+      "symbol": "FloatingKeyboardContainer",
+      "line": 130,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "99d5678dbdd9d8a9fc8f8fcc7bb4d9e56be02a66551ce7d37395410c46168df9",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingKeyboardContainer.kt#L130"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt",
+      "symbol": "floatingLockOutline",
+      "line": 265,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "40da1fd69846ff28da8fccacce974fc2de1d084732bd87065810da9750ae5dc2",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt#L265"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingRotation.kt",
+      "symbol": "floatingRotatedOffsetBounds",
+      "line": 55,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "7d05f14d44ec8a2ef0c978b1f87ea3ad8c70bd2044287236187e368fca62bc38",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingRotation.kt#L55"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitKeyboardGeometry.kt",
+      "symbol": "SplitKeyboardGap",
+      "line": 253,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "4d88fd7a331fd8614d697b19a033901452ca7b9c0236b9d4e78213b3b926f674",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitKeyboardGeometry.kt#L253"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingKeyboardContainer.kt",
+      "symbol": "FloatingKeyboardCardCorner",
+      "line": 95,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "99d5678dbdd9d8a9fc8f8fcc7bb4d9e56be02a66551ce7d37395410c46168df9",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingKeyboardContainer.kt#L95"
+    }
+  ],
+  "scope": "切换固定/悬浮/分体三态；悬浮态拖动底条、按住底条 1000 ms 锁定（再按 500 ms 解锁），锁定时拖动触发 360 ms 拒拖抖动。",
+  "differences": "独立复现 FloatingKeyboardContainer / FloatingLockHandle / FloatingRotation 的三态切换、对称双弧锁边、360 ms 正弦阻尼拒拖抖动与 ±90° 4° 吸附；不含 Android IME Insets 与透明窗口透传。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。三态切换、锁边扫掠、锁定拒拖横抖与 4° 旋转吸附",
+  "runtime_evidence": "component-validation.json"
+}

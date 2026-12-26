@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "id": "cyime.animation.candidate-rubberband-and-panel-curtain",
+  "name": "候选栏橡皮筋、高摩擦惯性与面板向下揭幕",
+  "project": "cyime",
+  "category": "panel-transition",
+  "effect": "候选条越界以 0.5x 阻尼跟手偏移并 150ms 回弹，甩动采 4x 高摩擦速停；覆盖面板在固定槽内做 240ms 强调减速向下揭幕与 180ms 收起，且收起同步裁切触摸区绝不挡盲打。",
+  "applicable": "输入法候选栏/覆盖面板与固定高度槽位内的瞬时工具抽屉。",
+  "not_applicable": "需要推动下方流式内容重新排版的页面折叠面板。",
+  "trigger": "候选条尽头外拉/甩动，或打开/关闭键盘覆盖面板。",
+  "start_state": {
+    "rubber_shown": 0.0,
+    "panel_progress": 0.0,
+    "panel_alpha": 0.5,
+    "panel_translate_y_dp": -10
+  },
+  "end_state": {
+    "rubber_shown": 0.0,
+    "panel_progress": 1.0,
+    "panel_alpha": 1.0,
+    "panel_translate_y_dp": 0
+  },
+  "timing": {
+    "duration_ms": {
+      "rubber_release": 150,
+      "panel_open": 240,
+      "panel_close": 180,
+      "fling_and_snap": null
+    },
+    "delay_ms": 0,
+    "easing": {
+      "panel_open": [
+        0.05,
+        0.7,
+        0.1,
+        1.0
+      ],
+      "panel_close": "FastOutSlowInEasing",
+      "rubber_release": null
+    },
+    "spring": {
+      "candidate_snap": {
+        "damping_ratio": null,
+        "stiffness": "Spring.StiffnessMedium"
+      }
+    },
+    "repeat": false
+  },
+  "properties": {
+    "release_ms": 150,
+    "pull_resistance": 0.5,
+    "fling_friction_multiplier": 4.0,
+    "panel_open_ms": 240,
+    "panel_close_ms": 180,
+    "panel_drop_dp": 10
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "rubber_shown": 0.0,
+      "panel_progress": 0.0,
+      "panel_alpha": 0.5,
+      "panel_translate_y_dp": -10
+    },
+    "to": {
+      "rubber_shown": 0.0,
+      "panel_progress": 1.0,
+      "panel_alpha": 1.0,
+      "panel_translate_y_dp": 0
+    }
+  },
+  "synchronization": "KeyboardPanelReveal 用 clipRect(bottom = h*p) + PanelCurtainShape(p) 在收起途中同步裁掉已露出下方的触摸拦截，用户刚关面板即可盲打按键；橡皮筋回弹遇新按下立刻 hold() 防点偏词。",
+  "interruption": "回弹按下即停、松手续弹；面板开闭中途反向由 updateTransition 从实时进度折返。",
+  "gesture": "NestedScrollConnection + rubberBandDrag，越过阈值触发 TextHandleMove 触觉。",
+  "accessibility": "提供展开/收回自定义无障碍动作，开闭面板同步更新手柄焦点层。",
+  "dependencies": [
+    "Kotlin 2.4.20",
+    "Jetpack Compose BOM 2026.06.01",
+    "Material3",
+    "AGSL RuntimeShader (API 33+)",
+    "Android Window Blur",
+    "librime JNI",
+    "ONNX Runtime / sherpa-onnx"
+  ],
+  "sources": [
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidatePullGestures.kt",
+      "symbol": "RubberBand.RELEASE_MS",
+      "line": 72,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "ab8a67329eba77adfc9b8e19d58d600f383bf002742aeb7644cb3174158281b9",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidatePullGestures.kt#L72"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidatePullGestures.kt",
+      "symbol": "PULL_RESISTANCE",
+      "line": 75,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "ab8a67329eba77adfc9b8e19d58d600f383bf002742aeb7644cb3174158281b9",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidatePullGestures.kt#L75"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateFling.kt",
+      "symbol": "CANDIDATE_FLING_FRICTION",
+      "line": 27,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "9e7a2facddf34b9c1d6cbf9b97a278d9b9e55252938dba289aa9e8488d399142",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateFling.kt#L27"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardPanelReveal.kt",
+      "symbol": "KeyboardPanelReveal",
+      "line": 86,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "8fdb4265b1d15eabb151675152a5b80df5c8bb095115a30ddbc9e67c497a3a1e",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardPanelReveal.kt#L86"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt",
+      "symbol": "CyMotion.LONG",
+      "line": 37,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "af78c414e2f508539a26353a8e8a5760754233d49be4cfd2405d000987307d8a",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt#L37"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt",
+      "symbol": "CyMotion.LONG_EXIT",
+      "line": 39,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "af78c414e2f508539a26353a8e8a5760754233d49be4cfd2405d000987307d8a",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt#L39"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt",
+      "symbol": "CyMotion.EmphasizedDecelerate",
+      "line": 48,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "af78c414e2f508539a26353a8e8a5760754233d49be4cfd2405d000987307d8a",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt#L48"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "纯 drawWithContent 裁切与 graphicsLayer 偏移，零布局重排与零 IME 窗口高度跳动。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "GPL-3.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "9817",
+  "display_name": "候选栏橡皮筋、高摩擦惯性与面板向下揭幕（9817）",
+  "example_paths": [
+    "projects/cyime/components/adaptive-candidate-bar/examples/demo.html"
+  ],
+  "related_resources": [
+    "cyime.component.adaptive-candidate-bar",
+    "cyime.example.component-adaptive-candidate-bar"
+  ],
+  "preview_path": "projects/cyime/components/adaptive-candidate-bar/examples/demo.html"
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "project": "token-monitor",
+  "component_id": "token-monitor.component.accessible-searchable-select",
+  "id": "token-monitor.example.component-accessible-searchable-select",
+  "name": "原生代理可搜索无障碍下拉选择器 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+  "upstream_repository": "https://github.com/Javis603/token-monitor",
+  "upstream_license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "src/electron/renderer/selectControl.js",
+      "symbol": "popupPosition",
+      "line": 33,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "8f6725b879a80d3aba3036ff32bddd282ba70e1507a40a6a16b6ae8b8429a00d",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/selectControl.js#L33"
+    },
+    {
+      "path": "src/electron/renderer/selectControl.js",
+      "symbol": "hasSearch",
+      "line": 134,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "8f6725b879a80d3aba3036ff32bddd282ba70e1507a40a6a16b6ae8b8429a00d",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/selectControl.js#L134"
+    },
+    {
+      "path": "src/electron/renderer/selectControl.js",
+      "symbol": "typeahead timeout",
+      "line": 504,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "8f6725b879a80d3aba3036ff32bddd282ba70e1507a40a6a16b6ae8b8429a00d",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/selectControl.js#L504"
+    },
+    {
+      "path": "src/electron/renderer/styles.css",
+      "symbol": ".select-control-trigger:focus-visible",
+      "line": 4239,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "ab5473e8de22578badb248f7d66be65ce16964dc9a826fe7a9e5ce182ba421b6",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/styles.css#L4239"
+    },
+    {
+      "path": "src/electron/renderer/styles.css",
+      "symbol": ".select-control-popup surface",
+      "line": 4270,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "ab5473e8de22578badb248f7d66be65ce16964dc9a826fe7a9e5ce182ba421b6",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/styles.css#L4270"
+    }
+  ],
+  "scope": "点击或按空格打开拥有 12 项的模型选择器（达 ≥12 阈值自动激活搜索），支持方向键、回车、Esc 与表单禁用/无效态。",
+  "differences": "独立 Web 复现 selectControl.js 的原生 <select hidden> 真相源代理、12 项自动搜索阈值、上下空间翻转定位与完整 ARIA combobox 键盘协议。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。12 项自动搜索过滤、回车同步原生 select 与无效/禁用态",
+  "runtime_evidence": "component-validation.json"
+}

@@ -20,6 +20,35 @@ SHARED = {
     'cherry-studio': {'dialog':'dialog','resource-pane':'resource-pane'},
     'mihon': {'adaptive-sheet':'adaptive-sheet','combined-progress':'combined-progress'},
     'droiddeck': {'button-press':'primary-button','focus-glide':'focus-host','page-flood':'card-detail-host','lift-sheet':'lift-hero'},
+    'uiverse-galaxy': {
+        'pushable-depth-press': 'pushable-3d-button',
+        'bubble-toggle-overshoot': 'bubble-icon-toggle',
+        'wave-label-underline-reveal': 'wave-label-input',
+        'card-3d-y-flip': 'flip-3d-card',
+        'checkbox-stroke-ripple': 'svg-ripple-checkbox',
+        'tooltip-elastic-popup': 'elastic-popup-tooltip',
+    },
+    'ui-moments': {
+        'ink-bleed-switch': 'ink-switch',
+        'detent-spring-dial': 'detent-dial',
+        'hold-tremble-confirm': 'hold-confirm',
+        'odometer-digit-roll': 'odometer-stepper',
+    },
+    'ghost-downloader-3': {
+        'popup-slide-stack': 'acrylic-popup-stack',
+        'segmented-progress-easing': 'segmented-progress-bar',
+        'setting-group-collapse': 'collapsible-setting-group-nav',
+    },
+    'cyime': {
+        'choice-bubble-spring-reveal-and-highlight': 'key-choice-bubble-overlay',
+        'floating-lock-sweep-and-nudge': 'tri-state-floating-keyboard-container',
+        'candidate-rubberband-and-panel-curtain': 'adaptive-candidate-bar',
+    },
+    'token-monitor': {
+        'notch-spring-morph': 'macos-notch-panel',
+        'edge-dock-card-spring': 'edge-dock-rail-and-card',
+        'live-rate-sparkline-morph': 'live-token-rate-card',
+    },
 }
 HINTS = {
     'cursor-glide':'按 ↑ ↓ 快速反向，观察反色框的两条边。',
@@ -33,6 +62,25 @@ HINTS = {
     'submenu-expand':'激活升级方案，观察计费选项展开。',
     'plan-switcher':'切换主方案，观察选中区域。',
     'billing-menu':'选择升级方案，再切换计费周期。',
+    'pushable-depth-press':'悬停、按住再松开按钮，对比 250 ms 悬停预抬、34 ms 按压下陷与 600 ms 回弹。',
+    'bubble-toggle-overshoot':'点击气泡开关并反复切换，观察 200 ms 轨道底色与滑块 1.51 弹性过冲及图标互换。',
+    'wave-label-underline-reveal':'聚焦输入框并输入内容，观察字母 50 ms 阶梯波浪上浮与中心双线 200 ms 展开。',
+    'card-3d-y-flip':'悬停或点击翻转卡片，观察 800 ms 180° Y 轴透视翻转与背面焦点隔离。',
+    'checkbox-stroke-ripple':'点击勾选框，观察 400 ms/200 ms 非对称 SVG 描边与 1500 ms 外圈波纹扩散。',
+    'tooltip-elastic-popup':'悬停、聚焦或点击触发器，观察 300 ms 回拉过冲气泡弹出，按 Esc 隐藏。',
+    'ink-bleed-switch':'点击切换开关，观察 640/460 ms 圆形墨滴蔓延、3 粒墨珠飞溅与 520 ms 滑块弹跳。',
+    'detent-spring-dial':'拖动旋钮或按方向键，观察每 27° 档位吸力、22° 橡皮筋与 0.48 s 解析阻尼回弹。',
+    'hold-tremble-confirm':'持续按住 1100 ms 确认，观察 55% 起微颤、168→50 px 收缩描勾或提前松手回弹。',
+    'odometer-digit-roll':'点击或长按增减数值，观察 420 ms 11 格滚轮同向进位、长按加速与 300 ms 触边轻晃。',
+    'popup-slide-stack':'推送或右滑关闭弹窗，观察 333 ms 滑入、167 ms 滑出与 250 ms 队列重排。',
+    'segmented-progress-easing':'点击推进或拆分分块，观察 16 ms 指数趋近（0.25）平滑生长与相邻段自动融合。',
+    'setting-group-collapse':'点击分组标题或输入检索词，观察 200 ms OutCubic 折叠展开与目录联动。',
+    'choice-bubble-spring-reveal-and-highlight':'点击按键或展开长按胶囊，观察 0.8/800 胶囊弹簧展开与 0.7/1000 高亮圆盘追踪。',
+    'floating-lock-sweep-and-nudge':'切换悬浮态测试锁边扫掠与锁定误拖，观察 1000/500 ms 对称双弧与 360 ms 三周期拒拖横抖。',
+    'candidate-rubberband-and-panel-curtain':'拖动候选条尽头或切换揭幕面板，观察 0.5× 橡皮筋、150 ms 回弹与 240/180 ms 揭幕。',
+    'notch-spring-morph':'切换静默/微探头/展开三态，观察欠阻尼展开（0.45/0.62）与临界阻尼收起（0.42/1.0）及 10 px 焦散渐显。',
+    'edge-dock-card-spring':'切换停靠轨单元格或悬浮胶囊，观察 0.5 s / 0.86 解析弹簧滑移与 160 ms 幽灵交叉淡入。',
+    'live-rate-sparkline-morph':'推送新采样观察 500 ms 单调保形三次贝塞尔路径推进、480 ms 终点脉冲与 620 ms 闪电柔光。',
 }
 
 

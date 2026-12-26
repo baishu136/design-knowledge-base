@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "project": "token-monitor",
+  "component_id": "token-monitor.component.edge-dock-rail-and-card",
+  "id": "token-monitor.example.component-edge-dock-rail-and-card",
+  "name": "贴边凹弧停靠轨与弹出详情卡 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+  "upstream_repository": "https://github.com/Javis603/token-monitor",
+  "upstream_license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "src/electron/edgeDock/geometry.js",
+      "symbol": "EDGE_DOCK_METRICS.railWidth",
+      "line": 14,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "1fa4108835a07c78c90a47f4178c96b27e118302c6d146b1075181936d1a0870",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/edgeDock/geometry.js#L14"
+    },
+    {
+      "path": "src/electron/edgeDock/geometry.js",
+      "symbol": "EDGE_DOCK_METRICS.shoulder",
+      "line": 17,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "1fa4108835a07c78c90a47f4178c96b27e118302c6d146b1075181936d1a0870",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/edgeDock/geometry.js#L17"
+    },
+    {
+      "path": "src/electron/edgeDock/geometry.js",
+      "symbol": "EDGE_DOCK_METRICS.bubbleWidth",
+      "line": 54,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "1fa4108835a07c78c90a47f4178c96b27e118302c6d146b1075181936d1a0870",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/edgeDock/geometry.js#L54"
+    },
+    {
+      "path": "src/electron/edgeDock/geometry.js",
+      "symbol": "EDGE_DOCK_TIMING.revealDelayMs",
+      "line": 70,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "1fa4108835a07c78c90a47f4178c96b27e118302c6d146b1075181936d1a0870",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/edgeDock/geometry.js#L70"
+    },
+    {
+      "path": "src/electron/edgeDock/geometry.js",
+      "symbol": "EDGE_DOCK_TIMING.hideDelayMs",
+      "line": 73,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "1fa4108835a07c78c90a47f4178c96b27e118302c6d146b1075181936d1a0870",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/edgeDock/geometry.js#L73"
+    },
+    {
+      "path": "src/electron/renderer/edgeDock/shapes.js",
+      "symbol": "railCommands",
+      "line": 31,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "31a3fe175fe26716e915b28f11f1b073f9c8dee94eb389958d6a5e299ddc3ce8",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/edgeDock/shapes.js#L31"
+    },
+    {
+      "path": "src/electron/renderer/edgeDock/shapes.js",
+      "symbol": "bubbleCommands",
+      "line": 96,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "31a3fe175fe26716e915b28f11f1b073f9c8dee94eb389958d6a5e299ddc3ce8",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/edgeDock/shapes.js#L96"
+    },
+    {
+      "path": "src/electron/edgeDock/controller.js",
+      "symbol": "RAIL_MORPH_MS",
+      "line": 54,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "55533741dcad0de348d7d2ae1855fb11c815f30feeb7a6b0794171c5da2ae099",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/edgeDock/controller.js#L54"
+    },
+    {
+      "path": "src/electron/renderer/edgeDock/dock.css",
+      "symbol": ".edge-dock-ring-fill",
+      "line": 200,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "9b5882fd465d9acbd0901a3be03b27e4d6eee6aebd9b467f27c04e98f4566f3b",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/edgeDock/dock.css#L200"
+    }
+  ],
+  "scope": "切换轨道单元格观察详情气泡与尖尾经闭式阻尼弹簧（0.5s / 0.86）定位与 160 ms 交叉淡入；支持切换悬浮胶囊与拉手收缩。",
+  "differences": "独立 Web 复现 edgeDock/geometry.js、shapes.js、cardSpring.js 与 cardSwitch.js 的 64 px 凹弧轨道、280 px 气泡卡、0.5 s / 0.86 解析弹簧、160 ms 幽灵交叉淡入与 160 ms 胶囊变形；以单页容器近似多窗体非激活宿主与 OS 原生模糊遮罩。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。轨道切换与 0.5 s / 0.86 弹簧、悬浮胶囊变形与边缘拉手收放",
+  "runtime_evidence": "component-validation.json"
+}

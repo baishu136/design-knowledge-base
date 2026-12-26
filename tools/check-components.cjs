@@ -209,6 +209,180 @@ async function exercise(page,key){
     case 'smooth-option-switcher.component.billing-menu':
       await click('.plus');await wait(410);await click('.period label:last-child');
       assert(await el('[value=year]').isChecked());await click('.basic');assert(await el('[value=year]').isChecked());return '共用演示的主方案切换与次组年付记忆';
+    case 'uiverse-galaxy.component.pushable-3d-button':
+      await click('#push');await contains('#status','共 1 次');
+      await click('#sim');await wait(520);await contains('#status','共 2 次');
+      await el('#hue').selectOption('215');await contains('#status','215°');
+      await click('#disable');assert(await el('#push').isDisabled());
+      return '按压计数、悬停-按压-回弹模拟、色相切换与禁用压平';
+    case 'uiverse-galaxy.component.bubble-icon-toggle':
+      await click('#flip');assert(await el('#tog').isChecked());await contains('#status','开启态');
+      await el('#tog').press('Space');assert(!(await el('#tog').isChecked()));await contains('#status','关闭态');
+      await click('#zoom');await click('#lock');assert(await el('#tog').isDisabled());
+      return '点击与空格切换、2 倍放大与禁用态';
+    case 'uiverse-galaxy.component.wave-label-input':
+      await click('#fill');assert.equal(await el('#uname').inputValue(),'Uiverse');await contains('#status','有值保持上浮');
+      await click('#clear');assert.equal(await el('#uname').inputValue(),'');await contains('#status','空值回落');
+      await click('#lock');assert(await el('#uname').isDisabled());
+      return '聚焦填充保持高位、清空回落与禁用';
+    case 'uiverse-galaxy.component.flip-3d-card':
+      await click('#front-btn');assert.equal(await attr('#card','data-flipped'),'true');
+      assert(await el('.front').evaluate(n=>n.inert));assert(await focused('#back-btn'));
+      await click('#back-btn');assert.equal(await attr('#card','data-flipped'),'false');
+      assert(await el('.back').evaluate(n=>n.inert));assert(await focused('#front-btn'));
+      await click('#hover-en');assert(!(await el('#card').evaluate(n=>n.classList.contains('hoverable'))));
+      return '正反翻转、隐藏面 inert 隔离与焦点切换';
+    case 'uiverse-galaxy.component.svg-ripple-checkbox':
+      await click('#toggle');assert(await el('#agree').isChecked());await contains('#status','已勾选');
+      await el('#agree').press('Space');assert(!(await el('#agree').isChecked()));await contains('#status','未勾选');
+      await click('#safe');await contains('#status','scale(8)');await click('#lock');assert(await el('#agree').isDisabled());
+      return '点击与空格勾选、波纹模式切换与禁用';
+    case 'uiverse-galaxy.component.elastic-popup-tooltip':
+      await click('#trig');assert.equal(await attr('#trig','aria-expanded'),'true');await contains('#status','气泡弹出');
+      await press('Escape');assert.equal(await attr('#trig','aria-expanded'),'false');await contains('#status','Esc');
+      return '点击弹出、Esc 关闭与状态同步';
+    case 'ui-moments.component.ink-switch':
+      await click('#sw');assert.equal(await attr('#sw','aria-checked'),'true');await contains('#status','已开启');
+      await el('#sw').press('Space');assert.equal(await attr('#sw','aria-checked'),'false');await contains('#status','已关闭');
+      await click('#dark');await click('#lock');assert(await el('#sw').isDisabled());
+      return '点击/空格切换、深色画布与禁用态';
+    case 'ui-moments.component.detent-dial':
+      await el('#knob').focus();await press('ArrowRight');assert.equal(await attr('#knob','aria-valuenow'),'5');
+      await click('#max');assert.equal(await attr('#knob','aria-valuenow'),'10');
+      await click('#dec');assert.equal(await attr('#knob','aria-valuenow'),'9');
+      return '键盘步进、极值跳转与刻度同步';
+    case 'ui-moments.component.hold-confirm':{
+      const b=await el('#hold').boundingBox();
+      await page.mouse.move(b.x+b.width/2,b.y+b.height/2);await page.mouse.down();await wait(100);await page.mouse.up();
+      await contains('#status','短按取消');
+      await page.mouse.down();await wait(1180);await page.mouse.up();
+      assert(await el('#hold').evaluate(n=>n.hasAttribute('data-done')));await contains('#status','确认完成');
+      await click('#restore');assert(!(await el('#hold').evaluate(n=>n.hasAttribute('data-done'))));
+      return '短按提示取消、1100 ms 长按完成描勾与恢复';
+    }
+    case 'ui-moments.component.odometer-stepper':
+      await click('#to9');await el('#reels').focus();await press('ArrowUp');assert.equal(await attr('#reels','aria-valuenow'),'10');
+      await click('#to0');await el('#reels').focus();await press('ArrowDown');await contains('#status','已触边界');
+      return '9→10 跨位滚动与 0 边界轻晃反馈';
+    case 'ui-moments.component.notch-slider':
+      await click('#next');assert.equal(await attr('#rng','aria-valuetext'),'L');
+      await el('#rng').focus();await press('ArrowLeft');assert.equal(await attr('#rng','aria-valuetext'),'M');
+      return '按钮切档与键盘方向键步进';
+    case 'ui-moments.component.radial-menu':
+      await click('#fab');assert.equal(await attr('#fab','aria-expanded'),'true');
+      assert(!(await el('#items').evaluate(n=>n.inert)));assert(await focused('#items button:first-child'));
+      await press('Escape');assert.equal(await attr('#fab','aria-expanded'),'false');
+      assert(await el('#items').evaluate(n=>n.inert));assert(await focused('#fab'));
+      await click('#toggle');await click('#items button:nth-child(2)');await contains('#status','收藏');assert(await focused('#fab'));
+      return '扇形展开、收起 inert 隔离、Esc 归还焦点与子项触发';
+    case 'ghost-downloader-3.component.task-card':
+      await click('#multi');assert.equal(await el('.t-chk').count(),3);
+      await click('.t-card:first-child .act-main');await contains('#status','已暂停');
+      await click('#verify');assert.equal(await el('.ring-svg').count(),1);
+      await click('.t-card:last-child .t-name');await contains('#status','打开');
+      await click('.t-card:first-child .t-ico');assert(await el('#bar').isVisible());
+      await click('#bulk-clear');assert(await el('#bar').isHidden());
+      return '多选命令栏、热区分流、状态切换与 16 px 校验环';
+    case 'ghost-downloader-3.component.segmented-progress-bar':{
+      const before=Number(await attr('.bar-track','aria-valuenow'));
+      await click('#step');await wait(120);assert(Number(await attr('.bar-track','aria-valuenow'))>before);
+      await click('#split');await contains('#status','新增子线程分块');
+      await el('#mode').selectOption('pause');await contains('#state-lbl','已暂停');
+      return '分块推进补间、线程窃取拆分与状态色切换';
+    }
+    case 'ghost-downloader-3.component.acrylic-popup-stack':
+      assert.equal(await el('.pop').count(),2);await click('#add-note');assert.equal(await el('.pop').count(),3);
+      await click('#dismiss-top');await wait(230);assert.equal(await el('.pop').count(),2);
+      return '通知推送堆叠、顶项关闭与队列重排';
+    case 'ghost-downloader-3.component.dual-mode-task-draft-dialog':
+      await click('#swap');assert(await el('#titlebar').isVisible());
+      await click('#pin');assert.equal(await attr('#pin','aria-pressed'),'true');
+      await click('#fname');assert(await el('#fedit').isVisible());await el('#fedit').fill('renamed.zip');await press('Enter');
+      await contains('#fname','renamed.zip');await click('#commit');await contains('#status','renamed.zip');
+      return '双模态切换保状态、窗口置顶与原位文件名编辑';
+    case 'ghost-downloader-3.component.collapsible-setting-group-nav':
+      await click('.sg-card:first-child .sg-title');await wait(240);
+      assert.equal(await attr('.sg-card:first-child .sg-title','aria-expanded'),'false');
+      await el('#sg-find').fill('代理');assert.equal(await el('.sg-card').count(),1);await el('#sg-find').fill('');
+      await click('.sg-card:nth-child(2) .up');await contains('#status','已上移');
+      return '分组折叠、关键词过滤展开与顺序调整';
+    case 'ghost-downloader-3.component.range-trim-slider':{
+      await click('#collide');
+      const r0=await el('#b0').boundingBox(),r1=await el('#b1').boundingBox();
+      assert(r0.x+r0.width+1.5<=r1.x);
+      await click('#b0');await el('#b-ed').fill('45');await press('Enter');await contains('#b0','00:45');
+      await click('#spread');await contains('#b0','00:30');
+      return '气泡防碰撞外推、点击原位输入秒数与区间复位';
+    }
+    case 'cyime.component.tri-state-floating-keyboard-container':
+      await el('#mode').selectOption('split');assert(await el('#kb').evaluate(n=>n.classList.contains('split')));
+      await el('#mode').selectOption('floating');await click('#toggle-lock');await wait(950);
+      assert(await el('#kb').evaluate(n=>n.classList.contains('locked')));
+      await click('#nudge');await contains('#status','拒拖');
+      await set('#rot',3);await contains('#status','0°');
+      return '三态切换、锁边扫掠、锁定拒拖横抖与 4° 旋转吸附';
+    case 'cyime.component.key-choice-bubble-overlay':
+      await click('#open-long');assert(await el('#cap').isVisible());
+      await click('#step-opt');await contains('#status','弹簧高亮');
+      await click('#cells button.sel');await wait(130);assert(await el('#cap').isHidden());await contains('#status','松手提交');
+      return '长按胶囊展开、圆盘弹簧切换与松手提交';
+    case 'cyime.component.adaptive-candidate-bar':
+      await click('#toggle-p');await wait(260);assert(await el('#panel').isVisible());
+      await click('#toggle-p');assert.equal(await el('#panel').evaluate(n=>n.style.pointerEvents),'none');
+      await wait(210);assert(await el('#panel').isHidden());
+      await click('.cb-keys button:first-child');await contains('#status','直接响应');
+      await el('#fsize').selectOption('22');await contains('#status','字号切换');
+      return '揭幕展开、收起即时放行触摸与字号自适应';
+    case 'cyime.component.liquid-glass-material-keycap':
+      await el('#str').selectOption('standard');await el('#wall').selectOption('black');await set('#op',15);
+      await contains('#status','≥ 4.5:1');await click('#k1');await contains('#status','1.35×');
+      return '三档液态玻璃、最坏黑底 4.5:1 对比度护栏与按压高光';
+    case 'cyime.component.dual-ink-handwriting-canvas':
+      await click('#clear');await contains('#status','已清空');
+      await click('#spen');await click('#trans');await click('#demo-stroke');await contains('#status','共 1 笔');
+      await click('#expand');assert(await el('#paper').evaluate(n=>n.classList.contains('tall')));
+      return '清空、S Pen 压感切换、透明反色护底与展开高度';
+    case 'cyime.component.realtime-caption-bar-and-ribbon':
+      await click('#speak');await wait(850);await contains('#txt','西门');
+      await click('#quiet');assert(await el('#cap-bar').isHidden());assert(await el('#pill').isVisible());
+      await click('#pill');assert(await el('#cap-bar').isVisible());await el('#sz').selectOption('32');await contains('#status','32 sp');
+      return '流式出字与二遍纠错、静音胶囊折叠与适老化字号';
+    case 'token-monitor.component.edge-dock-rail-and-card':
+      await click('#next-cell');assert.equal(await attr('#cell-1','aria-selected'),'true');await contains('#status','Codex');
+      await click('#float-toggle');assert(await el('#ed-rail').evaluate(n=>n.classList.contains('floating')));
+      await click('#peek-toggle');assert(await el('#ed-peek').isVisible());
+      await click('#ed-peek');assert(await el('#ed-peek').isHidden());
+      return '轨道切换与 0.5 s / 0.86 弹簧、悬浮胶囊变形与边缘拉手收放';
+    case 'token-monitor.component.macos-notch-panel':
+      await click('#btn-peek');assert.equal(await attr('#nt-shell','data-mode'),'peek');
+      await click('#btn-open');assert.equal(await attr('#nt-shell','data-mode'),'open');
+      assert(!(await el('#nt-body').evaluate(n=>n.inert)));
+      await click('#tab-limits');assert.equal(await attr('#tab-limits','aria-selected'),'true');
+      await click('#btn-open');assert(await el('#nt-body').evaluate(n=>n.inert));
+      return '静默/微探头/展开四态弹簧、三页切换与静默 inert 保护';
+    case 'token-monitor.component.accessible-searchable-select':
+      await click('#sel-trig');assert(await el('#sel-pop').isVisible());
+      await el('#sel-search').fill('Codex');assert.equal(await el('.sel-opt').count(),1);
+      await press('Enter');assert.equal(await el('#native-sel').inputValue(),'gpt-5-codex');
+      await click('#inv');assert.equal(await attr('#sel-trig','aria-invalid'),'true');
+      await click('#dis');assert(await el('#sel-trig').isDisabled());
+      return '12 项自动搜索过滤、回车同步原生 select 与无效/禁用态';
+    case 'token-monitor.component.live-token-rate-card':
+      await click('#sample-btn');await contains('#status','92.4');
+      await click('#mode-btn');await contains('#lr-unit','TPM');
+      await click('#idle-btn');assert(await el('#lr-card').evaluate(n=>n.classList.contains('idle')));
+      return '保形路径推进与点脉冲、tok/s 与 TPM 切换及空闲淡退';
+    case 'token-monitor.component.top-layer-overlay-scrollbar':
+      await click('#jump-btn');assert(await el('#osb-view').evaluate(n=>n.scrollTop>0));
+      assert(await el('#osb-track').evaluate(n=>n.classList.contains('vis')));
+      await click('#top-btn');assert.equal(await el('#osb-view').evaluate(n=>n.scrollTop),0);
+      return '不占宽叠层滚动条显现、滚页与归顶';
+    case 'token-monitor.component.scoped-svg-content-blur':
+      await click('#cb-open');assert(await el('#cb-pop').isVisible());
+      assert(await el('#cb-src').evaluate(n=>n.classList.contains('blur')));
+      await click('#cb-rt');assert(!(await el('#cb-src').evaluate(n=>n.classList.contains('blur'))));
+      await click('#cb-close');assert(await el('#cb-pop').isHidden());
+      return 'SVG 局部模糊启用、降透明自动卸载滤镜与关闭回收';
     default:throw new Error('Missing scenario: '+key);
   }
 }

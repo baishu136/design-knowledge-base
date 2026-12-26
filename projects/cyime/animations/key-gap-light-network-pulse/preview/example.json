@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "project": "cyime",
+  "animation_id": "cyime.animation.key-gap-light-network-pulse",
+  "id": "cyime.example.motion-key-gap-light-network-pulse",
+  "name": "键缝最短路光网脉冲与多态交互波纹（9812）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+  "upstream_license": "GPL-3.0",
+  "scope": "点击任意键或点按钮，观察底层键缝按图最短路向外扩散脉冲与 5 级硬边拖尾；回车触发 260 ms 全盘横扫。",
+  "differences": "独立 Web 重写。独立复现 KeyGapLight.kt / GapLightNet.kt 的 200 ms 键缝脉冲、260 ms 回车横扫、5 级硬边拖尾与键帽遮罩隔离；字符保持在光网之上。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 键缝脉冲与回车 260 ms 全盘横扫",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGapLight.kt",
+      "symbol": "GAP_LIGHT_WAVE_DP_PER_MS",
+      "line": 131,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "df4c9f1136e34e2e96ad1451a1ab021f35db8f7c3ab89dcf99fbfc9ed34eb179",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGapLight.kt#L131"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGapLight.kt",
+      "symbol": "GAP_LIGHT_RISE_MS",
+      "line": 132,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "df4c9f1136e34e2e96ad1451a1ab021f35db8f7c3ab89dcf99fbfc9ed34eb179",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGapLight.kt#L132"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGapLight.kt",
+      "symbol": "GAP_LIGHT_SWEEP_MS",
+      "line": 133,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "df4c9f1136e34e2e96ad1451a1ab021f35db8f7c3ab89dcf99fbfc9ed34eb179",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGapLight.kt#L133"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/GapLightNet.kt",
+      "symbol": "GAP_LIGHT_PRESS_MS",
+      "line": 218,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "a825b38723eb0bca4d739e14ed6cbfe0b1ae0d0e069add9dc3d1b98534826298",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/GapLightNet.kt#L218"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/GapLightNet.kt",
+      "symbol": "GAP_LIGHT_TAIL_STEPS",
+      "line": 215,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "a825b38723eb0bca4d739e14ed6cbfe0b1ae0d0e069add9dc3d1b98534826298",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/GapLightNet.kt#L215"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/GapLightNet.kt",
+      "symbol": "GAP_LIGHT_VOICE_GLIDE_MS",
+      "line": 223,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "a825b38723eb0bca4d739e14ed6cbfe0b1ae0d0e069add9dc3d1b98534826298",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/GapLightNet.kt#L223"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

@@ -135,6 +135,28 @@ class SkillBehavior(unittest.TestCase):
         self.assertEqual(result.returncode, 2)
         self.assertIn('Unknown resource ID', json.loads(result.stderr)['error'])
 
+    def test_five_new_projects_resolve_codes_and_preserve_licenses(self):
+        expected = [
+            ('7611', 'uiverse-galaxy.animation.pushable-depth-press', 'MIT'),
+            ('8615', 'ui-moments.animation.jelly-directional-stretch', 'MIT'),
+            ('9311', 'ghost-downloader-3.animation.popup-slide-stack', 'GPL-3.0'),
+            ('9811', 'cyime.animation.keycap-hermite-press-glow', 'GPL-3.0'),
+            ('9911', 'token-monitor.animation.numeric-glyph-roll', 'MIT'),
+        ]
+        for code, rid, lic_prefix in expected:
+            res = subprocess.run([sys.executable, '-X', 'utf8', str(SKILL / 'scripts/kb.py'), '--kb-root', str(ROOT), 'resolve', code], capture_output=True, text=True, encoding='utf-8', check=True)
+            item = json.loads(res.stdout)
+            self.assertEqual(item['id'], rid)
+            self.assertTrue(item['license'].startswith(lic_prefix), (rid, item['license']))
+            self.assertNotIn('runtime-verified', item['verification'])
+            self.assertTrue(Path(item['preview_path']).is_file())
+        cy_tokens = kb.tokens(ROOT, self.catalog, SimpleNamespace(project='cyime', name='liquid', theme='all', limit=10))
+        self.assertGreater(len(cy_tokens['tokens']), 0)
+        gd_search = kb.search(ROOT, self.catalog, SimpleNamespace(query='亚克力', project='ghost-downloader-3', platform='Windows', type='component', limit=4))
+        self.assertGreater(gd_search['returned'], 0)
+        tm_search = kb.search(ROOT, self.catalog, SimpleNamespace(query='刘海', project='token-monitor', platform='macOS', type='component', limit=4))
+        self.assertGreater(tm_search['returned'], 0)
+
 
 if __name__ == '__main__':
     result = unittest.TextTestRunner(stream=sys.stderr, verbosity=1).run(unittest.defaultTestLoader.loadTestsFromTestCase(SkillBehavior))

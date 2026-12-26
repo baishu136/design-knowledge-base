@@ -179,13 +179,52 @@ NOTES_BY_CODE = {
 '6620':'起始等待和终端驻留分开，文本宽度由本地字体决定。',
 '6621':'核对页面宽度三分之一的视差，跨层焦点冲量另见 6624。',
 '6622':'各行响应随距离变化。父子滚动值与设备像素取整仍需原生对比。',
-'6623':'停留时间与进出弹簧分开，超长文本换行待验证。'}
+'6623':'停留时间与进出弹簧分开，超长文本换行待验证。',
+'7611':'保留三段不同时长与过冲曲线（悬停 250 ms、按压 34 ms、复位 600 ms），将原片段顶层裸标签样式隔离在组件命名空间内。',
+'7612':'保留 200 ms cubic-bezier(0.27,0.2,0.25,1.51) 滑块过冲与拖尾短线，将原 display:none 改为视觉隐藏以保留键盘聚焦。',
+'7613':'保留 50 ms×index 字母阶梯延迟与中心双线 200 ms 展开，固定本地输入交互，无外部依赖。',
+'7614':'保留 1000 px 透视与 800 ms Y 轴 180° 翻转，补齐点击/键盘翻转、背面 inert 隔离与减动静态切换。',
+'7615':'保留 400 ms 勾选 / 200 ms 取消非对称 SVG 描边与 1500 ms 外圈波纹（scale 20），补齐 :focus-visible 与紧凑波纹开关。',
+'7616':'保留 300 ms cubic-bezier(0.68,-0.55,0.27,1.55) 回拉过冲弹出，改用原生按钮 + 纯 transform/opacity 并补 Esc 关闭。',
+'7617':'保留 2.4 s 双色块对角追逐周期与 cubic-bezier(0,0,0.24,1.21) 过冲，补齐暂停与 reduced-motion 静态显示。',
+'8611':'保留 640/460 ms 圆形 clip-path 墨滴蔓延、3 粒扇形墨珠与 520 ms 滑块弹跳，剥离原站画廊外框与 Geist 字体。',
+'8612':'复现 ±135° / 27° 步进（10 档）、0.32 档位柔度、22° 橡皮筋与 exp(-15t)cos/sin(13t)（0.48 s）解析弹簧，补键盘操作。',
+'8613':'复现 1100 ms 蓄力、240 ms 短按提示、55% 起 ±0.6 px 微颤、解析弹簧回退与 168→50 px 收缩描勾，移除自动循环复位。',
+'8614':'复现 11 格循环滚轮、420 ms 过冲滚动、420 ms 长按起跳 + 140→45 ms 加速与 300 ms 触边轻晃。',
+'8615':'复现定向拉伸（0.6× 正交压窄、上限 0.18）、18 px 二维橡皮筋与 exp(-15t)cos/sin(13t) 二维解析弹簧。',
+'8616':'复现 12 px 平方根磁吸、88% 位移或 >32% 且 >450 px/s 速度双门槛与 0.4× 速度弹簧回弹。',
+'8617':'复现 520/240 ms 心形弹跳、冲击环、延迟 60 ms 的 8 粒奇偶半径火花（560 ms）与 380 ms 无重叠滚数。',
+'8618':'复现 2.4 s 三页负相位 3D 折纸循环（86 px、perspective 1.7×、-30 ms/-0.065/-0.13 延迟），补暂停与减动降级。',
+'9311':'复现桌面右下角 333 ms 滑入、167 ms 滑出、250 ms 队列重排与右滑超 1/3 宽度关闭；Qt 亚克力/不抢焦属性仅在 Web 近似。',
+'9312':'复现 16 ms 定时器与 FILL_EASING=0.25 指数趋近补间及相邻分块自动融合，不含真实多线程网络下载。',
+'9313':'复现 2000 ms 双相伸缩旋转弧（450*t / 180*t 与 450+630*(t-1) / 180*(2-t)）及 16 px 环与 6 px 停止块几何。',
+'9314':'复现 200 ms OutCubic 折叠展开与目录联动；委托给外部 qfluentwidgets 的箭头旋转参数继续保持 null。',
+'9315':'复现 150 ms OutCubic 左至右 1 px 下划线（基线 +2 px），编辑态隐藏归零；独立 Web 演示近似 Qt QVariantAnimation。',
+'9316':'复现 16 ms / 0.25 指数趋近底边 3 px 进度线与三态语义色；外部 InfoBar 自身显隐时长保持 null。',
+'9811':'复现 235 ms 15 帧实测 Hermite 压弹（最低 0.667、超调 1.052）与 500 ms 四象限旋转方片及 180 ms 松手底光淡出。',
+'9812':'复现 200 ms 键缝最短路脉冲、260 ms 回车全盘横扫与 5 级硬边拖尾，不含 Android 物理多点触控采集。',
+'9813':'复现 0.8/800 胶囊弹簧展开、0.7/1000 高亮圆盘弹簧追踪与 60 ms 滞留 + 90 ms 淡出，不含原生 Overlay Window。',
+'9814':'复现分体键盘 0.64/480 弹簧合拢、8% 吸合门槛与合拢后 12% 轻压回弹；未显式配置 duration_ms 保持 null。',
+'9815':'复现 1000 ms 锁边 / 500 ms 解锁对称双弧扫掠与 360 ms 三周期正弦阻尼拒拖横抖，Web 容器替代 WindowManager 坐标。',
+'9816':'复现 0.62/520 双锁浮出、0.55/700 1.12× 磁吸、110/380 ms 闪环与 1000 ms FastOutLinearIn 底栏蓄力 + 0.45 鼓弹。',
+'9817':'复现 0.5× 尽头橡皮筋阻尼、150 ms 回弹与 240 ms 强调减速揭幕 / 180 ms 收起即时放行触摸，不含真实 Rime 引擎。',
+'9911':'复现 650 ms 四通道二阶阻尼滚轮（位置 0.55/0.353 s）、150 ms 空间波浪与 420 ms 四次缓出计数模式，独立 Web 重写。',
+'9912':'复现四态解析弹簧（open 0.45/0.62、close 0.42/1、peek 0.32/0.68）、10 px 焦散渐显与 7 日柱错峰；动态时长保持 null，不含 AppKit 遮罩。',
+'9913':'复现 0.5 s / 0.86 跨窗定位弹簧（上限 650 ms）、160 ms 幽灵交叉淡入与 160 ms 悬浮胶囊变形，单页近似三窗体宿主。',
+'9914':'复现 280 ms WAAPI FLIP 换位、240 ms 入场 18 ms 错峰（7 px 上浮）与 420 ms 占比条同步缩放，不含 40 行超大规模数据。',
+'9915':'复现 2900 ms 拓扑波导周期、TRAVEL_END=0.22 / BEAM_END=0.25、偏态钟形波峰与 4 层无 shadowBlur 同轴描边。',
+'9916':'复现单调保形三次贝塞尔（inset 0.14）500 ms 路径插值、480 ms 终点脉冲与 620 ms 闪电柔光；WAAPI 未显式传 easing 保持 null。',
+'9917':'复现 240 ms 悬停起动、100 px/s 恒速左移、尾端自动撤除 24 px 渐隐遮罩与减动下手动横滑降级。'}
 
 def enrich(projects):
     for pid,p in projects.items():
         index=REVIEW/(pid+'.json')
+        initial=p.get('initial_review')
         if index.exists():
             info=json.loads(index.read_text(encoding='utf8'))
+        elif initial:
+            info=dict(initial,base=p['commit'],repo=p['repo'].split('github.com/')[-1],
+                      snapshot=None,total_blobs=initial['verified_blobs'])
         else:
             # Checked-in per-project review metadata suffices to locate restored read-only trees.
             saved=json.loads((ROOT/'projects'/pid/'references/motion-review.json').read_text(encoding='utf8'))['version']
@@ -196,7 +235,8 @@ def enrich(projects):
         snapshot=info.get('snapshot')
         root=REVIEW/snapshot if snapshot else p['root']
         assert text_file(root,'LICENSE')==text_file(p['root'],'LICENSE')
-        version=dict(date=DATE,branch=info['branch'],commit=info['commit'],commit_date=info['commit_date'],
+        review_date=p.get('analysis_date',DATE) if initial else DATE
+        version=dict(date=review_date,branch=info['branch'],commit=info['commit'],commit_date=info['commit_date'],
                      baseline=p['commit'],source_snapshot=root.relative_to(WORK).as_posix() if snapshot else None,
                      verified_blobs=info.get('verified_blobs'),archive_sha256=info.get('archive_sha256'))
         if snapshot:
@@ -230,12 +270,12 @@ def enrich(projects):
                 detail.append(dict(path=path,source_sha256=ref['sha256'],review_sha256=sha,status=state,
                     reviewed_url=p['repo']+'/blob/'+info['commit']+'/'+path if sha else None))
             entry=dict(code=code,id=spec['id'],source_commit=spec['sources'][0]['commit'],added=new,files=detail,
-                review=NOTES_BY_CODE[code] if not new else spec['effect'])
+                review=NOTES_BY_CODE.get(code, spec['effect']) if not new else spec['effect'])
             rows.append(entry)
         rows.sort(key=lambda r:r['code'])
         folder='projects/'+pid+'/references/motion-review'
         method=('新快照按 Git 树校验 '+str(info['verified_blobs'])+' 个文件，复核所引文件的 SHA-256，根许可文本与基线一致。'
-                if snapshot else 'GitHub 比较显示 dev 仅有 README 变化，代码哈希沿用 main。' if pid=='lilt' else '复核提交与基线一致，直接核对原快照。')
+                if snapshot else info['notes'] if initial and info.get('notes') else 'GitHub 比较显示 dev 仅有 README 变化，代码哈希沿用 main。' if pid=='lilt' else '复核提交与基线一致，直接核对原快照。')
         # Supplemental discovery is limited to changed source files and never labels a hit as a verified animation.
         hits=[]
         if snapshot:
@@ -253,7 +293,7 @@ def enrich(projects):
         dump(folder+'.json',dict(project=pid,version=version,method=method,animations=rows,candidates=hits))
         if snapshot:
             method+=f" [版本 {number}]({version['version_url']})。"
-        lines=[f'# {pid} 动画复核 · {DATE}', '',
+        lines=[f'# {pid} 动画复核 · {review_date}', '',
             f"基线 [`{p['commit'][:12]}`]({p['repo']}/tree/{p['commit']}) · 复核 {info['branch']} [`{info['commit'][:12]}`]({p['repo']}/tree/{info['commit']})。{method}",
             '', '每行按规格来源归档。文件变化仅表示字节不同，具体行为以右列和单项规格为准。旧编号沿用原版本。新增动画以各自来源为准。浏览器验证仅涵盖独立演示，原生还原程度尚待同机对照。','',
             f'[逐文件哈希和复核链接](motion-review.json) · [全部预览](../../../previews/{pid}/README.md)。新增快照在排除测试、资源等路径后有 {len(hits)} 个新增或有变化的文本候选文件命中动效词，命中量不代表动画数量。' if snapshot else '[逐文件哈希与复核链接](motion-review.json)','',

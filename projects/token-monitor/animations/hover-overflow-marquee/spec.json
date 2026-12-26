@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "id": "token-monitor.animation.hover-overflow-marquee",
+  "name": "恒速悬停溢出文字跑马灯与无障碍手动降级",
+  "project": "token-monitor",
+  "category": "transition",
+  "effect": "单行溢出会话名/路径静止时以右侧 24px 柔化渐变裁切；悬停 240ms 后按恒定 100 px/s 阅读速度线性左移至尾部并撤除渐隐遮罩，移出立即复位；减动下自动退化为可手动横向滚动，不滥用易残影的原生 title。",
+  "applicable": "高密度窄栏桌面小组件中的超长会话名、模型名与文件路径。",
+  "not_applicable": "纯触屏移动设备（无悬停交互）或需要常规拖选复制的静态段落。",
+  "trigger": "指针 `mouseenter` 溢出元素（`distance > 1px`）驻留 240ms 后开始；`mouseleave` 复位。",
+  "start_state": {
+    "transform": "none",
+    "fade_mask_right_px": 24,
+    "will_change": "auto"
+  },
+  "end_state": {
+    "transform": "translate3d(-distance px, 0, 0)",
+    "fade_mask_cleared_at_end": true
+  },
+  "timing": {
+    "duration_ms": {
+      "min": 240,
+      "dynamic_formula": "max(240, |distance - from| * 10) (100 px/s)"
+    },
+    "delay_ms": 240,
+    "easing": "linear",
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "ms_per_px": 10,
+    "fade_mask_width_px": 24,
+    "overflow_threshold_px": 1
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": [
+    "mouseenter 加 .is-hover-reading 并等待 240ms",
+    "启动时加 .is-hover-scrolling 才开启 will-change: transform，rAF 线性推演至 -distance",
+    "抵达尾端（distance - offset <= 1px）自动隐藏右侧 24px 渐隐遮罩并停帧"
+  ],
+  "synchronization": "`WeakMap` 管理包裹节点与运动状态 + `batch()` 批处理读写分离 + `ResizeObserver` 刷新；静止态刻意不设 `translate3d(0,0,0)` 避免长列表常驻多余合成层。",
+  "interruption": "滑行中容器尺寸或文本改变时，从当前 `offset` 按 100 px/s 重算剩余时长平滑续跑；`mouseleave` 或节点离屏立即清定时器/rAF 并清空内联 `transform`。",
+  "gesture": "减弱动效态（`.is-overflow-static`）启用 `overflow-x: auto`，允许触控板/滚轮手动横滑查看全文。",
+  "accessibility": "`prefersReducedMotion()` 开启时禁止自动滚动且主动移除原生 `title` 属性，改为自主手动滚动查看全文。",
+  "dependencies": [
+    "Electron 45.8.2",
+    "Node >=22.22.0",
+    "Vanilla HTML/CSS/JS (zero UI framework)",
+    "Web Animations API",
+    "CSS Popover & Anchor Positioning",
+    "Canvas 2D & SVG Filters",
+    "koffi FFI (macOS Liquid Glass / Win32)",
+    "Windows Direct2D HostBackdrop (C#/.NET)"
+  ],
+  "sources": [
+    {
+      "path": "src/electron/renderer/overflowText.js",
+      "symbol": "duration 100px/s",
+      "line": 39,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "b05b1114904247004dd85f3d07c0763e8c195936bce47efa9e221b588f1fd9ea",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/overflowText.js#L39"
+    },
+    {
+      "path": "src/electron/renderer/overflowText.js",
+      "symbol": "reduced motion static fallback",
+      "line": 47,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "b05b1114904247004dd85f3d07c0763e8c195936bce47efa9e221b588f1fd9ea",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/overflowText.js#L47"
+    },
+    {
+      "path": "src/electron/renderer/overflowText.js",
+      "symbol": "hover start delay",
+      "line": 141,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "b05b1114904247004dd85f3d07c0763e8c195936bce47efa9e221b588f1fd9ea",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/overflowText.js#L141"
+    },
+    {
+      "path": "src/electron/renderer/styles.css",
+      "symbol": ".fade-overflow.has-overflow-fade",
+      "line": 9098,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "ab5473e8de22578badb248f7d66be65ce16964dc9a826fe7a9e5ce182ba421b6",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/styles.css#L9098"
+    },
+    {
+      "path": "src/electron/renderer/styles.css",
+      "symbol": "fade mask 24px",
+      "line": 9099,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "ab5473e8de22578badb248f7d66be65ce16964dc9a826fe7a9e5ce182ba421b6",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/styles.css#L9099"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "静止零合成层分配极大节省长列表内存；单行运行中每帧 `update()` 读取 `getBoundingClientRect()` 在高刷屏下有微小同步测量成本，待实机核验。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "9917",
+  "display_name": "恒速悬停溢出文字跑马灯与无障碍手动降级（9917）",
+  "example_paths": [
+    "projects/token-monitor/animations/hover-overflow-marquee/preview/demo.html"
+  ],
+  "related_resources": [
+    "token-monitor.example.motion-hover-overflow-marquee"
+  ],
+  "preview_path": "projects/token-monitor/animations/hover-overflow-marquee/preview/demo.html"
+}

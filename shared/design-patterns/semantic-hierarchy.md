@@ -13,3 +13,5 @@
 来源：[Mobile颜色](../../projects/cherry-studio-app/design-language/colors.md)、[Mihon颜色](../../projects/mihon/design-language/colors.md)、[Desktop颜色](../../projects/cherry-studio/design-language/colors.md)。
 
 新增来源：[DroidDeck Palette](../../projects/droiddeck/design-language/colors.md)。Palette某一对前景/渐变达到算法阈值，不能泛化为全界面已通过无障碍测试。
+
+新增五项目语义边界：[Uiverse Galaxy](../../projects/uiverse-galaxy/design-language/colors.md)无跨片段全局色板，单文件 `--*` 仅作局部胶囊；[UI Moments](../../projects/ui-moments/design-language/colors.md)以无彩黑白灰阶突出物理形变，且与仓内第三方框架示例隔离；[Ghost Downloader 3](../../projects/ghost-downloader-3/design-language/colors.md)由系统强调色驱动 Fluent 桌面材质，与同仓 Android Compose 色彩体系完全分立；[CyIME](../../projects/cyime/design-language/colors.md)通过 WCAG 4.5:1 自动对比度保护与三层键面降级确保透底玻璃可读性；[Token Monitor](../../projects/token-monitor/design-language/colors.md)用去色相 Light/Dark 玻璃防止 Liquid Glass 放大暖偏色，并用 Rec.601 感知亮度自动翻转表面与成功语义色。

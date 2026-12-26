@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "id": "ui-moments.component.notch-slider",
+  "name": "Notch Slider 档位滑块",
+  "project": "ui-moments",
+  "purpose": "基于原生 <input type=\"range\"> 渐进增强的 5 档离散滑块（XS–XL），保留完整原生表单与读屏能力。",
+  "structure": "210px .notch（变量 --v 驱动）叠放顶部 .notch-labels、透明覆盖轨道的原生 <input type=\"range\" min=\"0\" max=\"4\"> 与纯视觉 .notch-track（含填充条、5 刻度点、弹性滑块）。",
+  "parameters": "轨道高 34px（圆角 17px）；刻度点 4×4px；滑块默认 34×28px，拖动 [data-drag] 展宽至 44px（margin-left -5px, scale .96）；位置/填充过渡 .45s var(--spring)；当前标签上浮 -3px。",
+  "states": "常规、拖动展宽（bindDrag native:true 仅标记状态不劫持原生输入）、原生 :focus-visible 经兄弟选择器绘制 2px 外框。",
+  "api": "完全复用原生 range 的 value/min/max/step 与 input/change 事件；脚本仅同步 --v、data-on 与可读 aria-valuetext。",
+  "behavior": "原生 range 承担值吸附与键盘步进，零后台物理循环；bindDrag(native:true) 补齐异常失焦后的拖动状态回收。",
+  "migration": "N 档扩展将公式分母 4 替换为 N-1；left/width 过渡含局部重排，不宜同屏同时动画数十个实例。",
+  "minimal_usage": "<div class=\"notch\" style=\"--v:2\"><div class=\"notch-labels\">...</div><input type=\"range\" min=\"0\" max=\"4\" step=\"1\" value=\"2\"><div class=\"notch-track\">...</div></div>",
+  "not_applicable": "超过 7 档的密集标签（文字易撞车）或连续无级精细调节。",
+  "sources": [
+    {
+      "path": "gallery/originals/inputs.html",
+      "symbol": "notch-slider CSS",
+      "line": 150,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "13d7f64da0c2685209bec71dd5db8e1f700ff6b0b0aa1585e790ef9a1590c9e1",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/inputs.html#L150"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "symbol": "notch-slider HTML",
+      "line": 282,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "13d7f64da0c2685209bec71dd5db8e1f700ff6b0b0aa1585e790ef9a1590c9e1",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/inputs.html#L282"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "symbol": "notch-slider JS",
+      "line": 379,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "13d7f64da0c2685209bec71dd5db8e1f700ff6b0b0aa1585e790ef9a1590c9e1",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/inputs.html#L379"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "symbol": "bindDrag native mode",
+      "line": 391,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "13d7f64da0c2685209bec71dd5db8e1f700ff6b0b0aa1585e790ef9a1590c9e1",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/inputs.html#L391"
+    }
+  ],
+  "related_resources": [
+    "ui-moments.animation.detent-spring-dial",
+    "ui-moments.example.component-notch-slider"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Vanilla ES Modules",
+    "Web Animations API",
+    "CSS Container Queries",
+    "Shadow DOM",
+    "View Transitions API"
+  ],
+  "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "code": "8105",
+  "display_name": "Notch Slider 档位滑块（8105）",
+  "example_paths": [
+    "projects/ui-moments/components/notch-slider/examples/demo.html"
+  ],
+  "preview_path": "projects/ui-moments/components/notch-slider/examples/demo.html"
+}

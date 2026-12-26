@@ -385,3 +385,5 @@ act.onclick=start.onclick=()=>{
 
 from .review import register
 register(demo,PHONE,M,DESK,DECK)
+from . import motion_new
+motion_new.register(demo)

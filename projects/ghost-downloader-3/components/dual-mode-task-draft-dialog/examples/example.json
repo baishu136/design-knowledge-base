@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "project": "ghost-downloader-3",
+  "component_id": "ghost-downloader-3.component.dual-mode-task-draft-dialog",
+  "id": "ghost-downloader-3.example.component-dual-mode-task-draft-dialog",
+  "name": "TaskDraftDialog 双模态任务草稿对话框 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+  "upstream_repository": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+  "upstream_license": "GPL-3.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "app/view/dialogs/task_draft.py",
+      "symbol": "TaskDraftDialog width",
+      "line": 162,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "cfac85a8ab2acbddcc9df65ef5b93dfe43e503ec78ef56e7ea8d33ab4781852c",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/dialogs/task_draft.py#L162"
+    },
+    {
+      "path": "app/view/dialogs/task_draft.py",
+      "symbol": "TaskDraftDialog parse debounce",
+      "line": 198,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "cfac85a8ab2acbddcc9df65ef5b93dfe43e503ec78ef56e7ea8d33ab4781852c",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/dialogs/task_draft.py#L198"
+    },
+    {
+      "path": "app/view/dialogs/task_draft.py",
+      "symbol": "PinButton",
+      "line": 32,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "cfac85a8ab2acbddcc9df65ef5b93dfe43e503ec78ef56e7ea8d33ab4781852c",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/dialogs/task_draft.py#L32"
+    },
+    {
+      "path": "app/view/components/card_groups.py",
+      "symbol": "DraftCardGroup.CARD_HEIGHT",
+      "line": 58,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "f58e26160f9833725fff39ac5b90c289ecef420fcc293d08dea13146e3459ca2",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/card_groups.py#L58"
+    },
+    {
+      "path": "app/view/cards/draft_cards.py",
+      "symbol": "DraftCard.nameLabel",
+      "line": 48,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "c4ddcd8041a79075e28c00b7ba47b1d949ac68feffb0d7d04edd1cfdfe2472f0",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/cards/draft_cards.py#L48"
+    }
+  ],
+  "scope": "在“主窗遮罩”与“独立置顶窗口”间热切换，保留已解析草稿；点击文件名可原位重命名（仅选主干不含扩展名）。",
+  "differences": "独立复现 app/view/dialogs/task_draft.py 的内容树无损迁移、置顶 PinButton 与 EditableLabel 行内主干选区；不含真实网络链接解析。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。双模态切换保状态、窗口置顶与原位文件名编辑",
+  "runtime_evidence": "component-validation.json"
+}

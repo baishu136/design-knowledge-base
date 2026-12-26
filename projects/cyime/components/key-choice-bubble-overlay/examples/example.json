@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "project": "cyime",
+  "component_id": "cyime.component.key-choice-bubble-overlay",
+  "id": "cyime.example.component-key-choice-bubble-overlay",
+  "name": "双轨按键浮标与长按胶囊选择器 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+  "upstream_repository": "https://github.com/Cyletix/CyIME",
+  "upstream_license": "GPL-3.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SwipeBubbleOverlay.kt",
+      "symbol": "KeyboardSwipeBubbleOverlay",
+      "line": 49,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "eef52d732f02560a7c8544c23f3378553b2889e0f9f872024e4f6ee1ffdd068e",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SwipeBubbleOverlay.kt#L49"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SwipeBubble.kt",
+      "symbol": "paintSwipeBubble",
+      "line": 357,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "ec89fdb40079b659ab7079762d421aa8e94b89397cc701d42dabb1b71e8d3af9",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SwipeBubble.kt#L357"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/PressBubbleLayer.kt",
+      "symbol": "PressBubbleDrawable",
+      "line": 89,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "ec91ca5a2daa370842512e674985b339a7a303a80c35c8b5bf5101f6232dbb12",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/PressBubbleLayer.kt#L89"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/keyboard/KeyboardDimensions.kt",
+      "symbol": "BubbleHeightDown",
+      "line": 13,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "d61976d7ef211980cb3828069ec933608635605da08c7835c04af38ba77e5ff8",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/keyboard/KeyboardDimensions.kt#L13"
+    }
+  ],
+  "scope": "点击按键体验 60 ms 滞留 + 90 ms 淡出按压浮标；长按或点“展开长按胶囊”拖动选格，观察 0.7/1000 弹簧圆盘追踪。",
+  "differences": "独立复现 SwipeBubbleOverlay / SwipeBubble / CyMotion 的 50 dp 胶囊展开弹簧（0.8/800）、圆盘追踪弹簧（0.7/1000）、键区轻暗遮罩与下滑取消语义。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。长按胶囊展开、圆盘弹簧切换与松手提交",
+  "runtime_evidence": "component-validation.json"
+}

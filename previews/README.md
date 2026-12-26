@@ -14,3 +14,8 @@
 | [DroidDeck](droiddeck/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#droiddeck) | 4101–4107 | 4611–4620 | 17 |
 | [Smooth Option Switcher](smooth-option-switcher/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#smooth-option-switcher) | 5101–5102 | 5611–5613 | 5 |
 | [Lilt](lilt/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#lilt) | 6101–6116 | 6611–6624 | 30 |
+| [Uiverse Galaxy](uiverse-galaxy/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#uiverse-galaxy) | 7101–7106 | 7611–7617 | 13 |
+| [UI Moments](ui-moments/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#ui-moments) | 8101–8106 | 8611–8618 | 14 |
+| [Ghost Downloader 3](ghost-downloader-3/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#ghost-downloader-3) | 9101–9106 | 9311–9316 | 12 |
+| [CyIME](cyime/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#cyime) | 9501–9506 | 9811–9817 | 13 |
+| [Token Monitor](token-monitor/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#token-monitor) | 9601–9606 | 9911–9917 | 13 |

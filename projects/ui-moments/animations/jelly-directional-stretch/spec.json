@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0",
+  "id": "ui-moments.animation.jelly-directional-stretch",
+  "name": "果冻方块二维橡皮筋与定向拉伸回弹",
+  "project": "ui-moments",
+  "category": "gesture",
+  "effect": "拖动 62×62px 方块沿拖拽矢量定向拉长且垂直轴按 0.6 倍压窄，超界进入二维橡皮筋，松手携 0.35 倍速度二维阻尼弹簧弹回。",
+  "applicable": "浮动按钮磁吸、拖拽弹性动量反馈与触觉演示。",
+  "not_applicable": "承载需保持清晰齐整排版文本的卡片或表单。",
+  "trigger": "二维指针拖拽或键盘方向键轻推冲击。",
+  "start_state": {
+    "x_px": 0,
+    "y_px": 0,
+    "stretch": 0,
+    "drag_scale": 1
+  },
+  "end_state": {
+    "x_px": 0,
+    "y_px": 0,
+    "stretch": 0,
+    "drag_scale": 1
+  },
+  "timing": {
+    "duration_ms": {
+      "spring_cutoff": 480,
+      "press_scale": 45,
+      "reduced_motion_nudge_reset": 150
+    },
+    "delay_ms": null,
+    "easing": {
+      "press_scale": [
+        0.2,
+        0.8,
+        0.2,
+        1
+      ]
+    },
+    "spring": {
+      "model": "closed-form damped harmonic oscillator",
+      "decay_rate": 15,
+      "damped_freq_rad_s": 13,
+      "cutoff_s": 0.48,
+      "velocity_clamp": 1100
+    },
+    "repeat": false
+  },
+  "properties": {
+    "pad_width_px": 210,
+    "pad_height_px": 140,
+    "cube_size_px": 62,
+    "rubber_band_limit_px": 18,
+    "stretch_max": 0.18,
+    "stretch_divisor_px": 280,
+    "squash_ortho_ratio": 0.6,
+    "release_velocity_scale": 0.35,
+    "key_nudge_velocity": 300
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "x_px": 0,
+      "y_px": 0,
+      "stretch": 0,
+      "drag_scale": 1
+    },
+    "to": {
+      "x_px": 0,
+      "y_px": 0,
+      "stretch": 0,
+      "drag_scale": 1
+    }
+  },
+  "synchronization": "外层平移并缩放，内层以 rotate(θ) scale(1+s, 1-0.6s) rotate(-θ) 分解实现任意方向定向拉伸而不旋转方块朝向；拖动按容器缩放还原局部像素，松手以 0.35 倍速度注入二维 springValue。",
+  "interruption": "回弹途中再次按下立即 position.stop() 续接当前坐标；拖拽中忽略键盘 nudge；失焦自动弹回中心。",
+  "gesture": "二维自由拖拽（bindDrag horizontal:true），自动换算容器缩放。",
+  "accessibility": "aria-keyshortcuts 支持方向键施加 14px / 300 速度冲击；减动关闭拉伸并用 150ms 归位定时器。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Vanilla ES Modules",
+    "Web Animations API",
+    "CSS Container Queries",
+    "Shadow DOM",
+    "View Transitions API"
+  ],
+  "sources": [
+    {
+      "path": "gallery/originals/visual.html",
+      "symbol": "jelly-pad CSS",
+      "line": 134,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "11bb5ddb78928ac0e2ed87a8d67a71d78f5fe0f02ce1155d555b30018e0e4999",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/visual.html#L134"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "symbol": "jelly stretch formula",
+      "line": 354,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "11bb5ddb78928ac0e2ed87a8d67a71d78f5fe0f02ce1155d555b30018e0e4999",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/visual.html#L354"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "symbol": "jelly rubberBand 18",
+      "line": 371,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "11bb5ddb78928ac0e2ed87a8d67a71d78f5fe0f02ce1155d555b30018e0e4999",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/visual.html#L371"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "symbol": "jelly velocity spring",
+      "line": 376,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "11bb5ddb78928ac0e2ed87a8d67a71d78f5fe0f02ce1155d555b30018e0e4999",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/visual.html#L376"
+    },
+    {
+      "path": "gallery/originals/interaction.mjs",
+      "symbol": "springValue decay",
+      "line": 31,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.mjs#L31"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "声明 will-change: transform，仅更新 transform 与 CSS 变量，零布局重排。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "8615",
+  "display_name": "果冻方块二维橡皮筋与定向拉伸回弹（8615）",
+  "example_paths": [
+    "projects/ui-moments/animations/jelly-directional-stretch/preview/demo.html"
+  ],
+  "related_resources": [
+    "ui-moments.example.motion-jelly-directional-stretch"
+  ],
+  "preview_path": "projects/ui-moments/animations/jelly-directional-stretch/preview/demo.html"
+}

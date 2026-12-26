@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "id": "ghost-downloader-3.animation.progress-toast-fill",
+  "name": "自更新浮窗底部进度线平滑填充",
+  "project": "ghost-downloader-3",
+  "category": "toast-progress-fill",
+  "effect": "右下角 InfoBar 浮窗沿 6px 圆角底边以 16ms 指数逼近（系数 0.25）平滑绘制 3px 语义色进度线（下载琥珀→就绪绿→失败红）。",
+  "applicable": "应用自更新、后台导出等非阻塞底部进度提示条。",
+  "not_applicable": "多条并发进度通知列表。",
+  "trigger": "MainWindow._onUpdateChanged 推送 DOWNLOADING / READY 更新信息。",
+  "start_state": {
+    "display_progress_pct": 0.0
+  },
+  "end_state": {
+    "display_progress_pct": "target (READY 100 / FAILED instant 100)"
+  },
+  "timing": {
+    "duration_ms": {
+      "fill": null,
+      "toast_show_hide": null
+    },
+    "delay_ms": null,
+    "easing": {
+      "type": "exponential-decay-step",
+      "factor": 0.25,
+      "interval_ms": 16,
+      "snap_threshold_pct": 0.5,
+      "toast_delegated_to": "qfluentwidgets.InfoBar"
+    },
+    "spring": null,
+    "repeat": "16ms tick until abs(diff) < 0.5"
+  },
+  "properties": {
+    "bar_height_px": 3,
+    "corner_radius_px": 6,
+    "fill_easing": 0.25,
+    "timer_interval_ms": 16,
+    "snap_threshold_pct": 0.5
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "display_progress_pct": 0.0
+    },
+    "to": {
+      "display_progress_pct": "target (READY 100 / FAILED instant 100)"
+    }
+  },
+  "synchronization": "每 16ms 执行 _displayProgress += diff * 0.25，误差 <0.5% 即 snap 停表；paintEvent 用 6px 圆角 QPainterPath 裁切底边绘制 3px 实色条；浮窗本体进退场委托外部 InfoBar 记为 null。",
+  "interruption": "新进度无缝衔接；FAILED 立即停表满格红条；用户关闭置 _isDismissed 静默下载态，到达 READY/FAILED 重新唤出。",
+  "gesture": null,
+  "accessibility": "未检查系统减动；标题文案同步显示精确百分比便于非颜色辨识。",
+  "dependencies": [
+    "Python >=3.13",
+    "PySide6 ~=6.10.3",
+    "pyside6-fluent-widgets 1.11.3.6 (soft fork)",
+    "pysidesix-frameless-window 0.8.2",
+    "Win32 DWM / PyObjC / KWin Shadow"
+  ],
+  "sources": [
+    {
+      "path": "app/view/components/progress_toast.py",
+      "symbol": "ProgressToast.BAR_HEIGHT",
+      "line": 22,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "16b80c22d156e104d0d5bff21f88f28e91ae57bf52a437e4b9bad442c57efe0d",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/progress_toast.py#L22"
+    },
+    {
+      "path": "app/view/components/progress_toast.py",
+      "symbol": "ProgressToast.CORNER_RADIUS",
+      "line": 23,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "16b80c22d156e104d0d5bff21f88f28e91ae57bf52a437e4b9bad442c57efe0d",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/progress_toast.py#L23"
+    },
+    {
+      "path": "app/view/components/progress_toast.py",
+      "symbol": "ProgressToast.FILL_EASING",
+      "line": 24,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "16b80c22d156e104d0d5bff21f88f28e91ae57bf52a437e4b9bad442c57efe0d",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/progress_toast.py#L24"
+    },
+    {
+      "path": "app/view/components/progress_toast.py",
+      "symbol": "ProgressToast snap 0.5",
+      "line": 151,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "16b80c22d156e104d0d5bff21f88f28e91ae57bf52a437e4b9bad442c57efe0d",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/progress_toast.py#L151"
+    },
+    {
+      "path": "app/view/components/progress_toast.py",
+      "symbol": "ProgressToast DOWNLOADING color",
+      "line": 27,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "16b80c22d156e104d0d5bff21f88f28e91ae57bf52a437e4b9bad442c57efe0d",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/progress_toast.py#L27"
+    },
+    {
+      "path": "app/view/components/progress_toast.py",
+      "symbol": "ProgressToast FAILED color",
+      "line": 29,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "16b80c22d156e104d0d5bff21f88f28e91ae57bf52a437e4b9bad442c57efe0d",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/progress_toast.py#L29"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "仅更新期间以 16ms 重绘单个轻量浮窗，收敛或关闭即停表。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "GPL-3.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "9316",
+  "display_name": "自更新浮窗底部进度线平滑填充（9316）",
+  "example_paths": [
+    "projects/ghost-downloader-3/animations/progress-toast-fill/preview/demo.html"
+  ],
+  "related_resources": [
+    "ghost-downloader-3.example.motion-progress-toast-fill"
+  ],
+  "preview_path": "projects/ghost-downloader-3/animations/progress-toast-fill/preview/demo.html"
+}

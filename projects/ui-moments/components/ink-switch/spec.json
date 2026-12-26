@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "id": "ui-moments.component.ink-switch",
+  "name": "Ink Switch 墨滴开关",
+  "project": "ui-moments",
+  "purpose": "强调触感与因果反馈的二元功能开关，支持单文件离线导出。",
+  "structure": "<button role=\"switch\" aria-checked> 内叠三层：.ink-fill（圆形裁剪扩散层）、.ink-splash（3 枚墨珠粒子）、.ink-knob（抬升滑块及其 ::after 泪滴墨芯）。",
+  "parameters": "轨道 84×46px（圆角 23px）；滑块 36×36px，位移 38px（.52s var(--spring)）；墨芯 12×12px；墨层 clip-path circle(0@23px ↔ 80px@61px)；3 粒 5×5px 墨珠角 -60°/0°/+60°。",
+  "states": "关闭（居左显墨芯）、悬停（4px 柔晕）、按下（45ms 透明度 .78）、开启（墨满轨道、滑块居右、墨芯缩为 0）、focus-visible 2px 轮廓。未设 disabled 态。",
+  "api": "点击或键盘 Space/Enter 切换 aria-checked，主动派发冒泡 change 事件。",
+  "behavior": "每次切换先 cancelMotions() 取消所有在途 WAAPI 再重建，高频连点即时打断；减动变更同步取消并走 CSS 瞬切。",
+  "migration": "绑定宿主受控布尔值并补充 disabled 样式；调整轨道宽度时同步换算 23/61px 圆心、80px 半径与 38px 位移。",
+  "minimal_usage": "<button class=\"ink\" type=\"button\" role=\"switch\" aria-checked=\"false\"><span class=\"ink-fill\"></span><span class=\"ink-splash\"><i></i><i></i><i></i></span><span class=\"ink-knob\"></span></button>",
+  "not_applicable": "多选项切换、轨道内嵌长文案或高密度表格批量开关。",
+  "sources": [
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "ink-switch CSS",
+      "line": 122,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L122"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "ink-switch HTML",
+      "line": 386,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L386"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "ink-switch JS",
+      "line": 506,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L506"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "ink-knob transition",
+      "line": 145,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L145"
+    }
+  ],
+  "related_resources": [
+    "ui-moments.animation.ink-bleed-switch",
+    "ui-moments.example.component-ink-switch"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Vanilla ES Modules",
+    "Web Animations API",
+    "CSS Container Queries",
+    "Shadow DOM",
+    "View Transitions API"
+  ],
+  "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "code": "8101",
+  "display_name": "Ink Switch 墨滴开关（8101）",
+  "example_paths": [
+    "projects/ui-moments/components/ink-switch/examples/demo.html"
+  ],
+  "preview_path": "projects/ui-moments/components/ink-switch/examples/demo.html"
+}

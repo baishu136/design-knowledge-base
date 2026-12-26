@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "project": "ui-moments",
+  "component_id": "ui-moments.component.odometer-stepper",
+  "id": "ui-moments.example.component-odometer-stepper",
+  "name": "Odometer Stepper 滚轮步进器 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+  "upstream_repository": "https://github.com/guanmo-ai/ui-moments",
+  "upstream_license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "odometer-stepper CSS",
+      "line": 237,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L237"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "odometer-stepper HTML",
+      "line": 429,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L429"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "odometer-stepper JS",
+      "line": 747,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L747"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "odometer roll WAAPI",
+      "line": 786,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L786"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "odometer accelerate",
+      "line": 829,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L829"
+    }
+  ],
+  "scope": "点击或长按加减按钮，观察 9→0 / 0→9 同向滚动与长按几何加速；触达 0 或 99 时整体轻晃。",
+  "differences": "独立重写自 gallery/originals/index.html（odometer-stepper）。精确复现 11 格循环带、420 ms 过冲滚动、420 ms 长按起跳 + 140→45 ms 加速及 300 ms 触边轻晃。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。9→10 跨位滚动与 0 边界轻晃反馈",
+  "runtime_evidence": "component-validation.json"
+}

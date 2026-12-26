@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "id": "uiverse-galaxy.animation.tooltip-elastic-popup",
+  "name": "回拉过冲弹性气泡弹出",
+  "project": "uiverse-galaxy",
+  "category": "overlay-reveal",
+  "effect": "悬停触发器时气泡先微沉蓄力，再以 300ms 弹性过冲跃至正上方并淡入，离开时原路弹回。",
+  "applicable": "活泼风格图标说明、轻量展示页提示。",
+  "not_applicable": "高频效率表格（过冲干扰视线）或含交互按钮的复杂 Popover。",
+  "trigger": "指针悬停 .tooltip-container:hover。",
+  "start_state": {
+    "top_pct": 100,
+    "translate_y_pct": -10,
+    "opacity": 0,
+    "pointer_events": "none"
+  },
+  "end_state": {
+    "top_pct": -100,
+    "translate_y_pct": 0,
+    "opacity": 1,
+    "pointer_events": "auto"
+  },
+  "timing": {
+    "duration_ms": 300,
+    "delay_ms": null,
+    "easing": {
+      "type": "cubic-bezier",
+      "parameters": [
+        0.68,
+        -0.55,
+        0.27,
+        1.55
+      ]
+    },
+    "spring": null,
+    "repeat": false
+  },
+  "properties": {
+    "translate_x_pct": -50,
+    "width_pct": 120,
+    "border_radius_em": 0.3
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "top_pct": 100,
+      "translate_y_pct": -10,
+      "opacity": 0,
+      "pointer_events": "none"
+    },
+    "to": {
+      "top_pct": -100,
+      "translate_y_pct": 0,
+      "opacity": 1,
+      "pointer_events": "auto"
+    }
+  },
+  "synchronization": "采用 easeInOutBack 曲线（y1=-0.55 反冲预备，y2=1.55 越界回弹），0.3s 内同步插值 top、transform 与 opacity；隐藏态 pointer-events:none 防遮挡。",
+  "interruption": "CSS Transition 中途移出即刻反向回缩；若指针在气泡跨越间隙瞬间移入可能闪烁。",
+  "gesture": null,
+  "accessibility": "仅绑定 :hover，缺 role=\"tooltip\"、aria-describedby、:focus-within 与减动降级；回拉过冲对晕动敏感者较强，减动下应切纯淡入。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Tailwind CSS (subset)",
+    "Inline SVG"
+  ],
+  "sources": [
+    {
+      "path": "Tooltips/elijahgummer_slimy-bobcat-84.html",
+      "symbol": ".tooltip-container",
+      "line": 9,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "e89574a1e34385dbe19da103ccdb1720b49b570ed71ecf1307ae7097c6e826f4",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Tooltips/elijahgummer_slimy-bobcat-84.html#L9"
+    },
+    {
+      "path": "Tooltips/elijahgummer_slimy-bobcat-84.html",
+      "symbol": ".tooltip initial transform",
+      "line": 22,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "e89574a1e34385dbe19da103ccdb1720b49b570ed71ecf1307ae7097c6e826f4",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Tooltips/elijahgummer_slimy-bobcat-84.html#L22"
+    },
+    {
+      "path": "Tooltips/elijahgummer_slimy-bobcat-84.html",
+      "symbol": ".tooltip transition",
+      "line": 25,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "e89574a1e34385dbe19da103ccdb1720b49b570ed71ecf1307ae7097c6e826f4",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Tooltips/elijahgummer_slimy-bobcat-84.html#L25"
+    },
+    {
+      "path": "Tooltips/elijahgummer_slimy-bobcat-84.html",
+      "symbol": ".tooltip-container:hover .tooltip",
+      "line": 37,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "e89574a1e34385dbe19da103ccdb1720b49b570ed71ecf1307ae7097c6e826f4",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Tooltips/elijahgummer_slimy-bobcat-84.html#L37"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "过渡 transition:all 与 top 布局属性逐帧触发重排，且越界曲线会使 opacity 被钳制；迁移应拆轨为纯 transform + 独立 ease opacity。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "7616",
+  "display_name": "回拉过冲弹性气泡弹出（7616）",
+  "example_paths": [
+    "projects/uiverse-galaxy/components/elastic-popup-tooltip/examples/demo.html"
+  ],
+  "related_resources": [
+    "uiverse-galaxy.component.elastic-popup-tooltip",
+    "uiverse-galaxy.example.component-elastic-popup-tooltip"
+  ],
+  "preview_path": "projects/uiverse-galaxy/components/elastic-popup-tooltip/examples/demo.html"
+}

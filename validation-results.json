@@ -1,25 +1,35 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-26",
   "status": "passed",
   "checks": {
-    "json_files_parsed": 226,
-    "indexed_resources": 309,
+    "json_files_parsed": 372,
+    "indexed_resources": 513,
     "shouzhuo_skill_files": 35,
     "cherry-studio_reviewed_animations": 8,
     "cherry-studio_text_snapshot_files_checked": 9949,
     "cherry-studio-app_reviewed_animations": 8,
     "cherry-studio-app_text_snapshot_files_checked": 3703,
+    "cyime_reviewed_animations": 7,
+    "cyime_text_snapshot_files_checked": 2808,
     "droiddeck_reviewed_animations": 10,
     "droiddeck_text_snapshot_files_checked": 2112,
+    "ghost-downloader-3_reviewed_animations": 6,
+    "ghost-downloader-3_text_snapshot_files_checked": 759,
     "lilt_reviewed_animations": 14,
     "lilt_text_snapshot_files_checked": 126,
     "mihon_reviewed_animations": 8,
     "mihon_text_snapshot_files_checked": 1188,
     "smooth-option-switcher_reviewed_animations": 3,
     "smooth-option-switcher_text_snapshot_files_checked": 15,
-    "source_records_checked": 1309,
-    "unique_cited_source_files": 145,
-    "parameter_evidence_bindings": 181,
+    "token-monitor_reviewed_animations": 7,
+    "token-monitor_text_snapshot_files_checked": 1987,
+    "ui-moments_reviewed_animations": 8,
+    "ui-moments_text_snapshot_files_checked": 122,
+    "uiverse-galaxy_reviewed_animations": 7,
+    "uiverse-galaxy_text_snapshot_files_checked": 3803,
+    "source_records_checked": 1845,
+    "unique_cited_source_files": 333,
+    "parameter_evidence_bindings": 325,
     "example_harness": {
       "result": "passed",
       "scope": "scroll controller cancellation, replacement, disposal, missing DOM, moving target and one-frame boundary; loader clock cap, reset, wrap and phase",
@@ -32,7 +42,7 @@
     },
     "skill_behavior": {
       "result": "passed",
-      "tests_run": 13,
+      "tests_run": 14,
       "scope": "read-only discovery, filters, bounded output, provenance, inherited dark tokens, path precedence, portable config, path boundary, Web runtime limits, Lilt sources, numeric aliases, HTML entry paths and reconstruction labels"
     },
     "web_recorded_evidence": {
@@ -42,25 +52,25 @@
       "example_round_trips": 10
     },
     "numbered_previews": {
-      "projects": 6,
-      "animated_gifs": 51,
+      "projects": 11,
+      "animated_gifs": 86,
       "pages_routes": {
         "mode": "Offline Playwright route fixture for GitHub Pages project subpath",
-        "codes": 89,
+        "codes": 154,
         "interactions": [
           "4615",
           "6613",
           "6612"
         ]
       },
-      "codes": 89,
-      "unique_html_files": 62,
-      "dedicated_animation_pages": 25,
+      "codes": 154,
+      "unique_html_files": 108,
+      "dedicated_animation_pages": 41,
       "scope": "local index, paths, aliases, SHA-256 and recorded Chromium interaction checks"
     },
     "html_demos": {
-      "components": 38,
-      "unique_files": 37,
+      "components": 68,
+      "unique_files": 67,
       "browser": "156.0.8078.4",
       "evidence": "verified saved scenario and file hashes"
     }
@@ -1869,6 +1879,1446 @@
       "pattern": "(?s)#monthly:checked.*?transition: (0\\.5)s",
       "spec_pointer": "timing.duration_ms.selected_text",
       "value": 500
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "pushable-depth-press",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Buttons/cssbuttons-io_evil-monkey-41.html",
+      "line": 32,
+      "pattern": "transition: transform\\s+(600)ms",
+      "spec_pointer": "timing.duration_ms.release",
+      "value": 600
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "pushable-depth-press",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Buttons/cssbuttons-io_evil-monkey-41.html",
+      "line": 74,
+      "pattern": "transition: transform\\s+(250)ms",
+      "spec_pointer": "timing.duration_ms.hover",
+      "value": 250
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "pushable-depth-press",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Buttons/cssbuttons-io_evil-monkey-41.html",
+      "line": 80,
+      "pattern": "transition: transform (34)ms;",
+      "spec_pointer": "timing.duration_ms.press",
+      "value": 34
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "bubble-toggle-overshoot",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Toggle-switches/Galahhad_modern-quail-75.html",
+      "line": 22,
+      "pattern": "--switch-width:\\s*(46)px;",
+      "spec_pointer": "properties.switch_width_px",
+      "value": 46
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "bubble-toggle-overshoot",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Toggle-switches/Galahhad_modern-quail-75.html",
+      "line": 23,
+      "pattern": "--switch-height:\\s*(24)px;",
+      "spec_pointer": "properties.switch_height_px",
+      "value": 24
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "bubble-toggle-overshoot",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Toggle-switches/Galahhad_modern-quail-75.html",
+      "line": 29,
+      "pattern": "--circle-diameter:\\s*(18)px;",
+      "spec_pointer": "properties.circle_diameter_px",
+      "value": 18
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "bubble-toggle-overshoot",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Toggle-switches/Galahhad_modern-quail-75.html",
+      "line": 27,
+      "pattern": "--switch-transition: all (\\.2)s",
+      "spec_pointer": "timing.duration_ms.switch",
+      "value": 200
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "wave-label-underline-reveal",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Inputs/AbanoubMagdy1_afraid-yak-99.html",
+      "line": 44,
+      "pattern": "calc\\(var\\(--index\\) \\* (\\.05)s\\)",
+      "spec_pointer": "timing.delay_ms.char_step",
+      "value": 50
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "wave-label-underline-reveal",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Inputs/AbanoubMagdy1_afraid-yak-99.html",
+      "line": 43,
+      "pattern": "transition:\\s*(0\\.2)s ease all;",
+      "spec_pointer": "timing.duration_ms.bar",
+      "value": 200
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "wave-label-underline-reveal",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Inputs/AbanoubMagdy1_afraid-yak-99.html",
+      "line": 49,
+      "pattern": "translateY\\((-20)px\\)",
+      "spec_pointer": "end_state.label_translate_y_px",
+      "value": -20
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "card-3d-y-flip",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Cards/joe-watson-sbf_little-goat-24.html",
+      "line": 19,
+      "pattern": "perspective:\\s*(1000)px;",
+      "spec_pointer": "properties.perspective_px",
+      "value": 1000
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "card-3d-y-flip",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Cards/joe-watson-sbf_little-goat-24.html",
+      "line": 35,
+      "pattern": "transition: transform (0\\.8)s;",
+      "spec_pointer": "timing.duration_ms",
+      "value": 800
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "card-3d-y-flip",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Cards/joe-watson-sbf_little-goat-24.html",
+      "line": 40,
+      "pattern": "rotateY\\((180)deg\\)",
+      "spec_pointer": "end_state.rotate_y_deg",
+      "value": 180
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "checkbox-stroke-ripple",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Checkboxes/Shoh2008_perfect-mouse-3.html",
+      "line": 21,
+      "pattern": "--t-base:\\s*(0\\.4)s;",
+      "spec_pointer": "timing.duration_ms.stroke_check",
+      "value": 400
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "checkbox-stroke-ripple",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Checkboxes/Shoh2008_perfect-mouse-3.html",
+      "line": 22,
+      "pattern": "--t-fast:\\s*(0\\.2)s;",
+      "spec_pointer": "timing.duration_ms.stroke_uncheck",
+      "value": 200
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "tooltip-elastic-popup",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Tooltips/elijahgummer_slimy-bobcat-84.html",
+      "line": 25,
+      "pattern": "transition: all (0\\.3)s cubic-bezier\\(0\\.68",
+      "spec_pointer": "timing.duration_ms",
+      "value": 300
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "tooltip-elastic-popup",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Tooltips/elijahgummer_slimy-bobcat-84.html",
+      "line": 25,
+      "pattern": "cubic-bezier\\((0\\.68), -0\\.55, 0\\.27, 1\\.55\\)",
+      "spec_pointer": "timing.easing.parameters.0",
+      "value": 0.68
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "dual-block-chase-loader",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "loaders/satyamchaudharydev_afraid-horse-51.html",
+      "line": 6,
+      "pattern": "--size:\\s*(30)px;",
+      "spec_pointer": "properties.block_size_px",
+      "value": 30
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "dual-block-chase-loader",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "loaders/satyamchaudharydev_afraid-horse-51.html",
+      "line": 22,
+      "pattern": "animation: up (2\\.4)s cubic-bezier",
+      "spec_pointer": "timing.duration_ms",
+      "value": 2400
+    },
+    {
+      "project": "ui-moments",
+      "animation": "ink-bleed-switch",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/originals/index.html",
+      "line": 145,
+      "pattern": "transition: translate (\\.52)s var\\(--spring\\);",
+      "spec_pointer": "timing.duration_ms.knob_translate",
+      "value": 520
+    },
+    {
+      "project": "ui-moments",
+      "animation": "detent-spring-dial",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/originals/index.html",
+      "line": 565,
+      "pattern": "sweep = (135),",
+      "spec_pointer": "properties.sweep_deg",
+      "value": 135
+    },
+    {
+      "project": "ui-moments",
+      "animation": "detent-spring-dial",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/originals/index.html",
+      "line": 597,
+      "pattern": "\\(pointerTurn - detent\\) \\* (\\.32)",
+      "spec_pointer": "properties.detent_compliance",
+      "value": 0.32
+    },
+    {
+      "project": "ui-moments",
+      "animation": "detent-spring-dial",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/originals/interaction.mjs",
+      "line": 30,
+      "pattern": "time >= (\\.48)\\)",
+      "spec_pointer": "timing.spring.cutoff_s",
+      "value": 0.48
+    },
+    {
+      "project": "ui-moments",
+      "animation": "detent-spring-dial",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/originals/interaction.mjs",
+      "line": 31,
+      "pattern": "Math\\.exp\\(-(15) \\* time\\)",
+      "spec_pointer": "timing.spring.decay_rate",
+      "value": 15
+    },
+    {
+      "project": "ui-moments",
+      "animation": "detent-spring-dial",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/originals/interaction.mjs",
+      "line": 32,
+      "pattern": "Math\\.cos\\((13) \\* time\\)",
+      "spec_pointer": "timing.spring.damped_freq_rad_s",
+      "value": 13
+    },
+    {
+      "project": "ui-moments",
+      "animation": "hold-tremble-confirm",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/originals/index.html",
+      "line": 662,
+      "pattern": "const duration = (1100);",
+      "spec_pointer": "timing.duration_ms.hold_fill",
+      "value": 1100
+    },
+    {
+      "project": "ui-moments",
+      "animation": "hold-tremble-confirm",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/originals/index.html",
+      "line": 685,
+      "pattern": "duration: (110), iterations: Infinity, delay: duration \\* \\.55",
+      "spec_pointer": "timing.duration_ms.tremble_cycle",
+      "value": 110
+    },
+    {
+      "project": "ui-moments",
+      "animation": "hold-tremble-confirm",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/originals/index.html",
+      "line": 685,
+      "pattern": "delay: duration \\* (\\.55)",
+      "spec_pointer": "timing.delay_ms.tremble_ratio",
+      "value": 0.55
+    },
+    {
+      "project": "ui-moments",
+      "animation": "hold-tremble-confirm",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/originals/index.html",
+      "line": 230,
+      "pattern": "\\.hold\\[data-done\\] \\{ width: (50)px;",
+      "spec_pointer": "properties.button_width_done_px",
+      "value": 50
+    },
+    {
+      "project": "ui-moments",
+      "animation": "odometer-digit-roll",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/originals/index.html",
+      "line": 786,
+      "pattern": "duration: (420), easing: 'cubic-bezier\\(\\.25,1\\.35,\\.45,1\\)'",
+      "spec_pointer": "timing.duration_ms.digit_roll",
+      "value": 420
+    },
+    {
+      "project": "ui-moments",
+      "animation": "odometer-digit-roll",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/originals/index.html",
+      "line": 829,
+      "pattern": "Math\\.max\\((45), interval \\* \\.86\\)",
+      "spec_pointer": "timing.repeat.hold_min_interval_ms",
+      "value": 45
+    },
+    {
+      "project": "ui-moments",
+      "animation": "odometer-digit-roll",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/originals/index.html",
+      "line": 829,
+      "pattern": "interval \\* (\\.86)",
+      "spec_pointer": "timing.repeat.hold_decay_factor",
+      "value": 0.86
+    },
+    {
+      "project": "ui-moments",
+      "animation": "odometer-digit-roll",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/originals/index.html",
+      "line": 832,
+      "pattern": "setTimeout\\(tick, (420)\\)",
+      "spec_pointer": "timing.delay_ms.hold_repeat_start",
+      "value": 420
+    },
+    {
+      "project": "ui-moments",
+      "animation": "jelly-directional-stretch",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/originals/visual.html",
+      "line": 354,
+      "pattern": "Math\\.min\\((\\.18), Math\\.hypot\\(x, y\\) / 280\\)",
+      "spec_pointer": "properties.stretch_max",
+      "value": 0.18
+    },
+    {
+      "project": "ui-moments",
+      "animation": "jelly-directional-stretch",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/originals/visual.html",
+      "line": 354,
+      "pattern": "Math\\.hypot\\(x, y\\) / (280)",
+      "spec_pointer": "properties.stretch_divisor_px",
+      "value": 280
+    },
+    {
+      "project": "ui-moments",
+      "animation": "jelly-directional-stretch",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/originals/visual.html",
+      "line": 371,
+      "pattern": "rubberBand\\([^,]+, -limit, limit, (18)\\)",
+      "spec_pointer": "properties.rubber_band_limit_px",
+      "value": 18
+    },
+    {
+      "project": "ui-moments",
+      "animation": "jelly-directional-stretch",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/originals/visual.html",
+      "line": 376,
+      "pattern": "vx / scale \\* (\\.35)",
+      "spec_pointer": "properties.release_velocity_scale",
+      "value": 0.35
+    },
+    {
+      "project": "ui-moments",
+      "animation": "swipe-velocity-confirm",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/originals/gestures.html",
+      "line": 120,
+      "pattern": "width: (220)px; height: 52px;",
+      "spec_pointer": "properties.track_width_px",
+      "value": 220
+    },
+    {
+      "project": "ui-moments",
+      "animation": "swipe-velocity-confirm",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/originals/gestures.html",
+      "line": 417,
+      "pattern": "x >= max\\(\\) \\* (\\.88)",
+      "spec_pointer": "properties.commit_position_ratio",
+      "value": 0.88
+    },
+    {
+      "project": "ui-moments",
+      "animation": "swipe-velocity-confirm",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/originals/gestures.html",
+      "line": 417,
+      "pattern": "velocity > (450)",
+      "spec_pointer": "properties.commit_flick_velocity_px_s",
+      "value": 450
+    },
+    {
+      "project": "ui-moments",
+      "animation": "swipe-velocity-confirm",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/originals/gestures.html",
+      "line": 387,
+      "pattern": "duration: (260), easing: 'cubic-bezier\\(\\.2,\\.9,\\.34,1\\.16\\)'",
+      "spec_pointer": "timing.duration_ms.completion_bounce",
+      "value": 260
+    },
+    {
+      "project": "ui-moments",
+      "animation": "like-burst-feedback",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/originals/actions.html",
+      "line": 362,
+      "pattern": "const roll = \\{ duration: (380),",
+      "spec_pointer": "timing.duration_ms.count_roll",
+      "value": 380
+    },
+    {
+      "project": "ui-moments",
+      "animation": "like-burst-feedback",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/originals/actions.html",
+      "line": 387,
+      "pattern": "duration: (560), delay: 60,",
+      "spec_pointer": "timing.duration_ms.sparks",
+      "value": 560
+    },
+    {
+      "project": "ui-moments",
+      "animation": "like-burst-feedback",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/originals/actions.html",
+      "line": 387,
+      "pattern": "duration: 560, delay: (60),",
+      "spec_pointer": "timing.delay_ms.sparks",
+      "value": 60
+    },
+    {
+      "project": "ui-moments",
+      "animation": "like-burst-feedback",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/originals/actions.html",
+      "line": 137,
+      "pattern": "width: (54)px; height: 54px;",
+      "spec_pointer": "properties.button_size_px",
+      "value": 54
+    },
+    {
+      "project": "ui-moments",
+      "animation": "paper-fold-loader",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/loaders/originals.mjs",
+      "line": 11,
+      "pattern": "defaults: \\{size: (86), color: '#a44333', speed: 2\\.4\\}",
+      "spec_pointer": "properties.default_size_px",
+      "value": 86
+    },
+    {
+      "project": "ui-moments",
+      "animation": "paper-fold-loader",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/loaders/originals.mjs",
+      "line": 11,
+      "pattern": "defaults: \\{size: 86, color: '#a44333', speed: (2\\.4)\\}",
+      "spec_pointer": "timing.duration_ms",
+      "value": 2400
+    },
+    {
+      "project": "ui-moments",
+      "animation": "paper-fold-loader",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_path": "gallery/loaders/originals.mjs",
+      "line": 36,
+      "pattern": "calc\\(var\\(--period\\) \\* (-\\.13)\\)",
+      "spec_pointer": "properties.front_delay_ratio",
+      "value": -0.13
+    },
+    {
+      "project": "ghost-downloader-3",
+      "animation": "popup-slide-stack",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "source_path": "app/platform/desktop_notification.py",
+      "line": 41,
+      "pattern": "WIDTH = (364)",
+      "spec_pointer": "properties.width_px",
+      "value": 364
+    },
+    {
+      "project": "ghost-downloader-3",
+      "animation": "popup-slide-stack",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "source_path": "app/platform/desktop_notification.py",
+      "line": 43,
+      "pattern": "SCREEN_MARGIN = (12)",
+      "spec_pointer": "properties.screen_margin_px",
+      "value": 12
+    },
+    {
+      "project": "ghost-downloader-3",
+      "animation": "popup-slide-stack",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "source_path": "app/platform/desktop_notification.py",
+      "line": 44,
+      "pattern": "SPACING = (8)",
+      "spec_pointer": "properties.stack_spacing_px",
+      "value": 8
+    },
+    {
+      "project": "ghost-downloader-3",
+      "animation": "popup-slide-stack",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "source_path": "app/platform/desktop_notification.py",
+      "line": 52,
+      "pattern": "ENTER_DURATION, EXIT_DURATION, MOVE_DURATION = (333), 167, 250",
+      "spec_pointer": "timing.duration_ms.enter",
+      "value": 333
+    },
+    {
+      "project": "ghost-downloader-3",
+      "animation": "popup-slide-stack",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "source_path": "app/platform/desktop_notification.py",
+      "line": 52,
+      "pattern": "ENTER_DURATION, EXIT_DURATION, MOVE_DURATION = 333, (167), 250",
+      "spec_pointer": "timing.duration_ms.exit",
+      "value": 167
+    },
+    {
+      "project": "ghost-downloader-3",
+      "animation": "popup-slide-stack",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "source_path": "app/platform/desktop_notification.py",
+      "line": 52,
+      "pattern": "ENTER_DURATION, EXIT_DURATION, MOVE_DURATION = 333, 167, (250)",
+      "spec_pointer": "timing.duration_ms.move",
+      "value": 250
+    },
+    {
+      "project": "ghost-downloader-3",
+      "animation": "segmented-progress-easing",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "source_path": "features/http_pack/cards.py",
+      "line": 14,
+      "pattern": "FILL_EASING = (0\\.25)",
+      "spec_pointer": "properties.fill_easing",
+      "value": 0.25
+    },
+    {
+      "project": "ghost-downloader-3",
+      "animation": "segmented-progress-easing",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "source_path": "features/http_pack/cards.py",
+      "line": 26,
+      "pattern": "setInterval\\((16)\\)",
+      "spec_pointer": "properties.timer_interval_ms",
+      "value": 16
+    },
+    {
+      "project": "ghost-downloader-3",
+      "animation": "install-button-spinner",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "source_path": "app/view/components/install_button.py",
+      "line": 7,
+      "pattern": "RING_SIZE = (16)",
+      "spec_pointer": "properties.ring_size_px",
+      "value": 16
+    },
+    {
+      "project": "ghost-downloader-3",
+      "animation": "install-button-spinner",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "source_path": "app/view/components/install_button.py",
+      "line": 8,
+      "pattern": "STOP_SIZE = (6)",
+      "spec_pointer": "properties.stop_size_px",
+      "value": 6
+    },
+    {
+      "project": "ghost-downloader-3",
+      "animation": "install-button-spinner",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "source_path": "app/view/components/install_button.py",
+      "line": 19,
+      "pattern": "_spinAni\\.setDuration\\((2000)\\)",
+      "spec_pointer": "timing.duration_ms",
+      "value": 2000
+    },
+    {
+      "project": "ghost-downloader-3",
+      "animation": "install-button-spinner",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "source_path": "app/view/components/install_button.py",
+      "line": 58,
+      "pattern": "setOpacity\\((0\\.3628)\\)",
+      "spec_pointer": "properties.disabled_opacity",
+      "value": 0.3628
+    },
+    {
+      "project": "ghost-downloader-3",
+      "animation": "install-button-spinner",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "source_path": "app/view/components/install_button.py",
+      "line": 60,
+      "pattern": "setOpacity\\((0\\.786)\\)",
+      "spec_pointer": "properties.pressed_opacity",
+      "value": 0.786
+    },
+    {
+      "project": "ghost-downloader-3",
+      "animation": "setting-group-collapse",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "source_path": "app/view/components/setting_card_group.py",
+      "line": 150,
+      "pattern": "_collapseAnim\\.setDuration\\((200)\\)",
+      "spec_pointer": "timing.duration_ms.height",
+      "value": 200
+    },
+    {
+      "project": "ghost-downloader-3",
+      "animation": "setting-group-collapse",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "source_path": "app/view/components/setting_card_group.py",
+      "line": 157,
+      "pattern": "setAngle\\(0 if self\\._collapsed else (180)\\)",
+      "spec_pointer": "properties.expanded_chevron_deg",
+      "value": 180
+    },
+    {
+      "project": "ghost-downloader-3",
+      "animation": "editable-label-underline",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "source_path": "app/view/components/labels.py",
+      "line": 124,
+      "pattern": "_underlineAnim\\.setDuration\\((150)\\)",
+      "spec_pointer": "timing.duration_ms",
+      "value": 150
+    },
+    {
+      "project": "ghost-downloader-3",
+      "animation": "editable-label-underline",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "source_path": "app/view/components/labels.py",
+      "line": 191,
+      "pattern": "fm\\.ascent\\(\\) \\+ (2)",
+      "spec_pointer": "properties.baseline_offset_px",
+      "value": 2
+    },
+    {
+      "project": "ghost-downloader-3",
+      "animation": "progress-toast-fill",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "source_path": "app/view/components/progress_toast.py",
+      "line": 22,
+      "pattern": "BAR_HEIGHT = (3)",
+      "spec_pointer": "properties.bar_height_px",
+      "value": 3
+    },
+    {
+      "project": "ghost-downloader-3",
+      "animation": "progress-toast-fill",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "source_path": "app/view/components/progress_toast.py",
+      "line": 23,
+      "pattern": "CORNER_RADIUS = (6)",
+      "spec_pointer": "properties.corner_radius_px",
+      "value": 6
+    },
+    {
+      "project": "ghost-downloader-3",
+      "animation": "progress-toast-fill",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "source_path": "app/view/components/progress_toast.py",
+      "line": 24,
+      "pattern": "FILL_EASING = (0\\.25)",
+      "spec_pointer": "properties.fill_easing",
+      "value": 0.25
+    },
+    {
+      "project": "ghost-downloader-3",
+      "animation": "progress-toast-fill",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "source_path": "app/view/components/progress_toast.py",
+      "line": 151,
+      "pattern": "abs\\(diff\\) < (0\\.5):",
+      "spec_pointer": "properties.snap_threshold_pct",
+      "value": 0.5
+    },
+    {
+      "project": "cyime",
+      "animation": "keycap-hermite-press-glow",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt",
+      "line": 32,
+      "pattern": "KEY_GLOW_DURATION_MS = (500)",
+      "spec_pointer": "timing.duration_ms.glow",
+      "value": 500
+    },
+    {
+      "project": "cyime",
+      "animation": "keycap-hermite-press-glow",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt",
+      "line": 33,
+      "pattern": "KEY_CAP_DURATION_MS = (235)",
+      "spec_pointer": "timing.duration_ms.cap",
+      "value": 235
+    },
+    {
+      "project": "cyime",
+      "animation": "keycap-hermite-press-glow",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt",
+      "line": 35,
+      "pattern": "KEY_GLOW_HOLD_ALPHA = (0\\.4)f",
+      "spec_pointer": "properties.hold_alpha",
+      "value": 0.4
+    },
+    {
+      "project": "cyime",
+      "animation": "keycap-hermite-press-glow",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt",
+      "line": 36,
+      "pattern": "KEY_GLOW_RELEASE_MS = (180)",
+      "spec_pointer": "timing.duration_ms.release_fade",
+      "value": 180
+    },
+    {
+      "project": "cyime",
+      "animation": "key-gap-light-network-pulse",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/GapLightNet.kt",
+      "line": 218,
+      "pattern": "GAP_LIGHT_PRESS_MS = (200)",
+      "spec_pointer": "timing.duration_ms.press",
+      "value": 200
+    },
+    {
+      "project": "cyime",
+      "animation": "key-gap-light-network-pulse",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/GapLightNet.kt",
+      "line": 223,
+      "pattern": "GAP_LIGHT_VOICE_GLIDE_MS = (80)L",
+      "spec_pointer": "timing.duration_ms.voice_glide",
+      "value": 80
+    },
+    {
+      "project": "cyime",
+      "animation": "key-gap-light-network-pulse",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGapLight.kt",
+      "line": 131,
+      "pattern": "GAP_LIGHT_WAVE_DP_PER_MS = (2\\.6)f",
+      "spec_pointer": "properties.wave_dp_per_ms",
+      "value": 2.6
+    },
+    {
+      "project": "cyime",
+      "animation": "key-gap-light-network-pulse",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGapLight.kt",
+      "line": 132,
+      "pattern": "GAP_LIGHT_RISE_MS = (190)",
+      "spec_pointer": "timing.duration_ms.space_rise",
+      "value": 190
+    },
+    {
+      "project": "cyime",
+      "animation": "key-gap-light-network-pulse",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGapLight.kt",
+      "line": 133,
+      "pattern": "GAP_LIGHT_SWEEP_MS = (260)",
+      "spec_pointer": "timing.duration_ms.enter_sweep",
+      "value": 260
+    },
+    {
+      "project": "cyime",
+      "animation": "choice-bubble-spring-reveal-and-highlight",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt",
+      "line": 58,
+      "pattern": "MOVE_DAMPING = (0\\.7)f",
+      "spec_pointer": "timing.spring.move.damping_ratio",
+      "value": 0.7
+    },
+    {
+      "project": "cyime",
+      "animation": "choice-bubble-spring-reveal-and-highlight",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt",
+      "line": 59,
+      "pattern": "MOVE_STIFFNESS = (1000)f",
+      "spec_pointer": "timing.spring.move.stiffness",
+      "value": 1000.0
+    },
+    {
+      "project": "cyime",
+      "animation": "choice-bubble-spring-reveal-and-highlight",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt",
+      "line": 61,
+      "pattern": "POP_DAMPING = (0\\.8)f",
+      "spec_pointer": "timing.spring.pop.damping_ratio",
+      "value": 0.8
+    },
+    {
+      "project": "cyime",
+      "animation": "choice-bubble-spring-reveal-and-highlight",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt",
+      "line": 62,
+      "pattern": "POP_STIFFNESS = (800)f",
+      "spec_pointer": "timing.spring.pop.stiffness",
+      "value": 800.0
+    },
+    {
+      "project": "cyime",
+      "animation": "split-keyboard-join-spring",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitJoinMotion.kt",
+      "line": 71,
+      "pattern": "spring\\(dampingRatio = (0\\.64)f, stiffness = 480f",
+      "spec_pointer": "timing.spring.damping_ratio",
+      "value": 0.64
+    },
+    {
+      "project": "cyime",
+      "animation": "split-keyboard-join-spring",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitJoinMotion.kt",
+      "line": 71,
+      "pattern": "spring\\(dampingRatio = 0\\.64f, stiffness = (480)f",
+      "spec_pointer": "timing.spring.stiffness",
+      "value": 480.0
+    },
+    {
+      "project": "cyime",
+      "animation": "split-keyboard-join-spring",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitJoinMotion.kt",
+      "line": 40,
+      "pattern": "\\(1f - progress\\) \\* (0\\.12)f",
+      "spec_pointer": "properties.overshoot_factor",
+      "value": 0.12
+    },
+    {
+      "project": "cyime",
+      "animation": "split-keyboard-join-spring",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitKeyboardGeometry.kt",
+      "line": 52,
+      "pattern": "JOIN_GAP_FRACTION = (0\\.08)f",
+      "spec_pointer": "properties.join_gap_fraction",
+      "value": 0.08
+    },
+    {
+      "project": "cyime",
+      "animation": "split-keyboard-join-spring",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitKeyboardGeometry.kt",
+      "line": 55,
+      "pattern": "JOIN_TRAVEL_FRACTION = (0\\.03)f",
+      "spec_pointer": "properties.join_travel_fraction",
+      "value": 0.03
+    },
+    {
+      "project": "cyime",
+      "animation": "floating-lock-sweep-and-nudge",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt",
+      "line": 100,
+      "pattern": "FLOATING_LOCK_HOLD_MS = (1000)",
+      "spec_pointer": "timing.duration_ms.lock_hold",
+      "value": 1000
+    },
+    {
+      "project": "cyime",
+      "animation": "floating-lock-sweep-and-nudge",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt",
+      "line": 102,
+      "pattern": "FLOATING_UNLOCK_HOLD_MS = (500)",
+      "spec_pointer": "timing.duration_ms.unlock_hold",
+      "value": 500
+    },
+    {
+      "project": "cyime",
+      "animation": "floating-lock-sweep-and-nudge",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt",
+      "line": 104,
+      "pattern": "FLOATING_HOLD_QUIET_MS = (120)",
+      "spec_pointer": "timing.duration_ms.quiet",
+      "value": 120
+    },
+    {
+      "project": "cyime",
+      "animation": "floating-lock-sweep-and-nudge",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt",
+      "line": 173,
+      "pattern": "FLOATING_LOCK_SHAKE_MS = (360)",
+      "spec_pointer": "timing.duration_ms.shake",
+      "value": 360
+    },
+    {
+      "project": "cyime",
+      "animation": "space-voice-lock-and-bottom-lift-charge",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt",
+      "line": 307,
+      "pattern": "SPACE_VOICE_LOCK_FLASH_IN_MS = (110)",
+      "spec_pointer": "timing.duration_ms.flash_in",
+      "value": 110
+    },
+    {
+      "project": "cyime",
+      "animation": "space-voice-lock-and-bottom-lift-charge",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt",
+      "line": 308,
+      "pattern": "SPACE_VOICE_LOCK_FLASH_OUT_MS = (380)",
+      "spec_pointer": "timing.duration_ms.flash_out",
+      "value": 380
+    },
+    {
+      "project": "cyime",
+      "animation": "space-voice-lock-and-bottom-lift-charge",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt",
+      "line": 191,
+      "pattern": "spring\\(dampingRatio = (0\\.62)f, stiffness = 520f\\)",
+      "spec_pointer": "timing.spring.lock_pop.damping_ratio",
+      "value": 0.62
+    },
+    {
+      "project": "cyime",
+      "animation": "space-voice-lock-and-bottom-lift-charge",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt",
+      "line": 191,
+      "pattern": "spring\\(dampingRatio = 0\\.62f, stiffness = (520)f\\)",
+      "spec_pointer": "timing.spring.lock_pop.stiffness",
+      "value": 520.0
+    },
+    {
+      "project": "cyime",
+      "animation": "space-voice-lock-and-bottom-lift-charge",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt",
+      "line": 195,
+      "pattern": "spring\\(dampingRatio = (0\\.55)f, stiffness = 700f\\)",
+      "spec_pointer": "timing.spring.lock_ready.damping_ratio",
+      "value": 0.55
+    },
+    {
+      "project": "cyime",
+      "animation": "space-voice-lock-and-bottom-lift-charge",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt",
+      "line": 195,
+      "pattern": "spring\\(dampingRatio = 0\\.55f, stiffness = (700)f\\)",
+      "spec_pointer": "timing.spring.lock_ready.stiffness",
+      "value": 700.0
+    },
+    {
+      "project": "cyime",
+      "animation": "candidate-rubberband-and-panel-curtain",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidatePullGestures.kt",
+      "line": 72,
+      "pattern": "RELEASE_MS = (150)",
+      "spec_pointer": "timing.duration_ms.rubber_release",
+      "value": 150
+    },
+    {
+      "project": "cyime",
+      "animation": "candidate-rubberband-and-panel-curtain",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidatePullGestures.kt",
+      "line": 75,
+      "pattern": "PULL_RESISTANCE = (0\\.5)f",
+      "spec_pointer": "properties.pull_resistance",
+      "value": 0.5
+    },
+    {
+      "project": "cyime",
+      "animation": "candidate-rubberband-and-panel-curtain",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateFling.kt",
+      "line": 27,
+      "pattern": "CANDIDATE_FLING_FRICTION = (4)f",
+      "spec_pointer": "properties.fling_friction_multiplier",
+      "value": 4.0
+    },
+    {
+      "project": "cyime",
+      "animation": "candidate-rubberband-and-panel-curtain",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardPanelReveal.kt",
+      "line": 86,
+      "pattern": "\\(1f - p\\) \\* (10)\\.dp\\.toPx\\(\\)",
+      "spec_pointer": "properties.panel_drop_dp",
+      "value": 10
+    },
+    {
+      "project": "token-monitor",
+      "animation": "numeric-glyph-roll",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/tokenNumberAnimation.js",
+      "line": 21,
+      "pattern": "const glyphDuration = (650);",
+      "spec_pointer": "timing.duration_ms.glyph",
+      "value": 650
+    },
+    {
+      "project": "token-monitor",
+      "animation": "numeric-glyph-roll",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/tokenNumberAnimation.js",
+      "line": 23,
+      "pattern": "const layoutDuration = (250);",
+      "spec_pointer": "timing.duration_ms.layout",
+      "value": 250
+    },
+    {
+      "project": "token-monitor",
+      "animation": "numeric-glyph-roll",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/tokenNumberAnimation.js",
+      "line": 30,
+      "pattern": "const wave = (150);",
+      "spec_pointer": "timing.duration_ms.live_wave",
+      "value": 150
+    },
+    {
+      "project": "token-monitor",
+      "animation": "numeric-glyph-roll",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/tokenNumberAnimation.js",
+      "line": 31,
+      "pattern": "const periodPace = (32);",
+      "spec_pointer": "properties.period_pace_ms_per_em",
+      "value": 32
+    },
+    {
+      "project": "token-monitor",
+      "animation": "numeric-glyph-roll",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/tokenNumberAnimation.js",
+      "line": 32,
+      "pattern": "const periodWave = (250);",
+      "spec_pointer": "timing.duration_ms.period_wave_cap",
+      "value": 250
+    },
+    {
+      "project": "token-monitor",
+      "animation": "numeric-glyph-roll",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/tokenNumberAnimation.js",
+      "line": 36,
+      "pattern": "const retargetLayers = (2);",
+      "spec_pointer": "properties.retarget_layers",
+      "value": 2
+    },
+    {
+      "project": "token-monitor",
+      "animation": "numeric-glyph-roll",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/tokenNumberAnimation.js",
+      "line": 37,
+      "pattern": "const retargetFloor = (0\\.25);",
+      "spec_pointer": "properties.retarget_floor",
+      "value": 0.25
+    },
+    {
+      "project": "token-monitor",
+      "animation": "numeric-glyph-roll",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/tokenNumberAnimation.js",
+      "line": 74,
+      "pattern": "response\\(seconds, (0\\.55), 0\\.353\\)",
+      "spec_pointer": "timing.spring.position_damping",
+      "value": 0.55
+    },
+    {
+      "project": "token-monitor",
+      "animation": "numeric-glyph-roll",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/tokenNumberAnimation.js",
+      "line": 74,
+      "pattern": "response\\(seconds, 0\\.55, (0\\.353)\\)",
+      "spec_pointer": "timing.spring.position_period_s",
+      "value": 0.353
+    },
+    {
+      "project": "token-monitor",
+      "animation": "notch-spring-morph",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/notch/controller.js",
+      "line": 46,
+      "pattern": "open: \\{ response: (0\\.45), damping: 0\\.62 \\}",
+      "spec_pointer": "timing.spring.open.response",
+      "value": 0.45
+    },
+    {
+      "project": "token-monitor",
+      "animation": "notch-spring-morph",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/notch/controller.js",
+      "line": 46,
+      "pattern": "open: \\{ response: 0\\.45, damping: (0\\.62) \\}",
+      "spec_pointer": "timing.spring.open.damping",
+      "value": 0.62
+    },
+    {
+      "project": "token-monitor",
+      "animation": "notch-spring-morph",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/notch/controller.js",
+      "line": 47,
+      "pattern": "close: \\{ response: (0\\.42), damping: 1 \\}",
+      "spec_pointer": "timing.spring.close.response",
+      "value": 0.42
+    },
+    {
+      "project": "token-monitor",
+      "animation": "notch-spring-morph",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/notch/controller.js",
+      "line": 48,
+      "pattern": "peek: \\{ response: (0\\.32), damping: 0\\.68 \\}",
+      "spec_pointer": "timing.spring.peek.response",
+      "value": 0.32
+    },
+    {
+      "project": "token-monitor",
+      "animation": "notch-spring-morph",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/notch/geometry.js",
+      "line": 21,
+      "pattern": "overshoot: (0\\.12),",
+      "spec_pointer": "properties.overshoot_share",
+      "value": 0.12
+    },
+    {
+      "project": "token-monitor",
+      "animation": "notch-spring-morph",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/renderer/notch/notch.css",
+      "line": 124,
+      "pattern": "blur\\(calc\\(\\(1 - var\\(--notch-content-progress, 0\\)\\) \\* (10)px\\)\\)",
+      "spec_pointer": "properties.content_blur_px",
+      "value": 10
+    },
+    {
+      "project": "token-monitor",
+      "animation": "edge-dock-card-spring",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/cardSpring.js",
+      "line": 3,
+      "pattern": "const CARD_MOVE_MS = (650);",
+      "spec_pointer": "timing.duration_ms.move",
+      "value": 650
+    },
+    {
+      "project": "token-monitor",
+      "animation": "edge-dock-card-spring",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/cardSpring.js",
+      "line": 4,
+      "pattern": "CARD_SPRING = Object\\.freeze\\(\\{ response: (0\\.5), damping: 0\\.86 \\}\\)",
+      "spec_pointer": "timing.spring.response",
+      "value": 0.5
+    },
+    {
+      "project": "token-monitor",
+      "animation": "edge-dock-card-spring",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/cardSpring.js",
+      "line": 4,
+      "pattern": "CARD_SPRING = Object\\.freeze\\(\\{ response: 0\\.5, damping: (0\\.86) \\}\\)",
+      "spec_pointer": "timing.spring.damping",
+      "value": 0.86
+    },
+    {
+      "project": "token-monitor",
+      "animation": "edge-dock-card-spring",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/renderer/cardSwitch.js",
+      "line": 61,
+      "pattern": "const timing = \\{ duration: (160), easing: 'ease-in-out'",
+      "spec_pointer": "timing.duration_ms.crossfade",
+      "value": 160
+    },
+    {
+      "project": "token-monitor",
+      "animation": "edge-dock-card-spring",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/cardWindow.js",
+      "line": 3,
+      "pattern": "const CARD_FADE_IN_MS = (150);",
+      "spec_pointer": "timing.duration_ms.fade_in",
+      "value": 150
+    },
+    {
+      "project": "token-monitor",
+      "animation": "edge-dock-card-spring",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/cardWindow.js",
+      "line": 4,
+      "pattern": "const CARD_FADE_OUT_MS = (120);",
+      "spec_pointer": "timing.duration_ms.fade_out",
+      "value": 120
+    },
+    {
+      "project": "token-monitor",
+      "animation": "edge-dock-card-spring",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/edgeDock/controller.js",
+      "line": 58,
+      "pattern": "const RAIL_UNFURL_MS = (600);",
+      "spec_pointer": "timing.duration_ms.rail_unfurl",
+      "value": 600
+    },
+    {
+      "project": "token-monitor",
+      "animation": "breakdown-flip-reorder",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/renderer/breakdownRenderPolicy.js",
+      "line": 12,
+      "pattern": "const MAX_ANIMATED_BREAKDOWN_ROWS = (40);",
+      "spec_pointer": "properties.max_animated_rows",
+      "value": 40
+    },
+    {
+      "project": "token-monitor",
+      "animation": "breakdown-flip-reorder",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/renderer/breakdownMotion.js",
+      "line": 105,
+      "pattern": "\\], \\{ duration: (280), easing: 'cubic-bezier\\(0\\.22, 1, 0\\.36, 1\\)' \\}\\);",
+      "spec_pointer": "timing.duration_ms.reorder",
+      "value": 280
+    },
+    {
+      "project": "token-monitor",
+      "animation": "breakdown-flip-reorder",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/renderer/breakdownMotion.js",
+      "line": 114,
+      "pattern": "\\], \\{ duration: (240), delay, easing: 'cubic-bezier\\(0\\.22, 1, 0\\.36, 1\\)', fill: 'backwards' \\}\\);",
+      "spec_pointer": "timing.duration_ms.enter",
+      "value": 240
+    },
+    {
+      "project": "token-monitor",
+      "animation": "breakdown-flip-reorder",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/renderer/breakdownMotion.js",
+      "line": 110,
+      "pattern": "Math\\.min\\(enteringIndex, 6\\) \\* (18);",
+      "spec_pointer": "timing.delay_ms.stagger_step",
+      "value": 18
+    },
+    {
+      "project": "token-monitor",
+      "animation": "breakdown-flip-reorder",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/renderer/breakdownMotion.js",
+      "line": 112,
+      "pattern": "translate3d\\(0, (7)px, 0\\)",
+      "spec_pointer": "properties.enter_offset_y_px",
+      "value": 7
+    },
+    {
+      "project": "token-monitor",
+      "animation": "breakdown-flip-reorder",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/renderer/rowNumberMotion.js",
+      "line": 86,
+      "pattern": "function animate\\(el, from, to, duration = (420),",
+      "spec_pointer": "timing.duration_ms.bar_and_count",
+      "value": 420
+    },
+    {
+      "project": "token-monitor",
+      "animation": "topology-waveguide-pulse",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/renderer/dashboard/topologyBeams.js",
+      "line": 239,
+      "pattern": "let durationMs = (2900);",
+      "spec_pointer": "timing.duration_ms",
+      "value": 2900
+    },
+    {
+      "project": "token-monitor",
+      "animation": "topology-waveguide-pulse",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/renderer/dashboard/topologyBeams.js",
+      "line": 20,
+      "pattern": "const TRAVEL_END = (0\\.22);",
+      "spec_pointer": "properties.travel_end_phase",
+      "value": 0.22
+    },
+    {
+      "project": "token-monitor",
+      "animation": "topology-waveguide-pulse",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/renderer/dashboard/topologyBeams.js",
+      "line": 21,
+      "pattern": "const FADE_IN_END = (0\\.025);",
+      "spec_pointer": "properties.fade_in_end_phase",
+      "value": 0.025
+    },
+    {
+      "project": "token-monitor",
+      "animation": "topology-waveguide-pulse",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/renderer/dashboard/topologyBeams.js",
+      "line": 22,
+      "pattern": "const BEAM_END = (0\\.25);",
+      "spec_pointer": "properties.beam_end_phase",
+      "value": 0.25
+    },
+    {
+      "project": "token-monitor",
+      "animation": "topology-waveguide-pulse",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/renderer/dashboard/topologyBeams.js",
+      "line": 60,
+      "pattern": "smoothstep\\(0, (160), Math\\.max",
+      "spec_pointer": "properties.rate_saturation_tps",
+      "value": 160
+    },
+    {
+      "project": "token-monitor",
+      "animation": "topology-waveguide-pulse",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/renderer/dashboard/dashboard.css",
+      "line": 1062,
+      "pattern": "--topo-dur: (2\\.9)s;",
+      "spec_pointer": "timing.duration_ms",
+      "value": 2900
+    },
+    {
+      "project": "token-monitor",
+      "animation": "live-rate-sparkline-morph",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/renderer/liveRateCard.js",
+      "line": 57,
+      "pattern": "const TRANSITION_MS = (500);",
+      "spec_pointer": "timing.duration_ms.path_morph",
+      "value": 500
+    },
+    {
+      "project": "token-monitor",
+      "animation": "live-rate-sparkline-morph",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/renderer/liveRateCard.js",
+      "line": 140,
+      "pattern": "\\], \\{ duration: (480), easing: 'ease-in-out' \\}\\);",
+      "spec_pointer": "timing.duration_ms.dot_pulse",
+      "value": 480
+    },
+    {
+      "project": "token-monitor",
+      "animation": "live-rate-sparkline-morph",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/renderer/liveRateCard.js",
+      "line": 138,
+      "pattern": "\\{ r: '(3\\.55)px', opacity: 0\\.78, offset: 0\\.38 \\}",
+      "spec_pointer": "properties.dot_peak_radius_px",
+      "value": 3.55
+    },
+    {
+      "project": "token-monitor",
+      "animation": "live-rate-sparkline-morph",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/renderer/liveRateCard.js",
+      "line": 184,
+      "pattern": "const inset = \\(b\\.x - a\\.x\\) \\* (0\\.14);",
+      "spec_pointer": "properties.bezier_handle_inset_ratio",
+      "value": 0.14
+    },
+    {
+      "project": "token-monitor",
+      "animation": "live-rate-sparkline-morph",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/renderer/styles.css",
+      "line": 8206,
+      "pattern": "animation: live-token-rate-flash (620)ms cubic-bezier\\(0\\.22, 1, 0\\.36, 1\\);",
+      "spec_pointer": "timing.duration_ms.footer_flash",
+      "value": 620
+    },
+    {
+      "project": "token-monitor",
+      "animation": "hover-overflow-marquee",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/renderer/overflowText.js",
+      "line": 141,
+      "pattern": "\\}, (240)\\);",
+      "spec_pointer": "timing.delay_ms",
+      "value": 240
+    },
+    {
+      "project": "token-monitor",
+      "animation": "hover-overflow-marquee",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/renderer/overflowText.js",
+      "line": 39,
+      "pattern": "motion\\.duration = Math\\.max\\((240), Math\\.abs\\(distance - motion\\.from\\) \\* 10\\);",
+      "spec_pointer": "timing.duration_ms.min",
+      "value": 240
+    },
+    {
+      "project": "token-monitor",
+      "animation": "hover-overflow-marquee",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/renderer/overflowText.js",
+      "line": 39,
+      "pattern": "Math\\.abs\\(distance - motion\\.from\\) \\* (10)\\);",
+      "spec_pointer": "properties.ms_per_px",
+      "value": 10
+    },
+    {
+      "project": "token-monitor",
+      "animation": "hover-overflow-marquee",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_path": "src/electron/renderer/styles.css",
+      "line": 9099,
+      "pattern": "mask-image: linear-gradient\\(to right, #000 calc\\(100% - (24)px\\), transparent\\);",
+      "spec_pointer": "properties.fade_mask_width_px",
+      "value": 24
     },
     {
       "project": "mihon",

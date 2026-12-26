@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "project": "ui-moments",
+  "animation_id": "ui-moments.animation.jelly-directional-stretch",
+  "id": "ui-moments.example.motion-jelly-directional-stretch",
+  "name": "果冻方块二维橡皮筋与定向拉伸回弹（8615）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+  "upstream_license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "scope": "在画板内朝任意方向拖动方块并松手，观察定向拉伸（0.6× 正交压窄）、18 px 二维橡皮筋与阻尼弹簧回弹；方向键可轻推。",
+  "differences": "独立 Web 重写。精确复现 gallery/originals/visual.html 的 rotate(θ) scale(1+s,1-0.6s) rotate(-θ) 分解、stretch 上限 0.18、rubberBand(18) 与 exp(-15t)cos/sin(13t) 二维解析弹簧。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 按钮冲击与方向键定向拉伸回弹",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "gallery/originals/visual.html",
+      "symbol": "jelly-pad CSS",
+      "line": 134,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "11bb5ddb78928ac0e2ed87a8d67a71d78f5fe0f02ce1155d555b30018e0e4999",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/visual.html#L134"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "symbol": "jelly stretch formula",
+      "line": 354,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "11bb5ddb78928ac0e2ed87a8d67a71d78f5fe0f02ce1155d555b30018e0e4999",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/visual.html#L354"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "symbol": "jelly rubberBand 18",
+      "line": 371,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "11bb5ddb78928ac0e2ed87a8d67a71d78f5fe0f02ce1155d555b30018e0e4999",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/visual.html#L371"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "symbol": "jelly velocity spring",
+      "line": 376,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "11bb5ddb78928ac0e2ed87a8d67a71d78f5fe0f02ce1155d555b30018e0e4999",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/visual.html#L376"
+    },
+    {
+      "path": "gallery/originals/interaction.mjs",
+      "symbol": "springValue decay",
+      "line": 31,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.mjs#L31"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

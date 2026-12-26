@@ -1,0 +1,129 @@
+{
+  "project": "uiverse-galaxy",
+  "version": {
+    "date": "2026-12-26",
+    "branch": "main",
+    "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "commit_date": "2024-09-02T14:32:05Z",
+    "baseline": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_snapshot": null,
+    "verified_blobs": 3804,
+    "archive_sha256": "4fad5b896f0b03f59c54667b3b6cec2ee8a7481e4e4e0350c9674f41ab87a321"
+  },
+  "method": "首次建档即以固定提交按 Git 树校验全部 3,804 个文件，精选 7 组无外链纯 CSS 动效。",
+  "animations": [
+    {
+      "code": "7611",
+      "id": "uiverse-galaxy.animation.pushable-depth-press",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "added": false,
+      "files": [
+        {
+          "path": "Buttons/cssbuttons-io_evil-monkey-41.html",
+          "source_sha256": "6c4f58fb5e289aa88387f0f4f578b4647ed03945d718ca16f061a15c7adb9d96",
+          "review_sha256": "6c4f58fb5e289aa88387f0f4f578b4647ed03945d718ca16f061a15c7adb9d96",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/cssbuttons-io_evil-monkey-41.html"
+        }
+      ],
+      "review": "保留三段不同时长与过冲曲线（悬停 250 ms、按压 34 ms、复位 600 ms），将原片段顶层裸标签样式隔离在组件命名空间内。"
+    },
+    {
+      "code": "7612",
+      "id": "uiverse-galaxy.animation.bubble-toggle-overshoot",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "added": false,
+      "files": [
+        {
+          "path": "Toggle-switches/Galahhad_modern-quail-75.html",
+          "source_sha256": "553e7671a705457fd65beef9157f67d0fba1f89223189600b76be4355badff79",
+          "review_sha256": "553e7671a705457fd65beef9157f67d0fba1f89223189600b76be4355badff79",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/Galahhad_modern-quail-75.html"
+        }
+      ],
+      "review": "保留 200 ms cubic-bezier(0.27,0.2,0.25,1.51) 滑块过冲与拖尾短线，将原 display:none 改为视觉隐藏以保留键盘聚焦。"
+    },
+    {
+      "code": "7613",
+      "id": "uiverse-galaxy.animation.wave-label-underline-reveal",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "added": false,
+      "files": [
+        {
+          "path": "Inputs/AbanoubMagdy1_afraid-yak-99.html",
+          "source_sha256": "c6d57ff2af73d470d743f01c041c0d3145424f3acae0b48a937904fb22d954c3",
+          "review_sha256": "c6d57ff2af73d470d743f01c041c0d3145424f3acae0b48a937904fb22d954c3",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/AbanoubMagdy1_afraid-yak-99.html"
+        }
+      ],
+      "review": "保留 50 ms×index 字母阶梯延迟与中心双线 200 ms 展开，固定本地输入交互，无外部依赖。"
+    },
+    {
+      "code": "7614",
+      "id": "uiverse-galaxy.animation.card-3d-y-flip",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "added": false,
+      "files": [
+        {
+          "path": "Cards/joe-watson-sbf_little-goat-24.html",
+          "source_sha256": "6645a808bc46143a4cb5018d63525cbb86a392d55297dc1a63e454b4b512de63",
+          "review_sha256": "6645a808bc46143a4cb5018d63525cbb86a392d55297dc1a63e454b4b512de63",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/joe-watson-sbf_little-goat-24.html"
+        }
+      ],
+      "review": "保留 1000 px 透视与 800 ms Y 轴 180° 翻转，补齐点击/键盘翻转、背面 inert 隔离与减动静态切换。"
+    },
+    {
+      "code": "7615",
+      "id": "uiverse-galaxy.animation.checkbox-stroke-ripple",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "added": false,
+      "files": [
+        {
+          "path": "Checkboxes/Shoh2008_perfect-mouse-3.html",
+          "source_sha256": "48b31be9153dd861b2cafee839998a10c77db6072278409d212a60efbea702b6",
+          "review_sha256": "48b31be9153dd861b2cafee839998a10c77db6072278409d212a60efbea702b6",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Checkboxes/Shoh2008_perfect-mouse-3.html"
+        }
+      ],
+      "review": "保留 400 ms 勾选 / 200 ms 取消非对称 SVG 描边与 1500 ms 外圈波纹（scale 20），补齐 :focus-visible 与紧凑波纹开关。"
+    },
+    {
+      "code": "7616",
+      "id": "uiverse-galaxy.animation.tooltip-elastic-popup",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "added": false,
+      "files": [
+        {
+          "path": "Tooltips/elijahgummer_slimy-bobcat-84.html",
+          "source_sha256": "e89574a1e34385dbe19da103ccdb1720b49b570ed71ecf1307ae7097c6e826f4",
+          "review_sha256": "e89574a1e34385dbe19da103ccdb1720b49b570ed71ecf1307ae7097c6e826f4",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Tooltips/elijahgummer_slimy-bobcat-84.html"
+        }
+      ],
+      "review": "保留 300 ms cubic-bezier(0.68,-0.55,0.27,1.55) 回拉过冲弹出，改用原生按钮 + 纯 transform/opacity 并补 Esc 关闭。"
+    },
+    {
+      "code": "7617",
+      "id": "uiverse-galaxy.animation.dual-block-chase-loader",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "added": false,
+      "files": [
+        {
+          "path": "loaders/satyamchaudharydev_afraid-horse-51.html",
+          "source_sha256": "476c4c9ed3e1d3295c5fdd0f476f1ee0f2391022a0b5a5f7a6f38ec2b0f0623c",
+          "review_sha256": "476c4c9ed3e1d3295c5fdd0f476f1ee0f2391022a0b5a5f7a6f38ec2b0f0623c",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/satyamchaudharydev_afraid-horse-51.html"
+        }
+      ],
+      "review": "保留 2.4 s 双色块对角追逐周期与 cubic-bezier(0,0,0.24,1.21) 过冲，补齐暂停与 reduced-motion 静态显示。"
+    }
+  ],
+  "candidates": []
+}

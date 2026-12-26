@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "id": "uiverse-galaxy.animation.card-3d-y-flip",
+  "name": "3D 透视 Y 轴 180° 双面翻转",
+  "project": "uiverse-galaxy",
+  "category": "3d-transition",
+  "effect": "在 1000px 透视空间内，悬停卡片令双面容器 800ms 绕 Y 轴旋转 180°，过 90° 切换显露背面。",
+  "applicable": "闪卡记忆、双面摘要与说明揭晓卡。",
+  "not_applicable": "需长期操作背面表单或划选复制文字的业务卡片。",
+  "trigger": "指针悬停静止外框 .flip-card:hover。",
+  "start_state": {
+    "rotate_y_deg": 0,
+    "visible_face": "front"
+  },
+  "end_state": {
+    "rotate_y_deg": 180,
+    "visible_face": "back"
+  },
+  "timing": {
+    "duration_ms": 800,
+    "delay_ms": null,
+    "easing": "css-default-ease",
+    "spring": null,
+    "repeat": false
+  },
+  "properties": {
+    "perspective_px": 1000,
+    "card_width_px": 190,
+    "card_height_px": 254,
+    "transform_style": "preserve-3d",
+    "backface_visibility": "hidden"
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "rotate_y_deg": 0,
+      "visible_face": "front"
+    },
+    "to": {
+      "rotate_y_deg": 180,
+      "visible_face": "back"
+    }
+  },
+  "synchronization": "外框静止承接 hover 与 1000px 视距，内层开启 preserve-3d 旋转 rotateY(180deg)，两面设 backface-visibility:hidden 且背面预旋 180°，转正后文字不镜像。",
+  "interruption": "因 hover 挂在外框，翻转中途移出指针直接从当前角度反转回 0deg，不发生边缘反复脱焦。",
+  "gesture": null,
+  "accessibility": "纯 :hover 无法键盘或触屏访问，大角度 3D 翻转对晕动敏感者不友好；迁移须增按钮触发、背面 inert 及减动淡入淡出替代。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Tailwind CSS (subset)",
+    "Inline SVG"
+  ],
+  "sources": [
+    {
+      "path": "Cards/joe-watson-sbf_little-goat-24.html",
+      "symbol": ".flip-card",
+      "line": 19,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "6645a808bc46143a4cb5018d63525cbb86a392d55297dc1a63e454b4b512de63",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/joe-watson-sbf_little-goat-24.html#L19"
+    },
+    {
+      "path": "Cards/joe-watson-sbf_little-goat-24.html",
+      "symbol": ".flip-card-inner transition",
+      "line": 35,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "6645a808bc46143a4cb5018d63525cbb86a392d55297dc1a63e454b4b512de63",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/joe-watson-sbf_little-goat-24.html#L35"
+    },
+    {
+      "path": "Cards/joe-watson-sbf_little-goat-24.html",
+      "symbol": ".flip-card-inner",
+      "line": 36,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "6645a808bc46143a4cb5018d63525cbb86a392d55297dc1a63e454b4b512de63",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/joe-watson-sbf_little-goat-24.html#L36"
+    },
+    {
+      "path": "Cards/joe-watson-sbf_little-goat-24.html",
+      "symbol": ".flip-card:hover .flip-card-inner",
+      "line": 39,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "6645a808bc46143a4cb5018d63525cbb86a392d55297dc1a63e454b4b512de63",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/joe-watson-sbf_little-goat-24.html#L39"
+    },
+    {
+      "path": "Cards/joe-watson-sbf_little-goat-24.html",
+      "symbol": ".flip-card-front/.flip-card-back",
+      "line": 51,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "6645a808bc46143a4cb5018d63525cbb86a392d55297dc1a63e454b4b512de63",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/joe-watson-sbf_little-goat-24.html#L51"
+    },
+    {
+      "path": "Cards/joe-watson-sbf_little-goat-24.html",
+      "symbol": ".flip-card-back",
+      "line": 64,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "6645a808bc46143a4cb5018d63525cbb86a392d55297dc1a63e454b4b512de63",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/joe-watson-sbf_little-goat-24.html#L64"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "仅过渡 transform: rotateY()，合成友好；多卡同屏长期维持 preserve-3d 与大投影需留意显存占用。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "7614",
+  "display_name": "3D 透视 Y 轴 180° 双面翻转（7614）",
+  "example_paths": [
+    "projects/uiverse-galaxy/components/flip-3d-card/examples/demo.html"
+  ],
+  "related_resources": [
+    "uiverse-galaxy.component.flip-3d-card",
+    "uiverse-galaxy.example.component-flip-3d-card"
+  ],
+  "preview_path": "projects/uiverse-galaxy/components/flip-3d-card/examples/demo.html"
+}

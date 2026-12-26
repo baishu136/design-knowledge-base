@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "project": "cyime",
+  "animation_id": "cyime.animation.space-voice-lock-and-bottom-lift-charge",
+  "id": "cyime.example.motion-space-voice-lock-and-bottom-lift-charge",
+  "name": "空格语音双锁磁吸与底栏蓄力选字（9816）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+  "upstream_license": "GPL-3.0",
+  "scope": "按住空格切出左右双锁并滑入锁区体验磁吸闪环，或按住底栏满 1000 ms 触发 0.45 弹性扩选。",
+  "differences": "独立 Web 重写。独立复现 SpaceVoiceLock.kt（0.62/520 浮出、0.55/700 磁吸到位、110/380 ms 锁成闪环）与 BottomLiftCursorStrip.kt（1000 ms FastOutLinearIn 蓄力与 0.45 阻尼鼓弹）。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 空格双锁浮出、磁吸闪环与 1000 ms 底栏蓄力",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt",
+      "symbol": "SPACE_VOICE_LOCK_FLASH_IN_MS",
+      "line": 307,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "217df39e9464d8605768c7fb05e7fdf8d79b3cee59b74d2ddeb5e42469ee2433",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt#L307"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt",
+      "symbol": "SPACE_VOICE_LOCK_FLASH_OUT_MS",
+      "line": 308,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "217df39e9464d8605768c7fb05e7fdf8d79b3cee59b74d2ddeb5e42469ee2433",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt#L308"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt",
+      "symbol": "voiceLock pop spring",
+      "line": 191,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "217df39e9464d8605768c7fb05e7fdf8d79b3cee59b74d2ddeb5e42469ee2433",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt#L191"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt",
+      "symbol": "voiceLockLeft spring",
+      "line": 195,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "217df39e9464d8605768c7fb05e7fdf8d79b3cee59b74d2ddeb5e42469ee2433",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt#L195"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/BottomLiftFeel.kt",
+      "symbol": "BOTTOM_LIFT_SELECT_MS",
+      "line": 4,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "a2f5acea850f849cadd576c3057b65aff37edf07cf0592a8917b498ca3ff5430",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/BottomLiftFeel.kt#L4"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/BottomLiftCursorStrip.kt",
+      "symbol": "bottomLift select spring",
+      "line": 84,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "79b47377cbdb421e69f997930791073147088f783a486af5f313643c77766602",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/BottomLiftCursorStrip.kt#L84"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

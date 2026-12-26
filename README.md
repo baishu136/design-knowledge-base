@@ -8,6 +8,8 @@
 
 **[本轮动画复核与新增演示](shared/comparisons/motion-review-20261214.md)** · [预测返回（2617）](https://baishu136.github.io/design-knowledge-base/previews/#2617) · [阶梯菜单（4620）](https://baishu136.github.io/design-knowledge-base/previews/#4620) · [焦点跳跃（6624）](https://baishu136.github.io/design-knowledge-base/previews/#6624)
 
+**2026-12-26 新增五个项目**：[Uiverse Galaxy 3D 推按（7611）](https://baishu136.github.io/design-knowledge-base/previews/#7611) · [UI Moments 果冻定向拉伸（8615）](https://baishu136.github.io/design-knowledge-base/previews/#8615) · [Ghost Downloader 3 亚克力通知栈（9311）](https://baishu136.github.io/design-knowledge-base/previews/#9311) · [CyIME 键帽 Hermite 压弹微光（9811）](https://baishu136.github.io/design-knowledge-base/previews/#9811) · [Token Monitor 物理数字滚轮（9911）](https://baishu136.github.io/design-knowledge-base/previews/#9911)
+
 点击下方动图即可在线操作。项目表中的“预览”在 GitHub 内展示动图与操作说明，“在线”进入项目交互目录。可按四位代号搜索，例如 [4615](https://baishu136.github.io/design-knowledge-base/previews/#4615)。
 
 | [图片生成珠光（1612）](https://baishu136.github.io/design-knowledge-base/previews/#1612) | [沉浸阅读控制层（2615）](https://baishu136.github.io/design-knowledge-base/previews/#2615) | [焦点环追随（4613）](https://baishu136.github.io/design-knowledge-base/previews/#4613) |
@@ -16,7 +18,7 @@
 
 动图录自本库独立 Web 演示，经过采样和停帧。原生行为以各项目规格和验证范围为准。[录制记录](previews/recordings.json) · [交互测试](component-validation.json)
 
-[逐个体验组件](https://baishu136.github.io/design-knowledge-base/demos.html) · 38 个组件 / 37 个独立 HTML 文件。下载 ZIP 并解压后，双击 previews/index.html 或 [demos.html](demos.html) 即可离线使用。
+[逐个体验组件](https://baishu136.github.io/design-knowledge-base/demos.html) · 68 个组件 / 67 个独立 HTML 文件。下载 ZIP 并解压后，双击 previews/index.html 或 [demos.html](demos.html) 即可离线使用。
 
 1. Agent先读 [CATALOG.json](CATALOG.json)，按平台、关键词和资源类型筛选。
 2. 按 [AGENTS.md](AGENTS.md) 按需读取项目概述、组件或动画规格。
@@ -30,10 +32,15 @@
 | [droiddeck](projects/droiddeck/README.md) | [预览](previews/droiddeck/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#droiddeck) | 0.7.1 / f65e7a3d436b | 7 | 10 | 面向触摸、鼠标与手柄焦点的游戏启动器 |
 | [smooth-option-switcher](projects/smooth-option-switcher/README.md) | [预览](previews/smooth-option-switcher/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#smooth-option-switcher) | 1.0.0 / 190a9fca0dca | 2 | 3 | 双层互斥选项与常驻滑块 |
 | [lilt](projects/lilt/README.md) | [预览](previews/lilt/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#lilt) | v0.2.0 / 3dbdc3fa3826 | 16 | 14 | 面向微控制器与桌面模拟器的 Go GUI 框架。以 128×64 为逻辑基准，位图字形、单个反色焦点框与可重定向的弹簧共同表达导航和操作结果。 |
+| [uiverse-galaxy](projects/uiverse-galaxy/README.md) | [预览](previews/uiverse-galaxy/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#uiverse-galaxy) | archive-adbd2adde0a2 / adbd2adde0a2 | 6 | 7 | 社区开源纯声明式 UI 片段归档库 |
+| [ui-moments](projects/ui-moments/README.md) | [预览](previews/ui-moments/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#ui-moments) | 0.1.0 / a82d4693aa96 | 6 | 8 | 无彩极简交互 UI 与动效图鉴 |
+| [ghost-downloader-3](projects/ghost-downloader-3/README.md) | [预览](previews/ghost-downloader-3/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#ghost-downloader-3) | 4.7.1 / 17b7576163af | 6 | 6 | 面向多协议高速下载的跨平台 Fluent Design 桌面工作台 |
+| [cyime](projects/cyime/README.md) | [预览](previews/cyime/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#cyime) | 1.16.13 / d989f28c0360 | 6 | 7 | 基于 Rime 引擎的 Android 多形态离线中文输入法 |
+| [token-monitor](projects/token-monitor/README.md) | [预览](previews/token-monitor/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#token-monitor) | 0.114.0 / 3b2f86ce0143 | 6 | 7 | 本地优先多形态 AI Token 与成本监控桌面应用 |
 
 分析版本列为设计系统基线。补充动画的实际提交见单项规格和各项目的[动画复核](shared/comparisons/motion-review-20261214.md)。
 
-[Smooth Option Switcher 浏览器记录](projects/smooth-option-switcher/references/browser-checks.md)包含参考页快速切换的已知问题。可直接打开[独立中文示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)。其余四个应用及 [Lilt 框架](projects/lilt/README.md)尚未实机验证。Node 数值测试未测量视觉效果或设备性能。详见 [执行报告](EXECUTION-REPORT.md) 和 [验证报告](VALIDATION.md)。
+[Smooth Option Switcher 浏览器记录](projects/smooth-option-switcher/references/browser-checks.md)包含参考页快速切换的已知问题。可直接打开[独立中文示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)。其余十个上游项目（含四个早期应用、[Lilt 框架](projects/lilt/README.md)、[Uiverse Galaxy](projects/uiverse-galaxy/README.md)、[UI Moments](projects/ui-moments/README.md)、[Ghost Downloader 3](projects/ghost-downloader-3/README.md)、[CyIME](projects/cyime/README.md) 与 [Token Monitor](projects/token-monitor/README.md)）均保持上游 `runtime_verified=false`，仅独立 Web HTML 演示通过浏览器交互核验。Node 数值测试未测量视觉效果或设备性能。详见 [执行报告](EXECUTION-REPORT.md) 和 [验证报告](VALIDATION.md)。
 
 ## 资料层次与可信度
 
@@ -47,7 +54,7 @@ tokens.json保留CSS变量表达式及静态别名替换，不伪称浏览器com
 
 数据作者入口是tools/author.py；tools/build.py只写本知识库，绝不执行上游构建/安装。修改生成文档前先修改作者数据，避免下次重建覆盖手工改动。新增资源的来源与状态在结构化文件中保存。更新版本按 [维护流程](MAINTENANCE.md)。
 
-DroidDeck、Smooth Option Switcher 和 Lilt 分别在 tools/author_droiddeck.py、tools/author_switcher.py 和 tools/author_lilt.py 维护，由 author.py 统一调用。各项目共享生成器，不共享原始设计规则。
+DroidDeck、Smooth Option Switcher、Lilt、Uiverse Galaxy、UI Moments、Ghost Downloader 3、CyIME 与 Token Monitor 分别在 `tools/author_droiddeck.py`、`tools/author_switcher.py`、`tools/author_lilt.py`、`tools/author_uiverse_galaxy.py`、`tools/author_ui_moments.py`、`tools/author_ghost_downloader.py`、`tools/author_cyime.py` 与 `tools/author_token_monitor.py` 维护，由 `author.py` 统一调用。各项目共享生成器，不共享原始设计规则。
 
 ```powershell
 python design-knowledge-base/tools/author.py

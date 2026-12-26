@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "id": "token-monitor.animation.live-rate-sparkline-morph",
+  "name": "实时 Token 速率单调保形 SVG 路径插值与脉冲点",
+  "project": "token-monitor",
+  "category": "chart-progress",
+  "effect": "新实时速率采样到达时，折线与填充面积按单调保形三次贝塞尔在 500ms 内平滑左移推演，过期前缀点在到期时刻折叠收束，终点圆点同步升降并伴随 480ms 放大脉冲（2.3→3.55px），页脚闪电图标同步 620ms 轻弹发光。",
+  "applicable": "紧凑尺寸实时 Sparkline、吞吐率/CPU/延迟波形卡片。",
+  "not_applicable": "包含数百采样点的大面积多序列折线图。",
+  "trigger": "同源同模式（`speed`/`burn`）下新时间戳采样到达实时速率卡片，或页脚按钮加 `.is-fresh`。",
+  "start_state": {
+    "vertices": "live interpolated current curve + expiring prefix points",
+    "dot_radius_px": 2.3,
+    "footer_flash_scale": 0.86
+  },
+  "end_state": {
+    "vertices": "re-mapped monotone cubic Bezier path",
+    "dot_peak_radius_px": 3.55,
+    "footer_flash_peak_scale": 1.13
+  },
+  "timing": {
+    "duration_ms": {
+      "path_morph": 500,
+      "dot_pulse": 480,
+      "dot_idle_fade": 450,
+      "footer_flash": 620
+    },
+    "delay_ms": null,
+    "easing": {
+      "path_morph": null,
+      "dot_pulse": "ease-in-out",
+      "dot_idle_fade": "ease-out",
+      "footer_flash": "cubic-bezier(0.22, 1, 0.36, 1)"
+    },
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "min_span_ms": 60000,
+    "bezier_handle_inset_ratio": 0.14,
+    "dot_base_radius_px": 2.3,
+    "dot_peak_radius_px": 3.55,
+    "dot_peak_opacity": 0.78,
+    "dot_peak_offset": 0.38,
+    "idle_fill_opacity": 0.55
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": [
+    "按相邻斜率同号取小值、峰谷归零生成保形手柄（inset = dx * 0.14）",
+    "为滑出时间窗的前缀点在原到期时刻插入中间帧并折叠到邻点，保持 SVG C 指令数恒定",
+    "WAAPI 同步插值 d: path(...)（500ms）与终点脉冲（480ms），页脚闪电 620ms 柔光提示"
+  ],
+  "synchronization": "通过对齐 SVG 路径指令数，使浏览器原生 WAAPI 能直接平滑插值 `d: path(...)`；`path_morph` 未向 WAAPI 显式传入 `easing`，依规范保持 `null` 不凭空改写。",
+  "interruption": "新采样在 500ms 过渡中途到达时，`displayedVertices()` 按 `line.currentTime` 线性插值重构当前肉眼可见曲线作为新起点，并递减过期点剩余寿命，彻底消除回弹跳帧。",
+  "gesture": null,
+  "accessibility": "减动开启时传 `animate = false` 直接 `setAttribute(\"d\", ...)` 并标 `data-rate-motion=\"off\"`；SVG 含 `<desc>` 读屏描述。",
+  "dependencies": [
+    "Electron 45.8.2",
+    "Node >=22.22.0",
+    "Vanilla HTML/CSS/JS (zero UI framework)",
+    "Web Animations API",
+    "CSS Popover & Anchor Positioning",
+    "Canvas 2D & SVG Filters",
+    "koffi FFI (macOS Liquid Glass / Win32)",
+    "Windows Direct2D HostBackdrop (C#/.NET)"
+  ],
+  "sources": [
+    {
+      "path": "src/electron/renderer/liveRateCard.js",
+      "symbol": "MIN_SPAN_MS",
+      "line": 56,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "52c733919310c109cc442ce1a3705981d83455843bafa27d1c0db6c2b7bf358c",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/liveRateCard.js#L56"
+    },
+    {
+      "path": "src/electron/renderer/liveRateCard.js",
+      "symbol": "TRANSITION_MS",
+      "line": 57,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "52c733919310c109cc442ce1a3705981d83455843bafa27d1c0db6c2b7bf358c",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/liveRateCard.js#L57"
+    },
+    {
+      "path": "src/electron/renderer/liveRateCard.js",
+      "symbol": "dot pulse peak",
+      "line": 138,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "52c733919310c109cc442ce1a3705981d83455843bafa27d1c0db6c2b7bf358c",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/liveRateCard.js#L138"
+    },
+    {
+      "path": "src/electron/renderer/liveRateCard.js",
+      "symbol": "dot pulse timing",
+      "line": 140,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "52c733919310c109cc442ce1a3705981d83455843bafa27d1c0db6c2b7bf358c",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/liveRateCard.js#L140"
+    },
+    {
+      "path": "src/electron/renderer/liveRateCard.js",
+      "symbol": "bezier inset",
+      "line": 184,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "52c733919310c109cc442ce1a3705981d83455843bafa27d1c0db6c2b7bf358c",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/liveRateCard.js#L184"
+    },
+    {
+      "path": "src/electron/renderer/styles.css",
+      "symbol": "live-token-rate-flash",
+      "line": 8206,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "ab5473e8de22578badb248f7d66be65ce16964dc9a826fe7a9e5ce182ba421b6",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/styles.css#L8206"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "WAAPI 省去每帧脚本拼串，但 SVG `d` 属性插值仍触发矢量重绘；因画布仅 `144×52px` 面积极小推测开销轻微，需实机核查。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "9916",
+  "display_name": "实时 Token 速率单调保形 SVG 路径插值与脉冲点（9916）",
+  "example_paths": [
+    "projects/token-monitor/components/live-token-rate-card/examples/demo.html"
+  ],
+  "related_resources": [
+    "token-monitor.component.live-token-rate-card",
+    "token-monitor.example.component-live-token-rate-card"
+  ],
+  "preview_path": "projects/token-monitor/components/live-token-rate-card/examples/demo.html"
+}

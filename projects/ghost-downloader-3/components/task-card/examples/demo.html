@@ -1,0 +1,166 @@
+<!doctype html>
+<!-- original-reimplementation · ghost-downloader-3.component.task-card · https://github.com/XiaoYouChR/Ghost-Downloader-3 17b7576163af86ffad8d98210b7c6e95df344d3d · upstream GPL-3.0
+     Independent web behavior study. See ../../../LICENSE-NOTES.md and example.json. -->
+<html lang="zh-CN" class="ghost-downloader-3">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TaskCard 任务卡片与多选工作台（9101） · Ghost Downloader 3</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#f5f6f8;--card:white;--ink:#19191c;--muted:#686b72;--line:#dedfe4;--soft:#f3f4f6;--accent:#146840;--wash:#e4f5eb;--act:#19191c;--on:white;--round:15px;--shadow:0 12px 42px #2630490a,0 2px 6px #26304906}
+.cherry-studio-app{--bg:#f5f5f5;--round:23px;--accent:#087244;--soft:#f8f8f8;--wash:#e7f7ee}
+.mihon{--bg:#f1f3fb;--card:#fefbff;--ink:#1b1b1f;--muted:#44464f;--line:#d9dce9;--soft:#f3edf7;--wash:#d9e2ff;--accent:#0058ca;--act:#0058ca;--round:26px}
+.droiddeck{color-scheme:dark;--bg:#0a0b0d;--ink:#f2f4f7;--card:#121417;--line:#30353d;--muted:#9aa3af;--soft:#1a1d22;--accent:#52b5ff;--wash:#163249;--act:linear-gradient(120deg,#1a9fff,#1487db);--on:#03111f;--round:18px;--shadow:0 24px 64px #0003}
+.uiverse-galaxy{--accent:#5b21b6;--wash:#ede9fe;--round:14px}
+.ui-moments{--bg:#fafafa;--card:#ffffff;--ink:#09090b;--muted:#71717a;--line:#e4e4e7;--soft:#f4f4f5;--accent:#18181b;--wash:#f4f4f5;--act:#18181b;--on:#ffffff;--round:12px}
+.ghost-downloader-3{--bg:#f3f3f3;--card:#ffffff;--ink:#1a1a1a;--muted:#5c5c5c;--line:#e0e0e0;--soft:#ececec;--accent:#0067c0;--wash:#e5f1fb;--act:#0067c0;--on:#ffffff;--round:10px}
+.cyime{--bg:#f2f5fa;--card:#ffffff;--ink:#18202c;--muted:#5b6778;--line:#d8e1ec;--soft:#eaf0f8;--accent:#2563eb;--wash:#e0ecff;--act:#2563eb;--on:#ffffff;--round:16px}
+.token-monitor{--bg:#f3f5f8;--card:#ffffff;--ink:#1f1e1c;--muted:#54524e;--line:#d9dde3;--soft:#eceff3;--accent:#18794e;--wash:#e3f4ec;--act:#24292f;--on:#ffffff;--round:14px}
+body{margin:0;font:14px/1.55 "Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+main{width:min(100% - 40px,840px);margin:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-block:36px}
+header,.row,.tools,.actions{display:flex;align-items:center;gap:12px}
+header,.row{justify-content:space-between}
+header{margin-bottom:22px}
+header>div{min-width:0}
+.brand{display:flex;align-items:center;gap:8px;color:var(--accent);font-size:12px;font-weight:650;letter-spacing:.03em}
+.brand:before,#status:before{content:"";display:inline-block;width:8px;height:8px;background:currentColor;border-radius:50%;flex:none}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(22px,4vw,30px);line-height:1.27;margin:8px 0;font-weight:660;letter-spacing:-.03em;overflow-wrap:anywhere}
+h2{font-size:20px;letter-spacing:-.02em}h3{font-size:16px}
+p,small,.muted,summary{color:var(--muted)}small{font-size:12px}strong,b{font-weight:650}
+button,select,input{font:inherit;color:inherit;max-width:100%}
+button,select{cursor:pointer;min-height:36px;display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:7px 13px;font-weight:550;line-height:1.4}
+button:hover:enabled{background:var(--soft)}
+button:disabled,input:disabled{cursor:default;opacity:.4}
+button.action{color:var(--on);background:var(--act);border:0}
+button.action:hover:enabled{background:var(--act);filter:brightness(1.09)}
+button.ghost{background:transparent;border-color:transparent}
+button[aria-pressed=true],button[aria-selected=true]{color:var(--accent);border-color:transparent;background:var(--wash)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+input[type=range],input[type=checkbox],input[type=radio]{accent-color:var(--accent);cursor:pointer}
+input[type=range]{width:min(180px,100%);min-width:60px;flex:1}
+input[type=text],input[type=search]{border:1px solid var(--line);border-radius:9px;padding:9px 12px;background:var(--card);min-width:0}
+label{display:inline-flex;align-items:center;gap:6px}
+.tools,.actions{flex-wrap:wrap;gap:10px}.tools{justify-content:center;margin-top:20px}.actions{justify-content:flex-end}
+.stage{display:grid;place-items:center;min-height:clamp(315px,52svh,560px);padding:24px;isolation:isolate;border-radius:24px;border:1px solid var(--line);background:radial-gradient(color-mix(in srgb,var(--muted) 19%,transparent) .8px,transparent 1px) 0 0/17px 17px}
+.stage>*{min-width:0}.card,dialog{background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:var(--round);width:min(100%,440px);padding:24px;color:var(--ink)}
+dialog{max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);overscroll-behavior:contain}
+dialog::backdrop{background:#0007}
+.card>p,dialog p{margin:6px 0 20px}
+.stack{display:grid;gap:12px}
+.tag{background:var(--wash);color:var(--accent);font-weight:600;font-size:12px;padding:4px 9px;border-radius:7px}
+#reset{align-self:flex-start;flex:none;font-size:13px;background:transparent;padding:6px 10px}
+#status{margin:20px auto 0;color:var(--muted);display:flex;align-items:center;gap:8px;font-size:13px;font-variant-numeric:tabular-nums;min-height:21px}
+#status:before{color:var(--accent);width:6px;height:6px}
+details{border-top:1px solid var(--line);margin-top:24px;padding-top:12px;font-size:12px;overflow-wrap:anywhere}
+summary{cursor:pointer}details p{margin-top:8px}details a{color:var(--accent)}[hidden]{display:none!important}
+svg{flex:none;vertical-align:middle}
+.spin{width:16px;height:16px;border-radius:50%;border:2px solid currentColor;border-right-color:transparent;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:550px){main{width:calc(100% - 24px);padding-block:18px}.stage{padding:12px}.card{padding:16px}header{gap:6px}header p{font-size:13px}.tools{gap:8px}.row{gap:8px}}
+.gd-stage{display:flex;flex-direction:column;gap:12px;align-items:stretch;justify-content:center;position:relative}
+        .gd-list{display:grid;gap:8px;width:100%}
+        .t-card{position:relative;min-height:60px;padding:8px 12px 12px;border-radius:8px;background:var(--card);border:1px solid var(--line);display:flex;align-items:center;gap:10px;cursor:pointer;overflow:hidden}
+        .t-card.sel{border-color:#0067c0;box-shadow:inset 0 0 0 1px #0067c0;background:#0067c00c}
+        .t-chk{width:18px;height:18px;flex:none}
+        .t-ico{width:34px;height:34px;border-radius:7px;background:#e6f0fb;color:#0067c0;display:grid;place-items:center;font-weight:700;font-size:12px;flex:none}
+        .t-meta{min-width:0;flex:1;display:grid;gap:2px}
+        .t-name{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;justify-self:start;background:none;border:0;min-height:0;padding:0;cursor:pointer}
+        .t-name.done:hover{text-decoration:underline;color:#0067c0}
+        .t-info{font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;justify-self:start;background:none;border:0;min-height:0;padding:0;font-weight:400}
+        .t-acts{display:flex;gap:6px;flex:none}
+        .t-acts button{width:32px;height:32px;min-height:0;padding:0;border-radius:6px;position:relative}
+        .t-bar{position:absolute;left:4px;right:4px;bottom:2px;height:4px;border-radius:2px;background:#0067c0;transform-origin:left}
+        .t-bar.paused{background:#9d5d00}
+        .ring-svg{width:16px;height:16px}
+        .gd-cmd{align-self:center;display:flex;align-items:center;gap:10px;padding:7px 14px;border-radius:10px;background:var(--card);border:1px solid var(--line);box-shadow:0 8px 28px #0002;font-size:13px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<main>
+<header><div><div class="brand">Ghost Downloader 3</div><h1>TaskCard 任务卡片与多选工作台（9101）</h1><p>点击不同区域体验分热区语义（点已完成文件名打开、点详情行看信息、点空白选中）；支持 Shift 范围选与校验进度环。</p></div>
+<button id="reset" title="重置演示"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6 M3 10a9 9 0 1 1 2 8"/></svg>重置</button></header>
+<div class="stage gd-stage">
+          <div id="list" class="gd-list"></div>
+          <div id="bar" class="gd-cmd" hidden>
+            <span id="sel-cnt">已选 0 项</span>
+            <button id="bulk-pause" type="button">暂停所选</button>
+            <button id="bulk-clear" type="button">取消多选</button>
+          </div>
+        </div>
+        <div class="tools">
+          <button id="multi">切换多选模式</button>
+          <button id="verify">切换首项校验环</button>
+        </div>
+<output role="status" id="status" aria-live="polite"></output>
+<details><summary>独立 Web 演示 · 实现差异与来源</summary>
+<p>独立 Web 复现 app/view/cards/task_cards.py 与 task_page.py 的 60 px 卡片、多态按钮、16 px 内嵌校验环与悬浮命令栏；不含真实文件 I/O、Shell COM 拖拽与虚拟回收内存释放。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 GPL-3.0。</p>
+<p><a href="https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/cards/task_cards.py#L153" target="_blank" rel="noopener">ghost-downloader-3.component.task-card · 17b7576163af ↗</a></p></details>
+</main>
+<script>
+'use strict';
+const $=selector=>document.querySelector(selector);
+const all=selector=>Array.from(document.querySelectorAll(selector));
+const say=text=>$('#status').textContent=text;
+const clamp=(n,a,b)=>Math.max(a,Math.min(n,b));
+const motion=matchMedia('(prefers-reduced-motion: reduce)');
+const ms=n=>motion.matches?0:n;
+$('#reset').onclick=()=>location.replace(location.href);
+function backdrop(dialog,close){
+  dialog.addEventListener('cancel',e=>{e.preventDefault();close()});
+  dialog.addEventListener('click',e=>{
+    const b=dialog.getBoundingClientRect();
+    if(e.target===dialog&&(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom))close();
+  });
+}
+function drag(el,start,move,end){
+  let pointer;
+  el.style.touchAction='none';
+  el.addEventListener('pointerdown',e=>{
+    if(e.button!==0||pointer!==undefined)return;
+    pointer=e.pointerId;el.setPointerCapture(pointer);start(e);
+  });
+  el.addEventListener('pointermove',e=>{if(e.pointerId===pointer)move(e)});
+  for(const event of ['pointerup','pointercancel','lostpointercapture'])
+    el.addEventListener(event,e=>{if(e.pointerId===pointer){pointer=undefined;end(e,event!=='pointerup')}});
+}
+const tasks=[
+          {id:'1',name:'Ghost-Downloader-4.7.1.zip',ext:'ZIP',status:'running',pct:64,info:'48.20 MB/s · 剩余 12s · 124.50 MB',verifying:false},
+          {id:'2',name:'Ubuntu-24.04-desktop.iso',ext:'ISO',status:'paused',pct:38,info:'已暂停 · 2.15 GB / 5.60 GB',verifying:false},
+          {id:'3',name:'Design-Spec-Archive.pdf',ext:'PDF',status:'done',pct:100,info:'已完成 · 18.40 MB · 点击文件名打开',verifying:false},
+        ];
+        const sel=new Set();let multi=false,anchor=0;
+        function render(){
+          const list=$('#list');list.replaceChildren();
+          tasks.forEach((t,idx)=>{
+            const card=document.createElement('div');card.className='t-card'+(sel.has(t.id)?' sel':'');
+            card.innerHTML=`${multi?`<input class="t-chk" type="checkbox" ${sel.has(t.id)?'checked':''} aria-label="选择 ${t.name}">`:''}<div class="t-ico">${t.ext}</div><div class="t-meta"><button class="t-name ${t.status==='done'?'done':''}" type="button">${t.name}</button><button class="t-info" type="button">${t.verifying?'校验 SHA-256 中 · 72%':t.info}</button></div><div class="t-acts"><button class="act-main" type="button" title="${t.status==='running'?'暂停':t.status==='paused'?'继续':'打开文件'}">${t.status==='running'?'❚❚':t.status==='paused'?'▶':'↗'}</button><button class="act-chk" type="button" title="${t.verifying?'取消校验':'校验文件'}">${t.verifying?'<svg class="ring-svg" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8" fill="none" stroke="#ccc" stroke-width="2"/><circle cx="10" cy="10" r="8" fill="none" stroke="#0067c0" stroke-width="2" stroke-dasharray="36 50" transform="rotate(-90 10 10)"/><rect x="7" y="7" width="6" height="6" rx="1.5" fill="#0067c0"/></svg>':'✓'}</button></div>${t.status!=='done'?`<i class="t-bar ${t.status==='paused'?'paused':''}" style="transform:scaleX(${t.pct/100})"></i>`:''}`;
+            card.onclick=e=>{
+              if(e.target.closest('.t-acts'))return;
+              if(e.target.closest('.t-name')&&t.status==='done'){say('点击已完成文件名 · 打开 '+t.name);return}
+              if(e.target.closest('.t-info')){say('点击信息行 · 打开详情抽屉（'+t.name+'）');return}
+              multi=true;
+              if(e.shiftKey){const [a,b]=[Math.min(anchor,idx),Math.max(anchor,idx)];for(let i=a;i<=b;i++)sel.add(tasks[i].id)}
+              else{if(sel.has(t.id))sel.delete(t.id);else sel.add(t.id);anchor=idx}
+              render();say('已选 '+sel.size+' 项（Shift+点击支持范围选择）');
+            };
+            card.querySelector('.act-main').onclick=e=>{
+              e.stopPropagation();
+              if(t.status==='done'){say('打开已完成文件 · '+t.name);return}
+              t.status=t.status==='running'?'paused':'running';
+              t.info=t.status==='running'?'48.20 MB/s · 运行中':'已暂停 · 断点已保留';
+              render();say(t.name+' · '+(t.status==='running'?'继续下载':'已暂停'));
+            };
+            card.querySelector('.act-chk').onclick=e=>{
+              e.stopPropagation();t.verifying=!t.verifying;render();
+              say(t.name+(t.verifying?' · 校验中（16 px 内嵌进度环）':' · 已取消校验'));
+            };
+            list.append(card);
+          });
+          $('#bar').hidden=sel.size===0;$('#sel-cnt').textContent='已选 '+sel.size+' 项';
+        }
+        $('#multi').onclick=()=>{multi=!multi;if(!multi)sel.clear();render();say(multi?'多选模式已开启':'已退出多选模式')};
+        $('#verify').onclick=()=>{tasks[0].verifying=!tasks[0].verifying;render();say(tasks[0].verifying?'首项开启 16 px 校验环':'首项关闭校验环')};
+        $('#bulk-pause').onclick=()=>{tasks.forEach(t=>{if(sel.has(t.id)&&t.status==='running'){t.status='paused';t.info='已批量暂停'}});render();say('已暂停所选任务')};
+        $('#bulk-clear').onclick=()=>{sel.clear();multi=false;render();say('已清空多选')};
+        render();say('定高 60 px 卡片 · 支持分热区点击与 Shift 多选');
+</script>
+</html>

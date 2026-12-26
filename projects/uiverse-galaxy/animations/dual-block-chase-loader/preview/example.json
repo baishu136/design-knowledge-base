@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "project": "uiverse-galaxy",
+  "animation_id": "uiverse-galaxy.animation.dual-block-chase-loader",
+  "id": "uiverse-galaxy.example.motion-dual-block-chase-loader",
+  "name": "双色块对角追逐四象限加载器（7617）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "upstream_license": "MIT",
+  "scope": "暂停或继续 2.4 s 双色块对角追逐循环，观察每象限 600 ms 末端的过冲弹停。",
+  "differences": "独立 Web 重写。保留 loaders/satyamchaudharydev_afraid-horse-51.html 的 30 px 尺寸、#005bba/#fed500 配色、2.4 s 周期与 cubic-bezier(0,0,0.24,1.21)；补全 role=\"status\" 与减动暂停。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 暂停保持与恢复 2.4 s 对角追逐",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "loaders/satyamchaudharydev_afraid-horse-51.html",
+      "symbol": ".spinner --size",
+      "line": 6,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "476c4c9ed3e1d3295c5fdd0f476f1ee0f2391022a0b5a5f7a6f38ec2b0f0623c",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/satyamchaudharydev_afraid-horse-51.html#L6"
+    },
+    {
+      "path": "loaders/satyamchaudharydev_afraid-horse-51.html",
+      "symbol": ".spinner custom properties",
+      "line": 7,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "476c4c9ed3e1d3295c5fdd0f476f1ee0f2391022a0b5a5f7a6f38ec2b0f0623c",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/satyamchaudharydev_afraid-horse-51.html#L7"
+    },
+    {
+      "path": "loaders/satyamchaudharydev_afraid-horse-51.html",
+      "symbol": ".spinner::before up animation",
+      "line": 22,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "476c4c9ed3e1d3295c5fdd0f476f1ee0f2391022a0b5a5f7a6f38ec2b0f0623c",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/satyamchaudharydev_afraid-horse-51.html#L22"
+    },
+    {
+      "path": "loaders/satyamchaudharydev_afraid-horse-51.html",
+      "symbol": ".spinner::after down animation",
+      "line": 31,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "476c4c9ed3e1d3295c5fdd0f476f1ee0f2391022a0b5a5f7a6f38ec2b0f0623c",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/satyamchaudharydev_afraid-horse-51.html#L31"
+    },
+    {
+      "path": "loaders/satyamchaudharydev_afraid-horse-51.html",
+      "symbol": "@keyframes down",
+      "line": 34,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "476c4c9ed3e1d3295c5fdd0f476f1ee0f2391022a0b5a5f7a6f38ec2b0f0623c",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/satyamchaudharydev_afraid-horse-51.html#L34"
+    },
+    {
+      "path": "loaders/satyamchaudharydev_afraid-horse-51.html",
+      "symbol": "@keyframes up",
+      "line": 52,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "476c4c9ed3e1d3295c5fdd0f476f1ee0f2391022a0b5a5f7a6f38ec2b0f0623c",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/satyamchaudharydev_afraid-horse-51.html#L52"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "project": "uiverse-galaxy",
+  "component_id": "uiverse-galaxy.component.svg-ripple-checkbox",
+  "id": "uiverse-galaxy.example.component-svg-ripple-checkbox",
+  "name": "SVG 描边涟漪复选框 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "upstream_repository": "https://github.com/uiverse-io/galaxy",
+  "upstream_license": "MIT",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "Checkboxes/Shoh2008_perfect-mouse-3.html",
+      "symbol": ".checkbox-wrapper-33 tokens",
+      "line": 18,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "48b31be9153dd861b2cafee839998a10c77db6072278409d212a60efbea702b6",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Checkboxes/Shoh2008_perfect-mouse-3.html#L18"
+    },
+    {
+      "path": "Checkboxes/Shoh2008_perfect-mouse-3.html",
+      "symbol": "--e-out",
+      "line": 24,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "48b31be9153dd861b2cafee839998a10c77db6072278409d212a60efbea702b6",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Checkboxes/Shoh2008_perfect-mouse-3.html#L24"
+    },
+    {
+      "path": "Checkboxes/Shoh2008_perfect-mouse-3.html",
+      "symbol": ".visuallyhidden",
+      "line": 29,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "48b31be9153dd861b2cafee839998a10c77db6072278409d212a60efbea702b6",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Checkboxes/Shoh2008_perfect-mouse-3.html#L29"
+    },
+    {
+      "path": "Checkboxes/Shoh2008_perfect-mouse-3.html",
+      "symbol": ".icon-checkbox path",
+      "line": 91,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "48b31be9153dd861b2cafee839998a10c77db6072278409d212a60efbea702b6",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Checkboxes/Shoh2008_perfect-mouse-3.html#L91"
+    },
+    {
+      "path": "Checkboxes/Shoh2008_perfect-mouse-3.html",
+      "symbol": "checked ripple trigger",
+      "line": 99,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "48b31be9153dd861b2cafee839998a10c77db6072278409d212a60efbea702b6",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Checkboxes/Shoh2008_perfect-mouse-3.html#L99"
+    },
+    {
+      "path": "Checkboxes/Shoh2008_perfect-mouse-3.html",
+      "symbol": "checked stroke draw",
+      "line": 106,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "48b31be9153dd861b2cafee839998a10c77db6072278409d212a60efbea702b6",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Checkboxes/Shoh2008_perfect-mouse-3.html#L106"
+    },
+    {
+      "path": "Checkboxes/Shoh2008_perfect-mouse-3.html",
+      "symbol": ":focus ring",
+      "line": 110,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "48b31be9153dd861b2cafee839998a10c77db6072278409d212a60efbea702b6",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Checkboxes/Shoh2008_perfect-mouse-3.html#L110"
+    },
+    {
+      "path": "Checkboxes/Shoh2008_perfect-mouse-3.html",
+      "symbol": "@keyframes ripple-33",
+      "line": 125,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "48b31be9153dd861b2cafee839998a10c77db6072278409d212a60efbea702b6",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Checkboxes/Shoh2008_perfect-mouse-3.html#L125"
+    }
+  ],
+  "scope": "勾选观察 400 ms 路径描边与波纹扩散；取消勾选对比 200 ms 快速擦除。支持 Tab 与空格。",
+  "differences": "隔离重写自 Checkboxes/Shoh2008_perfect-mouse-3.html。保留其 .visuallyhidden 键盘可达结构、400/200 ms 非对称描边与 #5F11E8 变量；将 :focus 细化为 :focus-visible 并允许切换安全波纹幅度。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。点击与空格勾选、波纹模式切换与禁用",
+  "runtime_evidence": "component-validation.json"
+}

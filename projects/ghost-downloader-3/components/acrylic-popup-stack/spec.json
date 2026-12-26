@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "id": "ghost-downloader-3.component.acrylic-popup-stack",
+  "name": "PopupStack 桌面亚克力堆叠弹窗",
+  "project": "ghost-downloader-3",
+  "purpose": "在主窗隐藏于后台时以不抢焦的右下角亚克力卡片呈现下载完成通知、交互请求与独立任务进度。",
+  "structure": "Popup 基类（无边框不获焦顶层窗 + 悬停显露头按钮）派生 NotificationPopup 与 TaskPopup（带 Win 独立 AppUserModelID 与任务栏进度），由 PopupStack 配合 DoNotDisturb 与 1s 限频音效统一排队。",
+  "parameters": "宽 364px、内距 16px、屏边距 12px、间距 8px、圆角 8px；通知默认 5s；最多同时 3 张任务卡；动效 333/167/250ms；Win11 Accent Acrylic \"20202030\"/\"FFFFFF30\"。",
+  "states": "悬停显示头按钮并暂停倒计时；水平右滑跟手（>width/3 关闭、>4px 回弹、<=4px 视作点击）；任务完成原地无缝替换为完成通知；勿扰态暂存待释放。",
+  "api": "PopupStack.add(popup, replacing=None)、close(id)；输出 clicked/dismissed/exited/layoutChanged。",
+  "behavior": "声明 WindowDoesNotAcceptFocus 绝不抢焦；长驻任务卡沉底、短时通知叠顶并在溢顶时优先淘汰旧短时通知；Win 读系统动画开关跳过动画。",
+  "migration": "Win11 非激活亚克力浮窗需在客户区铺 alpha=1 防鼠标穿透；长驻交互卡与瞬时通知须分优先级排队。",
+  "minimal_usage": "stack = PopupStack(dnd, sound.play); stack.add(NotificationPopup(item))",
+  "not_applicable": "macOS 与 Wayland/XWayland（系统限制客户端绝对定位，须降级原生通知）。",
+  "sources": [
+    {
+      "path": "app/platform/desktop_notification.py",
+      "symbol": "Popup.WIDTH",
+      "line": 41,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "d9f18172e0420f0d22772395050de24eecb36ac0f3ceb0da06a98cf2b7eb41df",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/desktop_notification.py#L41"
+    },
+    {
+      "path": "app/platform/desktop_notification.py",
+      "symbol": "Popup swipe threshold",
+      "line": 643,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "d9f18172e0420f0d22772395050de24eecb36ac0f3ceb0da06a98cf2b7eb41df",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/desktop_notification.py#L643"
+    },
+    {
+      "path": "app/view/shell/task_popup.py",
+      "symbol": "TaskPopup",
+      "line": 26,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "643350676366dded28811d565fac330bd6b83d0de56a67c9dc504c5a67c54b98",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/shell/task_popup.py#L26"
+    },
+    {
+      "path": "app/view/shell/notifier.py",
+      "symbol": "MAX_SHOWN_TASK_POPUPS",
+      "line": 21,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "f47dac1ff03fe536ea1067fcbdc6aa4f5e9c8a747f4358881883252fb1b8322b",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/shell/notifier.py#L21"
+    },
+    {
+      "path": "app/platform/taskbar.py",
+      "symbol": "addTaskbarButton",
+      "line": 90,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "034ab9533814b028a8dddcc6c9eecbe68a87da64e496c35343a409bf9090ae9a",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/taskbar.py#L90"
+    }
+  ],
+  "related_resources": [
+    "ghost-downloader-3.animation.popup-slide-stack",
+    "ghost-downloader-3.example.component-acrylic-popup-stack"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Python >=3.13",
+    "PySide6 ~=6.10.3",
+    "pyside6-fluent-widgets 1.11.3.6 (soft fork)",
+    "pysidesix-frameless-window 0.8.2",
+    "Win32 DWM / PyObjC / KWin Shadow"
+  ],
+  "license": "GPL-3.0",
+  "code": "9103",
+  "display_name": "PopupStack 桌面亚克力堆叠弹窗（9103）",
+  "example_paths": [
+    "projects/ghost-downloader-3/components/acrylic-popup-stack/examples/demo.html"
+  ],
+  "preview_path": "projects/ghost-downloader-3/components/acrylic-popup-stack/examples/demo.html"
+}

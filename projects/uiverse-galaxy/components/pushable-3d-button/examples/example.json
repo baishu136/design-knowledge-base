@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "project": "uiverse-galaxy",
+  "component_id": "uiverse-galaxy.component.pushable-3d-button",
+  "id": "uiverse-galaxy.example.component-pushable-3d-button",
+  "name": "3D 立体按压按钮 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "upstream_repository": "https://github.com/uiverse-io/galaxy",
+  "upstream_license": "MIT",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "Buttons/cssbuttons-io_evil-monkey-41.html",
+      "symbol": "button (3D pushable root)",
+      "line": 18,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "6c4f58fb5e289aa88387f0f4f578b4647ed03945d718ca16f061a15c7adb9d96",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/cssbuttons-io_evil-monkey-41.html#L18"
+    },
+    {
+      "path": "Buttons/cssbuttons-io_evil-monkey-41.html",
+      "symbol": ".shadow",
+      "line": 28,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "6c4f58fb5e289aa88387f0f4f578b4647ed03945d718ca16f061a15c7adb9d96",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/cssbuttons-io_evil-monkey-41.html#L28"
+    },
+    {
+      "path": "Buttons/cssbuttons-io_evil-monkey-41.html",
+      "symbol": ".edge",
+      "line": 45,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "6c4f58fb5e289aa88387f0f4f578b4647ed03945d718ca16f061a15c7adb9d96",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/cssbuttons-io_evil-monkey-41.html#L45"
+    },
+    {
+      "path": "Buttons/cssbuttons-io_evil-monkey-41.html",
+      "symbol": ".front",
+      "line": 59,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "6c4f58fb5e289aa88387f0f4f578b4647ed03945d718ca16f061a15c7adb9d96",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/cssbuttons-io_evil-monkey-41.html#L59"
+    },
+    {
+      "path": "Buttons/cssbuttons-io_evil-monkey-41.html",
+      "symbol": "button:hover .front",
+      "line": 72,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "6c4f58fb5e289aa88387f0f4f578b4647ed03945d718ca16f061a15c7adb9d96",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/cssbuttons-io_evil-monkey-41.html#L72"
+    },
+    {
+      "path": "Buttons/cssbuttons-io_evil-monkey-41.html",
+      "symbol": "button:active .front",
+      "line": 79,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "6c4f58fb5e289aa88387f0f4f578b4647ed03945d718ca16f061a15c7adb9d96",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/cssbuttons-io_evil-monkey-41.html#L79"
+    },
+    {
+      "path": "Buttons/cssbuttons-io_evil-monkey-41.html",
+      "symbol": "button:focus:not(:focus-visible)",
+      "line": 95,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "6c4f58fb5e289aa88387f0f4f578b4647ed03945d718ca16f061a15c7adb9d96",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/cssbuttons-io_evil-monkey-41.html#L95"
+    }
+  ],
+  "scope": "悬停观察顶面弹性预抬，按下体验 34 ms 瞬时下陷与 600 ms 柔缓回弹。可用空格键操作。",
+  "differences": "隔离重写，移除原片段顶层裸标签 button 选择器污染，补全禁用压平态与 prefers-reduced-motion 降级。三段时长与贝塞尔参数取自 Buttons/cssbuttons-io_evil-monkey-41.html。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。按压计数、悬停-按压-回弹模拟、色相切换与禁用压平",
+  "runtime_evidence": "component-validation.json"
+}

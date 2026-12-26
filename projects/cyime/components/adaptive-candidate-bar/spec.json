@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "id": "cyime.component.adaptive-candidate-bar",
+  "name": "CandidateBar 自适应候选栏与可重排工具栏",
+  "project": "cyime",
+  "purpose": "键盘顶栏统一承接空闲快捷工具栏/剪贴板预览，以及输入态候选词列表、拉动展开与长按拖选改局部。",
+  "structure": "ScaledCandidateBar 调控密度 → 左取消槽 + 中弹性区（Idle 态 ReorderableToolbar / 输入态 PullToExpandCandidates 包裹高摩擦 LazyRow）+ 右展开/收起槽。",
+  "parameters": "基准高 44dp（大屏 1.25x，候选字 >22sp 等比撑高至最高 88dp）；工具栏最小槽 36dp、日常长按 2000ms 换位、边缘 24dp 每 30ms 滚 ±8px；双向拉动阈值默认 48dp（阻尼 0.5x）。",
+  "states": "Idle（工具栏/自动填充/验证码）、Composing、AssociationOnly、候选页展开态、长句局部拖选态、工具栏拖动排序态。",
+  "api": "输入 state/page/candidatePageExpanded/toolbarActions/visuals/callbacks；工具栏排序通过 onReorder 映射回全量偏好表。",
+  "behavior": "状态切换采用 0.7→1.0 单层高位淡入（120ms）不吞连点；玻璃态自动加厚底条并叠 GlassTextHalo 达标 4.5:1。",
+  "migration": "候选栏切态不做双层交叉淡出防吞点击；用自绘位移橡皮筋且按下暂停回弹防点偏；工具栏可见序与全量配置序分离保留多布局专有槽。",
+  "minimal_usage": "ScaledCandidateBar(scale) { CandidateBar(state, visuals = visuals, callbacks = callbacks) }",
+  "not_applicable": "单行承载多段长文编辑（需切入独立覆盖面板）。",
+  "sources": [
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateBar.kt",
+      "symbol": "CandidateBarVisuals",
+      "line": 158,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "6607ac521c917676bffe4e652aba77ba130987f02371ac9c2525e3f4450fda92",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateBar.kt#L158"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateBarScale.kt",
+      "symbol": "candidateBarScale",
+      "line": 24,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "b53cd1c545891933c4e413fbac0e44683dcc5355a4d1895ee3a5f6b16e175132",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateBarScale.kt#L24"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidatePullGestures.kt",
+      "symbol": "PullToExpandCandidates",
+      "line": 202,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "ab8a67329eba77adfc9b8e19d58d600f383bf002742aeb7644cb3174158281b9",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidatePullGestures.kt#L202"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/ReorderableToolbar.kt",
+      "symbol": "TOOLBAR_REORDER_HOLD_MS",
+      "line": 190,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "9b2526511942a669aafe103de834948f0858c4ef04c93fb9ba4dcb9ad801ced7",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/ReorderableToolbar.kt#L190"
+    }
+  ],
+  "related_resources": [
+    "cyime.animation.candidate-rubberband-and-panel-curtain",
+    "cyime.example.component-adaptive-candidate-bar"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Kotlin 2.4.20",
+    "Jetpack Compose BOM 2026.06.01",
+    "Material3",
+    "AGSL RuntimeShader (API 33+)",
+    "Android Window Blur",
+    "librime JNI",
+    "ONNX Runtime / sherpa-onnx"
+  ],
+  "license": "GPL-3.0",
+  "code": "9503",
+  "display_name": "CandidateBar 自适应候选栏与可重排工具栏（9503）",
+  "example_paths": [
+    "projects/cyime/components/adaptive-candidate-bar/examples/demo.html"
+  ],
+  "preview_path": "projects/cyime/components/adaptive-candidate-bar/examples/demo.html"
+}

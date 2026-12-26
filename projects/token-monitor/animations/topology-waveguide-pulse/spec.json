@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "id": "token-monitor.animation.topology-waveguide-pulse",
+  "name": "仪表盘多设备拓扑波导光束与节点接力扫光",
+  "project": "token-monitor",
+  "category": "chart-progress",
+  "effect": "在 Dashboard 三列设备→聚合中心→工具拓扑图中，偏态钟形多色波导脉冲沿三次贝塞尔连线以 2.9s 周期掠过，抵达端口瞬间与 CSS 端口放大（1.36×）和卡片边框扫光精准接力，随后在 75% 静默期内自动休眠零重绘。",
+  "applicable": "有向数据流图、多设备同步拓扑与 AI Agent 路由监控面板。",
+  "not_applicable": "无方向力导向大图或需高频手势缩放平移的超大规模画布。",
+  "trigger": "Dashboard 拓扑视图在视口内可见且存在活跃数据流边（`edges.length > 0`）。",
+  "start_state": {
+    "local_phase": 0,
+    "fade_in_end": 0.025,
+    "origin": "source port"
+  },
+  "end_state": {
+    "travel_end": 0.22,
+    "beam_end": 0.25,
+    "overshoot_span_ratio": 0.23,
+    "idle_sleep_share": 0.75
+  },
+  "timing": {
+    "duration_ms": 2900,
+    "delay_ms": null,
+    "easing": {
+      "travel": "cubic-bezier(0.32, 0.04, 0.22, 1)",
+      "overshoot_fade": "cubic-bezier(0, 0, 0.58, 1)",
+      "workspace_sweep_css": "cubic-bezier(0.35, 0.05, 0.25, 1)",
+      "port_pulse_css": "ease-in-out"
+    },
+    "spring": null,
+    "repeat": "infinite"
+  },
+  "properties": {
+    "travel_end_phase": 0.22,
+    "fade_in_end_phase": 0.025,
+    "beam_end_phase": 0.25,
+    "overshoot_span_ratio": 0.23,
+    "profile_skew_exp": 0.88,
+    "profile_power": 1.65,
+    "rate_saturation_tps": 160,
+    "length_scale_range": [
+      0.85,
+      1.15
+    ],
+    "energy_scale_range": [
+      0.82,
+      1.12
+    ],
+    "lut_steps": 48,
+    "waveguide_layers": 4
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": [
+    "Canvas 2D 与 CSS 共享 document.timeline.currentTime（2900ms 零漂移同步）",
+    "48 段弧长 LUT + 牛顿迭代贝塞尔，4 层同轴描边替代昂贵 shadowBlur（暗底 lighter / 浅底 source-over）",
+    "lp=0.22 抵达端口交接给 CSS topoPort*/topoSweep*；lp>0.25 清屏并按 msUntilNextWave() 定时休眠"
+  ],
+  "synchronization": "纯 Canvas 2D 弧长参数化波导光束 + CSS `@keyframes` 同源时钟接力；脉冲长度（0.85–1.15×）与能量（0.82–1.12×）按实时 tok/s 经 `smoothstep(0, 160)` 调制；多工具混边采用端点 20% 保色分段避免渐变发灰。",
+  "interruption": "拓扑更新 `update(nextEdges, view)` 立即取消休眠计时、按最新 DPR（上限 3）重设画布并无缝接入新链路；无活跃边或滚出视口立即停帧。",
+  "gesture": null,
+  "accessibility": "`dashboard.css` 在 `data-reduce-motion=\"on\"` 与 `prefers-reduced-motion: reduce` 下彻底关闭全部端口与扫光关键帧，Canvas 层通过 `paused()` 停帧清空脉冲仅留静态连线。",
+  "dependencies": [
+    "Electron 45.8.2",
+    "Node >=22.22.0",
+    "Vanilla HTML/CSS/JS (zero UI framework)",
+    "Web Animations API",
+    "CSS Popover & Anchor Positioning",
+    "Canvas 2D & SVG Filters",
+    "koffi FFI (macOS Liquid Glass / Win32)",
+    "Windows Direct2D HostBackdrop (C#/.NET)"
+  ],
+  "sources": [
+    {
+      "path": "src/electron/renderer/dashboard/topologyBeams.js",
+      "symbol": "TRAVEL_END",
+      "line": 20,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "e57e8bd9f7f95ac1e1933dcbe2ba3a67566826191bff2e30d0d2cb8ee94628be",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/dashboard/topologyBeams.js#L20"
+    },
+    {
+      "path": "src/electron/renderer/dashboard/topologyBeams.js",
+      "symbol": "FADE_IN_END",
+      "line": 21,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "e57e8bd9f7f95ac1e1933dcbe2ba3a67566826191bff2e30d0d2cb8ee94628be",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/dashboard/topologyBeams.js#L21"
+    },
+    {
+      "path": "src/electron/renderer/dashboard/topologyBeams.js",
+      "symbol": "BEAM_END",
+      "line": 22,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "e57e8bd9f7f95ac1e1933dcbe2ba3a67566826191bff2e30d0d2cb8ee94628be",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/dashboard/topologyBeams.js#L22"
+    },
+    {
+      "path": "src/electron/renderer/dashboard/topologyBeams.js",
+      "symbol": "waveState easing",
+      "line": 79,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "e57e8bd9f7f95ac1e1933dcbe2ba3a67566826191bff2e30d0d2cb8ee94628be",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/dashboard/topologyBeams.js#L79"
+    },
+    {
+      "path": "src/electron/renderer/dashboard/topologyBeams.js",
+      "symbol": "waveProfile",
+      "line": 100,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "e57e8bd9f7f95ac1e1933dcbe2ba3a67566826191bff2e30d0d2cb8ee94628be",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/dashboard/topologyBeams.js#L100"
+    },
+    {
+      "path": "src/electron/renderer/dashboard/topologyBeams.js",
+      "symbol": "durationMs",
+      "line": 239,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "e57e8bd9f7f95ac1e1933dcbe2ba3a67566826191bff2e30d0d2cb8ee94628be",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/dashboard/topologyBeams.js#L239"
+    },
+    {
+      "path": "src/electron/renderer/dashboard/topologyBeams.js",
+      "symbol": "rate saturation",
+      "line": 60,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "e57e8bd9f7f95ac1e1933dcbe2ba3a67566826191bff2e30d0d2cb8ee94628be",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/dashboard/topologyBeams.js#L60"
+    },
+    {
+      "path": "src/electron/renderer/dashboard/dashboard.css",
+      "symbol": "--topo-dur",
+      "line": 1062,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "bd98cd5a7bf10e5454e724ed6aa6da88a6ef1b80303994967419a584e2c2e0be",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/dashboard/dashboard.css#L1062"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "用 4 层同轴描边规避 `shadowBlur`、用 75% 休眠间隙与 `IntersectionObserver` 杜绝空刷；高节点数下逐帧线性渐变创建成本待实机基准测试。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "9915",
+  "display_name": "仪表盘多设备拓扑波导光束与节点接力扫光（9915）",
+  "example_paths": [
+    "projects/token-monitor/animations/topology-waveguide-pulse/preview/demo.html"
+  ],
+  "related_resources": [
+    "token-monitor.example.motion-topology-waveguide-pulse"
+  ],
+  "preview_path": "projects/token-monitor/animations/topology-waveguide-pulse/preview/demo.html"
+}

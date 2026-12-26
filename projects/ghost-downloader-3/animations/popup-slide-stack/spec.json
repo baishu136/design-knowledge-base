@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0",
+  "id": "ghost-downloader-3.animation.popup-slide-stack",
+  "name": "桌面弹出卡片滑入滑出与队列重排",
+  "project": "ghost-downloader-3",
+  "category": "overlay-toast-motion",
+  "effect": "新卡片自屏右外侧 333ms 减速滑入右下角，关闭 167ms 加速滑出，队列变动 250ms 垂直重排，右滑未满 1/3 宽度则平滑回弹。",
+  "applicable": "桌面右下角非抢焦通知与滑动清除卡片队列。",
+  "not_applicable": "Wayland 环境或高频抖动微型提示。",
+  "trigger": "PopupStack.add() 入场、Popup.exit() 退场、队列坐标重排或右滑释放。",
+  "start_state": {
+    "enter_x": "targetX + 364 + 12",
+    "move_or_exit": "current pos"
+  },
+  "end_state": {
+    "enter_or_move": "targetPos",
+    "exit_x": "targetX + 364 + 12",
+    "dismiss_threshold": "offset > width / 3"
+  },
+  "timing": {
+    "duration_ms": {
+      "enter": 333,
+      "exit": 167,
+      "move": 250
+    },
+    "delay_ms": null,
+    "easing": {
+      "enter": {
+        "type": "cubic-bezier",
+        "parameters": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "exit": {
+        "type": "cubic-bezier",
+        "parameters": [
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      "move": {
+        "type": "cubic-bezier",
+        "parameters": [
+          0.55,
+          0.55,
+          0,
+          1
+        ]
+      }
+    },
+    "spring": null,
+    "repeat": false
+  },
+  "properties": {
+    "animated_property": "pos",
+    "width_px": 364,
+    "screen_margin_px": 12,
+    "stack_spacing_px": 8,
+    "dismiss_ratio_divisor": 3,
+    "rebound_min_px": 4
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "enter_x": "targetX + 364 + 12",
+      "move_or_exit": "current pos"
+    },
+    "to": {
+      "enter_or_move": "targetPos",
+      "exit_x": "targetX + 364 + 12",
+      "dismiss_threshold": "offset > width / 3"
+    }
+  },
+  "synchronization": "每个 Popup 持有单条 QPropertyAnimation(b\"pos\") 与三组定制 BezierSpline 曲线；Windows >60Hz 屏通过修改 QUnifiedTimer 间隔解除 60FPS 动画锁。",
+  "interruption": "每次启动先 moveAnimation.stop() 并从实时 pos 衔接新目标；按下拖动立即停动画交还指针；退场即设 WA_TransparentForMouseEvents 防二次拦截。",
+  "gesture": "单轴向右跟手拖动（左拖钳位 0）；释放 >width/3 提交关闭、(4, width/3] 走 250ms 回弹、<=4px 视作点击。",
+  "accessibility": "Windows 每次播放前查询 SPI_GETCLIENTAREAANIMATION，禁用动画时直接 move() 并以 QTimer(0) 触发完成回调保持生命周期一致；Linux/macOS 未查询。",
+  "dependencies": [
+    "Python >=3.13",
+    "PySide6 ~=6.10.3",
+    "pyside6-fluent-widgets 1.11.3.6 (soft fork)",
+    "pysidesix-frameless-window 0.8.2",
+    "Win32 DWM / PyObjC / KWin Shadow"
+  ],
+  "sources": [
+    {
+      "path": "app/platform/desktop_notification.py",
+      "symbol": "Popup.WIDTH",
+      "line": 41,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "d9f18172e0420f0d22772395050de24eecb36ac0f3ceb0da06a98cf2b7eb41df",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/desktop_notification.py#L41"
+    },
+    {
+      "path": "app/platform/desktop_notification.py",
+      "symbol": "Popup.SCREEN_MARGIN",
+      "line": 43,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "d9f18172e0420f0d22772395050de24eecb36ac0f3ceb0da06a98cf2b7eb41df",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/desktop_notification.py#L43"
+    },
+    {
+      "path": "app/platform/desktop_notification.py",
+      "symbol": "Popup durations",
+      "line": 52,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "d9f18172e0420f0d22772395050de24eecb36ac0f3ceb0da06a98cf2b7eb41df",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/desktop_notification.py#L52"
+    },
+    {
+      "path": "app/platform/desktop_notification.py",
+      "symbol": "Popup curves",
+      "line": 61,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "d9f18172e0420f0d22772395050de24eecb36ac0f3ceb0da06a98cf2b7eb41df",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/desktop_notification.py#L61"
+    },
+    {
+      "path": "app/platform/desktop_notification.py",
+      "symbol": "Popup SPI_GETCLIENTAREAANIMATION",
+      "line": 539,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "d9f18172e0420f0d22772395050de24eecb36ac0f3ceb0da06a98cf2b7eb41df",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/desktop_notification.py#L539"
+    },
+    {
+      "path": "app/platform/desktop_notification.py",
+      "symbol": "Popup swipe threshold",
+      "line": 643,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "d9f18172e0420f0d22772395050de24eecb36ac0f3ceb0da06a98cf2b7eb41df",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/desktop_notification.py#L643"
+    },
+    {
+      "path": "app/platform/windows.py",
+      "symbol": "setAnimationFrameRate",
+      "line": 56,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "492ae96f448593ca0b4720373979da93b93239692222c08a206fe8a546d32431",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/windows.py#L56"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "顶层窗口位移不重排布局；Win10 实测 Accent Acrylic 移动掉帧故仅 Win11 启用亚克力，Win10 自动降级实色。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "GPL-3.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "9311",
+  "display_name": "桌面弹出卡片滑入滑出与队列重排（9311）",
+  "example_paths": [
+    "projects/ghost-downloader-3/components/acrylic-popup-stack/examples/demo.html"
+  ],
+  "related_resources": [
+    "ghost-downloader-3.component.acrylic-popup-stack",
+    "ghost-downloader-3.example.component-acrylic-popup-stack"
+  ],
+  "preview_path": "projects/ghost-downloader-3/components/acrylic-popup-stack/examples/demo.html"
+}

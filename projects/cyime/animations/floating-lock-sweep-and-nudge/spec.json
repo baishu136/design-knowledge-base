@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "id": "cyime.animation.floating-lock-sweep-and-nudge",
+  "name": "悬浮锁边双弧扫掠、拒拖抖动与贴底停靠",
+  "project": "cyime",
+  "category": "gesture-feedback",
+  "effect": "长按底条 120ms 静默后强调色边框自底中点对称上扫至顶中点（锁 1000ms / 解锁 500ms）；锁定误拖时小锁 360ms 阻尼横抖 3 周期并闪边；贴底续顶 400ms 形变回归固定态。",
+  "applicable": "可浮动、可锁定、可停靠的工具窗或画中画卡片。",
+  "not_applicable": "固定不可移动的静态弹窗。",
+  "trigger": "底条长按锁定、锁定态误拖、贴底续顶或触碰四角亮标。",
+  "start_state": {
+    "sweep_progress": 0.0,
+    "shake": 0.0,
+    "dock_progress": 0.0
+  },
+  "end_state": {
+    "sweep_progress": 1.0,
+    "shake": 0.0,
+    "dock_progress": 1.0
+  },
+  "timing": {
+    "duration_ms": {
+      "lock_hold": 1000,
+      "unlock_hold": 500,
+      "quiet": 120,
+      "rewind_full": 260,
+      "lock_fade": 240,
+      "shake": 360,
+      "dock": 400,
+      "corner_in": 150,
+      "corner_hold": 1200,
+      "corner_out": 450
+    },
+    "delay_ms": {
+      "sweep_quiet": 120,
+      "border_flash_hold": 150,
+      "corner_fade": 1200
+    },
+    "easing": {
+      "sweep_and_shake": "LinearEasing (shake sin(6πt)*(1-t)*3dp)",
+      "fade_specs": null
+    },
+    "spring": null,
+    "repeat": false
+  },
+  "properties": {
+    "lock_hold_ms": 1000,
+    "unlock_hold_ms": 500,
+    "quiet_ms": 120,
+    "shake_ms": 360,
+    "dock_ms": 400,
+    "corner_hold_ms": 1200
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "sweep_progress": 0.0,
+      "shake": 0.0,
+      "dock_progress": 0.0
+    },
+    "to": {
+      "sweep_progress": 1.0,
+      "shake": 0.0,
+      "dock_progress": 1.0
+    }
+  },
+  "synchronization": "全部在 drawWithCache/drawBehind 读 Animatable，用 PathMeasure 对称镜像绘双弧；贴底刻意用 withFrameMillis 实时帧计时，防止系统动画倍率扭曲手势确认时间。",
+  "interruption": "扫掠中移出/多指按比例原路退回；角标淡出中按住即锁满 alpha=1；贴底上提立即取消。",
+  "gesture": "Initial 轮旁观按下，仅锁定时消费后续事件；拖动期拉满高刷。",
+  "accessibility": "底条提供 Button 角色、锁定状态描述与长按无障碍动作；锁边画在透明层外保辨识。",
+  "dependencies": [
+    "Kotlin 2.4.20",
+    "Jetpack Compose BOM 2026.06.01",
+    "Material3",
+    "AGSL RuntimeShader (API 33+)",
+    "Android Window Blur",
+    "librime JNI",
+    "ONNX Runtime / sherpa-onnx"
+  ],
+  "sources": [
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt",
+      "symbol": "FLOATING_LOCK_HOLD_MS",
+      "line": 100,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "40da1fd69846ff28da8fccacce974fc2de1d084732bd87065810da9750ae5dc2",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt#L100"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt",
+      "symbol": "FLOATING_UNLOCK_HOLD_MS",
+      "line": 102,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "40da1fd69846ff28da8fccacce974fc2de1d084732bd87065810da9750ae5dc2",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt#L102"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt",
+      "symbol": "FLOATING_HOLD_QUIET_MS",
+      "line": 104,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "40da1fd69846ff28da8fccacce974fc2de1d084732bd87065810da9750ae5dc2",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt#L104"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt",
+      "symbol": "FLOATING_LOCK_SHAKE_MS",
+      "line": 173,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "40da1fd69846ff28da8fccacce974fc2de1d084732bd87065810da9750ae5dc2",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt#L173"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingDockGesture.kt",
+      "symbol": "FLOATING_DOCK_DURATION_MILLIS",
+      "line": 34,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "954438d6bfcf1a11973c9ec3444c2a8750d78f72dee7a0f3c28dfc52e7a2907f",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingDockGesture.kt#L34"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardPositionHighlight.kt",
+      "symbol": "POSITION_HIGHLIGHT_HOLD_MILLIS",
+      "line": 27,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "8c20568baf254f4e6afcf370777824512c2fec07c97286c6966cfcdae36f8c0f",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardPositionHighlight.kt#L27"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "drawWithCache 缓存半边圆角 Path 与 PathMeasure，零键区重组。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "GPL-3.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "9815",
+  "display_name": "悬浮锁边双弧扫掠、拒拖抖动与贴底停靠（9815）",
+  "example_paths": [
+    "projects/cyime/components/tri-state-floating-keyboard-container/examples/demo.html"
+  ],
+  "related_resources": [
+    "cyime.component.tri-state-floating-keyboard-container",
+    "cyime.example.component-tri-state-floating-keyboard-container"
+  ],
+  "preview_path": "projects/cyime/components/tri-state-floating-keyboard-container/examples/demo.html"
+}

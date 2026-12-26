@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "project": "token-monitor",
+  "component_id": "token-monitor.component.top-layer-overlay-scrollbar",
+  "id": "token-monitor.example.component-top-layer-overlay-scrollbar",
+  "name": "跨顶层叠层悬浮滚动条 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+  "upstream_repository": "https://github.com/Javis603/token-monitor",
+  "upstream_license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "src/electron/renderer/overlayScrollbar.js",
+      "symbol": "TRACK_WIDTH",
+      "line": 38,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "2dd49ac366b9c8e097bfbef0cd8e116b2a4eb8caed7b9ba5252758683e8e61ca",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/overlayScrollbar.js#L38"
+    },
+    {
+      "path": "src/electron/renderer/overlayScrollbar.js",
+      "symbol": "TRACK_INSET",
+      "line": 39,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "2dd49ac366b9c8e097bfbef0cd8e116b2a4eb8caed7b9ba5252758683e8e61ca",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/overlayScrollbar.js#L39"
+    },
+    {
+      "path": "src/electron/renderer/overlayScrollbar.js",
+      "symbol": "END_GAP",
+      "line": 40,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "2dd49ac366b9c8e097bfbef0cd8e116b2a4eb8caed7b9ba5252758683e8e61ca",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/overlayScrollbar.js#L40"
+    },
+    {
+      "path": "src/electron/renderer/overlayScrollbar.js",
+      "symbol": "MIN_THUMB",
+      "line": 41,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "2dd49ac366b9c8e097bfbef0cd8e116b2a4eb8caed7b9ba5252758683e8e61ca",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/overlayScrollbar.js#L41"
+    },
+    {
+      "path": "src/electron/renderer/overlayScrollbar.js",
+      "symbol": "HIDE_DELAY",
+      "line": 42,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "2dd49ac366b9c8e097bfbef0cd8e116b2a4eb8caed7b9ba5252758683e8e61ca",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/overlayScrollbar.js#L42"
+    },
+    {
+      "path": "src/electron/renderer/styles.css",
+      "symbol": ".tm-overlay-scrollbar-layer.is-visible",
+      "line": 159,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "ab5473e8de22578badb248f7d66be65ce16964dc9a826fe7a9e5ce182ba421b6",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/styles.css#L159"
+    },
+    {
+      "path": "src/electron/renderer/styles.css",
+      "symbol": ".tm-overlay-scrollbar-thumb transition",
+      "line": 164,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "ab5473e8de22578badb248f7d66be65ce16964dc9a826fe7a9e5ce182ba421b6",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/styles.css#L164"
+    },
+    {
+      "path": "src/electron/renderer/styles.css",
+      "symbol": ".tm-overlay-scrollbar-thumb hover width",
+      "line": 181,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "ab5473e8de22578badb248f7d66be65ce16964dc9a826fe7a9e5ce182ba421b6",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/styles.css#L181"
+    }
+  ],
+  "scope": "滚动列表或点击按钮，观察不占宽度的 10 px 叠层滚动条显现、悬停/拖拽 120 ms 由 40% 扩至 65% 与 800 ms 自动淡隐。",
+  "differences": "独立 Web 复现 overlayScrollbar.js 的 TRACK_WIDTH=10、TRACK_INSET=1、END_GAP=3、MIN_THUMB=20、HIDE_DELAY=800 与 40%→65% 悬停扩展；不含多 Top-Layer Popover 重挂载逻辑。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。不占宽叠层滚动条显现、滚页与归顶",
+  "runtime_evidence": "component-validation.json"
+}

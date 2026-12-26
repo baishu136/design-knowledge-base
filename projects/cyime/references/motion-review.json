@@ -1,0 +1,206 @@
+{
+  "project": "cyime",
+  "version": {
+    "date": "2026-12-26",
+    "branch": "main",
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "commit_date": "2026-12-22T19:58:23Z",
+    "baseline": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "source_snapshot": null,
+    "verified_blobs": 3779,
+    "archive_sha256": "42699d7de70bb771487ccd3f758937eda278868e87e4903b735c15dc1a7f08f0"
+  },
+  "method": "首次建档即以固定提交按 Git 树校验全部 3,779 个文件；未显式传入 easing/damping 的 Compose 默认参数保持 null。",
+  "animations": [
+    {
+      "code": "9811",
+      "id": "cyime.animation.keycap-hermite-press-glow",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "added": false,
+      "files": [
+        {
+          "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt",
+          "source_sha256": "d735b4ab04ede90cda9993d055f77d040b69cc9594f6e786b6cc52a4e568f874",
+          "review_sha256": "d735b4ab04ede90cda9993d055f77d040b69cc9594f6e786b6cc52a4e568f874",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt"
+        }
+      ],
+      "review": "复现 235 ms 15 帧实测 Hermite 压弹（最低 0.667、超调 1.052）与 500 ms 四象限旋转方片及 180 ms 松手底光淡出。"
+    },
+    {
+      "code": "9812",
+      "id": "cyime.animation.key-gap-light-network-pulse",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "added": false,
+      "files": [
+        {
+          "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGapLight.kt",
+          "source_sha256": "df4c9f1136e34e2e96ad1451a1ab021f35db8f7c3ab89dcf99fbfc9ed34eb179",
+          "review_sha256": "df4c9f1136e34e2e96ad1451a1ab021f35db8f7c3ab89dcf99fbfc9ed34eb179",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGapLight.kt"
+        },
+        {
+          "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/GapLightNet.kt",
+          "source_sha256": "a825b38723eb0bca4d739e14ed6cbfe0b1ae0d0e069add9dc3d1b98534826298",
+          "review_sha256": "a825b38723eb0bca4d739e14ed6cbfe0b1ae0d0e069add9dc3d1b98534826298",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/GapLightNet.kt"
+        }
+      ],
+      "review": "复现 200 ms 键缝最短路脉冲、260 ms 回车全盘横扫与 5 级硬边拖尾，不含 Android 物理多点触控采集。"
+    },
+    {
+      "code": "9813",
+      "id": "cyime.animation.choice-bubble-spring-reveal-and-highlight",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "added": false,
+      "files": [
+        {
+          "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SwipeBubbleOverlay.kt",
+          "source_sha256": "eef52d732f02560a7c8544c23f3378553b2889e0f9f872024e4f6ee1ffdd068e",
+          "review_sha256": "eef52d732f02560a7c8544c23f3378553b2889e0f9f872024e4f6ee1ffdd068e",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SwipeBubbleOverlay.kt"
+        },
+        {
+          "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt",
+          "source_sha256": "af78c414e2f508539a26353a8e8a5760754233d49be4cfd2405d000987307d8a",
+          "review_sha256": "af78c414e2f508539a26353a8e8a5760754233d49be4cfd2405d000987307d8a",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt"
+        },
+        {
+          "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SwipeBubble.kt",
+          "source_sha256": "ec89fdb40079b659ab7079762d421aa8e94b89397cc701d42dabb1b71e8d3af9",
+          "review_sha256": "ec89fdb40079b659ab7079762d421aa8e94b89397cc701d42dabb1b71e8d3af9",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SwipeBubble.kt"
+        }
+      ],
+      "review": "复现 0.8/800 胶囊弹簧展开、0.7/1000 高亮圆盘弹簧追踪与 60 ms 滞留 + 90 ms 淡出，不含原生 Overlay Window。"
+    },
+    {
+      "code": "9814",
+      "id": "cyime.animation.split-keyboard-join-spring",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "added": false,
+      "files": [
+        {
+          "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitJoinMotion.kt",
+          "source_sha256": "1e2e881e49e6f8250d38c874b3e763b18777d5e03877cd17b16919b352a3a926",
+          "review_sha256": "1e2e881e49e6f8250d38c874b3e763b18777d5e03877cd17b16919b352a3a926",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitJoinMotion.kt"
+        },
+        {
+          "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitKeyboardGeometry.kt",
+          "source_sha256": "4d88fd7a331fd8614d697b19a033901452ca7b9c0236b9d4e78213b3b926f674",
+          "review_sha256": "4d88fd7a331fd8614d697b19a033901452ca7b9c0236b9d4e78213b3b926f674",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitKeyboardGeometry.kt"
+        }
+      ],
+      "review": "复现分体键盘 0.64/480 弹簧合拢、8% 吸合门槛与合拢后 12% 轻压回弹；未显式配置 duration_ms 保持 null。"
+    },
+    {
+      "code": "9815",
+      "id": "cyime.animation.floating-lock-sweep-and-nudge",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "added": false,
+      "files": [
+        {
+          "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt",
+          "source_sha256": "40da1fd69846ff28da8fccacce974fc2de1d084732bd87065810da9750ae5dc2",
+          "review_sha256": "40da1fd69846ff28da8fccacce974fc2de1d084732bd87065810da9750ae5dc2",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt"
+        },
+        {
+          "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingDockGesture.kt",
+          "source_sha256": "954438d6bfcf1a11973c9ec3444c2a8750d78f72dee7a0f3c28dfc52e7a2907f",
+          "review_sha256": "954438d6bfcf1a11973c9ec3444c2a8750d78f72dee7a0f3c28dfc52e7a2907f",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingDockGesture.kt"
+        },
+        {
+          "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardPositionHighlight.kt",
+          "source_sha256": "8c20568baf254f4e6afcf370777824512c2fec07c97286c6966cfcdae36f8c0f",
+          "review_sha256": "8c20568baf254f4e6afcf370777824512c2fec07c97286c6966cfcdae36f8c0f",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardPositionHighlight.kt"
+        }
+      ],
+      "review": "复现 1000 ms 锁边 / 500 ms 解锁对称双弧扫掠与 360 ms 三周期正弦阻尼拒拖横抖，Web 容器替代 WindowManager 坐标。"
+    },
+    {
+      "code": "9816",
+      "id": "cyime.animation.space-voice-lock-and-bottom-lift-charge",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "added": false,
+      "files": [
+        {
+          "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt",
+          "source_sha256": "217df39e9464d8605768c7fb05e7fdf8d79b3cee59b74d2ddeb5e42469ee2433",
+          "review_sha256": "217df39e9464d8605768c7fb05e7fdf8d79b3cee59b74d2ddeb5e42469ee2433",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt"
+        },
+        {
+          "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/BottomLiftFeel.kt",
+          "source_sha256": "a2f5acea850f849cadd576c3057b65aff37edf07cf0592a8917b498ca3ff5430",
+          "review_sha256": "a2f5acea850f849cadd576c3057b65aff37edf07cf0592a8917b498ca3ff5430",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/BottomLiftFeel.kt"
+        },
+        {
+          "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/BottomLiftCursorStrip.kt",
+          "source_sha256": "79b47377cbdb421e69f997930791073147088f783a486af5f313643c77766602",
+          "review_sha256": "79b47377cbdb421e69f997930791073147088f783a486af5f313643c77766602",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/BottomLiftCursorStrip.kt"
+        }
+      ],
+      "review": "复现 0.62/520 双锁浮出、0.55/700 1.12× 磁吸、110/380 ms 闪环与 1000 ms FastOutLinearIn 底栏蓄力 + 0.45 鼓弹。"
+    },
+    {
+      "code": "9817",
+      "id": "cyime.animation.candidate-rubberband-and-panel-curtain",
+      "source_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "added": false,
+      "files": [
+        {
+          "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidatePullGestures.kt",
+          "source_sha256": "ab8a67329eba77adfc9b8e19d58d600f383bf002742aeb7644cb3174158281b9",
+          "review_sha256": "ab8a67329eba77adfc9b8e19d58d600f383bf002742aeb7644cb3174158281b9",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidatePullGestures.kt"
+        },
+        {
+          "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateFling.kt",
+          "source_sha256": "9e7a2facddf34b9c1d6cbf9b97a278d9b9e55252938dba289aa9e8488d399142",
+          "review_sha256": "9e7a2facddf34b9c1d6cbf9b97a278d9b9e55252938dba289aa9e8488d399142",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateFling.kt"
+        },
+        {
+          "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardPanelReveal.kt",
+          "source_sha256": "8fdb4265b1d15eabb151675152a5b80df5c8bb095115a30ddbc9e67c497a3a1e",
+          "review_sha256": "8fdb4265b1d15eabb151675152a5b80df5c8bb095115a30ddbc9e67c497a3a1e",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardPanelReveal.kt"
+        },
+        {
+          "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt",
+          "source_sha256": "af78c414e2f508539a26353a8e8a5760754233d49be4cfd2405d000987307d8a",
+          "review_sha256": "af78c414e2f508539a26353a8e8a5760754233d49be4cfd2405d000987307d8a",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt"
+        }
+      ],
+      "review": "复现 0.5× 尽头橡皮筋阻尼、150 ms 回弹与 240 ms 强调减速揭幕 / 180 ms 收起即时放行触摸，不含真实 Rime 引擎。"
+    }
+  ],
+  "candidates": []
+}

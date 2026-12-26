@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "id": "cyime.component.key-choice-bubble-overlay",
+  "name": "SwipeBubbleOverlay 双轨按键浮标与长按胶囊",
+  "project": "cyime",
+  "purpose": "在不重组键盘行、不被卡片裁切的前提下提供零延迟单键按压浮标与 Gboard 三层视觉长按胶囊选择器。",
+  "structure": "双轨架构：普通按压由 PressBubbleDrawable 挂入 rootView.overlay 零窗口开销绘制；长按用独立不可触 Popup 叠三层（键区轻暗遮罩 + 不透明抬升胶囊 + 实心主题强调圆盘与自动反色字）。",
+  "parameters": "主体高 50dp（自适应上限 1.5x）；单格宽 max(34dp, units*11+14)，贴边最低 22dp 并让默认项对准按键中心；普通字 16sp、选中 21sp；按压滞留 60ms、淡出 90ms。",
+  "states": "空闲、按压浮标、抬起滞留、快淡出、长按展开、横滑选格、下滑取消（selectedIndex<0 隐藏圆盘松手不输入）。",
+  "api": "共享 SwipeBubbleController(state, keyBounds, update)；KeyboardSwipeBubbleOverlay(controller, background, text, accent, keyboardWidth)。",
+  "behavior": "连打瞬间打断旧滞留切新键；长按松手淡至全透明后再留 3 帧拆窗，杜绝 Android 窗口退场闪烁。",
+  "migration": "高频单键浮标避开系统 Window 增删改走 Overlay Canvas；胶囊绘制与手指命中格共享同一几何函数；按 WCAG 亮度决定圆盘上字色。",
+  "minimal_usage": "KeyboardSwipeBubbleOverlay(controller, bg, fg, accent, keyboardWidthPx)",
+  "not_applicable": "需要松手后在菜单内二次点击的模态弹窗（此组件为松手即提交的瞬时菜单）。",
+  "sources": [
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SwipeBubbleOverlay.kt",
+      "symbol": "KeyboardSwipeBubbleOverlay",
+      "line": 49,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "eef52d732f02560a7c8544c23f3378553b2889e0f9f872024e4f6ee1ffdd068e",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SwipeBubbleOverlay.kt#L49"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SwipeBubble.kt",
+      "symbol": "paintSwipeBubble",
+      "line": 357,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "ec89fdb40079b659ab7079762d421aa8e94b89397cc701d42dabb1b71e8d3af9",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SwipeBubble.kt#L357"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/PressBubbleLayer.kt",
+      "symbol": "PressBubbleDrawable",
+      "line": 89,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "ec91ca5a2daa370842512e674985b339a7a303a80c35c8b5bf5101f6232dbb12",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/PressBubbleLayer.kt#L89"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/keyboard/KeyboardDimensions.kt",
+      "symbol": "BubbleHeightDown",
+      "line": 13,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "d61976d7ef211980cb3828069ec933608635605da08c7835c04af38ba77e5ff8",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/keyboard/KeyboardDimensions.kt#L13"
+    }
+  ],
+  "related_resources": [
+    "cyime.animation.choice-bubble-spring-reveal-and-highlight",
+    "cyime.example.component-key-choice-bubble-overlay"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Kotlin 2.4.20",
+    "Jetpack Compose BOM 2026.06.01",
+    "Material3",
+    "AGSL RuntimeShader (API 33+)",
+    "Android Window Blur",
+    "librime JNI",
+    "ONNX Runtime / sherpa-onnx"
+  ],
+  "license": "GPL-3.0",
+  "code": "9502",
+  "display_name": "SwipeBubbleOverlay 双轨按键浮标与长按胶囊（9502）",
+  "example_paths": [
+    "projects/cyime/components/key-choice-bubble-overlay/examples/demo.html"
+  ],
+  "preview_path": "projects/cyime/components/key-choice-bubble-overlay/examples/demo.html"
+}

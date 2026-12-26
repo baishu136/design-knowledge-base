@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0",
+  "id": "ui-moments.animation.like-burst-feedback",
+  "name": "点赞爆发四轨联动与无重叠滚数",
+  "project": "ui-moments",
+  "category": "feedback",
+  "effect": "点赞同步触发 520ms 心形 5 段弹跳、520ms 冲击波环、延迟 60ms 的 8 粒奇偶半径火花与 380ms 新旧计数同速无重叠滚动；取消仅克制 240ms 轻缩不放礼花。",
+  "applicable": "点赞、收藏、投票加一等正向情绪反馈。",
+  "not_applicable": "严肃金融确认或无正向情绪意义的普通开关。",
+  "trigger": "点击或键盘激活 .like[aria-pressed]。",
+  "start_state": {
+    "aria_pressed": false,
+    "count": 128,
+    "heart_scale": 1,
+    "ring_opacity": 0
+  },
+  "end_state": {
+    "aria_pressed": true,
+    "count": 129,
+    "heart_scale": 1,
+    "ring_opacity": 0
+  },
+  "timing": {
+    "duration_ms": {
+      "heart_like": 520,
+      "heart_unlike": 240,
+      "ring": 520,
+      "sparks": 560,
+      "count_roll": 380,
+      "fill_color": 250
+    },
+    "delay_ms": {
+      "sparks": 60
+    },
+    "easing": {
+      "heart": "ease-out",
+      "ring": [
+        0.2,
+        0.7,
+        0.3,
+        1
+      ],
+      "sparks": [
+        0.15,
+        0.75,
+        0.3,
+        1
+      ],
+      "count_roll": [
+        0.2,
+        0.9,
+        0.3,
+        1.12
+      ]
+    },
+    "spring": null,
+    "repeat": false
+  },
+  "properties": {
+    "button_size_px": 54,
+    "spark_count": 8,
+    "spark_radius_odd_px": 34,
+    "spark_radius_even_px": 42,
+    "count_roll_translate_y_pct": 100
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "aria_pressed": false,
+      "count": 128,
+      "heart_scale": 1,
+      "ring_opacity": 0
+    },
+    "to": {
+      "aria_pressed": true,
+      "count": 129,
+      "heart_scale": 1,
+      "ring_opacity": 0
+    }
+  },
+  "synchronization": "状态与数字先同步提交；新旧数字叠在同一 grid-area:1/1，以相同 380ms 时长与微过冲曲线分别 ±100%→0 与 0→∓100%，恒隔一整行高永不重叠；8 粒火花按奇偶半径 34/42px 与粒径 6/4px 错落放射。",
+  "interruption": "快速连点立即 replaceChildren 更新数字槽，确保读数与真实计数一致，静态火花节点复播不泄漏 DOM。",
+  "gesture": null,
+  "accessibility": "aria-pressed + 计数 aria-live=\"polite\"；减动直接切换实心与数字。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Vanilla ES Modules",
+    "Web Animations API",
+    "CSS Container Queries",
+    "Shadow DOM",
+    "View Transitions API"
+  ],
+  "sources": [
+    {
+      "path": "gallery/originals/actions.html",
+      "symbol": "like-burst CSS",
+      "line": 135,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "9b2c97244c80168e46416bb0b38f339e57724986b40da6831607a1cd209f7670",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/actions.html#L135"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "symbol": "like-burst JS",
+      "line": 347,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "9b2c97244c80168e46416bb0b38f339e57724986b40da6831607a1cd209f7670",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/actions.html#L347"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "symbol": "count roll timing",
+      "line": 362,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "9b2c97244c80168e46416bb0b38f339e57724986b40da6831607a1cd209f7670",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/actions.html#L362"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "symbol": "ring + sparks WAAPI",
+      "line": 387,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "9b2c97244c80168e46416bb0b38f339e57724986b40da6831607a1cd209f7670",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/actions.html#L387"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "四条 WAAPI 全作用于 scale/transform/opacity，8 个火花节点静态复用，零布局重排。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "8617",
+  "display_name": "点赞爆发四轨联动与无重叠滚数（8617）",
+  "example_paths": [
+    "projects/ui-moments/animations/like-burst-feedback/preview/demo.html"
+  ],
+  "related_resources": [
+    "ui-moments.example.motion-like-burst-feedback"
+  ],
+  "preview_path": "projects/ui-moments/animations/like-burst-feedback/preview/demo.html"
+}

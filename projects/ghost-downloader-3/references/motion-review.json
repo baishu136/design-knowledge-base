@@ -1,0 +1,127 @@
+{
+  "project": "ghost-downloader-3",
+  "version": {
+    "date": "2026-12-26",
+    "branch": "main",
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "commit_date": "2026-12-26T06:53:09Z",
+    "baseline": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "source_snapshot": null,
+    "verified_blobs": 910,
+    "archive_sha256": "6a659f55c1b1660f0626f59f2e78e2d080dfdb5e05411e9294be632534309138"
+  },
+  "method": "首次建档即以固定提交按 Git 树校验全部 910 个文件；全部委托给外部 qfluentwidgets 依赖的参数保持 null。",
+  "animations": [
+    {
+      "code": "9311",
+      "id": "ghost-downloader-3.animation.popup-slide-stack",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "added": false,
+      "files": [
+        {
+          "path": "app/platform/desktop_notification.py",
+          "source_sha256": "d9f18172e0420f0d22772395050de24eecb36ac0f3ceb0da06a98cf2b7eb41df",
+          "review_sha256": "d9f18172e0420f0d22772395050de24eecb36ac0f3ceb0da06a98cf2b7eb41df",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/desktop_notification.py"
+        },
+        {
+          "path": "app/platform/windows.py",
+          "source_sha256": "492ae96f448593ca0b4720373979da93b93239692222c08a206fe8a546d32431",
+          "review_sha256": "492ae96f448593ca0b4720373979da93b93239692222c08a206fe8a546d32431",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/windows.py"
+        }
+      ],
+      "review": "复现桌面右下角 333 ms 滑入、167 ms 滑出、250 ms 队列重排与右滑超 1/3 宽度关闭；Qt 亚克力/不抢焦属性仅在 Web 近似。"
+    },
+    {
+      "code": "9312",
+      "id": "ghost-downloader-3.animation.segmented-progress-easing",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "added": false,
+      "files": [
+        {
+          "path": "features/http_pack/cards.py",
+          "source_sha256": "7be9a9ff7fa6c4c5c1cc4b00fb6dc6bb418763b7076528f491ce08180c93f78f",
+          "review_sha256": "7be9a9ff7fa6c4c5c1cc4b00fb6dc6bb418763b7076528f491ce08180c93f78f",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/features/http_pack/cards.py"
+        },
+        {
+          "path": "app/view/cards/task_cards.py",
+          "source_sha256": "4abde4c5ecf4e01e07285c0a855f4d75fcfd71d26bc91ecb12b21235d7be43a7",
+          "review_sha256": "4abde4c5ecf4e01e07285c0a855f4d75fcfd71d26bc91ecb12b21235d7be43a7",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/cards/task_cards.py"
+        }
+      ],
+      "review": "复现 16 ms 定时器与 FILL_EASING=0.25 指数趋近补间及相邻分块自动融合，不含真实多线程网络下载。"
+    },
+    {
+      "code": "9313",
+      "id": "ghost-downloader-3.animation.install-button-spinner",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "added": false,
+      "files": [
+        {
+          "path": "app/view/components/install_button.py",
+          "source_sha256": "f5c6defc396561b6da5919564ecd83a59f40d134a715dc17753abdd9129499d4",
+          "review_sha256": "f5c6defc396561b6da5919564ecd83a59f40d134a715dc17753abdd9129499d4",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/install_button.py"
+        }
+      ],
+      "review": "复现 2000 ms 双相伸缩旋转弧（450*t / 180*t 与 450+630*(t-1) / 180*(2-t)）及 16 px 环与 6 px 停止块几何。"
+    },
+    {
+      "code": "9314",
+      "id": "ghost-downloader-3.animation.setting-group-collapse",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "added": false,
+      "files": [
+        {
+          "path": "app/view/components/setting_card_group.py",
+          "source_sha256": "9ebf07036d051e3ebe17dc4f42e754ba090d0bb1914b5a3bd9900c9e733039a3",
+          "review_sha256": "9ebf07036d051e3ebe17dc4f42e754ba090d0bb1914b5a3bd9900c9e733039a3",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/setting_card_group.py"
+        }
+      ],
+      "review": "复现 200 ms OutCubic 折叠展开与目录联动；委托给外部 qfluentwidgets 的箭头旋转参数继续保持 null。"
+    },
+    {
+      "code": "9315",
+      "id": "ghost-downloader-3.animation.editable-label-underline",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "added": false,
+      "files": [
+        {
+          "path": "app/view/components/labels.py",
+          "source_sha256": "c080412ce88a643a3b3b5fffb659ade791f9201d9637ed9264fb167fb84f1172",
+          "review_sha256": "c080412ce88a643a3b3b5fffb659ade791f9201d9637ed9264fb167fb84f1172",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/labels.py"
+        }
+      ],
+      "review": "复现 150 ms OutCubic 左至右 1 px 下划线（基线 +2 px），编辑态隐藏归零；独立 Web 演示近似 Qt QVariantAnimation。"
+    },
+    {
+      "code": "9316",
+      "id": "ghost-downloader-3.animation.progress-toast-fill",
+      "source_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "added": false,
+      "files": [
+        {
+          "path": "app/view/components/progress_toast.py",
+          "source_sha256": "16b80c22d156e104d0d5bff21f88f28e91ae57bf52a437e4b9bad442c57efe0d",
+          "review_sha256": "16b80c22d156e104d0d5bff21f88f28e91ae57bf52a437e4b9bad442c57efe0d",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/progress_toast.py"
+        }
+      ],
+      "review": "复现 16 ms / 0.25 指数趋近底边 3 px 进度线与三态语义色；外部 InfoBar 自身显隐时长保持 null。"
+    }
+  ],
+  "candidates": []
+}

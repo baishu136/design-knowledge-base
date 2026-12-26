@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "id": "uiverse-galaxy",
+  "name": "Uiverse Galaxy",
+  "description": "社区开源纯声明式 UI 片段归档库：涵盖 11 类共 3,802 份无 JS 单文件 HTML/CSS/Tailwind 控件与加载器。无全局统一 Token 或主题框架，核心价值在于纯 CSS 状态机、局部自定义属性封装与高频视觉材质/微交互惯用法。",
+  "repository": "https://github.com/uiverse-io/galaxy",
+  "branch": "main",
+  "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "version": "archive-adbd2adde0a2",
+  "analysis_date": "2026-12-26",
+  "platforms": [
+    "Web"
+  ],
+  "stack": [
+    "HTML",
+    "CSS",
+    "Tailwind CSS (subset)",
+    "Inline SVG"
+  ],
+  "source_directories": {
+    "buttons": [
+      "Buttons"
+    ],
+    "cards": [
+      "Cards"
+    ],
+    "switches": [
+      "Toggle-switches"
+    ],
+    "inputs": [
+      "Inputs",
+      "Forms"
+    ],
+    "selection": [
+      "Checkboxes",
+      "Radio-buttons"
+    ],
+    "overlays": [
+      "Tooltips",
+      "Notifications"
+    ],
+    "loaders": [
+      "loaders"
+    ],
+    "patterns": [
+      "Patterns"
+    ]
+  },
+  "source_snapshot": "source-repositories/uiverse-galaxy-adbd2adde0a2",
+  "license": "MIT",
+  "coverage": {
+    "status": "core-system-and-selected-high-value-resources",
+    "scanned_text_files": 3803,
+    "discovery_hits": 14086,
+    "components": 6,
+    "animations": 7,
+    "original_app_runtime": false
+  },
+  "design_features": "社区开源纯声明式 UI 片段归档库：涵盖 11 类共 3,802 份无 JS 单文件 HTML/CSS/Tailwind 控件与加载器。无全局统一 Token 或主题框架，核心价值在于纯 CSS 状态机、局部自定义属性封装与高频视觉材质/微交互惯用法。",
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "not_portable": [
+    "511 份片段含顶层裸标签选择器（button/input/body）及 3 份全局 * 重置，不可直接并入宿主全局样式表",
+    "311+ 份用 display:none/hidden 隐藏原生表单控件、528 份设 outline:none 且仅 39 份有 :focus-visible，直接粘贴会破坏键盘与读屏无障碍",
+    "全仓仅 7 份出现 prefers-reduced-motion（含 1 份空规则），无限循环与 3D 翻转迁移时必须补减动降级",
+    "单个作品局部 --* 变量与色值不构成全库统一设计 Token，且 161 份含外部 URL 片段不纳入本库可移植范围"
+  ],
+  "backlog": "BACKLOG.md",
+  "version_source": "commit-snapshot (repository has no package.json or release tag)",
+  "priority_modules": [
+    "Buttons/cssbuttons-io_evil-monkey-41.html",
+    "Toggle-switches/Galahhad_modern-quail-75.html",
+    "Inputs/AbanoubMagdy1_afraid-yak-99.html",
+    "Cards/joe-watson-sbf_little-goat-24.html",
+    "Checkboxes/Shoh2008_perfect-mouse-3.html",
+    "Tooltips/elijahgummer_slimy-bobcat-84.html",
+    "loaders/satyamchaudharydev_afraid-horse-51.html"
+  ],
+  "motion_review": {
+    "date": "2026-12-26",
+    "branch": "main",
+    "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "commit_date": "2024-09-02T14:32:05Z",
+    "baseline": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_snapshot": null,
+    "verified_blobs": 3804,
+    "archive_sha256": "4fad5b896f0b03f59c54667b3b6cec2ee8a7481e4e4e0350c9674f41ab87a321"
+  }
+}

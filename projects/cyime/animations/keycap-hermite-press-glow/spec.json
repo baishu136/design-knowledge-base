@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "id": "cyime.animation.keycap-hermite-press-glow",
+  "name": "按键实测 Hermite 压弹与方形粒子炫光",
+  "project": "cyime",
+  "category": "micro-interaction",
+  "effect": "按下首帧即压弹（83ms 压至 0.667 最小、167–183ms 超调 1.052、235ms 归 1），同步生成 4 枚跟随主题邻近色的旋转方片微光粒子向外慢移 500ms 淡出。",
+  "applicable": "软键盘字母键、九键与功能键即时按压反馈。",
+  "not_applicable": "极低端无硬件加速设备或无键帽边界的纯文本条。",
+  "trigger": "PointerEventPass.Initial 旁观任意 DOWN，或滑动追亮 slideLit 切 true。",
+  "start_state": {
+    "scale": 1.0,
+    "elapsed_ms": 0,
+    "hold_alpha": 0.4
+  },
+  "end_state": {
+    "scale": 1.0,
+    "min_scale": 0.667,
+    "peak_scale": 1.052,
+    "hold_alpha_after_release": 0.0
+  },
+  "timing": {
+    "duration_ms": {
+      "cap": 235,
+      "glow": 500,
+      "release_fade": 180
+    },
+    "delay_ms": 0,
+    "easing": {
+      "clock": "LinearEasing + 15-frame Hermite spline",
+      "glow_fade": "smoothstep r^2(3-2r)",
+      "particle_travel": "1-(1-t)^4",
+      "release_fade": null
+    },
+    "spring": null,
+    "repeat": false
+  },
+  "properties": {
+    "cap_duration_ms": 235,
+    "glow_duration_ms": 500,
+    "hold_alpha": 0.4,
+    "release_ms": 180,
+    "particle_count": 4,
+    "sample_min_scale": 0.667,
+    "sample_peak_scale": 1.052
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "scale": 1.0,
+      "elapsed_ms": 0,
+      "hold_alpha": 0.4
+    },
+    "to": {
+      "scale": 1.0,
+      "min_scale": 0.667,
+      "peak_scale": 1.052,
+      "hold_alpha_after_release": 0.0
+    }
+  },
+  "synchronization": "线性 Animatable 驱动 15 点实测 Hermite 样条缩放（235ms 后停止写图层），drawWithCache 缓存径向光晕与 Screen 混合 4 枚方片，最后 drawContent() 保持文字永在顶层锐利。",
+  "interruption": "连打同键立即取消旧动画并 snapTo(0f) 重播；手写笔书写态自动跳过；删除键告警时隐藏炫光让位。",
+  "gesture": "全旁观不消费触摸，兼容三星式跨键滑动追亮。",
+  "accessibility": "基于 Compose Animatable，自动遵循系统动画时长缩放。",
+  "dependencies": [
+    "Kotlin 2.4.20",
+    "Jetpack Compose BOM 2026.06.01",
+    "Material3",
+    "AGSL RuntimeShader (API 33+)",
+    "Android Window Blur",
+    "librime JNI",
+    "ONNX Runtime / sherpa-onnx"
+  ],
+  "sources": [
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt",
+      "symbol": "keyGlowScale",
+      "line": 258,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "d735b4ab04ede90cda9993d055f77d040b69cc9594f6e786b6cc52a4e568f874",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt#L258"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt",
+      "symbol": "KEY_GLOW_DURATION_MS",
+      "line": 32,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "d735b4ab04ede90cda9993d055f77d040b69cc9594f6e786b6cc52a4e568f874",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt#L32"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt",
+      "symbol": "KEY_CAP_DURATION_MS",
+      "line": 33,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "d735b4ab04ede90cda9993d055f77d040b69cc9594f6e786b6cc52a4e568f874",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt#L33"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt",
+      "symbol": "KEY_GLOW_HOLD_ALPHA",
+      "line": 35,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "d735b4ab04ede90cda9993d055f77d040b69cc9594f6e786b6cc52a4e568f874",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt#L35"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt",
+      "symbol": "KEY_GLOW_RELEASE_MS",
+      "line": 36,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "d735b4ab04ede90cda9993d055f77d040b69cc9594f6e786b6cc52a4e568f874",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt#L36"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "不重组键帽、不改命中区；双开关关闭时零协程与 pointerInput 挂载。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "GPL-3.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "9811",
+  "display_name": "按键实测 Hermite 压弹与方形粒子炫光（9811）",
+  "example_paths": [
+    "projects/cyime/animations/keycap-hermite-press-glow/preview/demo.html"
+  ],
+  "related_resources": [
+    "cyime.example.motion-keycap-hermite-press-glow"
+  ],
+  "preview_path": "projects/cyime/animations/keycap-hermite-press-glow/preview/demo.html"
+}

@@ -1,0 +1,2273 @@
+{
+  "scope": "full snapshot supported text extensions; lexical hits are candidates, not confirmed animations",
+  "patterns": {
+    "timing-spring": "withTiming|withSpring|tween\\(|spring\\(|TweenSpec|animateTo\\(|withDecay",
+    "presence-layout": "AnimatedVisibility|AnimatedContent|Crossfade|animateContentSize|AnimatePresence|motion\\.|layoutId|LayoutAnimation|FadeIn|FadeOut",
+    "gesture-scroll": "Gesture\\.|anchoredDraggable|pointerInput|requestAnimationFrame|scrollTo\\(|useAnimatedScrollHandler|useMotionValue|withFrameNanos",
+    "css-rendering": "@keyframes|transition:|animation:|animate-|RuntimeShader|Shader|Canvas|Skia|BlurView|backdrop-filter|graphicsLayer|ValueAnimator|ObjectAnimator|TransitionManager",
+    "accessibility-motion": "useReducedMotion|ReduceMotion|prefers-reduced-motion|MotionDurationScale|ANIMATOR_DURATION_SCALE",
+    "qt-motion": "QPropertyAnimation|QVariantAnimation|QParallelAnimationGroup|QEasingCurve|QTimer|paintEvent|windowEffect|setAcrylicEffect|setMicaEffect|animateColorAsState|LinearWavyProgressIndicator|CubicBezierEasing"
+  },
+  "hits": [
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/features/bili_pack/GeetestCaptcha.kt",
+      "line": 143,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/features/bili_pack/GeetestCaptcha.kt",
+      "line": 144,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/MainActivity.kt",
+      "line": 14,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/MainActivity.kt",
+      "line": 42,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/MainActivity.kt",
+      "line": 239,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/MainActivity.kt",
+      "line": 244,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/MainActivity.kt",
+      "line": 434,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/category/Category.kt",
+      "line": 4,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/category/Category.kt",
+      "line": 28,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/category/Category.kt",
+      "line": 29,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/draft/DraftCard.kt",
+      "line": 3,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/draft/DraftCard.kt",
+      "line": 70,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidAddButton.kt",
+      "line": 41,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidBottomTabs.kt",
+      "line": 40,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidBottomTabs.kt",
+      "line": 137,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidBottomTabs.kt",
+      "line": 144,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidBottomTabs.kt",
+      "line": 146,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidBottomTabs.kt",
+      "line": 187,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidBottomTabs.kt",
+      "line": 236,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidBottomTabs.kt",
+      "line": 276,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidBottomTabs.kt",
+      "line": 382,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidDrag.kt",
+      "line": 13,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidDrag.kt",
+      "line": 38,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidDrag.kt",
+      "line": 40,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidDrag.kt",
+      "line": 42,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidDrag.kt",
+      "line": 44,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidDrag.kt",
+      "line": 46,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidDrag.kt",
+      "line": 72,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidDrag.kt",
+      "line": 96,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidDrag.kt",
+      "line": 97,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidDrag.kt",
+      "line": 98,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidDrag.kt",
+      "line": 112,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidDrag.kt",
+      "line": 113,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidDrag.kt",
+      "line": 114,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidDrag.kt",
+      "line": 121,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidDrag.kt",
+      "line": 130,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidDrag.kt",
+      "line": 132,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidDrag.kt",
+      "line": 146,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidHighlight.kt",
+      "line": 16,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidHighlight.kt",
+      "line": 17,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidHighlight.kt",
+      "line": 19,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidHighlight.kt",
+      "line": 20,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidHighlight.kt",
+      "line": 21,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidHighlight.kt",
+      "line": 31,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidHighlight.kt",
+      "line": 33,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidHighlight.kt",
+      "line": 45,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidHighlight.kt",
+      "line": 46,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidHighlight.kt",
+      "line": 51,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidHighlight.kt",
+      "line": 52,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidHighlight.kt",
+      "line": 90,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidHighlight.kt",
+      "line": 105,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidHighlight.kt",
+      "line": 110,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/SelectableFileList.kt",
+      "line": 13,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/SelectableFileList.kt",
+      "line": 273,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/settings/ClientProfileRow.kt",
+      "line": 3,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/settings/ClientProfileRow.kt",
+      "line": 107,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/settings/ClientProfileRow.kt",
+      "line": 255,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/settings/UpdateCard.kt",
+      "line": 18,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/settings/UpdateCard.kt",
+      "line": 79,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/settings/UpdateCard.kt",
+      "line": 82,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/TaskCard.kt",
+      "line": 3,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/TaskCard.kt",
+      "line": 86,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/TaskControls.kt",
+      "line": 21,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/TaskControls.kt",
+      "line": 66,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/TaskProgress.kt",
+      "line": 3,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/TaskProgress.kt",
+      "line": 10,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/TaskProgress.kt",
+      "line": 21,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/TaskProgress.kt",
+      "line": 24,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/TaskProgress.kt",
+      "line": 28,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/TaskProgress.kt",
+      "line": 33,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/TaskProgress.kt",
+      "line": 36,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/TasksTopBar.kt",
+      "line": 3,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/TasksTopBar.kt",
+      "line": 86,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/navigation/Navigation.kt",
+      "line": 3,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/navigation/Navigation.kt",
+      "line": 4,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/navigation/Navigation.kt",
+      "line": 33,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/navigation/Navigation.kt",
+      "line": 34,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/navigation/Navigation.kt",
+      "line": 35,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/navigation/Navigation.kt",
+      "line": 37,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/navigation/Navigation.kt",
+      "line": 38,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/navigation/Navigation.kt",
+      "line": 39,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/navigation/Navigation.kt",
+      "line": 41,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/navigation/Navigation.kt",
+      "line": 42,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/navigation/Navigation.kt",
+      "line": 43,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/navigation/Navigation.kt",
+      "line": 45,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/navigation/Navigation.kt",
+      "line": 46,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/navigation/Navigation.kt",
+      "line": 47,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/navigation/SharedTransition.kt",
+      "line": 3,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/navigation/SharedTransition.kt",
+      "line": 11,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/navigation/SharedTransition.kt",
+      "line": 16,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/navigation/SharedTransition.kt",
+      "line": 29,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/navigation/TaskNavHost.kt",
+      "line": 3,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/navigation/TaskNavHost.kt",
+      "line": 125,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/navigation/TaskNavHost.kt",
+      "line": 126,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/OobePage.kt",
+      "line": 4,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/OobePage.kt",
+      "line": 5,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/OobePage.kt",
+      "line": 245,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/OobePage.kt",
+      "line": 249,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/settings/HeadersPresetsPage.kt",
+      "line": 24,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/settings/HeadersPresetsPage.kt",
+      "line": 70,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/TasksPage.kt",
+      "line": 15,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/TasksPage.kt",
+      "line": 220,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/TasksPage.kt",
+      "line": 351,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/theme/Theme.kt",
+      "line": 4,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/theme/Theme.kt",
+      "line": 16,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/theme/Theme.kt",
+      "line": 17,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/platform/desktop_notification.py",
+      "line": 16,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/platform/desktop_notification.py",
+      "line": 17,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/platform/desktop_notification.py",
+      "line": 55,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/platform/desktop_notification.py",
+      "line": 56,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/platform/desktop_notification.py",
+      "line": 421,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/platform/desktop_notification.py",
+      "line": 428,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/platform/desktop_notification.py",
+      "line": 435,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/platform/desktop_notification.py",
+      "line": 443,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/platform/desktop_notification.py",
+      "line": 445,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/platform/desktop_notification.py",
+      "line": 534,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/platform/desktop_notification.py",
+      "line": 543,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/platform/desktop_notification.py",
+      "line": 565,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/platform/desktop_notification.py",
+      "line": 590,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/platform/desktop_notification.py",
+      "line": 730,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/platform/desktop_notification.py",
+      "line": 735,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/startup.py",
+      "line": 66,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/startup.py",
+      "line": 78,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/cards/draft_cards.py",
+      "line": 173,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/cards/draft_cards.py",
+      "line": 261,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/cards/task_cards.py",
+      "line": 547,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/cards/task_cards.py",
+      "line": 555,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/band_selector.py",
+      "line": 3,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/band_selector.py",
+      "line": 33,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/banners.py",
+      "line": 15,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/bootstrap_list.py",
+      "line": 251,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/bootstrap_list.py",
+      "line": 273,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/card_groups.py",
+      "line": 48,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/install_button.py",
+      "line": 3,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/install_button.py",
+      "line": 16,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/install_button.py",
+      "line": 43,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/install_button.py",
+      "line": 50,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/install_button.py",
+      "line": 51,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/labels.py",
+      "line": 5,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/labels.py",
+      "line": 58,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/labels.py",
+      "line": 59,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/labels.py",
+      "line": 123,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/labels.py",
+      "line": 125,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/labels.py",
+      "line": 161,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/labels.py",
+      "line": 165,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/labels.py",
+      "line": 178,
+      "categories": [
+        "timing-spring"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/labels.py",
+      "line": 184,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/labels.py",
+      "line": 185,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/option_cards.py",
+      "line": 85,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/progress_toast.py",
+      "line": 5,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/progress_toast.py",
+      "line": 61,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/progress_toast.py",
+      "line": 137,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/progress_toast.py",
+      "line": 138,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/range_slider.py",
+      "line": 41,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/range_slider.py",
+      "line": 125,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/scroll_area.py",
+      "line": 23,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/scroll_area.py",
+      "line": 25,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/setting_card_group.py",
+      "line": 4,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/setting_card_group.py",
+      "line": 5,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/setting_card_group.py",
+      "line": 58,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/setting_card_group.py",
+      "line": 60,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/setting_card_group.py",
+      "line": 132,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/setting_card_group.py",
+      "line": 151,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/setting_card_group.py",
+      "line": 224,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/setting_card_group.py",
+      "line": 225,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/setting_card_group.py",
+      "line": 401,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/setting_cards.py",
+      "line": 38,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/setting_cards.py",
+      "line": 39,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/token_line_edit.py",
+      "line": 61,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/components/token_line_edit.py",
+      "line": 259,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/dialogs/batch_url.py",
+      "line": 7,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/dialogs/batch_url.py",
+      "line": 96,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/dialogs/file_select.py",
+      "line": 5,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/dialogs/file_select.py",
+      "line": 45,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/dialogs/task_draft.py",
+      "line": 7,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/dialogs/task_draft.py",
+      "line": 44,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/dialogs/task_draft.py",
+      "line": 137,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/dialogs/task_draft.py",
+      "line": 282,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/dialogs/task_drawer.py",
+      "line": 8,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/dialogs/task_drawer.py",
+      "line": 497,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/pages/setting_page.py",
+      "line": 6,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/pages/setting_page.py",
+      "line": 49,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/pages/task_page.py",
+      "line": 7,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/pages/task_page.py",
+      "line": 120,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/pages/task_page.py",
+      "line": 155,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/pages/task_page.py",
+      "line": 159,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/qfw_patch.py",
+      "line": 40,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/shell/tray.py",
+      "line": 6,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/shell/tray.py",
+      "line": 92,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/shell/tray.py",
+      "line": 95,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/shell/tray.py",
+      "line": 129,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/shell/tray.py",
+      "line": 130,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/shell/tray.py",
+      "line": 131,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/shell/tray.py",
+      "line": 134,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/shell/tray.py",
+      "line": 151,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/windows/main_window.py",
+      "line": 8,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/windows/main_window.py",
+      "line": 77,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/windows/main_window.py",
+      "line": 113,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/windows/main_window.py",
+      "line": 524,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/windows/main_window.py",
+      "line": 622,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/windows/main_window.py",
+      "line": 625,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/windows/main_window.py",
+      "line": 628,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/windows/main_window.py",
+      "line": 631,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/windows/main_window.py",
+      "line": 638,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/windows/main_window.py",
+      "line": 639,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/windows/main_window.py",
+      "line": 640,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/windows/main_window.py",
+      "line": 642,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/windows/main_window.py",
+      "line": 643,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/windows/main_window.py",
+      "line": 653,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/windows/main_window.py",
+      "line": 659,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/windows/main_window.py",
+      "line": 731,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/windows/main_window.py",
+      "line": 747,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/windows/main_window.py",
+      "line": 750,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/windows/main_window.py",
+      "line": 757,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/windows/oobe_window.py",
+      "line": 64,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/windows/oobe_window.py",
+      "line": 104,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/windows/oobe_window.py",
+      "line": 153,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/windows/oobe_window.py",
+      "line": 154,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/windows/oobe_window.py",
+      "line": 204,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "app/view/windows/oobe_window.py",
+      "line": 205,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "docs/adr/0031-popup-uses-accent-acrylic.md",
+      "line": 3,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "docs/adr/0038-fork-qfluentwidgets-for-memory-and-startup.md",
+      "line": 17,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "docs/adr/0038-fork-qfluentwidgets-for-memory-and-startup.md",
+      "line": 30,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "features/http_pack/cards.py",
+      "line": 5,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "features/http_pack/cards.py",
+      "line": 25,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "features/http_pack/cards.py",
+      "line": 81,
+      "categories": [
+        "qt-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    }
+  ]
+}

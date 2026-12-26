@@ -1,0 +1,171 @@
+<!doctype html>
+<!-- original-reimplementation · cyime.component.adaptive-candidate-bar · https://github.com/Cyletix/CyIME d989f28c0360387ee625e99d62989c4d8768835c · upstream GPL-3.0
+     Independent web behavior study. See ../../../LICENSE-NOTES.md and example.json. -->
+<html lang="zh-CN" class="cyime">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>自适应候选栏与向下揭幕面板（9503） · CyIME</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#f5f6f8;--card:white;--ink:#19191c;--muted:#686b72;--line:#dedfe4;--soft:#f3f4f6;--accent:#146840;--wash:#e4f5eb;--act:#19191c;--on:white;--round:15px;--shadow:0 12px 42px #2630490a,0 2px 6px #26304906}
+.cherry-studio-app{--bg:#f5f5f5;--round:23px;--accent:#087244;--soft:#f8f8f8;--wash:#e7f7ee}
+.mihon{--bg:#f1f3fb;--card:#fefbff;--ink:#1b1b1f;--muted:#44464f;--line:#d9dce9;--soft:#f3edf7;--wash:#d9e2ff;--accent:#0058ca;--act:#0058ca;--round:26px}
+.droiddeck{color-scheme:dark;--bg:#0a0b0d;--ink:#f2f4f7;--card:#121417;--line:#30353d;--muted:#9aa3af;--soft:#1a1d22;--accent:#52b5ff;--wash:#163249;--act:linear-gradient(120deg,#1a9fff,#1487db);--on:#03111f;--round:18px;--shadow:0 24px 64px #0003}
+.uiverse-galaxy{--accent:#5b21b6;--wash:#ede9fe;--round:14px}
+.ui-moments{--bg:#fafafa;--card:#ffffff;--ink:#09090b;--muted:#71717a;--line:#e4e4e7;--soft:#f4f4f5;--accent:#18181b;--wash:#f4f4f5;--act:#18181b;--on:#ffffff;--round:12px}
+.ghost-downloader-3{--bg:#f3f3f3;--card:#ffffff;--ink:#1a1a1a;--muted:#5c5c5c;--line:#e0e0e0;--soft:#ececec;--accent:#0067c0;--wash:#e5f1fb;--act:#0067c0;--on:#ffffff;--round:10px}
+.cyime{--bg:#f2f5fa;--card:#ffffff;--ink:#18202c;--muted:#5b6778;--line:#d8e1ec;--soft:#eaf0f8;--accent:#2563eb;--wash:#e0ecff;--act:#2563eb;--on:#ffffff;--round:16px}
+.token-monitor{--bg:#f3f5f8;--card:#ffffff;--ink:#1f1e1c;--muted:#54524e;--line:#d9dde3;--soft:#eceff3;--accent:#18794e;--wash:#e3f4ec;--act:#24292f;--on:#ffffff;--round:14px}
+body{margin:0;font:14px/1.55 "Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+main{width:min(100% - 40px,840px);margin:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-block:36px}
+header,.row,.tools,.actions{display:flex;align-items:center;gap:12px}
+header,.row{justify-content:space-between}
+header{margin-bottom:22px}
+header>div{min-width:0}
+.brand{display:flex;align-items:center;gap:8px;color:var(--accent);font-size:12px;font-weight:650;letter-spacing:.03em}
+.brand:before,#status:before{content:"";display:inline-block;width:8px;height:8px;background:currentColor;border-radius:50%;flex:none}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(22px,4vw,30px);line-height:1.27;margin:8px 0;font-weight:660;letter-spacing:-.03em;overflow-wrap:anywhere}
+h2{font-size:20px;letter-spacing:-.02em}h3{font-size:16px}
+p,small,.muted,summary{color:var(--muted)}small{font-size:12px}strong,b{font-weight:650}
+button,select,input{font:inherit;color:inherit;max-width:100%}
+button,select{cursor:pointer;min-height:36px;display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:7px 13px;font-weight:550;line-height:1.4}
+button:hover:enabled{background:var(--soft)}
+button:disabled,input:disabled{cursor:default;opacity:.4}
+button.action{color:var(--on);background:var(--act);border:0}
+button.action:hover:enabled{background:var(--act);filter:brightness(1.09)}
+button.ghost{background:transparent;border-color:transparent}
+button[aria-pressed=true],button[aria-selected=true]{color:var(--accent);border-color:transparent;background:var(--wash)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+input[type=range],input[type=checkbox],input[type=radio]{accent-color:var(--accent);cursor:pointer}
+input[type=range]{width:min(180px,100%);min-width:60px;flex:1}
+input[type=text],input[type=search]{border:1px solid var(--line);border-radius:9px;padding:9px 12px;background:var(--card);min-width:0}
+label{display:inline-flex;align-items:center;gap:6px}
+.tools,.actions{flex-wrap:wrap;gap:10px}.tools{justify-content:center;margin-top:20px}.actions{justify-content:flex-end}
+.stage{display:grid;place-items:center;min-height:clamp(315px,52svh,560px);padding:24px;isolation:isolate;border-radius:24px;border:1px solid var(--line);background:radial-gradient(color-mix(in srgb,var(--muted) 19%,transparent) .8px,transparent 1px) 0 0/17px 17px}
+.stage>*{min-width:0}.card,dialog{background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:var(--round);width:min(100%,440px);padding:24px;color:var(--ink)}
+dialog{max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);overscroll-behavior:contain}
+dialog::backdrop{background:#0007}
+.card>p,dialog p{margin:6px 0 20px}
+.stack{display:grid;gap:12px}
+.tag{background:var(--wash);color:var(--accent);font-weight:600;font-size:12px;padding:4px 9px;border-radius:7px}
+#reset{align-self:flex-start;flex:none;font-size:13px;background:transparent;padding:6px 10px}
+#status{margin:20px auto 0;color:var(--muted);display:flex;align-items:center;gap:8px;font-size:13px;font-variant-numeric:tabular-nums;min-height:21px}
+#status:before{color:var(--accent);width:6px;height:6px}
+details{border-top:1px solid var(--line);margin-top:24px;padding-top:12px;font-size:12px;overflow-wrap:anywhere}
+summary{cursor:pointer}details p{margin-top:8px}details a{color:var(--accent)}[hidden]{display:none!important}
+svg{flex:none;vertical-align:middle}
+.spin{width:16px;height:16px;border-radius:50%;border:2px solid currentColor;border-right-color:transparent;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:550px){main{width:calc(100% - 24px);padding-block:18px}.stage{padding:12px}.card{padding:16px}header{gap:6px}header p{font-size:13px}.tools{gap:8px}.row{gap:8px}}
+.cb-stage{display:grid;place-items:center}
+        .cb-shell{width:min(100%,380px);border-radius:14px;background:var(--card);border:1px solid var(--line);overflow:hidden;box-shadow:var(--shadow)}
+        .cb-bar{display:flex;align-items:center;border-bottom:1px solid var(--line);background:var(--soft);padding:0 6px;min-height:44px}
+        .cb-strip{flex:1;display:flex;gap:4px;overflow:hidden;touch-action:none;cursor:grab;padding:4px 0}
+        .cand{border:0;background:transparent;min-height:34px;padding:4px 10px;white-space:nowrap;font-size:var(--cs,16px)}
+        .cand.first{color:#42639c;font-weight:650}
+        .cb-exp{width:34px;height:34px;min-height:0;padding:0;border:0;background:transparent;transition:transform 180ms}
+        .cb-exp[aria-expanded=true]{transform:rotate(180deg)}
+        .cb-body{position:relative;height:142px;padding:12px;background:#eef1f6}
+        .cb-keys{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;height:100%;align-content:end}
+        .cb-keys button{height:44px;border-radius:8px;background:white;border:1px solid #d4d9e2;font-weight:600}
+        .cb-panel{position:absolute;inset:0;background:var(--card);padding:12px;will-change:clip-path,transform,opacity}
+        .cb-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+        .cb-grid button{min-height:36px;font-size:13px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<main>
+<header><div><div class="brand">CyIME</div><h1>自适应候选栏与向下揭幕面板（9503）</h1><p>在候选栏右拉越过 48 px 门槛展开更多候选，观察 0.5× 橡皮筋与 240/180 ms 向下揭幕（收起不挡下方按键）；支持字号自适应。</p></div>
+<button id="reset" title="重置演示"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6 M3 10a9 9 0 1 1 2 8"/></svg>重置</button></header>
+<div class="stage cb-stage">
+          <div class="cb-shell">
+            <div id="bar" class="cb-bar">
+              <div id="strip" class="cb-strip" tabindex="0" aria-label="候选词列（向右拖拽展开）">
+                <button type="button" class="cand first">输入法</button>
+                <button type="button" class="cand">候选栏</button>
+                <button type="button" class="cand">橡皮筋</button>
+                <button type="button" class="cand">揭幕</button>
+                <button type="button" class="cand">丝滑</button>
+              </div>
+              <button id="exp" class="cb-exp" type="button" aria-expanded="false" aria-label="展开更多候选">⌄</button>
+            </div>
+            <div class="cb-body">
+              <div class="cb-keys" id="under-keys">
+                <button type="button">A</button><button type="button">S</button><button type="button">D</button><button type="button">F</button><button type="button">G</button>
+              </div>
+              <div id="panel" class="cb-panel" hidden>
+                <div class="cb-grid">
+                  <button type="button">输入法</button><button type="button">候选词</button><button type="button">自适应</button>
+                  <button type="button">向下揭幕</button><button type="button">收起不挡打字</button><button type="button">高摩擦</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tools">
+          <button id="toggle-p" class="action">展开/收起揭幕面板</button>
+          <button id="pull-sim">模拟尽头橡皮筋拉动</button>
+          <label>字号<select id="fsize"><option value="16">19 sp 默认</option><option value="22">30 sp 大字等比撑高</option></select></label>
+        </div>
+<output role="status" id="status" aria-live="polite"></output>
+<details><summary>独立 Web 演示 · 实现差异与来源</summary>
+<p>独立复现 CandidateBar / CandidatePullGestures / KeyboardPanelReveal 的 0.5× 阻尼拉动、150 ms 回弹、240/180 ms 揭幕与收起裁切触摸区；不含真实 Rime 词库引擎。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 GPL-3.0。</p>
+<p><a href="https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateBar.kt#L158" target="_blank" rel="noopener">cyime.component.adaptive-candidate-bar · d989f28c0360 ↗</a></p></details>
+</main>
+<script>
+'use strict';
+const $=selector=>document.querySelector(selector);
+const all=selector=>Array.from(document.querySelectorAll(selector));
+const say=text=>$('#status').textContent=text;
+const clamp=(n,a,b)=>Math.max(a,Math.min(n,b));
+const motion=matchMedia('(prefers-reduced-motion: reduce)');
+const ms=n=>motion.matches?0:n;
+$('#reset').onclick=()=>location.replace(location.href);
+function backdrop(dialog,close){
+  dialog.addEventListener('cancel',e=>{e.preventDefault();close()});
+  dialog.addEventListener('click',e=>{
+    const b=dialog.getBoundingClientRect();
+    if(e.target===dialog&&(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom))close();
+  });
+}
+function drag(el,start,move,end){
+  let pointer;
+  el.style.touchAction='none';
+  el.addEventListener('pointerdown',e=>{
+    if(e.button!==0||pointer!==undefined)return;
+    pointer=e.pointerId;el.setPointerCapture(pointer);start(e);
+  });
+  el.addEventListener('pointermove',e=>{if(e.pointerId===pointer)move(e)});
+  for(const event of ['pointerup','pointercancel','lostpointercapture'])
+    el.addEventListener(event,e=>{if(e.pointerId===pointer){pointer=undefined;end(e,event!=='pointerup')}});
+}
+const strip=$('#strip'),panel=$('#panel'),exp=$('#exp');let open=false,anim=null,sx=0,pull=0;
+        function setPanel(next){
+          open=next;exp.setAttribute('aria-expanded',String(open));
+          if(anim)anim.cancel();
+          if(open){
+            panel.hidden=false;panel.style.pointerEvents='auto';
+            if(!motion.matches)anim=panel.animate([{clipPath:'inset(0 0 100% 0)',transform:'translateY(-10px)',opacity:.5},{clipPath:'inset(0 0 0% 0)',transform:'none',opacity:1}],{duration:240,easing:'cubic-bezier(.05,.7,.1,1)'});
+            say('面板 240 ms 强调减速向下揭幕');
+          }else{
+            panel.style.pointerEvents='none'; // 收起瞬间放行下方按键触摸
+            if(motion.matches){panel.hidden=true;say('面板已收起');return}
+            anim=panel.animate([{clipPath:'inset(0 0 0% 0)',transform:'none',opacity:1},{clipPath:'inset(0 0 100% 0)',transform:'translateY(-10px)',opacity:0}],{duration:180,easing:'ease-in-out'});
+            anim.onfinish=()=>{if(!open)panel.hidden=true};
+            say('面板 180 ms 收起 · 触摸已即时放行给下方按键');
+          }
+        }
+        drag(strip,e=>{sx=e.clientX;pull=0;strip.style.transition='none'},
+          e=>{pull=clamp((e.clientX-sx)*.5,-72,72);strip.style.transform=`translateX(${pull.toFixed(1)}px)`;say(Math.abs(pull)>=24?'已过拉动门槛 · 松手展开候选':'橡皮筋阻尼 0.5×（'+Math.round(pull)+' px）')},
+          (_,cancel)=>{strip.style.transition=motion.matches?'none':'transform 150ms ease-out';strip.style.transform='none';if(!cancel&&Math.abs(pull)>=24)setPanel(!open);else say('松手 150 ms 回弹归零')});
+        $('#exp').onclick=$('#toggle-p').onclick=()=>setPanel(!open);
+        $('#pull-sim').onclick=()=>{
+          if(motion.matches){setPanel(!open);return}
+          const a=strip.animate([{transform:'none'},{transform:'translateX(36px)'},{transform:'none'}],{duration:320,easing:'ease-out'});
+          a.onfinish=()=>setPanel(!open);say('尽头外拉过门槛 · 150 ms 回弹并展开面板');
+        };
+        $('#fsize').onchange=e=>{$('.cb-bar').style.setProperty('--cs',e.target.value+'px');say('候选栏字号切换 · 栏高自动随密度撑开')};
+        all('.cb-keys button').forEach(b=>b.onclick=()=>say('下方按键「'+b.textContent+'」直接响应（未被面板吞键）'));
+        all('.cb-grid button,.cand').forEach(b=>b.onclick=()=>{if(open)setPanel(false);say('已上屏候选词「'+b.textContent+'」')});
+        say('候选条就绪 · 拖拽或点击体验揭幕面板');
+</script>
+</html>

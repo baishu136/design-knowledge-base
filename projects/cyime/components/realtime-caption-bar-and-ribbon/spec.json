@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "id": "cyime.component.realtime-caption-bar-and-ribbon",
+  "name": "CallCaptionBar 实时字幕浮条与对数梅尔声带",
+  "project": "cyime",
+  "purpose": "面向听障与老年人群，将周围人声、手机媒体与免提通话离线转为低抖动实时字幕，并辅以说话人色点与频谱声带。",
+  "structure": "跨应用浮条 FullBar（74% 黑底、18dp 圆角、1–2 行 LazyColumn + 行首说话人色点与静默认领）↔ 静音自动收折右下角 QuietPill 胶囊；全屏页配套 ProgressiveText（LCS 纠错逐字揭示）与 SoundRibbon 128 点对称声带。",
+  "parameters": "横屏 70% 宽居中、竖屏满宽；五档字号 [16,20,24,32,44]sp；逐字淡入 180ms、纠错辉光 1000ms、追平窗 0.5s（7..60 字/s）；声带 ATTACK 32 / RELEASE 7 / FLOOR 0.06 / REACH 0.92；锁 33ms 帧钟。",
+  "states": "聆听出字、静音折叠胶囊、听筒/耳机路由提示、麦克风被占提示、暂停、说话人认领、竖向拖拽持久化定位。",
+  "api": "CallCaptionBar(controller, route, onDrag, onClose, floating)、SoundRibbon(bands, active, color)、ProgressiveText(segments, ...)。",
+  "behavior": "静音时 SoundRibbon 挂起于 snapshotFlow 彻底零唤醒；已稳定文字合并为单 Span 避免百级 Span 重排。",
+  "migration": "流式 ASR 字幕用 LCS 对齐二遍修正并合并已稳文本 Span 消抖动；持续频谱组件脱离 120Hz VSync 降频至数据源 30Hz 并在静音断帧。",
+  "minimal_usage": "CallCaptionBar(controller, route = route, onDrag = ::moveY, onClose = ::stop, floating = true)",
+  "not_applicable": "非免提听筒或耳机通话（系统音频路由权限限制，组件自动切提示态）。",
+  "sources": [
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/caption/CallCaptionBar.kt",
+      "symbol": "CallCaptionBar",
+      "line": 77,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "89796b9134d559363f55ecd8c950ef4997bde131479bea347275d26067ddaf28",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/caption/CallCaptionBar.kt#L77"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/caption/SoundRibbon.kt",
+      "symbol": "ATTACK",
+      "line": 22,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "d314af2ea7d1a5aa5e55f504eda1dbfca1f17543d642828c20b9d08aa5f19b0b",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/caption/SoundRibbon.kt#L22"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/caption/ProgressiveText.kt",
+      "symbol": "CATCH_UP_S",
+      "line": 41,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "96e309667c1e8e02e68510b82b2104beded12e97ca23baca07181967bdcbf798",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/caption/ProgressiveText.kt#L41"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/caption/CaptionBarWindow.kt",
+      "symbol": "TOP_SAFE_MARGIN_DP",
+      "line": 23,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "c2de2374a9313692ad4c1a6672f235530a0ab433572979258bd3db39ef625b21",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/caption/CaptionBarWindow.kt#L23"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/caption/CaptionFrames.kt",
+      "symbol": "CAPTION_TICK_MS",
+      "line": 15,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "3ad204e5067ba6f2d4bf465ecb2f903835a6517d97f4010bf0e96ca7090bd287",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/caption/CaptionFrames.kt#L15"
+    }
+  ],
+  "related_resources": [
+    "cyime.example.component-realtime-caption-bar-and-ribbon"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Kotlin 2.4.20",
+    "Jetpack Compose BOM 2026.06.01",
+    "Material3",
+    "AGSL RuntimeShader (API 33+)",
+    "Android Window Blur",
+    "librime JNI",
+    "ONNX Runtime / sherpa-onnx"
+  ],
+  "license": "GPL-3.0",
+  "code": "9506",
+  "display_name": "CallCaptionBar 实时字幕浮条与对数梅尔声带（9506）",
+  "example_paths": [
+    "projects/cyime/components/realtime-caption-bar-and-ribbon/examples/demo.html"
+  ],
+  "preview_path": "projects/cyime/components/realtime-caption-bar-and-ribbon/examples/demo.html"
+}

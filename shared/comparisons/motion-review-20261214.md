@@ -1,6 +1,6 @@
 # 六个项目的动画复核 · 2026-12-14
 
-本轮检查已有 44 组动画的引用与演示，校准 13 组，新增 7 组。点击项目名查看每个编号的来源变化与还原边界。项目主页的版本列沿用原设计系统基线，新增条目各自锁定来源。
+本轮检查已有 44 组动画的引用与演示，校准 13 组，新增 7 组。点击项目名查看每个编号的来源变化与还原边界。项目主页的版本列沿用原设计系统基线，新增条目各自锁定来源。2026-12-26 新收录的五个项目（[uiverse-galaxy](../../projects/uiverse-galaxy/references/motion-review.md)、[ui-moments](../../projects/ui-moments/references/motion-review.md)、[ghost-downloader-3](../../projects/ghost-downloader-3/references/motion-review.md)、[cyime](../../projects/cyime/references/motion-review.md)、[token-monitor](../../projects/token-monitor/references/motion-review.md)）各自在首轮建档即留存基线复核记录。
 
 | 项目与逐项复核 | 基线提交 | 复核版本与提交 | 变动候选文件 | 本轮新增 |
 |---|---|---|---:|---|

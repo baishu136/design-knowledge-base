@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "project": "token-monitor",
+  "animation_id": "token-monitor.animation.numeric-glyph-roll",
+  "id": "token-monitor.example.motion-numeric-glyph-roll",
+  "name": "四通道二阶物理数字滚轮动效（9911）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+  "upstream_license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+  "scope": "切换 Token 读数，观察左到右 150 ms 空间波浪、四通道二阶阻尼滚轮（位置 0.55/0.353 s 过冲 + 模糊缩放）与连续快切打断。",
+  "differences": "独立 Web 重写。独立复现 tokenNumberAnimation.js 的 650 ms 四通道二阶阻尼阶跃响应、0.59375×ink 位移、0.3984375 最小缩放与 150 ms 空间波浪，并保留 420 ms 四次缓出计数模式对比。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 四通道物理滚轮与 420 ms 缓出计数切换",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "src/electron/tokenNumberAnimation.js",
+      "symbol": "glyphDuration",
+      "line": 21,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "54197847fb6dd3b1d780f0a6dcbfcfd62681f1fe8e1c0f91bcf8a0dc16afb522",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/tokenNumberAnimation.js#L21"
+    },
+    {
+      "path": "src/electron/tokenNumberAnimation.js",
+      "symbol": "layoutDuration",
+      "line": 23,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "54197847fb6dd3b1d780f0a6dcbfcfd62681f1fe8e1c0f91bcf8a0dc16afb522",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/tokenNumberAnimation.js#L23"
+    },
+    {
+      "path": "src/electron/tokenNumberAnimation.js",
+      "symbol": "easing",
+      "line": 24,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "54197847fb6dd3b1d780f0a6dcbfcfd62681f1fe8e1c0f91bcf8a0dc16afb522",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/tokenNumberAnimation.js#L24"
+    },
+    {
+      "path": "src/electron/tokenNumberAnimation.js",
+      "symbol": "wave",
+      "line": 30,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "54197847fb6dd3b1d780f0a6dcbfcfd62681f1fe8e1c0f91bcf8a0dc16afb522",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/tokenNumberAnimation.js#L30"
+    },
+    {
+      "path": "src/electron/tokenNumberAnimation.js",
+      "symbol": "periodPace",
+      "line": 31,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "54197847fb6dd3b1d780f0a6dcbfcfd62681f1fe8e1c0f91bcf8a0dc16afb522",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/tokenNumberAnimation.js#L31"
+    },
+    {
+      "path": "src/electron/tokenNumberAnimation.js",
+      "symbol": "periodWave",
+      "line": 32,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "54197847fb6dd3b1d780f0a6dcbfcfd62681f1fe8e1c0f91bcf8a0dc16afb522",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/tokenNumberAnimation.js#L32"
+    },
+    {
+      "path": "src/electron/tokenNumberAnimation.js",
+      "symbol": "retargetLayers",
+      "line": 36,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "54197847fb6dd3b1d780f0a6dcbfcfd62681f1fe8e1c0f91bcf8a0dc16afb522",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/tokenNumberAnimation.js#L36"
+    },
+    {
+      "path": "src/electron/tokenNumberAnimation.js",
+      "symbol": "retargetFloor",
+      "line": 37,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "54197847fb6dd3b1d780f0a6dcbfcfd62681f1fe8e1c0f91bcf8a0dc16afb522",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/tokenNumberAnimation.js#L37"
+    },
+    {
+      "path": "src/electron/tokenNumberAnimation.js",
+      "symbol": "position response",
+      "line": 137,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "54197847fb6dd3b1d780f0a6dcbfcfd62681f1fe8e1c0f91bcf8a0dc16afb522",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/tokenNumberAnimation.js#L137"
+    },
+    {
+      "path": "src/electron/tokenNumberAnimation.js",
+      "symbol": "travel ink ratio",
+      "line": 146,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "54197847fb6dd3b1d780f0a6dcbfcfd62681f1fe8e1c0f91bcf8a0dc16afb522",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/tokenNumberAnimation.js#L146"
+    },
+    {
+      "path": "src/electron/renderer/rowNumberMotion.js",
+      "symbol": "rowNumberMotion.animate",
+      "line": 86,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "cb65c9cc0fb73fd78bcc6ac3ea140759e21d1c7f5996ecc81e471e8847115712",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/rowNumberMotion.js#L86"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

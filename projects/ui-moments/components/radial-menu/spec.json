@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "id": "ui-moments.component.radial-menu",
+  "name": "Radial Menu 扇形菜单",
+  "project": "ui-moments",
+  "purpose": "浮动主按钮沿上方圆弧错峰展开 4 个快捷动作，并用原生 inert 隔离收起态子项。",
+  "structure": "180×130px .radial 包含 .radial-items[inert]（4 个 40×40px 圆形图标按钮，--n:0..3）与底部 52×52px 主按钮 .radial-main[aria-expanded]。",
+  "parameters": "极坐标起始角 200°、步进 46.7°、半径 66px、纵向偏移 +20px；展开错峰 calc(var(--n)*45ms)，收起反向错峰 calc((3-var(--n))*30ms)；位移缩放 .45s var(--spring)、透明 .2s；主图标旋转 45deg（.4s）。",
+  "states": "收起（.radial-items 带 inert 阻断 Tab 与点击）；展开（自动聚焦首项）；点击子项或 Esc 收起并归还焦点给主按钮。",
+  "api": "aria-expanded 受控展开态，支持点击与键盘 Esc 收起。",
+  "behavior": "利用原生 HTMLElement.inert 在收起瞬间即阻断焦点落入过渡中的子按钮；未内置点击菜单外部自动关闭。",
+  "migration": "生产环境须补外部 pointerdown 关闭与屏幕边缘防裁切翻转；超过 5 项应换用常规下拉或命令菜单。",
+  "minimal_usage": "<div class=\"radial\"><div class=\"radial-items\" inert><button style=\"--n:0\">…</button></div><button class=\"radial-main\" aria-expanded=\"false\">＋</button></div>",
+  "not_applicable": "长文字标签菜单、多级嵌套或紧贴视口边角的无保护区域。",
+  "sources": [
+    {
+      "path": "gallery/originals/gestures.html",
+      "symbol": "radial-menu CSS",
+      "line": 185,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html#L185"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "symbol": "radial-menu HTML",
+      "line": 311,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html#L311"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "symbol": "radial-menu JS",
+      "line": 640,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html#L640"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "symbol": "radial arc geometry",
+      "line": 646,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html#L646"
+    }
+  ],
+  "related_resources": [
+    "ui-moments.example.component-radial-menu"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Vanilla ES Modules",
+    "Web Animations API",
+    "CSS Container Queries",
+    "Shadow DOM",
+    "View Transitions API"
+  ],
+  "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "code": "8106",
+  "display_name": "Radial Menu 扇形菜单（8106）",
+  "example_paths": [
+    "projects/ui-moments/components/radial-menu/examples/demo.html"
+  ],
+  "preview_path": "projects/ui-moments/components/radial-menu/examples/demo.html"
+}

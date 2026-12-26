@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "id": "cyime.component.dual-ink-handwriting-canvas",
+  "name": "HandwritingCanvas 双墨迹压感手写板",
+  "project": "cyime",
+  "purpose": "支持中/英/日连写、叠写、LaTeX 公式手写与 S Pen 压感书写/橡皮擦，支持半屏与全屏透明书写层平滑切换。",
+  "structure": "Compose Canvas 调用 renderStrokes + 左上不拦笔语言胶囊 + 右上公式/五十音开关 + 自适应 FormulaPreviewBand + 底/侧功能键。",
+  "parameters": "手指笔宽 3.5dp（含柔肩+高光内心）；S Pen 基准 3.4dp，压感系数 0.62+0.72*p，一阶滤波 0.6*prev+0.4*curr，每段二次贝塞尔 3 细分；透明纸自动加反色护底；并排上限 12 字。",
+  "states": "半屏书写、全屏展开过渡（240/180ms）、手指/S Pen 压感、笔侧键橡皮擦、公式预览、日语点按直出、缺模型下载引导。",
+  "api": "HandwritingKeyboardLayout(onKeyPress, onRecognition, onPreview, language, expanded)；纯绘制 renderStrokes(...)。",
+  "behavior": "推理在后台线程经 Mutex 串行边写边预览；收起键盘后延迟 30s 才卸载模型避免频繁冷启动；三星设备同步按笔速合成书写声。",
+  "migration": "区分手指与压感笔两套描边策略：压感笔须先做压力低通滤波再二次贝塞尔细分消锯齿；透明底纸加细反色护底、实色底去描边。",
+  "minimal_usage": "Canvas(Modifier.fillMaxSize()) { renderStrokes(strokes, currentStroke, inkColor, transparentPaper = true) }",
+  "not_applicable": "无 ONNX 推理后端的纯展示页面或矢量插画级多混色压感笔刷。",
+  "sources": [
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/HandwritingKeyboardLayout.kt",
+      "symbol": "HandwritingKeyboardLayout",
+      "line": 126,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "812f237b400c6b37ef7833d0ce55281fafeab43aa207ee3181fe0f2407dab26b",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/HandwritingKeyboardLayout.kt#L126"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/handwriting/StrokeRenderer.kt",
+      "symbol": "sPenWidthFactor",
+      "line": 33,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "e1b223a056bfefea20324f85784e6608fcbe8a46fecb0634aad55a12e2654dc2",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/handwriting/StrokeRenderer.kt#L33"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardPanelMotion.kt",
+      "symbol": "rememberHandwritingExpansion",
+      "line": 20,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "1a5eec9553f2bdf38e749beadaf54d4483b3ee85ed01e98bfbb1e19e2581f07c",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardPanelMotion.kt#L20"
+    }
+  ],
+  "related_resources": [
+    "cyime.animation.candidate-rubberband-and-panel-curtain",
+    "cyime.example.component-dual-ink-handwriting-canvas"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Kotlin 2.4.20",
+    "Jetpack Compose BOM 2026.06.01",
+    "Material3",
+    "AGSL RuntimeShader (API 33+)",
+    "Android Window Blur",
+    "librime JNI",
+    "ONNX Runtime / sherpa-onnx"
+  ],
+  "license": "GPL-3.0",
+  "code": "9505",
+  "display_name": "HandwritingCanvas 双墨迹压感手写板（9505）",
+  "example_paths": [
+    "projects/cyime/components/dual-ink-handwriting-canvas/examples/demo.html"
+  ],
+  "preview_path": "projects/cyime/components/dual-ink-handwriting-canvas/examples/demo.html"
+}

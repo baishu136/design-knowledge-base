@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "project": "ghost-downloader-3",
+  "animation_id": "ghost-downloader-3.animation.progress-toast-fill",
+  "id": "ghost-downloader-3.example.motion-progress-toast-fill",
+  "name": "自更新浮窗底部进度线平滑填充（9316）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+  "upstream_license": "GPL-3.0",
+  "scope": "推进更新下载进度或切换就绪/失败，观察 6 px 圆角底边 3 px 语义色进度线按 16 ms / 0.25 系数平滑补间。",
+  "differences": "独立 Web 重写。精确复现 app/view/components/progress_toast.py 的 BAR_HEIGHT=3、CORNER_RADIUS=6、FILL_EASING=0.25、0.5% 收敛阈值与琥珀/绿/红三态语义色。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 指数趋近进度线与就绪语义色切换",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "app/view/components/progress_toast.py",
+      "symbol": "ProgressToast.BAR_HEIGHT",
+      "line": 22,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "16b80c22d156e104d0d5bff21f88f28e91ae57bf52a437e4b9bad442c57efe0d",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/progress_toast.py#L22"
+    },
+    {
+      "path": "app/view/components/progress_toast.py",
+      "symbol": "ProgressToast.CORNER_RADIUS",
+      "line": 23,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "16b80c22d156e104d0d5bff21f88f28e91ae57bf52a437e4b9bad442c57efe0d",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/progress_toast.py#L23"
+    },
+    {
+      "path": "app/view/components/progress_toast.py",
+      "symbol": "ProgressToast.FILL_EASING",
+      "line": 24,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "16b80c22d156e104d0d5bff21f88f28e91ae57bf52a437e4b9bad442c57efe0d",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/progress_toast.py#L24"
+    },
+    {
+      "path": "app/view/components/progress_toast.py",
+      "symbol": "ProgressToast snap 0.5",
+      "line": 151,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "16b80c22d156e104d0d5bff21f88f28e91ae57bf52a437e4b9bad442c57efe0d",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/progress_toast.py#L151"
+    },
+    {
+      "path": "app/view/components/progress_toast.py",
+      "symbol": "ProgressToast DOWNLOADING color",
+      "line": 27,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "16b80c22d156e104d0d5bff21f88f28e91ae57bf52a437e4b9bad442c57efe0d",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/progress_toast.py#L27"
+    },
+    {
+      "path": "app/view/components/progress_toast.py",
+      "symbol": "ProgressToast FAILED color",
+      "line": 29,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "16b80c22d156e104d0d5bff21f88f28e91ae57bf52a437e4b9bad442c57efe0d",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/progress_toast.py#L29"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

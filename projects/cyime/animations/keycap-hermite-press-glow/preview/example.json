@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "project": "cyime",
+  "animation_id": "cyime.animation.keycap-hermite-press-glow",
+  "id": "cyime.example.motion-keycap-hermite-press-glow",
+  "name": "按键实测 Hermite 压弹与方形粒子炫光（9811）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+  "upstream_license": "GPL-3.0",
+  "scope": "按下任意键或点按钮，观察 235 ms 实测 15 帧 Hermite 压弹（最低 0.667、超调 1.052）与 4 枚 500 ms 旋转方片粒子。",
+  "differences": "独立 Web 重写。精确复现 KeyGlow.kt 的 15 帧实测缩放数组 capScales、235 ms 压弹、500 ms 四象限粒子四次减速位移 1-(1-t)^4 与 180 ms 松手底光淡出。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 15 帧 Hermite 压弹与四象限旋转粒子",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt",
+      "symbol": "keyGlowScale",
+      "line": 258,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "d735b4ab04ede90cda9993d055f77d040b69cc9594f6e786b6cc52a4e568f874",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt#L258"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt",
+      "symbol": "KEY_GLOW_DURATION_MS",
+      "line": 32,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "d735b4ab04ede90cda9993d055f77d040b69cc9594f6e786b6cc52a4e568f874",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt#L32"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt",
+      "symbol": "KEY_CAP_DURATION_MS",
+      "line": 33,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "d735b4ab04ede90cda9993d055f77d040b69cc9594f6e786b6cc52a4e568f874",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt#L33"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt",
+      "symbol": "KEY_GLOW_HOLD_ALPHA",
+      "line": 35,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "d735b4ab04ede90cda9993d055f77d040b69cc9594f6e786b6cc52a4e568f874",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt#L35"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt",
+      "symbol": "KEY_GLOW_RELEASE_MS",
+      "line": 36,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "d735b4ab04ede90cda9993d055f77d040b69cc9594f6e786b6cc52a4e568f874",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt#L36"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

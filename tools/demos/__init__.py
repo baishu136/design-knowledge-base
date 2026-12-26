@@ -4,7 +4,7 @@ from os.path import relpath
 from html import escape
 from hashlib import sha256
 from json import loads, dumps
-from . import desktop, mobile, mihon, deck, lilt
+from . import desktop, mobile, mihon, deck, lilt, galaxy, moments, ghost, cyime, token_monitor
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
@@ -16,6 +16,11 @@ BRANDS = {
     'cherry-studio': 'Cherry Studio Desktop',
     'droiddeck': 'DroidDeck',
     'smooth-option-switcher': 'Smooth Option Switcher',
+    'uiverse-galaxy': 'Uiverse Galaxy',
+    'ui-moments': 'UI Moments',
+    'ghost-downloader-3': 'Ghost Downloader 3',
+    'cyime': 'CyIME',
+    'token-monitor': 'Token Monitor',
 }
 
 
@@ -33,6 +38,11 @@ register('cherry-studio', desktop)
 register('mihon', mihon)
 register('droiddeck', deck)
 register('lilt', lilt)
+register('uiverse-galaxy', galaxy)
+register('ui-moments', moments)
+register('ghost-downloader-3', ghost)
+register('cyime', cyime)
+register('token-monitor', token_monitor)
 
 
 def render(template, data):

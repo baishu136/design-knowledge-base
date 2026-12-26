@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "project": "ghost-downloader-3",
+  "component_id": "ghost-downloader-3.component.task-card",
+  "id": "ghost-downloader-3.example.component-task-card",
+  "name": "TaskCard 任务卡片与多选工作台 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+  "upstream_repository": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+  "upstream_license": "GPL-3.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "app/view/cards/task_cards.py",
+      "symbol": "TaskCard.ROW_HEIGHT",
+      "line": 153,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "4abde4c5ecf4e01e07285c0a855f4d75fcfd71d26bc91ecb12b21235d7be43a7",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/cards/task_cards.py#L153"
+    },
+    {
+      "path": "app/view/cards/task_cards.py",
+      "symbol": "ChecksumButton.RING_SIZE",
+      "line": 98,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "4abde4c5ecf4e01e07285c0a855f4d75fcfd71d26bc91ecb12b21235d7be43a7",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/cards/task_cards.py#L98"
+    },
+    {
+      "path": "app/view/cards/task_cards.py",
+      "symbol": "TaskCard selected pen",
+      "line": 552,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "4abde4c5ecf4e01e07285c0a855f4d75fcfd71d26bc91ecb12b21235d7be43a7",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/cards/task_cards.py#L552"
+    },
+    {
+      "path": "app/view/pages/task_page.py",
+      "symbol": "TaskPage.VIEWPORT_BUFFER",
+      "line": 130,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "5aef6855749739e76d2edf25f6471edde0b7f02784d53a8e2eeaca7052ee84aa",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/pages/task_page.py#L130"
+    },
+    {
+      "path": "app/view/components/band_selector.py",
+      "symbol": "BandSelector timer",
+      "line": 34,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "66554e4c0aaa4390d2765b9a0b7329e275d1961c4f6bb77819a32f7630420ca3",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/band_selector.py#L34"
+    }
+  ],
+  "scope": "点击不同区域体验分热区语义（点已完成文件名打开、点详情行看信息、点空白选中）；支持 Shift 范围选与校验进度环。",
+  "differences": "独立 Web 复现 app/view/cards/task_cards.py 与 task_page.py 的 60 px 卡片、多态按钮、16 px 内嵌校验环与悬浮命令栏；不含真实文件 I/O、Shell COM 拖拽与虚拟回收内存释放。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。多选命令栏、热区分流、状态切换与 16 px 校验环",
+  "runtime_evidence": "component-validation.json"
+}

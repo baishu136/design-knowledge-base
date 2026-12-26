@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "id": "ghost-downloader-3.component.dual-mode-task-draft-dialog",
+  "name": "TaskDraftDialog 双模态任务草稿对话框",
+  "project": "ghost-downloader-3",
+  "purpose": "统一承接新建、剪贴板、浏览器扩展与拖放链接的异步解析、行内重命名与批量确认，并支持遮罩模态与独立置顶浮窗无损热切换。",
+  "structure": "MessageBoxBase 承载 700px 内容树（AutoSizingEdit + 进度条 + DraftCardGroup 每行 35px + OptionCardGroup），独立态外包 30px 标题栏 FramelessDialog 与自绘 PinButton。",
+  "parameters": "遮罩宽 700px（投影 60px、遮罩 rgba(0,0,0,76)）；解析防抖 1000ms；草稿行 35px（最少展示 5 行）；文件名 EditableLabel 悬停 150ms 下划线且编辑时仅预选主干不含扩展名。",
+  "states": "遮罩态/独立置顶态热切换不重建 DOM 与草稿；解析中显示不确定进度；单条失败展示红色原因与重试按钮；添加失败保留链接不清空。",
+  "api": "showMask()、showStandalone()、addUrls(urls)；确认后提交 TaskDraft 并记录最多 20 条历史目录。",
+  "behavior": "通过 removeWidget/setContent 在遮罩与独立壳间迁移同一内容树；独立态监听 LayoutRequest 自动夹紧屏幕可用高度。",
+  "migration": "将表单内容树与承载壳解耦以实现状态无损切换；文件名行内编辑自动排除扩展名选中区间并支持 Esc 取消。",
+  "minimal_usage": "dialog = TaskDraftDialog(draft, featureService, categoryService, mainWindow); dialog.showStandalone()",
+  "not_applicable": "macOS 外部唤醒不走独立无边框窗（先激活主窗再遮罩）；Wayland 隐藏置顶 PinButton。",
+  "sources": [
+    {
+      "path": "app/view/dialogs/task_draft.py",
+      "symbol": "TaskDraftDialog width",
+      "line": 162,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "cfac85a8ab2acbddcc9df65ef5b93dfe43e503ec78ef56e7ea8d33ab4781852c",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/dialogs/task_draft.py#L162"
+    },
+    {
+      "path": "app/view/dialogs/task_draft.py",
+      "symbol": "TaskDraftDialog parse debounce",
+      "line": 198,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "cfac85a8ab2acbddcc9df65ef5b93dfe43e503ec78ef56e7ea8d33ab4781852c",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/dialogs/task_draft.py#L198"
+    },
+    {
+      "path": "app/view/dialogs/task_draft.py",
+      "symbol": "PinButton",
+      "line": 32,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "cfac85a8ab2acbddcc9df65ef5b93dfe43e503ec78ef56e7ea8d33ab4781852c",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/dialogs/task_draft.py#L32"
+    },
+    {
+      "path": "app/view/components/card_groups.py",
+      "symbol": "DraftCardGroup.CARD_HEIGHT",
+      "line": 58,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "f58e26160f9833725fff39ac5b90c289ecef420fcc293d08dea13146e3459ca2",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/card_groups.py#L58"
+    },
+    {
+      "path": "app/view/cards/draft_cards.py",
+      "symbol": "DraftCard.nameLabel",
+      "line": 48,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "c4ddcd8041a79075e28c00b7ba47b1d949ac68feffb0d7d04edd1cfdfe2472f0",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/cards/draft_cards.py#L48"
+    }
+  ],
+  "related_resources": [
+    "ghost-downloader-3.animation.editable-label-underline",
+    "ghost-downloader-3.example.component-dual-mode-task-draft-dialog"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Python >=3.13",
+    "PySide6 ~=6.10.3",
+    "pyside6-fluent-widgets 1.11.3.6 (soft fork)",
+    "pysidesix-frameless-window 0.8.2",
+    "Win32 DWM / PyObjC / KWin Shadow"
+  ],
+  "license": "GPL-3.0",
+  "code": "9104",
+  "display_name": "TaskDraftDialog 双模态任务草稿对话框（9104）",
+  "example_paths": [
+    "projects/ghost-downloader-3/components/dual-mode-task-draft-dialog/examples/demo.html"
+  ],
+  "preview_path": "projects/ghost-downloader-3/components/dual-mode-task-draft-dialog/examples/demo.html"
+}

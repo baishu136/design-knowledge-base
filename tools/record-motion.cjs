@@ -34,7 +34,27 @@ const timeline={
   6619:['#marks button',630,'#marks button',470],6620:['#read',5200],
   6621:['#enter',680,'back-down',300,'back-up',580],
   6622:['#down',140,'#down',140,'#down',160,'#down',250,'#down',280,'#down',780],
-  6623:['#choices button:first-child',760,'#choices button:last-child',2600]
+  6623:['#choices button:first-child',760,'#choices button:last-child',2600],
+  7611:['#sim',950],7612:['#flip',450,'#flip',450],7613:['#fill',550,'#clear',500],
+  7614:['#toggle',950,'#toggle',950],7615:['#toggle',1000,'#toggle',450],
+  7616:['#pin',550,'#pin',450],7617:[2400],
+  8611:['#flip',720,'#flip',650],8612:['#max',580,'#dec',420,'#dec',420],
+  8613:['down:#hold',1200,'up',620,'#restore',350],
+  8614:['#to9',160,'down:#plus',90,'up',520,'down:#minus',90,'up',520],
+  8615:['#act',540,'#act',540],8616:['#act',950],8617:['#act',750,'#act',480],8618:[2400],
+  9311:['#add-note',520,'#dismiss-top',480],9312:['#step',420,'#split',420,'#step',420],
+  9313:['#act',1300,'#act',450,'#act',350],
+  9314:['.sg-card:first-child .sg-title',380,'.sg-card:nth-child(2) .sg-title',420],
+  9315:['#act',380,'#act',360],9316:['#act',420,'#act',420,'#act',420],
+  9811:['#act',560,'#act',560],9812:['#act',340,'#act',340,'#act',400],
+  9813:['#open-long',340,'#step-opt',340,'#step-opt',340,'#cancel-opt',340],
+  9814:['#act',680,'#act',380],9815:['#toggle-lock',1050,'#nudge',480],
+  9816:['#act',420,'#act',580,'#act',1120],9817:['#pull-sim',620,'#toggle-p',420],
+  9911:['#act',760,'#act',760],9912:['#btn-peek',380,'#btn-open',820,'#tab-limits',360,'#btn-open',540],
+  9913:['#next-cell',640,'#next-cell',640,'#float-toggle',380],
+  9914:['#act',540,'#act',540],9915:[2900],
+  9916:['#sample-btn',640,'#sample-btn',640,'#mode-btn',320],
+  9917:['#act',1300,'#act',280]
 };
 async function capture(context,e){
   const p=await context.newPage(),errors=[],code=Number(e.code);
@@ -51,7 +71,7 @@ async function capture(context,e){
     if(code===4614)await p.locator('#speed').evaluate(n=>{n.value=10;n.dispatchEvent(new Event('input'))});
     if(code===4613)await p.focus('#grid button:first-child');
     if(code===6622)await p.waitForTimeout(180);
-    const subject=code>=6600?'.unit':code>=5600?'.choice':code===4616?'#hero':'.stage';
+    const subject=e.project==='lilt'?'.unit':e.project==='smooth-option-switcher'?'.choice':code===4616?'#hero':'.stage';
     const bounds=await p.locator(subject).boundingBox();
     let clip={x:Math.round(bounds.x),y:Math.round(bounds.y),width:Math.round(bounds.width),height:Math.round(bounds.height)};
     if(bottom)clip={x:0,y:0,width:500,height:530};

@@ -6,7 +6,9 @@ import json, re
 
 def load(p): return json.loads((ROOT/p).read_text(encoding='utf-8'))
 projects={p.name:load(f'projects/{p.name}/manifest.json') for p in (ROOT/'projects').iterdir() if p.is_dir()}
-project_order=[k for k in ['cherry-studio-app','mihon','cherry-studio','droiddeck','smooth-option-switcher','lilt'] if k in projects]
+RELEASE_DATE='2026-12-26'
+REVIEW_20261214=['cherry-studio-app','mihon','cherry-studio','droiddeck','smooth-option-switcher','lilt']
+project_order=[k for k in [*REVIEW_20261214,'uiverse-galaxy','ui-moments','ghost-downloader-3','cyime','token-monitor'] if k in projects]
 project_order.extend(k for k in projects if k not in project_order)
 demo_entries=publish_demos(projects,project_order,dump)
 demo_count=len({e['path'] for e in demo_entries})
@@ -21,6 +23,8 @@ write('README.md',f'''# 多项目设计知识库
 **[在线体验全部组件和动画]({SITE})** · [按项目看动图](previews/README.md) · [下载 ZIP](https://github.com/baishu136/design-knowledge-base/archive/refs/heads/main.zip) · [离线交互预览](previews/index.html) · [数字代号表](previews/codes.json)
 
 **[本轮动画复核与新增演示](shared/comparisons/motion-review-20261214.md)** · [预测返回（2617）]({ONLINE}2617) · [阶梯菜单（4620）]({ONLINE}4620) · [焦点跳跃（6624）]({ONLINE}6624)
+
+**2026-12-26 新增五个项目**：[Uiverse Galaxy 3D 推按（7611）]({ONLINE}7611) · [UI Moments 果冻定向拉伸（8615）]({ONLINE}8615) · [Ghost Downloader 3 亚克力通知栈（9311）]({ONLINE}9311) · [CyIME 键帽 Hermite 压弹微光（9811）]({ONLINE}9811) · [Token Monitor 物理数字滚轮（9911）]({ONLINE}9911)
 
 点击下方动图即可在线操作。项目表中的“预览”在 GitHub 内展示动图与操作说明，“在线”进入项目交互目录。可按四位代号搜索，例如 [4615]({ONLINE}4615)。
 
@@ -42,7 +46,7 @@ write('README.md',f'''# 多项目设计知识库
 
 分析版本列为设计系统基线。补充动画的实际提交见单项规格和各项目的[动画复核](shared/comparisons/motion-review-20261214.md)。
 
-[Smooth Option Switcher 浏览器记录](projects/smooth-option-switcher/references/browser-checks.md)包含参考页快速切换的已知问题。可直接打开[独立中文示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)。其余四个应用及 [Lilt 框架](projects/lilt/README.md)尚未实机验证。Node 数值测试未测量视觉效果或设备性能。详见 [执行报告](EXECUTION-REPORT.md) 和 [验证报告](VALIDATION.md)。
+[Smooth Option Switcher 浏览器记录](projects/smooth-option-switcher/references/browser-checks.md)包含参考页快速切换的已知问题。可直接打开[独立中文示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)。其余十个上游项目（含四个早期应用、[Lilt 框架](projects/lilt/README.md)、[Uiverse Galaxy](projects/uiverse-galaxy/README.md)、[UI Moments](projects/ui-moments/README.md)、[Ghost Downloader 3](projects/ghost-downloader-3/README.md)、[CyIME](projects/cyime/README.md) 与 [Token Monitor](projects/token-monitor/README.md)）均保持上游 `runtime_verified=false`，仅独立 Web HTML 演示通过浏览器交互核验。Node 数值测试未测量视觉效果或设备性能。详见 [执行报告](EXECUTION-REPORT.md) 和 [验证报告](VALIDATION.md)。
 
 ## 资料层次与可信度
 
@@ -56,7 +60,7 @@ tokens.json保留CSS变量表达式及静态别名替换，不伪称浏览器com
 
 数据作者入口是tools/author.py；tools/build.py只写本知识库，绝不执行上游构建/安装。修改生成文档前先修改作者数据，避免下次重建覆盖手工改动。新增资源的来源与状态在结构化文件中保存。更新版本按 [维护流程](MAINTENANCE.md)。
 
-DroidDeck、Smooth Option Switcher 和 Lilt 分别在 tools/author_droiddeck.py、tools/author_switcher.py 和 tools/author_lilt.py 维护，由 author.py 统一调用。各项目共享生成器，不共享原始设计规则。
+DroidDeck、Smooth Option Switcher、Lilt、Uiverse Galaxy、UI Moments、Ghost Downloader 3、CyIME 与 Token Monitor 分别在 `tools/author_droiddeck.py`、`tools/author_switcher.py`、`tools/author_lilt.py`、`tools/author_uiverse_galaxy.py`、`tools/author_ui_moments.py`、`tools/author_ghost_downloader.py`、`tools/author_cyime.py` 与 `tools/author_token_monitor.py` 维护，由 `author.py` 统一调用。各项目共享生成器，不共享原始设计规则。
 
 ```powershell
 python design-knowledge-base/tools/author.py
@@ -114,6 +118,16 @@ write('AGENTS.md','''# Agent检索与调用协议
 Web 双层选项可从 `smooth-option-switcher.component.plan-switcher` 进入。看 [运行记录](projects/smooth-option-switcher/references/browser-checks.md)和 [上游授权范围](projects/smooth-option-switcher/LICENSE-NOTES.md)。runtime-verified 说明实际执行的范围，可能同时存在已知失败。O/D/R/A 是上游提供的视频归源标记，P 指无障碍版增量。
 
 小屏方向键交互可从 `lilt.animation.cursor-glide` 和 `lilt.animation.scroll-wave` 进入。[Lilt 组件演示](demos.html#lilt.component.list)使用独立 Web 实现。Response 字段是求解器响应参数，不能写入固定时长。Go 样例的编译状态单独记录。
+
+纯 CSS 零脚本微交互片段可从 `uiverse-galaxy.component.pushable-3d-button` 与 `uiverse-galaxy.animation.wave-label-underline-reveal` 进入。迁移前必须隔离裸标签选择器、将 `display:none` 改为可聚焦隐藏并补齐 `prefers-reduced-motion`；单文件局部 `--*` 变量不可当全库 Token，且保留原社区作者署名。
+
+无彩极简触觉控件与解析阻尼弹簧可从 `ui-moments.animation.jelly-directional-stretch` 与 `ui-moments.component.detent-dial` 进入。仅复用 MIT 原创核心（36 控件与 18 加载器），不混入 Geist OFL-1.1 字体或仓内 Fluent UI / Astryx 第三方示例；画廊自动复位计时器须替换为真实业务回调。
+
+桌面 Fluent 高密度下载工作台与不抢焦亚克力通知栈可从 `ghost-downloader-3.component.acrylic-popup-stack` 与 `ghost-downloader-3.animation.segmented-progress-easing` 进入。项目主线为 GPL-3.0 Qt/PySide6 桌面端，凡委托外部 `pyside6-fluent-widgets` 的动画参数保持 `null`，且不与同仓 `android/` Compose 工程混写 Token。
+
+Android 离线中文输入法物理键盘、液态透镜键帽与实时字幕可从 `cyime.component.tri-state-floating-keyboard-container` 与 `cyime.animation.keycap-hermite-press-glow` 进入。遵守 GPL-3.0 并排除 CyIME/Xime 商标、官方包名与非商用离线模型；AGSL 仅 API 33+ 生效，迁移须保留轻量回退路径。
+
+本地优先多形态 AI 用量监控桌面应用可从 `token-monitor.animation.numeric-glyph-roll`、`token-monitor.component.edge-dock-rail-and-card` 与 `token-monitor.component.macos-notch-panel` 进入。核心桌面端采用 MIT 零框架纯 Web 平台 API（WAAPI / Popover / Anchor Positioning / SVG 局部模糊），严守与第三方厂商图标、Basil CC-BY-4.0 图标及官网 `site/` Commons Clause 光效资产的边界。
 
 ## 每个组件必须提供 HTML 演示
 
@@ -267,6 +281,18 @@ write('shared/comparisons/projects.md','''# 项目设计语言与迁移选择
 | 许可 | GPL-3.0 | 不与Cherry的AGPL或Mihon的Apache标签混用 |
 
 来源：[DroidDeck概述](../../projects/droiddeck/design-language/overview.md)、[焦点环](../../projects/droiddeck/animations/focus-glide/spec.json)、[布局](../../projects/droiddeck/design-language/layout.md)、[主题](../../projects/droiddeck/design-language/colors.md)。
+
+## Uiverse Galaxy、UI Moments、Ghost Downloader 3、CyIME 与 Token Monitor 对照
+
+| 维度 | Uiverse Galaxy | UI Moments | Ghost Downloader 3 | CyIME | Token Monitor |
+|---|---|---|---|---|---|
+| 平台与形态 | Web 纯 HTML/CSS 社区片段库（3,802 份） | Web 无彩极简交互图鉴（36 原创控件 + 18 加载器） | Windows/macOS/Linux Qt Fluent 下载工作台 | Android 多形态离线中文输入法（Compose + 原生覆盖层） | macOS/Windows/Linux 多形态零框架 Electron 监控台（小组件/Dashboard/Edge Dock/Notch） |
+| 主题与色彩 | 无全局主题，片段内局部 `--*` 与硬编码色值 | 全站无彩黑白灰阶 + 11px 等宽参数刻度 | 跟随系统强调色 + 三端原生模糊材质（Mica/Acrylic/NSVisualEffect） | 12 预设 + 8 级动态对比度 + WCAG 4.5:1 自保玻璃与 AGSL 液态透镜 | 去色相光学玻璃（Light `#ffffff` / Dark `#121212`）+ 5 槽可定制接口色与 Rec.601 亮度自动翻转 |
+| 动画组织 | 零 JS 纯 CSS 状态机（`:checked`/`:focus-visible`/伪元素/SVG `stroke-dashoffset`） | 共享解析阻尼弹簧 + 1D/2D 橡皮筋 + WAAPI/CSS 关键帧 | Qt `QPropertyAnimation`/`QVariantAnimation`/`QTimer` + 外部 Fluent 依赖 | `CyMotion` 集中编排 + Hermite 查表 + `withFrameNanos` 光网与弹簧 | 四通道二阶物理数字滚轮 + 闭式解析弹簧（Notch/Edge Dock）+ WAAPI FLIP + Canvas 2D 波导光束 |
+| 关键边界 | 裸标签污染、311+ 隐藏输入、极缺减动规则 | 排除 Geist OFL-1.1 与 Astryx/Fluent 第三方示例 | 外部 `qfluentwidgets` 参数为 `null`；桌面与 `android/` 分离 | AGSL 限 API 33+；严禁复用商标/包名及 CC-BY-NC 模型 | 原生桥接（macOS Liquid Glass / Win Direct2D）强绑 OS；排除厂商商标、Basil CC-BY-4.0 与官网 Commons Clause 资产 |
+| 许可 | MIT（另建议署名社区作者） | MIT（原创核心；第三方与字体独立许可） | GPL-3.0（桌面主线） | GPL-3.0（另附 TRADEMARKS 与模型许可） | MIT（桌面主体；第三方图标、字体与官网光效独立边界） |
+
+来源：[Uiverse Galaxy 概述](../../projects/uiverse-galaxy/design-language/overview.md)、[UI Moments 概述](../../projects/ui-moments/design-language/overview.md)、[Ghost Downloader 3 概述](../../projects/ghost-downloader-3/design-language/overview.md)、[CyIME 概述](../../projects/cyime/design-language/overview.md)、[Token Monitor 概述](../../projects/token-monitor/design-language/overview.md)。
 ''')
 write('shared/animation-patterns/patterns.md','''# 动画模式检索与取舍
 
@@ -294,6 +320,11 @@ DroidDeck补充：[PageFlood](../../projects/droiddeck/animations/page-flood/REA
 | 双层选中指示器 | [主平移](../../projects/smooth-option-switcher/animations/primary-glide/README.md)与[次轨定位](../../projects/smooth-option-switcher/animations/billing-glide/README.md) | 主层平移自身宽度，次层相对父级插值 left。等分时优先保留稳定节点。DroidDeck 的 [ChipGlide](../../projects/droiddeck/animations/chip-glide/README.md) 另有边缘延时和绘制状态，适合变化的目标矩形，迁移复杂度更高。 |
 | 层叠交接 | [原位展开](../../projects/smooth-option-switcher/animations/submenu-expand/README.md)与[桌面资源栏](../../projects/cherry-studio/animations/resource-pane/README.md) | 屏蔽输入与视觉消退必须分开考虑。CSS z-index 插值留下误点窗口，资源栏隐藏时可参考 inert 思路。 |
 | 主题色量化 | [Inner Gamer](../../projects/droiddeck/animations/inner-gamer/README.md) | 3度状态量化不等于每帧时钟停止，对比度校正与动画并行 |
+| 纯 CSS 多段状态机 | [3D 推按](../../projects/uiverse-galaxy/animations/pushable-depth-press/README.md)与[字母波浪](../../projects/uiverse-galaxy/animations/wave-label-underline-reveal/README.md) | 悬停/按压/松开分别配置时长与过冲曲线；移植须隔离选择器、修复隐藏控件键盘聚焦并补 `prefers-reduced-motion` |
+| 解析弹簧与橡皮筋微交互 | [果冻定向拉伸](../../projects/ui-moments/animations/jelly-directional-stretch/README.md)与[速度阈值滑动](../../projects/ui-moments/animations/swipe-velocity-confirm/README.md) | 用解析闭式阻尼弹簧 `exp(-15t)cos/sin(13t)` 与双门槛（88% 位移或 >32% 且 >450 px/s 速度）实现零依赖手势回弹，去除画廊自动复位定时器 |
+| 桌面通知栈与分片补间 | [亚克力通知栈](../../projects/ghost-downloader-3/animations/popup-slide-stack/README.md)与[分片进度补间](../../projects/ghost-downloader-3/animations/segmented-progress-easing/README.md) | 新通知 333 ms 滑入、167 ms 滑出与存量 250 ms 重排并行；分片进度 16 ms / 0.25 指数趋近并自动融合相邻段，外部依赖显隐保持 `null` |
+| 输入法压弹与物理光网 | [键帽 Hermite 压弹](../../projects/cyime/animations/keycap-hermite-press-glow/README.md)与[键缝光网脉冲](../../projects/cyime/animations/key-gap-light-network-pulse/README.md) | 235 ms 15 帧 Hermite 压弹曲线叠加 500 ms 四象限旋转方片与 200/260 ms 键缝波纹，高刷新下注意离屏绘制成本 |
+| 物理数字滚轮与多态弹簧 | [四通道数字滚轮](../../projects/token-monitor/animations/numeric-glyph-roll/README.md)、[刘海解析弹簧](../../projects/token-monitor/animations/notch-spring-morph/README.md)与[拓扑波导光束](../../projects/token-monitor/animations/topology-waveguide-pulse/README.md) | 650 ms 四通道二阶阻尼滚轮配 150 ms 空间波浪；刘海欠阻尼展开/临界阻尼收起（动态时长 `null`）；2.9 s 无 `shadowBlur` 波导与 75% 休眠期 |
 
 建议的框架无关协议（本库分析）：输入intent、currentVisualState、reducedMotion、geometry；输出visualTracks、interactiveState、completion/cancel；业务状态不要依赖动画结束才能正确。参数从目标项目规格选，不从本表抽取统一默认值。
 ''')
@@ -312,6 +343,8 @@ write('shared/design-patterns/semantic-hierarchy.md','''# 语义层次与主题�
 来源：[Mobile颜色](../../projects/cherry-studio-app/design-language/colors.md)、[Mihon颜色](../../projects/mihon/design-language/colors.md)、[Desktop颜色](../../projects/cherry-studio/design-language/colors.md)。
 
 新增来源：[DroidDeck Palette](../../projects/droiddeck/design-language/colors.md)。Palette某一对前景/渐变达到算法阈值，不能泛化为全界面已通过无障碍测试。
+
+新增五项目语义边界：[Uiverse Galaxy](../../projects/uiverse-galaxy/design-language/colors.md)无跨片段全局色板，单文件 `--*` 仅作局部胶囊；[UI Moments](../../projects/ui-moments/design-language/colors.md)以无彩黑白灰阶突出物理形变，且与仓内第三方框架示例隔离；[Ghost Downloader 3](../../projects/ghost-downloader-3/design-language/colors.md)由系统强调色驱动 Fluent 桌面材质，与同仓 Android Compose 色彩体系完全分立；[CyIME](../../projects/cyime/design-language/colors.md)通过 WCAG 4.5:1 自动对比度保护与三层键面降级确保透底玻璃可读性；[Token Monitor](../../projects/token-monitor/design-language/colors.md)用去色相 Light/Dark 玻璃防止 Liquid Glass 放大暖偏色，并用 Rec.601 感知亮度自动翻转表面与成功语义色。
 ''')
 write('shared/component-patterns/lifecycle.md','''# 可迁移组件的边界
 
@@ -327,6 +360,8 @@ write('shared/component-patterns/lifecycle.md','''# 可迁移组件的边界
 来源：[Mobile组件](../../projects/cherry-studio-app/README.md)、[Mihon组件](../../projects/mihon/README.md)、[Desktop组件](../../projects/cherry-studio/README.md)。
 
 DroidDeck补充：[FocusHost](../../projects/droiddeck/components/focus-host/README.md)把多个控件的热边框交给同窗口Host统一绘制，跨View回退静态border。迁移要保留focus/hover/selected三种不同状态，不把装饰选中chip等同键盘焦点。其[TabStrip](../../projects/droiddeck/components/tab-strip/README.md)并未直接消费ChipGlide，不能将相似效果误记为同一组件依赖。
+
+新增五项目组件合同补充：[Uiverse Galaxy](../../projects/uiverse-galaxy/README.md)纯 CSS 表单控件须把 `display:none` 替换为 `sr-only` 以恢复 Tab 与读屏可达性；[UI Moments](../../projects/ui-moments/README.md)的 [Hold to Confirm](../../projects/ui-moments/components/hold-confirm/README.md) 与 [Detent Dial](../../projects/ui-moments/components/detent-dial/README.md) 显式区分按住、越界回弹与提前取消，移植须移除画廊演示自动复位；[Ghost Downloader 3](../../projects/ghost-downloader-3/README.md) 的 [亚克力通知栈](../../projects/ghost-downloader-3/components/acrylic-popup-stack/README.md) 以无焦点顶层窗口加堆叠重排避免打断宿主输入，[折叠设置分组](../../projects/ghost-downloader-3/components/collapsible-setting-group-nav/README.md) 将自身折叠与依赖箭头旋转解耦；[CyIME](../../projects/cyime/README.md) 的 [三态悬浮键盘容器](../../projects/cyime/components/tri-state-floating-keyboard-container/README.md) 与 [候选气泡浮层](../../projects/cyime/components/key-choice-bubble-overlay/README.md) 将高频输入提交与修饰动效解耦，确保快速连击不丢失按键；[Token Monitor](../../projects/token-monitor/README.md) 的 [贴边凹弧停靠轨](../../projects/token-monitor/components/edge-dock-rail-and-card/README.md)、[可搜索下拉选择器](../../projects/token-monitor/components/accessible-searchable-select/README.md) 与 [局部 SVG 高斯模糊](../../projects/token-monitor/components/scoped-svg-content-blur/README.md) 严格遵循非激活聚焦、原生 `<select>` 真相源代理及透明降级自动卸载滤镜。
 ''')
 write('shared/platform-guides/migration.md','''# 平台迁移与验证
 
@@ -338,6 +373,11 @@ write('shared/platform-guides/migration.md','''# 平台迁移与验证
 | [TinyGo / OLED](../../projects/lilt/architecture/overview.md) | 按键所有权、全局焦点、物理字宽换算、按需重画 | 检查反色支持、单色阈值、字体档位、低刷新下的积分与输入采样。Web 替代版另验读屏、动画偏好与取消手势。 |
 | [CSS 单选组](../../projects/smooth-option-switcher/architecture/overview.md) | 方案与周期分离，选中指示器常驻，保留次级记忆 | 兄弟选择器作用域、表单提交、隐藏选项焦点、减少动态、动画中命中。原生端用状态与布局坐标替代 DOM。 |
 | Skia | shader方程、uniform含义、时钟条件 |目标GPU/shader语言、DPR、色彩空间、编译缓存 |
+| [纯 CSS 片段](../../projects/uiverse-galaxy/architecture/overview.md) | 伪类状态机、局部自定义属性、SVG `stroke-dashoffset` | 裸标签选择器隔离、隐藏控件键盘焦点、3D/循环减动降级、去除外部链接 |
+| [Vanilla ESM / WAAPI](../../projects/ui-moments/architecture/overview.md) | 解析阻尼弹簧、1D/2D 橡皮筋、速度阈值状态机、Shadow DOM 隔离 | 去除画廊自动复位与 Geist 字体、宿主表单/键盘同步、第三方框架示例剥离 |
+| [PySide6 / Qt Fluent](../../projects/ghost-downloader-3/architecture/overview.md) | 通知堆叠算法、分片进度补间、范围裁剪交互、不抢焦约束 | Win32 DWM/macOS NSVisualEffect/KWin 窗口句柄、`qfluentwidgets` 外部默认参数、多进程下载事件桥 |
+| [Android Compose IME / AGSL](../../projects/cyime/architecture/overview.md) | 三态尺度切换、Hermite 压弹曲线、WCAG 4.5:1 自保玻璃、拖拽选字气泡 | InputMethodService 窗口生命周期、API 33+ AGSL 着色器降级、三星/系统模糊差异、排除 librime/ONNX 进程 |
+| [零框架 Electron / Web 平台 API](../../projects/token-monitor/architecture/overview.md) | 四通道物理滚轮、闭式弹簧、40 行 FLIP 预算、Top-Layer 滚动条与 SVG 局部模糊 | macOS koffi/AppKit Liquid Glass 遮罩、Windows Direct2D HostBackdrop 与非激活点击、排除 SwiftUI Widget/TUI/官网 Commons Clause 资产 |
 
 移植前核对target framework的spring求解参数、默认动画缩放和单位。不得假设RN point=CSS px=Android dp在所有DPI下物理相同。不要仅将width改成transform便宣称完全相同：width影响相邻布局，scale只缩放画面。
 
@@ -353,6 +393,11 @@ backlogs={
 'cherry-studio-app':[('P1','原生运行','自定义Expo development client验证菜单反向触发、native sheet键盘和image zoom中断'),('P1','性能验证','Skia Shader在低端Android、后台、Reduce Motion动态切换下测量'),('P1','侧栏补全','WindowFoldRegion/isWide检测、drawer依赖内部动画与手势竞争实机验证'),('P2','更多动画','LogoDraw、WelcomeIntro、PaintingFocusCanvas、dot-matrix、ExpandedAnswer、composer overlay逐条建档'),('P2','文档差异','跟踪上游sidebar过时注释和BottomSheet数字圆角与DESIGN规则的偏差')],
 'cherry-studio':[('P1','运行验证','Electron验证Dialog/SelectorShell快速切换、嵌套portal、焦点恢复和PageSidebar resize'),('P1','性能验证','多栏width重排、虚拟列表动态目标、120Hz固定50帧时长差异'),('P2','更多动画','BrowserCursorAnimation、迁移confetti、locate/search闪烁、Skeleton、SortableList、右面板独立条目'),('P2','无障碍覆盖','逐消费者核对shimmer/RAF reduced-motion，不以局部规则代表全仓')],
 'droiddeck':[('P1','Android运行','验证控制器连按、远距droplet、跨Popup焦点、Motion开关与系统scale'),('P1','手势/交接','LiftHero与DropSheet仲裁、ON_STOP恢复、PageFlood目标消失、LaunchFlood覆盖回调与Surface切换'),('P1','性能测量','低scale数值步数、Offscreen封面、RGB主题校正重组和后台循环；不以模拟时钟数据代替FPS'),('P2','更多动画','DropSheet、Iris、Hop、GlideWindows、Flights、Store下载、底屏与AgentPet逐项细读'),('P2','未覆盖边界','子模块与Steam/KDE外部界面不计原生组件；依赖默认Typography/Shape常量及全量图标消费者继续核实')],
+'uiverse-galaxy':[('P1','样式隔离与无障碍','针对全仓 511 份裸标签片段、311+ 隐藏表单控件与 528 份 outline:none 制定宿主封装与键盘/读屏补丁模板'),('P1','减少动态覆盖','原仓仅 7 份片段含 prefers-reduced-motion；移植无限循环、3D 翻转与高频滤镜前补齐静态回退'),('P2','更多范式建档','在排除 161 份外部 URL 与第三方商标投稿后，继续筛选 Radio-buttons、Notifications、Forms 与纯 CSS Patterns 代表范式'),('P2','性能实测','在低端移动浏览器实测 backdrop-filter、3D preserve-3d 与大面积 box-shadow/filter 的合成帧耗')],
+'ui-moments':[('P1','生产回调剥离','移除画廊展示专用的自动复位定时器（如 Hold to Confirm 1800ms / Swipe 1600ms），接入真实异步成功/失败状态机'),('P1','浏览器与触控实测','在 iOS Safari / Android Chrome 验证 Pointer Capture、touch-action 滚动仲裁、View Transitions API 与 Shadow DOM 读屏表现'),('P2','其余原创条目','继续逐项建档其余 30 款原创交互控件（如 Magnetic Pull、Flip Card、Elastic Slider 等）与 17 款原创纯 CSS 加载器'),('P2','合规复核','严格保持与 gallery/fluent-ui、gallery/astryx 及 Geist OFL-1.1 字体的目录与许可隔离')],
+'ghost-downloader-3':[('P1','三端桌面实机验证','在 Windows 11/10（Mica/Acrylic）、macOS（NSVisualEffectView）与 Linux KDE/Wayland 实测无边框阴影、不抢焦通知栈与高 DPI 缩放'),('P1','外部 Fluent 依赖核对','针对 pyside6-fluent-widgets 1.11.3.6 软分叉独立核实 ExpandButton 箭头旋转、InfoBar 显隐与 MaskDialogBase 内部曲线，暂不填猜测值'),('P2','更多桌面组件与插件','继续建档任务详情抽屉、多协议 FeaturePack 配置页（BitTorrent/Bilibili/GitHub）与托盘菜单交互'),('P2','Android 子工程独立建档','如需收录 android/ Compose Material 3 Expressive 与液态玻璃客户端，须单独建立子项或明确分域，不得与桌面 Qt Token 合并')],
+'cyime':[('P1','Android 真机与多厂商验证','在 Android 9–15（含 API <33 降级与三星 SemBlurInfo）实测三态键盘切换、AGSL 液态玻璃帧率与多指快速连击不丢字'),('P1','无障碍与隐私核对','实测实时字幕浮窗、语音锁存与 TalkBack / 减少动态（ANIMATOR_DURATION_SCALE=0）下的行为与回退'),('P2','更多视觉与输入模块','继续建档动态背景自适应帧距、蜂窝六边形键盘、实体键盘悬浮候选条与 Visual Lab 主题编辑器'),('P2','商标与模型边界','任何衍生构建严格替换 Xime/CyIME 商标、包名与非商用 CC-BY-NC 模型资产')],
+'token-monitor':[('P1','高阶可视化与引导流程','二期建档 Dashboard 3D 透视活跃度天际线（activitySkyline3d.js）、WebGL 年度粒子回顾（recap/engine.js）与 Onboarding 首次引导 8 组关键帧'),('P1','跨平台材质与帧率实测','在 macOS 26+ Liquid Glass / macOS 15 Vibrancy 与 Windows 11 高 DPI 下实测 Notch 10px 模糊展开、DockBackdrop 1 帧同步及 numeric-glyph-roll blur 合成层成本'),('P2','补充交互与伴生子工程','继续建档热力图 0.32 径向聚光灯、helpPopover、垂直拖拽排序与 trayComposer；分域评估 native/macos WidgetKit、内置插件与 Ink TUI'),('P2','依赖与许可边界复核','独立核查外部下载 tokscale 与 koffi 许可；严禁将官网 site/ 的 React Bits Side Rays（MIT + Commons Clause v1.0）混入桌面 MIT 资产')],
 }
 for pid,items in backlogs.items():
     data=load(f'projects/{pid}/references/animation-discovery.json')
@@ -447,6 +492,17 @@ validate.py执行这些Schema所使用关键词的标准库子集校验（type/r
 ''')
 
 write('CHANGELOG.md','''# 变更记录
+
+## 2026-12-26 — v0.10 收录 Uiverse Galaxy、UI Moments、Ghost Downloader 3、CyIME 与 Token Monitor
+
+- 新增五个固定提交只读快照（全部通过 Git Blob SHA-1 完整校验）：
+  - **Uiverse Galaxy**（`uiverse-io/galaxy` @ `adbd2adde0a2`，MIT）：6 组件、7 动画、28 条 Token 样本与全仓 3,802 份无脚本片段定量无障碍审计（代号 `7101`–`7106`、`7611`–`7617`）。
+  - **UI Moments**（`guanmo-ai/ui-moments` @ `a82d4693aa96`，MIT 原创核心，排除 Geist OFL-1.1 与 Astryx/Fluent 第三方示例）：6 组件、8 动画、36 条 Token 与共享解析弹簧/橡皮筋引擎（代号 `8101`–`8106`、`8611`–`8618`）。
+  - **Ghost Downloader 3**（`XiaoYouChR/Ghost-Downloader-3` @ `17b7576163af`，GPL-3.0 桌面主线）：6 组件、6 动画、32 条 Token；凡委托外部 `pyside6-fluent-widgets` 的动画参数保持 `null`，桌面与 `android/` 子工程严格分域（代号 `9101`–`9106`、`9311`–`9316`）。
+  - **CyIME**（`Cyletix/CyIME` @ `d989f28c0360`，GPL-3.0，保留商标与非商用模型边界）：6 组件、7 动画、32 条 Token，覆盖三态悬浮键盘、WCAG 4.5:1 自保玻璃与 AGSL 液态透镜、Hermite 压弹微光、键缝光网与离线实时字幕（代号 `9501`–`9506`、`9811`–`9817`）。
+  - **Token Monitor**（`Javis603/token-monitor` @ `3b2f86ce0143`，MIT 桌面主体，排除第三方商标、Basil CC-BY-4.0 与官网 Commons Clause 资产）：6 组件、7 动画、32 条 Token，覆盖贴边凹弧 Edge Dock、macOS 灵动刘海 Notch、原生代理可搜索选择器、实时速率保形曲线、跨顶层滚动条、局部 SVG 高斯模糊、四通道物理数字滚轮、40 行 FLIP 重排与 2.9 s 拓扑波导光束（代号 `9601`–`9606`、`9911`–`9917`）。
+- 为全部 30 个新增组件与 16 组独立动画编写零外部依赖离线 HTML 演示（另 19 组动画通过 `SHARED` 复用同项目组件演示），保留既有 89 个四位代号不变，全库扩展至 11 个项目、68 个组件、86 组动画、154 个固定代号。
+- 补齐 35 组新增动画的源码正则数值证据绑定、Chromium 交互/窄屏/减动测试、全量 86 组动图重录与 Skill 检索同步。五个新增上游项目均保持 `runtime_verified=false`，Web 演示验证单独留档。
 
 ## 2026-12-22 — 收录守拙鼠标动效 Skill
 
@@ -573,9 +629,11 @@ for pid,p in projects.items():
         path=base+'/references/'+name
         if (ROOT/path).exists():
             add(pid+'.reference.'+name.split('.')[0],pid,'reference',name,'来源获取与许可原文',path,path)
-publish_previews(project_order,resources,add,dump,write,DATE)
+cursor=load('skills/shouzhuo-cursor.json')
+CATALOG_DATE=max(DATE,cursor['date'],RELEASE_DATE)
+publish_previews(project_order,resources,add,dump,write,CATALOG_DATE)
 review_links=[]
-for k in project_order:
+for k in REVIEW_20261214:
     report=load(f'projects/{k}/references/motion-review.json')
     ver=report['version']
     added='、'.join(f"[{r['code']}]({ONLINE}{r['code']})" for r in report['animations'] if r['added']) or '校准现有轨道'
@@ -583,7 +641,7 @@ for k in project_order:
     review_links.append(f"| [{k}](../../projects/{k}/references/motion-review.md) | {projects[k]['commit'][:12]} | [{package} · {ver['commit'][:12]}]({projects[k]['repository']}/tree/{ver['commit']}) | {len(report['candidates'])} | {added} |")
 write('shared/comparisons/motion-review-20261214.md',f"""# 六个项目的动画复核 · 2026-12-14
 
-本轮检查已有 44 组动画的引用与演示，校准 13 组，新增 7 组。点击项目名查看每个编号的来源变化与还原边界。项目主页的版本列沿用原设计系统基线，新增条目各自锁定来源。
+本轮检查已有 44 组动画的引用与演示，校准 13 组，新增 7 组。点击项目名查看每个编号的来源变化与还原边界。项目主页的版本列沿用原设计系统基线，新增条目各自锁定来源。2026-12-26 新收录的五个项目（[uiverse-galaxy](../../projects/uiverse-galaxy/references/motion-review.md)、[ui-moments](../../projects/ui-moments/references/motion-review.md)、[ghost-downloader-3](../../projects/ghost-downloader-3/references/motion-review.md)、[cyime](../../projects/cyime/references/motion-review.md)、[token-monitor](../../projects/token-monitor/references/motion-review.md)）各自在首轮建档即留存基线复核记录。
 
 | 项目与逐项复核 | 基线提交 | 复核版本与提交 | 变动候选文件 | 本轮新增 |
 |---|---|---|---:|---|
@@ -615,7 +673,6 @@ for f in sorted((ROOT/'shared').rglob('*.md')):
 for name in ['README.md','AGENTS.md','MAINTENANCE.md','EXECUTION-REPORT.md','VALIDATION.md','CHANGELOG.md','schemas/README.md']:
     add('knowledge-base.'+name[:-3].replace('/','.'),'shared','guide',name,'知识库使用、维护与验证范围',name,verification=['inferred'])
 add('knowledge-base.skill.design-knowledge-base','shared','guide','design-knowledge-base Skill','按需定位、检索、解析资源和设计Token，按来源规格迁移实现','skills/design-knowledge-base/SKILL.md',examples=['skills/design-knowledge-base/scripts/kb.py','skills/design-knowledge-base/agents/openai.yaml'],verification=['original-reimplementation'],keywords=['skill','技能','检索','动画','design','knowledge','tokens'])
-cursor=load('skills/shouzhuo-cursor.json')
 prefix='skills/shouzhuo-cursor/'
 add(cursor['id'],'shared','guide','守拙鼠标动效 Skill','画面内模拟指针的微弧指向、点击、悬停、框选、惯性拖拽与名牌跟随',
     prefix+'SKILL.md','skills/shouzhuo-cursor.json',['skills/cursor.html']+[prefix+'demos/'+x+'.gif' for x in ('point','click','drag','tag')],
@@ -634,7 +691,7 @@ for f in sorted((ROOT/'schemas').glob('*.schema.json')):
     rel=f.relative_to(ROOT).as_posix();add('schema.'+f.name.split('.')[0],'shared','schema',f.name,'结构化数据约束',rel,rel,verification=['unverified'])
 for name in ['validation-results.json','references-build-summary.json']:
     add('knowledge-base.'+name[:-5],'shared','reference',name,'本轮构建或验证的机器可读报告',name,name,verification=['inferred'])
-dump('CATALOG.json',dict(schema_version='1.0',generated_on=max(DATE,cursor['date']),projects=[dict(id=k,manifest_path=f'projects/{k}/manifest.json') for k in projects],resources=resources))
+dump('CATALOG.json',dict(schema_version='1.0',generated_on=CATALOG_DATE,projects=[dict(id=k,manifest_path=f'projects/{k}/manifest.json') for k in project_order],resources=resources))
 if not (ROOT/'VALIDATION.md').exists():
     write('VALIDATION.md','# 审计尚未执行\n\n运行tools/validate.py后本文件记录真实结果；当前不能宣称验证通过。')
 if not (ROOT/'validation-results.json').exists():
@@ -664,6 +721,11 @@ Token数量包含主题分项与原始CSS声明，不等于独立语义角色数
 - Smooth Option Switcher 以原生单选驱动嵌套的方案与周期。先看 [submenu-expand](projects/smooth-option-switcher/animations/submenu-expand/README.md) 和 [点击区域实测](projects/smooth-option-switcher/references/browser-checks.md)，再看双滑块的坐标系。
 
 - Lilt 以单个反色焦点、按键所有权和偏移绘制服务小屏。先看 [四边追踪](projects/lilt/animations/cursor-glide/README.md)、[滚动错峰](projects/lilt/animations/scroll-wave/README.md)和[长按确认](projects/lilt/animations/hold-confirm/README.md)。16 个组件分别配有独立 HTML，[Go 双边数值例](projects/lilt/animations/cursor-glide/examples/README.md)未编译。默认分支 dev 在扫描时仅多出 README 变化，因此采用 main 对应的 v0.2.0。
+- Uiverse Galaxy 是 3,802 份无 JS 纯 CSS/Tailwind 社区片段库。先看 [3D 推按](projects/uiverse-galaxy/animations/pushable-depth-press/README.md) 与 [字母波浪下划线](projects/uiverse-galaxy/animations/wave-label-underline-reveal/README.md)，复用前须落实样式隔离、隐藏表单键盘聚焦修复与减少动态覆盖。
+- UI Moments 以无彩极简美学提供 36 款零依赖原创触觉控件与 18 款纯 CSS 加载器。先看 [果冻定向拉伸](projects/ui-moments/animations/jelly-directional-stretch/README.md)、[机械卡位拨盘](projects/ui-moments/animations/detent-spring-dial/README.md) 与 [速度阈值滑动确认](projects/ui-moments/animations/swipe-velocity-confirm/README.md)，严守与 Geist OFL-1.1 及第三方示例的边界。
+- Ghost Downloader 3 以 PySide6 + Fluent Design 构建跨平台高速下载工作台。先看 [亚克力通知栈](projects/ghost-downloader-3/animations/popup-slide-stack/README.md) 与 [分片进度补间](projects/ghost-downloader-3/animations/segmented-progress-easing/README.md)；凡委托外部 `pyside6-fluent-widgets` 的曲线参数保持 `null`，桌面主线与 `android/` 子工程严格分域。
+- CyIME 为基于 Rime 的 Android 多形态离线中文输入法。先看 [键帽 Hermite 压弹微光](projects/cyime/animations/keycap-hermite-press-glow/README.md)、[键缝光网脉冲](projects/cyime/animations/key-gap-light-network-pulse/README.md) 与 [三态悬浮键盘容器](projects/cyime/components/tri-state-floating-keyboard-container/README.md)，注意 API 33+ AGSL 降级与商标/模型合规边界。
+- Token Monitor 为零前端框架多形态 AI Token 监控桌面应用（v0.114.0）。先看 [四通道物理数字滚轮](projects/token-monitor/animations/numeric-glyph-roll/README.md)、[贴边凹弧停靠轨](projects/token-monitor/components/edge-dock-rail-and-card/README.md)、[灵动刘海面板](projects/token-monitor/components/macos-notch-panel/README.md) 与 [拓扑波导光束](projects/token-monitor/animations/topology-waveguide-pulse/README.md)，严守 OS 原生桥接、厂商商标与官网 Commons Clause 边界。
 
 ## 示例和验证
 
@@ -671,7 +733,7 @@ Token数量包含主题分项与原始CSS声明，不等于独立语义角色数
 
 10组adapted示例：Mihon2、Mobile3、Desktop2、DroidDeck3。Node验证Desktop scroll-controller（移动目标/取消/替换/卸载/DOM消失/一帧边界）、Mobile loader-clock（delta上限、停用复位、周期wrap）与DroidDeck focus-spring（多模拟步长收敛、保留速度、重定向、scale0、dt上限和临界阻尼近似）。这是数值/生命周期模型运行，不是UI运行。
 
-原有动画示例中还有 7 组未编译/未运行：4份Compose、2份React Native、1份React/CSS。没有Android/iOS/Electron应用安装、实机截图或录屏，也没有FPS/GPU/内存数据。四个应用与 Lilt 框架保持 runtime_verified=false。Web 实测范围通过 runtime_scope 限定。
+原有动画示例中还有 7 组未编译/未运行：4份Compose、2份React Native、1份React/CSS。没有Android/iOS/Electron/Qt桌面应用安装、实机截图或录屏，也没有FPS/GPU/内存数据。除 Smooth Option Switcher 外的十个上游项目均保持 runtime_verified=false。Web 独立演示实测范围通过 component-validation.json 与 preview-validation.json 单独留档。
 
 ## 可维护资产
 

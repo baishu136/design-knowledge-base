@@ -1,0 +1,492 @@
+{
+  "files": [
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "sha256": "785f10a5e966856164c97acc65b140b318e8e3d351a4ba87342b8e0b78745c2d"
+    },
+    {
+      "path": "assets/catalog.mjs",
+      "sha256": "84a509a189478c2a967fcc352305b0542c0951fd33e1adfdb1e831c3a61dd9d6"
+    },
+    {
+      "path": "assets/embed.js",
+      "sha256": "46def5ce1facad939e01e06d19ac58b07f36aeeaaf3687a42ad8e6c806650001"
+    },
+    {
+      "path": "assets/gallery.css",
+      "sha256": "8fc5a2163328efa1f94f44a83e621bc49faf14aac243cc14cbe7feae1aafe8fb"
+    },
+    {
+      "path": "assets/gallery.mjs",
+      "sha256": "b2e0cdbe2de9f8dd19164b5cc54cb566a20eaf416768658197f8cb11edb883ce"
+    },
+    {
+      "path": "assets/locale.mjs",
+      "sha256": "0fc88105b992b3978b8d1105c280a0cd874125df7bcb4763e42e01a3aab935a0"
+    },
+    {
+      "path": "assets/original-cards.mjs",
+      "sha256": "2a021852ba1933f1494b9e6c354f4dd490ee24afac9affb864fe943163731209"
+    },
+    {
+      "path": "assets/other-catalog.mjs",
+      "sha256": "91d3c1449642d09b5b76a50d8858dd1dca39583a86071063b82c33b67d4aa3c6"
+    },
+    {
+      "path": "assets/prompt.mjs",
+      "sha256": "77c918b103bed05a0482e1fc110748f3a033b571ac174eba0e02f674fe984c59"
+    },
+    {
+      "path": "assets/site.css",
+      "sha256": "81544cae5626e6bd6a729e60da816073f72c1deb9eafd0df2aa071674de3b979"
+    },
+    {
+      "path": "assets/site.mjs",
+      "sha256": "0089d9a4cc044dccabfd03013502c6466bfd1c6dcc11ed827d31a038103899b0"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "bfe0c5bb9c64b6752329626367bc72043ac93180a9538dc08ea3bddc67d24a2b"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "sha256": "3451825baefac1be8f28b6e090df88398987422ac3333e682836de58955c0642"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "9ea42229edc23c065eff741b7aa16429691cac6561e33dcdb2b57ec50f2ae1ec"
+    },
+    {
+      "path": "CREDITS.md",
+      "sha256": "40bb8f70b2255d0815ae4fb001fa884d5fc81743974997e21e72c3009f4f38ef"
+    },
+    {
+      "path": "gallery/astryx/catalog.mjs",
+      "sha256": "20dcc1e6239572b113f74272d2ec0e98b66d3232d0dff75bf1b828c8a7dc4ee8"
+    },
+    {
+      "path": "gallery/astryx/experimental/package-lock.json",
+      "sha256": "08210c845ab551c4533f6e9468046c5205f01c9a1198dd3bc18b509d2678f782"
+    },
+    {
+      "path": "gallery/astryx/experimental/package.json",
+      "sha256": "c9344d5565b4178cd2fe0e0d8b875f598777a0eeaf1ae0054149c32749ae8197"
+    },
+    {
+      "path": "gallery/astryx/experimental/src/demo.jsx",
+      "sha256": "755e46f2e8d035f9a92c169862804a1b925c704a7610da2150cd17965765dad9"
+    },
+    {
+      "path": "gallery/astryx/experimental/src/index.html",
+      "sha256": "e5708d8983e9bd62e3d0642f41d3f7641bee2499347cf983cdbab90f455d265c"
+    },
+    {
+      "path": "gallery/astryx/experimental/src/local-dataset.mjs",
+      "sha256": "ce4018c87a287e1fee1787cecf8002815de411e643577e4757d6d4e10f8aea88"
+    },
+    {
+      "path": "gallery/astryx/experimental/stories.mjs",
+      "sha256": "004f364fa3af96c5b4195af8db4990133b280b8b9f982dc06cab6f6bb6aa2d06"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/ChartAdvanced.stories.tsx",
+      "sha256": "9c5659f0f73b97b546c6c003584d2ef721046ae8db136b126d6aad4f939613ba"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/ChartDotGL.stories.tsx",
+      "sha256": "84caade832fb94cd55372f06cc035ea9c21f38862940da6564dd8a1f068b39ff"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/ChartDotGLInteractive.stories.tsx",
+      "sha256": "3da0650773e9a88a1dd59eed42d71e62d2bb81c7ed461e476a1d2bf695c9d193"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/ChartHeatmapGL.stories.tsx",
+      "sha256": "6b6283db715268af4a3833869d46b8fdeeb26b62138de01cd2a89a6bcf1fc384"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/ChartInteractions.stories.tsx",
+      "sha256": "5e8374ebf8f5b4dc527911932a9b46802fff666b33e2a63eba16517bca4c1bed"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/charts/Chart.stories.tsx",
+      "sha256": "cdad4098474178e314de236011a7d65d85d1d4240912a76558cc08cb50a3dfde"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/charts/ChartAxis.stories.tsx",
+      "sha256": "25e6e6f7e58f2e57242f6f37cd4e06fd91237e499de82e85dfdf3ac417c80d1a"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/charts/ChartGrid.stories.tsx",
+      "sha256": "43c099cf8db004bafc56f729961c0e44d1019fd5b1538a31473a64554808f9b3"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/ChartStreamGL.stories.tsx",
+      "sha256": "473aa4b3abae09455faec4ef58c3c02d17b845dcb7b28a35b08c8e708ae2c191"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/ChatReasoning.stories.tsx",
+      "sha256": "1811a0229a3666738a3eba704442d6923b5af2e057f574a583b74d8fbaac57b3"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/CircleCheckIndicator.stories.tsx",
+      "sha256": "8d2dea1a26086b7766ca836d2543e7840e65c0630b2159556a9cb56332ab8e9c"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/CircularProgress.stories.tsx",
+      "sha256": "32c3ef7c36d7056c35d745adb4aa11f09cdec489b7fa56a5e06e593c58256150"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/CodeEditor.stories.tsx",
+      "sha256": "3f510e07747b8037c34cf4ccd90e52f128b41be95afe155f7b0a926a821e3a9b"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/CommentPin.stories.tsx",
+      "sha256": "d188f60b5e5eb2041bb03bcd35a7c7d29385a9a910c180ef9407a3a25432fc83"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/Comments.stories.tsx",
+      "sha256": "f8c703e107900b7ee1355d11ae5af2009ceda84e0415010f1d9914a4b5219331"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/DialogHeroHeader.stories.tsx",
+      "sha256": "af174c6a57cbf672ab39ca035791f50ce14231e01f7317b9ebbdfe7d95fac683"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/DiffViewer.stories.tsx",
+      "sha256": "7710f3dfc5a43ee7c63a7116413f8d4c944bb7334408dc1afa4be0f8737eca03"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/EmojiPicker.stories.tsx",
+      "sha256": "336a04ad067203ac96b28c2d2e141f52296d93daded0d4f059aa530690215d8e"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/LineClamp.stories.tsx",
+      "sha256": "db2090df014a49ab25c29498c78f3c73754690ffe12934f4d051fb87998ede48"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/ListInput.stories.tsx",
+      "sha256": "3197bba062a59622f44dd1cfe474bba2b870db9267c46967374ed2b3661fc9b2"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/LogStream.stories.tsx",
+      "sha256": "7415666e452e726617a49491fd96d828cd377ed56054cd2bd3cb28fabffe1d44"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/NavigationStack.stories.tsx",
+      "sha256": "c442ad72ebbab58920f826903ef22a6f5841fa3e42faf43c1b96aef9b77f135b"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/PageControl.stories.tsx",
+      "sha256": "9f0834c55b9ee8c379aa4826908b190bf34a1e57dea3e14d1b7c851eaf87502e"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/RadialChart.stories.tsx",
+      "sha256": "9a55a18f9aeba7079efd975ce1b2c0fd74ae0070d1cfbc80492051868ca194cd"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/SankeyChart.stories.tsx",
+      "sha256": "7272a2d52f8c488d73ce56977e72d3548037dd70faf0c2c6c3c0c8ae016992d1"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/Schedule.stories.tsx",
+      "sha256": "36e5ad0c27f4ab41b47beb71c0143209af44151f141620d2e8c518c7dcd23b5c"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/SelectableCardGroup.stories.tsx",
+      "sha256": "9307f3e35071ec636afe43e0cf8d3a51fd1caeb93c38779d67dd9c76b6819a22"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/Stat.stories.tsx",
+      "sha256": "21728f89a24d2e2e28e63c2e1d09035ed9b38042d9b7009939b397c12d79431a"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/SVGIcon.stories.tsx",
+      "sha256": "00a224b34d56942c2eaf9dd626f25aab422a2b7e6cd4715b234522a6719e57b8"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/TabBar.stories.tsx",
+      "sha256": "d976bce1394f840beacb97e280494abfb579e65f80e4ede0ad34bd2fb7ec60de"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/TabBarMoreList.stories.tsx",
+      "sha256": "ca985cbcfb5781c6ddf9c8a86d2e0607097e4815cdf37b460df7d329536b457f"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/ThreeDChart.stories.tsx",
+      "sha256": "c262f1046f2ef27e1d84c89a5ebba5e30c7b740ddc8db593a244b5ce77d33b2b"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/Tour.stories.tsx",
+      "sha256": "533bb6ade632e25e37974854a94aab4006e7327df76b5bc6462c3f4a8e18b316"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/TransferList.stories.tsx",
+      "sha256": "1812f9c8875d84d26e7fba1116cfdcf1dbbd4748478ed02d2150a3ae1acf06f3"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/TransferListSelector.stories.tsx",
+      "sha256": "cc2b59e9d753f8ae6235e640940c8320c3fd8a72c205b8edb82756108358c1bf"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/VegaChart.stories.tsx",
+      "sha256": "af9cffe2c965b2724a356fb2c636437c80c73076966e1801a0acc5d602e3f276"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/packages/lab/blocks/CommentComposerShowcase.tsx",
+      "sha256": "58fad84eb42a7bc747a6a4726cd48898dab48c7f7acb8a7a93a0fa24cb3b3a36"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/packages/lab/blocks/CommentsShowcase.tsx",
+      "sha256": "c82eafd162c6fc7adc1b632b8b6dcfa9a9ab3c0d4016d9f19e43744207b5ac0b"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/packages/lab/blocks/CommentThreadInPopover.tsx",
+      "sha256": "97d492bf2ceefebeff4f43becd07ac39a202818bf2f9cf0f07cc77bcb6a5eeb2"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/packages/lab/blocks/CommentThreadShowcase.tsx",
+      "sha256": "07a689107db20cc409a940ada4b04483852920044b7b1844bbd33c4c050e546d"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/packages/lab/blocks/DialogHeroHeaderShowcase.tsx",
+      "sha256": "fa04b269efaad8d6e85fcd950231eaa4946f00aab40fe97f5ac27b5a064c3405"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/packages/lab/blocks/EmojiPickerShowcase.tsx",
+      "sha256": "5434df40cba63fdec87a7eb6eb53b23b6b687d8fd01a6342b1add427f08b1ea5"
+    },
+    {
+      "path": "gallery/astryx/other.mjs",
+      "sha256": "dd3c6f0d3ed7a3ad19dce4711fbf023a6bc0a76b02a432703b26471bf95cbfa5"
+    },
+    {
+      "path": "gallery/astryx/package-lock.json",
+      "sha256": "21e25e992849f55af565257ae7848b6ab8de4a43871cf44915878fe3db63b02a"
+    },
+    {
+      "path": "gallery/astryx/package.json",
+      "sha256": "bece3834ade565f45069f5a41a1a44bde5d94ddf678b755d8f3779cdb5e35e4b"
+    },
+    {
+      "path": "gallery/astryx/README.md",
+      "sha256": "b016a7708c5542dc0a2244265283996a3210b595c52fd725371d5f1bd3a45983"
+    },
+    {
+      "path": "gallery/astryx/showcases.mjs",
+      "sha256": "b244ccd38e28f8765fea98198c73b1aecc9b91cdafef1cd9ff4e8010e242f629"
+    },
+    {
+      "path": "gallery/astryx/src/card-fit.mjs",
+      "sha256": "7ad7cc1d9958a91493863ad84658bc455d207ce3f26c1a935f14708d2d50e174"
+    },
+    {
+      "path": "gallery/astryx/src/demo.css",
+      "sha256": "486a984de662e1808fdf06ce3f6f8c8aa830995eb0e2cd3c95d04bd9f3356042"
+    },
+    {
+      "path": "gallery/astryx/src/demo.jsx",
+      "sha256": "0323090bccd71be105e10831e0830da6d365e0e91240000f98010b58fbb3a2fa"
+    },
+    {
+      "path": "gallery/astryx/src/index.html",
+      "sha256": "ab76f08f0355704b83ff03dd7a54a389e8eb0c2dbaa4e5de3488d8c99a228a10"
+    },
+    {
+      "path": "gallery/astryx/src/template-support.jsx",
+      "sha256": "64bad3da43a8c57f5690c47f38e1175394ff804a5f0a0578a6583218d1585ef9"
+    },
+    {
+      "path": "gallery/astryx/tools/build-experimental.mjs",
+      "sha256": "360606da0c795a0a60c2f15e7eff3bb5074dfa6286c0704feb3c6734df1390c5"
+    },
+    {
+      "path": "gallery/astryx/tools/build.mjs",
+      "sha256": "28208cf56222d88000096c469cdc3b94ac1685751efa61459bc190feb88f9349"
+    },
+    {
+      "path": "gallery/astryx/tools/write-bundle.mjs",
+      "sha256": "f6916d0b76063fb31dfb3f040ac10cfb3bbd2c1f17f5197a6684910339ca5cac"
+    },
+    {
+      "path": "gallery/fluent-ui/catalog.mjs",
+      "sha256": "2b146f74d70e1992215b075ec8f23793370c87f667be0bb40d80c3f01631bb34"
+    },
+    {
+      "path": "gallery/fluent-ui/controls.jsx",
+      "sha256": "6b002c2531abc7fd551b7c7efb2630510b17f7b43ae846926b438cd3229b7381"
+    },
+    {
+      "path": "gallery/fluent-ui/feedback.jsx",
+      "sha256": "e7185e6d5af06a6159428f026d6e50824ba0200eb1ce593e2b15de87fa43845b"
+    },
+    {
+      "path": "gallery/fluent-ui/forms.jsx",
+      "sha256": "7258f2131e80fca0d08b9799259a978e52c92a07663bceeb2ea485300afb5033"
+    },
+    {
+      "path": "gallery/fluent-ui/index.html",
+      "sha256": "2c2d5bc49ad5d16d882f2bcc239de4be4b4c47883b41208fef72ccd6553389a3"
+    },
+    {
+      "path": "gallery/fluent-ui/main.jsx",
+      "sha256": "de22198675e8c4cae3d50396f0ecd4f46d15aa9f5d08181aa6b043f4abd20a3b"
+    },
+    {
+      "path": "gallery/fluent-ui/navigation.jsx",
+      "sha256": "0043c8becff6feb5c3ea39f76fc29f4441e412e7a91c1ad2617a3403ee9b8fcb"
+    },
+    {
+      "path": "gallery/fluent-ui/other.mjs",
+      "sha256": "1479b23be6e7317a93e4a7ca801eb5cdf4903e6e445ee69410d3d1007a7cf133"
+    },
+    {
+      "path": "gallery/fluent-ui/package-lock.json",
+      "sha256": "353494067ae31544069d558642181bd601fd11a56d8a1da6b5d5aeff477b82e4"
+    },
+    {
+      "path": "gallery/fluent-ui/package.json",
+      "sha256": "62ac18bc4318c27854dcbeb16b01b286d4f688b0f3cfccbbd6e2d9c378b63ad6"
+    },
+    {
+      "path": "gallery/fluent-ui/README.md",
+      "sha256": "797bd71dd5084c0dedcc7f735e9f16d6f30542a8395900e8d14a879dd2daa6fb"
+    },
+    {
+      "path": "gallery/fluent-ui/style.css",
+      "sha256": "516f84bf6183a2488b2b6b38411c4cf996ca77df0d1106695cd9f106d84ab150"
+    },
+    {
+      "path": "gallery/fluent-ui/tools/browser-scenarios.mjs",
+      "sha256": "f345c45faef93fc883b18130e5f5409b77af6a0ed3479796b1e2d9dcaacde6de"
+    },
+    {
+      "path": "gallery/fluent-ui/vite.config.mjs",
+      "sha256": "1a0e3b075730c573b50bad2d29e9a77e7c2be2dcf89f66ce56d2f9561a10b424"
+    },
+    {
+      "path": "gallery/loaders/catalog.mjs",
+      "sha256": "bfdfaddf6c499962fb833eaa6b12458e4dfefdee142f23c530835b107aa9e1f8"
+    },
+    {
+      "path": "gallery/loaders/editor.mjs",
+      "sha256": "4a493fde832b9406b47a8affde3aa03af64fe8526efe23820567855eb66f8548"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "sha256": "013b74576fd8040c3ed66840151a2add452ff5413c57fa1289d71c4c03c8937a"
+    },
+    {
+      "path": "gallery/loaders/originals.mjs",
+      "sha256": "f48cf7a012041f445a25846f410f857a3ebf87e60ddefbee2adcc9977406d29c"
+    },
+    {
+      "path": "gallery/loaders/preview.mjs",
+      "sha256": "cf0da109f93056427aa1a1fdbaa38ffc526901b91b1d8f6efd78066e8740630d"
+    },
+    {
+      "path": "gallery/loaders/snippets.mjs",
+      "sha256": "7fb38d1ba231947dee5b6bf9eb5ba09e1a22199fc30b938807898cc19400ed69"
+    },
+    {
+      "path": "gallery/loaders/style.css",
+      "sha256": "eb126658da6ddf70097df598be1b9c3ab76ddf8ea8aabeb07c2a95a767fecfb8"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "sha256": "9b2c97244c80168e46416bb0b38f339e57724986b40da6831607a1cd209f7670"
+    },
+    {
+      "path": "gallery/originals/color.html",
+      "sha256": "613916d75eb32da7b404ebb0b164bcce24461d04a2c0990dcfe79384c2447271"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "sha256": "13d7f64da0c2685209bec71dd5db8e1f700ff6b0b0aa1585e790ef9a1590c9e1"
+    },
+    {
+      "path": "gallery/originals/interaction.css",
+      "sha256": "87f4db71a890b1948f94d8b48b118fc2caedf4977193d18410c76a4f8aa9dd9e"
+    },
+    {
+      "path": "gallery/originals/interaction.mjs",
+      "sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "sha256": "11bb5ddb78928ac0e2ed87a8d67a71d78f5fe0f02ce1155d555b30018e0e4999"
+    },
+    {
+      "path": "gallery/works.js",
+      "sha256": "af0ef1143c3782f70be3c9e2f1322d0053eb120b1e6e7513c3000f382acea046"
+    },
+    {
+      "path": "index.html",
+      "sha256": "bf5bfdadcdd27ca1ed7ffea9c6281efe6d0d203785af3f2454b81416c4405458"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "42c0f7049dc85d4f6fde484fa91ba2f581a4c61c6c52df9183113496786a02b9"
+    },
+    {
+      "path": "package.json",
+      "sha256": "cd13857838659ae18af5889455c643a1364e6ccf7f898fa5393fa6a8e6977024"
+    },
+    {
+      "path": "README.md",
+      "sha256": "eec8cbcc19c4463c33551c0a873f798eb3a01716c3d31007037c861d9bd0b0b1"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "766127737f08921107bd17d496afbe713e738800e498ad125497dccdcbba1ff5"
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "a4d9561e83fc62b999aa6747ab21a8146589a5e32d61fa409aca8494f90b14f8"
+    },
+    {
+      "path": "tools/browser-site.mjs",
+      "sha256": "a3c01c35d4f0e3a1ba9a7626e305482382ac05a84e98d7468f99fd0d4e93b5af"
+    },
+    {
+      "path": "tools/build-original-cards.mjs",
+      "sha256": "de938189322cbb52594566e76eaa1f7c6a9bb63bce2c5cf9c6244c4ea1f25c0d"
+    },
+    {
+      "path": "tools/build-standalone.mjs",
+      "sha256": "216e7d600d8e42ac0e1342df4caba93c587eb9ff9d99bc79c4606634441721a2"
+    },
+    {
+      "path": "tools/card-previews.test.mjs",
+      "sha256": "b5653d1a8909a0d2246a48ea03772f38eecb045b5a9c06a86e421f8a65747357"
+    },
+    {
+      "path": "tools/gesture-recovery.test.mjs",
+      "sha256": "2ad51a456d063b61e9935d6d4500c06769132f8cda6da52d7ff776a1145023ef"
+    },
+    {
+      "path": "tools/package-site.mjs",
+      "sha256": "27a71a657ea0b541d5f32145f28bf8e19ddc461288ee37025021298e564c06dd"
+    },
+    {
+      "path": "tools/performance.test.mjs",
+      "sha256": "950e29e3c5a77e10201b5576877d0daf2b87174e86de502646cf7c7a491c65f4"
+    },
+    {
+      "path": "tools/release-browser.test.mjs",
+      "sha256": "3732a7b09786a43fecec8ebd5ca782ebb10acdcfb34336e72943708f5169b84f"
+    },
+    {
+      "path": "tools/standalone.test.mjs",
+      "sha256": "cd8362c33a08964312ed46c414a35ab5a2709999b811612158e217be5b4a2ed3"
+    }
+  ]
+}

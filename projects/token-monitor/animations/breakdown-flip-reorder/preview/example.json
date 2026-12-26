@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "project": "token-monitor",
+  "animation_id": "token-monitor.animation.breakdown-flip-reorder",
+  "id": "token-monitor.example.motion-breakdown-flip-reorder",
+  "name": "高密度明细行 FLIP 重排、错峰入场与条形缩放（9914）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+  "upstream_license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+  "scope": "刷新排名快照，观察 280 ms WAAPI FLIP 换位、新行 7 px 上浮 18 ms 错峰入场与 GPU scaleX 占比条同步缩放。",
+  "differences": "独立 Web 重写。精确复现 breakdownMotion.js 的 280 ms FLIP（cubic-bezier(0.22,1,0.36,1)）、240 ms 入场与 18 ms 错峰，及 rowNumberMotion.js 420 ms 读数更新。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 280 ms FLIP 排名重排与 240 ms 错峰入场",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "src/electron/renderer/breakdownRenderPolicy.js",
+      "symbol": "MAX_ANIMATED_BREAKDOWN_ROWS",
+      "line": 12,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "375bcde1fbe4317a3814d94e207dd119d93a1ffd49c1bef1316e6c698e9c2b2a",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/breakdownRenderPolicy.js#L12"
+    },
+    {
+      "path": "src/electron/renderer/breakdownMotion.js",
+      "symbol": "FLIP reorder animate",
+      "line": 105,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "6d3bb74cb9a0cc6fb2e78518f15ebcef7fc605c2ef7c6d20d15f395de6b125d2",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/breakdownMotion.js#L105"
+    },
+    {
+      "path": "src/electron/renderer/breakdownMotion.js",
+      "symbol": "enter stagger",
+      "line": 110,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "6d3bb74cb9a0cc6fb2e78518f15ebcef7fc605c2ef7c6d20d15f395de6b125d2",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/breakdownMotion.js#L110"
+    },
+    {
+      "path": "src/electron/renderer/breakdownMotion.js",
+      "symbol": "enter animate",
+      "line": 114,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "6d3bb74cb9a0cc6fb2e78518f15ebcef7fc605c2ef7c6d20d15f395de6b125d2",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/breakdownMotion.js#L114"
+    },
+    {
+      "path": "src/electron/renderer/rowNumberMotion.js",
+      "symbol": "rowNumberMotion default duration",
+      "line": 86,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "cb65c9cc0fb73fd78bcc6ac3ea140759e21d1c7f5996ecc81e471e8847115712",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/rowNumberMotion.js#L86"
+    },
+    {
+      "path": "src/electron/renderer/styles.css",
+      "symbol": ".bar-fill",
+      "line": 6518,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "ab5473e8de22578badb248f7d66be65ce16964dc9a826fe7a9e5ce182ba421b6",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/styles.css#L6518"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

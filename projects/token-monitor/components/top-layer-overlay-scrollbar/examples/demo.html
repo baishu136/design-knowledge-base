@@ -1,0 +1,139 @@
+<!doctype html>
+<!-- original-reimplementation · token-monitor.component.top-layer-overlay-scrollbar · https://github.com/Javis603/token-monitor 3b2f86ce0143827fde93683bbb5ed8d81727efe7 · upstream MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)
+     Independent web behavior study. See ../../../LICENSE-NOTES.md and example.json. -->
+<html lang="zh-CN" class="token-monitor">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>跨顶层叠层悬浮滚动条（9605） · Token Monitor</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#f5f6f8;--card:white;--ink:#19191c;--muted:#686b72;--line:#dedfe4;--soft:#f3f4f6;--accent:#146840;--wash:#e4f5eb;--act:#19191c;--on:white;--round:15px;--shadow:0 12px 42px #2630490a,0 2px 6px #26304906}
+.cherry-studio-app{--bg:#f5f5f5;--round:23px;--accent:#087244;--soft:#f8f8f8;--wash:#e7f7ee}
+.mihon{--bg:#f1f3fb;--card:#fefbff;--ink:#1b1b1f;--muted:#44464f;--line:#d9dce9;--soft:#f3edf7;--wash:#d9e2ff;--accent:#0058ca;--act:#0058ca;--round:26px}
+.droiddeck{color-scheme:dark;--bg:#0a0b0d;--ink:#f2f4f7;--card:#121417;--line:#30353d;--muted:#9aa3af;--soft:#1a1d22;--accent:#52b5ff;--wash:#163249;--act:linear-gradient(120deg,#1a9fff,#1487db);--on:#03111f;--round:18px;--shadow:0 24px 64px #0003}
+.uiverse-galaxy{--accent:#5b21b6;--wash:#ede9fe;--round:14px}
+.ui-moments{--bg:#fafafa;--card:#ffffff;--ink:#09090b;--muted:#71717a;--line:#e4e4e7;--soft:#f4f4f5;--accent:#18181b;--wash:#f4f4f5;--act:#18181b;--on:#ffffff;--round:12px}
+.ghost-downloader-3{--bg:#f3f3f3;--card:#ffffff;--ink:#1a1a1a;--muted:#5c5c5c;--line:#e0e0e0;--soft:#ececec;--accent:#0067c0;--wash:#e5f1fb;--act:#0067c0;--on:#ffffff;--round:10px}
+.cyime{--bg:#f2f5fa;--card:#ffffff;--ink:#18202c;--muted:#5b6778;--line:#d8e1ec;--soft:#eaf0f8;--accent:#2563eb;--wash:#e0ecff;--act:#2563eb;--on:#ffffff;--round:16px}
+.token-monitor{--bg:#f3f5f8;--card:#ffffff;--ink:#1f1e1c;--muted:#54524e;--line:#d9dde3;--soft:#eceff3;--accent:#18794e;--wash:#e3f4ec;--act:#24292f;--on:#ffffff;--round:14px}
+body{margin:0;font:14px/1.55 "Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+main{width:min(100% - 40px,840px);margin:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-block:36px}
+header,.row,.tools,.actions{display:flex;align-items:center;gap:12px}
+header,.row{justify-content:space-between}
+header{margin-bottom:22px}
+header>div{min-width:0}
+.brand{display:flex;align-items:center;gap:8px;color:var(--accent);font-size:12px;font-weight:650;letter-spacing:.03em}
+.brand:before,#status:before{content:"";display:inline-block;width:8px;height:8px;background:currentColor;border-radius:50%;flex:none}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(22px,4vw,30px);line-height:1.27;margin:8px 0;font-weight:660;letter-spacing:-.03em;overflow-wrap:anywhere}
+h2{font-size:20px;letter-spacing:-.02em}h3{font-size:16px}
+p,small,.muted,summary{color:var(--muted)}small{font-size:12px}strong,b{font-weight:650}
+button,select,input{font:inherit;color:inherit;max-width:100%}
+button,select{cursor:pointer;min-height:36px;display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:7px 13px;font-weight:550;line-height:1.4}
+button:hover:enabled{background:var(--soft)}
+button:disabled,input:disabled{cursor:default;opacity:.4}
+button.action{color:var(--on);background:var(--act);border:0}
+button.action:hover:enabled{background:var(--act);filter:brightness(1.09)}
+button.ghost{background:transparent;border-color:transparent}
+button[aria-pressed=true],button[aria-selected=true]{color:var(--accent);border-color:transparent;background:var(--wash)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+input[type=range],input[type=checkbox],input[type=radio]{accent-color:var(--accent);cursor:pointer}
+input[type=range]{width:min(180px,100%);min-width:60px;flex:1}
+input[type=text],input[type=search]{border:1px solid var(--line);border-radius:9px;padding:9px 12px;background:var(--card);min-width:0}
+label{display:inline-flex;align-items:center;gap:6px}
+.tools,.actions{flex-wrap:wrap;gap:10px}.tools{justify-content:center;margin-top:20px}.actions{justify-content:flex-end}
+.stage{display:grid;place-items:center;min-height:clamp(315px,52svh,560px);padding:24px;isolation:isolate;border-radius:24px;border:1px solid var(--line);background:radial-gradient(color-mix(in srgb,var(--muted) 19%,transparent) .8px,transparent 1px) 0 0/17px 17px}
+.stage>*{min-width:0}.card,dialog{background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:var(--round);width:min(100%,440px);padding:24px;color:var(--ink)}
+dialog{max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);overscroll-behavior:contain}
+dialog::backdrop{background:#0007}
+.card>p,dialog p{margin:6px 0 20px}
+.stack{display:grid;gap:12px}
+.tag{background:var(--wash);color:var(--accent);font-weight:600;font-size:12px;padding:4px 9px;border-radius:7px}
+#reset{align-self:flex-start;flex:none;font-size:13px;background:transparent;padding:6px 10px}
+#status{margin:20px auto 0;color:var(--muted);display:flex;align-items:center;gap:8px;font-size:13px;font-variant-numeric:tabular-nums;min-height:21px}
+#status:before{color:var(--accent);width:6px;height:6px}
+details{border-top:1px solid var(--line);margin-top:24px;padding-top:12px;font-size:12px;overflow-wrap:anywhere}
+summary{cursor:pointer}details p{margin-top:8px}details a{color:var(--accent)}[hidden]{display:none!important}
+svg{flex:none;vertical-align:middle}
+.spin{width:16px;height:16px;border-radius:50%;border:2px solid currentColor;border-right-color:transparent;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:550px){main{width:calc(100% - 24px);padding-block:18px}.stage{padding:12px}.card{padding:16px}header{gap:6px}header p{font-size:13px}.tools{gap:8px}.row{gap:8px}}
+.osb-host{position:relative;width:min(100%,340px);height:212px;border-radius:12px;background:var(--card);border:1px solid var(--line);overflow:hidden}
+        .osb-view{height:100%;overflow-y:auto;scrollbar-width:none;padding:6px 10px}
+        .osb-view::-webkit-scrollbar{display:none}
+        .osb-row{display:flex;justify-content:space-between;padding:8px 4px;border-bottom:1px solid var(--line);font:12px/1.3 ui-monospace,Consolas,monospace;font-variant-numeric:tabular-nums}
+        .osb-track{position:absolute;top:1px;right:1px;bottom:1px;width:10px;opacity:0;transition:opacity 160ms ease}
+        .osb-track.vis{opacity:1}
+        .osb-thumb{position:absolute;right:1px;width:40%;border-radius:999px;background:rgba(31,30,28,.34);transition:width 120ms ease,background-color 120ms ease;cursor:grab;touch-action:none}
+        .osb-track.hov .osb-thumb,.osb-track.drag .osb-thumb{width:65%;background:rgba(31,30,28,.6)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<main>
+<header><div><div class="brand">Token Monitor</div><h1>跨顶层叠层悬浮滚动条（9605）</h1><p>滚动列表或点击按钮，观察不占宽度的 10 px 叠层滚动条显现、悬停/拖拽 120 ms 由 40% 扩至 65% 与 800 ms 自动淡隐。</p></div>
+<button id="reset" title="重置演示"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6 M3 10a9 9 0 1 1 2 8"/></svg>重置</button></header>
+<div class="stage">
+          <div class="osb-host" id="osb-host">
+            <div id="osb-view" class="osb-view" tabindex="0" aria-label="会话列表"></div>
+            <div id="osb-track" class="osb-track" aria-hidden="true"><div id="osb-thumb" class="osb-thumb"></div></div>
+          </div>
+        </div>
+        <div class="tools">
+          <button id="jump-btn" class="action">向下滚一页</button>
+          <button id="top-btn">回到顶部</button>
+        </div>
+<output role="status" id="status" aria-live="polite"></output>
+<details><summary>独立 Web 演示 · 实现差异与来源</summary>
+<p>独立 Web 复现 overlayScrollbar.js 的 TRACK_WIDTH=10、TRACK_INSET=1、END_GAP=3、MIN_THUMB=20、HIDE_DELAY=800 与 40%→65% 悬停扩展；不含多 Top-Layer Popover 重挂载逻辑。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)。</p>
+<p><a href="https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/overlayScrollbar.js#L38" target="_blank" rel="noopener">token-monitor.component.top-layer-overlay-scrollbar · 3b2f86ce0143 ↗</a></p></details>
+</main>
+<script>
+'use strict';
+const $=selector=>document.querySelector(selector);
+const all=selector=>Array.from(document.querySelectorAll(selector));
+const say=text=>$('#status').textContent=text;
+const clamp=(n,a,b)=>Math.max(a,Math.min(n,b));
+const motion=matchMedia('(prefers-reduced-motion: reduce)');
+const ms=n=>motion.matches?0:n;
+$('#reset').onclick=()=>location.replace(location.href);
+function backdrop(dialog,close){
+  dialog.addEventListener('cancel',e=>{e.preventDefault();close()});
+  dialog.addEventListener('click',e=>{
+    const b=dialog.getBoundingClientRect();
+    if(e.target===dialog&&(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom))close();
+  });
+}
+function drag(el,start,move,end){
+  let pointer;
+  el.style.touchAction='none';
+  el.addEventListener('pointerdown',e=>{
+    if(e.button!==0||pointer!==undefined)return;
+    pointer=e.pointerId;el.setPointerCapture(pointer);start(e);
+  });
+  el.addEventListener('pointermove',e=>{if(e.pointerId===pointer)move(e)});
+  for(const event of ['pointerup','pointercancel','lostpointercapture'])
+    el.addEventListener(event,e=>{if(e.pointerId===pointer){pointer=undefined;end(e,event!=='pointerup')}});
+}
+const view=$('#osb-view'),track=$('#osb-track'),thumb=$('#osb-thumb');
+        for(let i=1;i<=28;i++){const r=document.createElement('div');r.className='osb-row';r.innerHTML=`<span>Session #${String(i).padStart(2,'0')}</span><b>${(i*3.4).toFixed(1)}K</b>`;view.append(r)}
+        let hideT=0,dragging=false,hovered=false,sy=0,base=0;
+        function sync(reveal=true){
+          const maxScroll=Math.max(1,view.scrollHeight-view.clientHeight);
+          const avail=track.clientHeight-6,th=Math.max(20,avail*(view.clientHeight/view.scrollHeight));
+          const travel=Math.max(1,avail-th),top=3+(view.scrollTop/maxScroll)*travel;
+          thumb.style.height=th.toFixed(1)+'px';thumb.style.top=top.toFixed(1)+'px';
+          if(reveal){
+            track.classList.add('vis');clearTimeout(hideT);
+            if(!hovered&&!dragging)hideT=setTimeout(()=>track.classList.remove('vis'),800);
+          }
+          say('滚动位置 '+Math.round(view.scrollTop/maxScroll*100)+'% · 轨宽 10 px / 800 ms 自动隐退');
+        }
+        view.onscroll=()=>sync(true);
+        track.onpointerenter=()=>{hovered=true;track.classList.add('hov','vis');clearTimeout(hideT);say('悬停加粗 · 120 ms 40%→65% 暂停隐藏')};
+        track.onpointerleave=()=>{hovered=false;track.classList.remove('hov');if(!dragging)hideT=setTimeout(()=>track.classList.remove('vis'),800)};
+        drag(thumb,e=>{dragging=true;track.classList.add('drag','vis');clearTimeout(hideT);sy=e.clientY;base=view.scrollTop},
+          e=>{const avail=track.clientHeight-6,th=thumb.offsetHeight,travel=Math.max(1,avail-th);view.scrollTop=base+(e.clientY-sy)/travel*(view.scrollHeight-view.clientHeight)},
+          ()=>{dragging=false;track.classList.remove('drag');if(!hovered)hideT=setTimeout(()=>track.classList.remove('vis'),800)});
+        $('#jump-btn').onclick=()=>{view.scrollTop=Math.min(view.scrollHeight-view.clientHeight,view.scrollTop+160);sync(true)};
+        $('#top-btn').onclick=()=>{view.scrollTop=0;sync(true)};
+        sync(false);say('叠层滚动条就绪 · 不占布局宽度，滚动后显现');
+</script>
+</html>

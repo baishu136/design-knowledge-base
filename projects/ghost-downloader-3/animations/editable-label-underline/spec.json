@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "id": "ghost-downloader-3.animation.editable-label-underline",
+  "name": "可编辑文件名悬停下划线滑展",
+  "project": "ghost-downloader-3",
+  "category": "hover-affordance",
+  "effect": "静态呈纯净无框正文，鼠标移入 150ms OutCubic 在文字基线下 2px 处自左向右绘出 1px 下划线提示可点重命名，移出平滑收回。",
+  "applicable": "高密度草稿/列表中的静默行内重命名字段。",
+  "not_applicable": "纯触屏界面或需无需悬停即显眼可输入的表单项。",
+  "trigger": "EditableLabel.enterEvent / leaveEvent。",
+  "start_state": {
+    "underline_progress": 0.0
+  },
+  "end_state": {
+    "underline_progress": 1.0
+  },
+  "timing": {
+    "duration_ms": 150,
+    "delay_ms": null,
+    "easing": {
+      "type": "qt-out-cubic",
+      "qt_enum": "QEasingCurve.Type.OutCubic"
+    },
+    "spring": null,
+    "repeat": false
+  },
+  "properties": {
+    "animated_property": "underlineProgress",
+    "stroke_width_px": 1,
+    "baseline_offset_px": 2
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "underline_progress": 0.0
+    },
+    "to": {
+      "underline_progress": 1.0
+    }
+  },
+  "synchronization": "通过 Qt @Property(float) underlineProgress 驱动 150ms OutCubic 补间，paintEvent 按比例绘制覆盖可见省略文本宽度的 1px 抗锯齿水平线。",
+  "interruption": "进出切换 stop() 从实时进度平滑反向；点击切换成 LineEdit 触发 hideEvent 时强制归零，避免编辑结束残留半条线。",
+  "gesture": null,
+  "accessibility": "未检查减动且未设键盘 FocusPolicy；迁移时应同时在 :focus-visible 下展现下划线。",
+  "dependencies": [
+    "Python >=3.13",
+    "PySide6 ~=6.10.3",
+    "pyside6-fluent-widgets 1.11.3.6 (soft fork)",
+    "pysidesix-frameless-window 0.8.2",
+    "Win32 DWM / PyObjC / KWin Shadow"
+  ],
+  "sources": [
+    {
+      "path": "app/view/components/labels.py",
+      "symbol": "EditableLabel underline duration",
+      "line": 124,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "c080412ce88a643a3b3b5fffb659ade791f9201d9637ed9264fb167fb84f1172",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/labels.py#L124"
+    },
+    {
+      "path": "app/view/components/labels.py",
+      "symbol": "EditableLabel OutCubic",
+      "line": 125,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "c080412ce88a643a3b3b5fffb659ade791f9201d9637ed9264fb167fb84f1172",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/labels.py#L125"
+    },
+    {
+      "path": "app/view/components/labels.py",
+      "symbol": "EditableLabel baseline +2",
+      "line": 191,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "c080412ce88a643a3b3b5fffb659ade791f9201d9637ed9264fb167fb84f1172",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/labels.py#L191"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "单条 1px 直线自绘，零布局重排，开销极低。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "GPL-3.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "9315",
+  "display_name": "可编辑文件名悬停下划线滑展（9315）",
+  "example_paths": [
+    "projects/ghost-downloader-3/animations/editable-label-underline/preview/demo.html"
+  ],
+  "related_resources": [
+    "ghost-downloader-3.example.motion-editable-label-underline"
+  ],
+  "preview_path": "projects/ghost-downloader-3/animations/editable-label-underline/preview/demo.html"
+}

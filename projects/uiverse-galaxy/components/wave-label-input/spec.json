@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "id": "uiverse-galaxy.component.wave-label-input",
+  "name": "波浪浮动标签输入框",
+  "project": "uiverse-galaxy",
+  "purpose": "聚焦或有值时通过逐字波浪上浮标签与中心展开下划线强化输入引导（来源 Inputs/AbanoubMagdy1_afraid-yak-99.html，作者 AbanoubMagdy1）。",
+  "structure": ".wave-group 内顺序放置 <input required>、下划线承载 <span class=\"bar\"> 与 <label>，标签将每个字符拆分为带内联 --index 的 <span class=\"label-char\">。",
+  "parameters": "宽 200px、输入字号 16px、底线 1px solid #515151；初始标签 18px #999，激活态 translateY(-20px) 14px #5264AE；字符错峰 calc(var(--index)*0.05s)，过渡 0.2s ease；高亮条高 2px 双向各扩 50%。",
+  "states": "静止空值；聚焦（字符波浪上浮 + 底线双向展开）；失焦有值 :valid（底线收回，标签常驻顶部）。缺失 :invalid、:disabled 与焦点环。",
+  "api": "原生 <input> 值与表单事件；通过 HTML 内联 CSS 变量 --index 传入字符序号。",
+  "behavior": ":focus 与 :valid 借通用兄弟选择器 ~ 驱动下划线与字符；失焦后若为空则字符按原延迟回落。",
+  "migration": "非必填字段改用 placeholder=\" \" + :not(:placeholder-shown)；给拆分字符加 aria-hidden=\"true\" 并另配 sr-only 完整 label 防止读屏逐字拼读；改用 transform scale 替代 font-size/width 动画消除重排，顶部预留 20px 空间。",
+  "minimal_usage": "<div class=\"wave-group\"><input id=\"f1\" placeholder=\" \" class=\"input\"><span class=\"bar\"></span><label for=\"f1\" class=\"label\"><span class=\"sr-only\">Name</span><span aria-hidden=\"true\" class=\"label-char\" style=\"--index:0\">N</span>...</label></div>",
+  "not_applicable": "超过 12 字符的长标签（累计延迟过长）、需要常驻 placeholder 格式示例的日期/编号字段。",
+  "sources": [
+    {
+      "path": "Inputs/AbanoubMagdy1_afraid-yak-99.html",
+      "symbol": ".wave-group HTML --index",
+      "line": 5,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "c6d57ff2af73d470d743f01c041c0d3145424f3acae0b48a937904fb22d954c3",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/AbanoubMagdy1_afraid-yak-99.html#L5"
+    },
+    {
+      "path": "Inputs/AbanoubMagdy1_afraid-yak-99.html",
+      "symbol": ".wave-group .input",
+      "line": 23,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "c6d57ff2af73d470d743f01c041c0d3145424f3acae0b48a937904fb22d954c3",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/AbanoubMagdy1_afraid-yak-99.html#L23"
+    },
+    {
+      "path": "Inputs/AbanoubMagdy1_afraid-yak-99.html",
+      "symbol": ".wave-group .label-char",
+      "line": 44,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "c6d57ff2af73d470d743f01c041c0d3145424f3acae0b48a937904fb22d954c3",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/AbanoubMagdy1_afraid-yak-99.html#L44"
+    },
+    {
+      "path": "Inputs/AbanoubMagdy1_afraid-yak-99.html",
+      "symbol": ".wave-group floating label active",
+      "line": 49,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "c6d57ff2af73d470d743f01c041c0d3145424f3acae0b48a937904fb22d954c3",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/AbanoubMagdy1_afraid-yak-99.html#L49"
+    },
+    {
+      "path": "Inputs/AbanoubMagdy1_afraid-yak-99.html",
+      "symbol": ".wave-group .bar:before/.bar:after",
+      "line": 66,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "c6d57ff2af73d470d743f01c041c0d3145424f3acae0b48a937904fb22d954c3",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/AbanoubMagdy1_afraid-yak-99.html#L66"
+    },
+    {
+      "path": "Inputs/AbanoubMagdy1_afraid-yak-99.html",
+      "symbol": ".wave-group underline focus expand",
+      "line": 80,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "c6d57ff2af73d470d743f01c041c0d3145424f3acae0b48a937904fb22d954c3",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/AbanoubMagdy1_afraid-yak-99.html#L80"
+    }
+  ],
+  "related_resources": [
+    "uiverse-galaxy.animation.wave-label-underline-reveal",
+    "uiverse-galaxy.example.component-wave-label-input"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Tailwind CSS (subset)",
+    "Inline SVG"
+  ],
+  "license": "MIT",
+  "code": "7103",
+  "display_name": "波浪浮动标签输入框（7103）",
+  "example_paths": [
+    "projects/uiverse-galaxy/components/wave-label-input/examples/demo.html"
+  ],
+  "preview_path": "projects/uiverse-galaxy/components/wave-label-input/examples/demo.html"
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "project": "ghost-downloader-3",
+  "component_id": "ghost-downloader-3.component.segmented-progress-bar",
+  "id": "ghost-downloader-3.example.component-segmented-progress-bar",
+  "name": "SegmentedProgressBar 多线程分段进度条 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+  "upstream_repository": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+  "upstream_license": "GPL-3.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "features/http_pack/cards.py",
+      "symbol": "SegmentedProgressBar.FILL_EASING",
+      "line": 14,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "7be9a9ff7fa6c4c5c1cc4b00fb6dc6bb418763b7076528f491ce08180c93f78f",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/features/http_pack/cards.py#L14"
+    },
+    {
+      "path": "features/http_pack/cards.py",
+      "symbol": "SegmentedProgressBar timer",
+      "line": 26,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "7be9a9ff7fa6c4c5c1cc4b00fb6dc6bb418763b7076528f491ce08180c93f78f",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/features/http_pack/cards.py#L26"
+    },
+    {
+      "path": "features/http_pack/cards.py",
+      "symbol": "SegmentedProgressBar paused color",
+      "line": 64,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "7be9a9ff7fa6c4c5c1cc4b00fb6dc6bb418763b7076528f491ce08180c93f78f",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/features/http_pack/cards.py#L64"
+    },
+    {
+      "path": "features/http_pack/cards.py",
+      "symbol": "HttpTaskCard._createProgressBar",
+      "line": 134,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "7be9a9ff7fa6c4c5c1cc4b00fb6dc6bb418763b7076528f491ce08180c93f78f",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/features/http_pack/cards.py#L134"
+    }
+  ],
+  "scope": "点击推进分段下载或拆分新线程，观察 16 ms 指数趋近（0.25）平滑生长与相邻分块自动融合。",
+  "differences": "独立复现 features/http_pack/cards.py 的 FILL_EASING=0.25、16 ms 补间、相邻重叠合并及运行/暂停/错误语义色。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。分块推进补间、线程窃取拆分与状态色切换",
+  "runtime_evidence": "component-validation.json"
+}

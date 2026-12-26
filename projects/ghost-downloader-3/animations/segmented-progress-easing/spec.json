@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "id": "ghost-downloader-3.animation.segmented-progress-easing",
+  "name": "多线程分块进度条指数平滑补间",
+  "project": "ghost-downloader-3",
+  "category": "progress-interpolation",
+  "effect": "将 1Hz 采样的离散多线程字节偏移按 16ms 指数逼近（系数 0.25）平滑生长为多段圆角胶囊，接壤区间自动融合。",
+  "applicable": "低频采样但需顺滑连续视觉反馈的多段并发进度条。",
+  "not_applicable": "要求严格固定闭合时长或与刷新率无关匀速推进的时间轴（本实现固定 16ms 步进未按 dt 校正）。",
+  "trigger": "TaskPage 每 1000ms 刷新调用 setValue() 启动 16ms 补间定时器。",
+  "start_state": {
+    "first_sample": "snap to target",
+    "new_subworker": "sw.start",
+    "existing": "previous shown"
+  },
+  "end_state": {
+    "each_subworker": "sw.position (snap when diff <= 1 byte)"
+  },
+  "timing": {
+    "duration_ms": null,
+    "delay_ms": null,
+    "easing": {
+      "type": "exponential-decay-step",
+      "factor": 0.25,
+      "interval_ms": 16,
+      "snap_threshold_bytes": 1
+    },
+    "spring": null,
+    "repeat": "16ms tick until all segments settle"
+  },
+  "properties": {
+    "fill_easing": 0.25,
+    "timer_interval_ms": 16,
+    "snap_threshold_bytes": 1,
+    "bar_height_px": 4
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "first_sample": "snap to target",
+      "new_subworker": "sw.start",
+      "existing": "previous shown"
+    },
+    "to": {
+      "each_subworker": "sw.position (snap when diff <= 1 byte)"
+    }
+  },
+  "synchronization": "每 16ms 执行 shown += (target - shown) * 0.25，过滤完成分块后经 _toMergedSpans() 排序合并重叠字节段，抗锯齿绘制 4px 圆角胶囊。",
+  "interruption": "天然可中断：网络波动或分块窃取随时改写 target，指数追近无缝贴合，全部收敛自动停表。",
+  "gesture": null,
+  "accessibility": "未检查系统减动偏好；减动迁移时应停用定时器直接绘目标值。",
+  "dependencies": [
+    "Python >=3.13",
+    "PySide6 ~=6.10.3",
+    "pyside6-fluent-widgets 1.11.3.6 (soft fork)",
+    "pysidesix-frameless-window 0.8.2",
+    "Win32 DWM / PyObjC / KWin Shadow"
+  ],
+  "sources": [
+    {
+      "path": "features/http_pack/cards.py",
+      "symbol": "SegmentedProgressBar.FILL_EASING",
+      "line": 14,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "7be9a9ff7fa6c4c5c1cc4b00fb6dc6bb418763b7076528f491ce08180c93f78f",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/features/http_pack/cards.py#L14"
+    },
+    {
+      "path": "features/http_pack/cards.py",
+      "symbol": "SegmentedProgressBar timer",
+      "line": 26,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "7be9a9ff7fa6c4c5c1cc4b00fb6dc6bb418763b7076528f491ce08180c93f78f",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/features/http_pack/cards.py#L26"
+    },
+    {
+      "path": "features/http_pack/cards.py",
+      "symbol": "SegmentedProgressBar step",
+      "line": 40,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "7be9a9ff7fa6c4c5c1cc4b00fb6dc6bb418763b7076528f491ce08180c93f78f",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/features/http_pack/cards.py#L40"
+    },
+    {
+      "path": "app/view/cards/task_cards.py",
+      "symbol": "TaskCard progress geometry",
+      "line": 563,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "4abde4c5ecf4e01e07285c0a855f4d75fcfd71d26bc91ecb12b21235d7be43a7",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/cards/task_cards.py#L563"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "静态/暂停零开销；大量并发可见下载卡各自持有独立 16ms QTimer，高密度列表迁移宜合用共享帧时钟。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "GPL-3.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "9312",
+  "display_name": "多线程分块进度条指数平滑补间（9312）",
+  "example_paths": [
+    "projects/ghost-downloader-3/components/segmented-progress-bar/examples/demo.html"
+  ],
+  "related_resources": [
+    "ghost-downloader-3.component.segmented-progress-bar",
+    "ghost-downloader-3.example.component-segmented-progress-bar"
+  ],
+  "preview_path": "projects/ghost-downloader-3/components/segmented-progress-bar/examples/demo.html"
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "project": "cyime",
+  "component_id": "cyime.component.realtime-caption-bar-and-ribbon",
+  "id": "cyime.example.component-realtime-caption-bar-and-ribbon",
+  "name": "实时字幕浮条与对数梅尔声带 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+  "upstream_repository": "https://github.com/Cyletix/CyIME",
+  "upstream_license": "GPL-3.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/caption/CallCaptionBar.kt",
+      "symbol": "CallCaptionBar",
+      "line": 77,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "89796b9134d559363f55ecd8c950ef4997bde131479bea347275d26067ddaf28",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/caption/CallCaptionBar.kt#L77"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/caption/SoundRibbon.kt",
+      "symbol": "ATTACK",
+      "line": 22,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "d314af2ea7d1a5aa5e55f504eda1dbfca1f17543d642828c20b9d08aa5f19b0b",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/caption/SoundRibbon.kt#L22"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/caption/ProgressiveText.kt",
+      "symbol": "CATCH_UP_S",
+      "line": 41,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "96e309667c1e8e02e68510b82b2104beded12e97ca23baca07181967bdcbf798",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/caption/ProgressiveText.kt#L41"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/caption/CaptionBarWindow.kt",
+      "symbol": "TOP_SAFE_MARGIN_DP",
+      "line": 23,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "c2de2374a9313692ad4c1a6672f235530a0ab433572979258bd3db39ef625b21",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/caption/CaptionBarWindow.kt#L23"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/caption/CaptionFrames.kt",
+      "symbol": "CAPTION_TICK_MS",
+      "line": 15,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "3ad204e5067ba6f2d4bf465ecb2f903835a6517d97f4010bf0e96ca7090bd287",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/caption/CaptionFrames.kt#L15"
+    }
+  ],
+  "scope": "模拟说话流式出字与二遍纠错高亮（强调色 1 秒渐稳），观察 30 Hz 对称频谱声带；静音时收折为右下角胶囊。",
+  "differences": "独立复现 CallCaptionBar / SoundRibbon / ProgressiveText 的 33 ms 帧钟节流、ATTACK=32 / RELEASE=7 声带攻放、五档适老化字号与静音胶囊收折；语音流为本地模拟数据。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。流式出字与二遍纠错、静音胶囊折叠与适老化字号",
+  "runtime_evidence": "component-validation.json"
+}

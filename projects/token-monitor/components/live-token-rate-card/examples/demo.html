@@ -1,0 +1,183 @@
+<!doctype html>
+<!-- original-reimplementation · token-monitor.component.live-token-rate-card · https://github.com/Javis603/token-monitor 3b2f86ce0143827fde93683bbb5ed8d81727efe7 · upstream MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)
+     Independent web behavior study. See ../../../LICENSE-NOTES.md and example.json. -->
+<html lang="zh-CN" class="token-monitor">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>实时 Token 速率波形卡片（9604） · Token Monitor</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#f5f6f8;--card:white;--ink:#19191c;--muted:#686b72;--line:#dedfe4;--soft:#f3f4f6;--accent:#146840;--wash:#e4f5eb;--act:#19191c;--on:white;--round:15px;--shadow:0 12px 42px #2630490a,0 2px 6px #26304906}
+.cherry-studio-app{--bg:#f5f5f5;--round:23px;--accent:#087244;--soft:#f8f8f8;--wash:#e7f7ee}
+.mihon{--bg:#f1f3fb;--card:#fefbff;--ink:#1b1b1f;--muted:#44464f;--line:#d9dce9;--soft:#f3edf7;--wash:#d9e2ff;--accent:#0058ca;--act:#0058ca;--round:26px}
+.droiddeck{color-scheme:dark;--bg:#0a0b0d;--ink:#f2f4f7;--card:#121417;--line:#30353d;--muted:#9aa3af;--soft:#1a1d22;--accent:#52b5ff;--wash:#163249;--act:linear-gradient(120deg,#1a9fff,#1487db);--on:#03111f;--round:18px;--shadow:0 24px 64px #0003}
+.uiverse-galaxy{--accent:#5b21b6;--wash:#ede9fe;--round:14px}
+.ui-moments{--bg:#fafafa;--card:#ffffff;--ink:#09090b;--muted:#71717a;--line:#e4e4e7;--soft:#f4f4f5;--accent:#18181b;--wash:#f4f4f5;--act:#18181b;--on:#ffffff;--round:12px}
+.ghost-downloader-3{--bg:#f3f3f3;--card:#ffffff;--ink:#1a1a1a;--muted:#5c5c5c;--line:#e0e0e0;--soft:#ececec;--accent:#0067c0;--wash:#e5f1fb;--act:#0067c0;--on:#ffffff;--round:10px}
+.cyime{--bg:#f2f5fa;--card:#ffffff;--ink:#18202c;--muted:#5b6778;--line:#d8e1ec;--soft:#eaf0f8;--accent:#2563eb;--wash:#e0ecff;--act:#2563eb;--on:#ffffff;--round:16px}
+.token-monitor{--bg:#f3f5f8;--card:#ffffff;--ink:#1f1e1c;--muted:#54524e;--line:#d9dde3;--soft:#eceff3;--accent:#18794e;--wash:#e3f4ec;--act:#24292f;--on:#ffffff;--round:14px}
+body{margin:0;font:14px/1.55 "Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+main{width:min(100% - 40px,840px);margin:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-block:36px}
+header,.row,.tools,.actions{display:flex;align-items:center;gap:12px}
+header,.row{justify-content:space-between}
+header{margin-bottom:22px}
+header>div{min-width:0}
+.brand{display:flex;align-items:center;gap:8px;color:var(--accent);font-size:12px;font-weight:650;letter-spacing:.03em}
+.brand:before,#status:before{content:"";display:inline-block;width:8px;height:8px;background:currentColor;border-radius:50%;flex:none}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(22px,4vw,30px);line-height:1.27;margin:8px 0;font-weight:660;letter-spacing:-.03em;overflow-wrap:anywhere}
+h2{font-size:20px;letter-spacing:-.02em}h3{font-size:16px}
+p,small,.muted,summary{color:var(--muted)}small{font-size:12px}strong,b{font-weight:650}
+button,select,input{font:inherit;color:inherit;max-width:100%}
+button,select{cursor:pointer;min-height:36px;display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:7px 13px;font-weight:550;line-height:1.4}
+button:hover:enabled{background:var(--soft)}
+button:disabled,input:disabled{cursor:default;opacity:.4}
+button.action{color:var(--on);background:var(--act);border:0}
+button.action:hover:enabled{background:var(--act);filter:brightness(1.09)}
+button.ghost{background:transparent;border-color:transparent}
+button[aria-pressed=true],button[aria-selected=true]{color:var(--accent);border-color:transparent;background:var(--wash)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+input[type=range],input[type=checkbox],input[type=radio]{accent-color:var(--accent);cursor:pointer}
+input[type=range]{width:min(180px,100%);min-width:60px;flex:1}
+input[type=text],input[type=search]{border:1px solid var(--line);border-radius:9px;padding:9px 12px;background:var(--card);min-width:0}
+label{display:inline-flex;align-items:center;gap:6px}
+.tools,.actions{flex-wrap:wrap;gap:10px}.tools{justify-content:center;margin-top:20px}.actions{justify-content:flex-end}
+.stage{display:grid;place-items:center;min-height:clamp(315px,52svh,560px);padding:24px;isolation:isolate;border-radius:24px;border:1px solid var(--line);background:radial-gradient(color-mix(in srgb,var(--muted) 19%,transparent) .8px,transparent 1px) 0 0/17px 17px}
+.stage>*{min-width:0}.card,dialog{background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:var(--round);width:min(100%,440px);padding:24px;color:var(--ink)}
+dialog{max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);overscroll-behavior:contain}
+dialog::backdrop{background:#0007}
+.card>p,dialog p{margin:6px 0 20px}
+.stack{display:grid;gap:12px}
+.tag{background:var(--wash);color:var(--accent);font-weight:600;font-size:12px;padding:4px 9px;border-radius:7px}
+#reset{align-self:flex-start;flex:none;font-size:13px;background:transparent;padding:6px 10px}
+#status{margin:20px auto 0;color:var(--muted);display:flex;align-items:center;gap:8px;font-size:13px;font-variant-numeric:tabular-nums;min-height:21px}
+#status:before{color:var(--accent);width:6px;height:6px}
+details{border-top:1px solid var(--line);margin-top:24px;padding-top:12px;font-size:12px;overflow-wrap:anywhere}
+summary{cursor:pointer}details p{margin-top:8px}details a{color:var(--accent)}[hidden]{display:none!important}
+svg{flex:none;vertical-align:middle}
+.spin{width:16px;height:16px;border-radius:50%;border:2px solid currentColor;border-right-color:transparent;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:550px){main{width:calc(100% - 24px);padding-block:18px}.stage{padding:12px}.card{padding:16px}header{gap:6px}header p{font-size:13px}.tools{gap:8px}.row{gap:8px}}
+.lr-stage{display:grid;place-items:center;gap:12px}
+        .lr-card{width:min(100%,284px);padding:12px 14px 10px;border-radius:14px;background:#262b31;color:#eef5fb;border:1px solid rgba(238,245,251,.14);box-shadow:0 12px 30px #0003;display:grid;gap:10px}
+        .lr-card.idle .lr-svg{opacity:.7}.lr-card.idle .lr-pt{fill-opacity:.55;transition:fill-opacity 450ms ease-out}
+        .lr-card small{color:#a3adbb}
+        .lr-dot{width:8px;height:8px;border-radius:50%;background:#6b7480}.lr-dot.live{background:#b7ead4;box-shadow:0 0 8px #b7ead499}
+        .lr-ov{display:grid;grid-template-columns:1fr 122px;gap:10px;align-items:center}
+        .lr-fig{border:0;background:transparent;padding:0;min-height:0;flex-direction:column;align-items:flex-start;color:inherit;gap:2px}
+        .lr-fig strong{font:500 28px/1.05 "SF Pro Display","Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+        .lr-fig.burn strong{font-size:22px}
+        .lr-svg{width:100%;height:52px;overflow:visible}
+        .lr-area{fill:rgba(115,189,245,.18)}.lr-line{fill:none;stroke:#73bdf5;stroke-width:1.6;stroke-linecap:round}
+        .lr-pt{fill:#b7ead4}
+        .lr-models{display:flex;justify-content:space-between;padding-top:8px;border-top:1px solid rgba(255,255,255,.1);font:11px/1.2 ui-monospace,Consolas,monospace;font-variant-numeric:tabular-nums}
+        .lr-trig{border-radius:999px;padding:6px 14px;font:600 12px/1 ui-monospace,Consolas,monospace;font-variant-numeric:tabular-nums}
+        .lr-trig.idle{opacity:.52}
+        #bolt{display:inline-block}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<main>
+<header><div><div class="brand">Token Monitor</div><h1>实时 Token 速率波形卡片（9604）</h1><p>推送新采样观察单调保形三次贝塞尔（inset 0.14）500 ms 路径平滑推进与 480 ms 终点脉冲；点击读数可在 tok/s 与 TPM 燃速间切换。</p></div>
+<button id="reset" title="重置演示"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6 M3 10a9 9 0 1 1 2 8"/></svg>重置</button></header>
+<div class="stage lr-stage">
+          <div id="lr-card" class="lr-card">
+            <div class="row"><small>实时速率 · 最近 5 分钟</small><span id="lr-dot" class="lr-dot live"></span></div>
+            <div class="lr-ov">
+              <button id="mode-btn" class="lr-fig" type="button" title="切换 tok/s 与 TPM">
+                <strong id="lr-num">64.2</strong><small id="lr-unit">tok/s ⇄</small>
+              </button>
+              <svg id="lr-svg" class="lr-svg" viewBox="0 0 144 59" role="img" aria-label="实时速率波形">
+                <desc>单调保形三次贝塞尔速率波形</desc>
+                <path id="lr-area" class="lr-area"/>
+                <path id="lr-line" class="lr-line"/>
+                <circle id="lr-pt" class="lr-pt" cx="140" cy="24" r="2.3"/>
+              </svg>
+            </div>
+            <div class="lr-models"><span>Claude Sonnet 4</span><b id="lr-sub">3.85K TPM</b></div>
+          </div>
+          <button id="rate-btn" class="lr-trig" type="button"><span id="bolt">⚡</span> <span id="trig-txt">64.2 tok/s</span></button>
+        </div>
+        <div class="tools">
+          <button id="sample-btn" class="action">推送新采样</button>
+          <button id="idle-btn">切换空闲态</button>
+        </div>
+<output role="status" id="status" aria-live="polite"></output>
+<details><summary>独立 Web 演示 · 实现差异与来源</summary>
+<p>独立 Web 复现 liveRateCard.js 的单调保形曲线生成（inset 0.14）、500 ms 路径过渡、480 ms 终点圆点脉冲（2.3→3.55 px）、620 ms 闪电柔光与 450 ms 空闲退隐；采样为本地模拟。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)。</p>
+<p><a href="https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/liveRateCard.js#L56" target="_blank" rel="noopener">token-monitor.component.live-token-rate-card · 3b2f86ce0143 ↗</a></p></details>
+</main>
+<script>
+'use strict';
+const $=selector=>document.querySelector(selector);
+const all=selector=>Array.from(document.querySelectorAll(selector));
+const say=text=>$('#status').textContent=text;
+const clamp=(n,a,b)=>Math.max(a,Math.min(n,b));
+const motion=matchMedia('(prefers-reduced-motion: reduce)');
+const ms=n=>motion.matches?0:n;
+$('#reset').onclick=()=>location.replace(location.href);
+function backdrop(dialog,close){
+  dialog.addEventListener('cancel',e=>{e.preventDefault();close()});
+  dialog.addEventListener('click',e=>{
+    const b=dialog.getBoundingClientRect();
+    if(e.target===dialog&&(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom))close();
+  });
+}
+function drag(el,start,move,end){
+  let pointer;
+  el.style.touchAction='none';
+  el.addEventListener('pointerdown',e=>{
+    if(e.button!==0||pointer!==undefined)return;
+    pointer=e.pointerId;el.setPointerCapture(pointer);start(e);
+  });
+  el.addEventListener('pointermove',e=>{if(e.pointerId===pointer)move(e)});
+  for(const event of ['pointerup','pointercancel','lostpointercapture'])
+    el.addEventListener(event,e=>{if(e.pointerId===pointer){pointer=undefined;end(e,event!=='pointerup')}});
+}
+const samples=[42,58,51,74,66,82,64.2],area=$('#lr-area'),line=$('#lr-line'),pt=$('#lr-pt'),card=$('#lr-card'),trig=$('#rate-btn');
+        let mode='speed',idle=false,step=0,prevD=null,prevA=null;
+        function buildPaths(vals){
+          const max=Math.max(100,...vals)*1.1,pts=vals.map((v,i)=>({x:4+i/(vals.length-1)*136,y:54-v/max*46}));
+          const slopes=pts.map((_,i)=>{
+            if(i===0)return (pts[1].y-pts[0].y)/(pts[1].x-pts[0].x);
+            if(i===pts.length-1)return (pts[i].y-pts[i-1].y)/(pts[i].x-pts[i-1].x);
+            const s1=(pts[i].y-pts[i-1].y)/(pts[i].x-pts[i-1].x),s2=(pts[i+1].y-pts[i].y)/(pts[i+1].x-pts[i].x);
+            return s1*s2<=0?0:Math.abs(s1)<Math.abs(s2)?s1:s2;
+          });
+          let d=`M${pts[0].x.toFixed(1)},${pts[0].y.toFixed(1)}`;
+          for(let i=0;i<pts.length-1;i++){
+            const a=pts[i],b=pts[i+1],dx=(b.x-a.x)*.14;
+            const c1x=a.x+dx,c1y=clamp(a.y+slopes[i]*dx,4,55),c2x=b.x-dx,c2y=clamp(b.y-slopes[i+1]*dx,4,55);
+            d+=` C${c1x.toFixed(1)},${c1y.toFixed(1)} ${c2x.toFixed(1)},${c2y.toFixed(1)} ${b.x.toFixed(1)},${b.y.toFixed(1)}`;
+          }
+          return {line:d,area:d+` L${pts.at(-1).x.toFixed(1)},56 L${pts[0].x.toFixed(1)},56 Z`,last:pts.at(-1)};
+        }
+        function render(animate=false){
+          const cur=samples.at(-1),tpm=(cur*60/1000).toFixed(2)+'K';
+          $('#lr-num').textContent=mode==='speed'?cur.toFixed(1):tpm;
+          $('#lr-unit').textContent=mode==='speed'?'tok/s ⇄':'TPM ⇄';
+          $('#mode-btn').classList.toggle('burn',mode==='burn');
+          $('#lr-sub').textContent=mode==='speed'?tpm+' TPM':cur.toFixed(1)+' tok/s';
+          $('#trig-txt').textContent=mode==='speed'?cur.toFixed(1)+' tok/s':tpm+' TPM';
+          const next=buildPaths(samples);
+          if(animate&&prevD&&!motion.matches){
+            line.animate([{d:`path("${prevD}")`},{d:`path("${next.line}")`}],{duration:500});
+            area.animate([{d:`path("${prevA}")`},{d:`path("${next.area}")`}],{duration:500});
+            pt.animate([{r:'2.3px',opacity:1},{r:'3.55px',opacity:.78,offset:.38},{r:'2.3px',opacity:1}],{duration:480,easing:'ease-in-out'});
+            $('#bolt').animate([{transform:'scale(.86)',filter:'none'},{transform:'scale(1.13)',filter:'drop-shadow(0 0 5px #b7ead4)',offset:.45},{transform:'scale(1)',filter:'none'}],{duration:620,easing:'cubic-bezier(.22,1,.36,1)'});
+          }
+          line.setAttribute('d',next.line);area.setAttribute('d',next.area);
+          pt.setAttribute('cx',next.last.x.toFixed(1));pt.setAttribute('cy',next.last.y.toFixed(1));
+          prevD=next.line;prevA=next.area;
+        }
+        $('#sample-btn').onclick=()=>{
+          idle=false;card.classList.remove('idle');trig.classList.remove('idle');$('#lr-dot').classList.add('live');
+          const nextVal=[92.4,54.8,108.5,71.2,86.0][step++%5];samples.shift();samples.push(nextVal);
+          render(true);say('新采样 '+nextVal.toFixed(1)+' tok/s · 500 ms 保形路径插值 + 480 ms 脉冲点');
+        };
+        $('#mode-btn').onclick=trig.onclick=()=>{mode=mode==='speed'?'burn':'speed';render(false);say('已切至 '+(mode==='speed'?'输出速率（tok/s）':'消耗燃速（TPM）'))};
+        $('#idle-btn').onclick=()=>{
+          idle=!idle;card.classList.toggle('idle',idle);trig.classList.toggle('idle',idle);$('#lr-dot').classList.toggle('live',!idle);
+          say(idle?'空闲态 · 450 ms 柔和退隐':'活跃态 · 实时监测中');
+        };
+        render(false);say('就绪 · 推送新采样观察保形路径插值与点脉冲');
+</script>
+</html>

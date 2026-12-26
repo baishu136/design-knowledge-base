@@ -1,0 +1,794 @@
+[
+  {
+    "path": "pyproject.toml",
+    "symbol": "version",
+    "line": 3,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "cd0eec8ff4c724cdcbd316610855199e18d975c687acace0780401523810dde3",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/pyproject.toml#L3"
+  },
+  {
+    "path": "docs/adr/0038-fork-qfluentwidgets-for-memory-and-startup.md",
+    "symbol": "QFW soft fork principles",
+    "line": 7,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "9436eb664a057a171d921c33f8715c16706e761a8e4bfac1710bf013b37e4e78",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/docs/adr/0038-fork-qfluentwidgets-for-memory-and-startup.md#L7"
+  },
+  {
+    "path": "app/view/windows/main_window.py",
+    "symbol": "MainWindow",
+    "line": 83,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "8b60aaf6154d90be7dee5c47e7a9d53e8d564370e545616f8b72866a80eb43db",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/windows/main_window.py#L83"
+  },
+  {
+    "path": "app/view/windows/main_window.py",
+    "symbol": "MainWindow min size",
+    "line": 129,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "8b60aaf6154d90be7dee5c47e7a9d53e8d564370e545616f8b72866a80eb43db",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/windows/main_window.py#L129"
+  },
+  {
+    "path": "app/view/windows/main_window.py",
+    "symbol": "MainWindow Win Acrylic",
+    "line": 622,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "8b60aaf6154d90be7dee5c47e7a9d53e8d564370e545616f8b72866a80eb43db",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/windows/main_window.py#L622"
+  },
+  {
+    "path": "app/view/windows/main_window.py",
+    "symbol": "MainWindow Mac NSVisualEffect",
+    "line": 689,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "8b60aaf6154d90be7dee5c47e7a9d53e8d564370e545616f8b72866a80eb43db",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/windows/main_window.py#L689"
+  },
+  {
+    "path": "app/view/windows/main_window.py",
+    "symbol": "DropOverlay color",
+    "line": 79,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "8b60aaf6154d90be7dee5c47e7a9d53e8d564370e545616f8b72866a80eb43db",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/windows/main_window.py#L79"
+  },
+  {
+    "path": "app/view/windows/main_window.py",
+    "symbol": "MainWindow nav layout",
+    "line": 145,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "8b60aaf6154d90be7dee5c47e7a9d53e8d564370e545616f8b72866a80eb43db",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/windows/main_window.py#L145"
+  },
+  {
+    "path": "app/view/windows/main_window.py",
+    "symbol": "TitleBar search width",
+    "line": 227,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "8b60aaf6154d90be7dee5c47e7a9d53e8d564370e545616f8b72866a80eb43db",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/windows/main_window.py#L227"
+  },
+  {
+    "path": "app/view/windows/main_window.py",
+    "symbol": "Ctrl+F shortcut",
+    "line": 246,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "8b60aaf6154d90be7dee5c47e7a9d53e8d564370e545616f8b72866a80eb43db",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/windows/main_window.py#L246"
+  },
+  {
+    "path": "app/startup.py",
+    "symbol": "setupThemeColor",
+    "line": 53,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "1c22768504fa71aad6f8a20460e60d3f3272887287175e5ebe44b08b69057d9c",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/startup.py#L53"
+  },
+  {
+    "path": "app/platform/application.py",
+    "symbol": "ApplicationPaletteChange",
+    "line": 99,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "6146c429c6f42bfe106a4da0248759ab00a4bacdaf70eb4e1d38765fc2142729",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/application.py#L99"
+  },
+  {
+    "path": "app/platform/application.py",
+    "symbol": "PreferNoHinting",
+    "line": 55,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "6146c429c6f42bfe106a4da0248759ab00a4bacdaf70eb4e1d38765fc2142729",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/application.py#L55"
+  },
+  {
+    "path": "app/platform/desktop.py",
+    "symbol": "buildFontFamilies",
+    "line": 15,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "49de9e1d6ec6289ee947405756c03bfb4cfa64b96e071609f46e10d223ae8bef",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/desktop.py#L15"
+  },
+  {
+    "path": "app/platform/desktop.py",
+    "symbol": "Windows font chain",
+    "line": 43,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "49de9e1d6ec6289ee947405756c03bfb4cfa64b96e071609f46e10d223ae8bef",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/desktop.py#L43"
+  },
+  {
+    "path": "app/platform/desktop.py",
+    "symbol": "startFileDrag",
+    "line": 275,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "49de9e1d6ec6289ee947405756c03bfb4cfa64b96e071609f46e10d223ae8bef",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/desktop.py#L275"
+  },
+  {
+    "path": "app/platform/shadow.py",
+    "symbol": "KWin shadow layers",
+    "line": 94,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "e3716e179754560b5f49a545ba5c8703e77ee974046727201700448925f94a69",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/shadow.py#L94"
+  },
+  {
+    "path": "app/platform/windows.py",
+    "symbol": "setAnimationFrameRate",
+    "line": 56,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "492ae96f448593ca0b4720373979da93b93239692222c08a206fe8a546d32431",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/windows.py#L56"
+  },
+  {
+    "path": "app/platform/taskbar.py",
+    "symbol": "addTaskbarButton",
+    "line": 90,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "034ab9533814b028a8dddcc6c9eecbe68a87da64e496c35343a409bf9090ae9a",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/taskbar.py#L90"
+  },
+  {
+    "path": "app/models/pack.py",
+    "symbol": "FeaturePack",
+    "line": 273,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "2f622735937dec94d6241dbdb838107a93dabe120efaf798de3af4b486298c06",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/models/pack.py#L273"
+  },
+  {
+    "path": "app/services/coroutine_runner.py",
+    "symbol": "CoroutineRunner",
+    "line": 15,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "72673aff5a335bc2880c34bc42bd3e9b1a9f5bf67ee8b1e594e7f4e7495aba3b",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/services/coroutine_runner.py#L15"
+  },
+  {
+    "path": "app/signal.py",
+    "symbol": "Signal",
+    "line": 8,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "fd8cd1bf38f6de3cc77fb8273583bdba945f4ddefb72a2ed87c9868c7994a60c",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/signal.py#L8"
+  },
+  {
+    "path": "app/view/shell/clipboard_listener.py",
+    "symbol": "ClipboardListener",
+    "line": 6,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "0c2749ee349607ebc90cd591003a121bf2013856321e640880fc8d90e8c121bb",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/shell/clipboard_listener.py#L6"
+  },
+  {
+    "path": "app/view/shell/tray.py",
+    "symbol": "AcrylicMenu",
+    "line": 73,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "5d4df2ece916468500c21372826a6b1c9780b68a426a65147b5833f4b656d681",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/shell/tray.py#L73"
+  },
+  {
+    "path": "app/view/shell/tray.py",
+    "symbol": "GhostIcon",
+    "line": 17,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "5d4df2ece916468500c21372826a6b1c9780b68a426a65147b5833f4b656d681",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/shell/tray.py#L17"
+  },
+  {
+    "path": "app/view/shell/mac_status_item.py",
+    "symbol": "MacStatusItem",
+    "line": 63,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "e281f406abdea61ea72d4ef5f311255a355609a0ef6b09c4e9e4e638358906ab",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/shell/mac_status_item.py#L63"
+  },
+  {
+    "path": "Ghost-Downloader-3.py",
+    "symbol": "onWindowDestroyed cleanup",
+    "line": 124,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "9cee5e2b50a822f013a4b27f8d5fd4c0840cc4a08f947031d84aed903fac9dcb",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/Ghost-Downloader-3.py#L124"
+  },
+  {
+    "path": "app/view/components/scroll_area.py",
+    "symbol": "SCROLL_BAR_WIDTH",
+    "line": 43,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "8c5925ae9b8218e5895ab65bde44bb1e654cd49bbfd08c835c9202d432dc1723",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/scroll_area.py#L43"
+  },
+  {
+    "path": "app/view/components/scroll_area.py",
+    "symbol": "PAGE_MARGIN",
+    "line": 44,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "8c5925ae9b8218e5895ab65bde44bb1e654cd49bbfd08c835c9202d432dc1723",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/scroll_area.py#L44"
+  },
+  {
+    "path": "app/view/components/scroll_area.py",
+    "symbol": "WA_OpaquePaintEvent",
+    "line": 61,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "8c5925ae9b8218e5895ab65bde44bb1e654cd49bbfd08c835c9202d432dc1723",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/scroll_area.py#L61"
+  },
+  {
+    "path": "app/view/components/banners.py",
+    "symbol": "WarningBanner dark",
+    "line": 20,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "955577c21b58c943e7f46e4aa271345dbffa677047db5f1ce54ce271028f1c5e",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/banners.py#L20"
+  },
+  {
+    "path": "app/view/components/markdown_viewer.py",
+    "symbol": "ALERT_SPECS",
+    "line": 23,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "b05b3570441ea1042fce6b39a7e04afa5a393acfdf5a9dde447a1ed730c8e5ed",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/markdown_viewer.py#L23"
+  },
+  {
+    "path": "app/view/components/table_view.py",
+    "symbol": "TableItemDelegate font",
+    "line": 268,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "558107bfc9d0d3d1a17044dae45a6cb60a5803aa00ece7e8ff7a70651032e8c0",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/table_view.py#L268"
+  },
+  {
+    "path": "app/view/components/track_bar.py",
+    "symbol": "TrackButton._drawIcon",
+    "line": 31,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "37e38829735710d8330a43e5536fa4eb79698baa09057a6ec21cc31e90037ddd",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/track_bar.py#L31"
+  },
+  {
+    "path": "app/view/components/band_selector.py",
+    "symbol": "BandSelector timer",
+    "line": 34,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "66554e4c0aaa4390d2765b9a0b7329e275d1961c4f6bb77819a32f7630420ca3",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/band_selector.py#L34"
+  },
+  {
+    "path": "app/view/windows/oobe_window.py",
+    "symbol": "OOBE fixed size",
+    "line": 46,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "a0ae0be0f82e318ce9883028ac970d53e0e4785ef8d2a2905e16c81b4edc084a",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/windows/oobe_window.py#L46"
+  },
+  {
+    "path": "app/view/windows/oobe_window.py",
+    "symbol": "NEUTRAL_CHIP_COLORS",
+    "line": 51,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "a0ae0be0f82e318ce9883028ac970d53e0e4785ef8d2a2905e16c81b4edc084a",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/windows/oobe_window.py#L51"
+  },
+  {
+    "path": "app/view/windows/oobe_window.py",
+    "symbol": "SUCCESS_CHIP_COLORS",
+    "line": 52,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "a0ae0be0f82e318ce9883028ac970d53e0e4785ef8d2a2905e16c81b4edc084a",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/windows/oobe_window.py#L52"
+  },
+  {
+    "path": "app/view/cards/task_cards.py",
+    "symbol": "TaskCard.ROW_HEIGHT",
+    "line": 153,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "4abde4c5ecf4e01e07285c0a855f4d75fcfd71d26bc91ecb12b21235d7be43a7",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/cards/task_cards.py#L153"
+  },
+  {
+    "path": "app/view/cards/task_cards.py",
+    "symbol": "ChecksumButton.RING_SIZE",
+    "line": 98,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "4abde4c5ecf4e01e07285c0a855f4d75fcfd71d26bc91ecb12b21235d7be43a7",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/cards/task_cards.py#L98"
+  },
+  {
+    "path": "app/view/cards/task_cards.py",
+    "symbol": "TaskCard selected pen",
+    "line": 552,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "4abde4c5ecf4e01e07285c0a855f4d75fcfd71d26bc91ecb12b21235d7be43a7",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/cards/task_cards.py#L552"
+  },
+  {
+    "path": "app/view/cards/task_cards.py",
+    "symbol": "TaskCard progress geometry",
+    "line": 563,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "4abde4c5ecf4e01e07285c0a855f4d75fcfd71d26bc91ecb12b21235d7be43a7",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/cards/task_cards.py#L563"
+  },
+  {
+    "path": "app/view/pages/task_page.py",
+    "symbol": "TaskPage.ROW_SPACING",
+    "line": 129,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "5aef6855749739e76d2edf25f6471edde0b7f02784d53a8e2eeaca7052ee84aa",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/pages/task_page.py#L129"
+  },
+  {
+    "path": "app/view/pages/task_page.py",
+    "symbol": "TaskPage.VIEWPORT_BUFFER",
+    "line": 130,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "5aef6855749739e76d2edf25f6471edde0b7f02784d53a8e2eeaca7052ee84aa",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/pages/task_page.py#L130"
+  },
+  {
+    "path": "app/view/pages/task_page.py",
+    "symbol": "TaskCommandBarView shadow",
+    "line": 88,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "5aef6855749739e76d2edf25f6471edde0b7f02784d53a8e2eeaca7052ee84aa",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/pages/task_page.py#L88"
+  },
+  {
+    "path": "app/view/pages/task_page.py",
+    "symbol": "TaskPage._unmountCard focus guard",
+    "line": 687,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "5aef6855749739e76d2edf25f6471edde0b7f02784d53a8e2eeaca7052ee84aa",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/pages/task_page.py#L687"
+  },
+  {
+    "path": "features/http_pack/cards.py",
+    "symbol": "SegmentedProgressBar.FILL_EASING",
+    "line": 14,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "7be9a9ff7fa6c4c5c1cc4b00fb6dc6bb418763b7076528f491ce08180c93f78f",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/features/http_pack/cards.py#L14"
+  },
+  {
+    "path": "features/http_pack/cards.py",
+    "symbol": "SegmentedProgressBar timer",
+    "line": 26,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "7be9a9ff7fa6c4c5c1cc4b00fb6dc6bb418763b7076528f491ce08180c93f78f",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/features/http_pack/cards.py#L26"
+  },
+  {
+    "path": "features/http_pack/cards.py",
+    "symbol": "SegmentedProgressBar step",
+    "line": 40,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "7be9a9ff7fa6c4c5c1cc4b00fb6dc6bb418763b7076528f491ce08180c93f78f",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/features/http_pack/cards.py#L40"
+  },
+  {
+    "path": "features/http_pack/cards.py",
+    "symbol": "SegmentedProgressBar paused color",
+    "line": 64,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "7be9a9ff7fa6c4c5c1cc4b00fb6dc6bb418763b7076528f491ce08180c93f78f",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/features/http_pack/cards.py#L64"
+  },
+  {
+    "path": "features/http_pack/cards.py",
+    "symbol": "SegmentedProgressBar error color",
+    "line": 66,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "7be9a9ff7fa6c4c5c1cc4b00fb6dc6bb418763b7076528f491ce08180c93f78f",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/features/http_pack/cards.py#L66"
+  },
+  {
+    "path": "features/http_pack/cards.py",
+    "symbol": "HttpTaskCard._createProgressBar",
+    "line": 134,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "7be9a9ff7fa6c4c5c1cc4b00fb6dc6bb418763b7076528f491ce08180c93f78f",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/features/http_pack/cards.py#L134"
+  },
+  {
+    "path": "app/platform/desktop_notification.py",
+    "symbol": "Popup.WIDTH",
+    "line": 41,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "d9f18172e0420f0d22772395050de24eecb36ac0f3ceb0da06a98cf2b7eb41df",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/desktop_notification.py#L41"
+  },
+  {
+    "path": "app/platform/desktop_notification.py",
+    "symbol": "Popup.SCREEN_MARGIN",
+    "line": 43,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "d9f18172e0420f0d22772395050de24eecb36ac0f3ceb0da06a98cf2b7eb41df",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/desktop_notification.py#L43"
+  },
+  {
+    "path": "app/platform/desktop_notification.py",
+    "symbol": "Popup durations",
+    "line": 52,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "d9f18172e0420f0d22772395050de24eecb36ac0f3ceb0da06a98cf2b7eb41df",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/desktop_notification.py#L52"
+  },
+  {
+    "path": "app/platform/desktop_notification.py",
+    "symbol": "Popup curves",
+    "line": 61,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "d9f18172e0420f0d22772395050de24eecb36ac0f3ceb0da06a98cf2b7eb41df",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/desktop_notification.py#L61"
+  },
+  {
+    "path": "app/platform/desktop_notification.py",
+    "symbol": "Popup._applyAcrylic",
+    "line": 565,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "d9f18172e0420f0d22772395050de24eecb36ac0f3ceb0da06a98cf2b7eb41df",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/desktop_notification.py#L565"
+  },
+  {
+    "path": "app/platform/desktop_notification.py",
+    "symbol": "Popup SPI_GETCLIENTAREAANIMATION",
+    "line": 539,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "d9f18172e0420f0d22772395050de24eecb36ac0f3ceb0da06a98cf2b7eb41df",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/desktop_notification.py#L539"
+  },
+  {
+    "path": "app/platform/desktop_notification.py",
+    "symbol": "Popup swipe threshold",
+    "line": 643,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "d9f18172e0420f0d22772395050de24eecb36ac0f3ceb0da06a98cf2b7eb41df",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/desktop_notification.py#L643"
+  },
+  {
+    "path": "app/platform/desktop_notification.py",
+    "symbol": "PopupStack._arrange",
+    "line": 834,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "d9f18172e0420f0d22772395050de24eecb36ac0f3ceb0da06a98cf2b7eb41df",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/platform/desktop_notification.py#L834"
+  },
+  {
+    "path": "app/view/shell/task_popup.py",
+    "symbol": "TaskPopup",
+    "line": 26,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "643350676366dded28811d565fac330bd6b83d0de56a67c9dc504c5a67c54b98",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/shell/task_popup.py#L26"
+  },
+  {
+    "path": "app/view/shell/notifier.py",
+    "symbol": "MAX_SHOWN_TASK_POPUPS",
+    "line": 21,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "f47dac1ff03fe536ea1067fcbdc6aa4f5e9c8a747f4358881883252fb1b8322b",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/shell/notifier.py#L21"
+  },
+  {
+    "path": "app/view/dialogs/task_draft.py",
+    "symbol": "TaskDraftDialog width",
+    "line": 162,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "cfac85a8ab2acbddcc9df65ef5b93dfe43e503ec78ef56e7ea8d33ab4781852c",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/dialogs/task_draft.py#L162"
+  },
+  {
+    "path": "app/view/dialogs/task_draft.py",
+    "symbol": "TaskDraftDialog mask color",
+    "line": 252,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "cfac85a8ab2acbddcc9df65ef5b93dfe43e503ec78ef56e7ea8d33ab4781852c",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/dialogs/task_draft.py#L252"
+  },
+  {
+    "path": "app/view/dialogs/task_draft.py",
+    "symbol": "TaskDraftDialog parse debounce",
+    "line": 198,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "cfac85a8ab2acbddcc9df65ef5b93dfe43e503ec78ef56e7ea8d33ab4781852c",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/dialogs/task_draft.py#L198"
+  },
+  {
+    "path": "app/view/dialogs/task_draft.py",
+    "symbol": "PinButton",
+    "line": 32,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "cfac85a8ab2acbddcc9df65ef5b93dfe43e503ec78ef56e7ea8d33ab4781852c",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/dialogs/task_draft.py#L32"
+  },
+  {
+    "path": "app/view/components/card_groups.py",
+    "symbol": "DraftCardGroup.CARD_HEIGHT",
+    "line": 58,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "f58e26160f9833725fff39ac5b90c289ecef420fcc293d08dea13146e3459ca2",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/card_groups.py#L58"
+  },
+  {
+    "path": "app/view/cards/draft_cards.py",
+    "symbol": "DraftCard.nameLabel",
+    "line": 48,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "c4ddcd8041a79075e28c00b7ba47b1d949ac68feffb0d7d04edd1cfdfe2472f0",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/cards/draft_cards.py#L48"
+  },
+  {
+    "path": "app/view/cards/draft_cards.py",
+    "symbol": "DraftCard hairline",
+    "line": 175,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "c4ddcd8041a79075e28c00b7ba47b1d949ac68feffb0d7d04edd1cfdfe2472f0",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/cards/draft_cards.py#L175"
+  },
+  {
+    "path": "app/view/dialogs/task_drawer.py",
+    "symbol": "TaskDrawer.DRAWER_WIDTH",
+    "line": 37,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "476bac3438804e0ef68f1ac89d23a5f9d85bf9f55f7af16113dee46b1a2e9851",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/dialogs/task_drawer.py#L37"
+  },
+  {
+    "path": "app/view/dialogs/task_drawer.py",
+    "symbol": "TaskDrawer.slideEdge",
+    "line": 467,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "476bac3438804e0ef68f1ac89d23a5f9d85bf9f55f7af16113dee46b1a2e9851",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/dialogs/task_drawer.py#L467"
+  },
+  {
+    "path": "app/view/dialogs/task_drawer.py",
+    "symbol": "HeaderCard font 20px",
+    "line": 179,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "476bac3438804e0ef68f1ac89d23a5f9d85bf9f55f7af16113dee46b1a2e9851",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/dialogs/task_drawer.py#L179"
+  },
+  {
+    "path": "app/view/dialogs/task_drawer.py",
+    "symbol": "MATCH_COLORS",
+    "line": 39,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "476bac3438804e0ef68f1ac89d23a5f9d85bf9f55f7af16113dee46b1a2e9851",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/dialogs/task_drawer.py#L39"
+  },
+  {
+    "path": "app/view/components/setting_card_group.py",
+    "symbol": "CollapsibleSettingCardGroup bg",
+    "line": 241,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "9ebf07036d051e3ebe17dc4f42e754ba090d0bb1914b5a3bd9900c9e733039a3",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/setting_card_group.py#L241"
+  },
+  {
+    "path": "app/view/components/setting_card_group.py",
+    "symbol": "SettingGroupNav.NAV_WIDTH",
+    "line": 333,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "9ebf07036d051e3ebe17dc4f42e754ba090d0bb1914b5a3bd9900c9e733039a3",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/setting_card_group.py#L333"
+  },
+  {
+    "path": "app/view/components/setting_card_group.py",
+    "symbol": "CollapsibleSettingCard expandAnim",
+    "line": 59,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "9ebf07036d051e3ebe17dc4f42e754ba090d0bb1914b5a3bd9900c9e733039a3",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/setting_card_group.py#L59"
+  },
+  {
+    "path": "app/view/components/setting_card_group.py",
+    "symbol": "CollapsibleSettingCardGroup collapseAnim",
+    "line": 150,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "9ebf07036d051e3ebe17dc4f42e754ba090d0bb1914b5a3bd9900c9e733039a3",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/setting_card_group.py#L150"
+  },
+  {
+    "path": "app/view/components/setting_card_group.py",
+    "symbol": "ExpandButton initial angle",
+    "line": 157,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "9ebf07036d051e3ebe17dc4f42e754ba090d0bb1914b5a3bd9900c9e733039a3",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/setting_card_group.py#L157"
+  },
+  {
+    "path": "app/view/components/setting_card_group.py",
+    "symbol": "ExpandButton delegated toggle",
+    "line": 266,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "9ebf07036d051e3ebe17dc4f42e754ba090d0bb1914b5a3bd9900c9e733039a3",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/setting_card_group.py#L266"
+  },
+  {
+    "path": "app/view/pages/setting_page.py",
+    "symbol": "LoadingPage",
+    "line": 37,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "3418d4f4bc0dc1f02fea449c923c8ed00bd050cb7df16963a735eeadc052f313",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/pages/setting_page.py#L37"
+  },
+  {
+    "path": "app/view/components/range_slider.py",
+    "symbol": "RangeSlider.HANDLE_SIZE",
+    "line": 11,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "9fd2b35ab856b9d3af8d4664b149f374fe9fa5ae34c3af4461a885de75dd36fd",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/range_slider.py#L11"
+  },
+  {
+    "path": "app/view/components/range_slider.py",
+    "symbol": "RangeSlider.LABEL_FONT_SIZE",
+    "line": 21,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "9fd2b35ab856b9d3af8d4664b149f374fe9fa5ae34c3af4461a885de75dd36fd",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/range_slider.py#L21"
+  },
+  {
+    "path": "app/view/components/range_slider.py",
+    "symbol": "PreviewPopup.PREVIEW_W",
+    "line": 22,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "9fd2b35ab856b9d3af8d4664b149f374fe9fa5ae34c3af4461a885de75dd36fd",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/range_slider.py#L22"
+  },
+  {
+    "path": "app/view/components/range_slider.py",
+    "symbol": "RangeSlider._labelRects collision",
+    "line": 264,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "9fd2b35ab856b9d3af8d4664b149f374fe9fa5ae34c3af4461a885de75dd36fd",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/range_slider.py#L264"
+  },
+  {
+    "path": "app/view/components/install_button.py",
+    "symbol": "InstallButton spin duration",
+    "line": 19,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "f5c6defc396561b6da5919564ecd83a59f40d134a715dc17753abdd9129499d4",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/install_button.py#L19"
+  },
+  {
+    "path": "app/view/components/install_button.py",
+    "symbol": "InstallButton RING_SIZE",
+    "line": 7,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "f5c6defc396561b6da5919564ecd83a59f40d134a715dc17753abdd9129499d4",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/install_button.py#L7"
+  },
+  {
+    "path": "app/view/components/install_button.py",
+    "symbol": "InstallButton disabled opacity",
+    "line": 58,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "f5c6defc396561b6da5919564ecd83a59f40d134a715dc17753abdd9129499d4",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/install_button.py#L58"
+  },
+  {
+    "path": "app/view/components/install_button.py",
+    "symbol": "InstallButton phase2 formula",
+    "line": 83,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "f5c6defc396561b6da5919564ecd83a59f40d134a715dc17753abdd9129499d4",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/install_button.py#L83"
+  },
+  {
+    "path": "app/view/components/labels.py",
+    "symbol": "IconLabelBase._iconCache",
+    "line": 45,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "c080412ce88a643a3b3b5fffb659ade791f9201d9637ed9264fb167fb84f1172",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/labels.py#L45"
+  },
+  {
+    "path": "app/view/components/labels.py",
+    "symbol": "EditableLabel underline duration",
+    "line": 124,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "c080412ce88a643a3b3b5fffb659ade791f9201d9637ed9264fb167fb84f1172",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/labels.py#L124"
+  },
+  {
+    "path": "app/view/components/labels.py",
+    "symbol": "EditableLabel OutCubic",
+    "line": 125,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "c080412ce88a643a3b3b5fffb659ade791f9201d9637ed9264fb167fb84f1172",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/labels.py#L125"
+  },
+  {
+    "path": "app/view/components/labels.py",
+    "symbol": "EditableLabel baseline +2",
+    "line": 191,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "c080412ce88a643a3b3b5fffb659ade791f9201d9637ed9264fb167fb84f1172",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/labels.py#L191"
+  },
+  {
+    "path": "app/view/components/progress_toast.py",
+    "symbol": "ProgressToast.BAR_HEIGHT",
+    "line": 22,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "16b80c22d156e104d0d5bff21f88f28e91ae57bf52a437e4b9bad442c57efe0d",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/progress_toast.py#L22"
+  },
+  {
+    "path": "app/view/components/progress_toast.py",
+    "symbol": "ProgressToast.CORNER_RADIUS",
+    "line": 23,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "16b80c22d156e104d0d5bff21f88f28e91ae57bf52a437e4b9bad442c57efe0d",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/progress_toast.py#L23"
+  },
+  {
+    "path": "app/view/components/progress_toast.py",
+    "symbol": "ProgressToast.FILL_EASING",
+    "line": 24,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "16b80c22d156e104d0d5bff21f88f28e91ae57bf52a437e4b9bad442c57efe0d",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/progress_toast.py#L24"
+  },
+  {
+    "path": "app/view/components/progress_toast.py",
+    "symbol": "ProgressToast snap 0.5",
+    "line": 151,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "16b80c22d156e104d0d5bff21f88f28e91ae57bf52a437e4b9bad442c57efe0d",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/progress_toast.py#L151"
+  },
+  {
+    "path": "app/view/components/progress_toast.py",
+    "symbol": "ProgressToast DOWNLOADING color",
+    "line": 27,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "16b80c22d156e104d0d5bff21f88f28e91ae57bf52a437e4b9bad442c57efe0d",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/progress_toast.py#L27"
+  },
+  {
+    "path": "app/view/components/progress_toast.py",
+    "symbol": "ProgressToast FAILED color",
+    "line": 29,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "16b80c22d156e104d0d5bff21f88f28e91ae57bf52a437e4b9bad442c57efe0d",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/progress_toast.py#L29"
+  },
+  {
+    "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/theme/Theme.kt",
+    "symbol": "Android AppTheme easing",
+    "line": 16,
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "sha256": "885dbef8a9a5ec76940afac5e5f55391b9f7b6458c8c09604dfae3e5c871c679",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/android/app/src/main/java/com/xychr/ghostdownloader/ui/theme/Theme.kt#L16"
+  }
+]

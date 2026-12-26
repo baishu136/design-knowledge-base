@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0",
+  "id": "ui-moments.animation.swipe-velocity-confirm",
+  "name": "滑动确认末端磁吸与速度阈值判定",
+  "project": "ui-moments",
+  "category": "gesture",
+  "effect": "向右拖拽滑块靠近最后 12px 进入平方根磁吸加速吸附；松手按位置 ≥88% 或惯性预测双规则提交并弹跳切对勾，否则携 0.4 倍速度弹回起点。",
+  "applicable": "支付确认、解锁、单手防误触提交条。",
+  "not_applicable": "高频普通点击操作或宽度不足 180px 的极窄容器。",
+  "trigger": "水平拖拽滑块或键盘聚焦激活（event.detail === 0）。",
+  "start_state": {
+    "x_px": 0,
+    "progress": 0,
+    "done": false
+  },
+  "end_state": {
+    "x_px": 168,
+    "progress": 1,
+    "done": true
+  },
+  "timing": {
+    "duration_ms": {
+      "completion_bounce": 260,
+      "hint_wave": 1600,
+      "knob_press": 45,
+      "knob_release": 130,
+      "auto_reset": 1600,
+      "spring_cutoff": 480
+    },
+    "delay_ms": {
+      "hint_chevron_step": 160
+    },
+    "easing": {
+      "completion_bounce": [
+        0.2,
+        0.9,
+        0.34,
+        1.16
+      ],
+      "hint_wave": "ease-in-out"
+    },
+    "spring": {
+      "model": "closed-form damped harmonic oscillator",
+      "decay_rate": 15,
+      "damped_freq_rad_s": 13,
+      "cutoff_s": 0.48
+    },
+    "repeat": "hint_wave infinite while idle"
+  },
+  "properties": {
+    "track_width_px": 220,
+    "max_travel_px": 168,
+    "snap_zone_px": 12,
+    "rubber_band_limit_px": 20,
+    "commit_position_ratio": 0.88,
+    "commit_flick_min_ratio": 0.32,
+    "commit_flick_velocity_px_s": 450,
+    "commit_flick_lookahead_s": 0.12,
+    "cancel_velocity_scale": 0.4
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "x_px": 0,
+      "progress": 0,
+      "done": false
+    },
+    "to": {
+      "x_px": 168,
+      "progress": 1,
+      "done": true
+    }
+  },
+  "synchronization": "待机三箭头按 160ms 错峰播放 1.6s 呼吸波；过 extent-12px 映射为 snap+sqrt((x-snap)/12)*12 形成末端磁吸，外包 20px 橡皮筋；仅 pointerup(released=true) 且达位置或速度预判才提交。",
+  "interruption": "pointercancel/blur/visibilitychange 传 released=false 绝不误提交，平滑弹回 0；完成态阻塞重拖。",
+  "gesture": "bindDrag(horizontal:true)，触摸 7px 横纵仲裁与 100ms 速度窗口。",
+  "accessibility": "原生 <button> 滑块支持键盘 Space/Enter 直接确认，aria-live 播报 Confirmed，减动停掉箭头波浪。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Vanilla ES Modules",
+    "Web Animations API",
+    "CSS Container Queries",
+    "Shadow DOM",
+    "View Transitions API"
+  ],
+  "sources": [
+    {
+      "path": "gallery/originals/gestures.html",
+      "symbol": "swipe-confirm CSS",
+      "line": 119,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html#L119"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "symbol": "swipe magnetic snap",
+      "line": 411,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html#L411"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "symbol": "swipe velocity commit",
+      "line": 417,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html#L417"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "symbol": "swipe completion pop",
+      "line": 387,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html#L387"
+    },
+    {
+      "path": "gallery/originals/interaction.mjs",
+      "symbol": "springValue decay",
+      "line": 31,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.mjs#L31"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "填充层 scaleX 与滑块 translateX/scale 全属合成属性，零重排。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "8616",
+  "display_name": "滑动确认末端磁吸与速度阈值判定（8616）",
+  "example_paths": [
+    "projects/ui-moments/animations/swipe-velocity-confirm/preview/demo.html"
+  ],
+  "related_resources": [
+    "ui-moments.example.motion-swipe-velocity-confirm"
+  ],
+  "preview_path": "projects/ui-moments/animations/swipe-velocity-confirm/preview/demo.html"
+}

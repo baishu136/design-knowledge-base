@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "id": "ghost-downloader-3.component.segmented-progress-bar",
+  "name": "SegmentedProgressBar 多线程分段进度条",
+  "project": "ghost-downloader-3",
+  "purpose": "可视化 HTTP Range 多线程各分块在文件字节空间上的实时下载区间与相邻融合进度。",
+  "structure": "轻量纯自绘 QWidget，维护以分块起始字节 start 为键的 _fillProgress 字典、合并后连续区间 _spans 与 16ms 补间定时器。",
+  "parameters": "高 4px、全圆角 radius=height/2；16ms 刷新、FILL_EASING 0.25、收敛阈值 1 字节；运行用 themeColor()、暂停琥珀、错误珊瑚红、透明无背景轨。",
+  "states": "运行态、暂停态（pause）、错误态（setError）；首次采样直落目标防闪烁，动态新拆分分块从各自 start 平滑生长，相邻/重叠区间自动合并消缝。",
+  "api": "鸭子类型兼容标准 ProgressBar：setValue(value)、pause()、setError(bool)。",
+  "behavior": "全部分块收敛（target - shown <= 1）自动停表，静态/暂停零 CPU 开销。",
+  "migration": "按分块起始偏移而非数组下标索引动画状态，保证动态窃取分块时不跳变；先合并重叠区间再绘圆角胶囊。",
+  "minimal_usage": "bar = SegmentedProgressBar(httpStep, card); bar.setValue(progress)",
+  "not_applicable": "未知总大小的流式下载或超大文件极细分片未设最小可视像素下限的场景。",
+  "sources": [
+    {
+      "path": "features/http_pack/cards.py",
+      "symbol": "SegmentedProgressBar.FILL_EASING",
+      "line": 14,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "7be9a9ff7fa6c4c5c1cc4b00fb6dc6bb418763b7076528f491ce08180c93f78f",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/features/http_pack/cards.py#L14"
+    },
+    {
+      "path": "features/http_pack/cards.py",
+      "symbol": "SegmentedProgressBar timer",
+      "line": 26,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "7be9a9ff7fa6c4c5c1cc4b00fb6dc6bb418763b7076528f491ce08180c93f78f",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/features/http_pack/cards.py#L26"
+    },
+    {
+      "path": "features/http_pack/cards.py",
+      "symbol": "SegmentedProgressBar paused color",
+      "line": 64,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "7be9a9ff7fa6c4c5c1cc4b00fb6dc6bb418763b7076528f491ce08180c93f78f",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/features/http_pack/cards.py#L64"
+    },
+    {
+      "path": "features/http_pack/cards.py",
+      "symbol": "HttpTaskCard._createProgressBar",
+      "line": 134,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "7be9a9ff7fa6c4c5c1cc4b00fb6dc6bb418763b7076528f491ce08180c93f78f",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/features/http_pack/cards.py#L134"
+    }
+  ],
+  "related_resources": [
+    "ghost-downloader-3.animation.segmented-progress-easing",
+    "ghost-downloader-3.example.component-segmented-progress-bar"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Python >=3.13",
+    "PySide6 ~=6.10.3",
+    "pyside6-fluent-widgets 1.11.3.6 (soft fork)",
+    "pysidesix-frameless-window 0.8.2",
+    "Win32 DWM / PyObjC / KWin Shadow"
+  ],
+  "license": "GPL-3.0",
+  "code": "9102",
+  "display_name": "SegmentedProgressBar 多线程分段进度条（9102）",
+  "example_paths": [
+    "projects/ghost-downloader-3/components/segmented-progress-bar/examples/demo.html"
+  ],
+  "preview_path": "projects/ghost-downloader-3/components/segmented-progress-bar/examples/demo.html"
+}

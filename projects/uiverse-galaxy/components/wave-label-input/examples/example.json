@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "project": "uiverse-galaxy",
+  "component_id": "uiverse-galaxy.component.wave-label-input",
+  "id": "uiverse-galaxy.example.component-wave-label-input",
+  "name": "波浪浮动标签输入框 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "upstream_repository": "https://github.com/uiverse-io/galaxy",
+  "upstream_license": "MIT",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "Inputs/AbanoubMagdy1_afraid-yak-99.html",
+      "symbol": ".wave-group HTML --index",
+      "line": 5,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "c6d57ff2af73d470d743f01c041c0d3145424f3acae0b48a937904fb22d954c3",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/AbanoubMagdy1_afraid-yak-99.html#L5"
+    },
+    {
+      "path": "Inputs/AbanoubMagdy1_afraid-yak-99.html",
+      "symbol": ".wave-group .input",
+      "line": 23,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "c6d57ff2af73d470d743f01c041c0d3145424f3acae0b48a937904fb22d954c3",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/AbanoubMagdy1_afraid-yak-99.html#L23"
+    },
+    {
+      "path": "Inputs/AbanoubMagdy1_afraid-yak-99.html",
+      "symbol": ".wave-group .label-char",
+      "line": 44,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "c6d57ff2af73d470d743f01c041c0d3145424f3acae0b48a937904fb22d954c3",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/AbanoubMagdy1_afraid-yak-99.html#L44"
+    },
+    {
+      "path": "Inputs/AbanoubMagdy1_afraid-yak-99.html",
+      "symbol": ".wave-group floating label active",
+      "line": 49,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "c6d57ff2af73d470d743f01c041c0d3145424f3acae0b48a937904fb22d954c3",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/AbanoubMagdy1_afraid-yak-99.html#L49"
+    },
+    {
+      "path": "Inputs/AbanoubMagdy1_afraid-yak-99.html",
+      "symbol": ".wave-group .bar:before/.bar:after",
+      "line": 66,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "c6d57ff2af73d470d743f01c041c0d3145424f3acae0b48a937904fb22d954c3",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/AbanoubMagdy1_afraid-yak-99.html#L66"
+    },
+    {
+      "path": "Inputs/AbanoubMagdy1_afraid-yak-99.html",
+      "symbol": ".wave-group underline focus expand",
+      "line": 80,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "c6d57ff2af73d470d743f01c041c0d3145424f3acae0b48a937904fb22d954c3",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/AbanoubMagdy1_afraid-yak-99.html#L80"
+    }
+  ],
+  "scope": "点击输入框或输入内容，观察字符按 50 ms 级联上浮与底部高亮线从中心向两侧展开。",
+  "differences": "隔离重写自 Inputs/AbanoubMagdy1_afraid-yak-99.html。改用 placeholder=\" \" + :not(:placeholder-shown) 支持非必填字段，拆分字符设 aria-hidden 配完整无障碍标签，避免读屏逐字母拼读。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。聚焦填充保持高位、清空回落与禁用",
+  "runtime_evidence": "component-validation.json"
+}

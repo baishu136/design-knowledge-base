@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "id": "ghost-downloader-3.animation.install-button-spinner",
+  "name": "安装按钮内嵌双相伸缩旋转环",
+  "project": "ghost-downloader-3",
+  "category": "button-progress-spinner",
+  "effect": "按钮锁宽隐藏文字并切出 16px 进度环与 6px 停止方块；准备阶段播 2000ms 双相伸缩旋转弧（0°→180°→0°），进入确定进度原地无缝切换顺时针扇弧。",
+  "applicable": "就地安装/同步按钮的“等待→确定进度→可取消”闭环反馈。",
+  "not_applicable": "宽不足 24px 的极窄图标按钮。",
+  "trigger": "InstallButton.setProgress(progress) 传入 0 或 >=100 且按钮可见。",
+  "start_state": {
+    "t": 0.0,
+    "span_deg": 0
+  },
+  "end_state": {
+    "t": 2.0,
+    "phase1_peak_span_deg": 180,
+    "determinate_span": "-progress/100 * 360"
+  },
+  "timing": {
+    "duration_ms": 2000,
+    "delay_ms": null,
+    "easing": "linear QVariantAnimation driving piecewise arc formulas",
+    "spring": null,
+    "repeat": "infinite while indeterminate and visible"
+  },
+  "properties": {
+    "end_value": 2.0,
+    "ring_size_px": 16,
+    "stop_size_px": 6,
+    "stroke_width_px": 2,
+    "phase1_start_deg": 450.0,
+    "phase2_start_deg": 630.0,
+    "disabled_opacity": 0.3628,
+    "pressed_opacity": 0.786
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "t": 0.0,
+      "span_deg": 0
+    },
+    "to": {
+      "t": 2.0,
+      "phase1_peak_span_deg": 180,
+      "determinate_span": "-progress/100 * 360"
+    }
+  },
+  "synchronization": "QVariantAnimation 2000ms 将 t 从 0 推到 2：前半 t<=1 弧长 180*t、起点 450*t；后半 t>1 起点 450+630*(t-1)、弧长 180*(2-t) 收尾；禁用与按压沿用 WinUI 3 透明度 0.3628 / 0.786。",
+  "interruption": "收到 0<progress<100 立即停表切确定弧；再次点击取消安装传 None 解锁宽度；hideEvent 门控停机、showEvent 恢复。",
+  "gesture": null,
+  "accessibility": "未检查减动开关；宿主动态更新 ToolTip 为“取消安装”并在旁文播报精确百分比。",
+  "dependencies": [
+    "Python >=3.13",
+    "PySide6 ~=6.10.3",
+    "pyside6-fluent-widgets 1.11.3.6 (soft fork)",
+    "pysidesix-frameless-window 0.8.2",
+    "Win32 DWM / PyObjC / KWin Shadow"
+  ],
+  "sources": [
+    {
+      "path": "app/view/components/install_button.py",
+      "symbol": "InstallButton spin duration",
+      "line": 19,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "f5c6defc396561b6da5919564ecd83a59f40d134a715dc17753abdd9129499d4",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/install_button.py#L19"
+    },
+    {
+      "path": "app/view/components/install_button.py",
+      "symbol": "InstallButton RING_SIZE",
+      "line": 7,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "f5c6defc396561b6da5919564ecd83a59f40d134a715dc17753abdd9129499d4",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/install_button.py#L7"
+    },
+    {
+      "path": "app/view/components/install_button.py",
+      "symbol": "InstallButton disabled opacity",
+      "line": 58,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "f5c6defc396561b6da5919564ecd83a59f40d134a715dc17753abdd9129499d4",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/install_button.py#L58"
+    },
+    {
+      "path": "app/view/components/install_button.py",
+      "symbol": "InstallButton phase2 formula",
+      "line": 83,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "f5c6defc396561b6da5919564ecd83a59f40d134a715dc17753abdd9129499d4",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/install_button.py#L83"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "极小 16px 脏矩形纯向量绘制，隐藏自动停机零后台空转。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "GPL-3.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "9313",
+  "display_name": "安装按钮内嵌双相伸缩旋转环（9313）",
+  "example_paths": [
+    "projects/ghost-downloader-3/animations/install-button-spinner/preview/demo.html"
+  ],
+  "related_resources": [
+    "ghost-downloader-3.example.motion-install-button-spinner"
+  ],
+  "preview_path": "projects/ghost-downloader-3/animations/install-button-spinner/preview/demo.html"
+}

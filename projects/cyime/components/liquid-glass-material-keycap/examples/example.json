@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "project": "cyime",
+  "component_id": "cyime.component.liquid-glass-material-keycap",
+  "id": "cyime.example.component-liquid-glass-material-keycap",
+  "name": "液态玻璃透镜与对比度自保键帽 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+  "upstream_repository": "https://github.com/Cyletix/CyIME",
+  "upstream_license": "GPL-3.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/LiquidGlass.kt",
+      "symbol": "liquidGlassCap",
+      "line": 104,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "ed39b70acdb13f05c624024c0c1e043532c7b1887235f3a9be0334f0364e8562",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/LiquidGlass.kt#L104"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/LiquidGlassStrength.kt",
+      "symbol": "LiquidLens class",
+      "line": 90,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "4203937073a356c9d578023e7113b8eff533db626df80a0e2126a710489143ec",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/LiquidGlassStrength.kt#L90"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMaterial.kt",
+      "symbol": "materialSurface",
+      "line": 32,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "ce9f5b08bac6690cce5f0ed0a655022dc61684cace0648dac6607793861d884b",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/CyMaterial.kt#L32"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyButton.kt",
+      "symbol": "KeyButton",
+      "line": 142,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "38cc71c1f0f4aa2994565b1292322f9b58cf35c3a3698115850a6d2cf7456ada",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyButton.kt#L142"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FrostedKeyColors.kt",
+      "symbol": "GLASS_LABEL_CONTRAST",
+      "line": 132,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "796502a619c4dc2aa4ae3cab805b629b898756f7ed0f91d485cb3fcfe1a8f228",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FrostedKeyColors.kt#L132"
+    }
+  ],
+  "scope": "在纯白、纯黑与渐变壁纸上切换三档液态玻璃强度，观察 WCAG 4.5:1 自动底色补偿与按住 1.35× 高光。",
+  "differences": "独立 Web 模拟 LiquidGlassStrength（STANDARD/STRONG/STRONGEST）光学描边与 FrostedGlassConfig.legibleOver 4.5:1 对比度补偿算法；浏览器用 CSS 渐变近似 Android 13+ AGSL 凸透镜色散。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。三档液态玻璃、最坏黑底 4.5:1 对比度护栏与按压高光",
+  "runtime_evidence": "component-validation.json"
+}

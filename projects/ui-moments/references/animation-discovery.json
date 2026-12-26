@@ -1,0 +1,3785 @@
+{
+  "scope": "full snapshot supported text extensions; lexical hits are candidates, not confirmed animations",
+  "patterns": {
+    "timing-spring": "withTiming|withSpring|tween\\(|spring\\(|TweenSpec|animateTo\\(|withDecay",
+    "presence-layout": "AnimatedVisibility|AnimatedContent|Crossfade|animateContentSize|AnimatePresence|motion\\.|layoutId|LayoutAnimation|FadeIn|FadeOut",
+    "gesture-scroll": "Gesture\\.|anchoredDraggable|pointerInput|requestAnimationFrame|scrollTo\\(|useAnimatedScrollHandler|useMotionValue|withFrameNanos",
+    "css-rendering": "@keyframes|transition:|animation:|animate-|RuntimeShader|Shader|Canvas|Skia|BlurView|backdrop-filter|graphicsLayer|ValueAnimator|ObjectAnimator|TransitionManager",
+    "accessibility-motion": "useReducedMotion|ReduceMotion|prefers-reduced-motion|MotionDurationScale|ANIMATOR_DURATION_SCALE",
+    "ui-moments-motion": "springValue|rubberBand|bindDrag|startViewTransition|\\.animate\\(|@keyframes|cubic-bezier|prefers-reduced-motion|getAnimations|container-type"
+  },
+  "hits": [
+    {
+      "path": "assets/gallery.css",
+      "line": 6,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/gallery.css",
+      "line": 7,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/gallery.css",
+      "line": 187,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/gallery.css",
+      "line": 197,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/gallery.css",
+      "line": 214,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/gallery.css",
+      "line": 233,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/gallery.css",
+      "line": 234,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/gallery.css",
+      "line": 338,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/gallery.css",
+      "line": 380,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/gallery.css",
+      "line": 416,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/gallery.css",
+      "line": 417,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/gallery.css",
+      "line": 418,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/gallery.css",
+      "line": 419,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/gallery.css",
+      "line": 420,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/gallery.css",
+      "line": 421,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/gallery.mjs",
+      "line": 39,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/gallery.mjs",
+      "line": 468,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/gallery.mjs",
+      "line": 661,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/gallery.mjs",
+      "line": 686,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/locale.mjs",
+      "line": 132,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/original-cards.mjs",
+      "line": 4,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/original-cards.mjs",
+      "line": 123,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/prompt.mjs",
+      "line": 41,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/prompt.mjs",
+      "line": 43,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/prompt.mjs",
+      "line": 109,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/site.css",
+      "line": 14,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/site.css",
+      "line": 19,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/site.css",
+      "line": 20,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/site.css",
+      "line": 22,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/site.css",
+      "line": 24,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/site.css",
+      "line": 28,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/site.css",
+      "line": 47,
+      "categories": [
+        "css-rendering",
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/site.css",
+      "line": 93,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/site.css",
+      "line": 105,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/site.mjs",
+      "line": 30,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/site.mjs",
+      "line": 35,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/site.mjs",
+      "line": 48,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/site.mjs",
+      "line": 63,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/site.mjs",
+      "line": 112,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/site.mjs",
+      "line": 113,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/site.mjs",
+      "line": 118,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/site.mjs",
+      "line": 120,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/site.mjs",
+      "line": 121,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "assets/site.mjs",
+      "line": 125,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "line": 27,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/ChartStreamGL.stories.tsx",
+      "line": 267,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/ChartStreamGL.stories.tsx",
+      "line": 269,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/DialogHeroHeader.stories.tsx",
+      "line": 429,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/DialogHeroHeader.stories.tsx",
+      "line": 537,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/DialogHeroHeader.stories.tsx",
+      "line": 607,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/ListInput.stories.tsx",
+      "line": 36,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/ListInput.stories.tsx",
+      "line": 40,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/ListInput.stories.tsx",
+      "line": 795,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/astryx/experimental/vendor/astryx/apps/storybook/stories/ListInput.stories.tsx",
+      "line": 904,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/astryx/src/demo.css",
+      "line": 87,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/astryx/src/demo.css",
+      "line": 98,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/astryx/tools/build-experimental.mjs",
+      "line": 20,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/fluent-ui/style.css",
+      "line": 203,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/fluent-ui/style.css",
+      "line": 205,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/editor.mjs",
+      "line": 49,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/editor.mjs",
+      "line": 105,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 30,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 32,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 33,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 55,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 64,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 93,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 94,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 103,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 105,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 114,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 136,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 138,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 166,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 172,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 186,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 199,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 206,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 208,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 209,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 210,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 211,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 212,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 230,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 237,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 252,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 258,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 259,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 261,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 262,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 277,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 278,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 280,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 281,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 296,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 302,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 317,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 318,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 339,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 341,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 355,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 358,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 372,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 373,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 374,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 392,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 394,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 409,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/motifs.mjs",
+      "line": 410,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/originals.mjs",
+      "line": 32,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/originals.mjs",
+      "line": 44,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/originals.mjs",
+      "line": 81,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/originals.mjs",
+      "line": 93,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/originals.mjs",
+      "line": 95,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/originals.mjs",
+      "line": 100,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/originals.mjs",
+      "line": 118,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/preview.mjs",
+      "line": 11,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/snippets.mjs",
+      "line": 1,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/style.css",
+      "line": 2,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/style.css",
+      "line": 3,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/loaders/style.css",
+      "line": 4,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 40,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 41,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 95,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 104,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 118,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 122,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 130,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 131,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 137,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 138,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 149,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 154,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 156,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 158,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 164,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 171,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 181,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 186,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 188,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 205,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 309,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 362,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 363,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 367,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 376,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 380,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 384,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 387,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 404,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 408,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 412,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 415,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 439,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 456,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 474,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 484,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 528,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/actions.html",
+      "line": 529,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/color.html",
+      "line": 40,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/color.html",
+      "line": 41,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/color.html",
+      "line": 95,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/color.html",
+      "line": 104,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/color.html",
+      "line": 121,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/color.html",
+      "line": 123,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/color.html",
+      "line": 128,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/color.html",
+      "line": 129,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/color.html",
+      "line": 133,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/color.html",
+      "line": 161,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/color.html",
+      "line": 212,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/color.html",
+      "line": 216,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/color.html",
+      "line": 258,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/color.html",
+      "line": 264,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/color.html",
+      "line": 284,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/color.html",
+      "line": 288,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/color.html",
+      "line": 296,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/color.html",
+      "line": 331,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/color.html",
+      "line": 333,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/color.html",
+      "line": 334,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/color.html",
+      "line": 338,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 40,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 41,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 95,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 104,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 124,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 125,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 126,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 127,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 128,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 130,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 139,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 140,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 141,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 147,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 148,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 159,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 160,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 164,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 166,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 176,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 182,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 183,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 188,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 190,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 199,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 200,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 202,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 203,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 210,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 215,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 216,
+      "categories": [
+        "css-rendering",
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 231,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 342,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 346,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 377,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 385,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 387,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 398,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 411,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 448,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 464,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 474,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 496,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 500,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 509,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 554,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 569,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 573,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 603,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 612,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "line": 621,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 41,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 42,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 98,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 109,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 145,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 153,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 173,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 183,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 188,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 223,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 227,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 229,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 234,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 259,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 276,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 314,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 324,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 339,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 359,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 476,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 480,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 515,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 526,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 527,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 532,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 534,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 542,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 546,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 549,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 553,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 580,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 583,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 604,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 607,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 608,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 623,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 634,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 664,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 681,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 682,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 683,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 723,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 785,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 786,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 788,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 807,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 823,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 898,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 902,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 991,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "line": 999,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 40,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 41,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 95,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 104,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 120,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 123,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 124,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 125,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 126,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 127,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 132,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 138,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 153,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 157,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 159,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 165,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 171,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 173,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 176,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 179,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 182,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 184,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 192,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 196,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 203,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 205,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 206,
+      "categories": [
+        "css-rendering",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 230,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 333,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 337,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 371,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 373,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 390,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 424,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 438,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 459,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/inputs.html",
+      "line": 491,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/interaction.css",
+      "line": 10,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/interaction.css",
+      "line": 11,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/interaction.css",
+      "line": 28,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/interaction.css",
+      "line": 31,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/interaction.mjs",
+      "line": 3,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/interaction.mjs",
+      "line": 11,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/interaction.mjs",
+      "line": 39,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/interaction.mjs",
+      "line": 41,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/interaction.mjs",
+      "line": 52,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "line": 41,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "line": 42,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "line": 98,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "line": 109,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "line": 131,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "line": 138,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "line": 162,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "line": 166,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "line": 168,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "line": 186,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "line": 258,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "line": 262,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "line": 328,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "line": 351,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "line": 358,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "line": 371,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "line": 403,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "line": 411,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "line": 423,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "line": 453,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "line": 454,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "line": 462,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/originals/visual.html",
+      "line": 473,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "gallery/works.js",
+      "line": 96,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "index.html",
+      "line": 9,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "index.html",
+      "line": 36,
+      "categories": [
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "index.html",
+      "line": 53,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "index.html",
+      "line": 54,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "index.html",
+      "line": 55,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "index.html",
+      "line": 56,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "index.html",
+      "line": 79,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "index.html",
+      "line": 141,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "tools/build-original-cards.mjs",
+      "line": 21,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "tools/build-original-cards.mjs",
+      "line": 143,
+      "categories": [
+        "css-rendering",
+        "accessibility-motion",
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "tools/gesture-recovery.test.mjs",
+      "line": 225,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "tools/gesture-recovery.test.mjs",
+      "line": 283,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "tools/release-browser.test.mjs",
+      "line": 97,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "tools/release-browser.test.mjs",
+      "line": 307,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "tools/release-browser.test.mjs",
+      "line": 1064,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "tools/standalone.test.mjs",
+      "line": 47,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "tools/standalone.test.mjs",
+      "line": 63,
+      "categories": [
+        "ui-moments-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    }
+  ]
+}

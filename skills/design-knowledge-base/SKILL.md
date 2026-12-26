@@ -1,6 +1,6 @@
 ---
 name: design-knowledge-base
-description: "按需检索本地设计知识库，学习和迁移 Cherry Studio Mobile、Mihon、Cherry Studio Desktop、DroidDeck、Smooth Option Switcher、Lilt（TinyGo / OLED）的设计语言、组件、手势、焦点、双层分段选择和动画实现。用于从已有源码分析中选方案、对比项目风格、提取主题 Token、按规格复用动效；一般 UI 任务仅在需要参考这套知识库时使用。"
+description: "按需检索本地设计知识库，学习和迁移 Cherry Studio Mobile、Mihon、Cherry Studio Desktop、DroidDeck、Smooth Option Switcher、Lilt（TinyGo / OLED）、Uiverse Galaxy、UI Moments、Ghost Downloader 3、CyIME 与 Token Monitor 的设计语言、组件、手势、焦点和动画实现。用于从已有源码分析中选方案、对比项目风格、提取主题 Token、按规格复用动效；一般 UI 任务仅在需要参考这套知识库时使用。"
 ---
 
 # 设计知识库
@@ -19,6 +19,9 @@ python scripts/kb.py resolve droiddeck.animation.focus-glide
 python scripts/kb.py search 焦点 --project lilt --platform TinyGo --type animation
 python scripts/kb.py resolve lilt.animation.cursor-glide
 python scripts/kb.py resolve 4615
+python scripts/kb.py resolve 8615
+python scripts/kb.py resolve 9911
+python scripts/kb.py search 玻璃 --project cyime --platform Android --type component
 python scripts/kb.py tokens --project cherry-studio-app --name primary --theme dark --limit 6
 ```
 
@@ -33,7 +36,7 @@ python scripts/kb.py tokens --project cherry-studio-app --name primary --theme d
 3. 从 `example_paths` 定位示例，并读同目录 `example.json`，确认它实际覆盖的子集、依赖、差异和验证范围。没有示例时可按行为规格实现，不声称原库提供了完整移植代码。
 4. 对关键参数和边界回溯 `sources` 的固定 Commit 链接或本地快照。`source-map.json` 用于查哈希；`animation-discovery.json` 只是词法候选，不等于确认过的动画。
 5. 根据当前框架重建输入、状态、轨道、中断、退出保留、焦点与手势竞争；保留用户项目架构。主题值与动效参数始终归属于原项目，不将不同项目的数值混成某个项目的官方规范。
-6. 引用或改编前读项目 `LICENSE-NOTES.md`。Cherry 两项目标 AGPL-3.0，Mihon 标 Apache-2.0，DroidDeck 标 GPL-3.0。Lilt 标 MIT，复用实质部分时保留版权与许可声明。Smooth Option Switcher 的 MIT 限上游原创贡献，视频还原片段单独保留权利。以目标资源和上游文件为准。保留必要来源、署名和修改说明。
+6. 引用或改编前读项目 `LICENSE-NOTES.md`。Cherry 两项目标 AGPL-3.0，Mihon 标 Apache-2.0，DroidDeck、Ghost Downloader 3 与 CyIME 标 GPL-3.0（CyIME 另严禁复用 Xime/CyIME 商标、包名与非商用模型）。Lilt、Uiverse Galaxy（建议同步署名原社区作者）、UI Moments 原创核心（排除 Geist OFL-1.1 与 Astryx/Fluent 第三方示例）与 Token Monitor 桌面主体（排除第三方厂商标志、Basil CC-BY-4.0 与官网 `site/` Commons Clause 光效资产）标 MIT。Smooth Option Switcher 的 MIT 限上游原创贡献，视频还原片段单独保留权利。以目标资源和上游文件为准。保留必要来源、署名和修改说明。
 
 ## 选择线索
 
@@ -43,6 +46,11 @@ python scripts/kb.py tokens --project cherry-studio-app --name primary --theme d
 - 小屏方向键导航可从 `lilt.animation.cursor-glide`、`lilt.animation.scroll-wave` 和 `lilt.component.list` 进入。区分指数跟随和弹簧，Response 不能直接当作持续时长。HTML 验证只覆盖 Web 演示。
 - 手柄焦点、多边弹簧和场景交接：`droiddeck.animation.focus-glide`、`droiddeck.animation.launch-flood`、`droiddeck.animation.lift-sheet`。
 - Web 方案和月付/年付选择可从 `smooth-option-switcher.component.plan-switcher` 进入。读 `smooth-option-switcher.animation.submenu-expand` 和 `smooth-option-switcher.reference.browser-checks`，检查收起中旧标签误命中。可运行的独立示例为 `smooth-option-switcher.example.nested-selector`。
+- 纯 CSS 零脚本微交互范式：`uiverse-galaxy.component.pushable-3d-button`（`7101`）、`uiverse-galaxy.animation.wave-label-underline-reveal`（`7613`）；迁移须做样式隔离、键盘可聚焦改造与减动补齐。
+- 无彩极简触觉控件与零依赖解析阻尼弹簧：`ui-moments.animation.jelly-directional-stretch`（`8615`）、`ui-moments.component.detent-dial`（`8102`）、`ui-moments.animation.swipe-velocity-confirm`（`8616`）；生产需移除画廊自动复位定时器。
+- 桌面 Fluent 高密度下载卡片、不抢焦亚克力通知栈与分段进度补间：`ghost-downloader-3.component.acrylic-popup-stack`（`9103`）、`ghost-downloader-3.animation.segmented-progress-easing`（`9312`）；外部 `qfluentwidgets` 委托参数保持 `null`，桌面主线不与 `android/` 子工程混写 Token。
+- Android 多形态离线输入法、AGSL 液态玻璃键帽、Hermite 压弹微光与键缝光网：`cyime.component.tri-state-floating-keyboard-container`（`9501`）、`cyime.animation.keycap-hermite-press-glow`（`9811`）、`cyime.animation.key-gap-light-network-pulse`（`9812`）；注意 API 33+ AGSL 降级与商标/模型边界。
+- 零框架多形态 AI 用量监控桌面台、贴边凹弧停靠轨、灵动刘海、四通道物理滚轮与拓扑波导光束：`token-monitor.component.edge-dock-rail-and-card`（`9601`）、`token-monitor.component.macos-notch-panel`（`9602`）、`token-monitor.animation.numeric-glyph-roll`（`9911`）、`token-monitor.animation.topology-waveguide-pulse`（`9915`）；注意原生桥接、厂商标志与官网 Commons Clause 资产边界。
 - 跨项目选择：读取 `shared/comparisons/projects.md`，再回到各自规格，避免把比较结论当官方 Token。
 
 这些 ID 是导航线索；实际可用项目和覆盖范围以当前索引为准。

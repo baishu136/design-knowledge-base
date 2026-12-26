@@ -1,5 +1,16 @@
 # 变更记录
 
+## 2026-12-26 — v0.10 收录 Uiverse Galaxy、UI Moments、Ghost Downloader 3、CyIME 与 Token Monitor
+
+- 新增五个固定提交只读快照（全部通过 Git Blob SHA-1 完整校验）：
+  - **Uiverse Galaxy**（`uiverse-io/galaxy` @ `adbd2adde0a2`，MIT）：6 组件、7 动画、28 条 Token 样本与全仓 3,802 份无脚本片段定量无障碍审计（代号 `7101`–`7106`、`7611`–`7617`）。
+  - **UI Moments**（`guanmo-ai/ui-moments` @ `a82d4693aa96`，MIT 原创核心，排除 Geist OFL-1.1 与 Astryx/Fluent 第三方示例）：6 组件、8 动画、36 条 Token 与共享解析弹簧/橡皮筋引擎（代号 `8101`–`8106`、`8611`–`8618`）。
+  - **Ghost Downloader 3**（`XiaoYouChR/Ghost-Downloader-3` @ `17b7576163af`，GPL-3.0 桌面主线）：6 组件、6 动画、32 条 Token；凡委托外部 `pyside6-fluent-widgets` 的动画参数保持 `null`，桌面与 `android/` 子工程严格分域（代号 `9101`–`9106`、`9311`–`9316`）。
+  - **CyIME**（`Cyletix/CyIME` @ `d989f28c0360`，GPL-3.0，保留商标与非商用模型边界）：6 组件、7 动画、32 条 Token，覆盖三态悬浮键盘、WCAG 4.5:1 自保玻璃与 AGSL 液态透镜、Hermite 压弹微光、键缝光网与离线实时字幕（代号 `9501`–`9506`、`9811`–`9817`）。
+  - **Token Monitor**（`Javis603/token-monitor` @ `3b2f86ce0143`，MIT 桌面主体，排除第三方商标、Basil CC-BY-4.0 与官网 Commons Clause 资产）：6 组件、7 动画、32 条 Token，覆盖贴边凹弧 Edge Dock、macOS 灵动刘海 Notch、原生代理可搜索选择器、实时速率保形曲线、跨顶层滚动条、局部 SVG 高斯模糊、四通道物理数字滚轮、40 行 FLIP 重排与 2.9 s 拓扑波导光束（代号 `9601`–`9606`、`9911`–`9917`）。
+- 为全部 30 个新增组件与 16 组独立动画编写零外部依赖离线 HTML 演示（另 19 组动画通过 `SHARED` 复用同项目组件演示），保留既有 89 个四位代号不变，全库扩展至 11 个项目、68 个组件、86 组动画、154 个固定代号。
+- 补齐 35 组新增动画的源码正则数值证据绑定、Chromium 交互/窄屏/减动测试、全量 86 组动图重录与 Skill 检索同步。五个新增上游项目均保持 `runtime_verified=false`，Web 演示验证单独留档。
+
 ## 2026-12-22 — 收录守拙鼠标动效 Skill
 
 - 固定 [上游提交](https://github.com/Shouzhuo03/Shouzhuo-Cursor-Skill/tree/11b47c5bc76b273637f8d7f19588209e69469c05)，保留全部 35 个文件。新增 [演示入口](skills/cursor.html) 与技能索引。Node 24.19.0 执行上游 37 项测试通过。

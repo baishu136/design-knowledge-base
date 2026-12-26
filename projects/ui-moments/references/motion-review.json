@@ -1,0 +1,187 @@
+{
+  "project": "ui-moments",
+  "version": {
+    "date": "2026-12-26",
+    "branch": "main",
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "commit_date": "2026-11-28T07:19:58Z",
+    "baseline": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "source_snapshot": null,
+    "verified_blobs": 148,
+    "archive_sha256": "f92e0f67a209dbce0e81112b4aee08269fd1deac4dacaf2116cc38db4472d1ac"
+  },
+  "method": "首次建档即以固定提交按 Git 树校验全部 148 个文件，精选观默原创 6 组件与 8 组动效。",
+  "animations": [
+    {
+      "code": "8611",
+      "id": "ui-moments.animation.ink-bleed-switch",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "added": false,
+      "files": [
+        {
+          "path": "gallery/originals/index.html",
+          "source_sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+          "review_sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html"
+        }
+      ],
+      "review": "保留 640/460 ms 圆形 clip-path 墨滴蔓延、3 粒扇形墨珠与 520 ms 滑块弹跳，剥离原站画廊外框与 Geist 字体。"
+    },
+    {
+      "code": "8612",
+      "id": "ui-moments.animation.detent-spring-dial",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "added": false,
+      "files": [
+        {
+          "path": "gallery/originals/index.html",
+          "source_sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+          "review_sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html"
+        },
+        {
+          "path": "gallery/originals/interaction.mjs",
+          "source_sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+          "review_sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.mjs"
+        }
+      ],
+      "review": "复现 ±135° / 27° 步进（10 档）、0.32 档位柔度、22° 橡皮筋与 exp(-15t)cos/sin(13t)（0.48 s）解析弹簧，补键盘操作。"
+    },
+    {
+      "code": "8613",
+      "id": "ui-moments.animation.hold-tremble-confirm",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "added": false,
+      "files": [
+        {
+          "path": "gallery/originals/index.html",
+          "source_sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+          "review_sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html"
+        }
+      ],
+      "review": "复现 1100 ms 蓄力、240 ms 短按提示、55% 起 ±0.6 px 微颤、解析弹簧回退与 168→50 px 收缩描勾，移除自动循环复位。"
+    },
+    {
+      "code": "8614",
+      "id": "ui-moments.animation.odometer-digit-roll",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "added": false,
+      "files": [
+        {
+          "path": "gallery/originals/index.html",
+          "source_sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+          "review_sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html"
+        }
+      ],
+      "review": "复现 11 格循环滚轮、420 ms 过冲滚动、420 ms 长按起跳 + 140→45 ms 加速与 300 ms 触边轻晃。"
+    },
+    {
+      "code": "8615",
+      "id": "ui-moments.animation.jelly-directional-stretch",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "added": false,
+      "files": [
+        {
+          "path": "gallery/originals/visual.html",
+          "source_sha256": "11bb5ddb78928ac0e2ed87a8d67a71d78f5fe0f02ce1155d555b30018e0e4999",
+          "review_sha256": "11bb5ddb78928ac0e2ed87a8d67a71d78f5fe0f02ce1155d555b30018e0e4999",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/visual.html"
+        },
+        {
+          "path": "gallery/originals/interaction.mjs",
+          "source_sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+          "review_sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.mjs"
+        }
+      ],
+      "review": "复现定向拉伸（0.6× 正交压窄、上限 0.18）、18 px 二维橡皮筋与 exp(-15t)cos/sin(13t) 二维解析弹簧。"
+    },
+    {
+      "code": "8616",
+      "id": "ui-moments.animation.swipe-velocity-confirm",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "added": false,
+      "files": [
+        {
+          "path": "gallery/originals/gestures.html",
+          "source_sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+          "review_sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html"
+        },
+        {
+          "path": "gallery/originals/interaction.mjs",
+          "source_sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+          "review_sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.mjs"
+        }
+      ],
+      "review": "复现 12 px 平方根磁吸、88% 位移或 >32% 且 >450 px/s 速度双门槛与 0.4× 速度弹簧回弹。"
+    },
+    {
+      "code": "8617",
+      "id": "ui-moments.animation.like-burst-feedback",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "added": false,
+      "files": [
+        {
+          "path": "gallery/originals/actions.html",
+          "source_sha256": "9b2c97244c80168e46416bb0b38f339e57724986b40da6831607a1cd209f7670",
+          "review_sha256": "9b2c97244c80168e46416bb0b38f339e57724986b40da6831607a1cd209f7670",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/actions.html"
+        }
+      ],
+      "review": "复现 520/240 ms 心形弹跳、冲击环、延迟 60 ms 的 8 粒奇偶半径火花（560 ms）与 380 ms 无重叠滚数。"
+    },
+    {
+      "code": "8618",
+      "id": "ui-moments.animation.paper-fold-loader",
+      "source_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "added": false,
+      "files": [
+        {
+          "path": "gallery/loaders/originals.mjs",
+          "source_sha256": "f48cf7a012041f445a25846f410f857a3ebf87e60ddefbee2adcc9977406d29c",
+          "review_sha256": "f48cf7a012041f445a25846f410f857a3ebf87e60ddefbee2adcc9977406d29c",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/loaders/originals.mjs"
+        },
+        {
+          "path": "gallery/loaders/preview.mjs",
+          "source_sha256": "cf0da109f93056427aa1a1fdbaa38ffc526901b91b1d8f6efd78066e8740630d",
+          "review_sha256": "cf0da109f93056427aa1a1fdbaa38ffc526901b91b1d8f6efd78066e8740630d",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/loaders/preview.mjs"
+        },
+        {
+          "path": "gallery/loaders/editor.mjs",
+          "source_sha256": "4a493fde832b9406b47a8affde3aa03af64fe8526efe23820567855eb66f8548",
+          "review_sha256": "4a493fde832b9406b47a8affde3aa03af64fe8526efe23820567855eb66f8548",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/loaders/editor.mjs"
+        },
+        {
+          "path": "assets/site.mjs",
+          "source_sha256": "0089d9a4cc044dccabfd03013502c6466bfd1c6dcc11ed827d31a038103899b0",
+          "review_sha256": "0089d9a4cc044dccabfd03013502c6466bfd1c6dcc11ed827d31a038103899b0",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/site.mjs"
+        }
+      ],
+      "review": "复现 2.4 s 三页负相位 3D 折纸循环（86 px、perspective 1.7×、-30 ms/-0.065/-0.13 延迟），补暂停与减动降级。"
+    }
+  ],
+  "candidates": []
+}

@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0",
+  "id": "ui-moments.animation.ink-bleed-switch",
+  "name": "墨滴开关扩散与滑块挤压",
+  "project": "ui-moments",
+  "category": "toggle",
+  "effect": "开启时滑块横向压扁再纵拉回弹滑向右侧，轨道墨色从左圆心呈圆形 clip-path 铺满并溅出 3 粒墨珠，滑块墨芯缩隐；关闭反向收回。",
+  "applicable": "独立设置开关、模式主开关。",
+  "not_applicable": "高密度批量表格或极窄微型开关。",
+  "trigger": "点击或键盘激活 .ink[role=\"switch\"]。",
+  "start_state": {
+    "aria_checked": false,
+    "knob_translate_x_px": 0,
+    "fill_clip_path": "circle(0 at 23px 50%)",
+    "core_scale": 1
+  },
+  "end_state": {
+    "aria_checked": true,
+    "knob_translate_x_px": 38,
+    "fill_clip_path": "circle(80px at 61px 50%)",
+    "core_scale": 0
+  },
+  "timing": {
+    "duration_ms": {
+      "knob_translate": 520,
+      "knob_squash": 520,
+      "fill_on": 640,
+      "fill_off": 460,
+      "splash": 460,
+      "core_show": 420,
+      "core_hide": 220
+    },
+    "delay_ms": {
+      "splash_base": 40,
+      "splash_step": 30,
+      "core_show": 260,
+      "core_hide": 0
+    },
+    "easing": {
+      "knob_translate": [
+        0.3,
+        1.45,
+        0.5,
+        1
+      ],
+      "knob_squash": [
+        0.3,
+        0.7,
+        0.4,
+        1
+      ],
+      "fill_on": [
+        0.2,
+        0.75,
+        0.25,
+        1
+      ],
+      "fill_off": [
+        0.5,
+        0,
+        0.3,
+        1
+      ],
+      "splash": [
+        0.2,
+        0.8,
+        0.3,
+        1
+      ]
+    },
+    "spring": null,
+    "repeat": false
+  },
+  "properties": {
+    "track_width_px": 84,
+    "track_height_px": 46,
+    "knob_size_px": 36,
+    "knob_travel_px": 38,
+    "squash_scale": [
+      1.3,
+      0.84
+    ],
+    "squash_offset": 0.32,
+    "fill_max_radius_px": 80,
+    "splash_count": 3
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "aria_checked": false,
+      "knob_translate_x_px": 0,
+      "fill_clip_path": "circle(0 at 23px 50%)",
+      "core_scale": 1
+    },
+    "to": {
+      "aria_checked": true,
+      "knob_translate_x_px": 38,
+      "fill_clip_path": "circle(80px at 61px 50%)",
+      "core_scale": 0
+    }
+  },
+  "synchronization": "CSS 承担稳态位移 38px 与墨芯 scale；点击后 WAAPI 并行叠加三轨：滑块 0.32 压扁/0.68 回弹、两段式 circle() clip-path 扩散/回缩及开启态 3 粒墨珠弧线飞溅。",
+  "interruption": "每次切换立即 cancelMotions() 取消所有在途 WAAPI，aria-checked 同步落位无错乱。",
+  "gesture": null,
+  "accessibility": "role=\"switch\" + aria-checked；减动或暂停态跳过 WAAPI 且 CSS 时长归零。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Vanilla ES Modules",
+    "Web Animations API",
+    "CSS Container Queries",
+    "Shadow DOM",
+    "View Transitions API"
+  ],
+  "sources": [
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "ink-knob transition",
+      "line": 145,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L145"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "ink-switch JS",
+      "line": 506,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L506"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "滑块与墨珠走合成属性，clip-path: circle() 面积仅 84×46px 且由 isolation:isolate 与 overflow:hidden 限定重绘范围。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "8611",
+  "display_name": "墨滴开关扩散与滑块挤压（8611）",
+  "example_paths": [
+    "projects/ui-moments/components/ink-switch/examples/demo.html"
+  ],
+  "related_resources": [
+    "ui-moments.component.ink-switch",
+    "ui-moments.example.component-ink-switch"
+  ],
+  "preview_path": "projects/ui-moments/components/ink-switch/examples/demo.html"
+}

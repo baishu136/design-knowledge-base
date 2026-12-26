@@ -1,0 +1,866 @@
+[
+  {
+    "path": "CREDITS.md",
+    "symbol": "original work attribution",
+    "line": 5,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "40bb8f70b2255d0815ae4fb001fa884d5fc81743974997e21e72c3009f4f38ef",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/CREDITS.md#L5"
+  },
+  {
+    "path": "LICENSE",
+    "symbol": "MIT License",
+    "line": 3,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "107769b1b4c64fa831d4e1d9f602044501b5f8da29a51c2de6a55f2ccdd1f299",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/LICENSE#L3"
+  },
+  {
+    "path": "assets/site.css",
+    "symbol": ":root dark palette",
+    "line": 6,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "81544cae5626e6bd6a729e60da816073f72c1deb9eafd0df2aa071674de3b979",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/site.css#L6"
+  },
+  {
+    "path": "assets/site.css",
+    "symbol": ":root dark text",
+    "line": 7,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "81544cae5626e6bd6a729e60da816073f72c1deb9eafd0df2aa071674de3b979",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/site.css#L7"
+  },
+  {
+    "path": "assets/site.css",
+    "symbol": ":root dark lines",
+    "line": 8,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "81544cae5626e6bd6a729e60da816073f72c1deb9eafd0df2aa071674de3b979",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/site.css#L8"
+  },
+  {
+    "path": "assets/site.css",
+    "symbol": ":root light palette",
+    "line": 18,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "81544cae5626e6bd6a729e60da816073f72c1deb9eafd0df2aa071674de3b979",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/site.css#L18"
+  },
+  {
+    "path": "assets/site.css",
+    "symbol": "--f-sans",
+    "line": 10,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "81544cae5626e6bd6a729e60da816073f72c1deb9eafd0df2aa071674de3b979",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/site.css#L10"
+  },
+  {
+    "path": "assets/site.css",
+    "symbol": "--f-mono",
+    "line": 11,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "81544cae5626e6bd6a729e60da816073f72c1deb9eafd0df2aa071674de3b979",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/site.css#L11"
+  },
+  {
+    "path": "assets/site.css",
+    "symbol": "layout tokens",
+    "line": 12,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "81544cae5626e6bd6a729e60da816073f72c1deb9eafd0df2aa071674de3b979",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/site.css#L12"
+  },
+  {
+    "path": "assets/site.css",
+    "symbol": "radius tokens",
+    "line": 13,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "81544cae5626e6bd6a729e60da816073f72c1deb9eafd0df2aa071674de3b979",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/site.css#L13"
+  },
+  {
+    "path": "assets/site.css",
+    "symbol": "motion tokens",
+    "line": 14,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "81544cae5626e6bd6a729e60da816073f72c1deb9eafd0df2aa071674de3b979",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/site.css#L14"
+  },
+  {
+    "path": "assets/site.css",
+    "symbol": ".top.scrolled glass",
+    "line": 22,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "81544cae5626e6bd6a729e60da816073f72c1deb9eafd0df2aa071674de3b979",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/site.css#L22"
+  },
+  {
+    "path": "assets/site.css",
+    "symbol": "reduced motion global",
+    "line": 47,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "81544cae5626e6bd6a729e60da816073f72c1deb9eafd0df2aa071674de3b979",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/site.css#L47"
+  },
+  {
+    "path": "assets/site.css",
+    "symbol": "theme view-transition",
+    "line": 105,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "81544cae5626e6bd6a729e60da816073f72c1deb9eafd0df2aa071674de3b979",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/site.css#L105"
+  },
+  {
+    "path": "assets/site.css",
+    "symbol": "@font-face Geist",
+    "line": 3,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "81544cae5626e6bd6a729e60da816073f72c1deb9eafd0df2aa071674de3b979",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/site.css#L3"
+  },
+  {
+    "path": "assets/site.css",
+    "symbol": "@font-face Geist Mono",
+    "line": 4,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "81544cae5626e6bd6a729e60da816073f72c1deb9eafd0df2aa071674de3b979",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/site.css#L4"
+  },
+  {
+    "path": "assets/gallery.css",
+    "symbol": "gallery disable backdrop blur",
+    "line": 4,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "8fc5a2163328efa1f94f44a83e621bc49faf14aac243cc14cbe7feae1aafe8fb",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/gallery.css#L4"
+  },
+  {
+    "path": "assets/gallery.css",
+    "symbol": "hero h1 tracking",
+    "line": 16,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "8fc5a2163328efa1f94f44a83e621bc49faf14aac243cc14cbe7feae1aafe8fb",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/gallery.css#L16"
+  },
+  {
+    "path": "assets/gallery.css",
+    "symbol": "grid card gap",
+    "line": 150,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "8fc5a2163328efa1f94f44a83e621bc49faf14aac243cc14cbe7feae1aafe8fb",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/gallery.css#L150"
+  },
+  {
+    "path": "assets/gallery.css",
+    "symbol": ".ui-grid 5-col",
+    "line": 151,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "8fc5a2163328efa1f94f44a83e621bc49faf14aac243cc14cbe7feae1aafe8fb",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/gallery.css#L151"
+  },
+  {
+    "path": "assets/gallery.css",
+    "symbol": ".ui-item containment",
+    "line": 180,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "8fc5a2163328efa1f94f44a83e621bc49faf14aac243cc14cbe7feae1aafe8fb",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/gallery.css#L180"
+  },
+  {
+    "path": "assets/gallery.css",
+    "symbol": ".ui-item hover shadow",
+    "line": 194,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "8fc5a2163328efa1f94f44a83e621bc49faf14aac243cc14cbe7feae1aafe8fb",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/gallery.css#L194"
+  },
+  {
+    "path": "assets/gallery.css",
+    "symbol": ".ui-card-light mask border",
+    "line": 229,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "8fc5a2163328efa1f94f44a83e621bc49faf14aac243cc14cbe7feae1aafe8fb",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/gallery.css#L229"
+  },
+  {
+    "path": "assets/gallery.css",
+    "symbol": ".ui-stage aspect",
+    "line": 246,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "8fc5a2163328efa1f94f44a83e621bc49faf14aac243cc14cbe7feae1aafe8fb",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/gallery.css#L246"
+  },
+  {
+    "path": "assets/gallery.css",
+    "symbol": "breakpoint 1080px",
+    "line": 428,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "8fc5a2163328efa1f94f44a83e621bc49faf14aac243cc14cbe7feae1aafe8fb",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/gallery.css#L428"
+  },
+  {
+    "path": "assets/gallery.css",
+    "symbol": "breakpoint 560px",
+    "line": 440,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "8fc5a2163328efa1f94f44a83e621bc49faf14aac243cc14cbe7feae1aafe8fb",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/gallery.css#L440"
+  },
+  {
+    "path": "assets/gallery.css",
+    "symbol": "coarse pointer target",
+    "line": 469,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "8fc5a2163328efa1f94f44a83e621bc49faf14aac243cc14cbe7feae1aafe8fb",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/gallery.css#L469"
+  },
+  {
+    "path": "assets/icon.svg",
+    "symbol": "favicon 2x2 grid mark",
+    "line": 1,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "ffd7ab411568f3ae37a4fdb05cfd554f15803cf1a5da96b170a93780bcd9aff3",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/icon.svg#L1"
+  },
+  {
+    "path": "assets/site.mjs",
+    "symbol": "startViewTransition",
+    "line": 63,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "0089d9a4cc044dccabfd03013502c6466bfd1c6dcc11ed827d31a038103899b0",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/site.mjs#L63"
+  },
+  {
+    "path": "assets/site.mjs",
+    "symbol": "setupCategoryMarker",
+    "line": 8,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "0089d9a4cc044dccabfd03013502c6466bfd1c6dcc11ed827d31a038103899b0",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/site.mjs#L8"
+  },
+  {
+    "path": "assets/site.mjs",
+    "symbol": "showLoadingAccent",
+    "line": 144,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "0089d9a4cc044dccabfd03013502c6466bfd1c6dcc11ed827d31a038103899b0",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/site.mjs#L144"
+  },
+  {
+    "path": "assets/embed.js",
+    "symbol": "embed protocol init",
+    "line": 4,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "46def5ce1facad939e01e06d19ac58b07f36aeeaaf3687a42ad8e6c806650001",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/embed.js#L4"
+  },
+  {
+    "path": "assets/original-cards.mjs",
+    "symbol": "ui-original-card element",
+    "line": 101,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "2a021852ba1933f1494b9e6c354f4dd490ee24afac9affb864fe943163731209",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/original-cards.mjs#L101"
+  },
+  {
+    "path": "assets/catalog.mjs",
+    "symbol": "initialCardCount",
+    "line": 117,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "84a509a189478c2a967fcc352305b0542c0951fd33e1adfdb1e831c3a61dd9d6",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/catalog.mjs#L117"
+  },
+  {
+    "path": "assets/gallery.mjs",
+    "symbol": "concurrentFrameLimit",
+    "line": 51,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "b2e0cdbe2de9f8dd19164b5cc54cb566a20eaf416768658197f8cb11edb883ce",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/gallery.mjs#L51"
+  },
+  {
+    "path": "assets/gallery.mjs",
+    "symbol": "fast scroll pause",
+    "line": 849,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "b2e0cdbe2de9f8dd19164b5cc54cb566a20eaf416768658197f8cb11edb883ce",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/gallery.mjs#L849"
+  },
+  {
+    "path": "tools/build-standalone.mjs",
+    "symbol": "standalone targets",
+    "line": 13,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "216e7d600d8e42ac0e1342df4caba93c587eb9ff9d99bc79c4606634441721a2",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/tools/build-standalone.mjs#L13"
+  },
+  {
+    "path": "tools/build-original-cards.mjs",
+    "symbol": "3 card batches",
+    "line": 17,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "de938189322cbb52594566e76eaa1f7c6a9bb63bce2c5cf9c6244c4ea1f25c0d",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/tools/build-original-cards.mjs#L17"
+  },
+  {
+    "path": "gallery/originals/interaction.mjs",
+    "symbol": "rubberBand",
+    "line": 3,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.mjs#L3"
+  },
+  {
+    "path": "gallery/originals/interaction.mjs",
+    "symbol": "springValue",
+    "line": 11,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.mjs#L11"
+  },
+  {
+    "path": "gallery/originals/interaction.mjs",
+    "symbol": "springValue cutoff",
+    "line": 30,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.mjs#L30"
+  },
+  {
+    "path": "gallery/originals/interaction.mjs",
+    "symbol": "springValue decay",
+    "line": 31,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.mjs#L31"
+  },
+  {
+    "path": "gallery/originals/interaction.mjs",
+    "symbol": "springValue freq",
+    "line": 32,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.mjs#L32"
+  },
+  {
+    "path": "gallery/originals/interaction.mjs",
+    "symbol": "vibrateOnTouch",
+    "line": 46,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.mjs#L46"
+  },
+  {
+    "path": "gallery/originals/interaction.mjs",
+    "symbol": "bindDrag",
+    "line": 52,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.mjs#L52"
+  },
+  {
+    "path": "gallery/originals/interaction.mjs",
+    "symbol": "horizontal 7px threshold",
+    "line": 106,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.mjs#L106"
+  },
+  {
+    "path": "gallery/originals/interaction.mjs",
+    "symbol": "100ms velocity window",
+    "line": 111,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.mjs#L111"
+  },
+  {
+    "path": "gallery/originals/interaction.mjs",
+    "symbol": "recovery listeners",
+    "line": 124,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.mjs#L124"
+  },
+  {
+    "path": "gallery/originals/interaction.css",
+    "symbol": "--press-duration",
+    "line": 12,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "87f4db71a890b1948f94d8b48b118fc2caedf4977193d18410c76a4f8aa9dd9e",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.css#L12"
+  },
+  {
+    "path": "gallery/originals/interaction.css",
+    "symbol": "--press-ease",
+    "line": 10,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "87f4db71a890b1948f94d8b48b118fc2caedf4977193d18410c76a4f8aa9dd9e",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.css#L10"
+  },
+  {
+    "path": "gallery/originals/interaction.css",
+    "symbol": "--return-ease",
+    "line": 11,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "87f4db71a890b1948f94d8b48b118fc2caedf4977193d18410c76a4f8aa9dd9e",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.css#L11"
+  },
+  {
+    "path": "gallery/originals/interaction.css",
+    "symbol": "focus-visible ring",
+    "line": 17,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "87f4db71a890b1948f94d8b48b118fc2caedf4977193d18410c76a4f8aa9dd9e",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.css#L17"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "monochrome tokens",
+    "line": 25,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L25"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "originals dark palette",
+    "line": 46,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L46"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "originals light shadow",
+    "line": 40,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L40"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "originals dark shadow",
+    "line": 59,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L59"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "originals --spring",
+    "line": 41,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L41"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "stage container query",
+    "line": 98,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L98"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "widget scale breakpoints",
+    "line": 110,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L110"
+  },
+  {
+    "path": "gallery/originals/color.html",
+    "symbol": "color light hues",
+    "line": 116,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "613916d75eb32da7b404ebb0b164bcce24461d04a2c0990dcfe79384c2447271",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/color.html#L116"
+  },
+  {
+    "path": "gallery/originals/color.html",
+    "symbol": "color dark hues",
+    "line": 117,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "613916d75eb32da7b404ebb0b164bcce24461d04a2c0990dcfe79384c2447271",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/color.html#L117"
+  },
+  {
+    "path": "gallery/originals/color.html",
+    "symbol": "hue orbit oklch",
+    "line": 121,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "613916d75eb32da7b404ebb0b164bcce24461d04a2c0990dcfe79384c2447271",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/color.html#L121"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "ink-switch CSS",
+    "line": 122,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L122"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "ink-knob transition",
+    "line": 145,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L145"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "ink-switch HTML",
+    "line": 386,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L386"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "ink-switch JS",
+    "line": 506,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L506"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "detent-dial CSS",
+    "line": 161,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L161"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "detent-dial HTML",
+    "line": 401,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L401"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "detent-dial JS",
+    "line": 559,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L559"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "detent dial math",
+    "line": 565,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L565"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "detent compliance",
+    "line": 597,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L597"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "hold-confirm CSS",
+    "line": 203,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L203"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "hold morph transition",
+    "line": 223,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L223"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "hold check stroke",
+    "line": 229,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L229"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "hold-confirm HTML",
+    "line": 415,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L415"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "hold-confirm JS",
+    "line": 656,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L656"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "hold duration",
+    "line": 662,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L662"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "hold tremble",
+    "line": 685,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L685"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "odometer-stepper CSS",
+    "line": 237,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L237"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "odometer-stepper HTML",
+    "line": 429,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L429"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "odometer-stepper JS",
+    "line": 747,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L747"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "odometer roll WAAPI",
+    "line": 786,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L786"
+  },
+  {
+    "path": "gallery/originals/index.html",
+    "symbol": "odometer accelerate",
+    "line": 829,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L829"
+  },
+  {
+    "path": "gallery/originals/inputs.html",
+    "symbol": "notch-slider CSS",
+    "line": 150,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "13d7f64da0c2685209bec71dd5db8e1f700ff6b0b0aa1585e790ef9a1590c9e1",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/inputs.html#L150"
+  },
+  {
+    "path": "gallery/originals/inputs.html",
+    "symbol": "notch-slider HTML",
+    "line": 282,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "13d7f64da0c2685209bec71dd5db8e1f700ff6b0b0aa1585e790ef9a1590c9e1",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/inputs.html#L282"
+  },
+  {
+    "path": "gallery/originals/inputs.html",
+    "symbol": "notch-slider JS",
+    "line": 379,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "13d7f64da0c2685209bec71dd5db8e1f700ff6b0b0aa1585e790ef9a1590c9e1",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/inputs.html#L379"
+  },
+  {
+    "path": "gallery/originals/inputs.html",
+    "symbol": "bindDrag native mode",
+    "line": 391,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "13d7f64da0c2685209bec71dd5db8e1f700ff6b0b0aa1585e790ef9a1590c9e1",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/inputs.html#L391"
+  },
+  {
+    "path": "gallery/originals/gestures.html",
+    "symbol": "radial-menu CSS",
+    "line": 185,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html#L185"
+  },
+  {
+    "path": "gallery/originals/gestures.html",
+    "symbol": "radial-menu HTML",
+    "line": 311,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html#L311"
+  },
+  {
+    "path": "gallery/originals/gestures.html",
+    "symbol": "radial-menu JS",
+    "line": 640,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html#L640"
+  },
+  {
+    "path": "gallery/originals/gestures.html",
+    "symbol": "radial arc geometry",
+    "line": 646,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html#L646"
+  },
+  {
+    "path": "gallery/originals/visual.html",
+    "symbol": "jelly-pad CSS",
+    "line": 134,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "11bb5ddb78928ac0e2ed87a8d67a71d78f5fe0f02ce1155d555b30018e0e4999",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/visual.html#L134"
+  },
+  {
+    "path": "gallery/originals/visual.html",
+    "symbol": "jelly stretch formula",
+    "line": 354,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "11bb5ddb78928ac0e2ed87a8d67a71d78f5fe0f02ce1155d555b30018e0e4999",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/visual.html#L354"
+  },
+  {
+    "path": "gallery/originals/visual.html",
+    "symbol": "jelly rubberBand 18",
+    "line": 371,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "11bb5ddb78928ac0e2ed87a8d67a71d78f5fe0f02ce1155d555b30018e0e4999",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/visual.html#L371"
+  },
+  {
+    "path": "gallery/originals/visual.html",
+    "symbol": "jelly velocity spring",
+    "line": 376,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "11bb5ddb78928ac0e2ed87a8d67a71d78f5fe0f02ce1155d555b30018e0e4999",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/visual.html#L376"
+  },
+  {
+    "path": "gallery/originals/gestures.html",
+    "symbol": "swipe-confirm CSS",
+    "line": 119,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html#L119"
+  },
+  {
+    "path": "gallery/originals/gestures.html",
+    "symbol": "swipe magnetic snap",
+    "line": 411,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html#L411"
+  },
+  {
+    "path": "gallery/originals/gestures.html",
+    "symbol": "swipe velocity commit",
+    "line": 417,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html#L417"
+  },
+  {
+    "path": "gallery/originals/gestures.html",
+    "symbol": "swipe completion pop",
+    "line": 387,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html#L387"
+  },
+  {
+    "path": "gallery/originals/actions.html",
+    "symbol": "like-burst CSS",
+    "line": 135,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "9b2c97244c80168e46416bb0b38f339e57724986b40da6831607a1cd209f7670",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/actions.html#L135"
+  },
+  {
+    "path": "gallery/originals/actions.html",
+    "symbol": "like-burst JS",
+    "line": 347,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "9b2c97244c80168e46416bb0b38f339e57724986b40da6831607a1cd209f7670",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/actions.html#L347"
+  },
+  {
+    "path": "gallery/originals/actions.html",
+    "symbol": "count roll timing",
+    "line": 362,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "9b2c97244c80168e46416bb0b38f339e57724986b40da6831607a1cd209f7670",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/actions.html#L362"
+  },
+  {
+    "path": "gallery/originals/actions.html",
+    "symbol": "ring + sparks WAAPI",
+    "line": 387,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "9b2c97244c80168e46416bb0b38f339e57724986b40da6831607a1cd209f7670",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/actions.html#L387"
+  },
+  {
+    "path": "gallery/loaders/originals.mjs",
+    "symbol": "paper-fold definition",
+    "line": 5,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "f48cf7a012041f445a25846f410f857a3ebf87e60ddefbee2adcc9977406d29c",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/loaders/originals.mjs#L5"
+  },
+  {
+    "path": "gallery/loaders/originals.mjs",
+    "symbol": "paper-fold defaults",
+    "line": 11,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "f48cf7a012041f445a25846f410f857a3ebf87e60ddefbee2adcc9977406d29c",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/loaders/originals.mjs#L11"
+  },
+  {
+    "path": "gallery/loaders/originals.mjs",
+    "symbol": "paper-fold animation",
+    "line": 32,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "f48cf7a012041f445a25846f410f857a3ebf87e60ddefbee2adcc9977406d29c",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/loaders/originals.mjs#L32"
+  },
+  {
+    "path": "gallery/loaders/preview.mjs",
+    "symbol": "Shadow DOM play/pause",
+    "line": 10,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "cf0da109f93056427aa1a1fdbaa38ffc526901b91b1d8f6efd78066e8740630d",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/loaders/preview.mjs#L10"
+  },
+  {
+    "path": "gallery/loaders/editor.mjs",
+    "symbol": "parametric ranges",
+    "line": 17,
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "sha256": "4a493fde832b9406b47a8affde3aa03af64fe8526efe23820567855eb66f8548",
+    "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/loaders/editor.mjs#L17"
+  }
+]

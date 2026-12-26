@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "id": "ghost-downloader-3",
+  "name": "Ghost Downloader 3",
+  "description": "面向多协议高速下载的跨平台 Fluent Design 桌面工作台：高密度 60px 任务行、系统强调色与三端原生材质适配（Win11 Mica/Acrylic、macOS NSVisualEffectView、Linux KWin 阴影）、不抢焦右下角亚克力弹出栈与插件化 FeaturePack 架构。仓内另含独立 Android Compose 子工程（仅共享 Python 下载内核，不混写进桌面 Token）。",
+  "repository": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+  "branch": "main",
+  "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+  "version": "4.7.1",
+  "analysis_date": "2026-12-26",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "stack": [
+    "Python >=3.13",
+    "PySide6 ~=6.10.3",
+    "pyside6-fluent-widgets 1.11.3.6 (soft fork)",
+    "pysidesix-frameless-window 0.8.2",
+    "Win32 DWM / PyObjC / KWin Shadow"
+  ],
+  "source_directories": {
+    "views": [
+      "app/view"
+    ],
+    "platform": [
+      "app/platform"
+    ],
+    "features": [
+      "features"
+    ],
+    "config": [
+      "app/config",
+      "app/services"
+    ],
+    "android_companion": [
+      "android"
+    ],
+    "adrs": [
+      "docs/adr"
+    ]
+  },
+  "source_snapshot": "source-repositories/ghost-downloader-3-17b7576163af",
+  "license": "GPL-3.0",
+  "coverage": {
+    "status": "core-system-and-selected-high-value-resources",
+    "scanned_text_files": 759,
+    "discovery_hits": 226,
+    "components": 6,
+    "animations": 6,
+    "original_app_runtime": false
+  },
+  "design_features": "面向多协议高速下载的跨平台 Fluent Design 桌面工作台：高密度 60px 任务行、系统强调色与三端原生材质适配（Win11 Mica/Acrylic、macOS NSVisualEffectView、Linux KWin 阴影）、不抢焦右下角亚克力弹出栈与插件化 FeaturePack 架构。仓内另含独立 Android Compose 子工程（仅共享 Python 下载内核，不混写进桌面 Token）。",
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "not_portable": [
+    "Win32 未公开 SetWindowCompositionAttribute / QUnifiedTimer 私有符号注入与 macOS PyObjC / Linux KWin Wayland 阴影依赖特定操作系统 ABI",
+    "外部 pyside6-fluent-widgets 1.11.3.6 分叉库未随本快照 vendor，其内部动画参数（ExpandButton/InfoBar/MaskDialogBase）不作猜测",
+    "android/ 子工程采用 Compose Material 3 Expressive 与液态玻璃体系，不得与桌面 Qt/Fluent Token 合并"
+  ],
+  "backlog": "BACKLOG.md",
+  "version_source": "pyproject.toml + versions.json + app/config/constants.py",
+  "companion_subproject": "android/ (Kotlin + Jetpack Compose + Material 3 Expressive; excluded from desktop tokens)",
+  "priority_modules": [
+    "app/view/cards/task_cards.py",
+    "features/http_pack/cards.py",
+    "app/platform/desktop_notification.py",
+    "app/view/dialogs/task_draft.py",
+    "app/view/components/setting_card_group.py",
+    "app/view/components/range_slider.py",
+    "app/view/components/install_button.py",
+    "app/view/components/progress_toast.py"
+  ],
+  "motion_review": {
+    "date": "2026-12-26",
+    "branch": "main",
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "commit_date": "2026-12-26T06:53:09Z",
+    "baseline": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "source_snapshot": null,
+    "verified_blobs": 910,
+    "archive_sha256": "6a659f55c1b1660f0626f59f2e78e2d080dfdb5e05411e9294be632534309138"
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0",
+  "id": "cyime.animation.key-gap-light-network-pulse",
+  "name": "键缝最短路光网脉冲与多态交互波纹",
+  "project": "cyime",
+  "category": "ambient-feedback",
+  "effect": "在键帽底层专属画布仅沿键缝传播主题色光效：打字沿 GapNet Dijkstra 最短路向外扩散（200ms，删除反向收缩），空格升起 190ms、回车横扫 260ms，切页经 Handoff 接力全盘色带。",
+  "applicable": "规整网格键盘（26/14/9/符号/分体/玻璃）氛围与操作状态提示。",
+  "not_applicable": "非横平竖直键缝的蜂窝六边形键盘（源码显式禁用）。",
+  "trigger": "按键 DOWN、长按描框、空格/回车上屏、移光标、切页与语音听写音量。",
+  "start_state": {
+    "lead_nanos": 8000000,
+    "running": true
+  },
+  "end_state": {
+    "active_events": 0,
+    "running": false,
+    "cursor_fade_ms": 120
+  },
+  "timing": {
+    "duration_ms": {
+      "press": 200,
+      "space_rise": 190,
+      "enter_sweep": 260,
+      "top_edge": 240,
+      "cursor_fade": 120,
+      "voice_glide": 80
+    },
+    "delay_ms": {
+      "top_edge_space": 90,
+      "top_edge_enter": 130
+    },
+    "easing": {
+      "pulse": "1-(1-p)^2",
+      "fade": "hard-cut linear tail",
+      "wave_dp_per_ms": 2.6
+    },
+    "spring": null,
+    "repeat": false
+  },
+  "properties": {
+    "press_ms": 200,
+    "tail_steps": 5,
+    "voice_glide_ms": 80,
+    "rise_ms": 190,
+    "sweep_ms": 260,
+    "wave_dp_per_ms": 2.6,
+    "max_pulses": 8
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "lead_nanos": 8000000,
+      "running": true
+    },
+    "to": {
+      "active_events": 0,
+      "running": false,
+      "cursor_fade_ms": 120
+    }
+  },
+  "synchronization": "KeyGapLightField 懒构建键格拓扑图，单 LaunchedEffect 拉取 withFrameNanos 仅递增 stamp 重绘底层；5 级硬边实色块替代逐帧 Gradient，半透明键帽套用 EvenOdd 键缝裁切防透字。",
+  "interruption": "超 8 脉冲 FIFO 淘汰最早项；长按移出/多指立即收框；事件全空立刻停帧钟。",
+  "gesture": "全旁观不消费触摸，支持跨分体中缝连边。",
+  "accessibility": "显式读 MotionDurationScale，缩放为 0 时完全不绘制、不唤醒帧钟。",
+  "dependencies": [
+    "Kotlin 2.4.20",
+    "Jetpack Compose BOM 2026.06.01",
+    "Material3",
+    "AGSL RuntimeShader (API 33+)",
+    "Android Window Blur",
+    "librime JNI",
+    "ONNX Runtime / sherpa-onnx"
+  ],
+  "sources": [
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGapLight.kt",
+      "symbol": "GAP_LIGHT_WAVE_DP_PER_MS",
+      "line": 131,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "df4c9f1136e34e2e96ad1451a1ab021f35db8f7c3ab89dcf99fbfc9ed34eb179",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGapLight.kt#L131"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGapLight.kt",
+      "symbol": "GAP_LIGHT_RISE_MS",
+      "line": 132,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "df4c9f1136e34e2e96ad1451a1ab021f35db8f7c3ab89dcf99fbfc9ed34eb179",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGapLight.kt#L132"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGapLight.kt",
+      "symbol": "GAP_LIGHT_SWEEP_MS",
+      "line": 133,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "df4c9f1136e34e2e96ad1451a1ab021f35db8f7c3ab89dcf99fbfc9ed34eb179",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGapLight.kt#L133"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/GapLightNet.kt",
+      "symbol": "GAP_LIGHT_PRESS_MS",
+      "line": 218,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "a825b38723eb0bca4d739e14ed6cbfe0b1ae0d0e069add9dc3d1b98534826298",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/GapLightNet.kt#L218"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/GapLightNet.kt",
+      "symbol": "GAP_LIGHT_TAIL_STEPS",
+      "line": 215,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "a825b38723eb0bca4d739e14ed6cbfe0b1ae0d0e069add9dc3d1b98534826298",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/GapLightNet.kt#L215"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/GapLightNet.kt",
+      "symbol": "GAP_LIGHT_VOICE_GLIDE_MS",
+      "line": 223,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "a825b38723eb0bca4d739e14ed6cbfe0b1ae0d0e069add9dc3d1b98534826298",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/GapLightNet.kt#L223"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "默认关闭零挂载；整像素对齐实色块，空闲态零 CPU。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "GPL-3.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "9812",
+  "display_name": "键缝最短路光网脉冲与多态交互波纹（9812）",
+  "example_paths": [
+    "projects/cyime/animations/key-gap-light-network-pulse/preview/demo.html"
+  ],
+  "related_resources": [
+    "cyime.example.motion-key-gap-light-network-pulse"
+  ],
+  "preview_path": "projects/cyime/animations/key-gap-light-network-pulse/preview/demo.html"
+}

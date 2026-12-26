@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0",
+  "id": "ui-moments.animation.detent-spring-dial",
+  "name": "刻度旋钮解析阻尼弹簧与吸合",
+  "project": "ui-moments",
+  "category": "gesture",
+  "effect": "圆周拖动时以 0.32 柔度围绕档位微拉，超界进双曲橡皮筋；松手或键盘步进由解析阻尼弹簧归位，跨档触发数字翻动与刻度弹跳。",
+  "applicable": "离散档位旋钮及帧率无关阻尼回弹控件。",
+  "not_applicable": "无限多圈旋转编码器。",
+  "trigger": "圆周指针拖动（bindDrag）或键盘方向键/PageUp/PageDown/Home/End。",
+  "start_state": {
+    "value": 4,
+    "turn_deg": -27,
+    "dragging": false
+  },
+  "end_state": {
+    "value": "0..10 integer",
+    "turn_deg": "-135 + value * 27",
+    "dragging": false
+  },
+  "timing": {
+    "duration_ms": {
+      "spring_cutoff": 480,
+      "value_flip": 260,
+      "tick_pop": 300,
+      "knob_press": 45,
+      "knob_release": 130
+    },
+    "delay_ms": null,
+    "easing": {
+      "value_flip": [
+        0.2,
+        0.9,
+        0.3,
+        1.2
+      ],
+      "tick_pop": "ease-out",
+      "knob_press": [
+        0.2,
+        0.8,
+        0.2,
+        1
+      ],
+      "knob_release": [
+        0.2,
+        0.9,
+        0.34,
+        1.16
+      ]
+    },
+    "spring": {
+      "model": "closed-form damped harmonic oscillator",
+      "decay_rate": 15,
+      "damped_freq_rad_s": 13,
+      "cutoff_s": 0.48,
+      "velocity_clamp": 1100
+    },
+    "repeat": false
+  },
+  "properties": {
+    "min": 0,
+    "max": 10,
+    "sweep_deg": 135,
+    "step_deg": 27,
+    "detent_compliance": 0.32,
+    "rubber_band_factor": 0.35,
+    "rubber_band_limit_deg": 22,
+    "deadzone_width_ratio": 0.07,
+    "drag_scale": 0.96
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "value": 4,
+      "turn_deg": -27,
+      "dragging": false
+    },
+    "to": {
+      "value": "0..10 integer",
+      "turn_deg": "-135 + value * 27",
+      "dragging": false
+    }
+  },
+  "synchronization": "springValue 直接按真实经过秒数 t 求解析解 exp(-15t)*(d*cos(13t)+(v+15d)/13*sin(13t))，帧率无关且 0.48s 精确收敛；拖动先锁底部 90° 缺口再走 rubberBand(±135°, 22°) 与 0.32 档位柔度。",
+  "interruption": "再次按下立即 position.stop() 并从当前视觉角度续算偏移，不跳角；减动变更取消 WAAPI 直接定位。",
+  "gesture": "bindDrag(horizontal:true)，触摸 7px 方向仲裁与全链路失焦/取消恢复。",
+  "accessibility": "role=\"slider\" 完整键盘；减动关闭 0.32 偏拉与翻转动画直接落位。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Vanilla ES Modules",
+    "Web Animations API",
+    "CSS Container Queries",
+    "Shadow DOM",
+    "View Transitions API"
+  ],
+  "sources": [
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "detent dial math",
+      "line": 565,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L565"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "detent compliance",
+      "line": 597,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L597"
+    },
+    {
+      "path": "gallery/originals/interaction.mjs",
+      "symbol": "springValue cutoff",
+      "line": 30,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.mjs#L30"
+    },
+    {
+      "path": "gallery/originals/interaction.mjs",
+      "symbol": "springValue decay",
+      "line": 31,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.mjs#L31"
+    },
+    {
+      "path": "gallery/originals/interaction.mjs",
+      "symbol": "springValue freq",
+      "line": 32,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.mjs#L32"
+    },
+    {
+      "path": "gallery/originals/interaction.mjs",
+      "symbol": "rubberBand",
+      "line": 3,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.mjs#L3"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "解析公式每帧仅写自定义属性 --turn 驱动 rotate，零布局重排。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "8612",
+  "display_name": "刻度旋钮解析阻尼弹簧与吸合（8612）",
+  "example_paths": [
+    "projects/ui-moments/components/detent-dial/examples/demo.html"
+  ],
+  "related_resources": [
+    "ui-moments.component.detent-dial",
+    "ui-moments.example.component-detent-dial"
+  ],
+  "preview_path": "projects/ui-moments/components/detent-dial/examples/demo.html"
+}

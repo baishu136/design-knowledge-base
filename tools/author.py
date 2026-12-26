@@ -272,6 +272,16 @@ from author_switcher import build_project as build_switcher
 build_switcher()
 from author_lilt import build_project as build_lilt
 build_lilt()
+from author_uiverse_galaxy import build_project as build_uiverse_galaxy
+build_uiverse_galaxy()
+from author_ui_moments import build_project as build_ui_moments
+build_ui_moments()
+from author_ghost_downloader import build_project as build_ghost_downloader
+build_ghost_downloader()
+from author_cyime import build_project as build_cyime
+build_cyime()
+from author_token_monitor import build_project as build_token_monitor
+build_token_monitor()
 from author_review import enrich
 enrich(PROJECTS)
 manifests=[finish_project(p) for p in PROJECTS.values()]

@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "id": "ui-moments.animation.odometer-digit-roll",
+  "name": "机械滚轮数字循环与长按加速",
+  "project": "ui-moments",
+  "category": "numeric",
+  "effect": "十位与个位按增减方向独立弹性滚动 420ms，跨 9↔0 不倒车；长按 420ms 后由 140ms 几何加速至 45ms，触边左右轻晃 300ms。",
+  "applicable": "数量、人数与小范围整数调节。",
+  "not_applicable": "大数字/浮点自由录入。",
+  "trigger": "点击/长按加减按钮或 spinbutton 键盘步进。",
+  "start_state": {
+    "value": 8,
+    "leading_zero_opacity": 0.28
+  },
+  "end_state": {
+    "value": "0..99",
+    "settled_wrap_zero": true
+  },
+  "timing": {
+    "duration_ms": {
+      "digit_roll": 420,
+      "boundary_nudge": 300,
+      "button_press": 120,
+      "button_release": 350
+    },
+    "delay_ms": {
+      "hold_repeat_start": 420
+    },
+    "easing": {
+      "digit_roll": [
+        0.25,
+        1.35,
+        0.45,
+        1
+      ],
+      "boundary_nudge": "ease-out",
+      "button_release": [
+        0.3,
+        1.45,
+        0.5,
+        1
+      ]
+    },
+    "spring": null,
+    "repeat": {
+      "hold_initial_interval_ms": 140,
+      "hold_decay_factor": 0.86,
+      "hold_min_interval_ms": 45
+    }
+  },
+  "properties": {
+    "min": 0,
+    "max": 99,
+    "cells_per_strip": 11,
+    "boundary_nudge_px": 4,
+    "button_press_scale": 0.86
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "value": 8,
+      "leading_zero_opacity": 0.28
+    },
+    "to": {
+      "value": "0..99",
+      "settled_wrap_zero": true
+    }
+  },
+  "synchronization": "每列预置 11 格（0..9,0），滚前读 DOMMatrixReadOnly(transform).m42 捕获实时 Y 像素，上升滚至索引 10 结束后静默折回 0，下降由 10 滚向目标，差值 <0.5px 直接落位。",
+  "interruption": "连发打断无缝续接实时 m42；松手/失焦立即清双定时器；触边清连发并重播轻晃。",
+  "gesture": "加减按钮经 bindDrag 托管长按连发与全链路取消恢复。",
+  "accessibility": "role=\"spinbutton\" 完整键盘步进；减动直接切换 transform。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Vanilla ES Modules",
+    "Web Animations API",
+    "CSS Container Queries",
+    "Shadow DOM",
+    "View Transitions API"
+  ],
+  "sources": [
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "odometer roll WAAPI",
+      "line": 786,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L786"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "odometer accelerate",
+      "line": 829,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L829"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "odometer-stepper JS",
+      "line": 747,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L747"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "纯 transform translateY/translate 合成驱动，极限 22Hz 连发仅读两列 m42。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "8614",
+  "display_name": "机械滚轮数字循环与长按加速（8614）",
+  "example_paths": [
+    "projects/ui-moments/components/odometer-stepper/examples/demo.html"
+  ],
+  "related_resources": [
+    "ui-moments.component.odometer-stepper",
+    "ui-moments.example.component-odometer-stepper"
+  ],
+  "preview_path": "projects/ui-moments/components/odometer-stepper/examples/demo.html"
+}

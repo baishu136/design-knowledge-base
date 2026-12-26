@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0",
+  "id": "token-monitor.animation.edge-dock-card-spring",
+  "name": "贴边停靠详情卡跨窗解析弹簧与幽灵交叉淡入",
+  "project": "token-monitor",
+  "category": "spring",
+  "effect": "在 Edge Dock 不同单元格间切换焦点时，详情气泡卡与指心尖尾以欠阻尼解析弹簧（response 0.5s, damping 0.86, 上限 650ms）滑向新坐标与新高度，同时内部 DOM 通过幽灵克隆以 160ms 平滑交叉淡入淡出（文字不缩放变形），并与窗口淡入淡出（150/120ms）及轨道滑入（150ms）/羽化展开（600ms）协同。",
+  "applicable": "跨窗口/浮层位置连续跟随的侧栏详情卡、悬浮指标气泡或二级工具卡。",
+  "not_applicable": "单文档内可直接用 CSS Transform 解决的普通局部弹窗。",
+  "trigger": "指针在 Edge Dock 单元格间切换、首次弹出/收回详情卡、唤醒轨道或常驻模式冷启动展开。",
+  "start_state": {
+    "card_geometry": "previous {x,y,width,height,tailY} + initialVelocity",
+    "incoming_opacity": 0,
+    "rail_shift_px": 14
+  },
+  "end_state": {
+    "card_geometry": "target bounds, velocity 0",
+    "incoming_opacity": 1,
+    "ghost_removed": true,
+    "rail_shift_px": 0
+  },
+  "timing": {
+    "duration_ms": {
+      "move": 650,
+      "crossfade": 160,
+      "fade_in": 150,
+      "fade_out": 120,
+      "rail_in": 150,
+      "rail_morph": 160,
+      "rail_unfurl": 600,
+      "card_enter": 160,
+      "handle_retreat": 110
+    },
+    "delay_ms": {
+      "reveal_intent": 140,
+      "hide_grace": 320,
+      "first_bubble_intent": 70
+    },
+    "easing": {
+      "crossfade": "ease-in-out",
+      "window_fade": "1 - (1 - t)^3",
+      "rail_in": "cubic-bezier(0.33, 1, 0.68, 1)",
+      "card_enter": "ease-out",
+      "handle_retreat": "ease-out"
+    },
+    "spring": {
+      "response": 0.5,
+      "damping": 0.86
+    },
+    "repeat": null
+  },
+  "properties": {
+    "frame_interval_ms": 16,
+    "windows_frame_stale_ms": 64,
+    "rail_shift_px": 14,
+    "card_enter_shift_px": 3,
+    "unfurl_feather_px": 24,
+    "unfurl_paint_wait_cap_ms": 500
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": [
+    "主进程 advanceCardFrame() 锁定进入该段时的 initialVelocity 求解多轴弹簧防递归失稳",
+    "Windows 由渲染器 rAF 心跳驱动（超 64ms 未收帧退回 16ms 定时器），规避主进程定时器 31ms 抖动",
+    "createCardSwitch() 克隆旧卡 DOM（去 id、标 inert 与 aria-hidden、保 scrollTop）以 160ms 交叉淡入淡出"
+  ],
+  "synchronization": "将跨窗口几何定位交给解析弹簧，将内容替换交给幽灵克隆淡入，避免高度变化挤压文字排版。Windows 端移动期保持窗口全高并跳过交叉淡出，换取透明 HWND 零卡顿。",
+  "interruption": "快速切换新单元格时把当前瞬时速度注入新弹簧实现连续转向；同卡中途收到数据重绘时继承 `incoming.currentTime` 不重播；跳至第三卡立即销毁旧幽灵防止叠影。",
+  "gesture": "支持按住轨道拖拽调整垂直位置与跨边吸附（拖动期轮询提速至 16ms）。",
+  "accessibility": "`reducedMotion()` 开启时窗口直达终态透明度、`cardSwitch` 返回 `null`、`dock.css` 停用根节点及全部子动画。",
+  "dependencies": [
+    "Electron 45.8.2",
+    "Node >=22.22.0",
+    "Vanilla HTML/CSS/JS (zero UI framework)",
+    "Web Animations API",
+    "CSS Popover & Anchor Positioning",
+    "Canvas 2D & SVG Filters",
+    "koffi FFI (macOS Liquid Glass / Win32)",
+    "Windows Direct2D HostBackdrop (C#/.NET)"
+  ],
+  "sources": [
+    {
+      "path": "src/electron/cardSpring.js",
+      "symbol": "CARD_MOVE_MS",
+      "line": 3,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "da8bf008d470a8e3b1f09404eb8f31beb697860cc6f18f1669160edc461ff7de",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/cardSpring.js#L3"
+    },
+    {
+      "path": "src/electron/cardSpring.js",
+      "symbol": "CARD_SPRING",
+      "line": 4,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "da8bf008d470a8e3b1f09404eb8f31beb697860cc6f18f1669160edc461ff7de",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/cardSpring.js#L4"
+    },
+    {
+      "path": "src/electron/cardMotion.js",
+      "symbol": "CARD_FRAME_MS",
+      "line": 3,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "b9eb833960029cd60fe6d5b58960cf9b1c5aa3e97e61bdf6195862433000a021",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/cardMotion.js#L3"
+    },
+    {
+      "path": "src/electron/cardMotion.js",
+      "symbol": "CARD_FRAME_STALE_MS",
+      "line": 4,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "b9eb833960029cd60fe6d5b58960cf9b1c5aa3e97e61bdf6195862433000a021",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/cardMotion.js#L4"
+    },
+    {
+      "path": "src/electron/cardWindow.js",
+      "symbol": "CARD_FADE_IN_MS",
+      "line": 3,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "327fd5a542a8df82d29f4fa5955394d218977ea887954684839389834cb5fd58",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/cardWindow.js#L3"
+    },
+    {
+      "path": "src/electron/cardWindow.js",
+      "symbol": "CARD_FADE_OUT_MS",
+      "line": 4,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "327fd5a542a8df82d29f4fa5955394d218977ea887954684839389834cb5fd58",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/cardWindow.js#L4"
+    },
+    {
+      "path": "src/electron/renderer/cardSwitch.js",
+      "symbol": "cardSwitch timing",
+      "line": 61,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "31cf0ee00422da9a28c4ae79733b458eb64490502f55a39b3ee6acfb4d461f7e",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/cardSwitch.js#L61"
+    },
+    {
+      "path": "src/electron/edgeDock/controller.js",
+      "symbol": "RAIL_UNFURL_MS",
+      "line": 58,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "55533741dcad0de348d7d2ae1855fb11c815f30feeb7a6b0794171c5da2ae099",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/edgeDock/controller.js#L58"
+    },
+    {
+      "path": "src/electron/renderer/edgeDock/dock.css",
+      "symbol": ".edge-dock-root.is-revealing",
+      "line": 1064,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "9b5882fd465d9acbd0901a3be03b27e4d6eee6aebd9b467f27c04e98f4566f3b",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/edgeDock/dock.css#L1064"
+    },
+    {
+      "path": "src/electron/renderer/edgeDock/dock.css",
+      "symbol": "--edge-dock-unfurl-feather",
+      "line": 1071,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "9b5882fd465d9acbd0901a3be03b27e4d6eee6aebd9b467f27c04e98f4566f3b",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/edgeDock/dock.css#L1071"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "Windows HostBackdrop 跟随约有 1 帧滞后换取零撕裂，实际视觉顺滑度需在 Windows 11 实机复核。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "9913",
+  "display_name": "贴边停靠详情卡跨窗解析弹簧与幽灵交叉淡入（9913）",
+  "example_paths": [
+    "projects/token-monitor/components/edge-dock-rail-and-card/examples/demo.html"
+  ],
+  "related_resources": [
+    "token-monitor.component.edge-dock-rail-and-card",
+    "token-monitor.example.component-edge-dock-rail-and-card"
+  ],
+  "preview_path": "projects/token-monitor/components/edge-dock-rail-and-card/examples/demo.html"
+}

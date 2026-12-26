@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "project": "token-monitor",
+  "component_id": "token-monitor.component.macos-notch-panel",
+  "id": "token-monitor.example.component-macos-notch-panel",
+  "name": "灵动刘海交互面板 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+  "upstream_repository": "https://github.com/Javis603/token-monitor",
+  "upstream_license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "src/electron/notch/geometry.js",
+      "symbol": "NOTCH_METRICS.openWidth",
+      "line": 9,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "fd0916e1ed54d80a6f0fe847caaf7f5a8b330b77cb18bd39fa054f6d0018e68d",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/notch/geometry.js#L9"
+    },
+    {
+      "path": "src/electron/notch/geometry.js",
+      "symbol": "NOTCH_METRICS.openHeight",
+      "line": 11,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "fd0916e1ed54d80a6f0fe847caaf7f5a8b330b77cb18bd39fa054f6d0018e68d",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/notch/geometry.js#L11"
+    },
+    {
+      "path": "src/electron/notch/geometry.js",
+      "symbol": "NOTCH_METRICS.openRadius",
+      "line": 12,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "fd0916e1ed54d80a6f0fe847caaf7f5a8b330b77cb18bd39fa054f6d0018e68d",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/notch/geometry.js#L12"
+    },
+    {
+      "path": "src/electron/notch/controller.js",
+      "symbol": "NOTCH_SPRINGS.open",
+      "line": 46,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "f8ecaf355dc37e1e4d4adfba92d6d9db85c8a7177eb18b9bf7be48a6625bfff4",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/notch/controller.js#L46"
+    },
+    {
+      "path": "src/electron/notch/controller.js",
+      "symbol": "SCROLL_GESTURE_GAP_MS",
+      "line": 31,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "f8ecaf355dc37e1e4d4adfba92d6d9db85c8a7177eb18b9bf7be48a6625bfff4",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/notch/controller.js#L31"
+    },
+    {
+      "path": "src/electron/renderer/notch/renderer.js",
+      "symbol": "NOTCH_GLASS_PROFILE",
+      "line": 13,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "be1bc025af2050248ead5ece39fff5313441d7802e495186a86ecee0a14319f7",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/notch/renderer.js#L13"
+    },
+    {
+      "path": "src/electron/renderer/notch/notch.css",
+      "symbol": ".notch-body blur",
+      "line": 124,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "88b20fd44108ff4ef2d6df5eedd42e74997169c73720cc08394cbd5988c5d8e3",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/notch/notch.css#L124"
+    },
+    {
+      "path": "src/electron/renderer/notch/notch.css",
+      "symbol": "--notch-spring",
+      "line": 139,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "88b20fd44108ff4ef2d6df5eedd42e74997169c73720cc08394cbd5988c5d8e3",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/notch/notch.css#L139"
+    }
+  ],
+  "scope": "在静默、悬停微探头与展开态间切换，观察欠阻尼展开（0.45 / 0.62）与临界阻尼收起（0.42 / 1.0）、10 px 渐清晰模糊与三页切换。",
+  "differences": "独立 Web 复现 notch/controller.js（NOTCH_SPRINGS）、geometry.js 与 notch.css 的四态解析弹簧、clamp(0,1,p*1.4-0.2) 透明映射、blur((1-p)*10px) 与 7 日柱 40 ms 错峰弹起；无 macOS 硬件摄像头安全区探测与 AppKit 遮罩。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。静默/微探头/展开四态弹簧、三页切换与静默 inert 保护",
+  "runtime_evidence": "component-validation.json"
+}

@@ -60,3 +60,15 @@
 | 许可 | GPL-3.0 | 不与Cherry的AGPL或Mihon的Apache标签混用 |
 
 来源：[DroidDeck概述](../../projects/droiddeck/design-language/overview.md)、[焦点环](../../projects/droiddeck/animations/focus-glide/spec.json)、[布局](../../projects/droiddeck/design-language/layout.md)、[主题](../../projects/droiddeck/design-language/colors.md)。
+
+## Uiverse Galaxy、UI Moments、Ghost Downloader 3、CyIME 与 Token Monitor 对照
+
+| 维度 | Uiverse Galaxy | UI Moments | Ghost Downloader 3 | CyIME | Token Monitor |
+|---|---|---|---|---|---|
+| 平台与形态 | Web 纯 HTML/CSS 社区片段库（3,802 份） | Web 无彩极简交互图鉴（36 原创控件 + 18 加载器） | Windows/macOS/Linux Qt Fluent 下载工作台 | Android 多形态离线中文输入法（Compose + 原生覆盖层） | macOS/Windows/Linux 多形态零框架 Electron 监控台（小组件/Dashboard/Edge Dock/Notch） |
+| 主题与色彩 | 无全局主题，片段内局部 `--*` 与硬编码色值 | 全站无彩黑白灰阶 + 11px 等宽参数刻度 | 跟随系统强调色 + 三端原生模糊材质（Mica/Acrylic/NSVisualEffect） | 12 预设 + 8 级动态对比度 + WCAG 4.5:1 自保玻璃与 AGSL 液态透镜 | 去色相光学玻璃（Light `#ffffff` / Dark `#121212`）+ 5 槽可定制接口色与 Rec.601 亮度自动翻转 |
+| 动画组织 | 零 JS 纯 CSS 状态机（`:checked`/`:focus-visible`/伪元素/SVG `stroke-dashoffset`） | 共享解析阻尼弹簧 + 1D/2D 橡皮筋 + WAAPI/CSS 关键帧 | Qt `QPropertyAnimation`/`QVariantAnimation`/`QTimer` + 外部 Fluent 依赖 | `CyMotion` 集中编排 + Hermite 查表 + `withFrameNanos` 光网与弹簧 | 四通道二阶物理数字滚轮 + 闭式解析弹簧（Notch/Edge Dock）+ WAAPI FLIP + Canvas 2D 波导光束 |
+| 关键边界 | 裸标签污染、311+ 隐藏输入、极缺减动规则 | 排除 Geist OFL-1.1 与 Astryx/Fluent 第三方示例 | 外部 `qfluentwidgets` 参数为 `null`；桌面与 `android/` 分离 | AGSL 限 API 33+；严禁复用商标/包名及 CC-BY-NC 模型 | 原生桥接（macOS Liquid Glass / Win Direct2D）强绑 OS；排除厂商商标、Basil CC-BY-4.0 与官网 Commons Clause 资产 |
+| 许可 | MIT（另建议署名社区作者） | MIT（原创核心；第三方与字体独立许可） | GPL-3.0（桌面主线） | GPL-3.0（另附 TRADEMARKS 与模型许可） | MIT（桌面主体；第三方图标、字体与官网光效独立边界） |
+
+来源：[Uiverse Galaxy 概述](../../projects/uiverse-galaxy/design-language/overview.md)、[UI Moments 概述](../../projects/ui-moments/design-language/overview.md)、[Ghost Downloader 3 概述](../../projects/ghost-downloader-3/design-language/overview.md)、[CyIME 概述](../../projects/cyime/design-language/overview.md)、[Token Monitor 概述](../../projects/token-monitor/design-language/overview.md)。

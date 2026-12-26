@@ -1,0 +1,160 @@
+<!doctype html>
+<!-- original-reimplementation · ghost-downloader-3.component.segmented-progress-bar · https://github.com/XiaoYouChR/Ghost-Downloader-3 17b7576163af86ffad8d98210b7c6e95df344d3d · upstream GPL-3.0
+     Independent web behavior study. See ../../../LICENSE-NOTES.md and example.json. -->
+<html lang="zh-CN" class="ghost-downloader-3">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SegmentedProgressBar 多线程分段进度条（9102） · Ghost Downloader 3</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#f5f6f8;--card:white;--ink:#19191c;--muted:#686b72;--line:#dedfe4;--soft:#f3f4f6;--accent:#146840;--wash:#e4f5eb;--act:#19191c;--on:white;--round:15px;--shadow:0 12px 42px #2630490a,0 2px 6px #26304906}
+.cherry-studio-app{--bg:#f5f5f5;--round:23px;--accent:#087244;--soft:#f8f8f8;--wash:#e7f7ee}
+.mihon{--bg:#f1f3fb;--card:#fefbff;--ink:#1b1b1f;--muted:#44464f;--line:#d9dce9;--soft:#f3edf7;--wash:#d9e2ff;--accent:#0058ca;--act:#0058ca;--round:26px}
+.droiddeck{color-scheme:dark;--bg:#0a0b0d;--ink:#f2f4f7;--card:#121417;--line:#30353d;--muted:#9aa3af;--soft:#1a1d22;--accent:#52b5ff;--wash:#163249;--act:linear-gradient(120deg,#1a9fff,#1487db);--on:#03111f;--round:18px;--shadow:0 24px 64px #0003}
+.uiverse-galaxy{--accent:#5b21b6;--wash:#ede9fe;--round:14px}
+.ui-moments{--bg:#fafafa;--card:#ffffff;--ink:#09090b;--muted:#71717a;--line:#e4e4e7;--soft:#f4f4f5;--accent:#18181b;--wash:#f4f4f5;--act:#18181b;--on:#ffffff;--round:12px}
+.ghost-downloader-3{--bg:#f3f3f3;--card:#ffffff;--ink:#1a1a1a;--muted:#5c5c5c;--line:#e0e0e0;--soft:#ececec;--accent:#0067c0;--wash:#e5f1fb;--act:#0067c0;--on:#ffffff;--round:10px}
+.cyime{--bg:#f2f5fa;--card:#ffffff;--ink:#18202c;--muted:#5b6778;--line:#d8e1ec;--soft:#eaf0f8;--accent:#2563eb;--wash:#e0ecff;--act:#2563eb;--on:#ffffff;--round:16px}
+.token-monitor{--bg:#f3f5f8;--card:#ffffff;--ink:#1f1e1c;--muted:#54524e;--line:#d9dde3;--soft:#eceff3;--accent:#18794e;--wash:#e3f4ec;--act:#24292f;--on:#ffffff;--round:14px}
+body{margin:0;font:14px/1.55 "Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+main{width:min(100% - 40px,840px);margin:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-block:36px}
+header,.row,.tools,.actions{display:flex;align-items:center;gap:12px}
+header,.row{justify-content:space-between}
+header{margin-bottom:22px}
+header>div{min-width:0}
+.brand{display:flex;align-items:center;gap:8px;color:var(--accent);font-size:12px;font-weight:650;letter-spacing:.03em}
+.brand:before,#status:before{content:"";display:inline-block;width:8px;height:8px;background:currentColor;border-radius:50%;flex:none}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(22px,4vw,30px);line-height:1.27;margin:8px 0;font-weight:660;letter-spacing:-.03em;overflow-wrap:anywhere}
+h2{font-size:20px;letter-spacing:-.02em}h3{font-size:16px}
+p,small,.muted,summary{color:var(--muted)}small{font-size:12px}strong,b{font-weight:650}
+button,select,input{font:inherit;color:inherit;max-width:100%}
+button,select{cursor:pointer;min-height:36px;display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:7px 13px;font-weight:550;line-height:1.4}
+button:hover:enabled{background:var(--soft)}
+button:disabled,input:disabled{cursor:default;opacity:.4}
+button.action{color:var(--on);background:var(--act);border:0}
+button.action:hover:enabled{background:var(--act);filter:brightness(1.09)}
+button.ghost{background:transparent;border-color:transparent}
+button[aria-pressed=true],button[aria-selected=true]{color:var(--accent);border-color:transparent;background:var(--wash)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+input[type=range],input[type=checkbox],input[type=radio]{accent-color:var(--accent);cursor:pointer}
+input[type=range]{width:min(180px,100%);min-width:60px;flex:1}
+input[type=text],input[type=search]{border:1px solid var(--line);border-radius:9px;padding:9px 12px;background:var(--card);min-width:0}
+label{display:inline-flex;align-items:center;gap:6px}
+.tools,.actions{flex-wrap:wrap;gap:10px}.tools{justify-content:center;margin-top:20px}.actions{justify-content:flex-end}
+.stage{display:grid;place-items:center;min-height:clamp(315px,52svh,560px);padding:24px;isolation:isolate;border-radius:24px;border:1px solid var(--line);background:radial-gradient(color-mix(in srgb,var(--muted) 19%,transparent) .8px,transparent 1px) 0 0/17px 17px}
+.stage>*{min-width:0}.card,dialog{background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:var(--round);width:min(100%,440px);padding:24px;color:var(--ink)}
+dialog{max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);overscroll-behavior:contain}
+dialog::backdrop{background:#0007}
+.card>p,dialog p{margin:6px 0 20px}
+.stack{display:grid;gap:12px}
+.tag{background:var(--wash);color:var(--accent);font-weight:600;font-size:12px;padding:4px 9px;border-radius:7px}
+#reset{align-self:flex-start;flex:none;font-size:13px;background:transparent;padding:6px 10px}
+#status{margin:20px auto 0;color:var(--muted);display:flex;align-items:center;gap:8px;font-size:13px;font-variant-numeric:tabular-nums;min-height:21px}
+#status:before{color:var(--accent);width:6px;height:6px}
+details{border-top:1px solid var(--line);margin-top:24px;padding-top:12px;font-size:12px;overflow-wrap:anywhere}
+summary{cursor:pointer}details p{margin-top:8px}details a{color:var(--accent)}[hidden]{display:none!important}
+svg{flex:none;vertical-align:middle}
+.spin{width:16px;height:16px;border-radius:50%;border:2px solid currentColor;border-right-color:transparent;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:550px){main{width:calc(100% - 24px);padding-block:18px}.stage{padding:12px}.card{padding:16px}header{gap:6px}header p{font-size:13px}.tools{gap:8px}.row{gap:8px}}
+.seg-card{width:min(100%,420px)}
+        .bar-track{width:100%;height:8px;border-radius:4px;background:#e8eaef;overflow:hidden;padding:2px 0}
+        #seg-cv{display:block;width:100%;height:4px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<main>
+<header><div><div class="brand">Ghost Downloader 3</div><h1>SegmentedProgressBar 多线程分段进度条（9102）</h1><p>点击推进分段下载或拆分新线程，观察 16 ms 指数趋近（0.25）平滑生长与相邻分块自动融合。</p></div>
+<button id="reset" title="重置演示"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6 M3 10a9 9 0 1 1 2 8"/></svg>重置</button></header>
+<div class="stage">
+          <section class="card seg-card">
+            <div class="row"><h3>HTTP 多线程分块下载</h3><span id="pct" class="tag">0%</span></div>
+            <p id="meta">4 个 Range 分块 · 指数系数 0.25 / 16 ms</p>
+            <div class="bar-track" aria-label="分段进度条" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <canvas id="seg-cv" width="380" height="8"></canvas>
+            </div>
+            <div class="row" style="margin-top:14px"><small id="spans">合并段数：4</small><small id="state-lbl">运行中</small></div>
+          </section>
+        </div>
+        <div class="tools">
+          <button id="step" class="action">推进一次采样</button>
+          <button id="split">窃取/拆分新分块</button>
+          <select id="mode" aria-label="状态色"><option value="run">运行中（主题色）</option><option value="pause">暂停（#9D5D00）</option><option value="err">错误（#C42B1C）</option></select>
+        </div>
+<output role="status" id="status" aria-live="polite"></output>
+<details><summary>独立 Web 演示 · 实现差异与来源</summary>
+<p>独立复现 features/http_pack/cards.py 的 FILL_EASING=0.25、16 ms 补间、相邻重叠合并及运行/暂停/错误语义色。</p><p>本例采用本地模拟数据。颜色和尺寸按浏览器适配，运行结果仅适用于本页。原项目许可为 GPL-3.0。</p>
+<p><a href="https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/features/http_pack/cards.py#L14" target="_blank" rel="noopener">ghost-downloader-3.component.segmented-progress-bar · 17b7576163af ↗</a></p></details>
+</main>
+<script>
+'use strict';
+const $=selector=>document.querySelector(selector);
+const all=selector=>Array.from(document.querySelectorAll(selector));
+const say=text=>$('#status').textContent=text;
+const clamp=(n,a,b)=>Math.max(a,Math.min(n,b));
+const motion=matchMedia('(prefers-reduced-motion: reduce)');
+const ms=n=>motion.matches?0:n;
+$('#reset').onclick=()=>location.replace(location.href);
+function backdrop(dialog,close){
+  dialog.addEventListener('cancel',e=>{e.preventDefault();close()});
+  dialog.addEventListener('click',e=>{
+    const b=dialog.getBoundingClientRect();
+    if(e.target===dialog&&(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom))close();
+  });
+}
+function drag(el,start,move,end){
+  let pointer;
+  el.style.touchAction='none';
+  el.addEventListener('pointerdown',e=>{
+    if(e.button!==0||pointer!==undefined)return;
+    pointer=e.pointerId;el.setPointerCapture(pointer);start(e);
+  });
+  el.addEventListener('pointermove',e=>{if(e.pointerId===pointer)move(e)});
+  for(const event of ['pointerup','pointercancel','lostpointercapture'])
+    el.addEventListener(event,e=>{if(e.pointerId===pointer){pointer=undefined;end(e,event!=='pointerup')}});
+}
+const cv=$('#seg-cv'),ctx=cv.getContext('2d'),TOTAL=1000;
+        let segs=[{start:0,end:250,pos:80,shown:80},{start:250,end:500,pos:310,shown:310},{start:500,end:750,pos:560,shown:560},{start:750,end:1000,pos:820,shown:820}];
+        let mode='run',timer=0;
+        const colors={run:'#0067c0',pause:'#9D5D00',err:'#C42B1C'};
+        function merged(){
+          const raw=segs.filter(s=>s.shown>s.start).map(s=>[s.start,s.shown]).sort((a,b)=>a[0]-b[0]);
+          const out=[];
+          for(const [a,b] of raw){if(out.length&&a<=out.at(-1)[1]+1)out.at(-1)[1]=Math.max(out.at(-1)[1],b);else out.push([a,b])}
+          return out;
+        }
+        function draw(){
+          ctx.clearRect(0,0,cv.width,cv.height);ctx.fillStyle=colors[mode];
+          const sp=merged();
+          for(const [a,b] of sp){
+            const x=a/TOTAL*cv.width,w=Math.max(2,(b-a)/TOTAL*cv.width);
+            ctx.beginPath();ctx.roundRect(x,0,w,4,2);ctx.fill();
+          }
+          const done=segs.reduce((s,x)=>s+(x.pos-x.start),0),p=Math.round(done/TOTAL*100);
+          $('#pct').textContent=p+'%';$('.bar-track').setAttribute('aria-valuenow',String(p));
+          $('#spans').textContent='活跃分块 '+segs.length+' · 融合段 '+sp.length;
+        }
+        function tick(){
+          let active=false;
+          for(const s of segs){
+            const d=s.pos-s.shown;
+            if(d>1&&!motion.matches){s.shown+=d*.25;active=true}else s.shown=s.pos;
+          }
+          draw();
+          if(!active){clearInterval(timer);timer=0}
+        }
+        function kick(){if(!timer)timer=setInterval(tick,16);tick()}
+        $('#step').onclick=()=>{
+          segs.forEach(s=>{s.pos=Math.min(s.end,s.pos+55)});kick();
+          say('1 Hz 采样更新 · 16 ms 指数平滑补间并自动融合');
+        };
+        $('#split').onclick=()=>{
+          const big=segs.find(s=>s.end-s.pos>60);
+          if(!big){say('已无足够剩余空间拆分');return}
+          const mid=Math.round((big.pos+big.end)/2);
+          segs.push({start:mid,end:big.end,pos:mid+35,shown:mid});big.end=mid;kick();
+          say('新增子线程分块 ['+mid+', '+segs.at(-1).end+'] · 从起点平滑生长');
+        };
+        $('#mode').onchange=e=>{mode=e.target.value;$('#state-lbl').textContent={run:'运行中',pause:'已暂停',err:'出错'}[mode];draw();say('状态色切换 · '+$('#state-lbl').textContent)};
+        draw();say('初始 4 分块已就位 · 点击推进采样');
+</script>
+</html>

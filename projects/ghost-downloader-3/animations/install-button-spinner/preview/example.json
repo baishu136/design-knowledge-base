@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "project": "ghost-downloader-3",
+  "animation_id": "ghost-downloader-3.animation.install-button-spinner",
+  "id": "ghost-downloader-3.example.motion-install-button-spinner",
+  "name": "安装按钮内嵌双相伸缩旋转环（9313）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+  "upstream_license": "GPL-3.0",
+  "scope": "点击切换“空闲 → 不确定双相伸缩旋转环（2000 ms）→ 确定进度扇弧 → 空闲”，观察按钮锁宽且内置 6 px 停止方块。",
+  "differences": "独立 Web 重写。精确复现 app/view/components/install_button.py 的 2000 ms 双相弧公式（450*t / 180*t 与 450+630*(t-1) / 180*(2-t)）及 16 px 直径、6 px 停止块几何。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 空闲-不确定双相弧-确定进度三态轮转",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "app/view/components/install_button.py",
+      "symbol": "InstallButton spin duration",
+      "line": 19,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "f5c6defc396561b6da5919564ecd83a59f40d134a715dc17753abdd9129499d4",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/install_button.py#L19"
+    },
+    {
+      "path": "app/view/components/install_button.py",
+      "symbol": "InstallButton RING_SIZE",
+      "line": 7,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "f5c6defc396561b6da5919564ecd83a59f40d134a715dc17753abdd9129499d4",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/install_button.py#L7"
+    },
+    {
+      "path": "app/view/components/install_button.py",
+      "symbol": "InstallButton disabled opacity",
+      "line": 58,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "f5c6defc396561b6da5919564ecd83a59f40d134a715dc17753abdd9129499d4",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/install_button.py#L58"
+    },
+    {
+      "path": "app/view/components/install_button.py",
+      "symbol": "InstallButton phase2 formula",
+      "line": 83,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "f5c6defc396561b6da5919564ecd83a59f40d134a715dc17753abdd9129499d4",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/install_button.py#L83"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

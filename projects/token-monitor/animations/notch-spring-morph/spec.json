@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0",
+  "id": "token-monitor.animation.notch-spring-morph",
+  "name": "刘海四态解析弹簧展开与焦散渐显",
+  "project": "token-monitor",
+  "category": "spring",
+  "effect": "macOS 刘海轮廓在静默、悬停微探头与展开面板间以闭式解析弹簧连续变形：展开带 0.62 欠阻尼微过冲（预留 12% 过冲画布），收起用临界阻尼 1.0 干脆落位；内容随同一弹簧进度从 10px 高斯模糊渐清晰浮现，7 日柱图按 40ms 错峰弹起。",
+  "applicable": "顶栏动态岛/胶囊展开面板与硬件贴合状态面板。",
+  "not_applicable": "低配核显大面积频繁全屏变形或无顶部安全区的常规桌面窗口。",
+  "trigger": "指针移入刘海触发 peek / 悬停延时或点击滚轮展开 / 离开超过 100ms 或上滑收起。",
+  "start_state": {
+    "progress": 0,
+    "height_pt": 32,
+    "body_opacity": 0,
+    "body_blur_px": 10,
+    "body_inert": true
+  },
+  "end_state": {
+    "progress": 1,
+    "width_pt": 640,
+    "height_pt": 240,
+    "body_opacity": 1,
+    "body_blur_px": 0,
+    "body_inert": false
+  },
+  "timing": {
+    "duration_ms": null,
+    "delay_ms": {
+      "hover_open_configurable": [
+        0,
+        100,
+        200,
+        300,
+        400,
+        500,
+        600
+      ],
+      "hide_grace": 100,
+      "week_bar_base": 120,
+      "week_bar_step": 40
+    },
+    "easing": {
+      "panel_spring_css": "cubic-bezier(.3, 1.2, .4, 1)",
+      "panel_ease_css": "cubic-bezier(.2, .8, .2, 1)"
+    },
+    "spring": {
+      "open": {
+        "response": 0.45,
+        "damping": 0.62
+      },
+      "close": {
+        "response": 0.42,
+        "damping": 1
+      },
+      "peek": {
+        "response": 0.32,
+        "damping": 0.68
+      },
+      "unpeek": {
+        "response": 0.3,
+        "damping": 1
+      }
+    },
+    "repeat": null
+  },
+  "properties": {
+    "overshoot_share": 0.12,
+    "content_blur_px": 10,
+    "content_opacity_formula": "clamp(0, 1, progress * 1.4 - 0.2)",
+    "hardware_shade_cap": 0.24,
+    "hardware_shade_fade": 0.5,
+    "shadow_blur_pt": 19.5,
+    "shadow_drop_pt": 6.5
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": [
+    "渲染器 rAF 严格保持单帧在途，上报 reportMotionFrame(id, elapsed)",
+    "主进程由 springState() 求解进度并同步插值 SVG 路径与原生玻璃遮罩",
+    "更新 --notch-progress / --notch-content-opacity / blur((1-p)*10px)，展开后 7 日柱错峰 120+40i ms 弹起"
+  ],
+  "synchronization": "主进程闭式解析弹簧（持续时间按 1/120s 步长动态求误差 <0.001 稳定点，故 `duration_ms` 保持 `null`）配合渲染器单帧握手，避免原生遮罩队列堆积；全部动画值经 CSS 变量写入，杜绝每帧读取 `getComputedStyle` 回流。",
+  "interruption": "任意时刻反向触发直接携带当前瞬时 `velocity` 注入下一组弹簧（展开中途关闭无缝切入临界阻尼 `close`），取消旧 `motionId` rAF，移动期间挂起数据重绘直至落位。",
+  "gesture": "双指垂直滚轮经 Lethargy 惯性滤波（250ms 间隔 / 24pt 距离）触发展开或收起摘要，另配 AppKit 局部横滑切页。",
+  "accessibility": "`prefersReducedMotion()` 开启时跳过弹簧与原生声波直达终态；静默态 `.notch-body` 设 `inert` 与 `visibility: hidden`。",
+  "dependencies": [
+    "Electron 45.8.2",
+    "Node >=22.22.0",
+    "Vanilla HTML/CSS/JS (zero UI framework)",
+    "Web Animations API",
+    "CSS Popover & Anchor Positioning",
+    "Canvas 2D & SVG Filters",
+    "koffi FFI (macOS Liquid Glass / Win32)",
+    "Windows Direct2D HostBackdrop (C#/.NET)"
+  ],
+  "sources": [
+    {
+      "path": "src/electron/notch/controller.js",
+      "symbol": "NOTCH_SPRINGS.open",
+      "line": 46,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "f8ecaf355dc37e1e4d4adfba92d6d9db85c8a7177eb18b9bf7be48a6625bfff4",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/notch/controller.js#L46"
+    },
+    {
+      "path": "src/electron/notch/controller.js",
+      "symbol": "NOTCH_SPRINGS.close",
+      "line": 47,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "f8ecaf355dc37e1e4d4adfba92d6d9db85c8a7177eb18b9bf7be48a6625bfff4",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/notch/controller.js#L47"
+    },
+    {
+      "path": "src/electron/notch/controller.js",
+      "symbol": "NOTCH_SPRINGS.peek",
+      "line": 48,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "f8ecaf355dc37e1e4d4adfba92d6d9db85c8a7177eb18b9bf7be48a6625bfff4",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/notch/controller.js#L48"
+    },
+    {
+      "path": "src/electron/notch/controller.js",
+      "symbol": "NOTCH_SPRINGS.unpeek",
+      "line": 49,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "f8ecaf355dc37e1e4d4adfba92d6d9db85c8a7177eb18b9bf7be48a6625bfff4",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/notch/controller.js#L49"
+    },
+    {
+      "path": "src/electron/notch/geometry.js",
+      "symbol": "NOTCH_METRICS.overshoot",
+      "line": 21,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "fd0916e1ed54d80a6f0fe847caaf7f5a8b330b77cb18bd39fa054f6d0018e68d",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/notch/geometry.js#L21"
+    },
+    {
+      "path": "src/electron/renderer/notch/renderer.js",
+      "symbol": "content opacity curve",
+      "line": 613,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "be1bc025af2050248ead5ece39fff5313441d7802e495186a86ecee0a14319f7",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/notch/renderer.js#L613"
+    },
+    {
+      "path": "src/electron/renderer/notch/notch.css",
+      "symbol": ".notch-body blur",
+      "line": 124,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "88b20fd44108ff4ef2d6df5eedd42e74997169c73720cc08394cbd5988c5d8e3",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/notch/notch.css#L124"
+    },
+    {
+      "path": "src/electron/renderer/notch/notch.css",
+      "symbol": "notch-bar-rise",
+      "line": 247,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "88b20fd44108ff4ef2d6df5eedd42e74997169c73720cc08394cbd5988c5d8e3",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/notch/notch.css#L247"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "单帧在途防背压、静默态停用 `drop-shadow`/`blur` 并暂停全部动画；展开瞬间驱动 `blur(10px)` 与原生玻璃重裁切开销较高，须在 macOS 实机验证帧率。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "9912",
+  "display_name": "刘海四态解析弹簧展开与焦散渐显（9912）",
+  "example_paths": [
+    "projects/token-monitor/components/macos-notch-panel/examples/demo.html"
+  ],
+  "related_resources": [
+    "token-monitor.component.macos-notch-panel",
+    "token-monitor.example.component-macos-notch-panel"
+  ],
+  "preview_path": "projects/token-monitor/components/macos-notch-panel/examples/demo.html"
+}

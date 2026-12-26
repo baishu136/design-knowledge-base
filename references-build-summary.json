@@ -459,5 +459,450 @@
       "verified_blobs": null,
       "archive_sha256": null
     }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "uiverse-galaxy",
+    "name": "Uiverse Galaxy",
+    "description": "社区开源纯声明式 UI 片段归档库：涵盖 11 类共 3,802 份无 JS 单文件 HTML/CSS/Tailwind 控件与加载器。无全局统一 Token 或主题框架，核心价值在于纯 CSS 状态机、局部自定义属性封装与高频视觉材质/微交互惯用法。",
+    "repository": "https://github.com/uiverse-io/galaxy",
+    "branch": "main",
+    "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "version": "archive-adbd2adde0a2",
+    "analysis_date": "2026-12-26",
+    "platforms": [
+      "Web"
+    ],
+    "stack": [
+      "HTML",
+      "CSS",
+      "Tailwind CSS (subset)",
+      "Inline SVG"
+    ],
+    "source_directories": {
+      "buttons": [
+        "Buttons"
+      ],
+      "cards": [
+        "Cards"
+      ],
+      "switches": [
+        "Toggle-switches"
+      ],
+      "inputs": [
+        "Inputs",
+        "Forms"
+      ],
+      "selection": [
+        "Checkboxes",
+        "Radio-buttons"
+      ],
+      "overlays": [
+        "Tooltips",
+        "Notifications"
+      ],
+      "loaders": [
+        "loaders"
+      ],
+      "patterns": [
+        "Patterns"
+      ]
+    },
+    "source_snapshot": "source-repositories/uiverse-galaxy-adbd2adde0a2",
+    "license": "MIT",
+    "coverage": {
+      "status": "core-system-and-selected-high-value-resources",
+      "scanned_text_files": 3803,
+      "discovery_hits": 14086,
+      "components": 6,
+      "animations": 7,
+      "original_app_runtime": false
+    },
+    "design_features": "社区开源纯声明式 UI 片段归档库：涵盖 11 类共 3,802 份无 JS 单文件 HTML/CSS/Tailwind 控件与加载器。无全局统一 Token 或主题框架，核心价值在于纯 CSS 状态机、局部自定义属性封装与高频视觉材质/微交互惯用法。",
+    "verification": [
+      "source-verified"
+    ],
+    "runtime_verified": false,
+    "not_portable": [
+      "511 份片段含顶层裸标签选择器（button/input/body）及 3 份全局 * 重置，不可直接并入宿主全局样式表",
+      "311+ 份用 display:none/hidden 隐藏原生表单控件、528 份设 outline:none 且仅 39 份有 :focus-visible，直接粘贴会破坏键盘与读屏无障碍",
+      "全仓仅 7 份出现 prefers-reduced-motion（含 1 份空规则），无限循环与 3D 翻转迁移时必须补减动降级",
+      "单个作品局部 --* 变量与色值不构成全库统一设计 Token，且 161 份含外部 URL 片段不纳入本库可移植范围"
+    ],
+    "backlog": "BACKLOG.md",
+    "version_source": "commit-snapshot (repository has no package.json or release tag)",
+    "priority_modules": [
+      "Buttons/cssbuttons-io_evil-monkey-41.html",
+      "Toggle-switches/Galahhad_modern-quail-75.html",
+      "Inputs/AbanoubMagdy1_afraid-yak-99.html",
+      "Cards/joe-watson-sbf_little-goat-24.html",
+      "Checkboxes/Shoh2008_perfect-mouse-3.html",
+      "Tooltips/elijahgummer_slimy-bobcat-84.html",
+      "loaders/satyamchaudharydev_afraid-horse-51.html"
+    ],
+    "motion_review": {
+      "date": "2026-12-26",
+      "branch": "main",
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "commit_date": "2024-09-02T14:32:05Z",
+      "baseline": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_snapshot": null,
+      "verified_blobs": 3804,
+      "archive_sha256": "4fad5b896f0b03f59c54667b3b6cec2ee8a7481e4e4e0350c9674f41ab87a321"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "ui-moments",
+    "name": "UI Moments",
+    "description": "无彩极简交互 UI 与动效图鉴：由观默（Guanmo）维护，原创核心含 36 款零依赖触觉控件、18 款参数化纯 CSS 加载器与共享解析阻尼弹簧/手势容错引擎；另附 Fluent UI 与 Meta Astryx 第三方集成示例（不归入原创设计语言）。",
+    "repository": "https://github.com/guanmo-ai/ui-moments",
+    "branch": "main",
+    "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+    "version": "0.1.0",
+    "analysis_date": "2026-12-26",
+    "platforms": [
+      "Web"
+    ],
+    "stack": [
+      "HTML",
+      "CSS",
+      "Vanilla ES Modules",
+      "Web Animations API",
+      "CSS Container Queries",
+      "Shadow DOM",
+      "View Transitions API"
+    ],
+    "source_directories": {
+      "originals": [
+        "gallery/originals"
+      ],
+      "loaders": [
+        "gallery/loaders"
+      ],
+      "shell": [
+        "assets",
+        "index.html"
+      ],
+      "tooling": [
+        "tools"
+      ],
+      "third_party_examples": [
+        "gallery/fluent-ui",
+        "gallery/astryx"
+      ]
+    },
+    "source_snapshot": "source-repositories/ui-moments-a82d4693aa96",
+    "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+    "coverage": {
+      "status": "core-system-and-selected-high-value-resources",
+      "scanned_text_files": 122,
+      "discovery_hits": 369,
+      "components": 6,
+      "animations": 8,
+      "original_app_runtime": false
+    },
+    "design_features": "无彩极简交互 UI 与动效图鉴：由观默（Guanmo）维护，原创核心含 36 款零依赖触觉控件、18 款参数化纯 CSS 加载器与共享解析阻尼弹簧/手势容错引擎；另附 Fluent UI 与 Meta Astryx 第三方集成示例（不归入原创设计语言）。",
+    "verification": [
+      "source-verified"
+    ],
+    "runtime_verified": false,
+    "not_portable": [
+      "gallery/fluent-ui/（51 项）与 gallery/astryx/（220 项）为第三方框架示例，不属于 UI Moments 原创设计语言或零依赖实现",
+      "Geist / Geist Mono 字体为 SIL OFL 1.1 独立许可，不可直接按 MIT 再分发",
+      "原创演示中的自动复位定时器（如 Hold to Confirm 1800ms / Swipe 1600ms）仅用于画廊循环展示，生产须替换为真实业务回调"
+    ],
+    "backlog": "BACKLOG.md",
+    "version_source": "package.json",
+    "priority_modules": [
+      "gallery/originals/interaction.mjs",
+      "gallery/originals/interaction.css",
+      "gallery/originals/index.html",
+      "gallery/originals/visual.html",
+      "gallery/originals/gestures.html",
+      "gallery/originals/actions.html",
+      "gallery/originals/inputs.html",
+      "gallery/loaders/originals.mjs"
+    ],
+    "motion_review": {
+      "date": "2026-12-26",
+      "branch": "main",
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "commit_date": "2026-11-28T07:19:58Z",
+      "baseline": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "source_snapshot": null,
+      "verified_blobs": 148,
+      "archive_sha256": "f92e0f67a209dbce0e81112b4aee08269fd1deac4dacaf2116cc38db4472d1ac"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "ghost-downloader-3",
+    "name": "Ghost Downloader 3",
+    "description": "面向多协议高速下载的跨平台 Fluent Design 桌面工作台：高密度 60px 任务行、系统强调色与三端原生材质适配（Win11 Mica/Acrylic、macOS NSVisualEffectView、Linux KWin 阴影）、不抢焦右下角亚克力弹出栈与插件化 FeaturePack 架构。仓内另含独立 Android Compose 子工程（仅共享 Python 下载内核，不混写进桌面 Token）。",
+    "repository": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+    "branch": "main",
+    "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+    "version": "4.7.1",
+    "analysis_date": "2026-12-26",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "stack": [
+      "Python >=3.13",
+      "PySide6 ~=6.10.3",
+      "pyside6-fluent-widgets 1.11.3.6 (soft fork)",
+      "pysidesix-frameless-window 0.8.2",
+      "Win32 DWM / PyObjC / KWin Shadow"
+    ],
+    "source_directories": {
+      "views": [
+        "app/view"
+      ],
+      "platform": [
+        "app/platform"
+      ],
+      "features": [
+        "features"
+      ],
+      "config": [
+        "app/config",
+        "app/services"
+      ],
+      "android_companion": [
+        "android"
+      ],
+      "adrs": [
+        "docs/adr"
+      ]
+    },
+    "source_snapshot": "source-repositories/ghost-downloader-3-17b7576163af",
+    "license": "GPL-3.0",
+    "coverage": {
+      "status": "core-system-and-selected-high-value-resources",
+      "scanned_text_files": 759,
+      "discovery_hits": 226,
+      "components": 6,
+      "animations": 6,
+      "original_app_runtime": false
+    },
+    "design_features": "面向多协议高速下载的跨平台 Fluent Design 桌面工作台：高密度 60px 任务行、系统强调色与三端原生材质适配（Win11 Mica/Acrylic、macOS NSVisualEffectView、Linux KWin 阴影）、不抢焦右下角亚克力弹出栈与插件化 FeaturePack 架构。仓内另含独立 Android Compose 子工程（仅共享 Python 下载内核，不混写进桌面 Token）。",
+    "verification": [
+      "source-verified"
+    ],
+    "runtime_verified": false,
+    "not_portable": [
+      "Win32 未公开 SetWindowCompositionAttribute / QUnifiedTimer 私有符号注入与 macOS PyObjC / Linux KWin Wayland 阴影依赖特定操作系统 ABI",
+      "外部 pyside6-fluent-widgets 1.11.3.6 分叉库未随本快照 vendor，其内部动画参数（ExpandButton/InfoBar/MaskDialogBase）不作猜测",
+      "android/ 子工程采用 Compose Material 3 Expressive 与液态玻璃体系，不得与桌面 Qt/Fluent Token 合并"
+    ],
+    "backlog": "BACKLOG.md",
+    "version_source": "pyproject.toml + versions.json + app/config/constants.py",
+    "companion_subproject": "android/ (Kotlin + Jetpack Compose + Material 3 Expressive; excluded from desktop tokens)",
+    "priority_modules": [
+      "app/view/cards/task_cards.py",
+      "features/http_pack/cards.py",
+      "app/platform/desktop_notification.py",
+      "app/view/dialogs/task_draft.py",
+      "app/view/components/setting_card_group.py",
+      "app/view/components/range_slider.py",
+      "app/view/components/install_button.py",
+      "app/view/components/progress_toast.py"
+    ],
+    "motion_review": {
+      "date": "2026-12-26",
+      "branch": "main",
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "commit_date": "2026-12-26T06:53:09Z",
+      "baseline": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "source_snapshot": null,
+      "verified_blobs": 910,
+      "archive_sha256": "6a659f55c1b1660f0626f59f2e78e2d080dfdb5e05411e9294be632534309138"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "cyime",
+    "name": "CyIME",
+    "description": "基于 Rime 引擎的 Android 多形态离线中文输入法：固定/悬浮/分体三态自适应物理尺度、95%+ Compose 配受控原生覆盖层渲染管线、WCAG 4.5:1 自保玻璃与 AGSL 液态透镜材质、实测 Hermite 压弹/键缝光网与无障碍离线实时字幕。",
+    "repository": "https://github.com/Cyletix/CyIME",
+    "branch": "main",
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "version": "1.16.13",
+    "analysis_date": "2026-12-26",
+    "platforms": [
+      "Android"
+    ],
+    "stack": [
+      "Kotlin 2.4.20",
+      "Jetpack Compose BOM 2026.06.01",
+      "Material3",
+      "AGSL RuntimeShader (API 33+)",
+      "Android Window Blur",
+      "librime JNI",
+      "ONNX Runtime / sherpa-onnx"
+    ],
+    "source_directories": {
+      "keyboard": [
+        "app/src/main/java/com/kingzcheung/xime/ui/keyboard"
+      ],
+      "themes": [
+        "app/src/main/java/com/kingzcheung/xime/ui/theme"
+      ],
+      "caption": [
+        "app/src/main/java/com/kingzcheung/xime/ui/caption"
+      ],
+      "handwriting": [
+        "app/src/main/java/com/kingzcheung/xime/handwriting"
+      ],
+      "service": [
+        "app/src/main/java/com/kingzcheung/xime/service"
+      ],
+      "rime": [
+        "app/src/main/java/com/kingzcheung/xime/rime"
+      ]
+    },
+    "source_snapshot": "source-repositories/cyime-d989f28c0360",
+    "license": "GPL-3.0",
+    "coverage": {
+      "status": "core-system-and-selected-high-value-resources",
+      "scanned_text_files": 2808,
+      "discovery_hits": 1633,
+      "components": 6,
+      "animations": 7,
+      "original_app_runtime": false
+    },
+    "design_features": "基于 Rime 引擎的 Android 多形态离线中文输入法：固定/悬浮/分体三态自适应物理尺度、95%+ Compose 配受控原生覆盖层渲染管线、WCAG 4.5:1 自保玻璃与 AGSL 液态透镜材质、实测 Hermite 压弹/键缝光网与无障碍离线实时字幕。",
+    "verification": [
+      "source-verified"
+    ],
+    "runtime_verified": false,
+    "not_portable": [
+      "Android InputMethodService、rootView.overlay Drawable、Window setBackgroundBlurRadius 与三星 SemBlurInfo 强绑定 Android 平台",
+      "AGSL RuntimeShader 仅在 Android 13+ (API 33+) 生效，低版本与跨平台须提供轻量描边降级路径",
+      "多进程 :asr/:inference/:ocr 与 librime JNI / 离线 ONNX 模型权重不属于可移植 UI 资产"
+    ],
+    "backlog": "BACKLOG.md",
+    "version_source": "app/build.gradle.kts (versionName 1.16.13 / versionCode 20261638)",
+    "min_sdk": 28,
+    "target_sdk": 35,
+    "priority_modules": [
+      "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt",
+      "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingKeyboardContainer.kt",
+      "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SwipeBubbleOverlay.kt",
+      "app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateBar.kt",
+      "app/src/main/java/com/kingzcheung/xime/ui/theme/LiquidGlass.kt",
+      "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt",
+      "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGapLight.kt",
+      "app/src/main/java/com/kingzcheung/xime/ui/caption/CallCaptionBar.kt"
+    ],
+    "motion_review": {
+      "date": "2026-12-26",
+      "branch": "main",
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "commit_date": "2026-12-22T19:58:23Z",
+      "baseline": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "source_snapshot": null,
+      "verified_blobs": 3779,
+      "archive_sha256": "42699d7de70bb771487ccd3f758937eda278868e87e4903b735c15dc1a7f08f0"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "token-monitor",
+    "name": "Token Monitor",
+    "description": "本地优先多形态 AI Token 与成本监控桌面应用：零前端框架手工渲染，围绕主悬浮小组件、宽屏 Dashboard、贴边凹弧 Edge Dock、macOS 灵动刘海 Notch 与悬浮气泡共享去色相光学玻璃语言、tabular-nums 零抖动数字体系与闭式解析弹簧引擎。",
+    "repository": "https://github.com/Javis603/token-monitor",
+    "branch": "main",
+    "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+    "version": "0.114.0",
+    "analysis_date": "2026-12-26",
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "stack": [
+      "Electron 45.8.2",
+      "Node >=22.22.0",
+      "Vanilla HTML/CSS/JS (zero UI framework)",
+      "Web Animations API",
+      "CSS Popover & Anchor Positioning",
+      "Canvas 2D & SVG Filters",
+      "koffi FFI (macOS Liquid Glass / Win32)",
+      "Windows Direct2D HostBackdrop (C#/.NET)"
+    ],
+    "source_directories": {
+      "electron": [
+        "src/electron"
+      ],
+      "renderer": [
+        "src/electron/renderer"
+      ],
+      "shared": [
+        "src/shared"
+      ],
+      "windows_dock": [
+        "src/windows-dock"
+      ],
+      "native_macos": [
+        "native/macos"
+      ],
+      "plugins": [
+        "plugins"
+      ],
+      "docs": [
+        "docs"
+      ]
+    },
+    "source_snapshot": "source-repositories/token-monitor-3b2f86ce0143",
+    "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+    "coverage": {
+      "status": "core-system-and-selected-high-value-resources",
+      "scanned_text_files": 1987,
+      "discovery_hits": 1727,
+      "components": 6,
+      "animations": 7,
+      "original_app_runtime": false
+    },
+    "design_features": "本地优先多形态 AI Token 与成本监控桌面应用：零前端框架手工渲染，围绕主悬浮小组件、宽屏 Dashboard、贴边凹弧 Edge Dock、macOS 灵动刘海 Notch 与悬浮气泡共享去色相光学玻璃语言、tabular-nums 零抖动数字体系与闭式解析弹簧引擎。",
+    "verification": [
+      "source-verified"
+    ],
+    "runtime_verified": false,
+    "not_portable": [
+      "macOS koffi + AppKit / CoreGraphics 原生桥接（macLiquidGlass.js、macVibrancyMask.js、macHaptics.js、macNativeWave.js、macProgressiveBlur.js、macScrollGesture.js）强绑定 Darwin/macOS ABI",
+      "Windows Direct2D COM 虚表与 WinRT HostBackdropBrush 辅助进程（src/windows-dock/DockBackdrop.cs）及 WM_MOUSEACTIVATE 非激活输入钩子（windowsNonActivatingInput.js）强绑定 Win32/Win11",
+      "独立原生扩展与非桌面子工程（native/macos SwiftUI WidgetKit、src/agent/tui Ink、site/ React 官网含 Commons Clause 光效资产、worker/leaderboard Cloudflare Worker）不得与桌面设计语言混写"
+    ],
+    "backlog": "BACKLOG.md",
+    "version_source": "package.json (0.114.0; leaderboard/package.json 0.1.0; site/ private marketing web)",
+    "priority_modules": [
+      "src/electron/renderer/styles.css",
+      "src/electron/renderer/themePresets.js",
+      "src/electron/tokenNumberAnimation.js",
+      "src/electron/edgeDock/geometry.js",
+      "src/electron/notch/controller.js",
+      "src/electron/cardSpring.js",
+      "src/electron/renderer/selectControl.js",
+      "src/electron/renderer/liveRateCard.js",
+      "src/electron/renderer/overlayScrollbar.js",
+      "src/electron/renderer/contentBlur.js",
+      "src/electron/renderer/breakdownMotion.js",
+      "src/electron/renderer/dashboard/topologyBeams.js",
+      "src/electron/renderer/overflowText.js"
+    ],
+    "motion_review": {
+      "date": "2026-12-26",
+      "branch": "main",
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "commit_date": "2026-12-26T06:49:46Z",
+      "baseline": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "source_snapshot": null,
+      "verified_blobs": 2439,
+      "archive_sha256": "3a1be49996edaa9fcc241ab320ce51d70adfbd6a36b9230dddaa21e5993923c2"
+    }
   }
 ]

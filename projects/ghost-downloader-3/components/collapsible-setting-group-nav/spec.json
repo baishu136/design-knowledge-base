@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "id": "ghost-downloader-3.component.collapsible-setting-group-nav",
+  "name": "CollapsibleSettingCardGroup 设置组与联动目录",
+  "project": "ghost-downloader-3",
+  "purpose": "组织系统与插件动态注入的海量设置项，支持手风琴折叠、悬停排序、跨组搜索穿透与左侧锚点目录联动。",
+  "structure": "左侧 164px SettingGroupNav（项高 32px）+ 右侧 FastScrollArea 堆叠 CollapsibleSettingCardGroup；CardPaintFilter 吞掉子卡独立边框融入统一底色，LabelElideFilter 强截超长标题；首次打开由 LoadingPage 分帧构建。",
+  "parameters": "NAV_WIDTH 164px；折叠/展开 200ms OutCubic；展开后解锁 maximumHeight=16777215；常规底色深 rgba(255,255,255,13) / 浅 170；锚点偏移 +36px。",
+  "states": "展开/折叠并持久化；悬停显露 30×30 上移/下移按钮调整组序；搜索过滤自动展开命中组并隐藏空组；目录点击无动画速展并锁住高亮直到滚动到位。",
+  "api": "addSettingCard(card)、setCollapsed(bool, animate)、setSearchText(text)、SettingGroupNav.refresh()；发射 orderChanged。",
+  "behavior": "排序采用先 removeWidget 再 insertWidget 规避 PySide6 悬垂项 Bug；分帧构造彻底避免设置页首帧冻结。",
+  "migration": "区分程序跳转目标与用户手动滚动，防止目录高亮中途闪烁；嵌套子卡统一由容器绘制表面与 1px 分隔线减少视觉层级噪音。",
+  "minimal_usage": "group = CollapsibleSettingCardGroup(\"Network\", \"network\"); group.addSettingCard(card); nav.refresh()",
+  "not_applicable": "移动端窄屏（应折为二级路由列表）或单组内含上百个高频变高子项的列表。",
+  "sources": [
+    {
+      "path": "app/view/components/setting_card_group.py",
+      "symbol": "CollapsibleSettingCardGroup collapseAnim",
+      "line": 150,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "9ebf07036d051e3ebe17dc4f42e754ba090d0bb1914b5a3bd9900c9e733039a3",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/setting_card_group.py#L150"
+    },
+    {
+      "path": "app/view/components/setting_card_group.py",
+      "symbol": "SettingGroupNav.NAV_WIDTH",
+      "line": 333,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "9ebf07036d051e3ebe17dc4f42e754ba090d0bb1914b5a3bd9900c9e733039a3",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/setting_card_group.py#L333"
+    },
+    {
+      "path": "app/view/components/setting_card_group.py",
+      "symbol": "CollapsibleSettingCard expandAnim",
+      "line": 59,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "9ebf07036d051e3ebe17dc4f42e754ba090d0bb1914b5a3bd9900c9e733039a3",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/setting_card_group.py#L59"
+    },
+    {
+      "path": "app/view/pages/setting_page.py",
+      "symbol": "LoadingPage",
+      "line": 37,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "3418d4f4bc0dc1f02fea449c923c8ed00bd050cb7df16963a735eeadc052f313",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/pages/setting_page.py#L37"
+    }
+  ],
+  "related_resources": [
+    "ghost-downloader-3.animation.setting-group-collapse",
+    "ghost-downloader-3.example.component-collapsible-setting-group-nav"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Python >=3.13",
+    "PySide6 ~=6.10.3",
+    "pyside6-fluent-widgets 1.11.3.6 (soft fork)",
+    "pysidesix-frameless-window 0.8.2",
+    "Win32 DWM / PyObjC / KWin Shadow"
+  ],
+  "license": "GPL-3.0",
+  "code": "9105",
+  "display_name": "CollapsibleSettingCardGroup 设置组与联动目录（9105）",
+  "example_paths": [
+    "projects/ghost-downloader-3/components/collapsible-setting-group-nav/examples/demo.html"
+  ],
+  "preview_path": "projects/ghost-downloader-3/components/collapsible-setting-group-nav/examples/demo.html"
+}

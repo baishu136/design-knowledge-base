@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "id": "cyime.component.liquid-glass-material-keycap",
+  "name": "LiquidGlassKeycap 液态玻璃透镜与对比度自保键帽",
+  "project": "cyime",
+  "purpose": "为键盘按键与面板提供原有/霓光/折面/磨砂玻璃/三档 AGSL 液态透镜表面，在复杂壁纸与透明底上恒保 4.5:1 可读。",
+  "structure": "pointerInput（满格零死区）→ padding（键缝内缩）→ keyGlow（键缝光+压弹+粒子）→ 底层折射/脆边影 → clip+底色 → 顶层 AGSL 凸透镜或光学配方。",
+  "parameters": "STANDARD（0.75dp 描边 / 5dp 底折射 / 色散 0.03）、STRONG（9dp 透镜 / 18dp 弯折 / 色散 0.10）、STRONGEST（12dp 透镜 / 30dp 弯折 / 色散 0.16 / 饱和 1.4）；按下高光 1.35x。",
+  "states": "静止、按住（描边加粗 1.6x + 叠微白）、高亮、盲打隐面（跳过绘字保留读屏与手势）、禁用降透。",
+  "api": "Modifier.liquidGlassCap(cap, radius, highlight)、Modifier.visualMaterial(style, radius, level)、frostedKeyColor(...)。",
+  "behavior": "全进程单例编译 AGSL 着色器；低版本或无底图平滑降级为路径缓存亮边；透镜仅计算外圈 bevel，中心提前 return 保护字符锐度。",
+  "migration": "任何透明 UI 均应按最坏纯白/纯黑底静态求解最小不透明度（legibleOver）；降透暗键须做 1/opacity 色相补偿防发灰。",
+  "minimal_usage": "Box(Modifier.keyGlow(cap = Modifier.clip(shape).background(frostedKeyColor(...)))) { KeyLabel() }",
+  "not_applicable": "蜂窝六边形键（源码自动跳过圆角矩形液态高光）；无法读取背后像素的实时模糊窗只绘方向高光。",
+  "sources": [
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/LiquidGlass.kt",
+      "symbol": "liquidGlassCap",
+      "line": 104,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "ed39b70acdb13f05c624024c0c1e043532c7b1887235f3a9be0334f0364e8562",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/LiquidGlass.kt#L104"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/LiquidGlassStrength.kt",
+      "symbol": "LiquidLens class",
+      "line": 90,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "4203937073a356c9d578023e7113b8eff533db626df80a0e2126a710489143ec",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/LiquidGlassStrength.kt#L90"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMaterial.kt",
+      "symbol": "materialSurface",
+      "line": 32,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "ce9f5b08bac6690cce5f0ed0a655022dc61684cace0648dac6607793861d884b",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/CyMaterial.kt#L32"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyButton.kt",
+      "symbol": "KeyButton",
+      "line": 142,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "38cc71c1f0f4aa2994565b1292322f9b58cf35c3a3698115850a6d2cf7456ada",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyButton.kt#L142"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FrostedKeyColors.kt",
+      "symbol": "GLASS_LABEL_CONTRAST",
+      "line": 132,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "796502a619c4dc2aa4ae3cab805b629b898756f7ed0f91d485cb3fcfe1a8f228",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FrostedKeyColors.kt#L132"
+    }
+  ],
+  "related_resources": [
+    "cyime.animation.keycap-hermite-press-glow",
+    "cyime.animation.key-gap-light-network-pulse",
+    "cyime.example.component-liquid-glass-material-keycap"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Kotlin 2.4.20",
+    "Jetpack Compose BOM 2026.06.01",
+    "Material3",
+    "AGSL RuntimeShader (API 33+)",
+    "Android Window Blur",
+    "librime JNI",
+    "ONNX Runtime / sherpa-onnx"
+  ],
+  "license": "GPL-3.0",
+  "code": "9504",
+  "display_name": "LiquidGlassKeycap 液态玻璃透镜与对比度自保键帽（9504）",
+  "example_paths": [
+    "projects/cyime/components/liquid-glass-material-keycap/examples/demo.html"
+  ],
+  "preview_path": "projects/cyime/components/liquid-glass-material-keycap/examples/demo.html"
+}

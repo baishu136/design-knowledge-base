@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "id": "ui-moments.animation.paper-fold-loader",
+  "name": "纸张折叠 3D 透视折页加载器",
+  "project": "ui-moments",
+  "category": "loading",
+  "effect": "三张由 color-mix 区分浓淡的纸页在 3D 透视内以负相位延迟依次沿左下折痕掀起、微幅回摆后归位，2.4s 无限循环。",
+  "applicable": "不确定时长等待占位与轻量详情打开加载指示（站内复用为 18px/1.45s 徽标）。",
+  "not_applicable": "需精确百分比的确定进度或低端环境大面积平铺。",
+  "trigger": "挂载自动循环，支持 Shadow DOM 精准暂停/续播与参数调节。",
+  "start_state": {
+    "keyframe_pct": "0%,15%,90%,100%",
+    "rotate_z_deg": -38,
+    "rotate_y_deg": 0
+  },
+  "end_state": {
+    "peak_pct": 49,
+    "rotate_z_deg": -52,
+    "rotate_y_deg": -68,
+    "settle_rotate_y_deg": 8
+  },
+  "timing": {
+    "duration_ms": 2400,
+    "delay_ms": {
+      "leaf_back_ms": -30,
+      "leaf_middle_period_ratio": -0.065,
+      "leaf_front_period_ratio": -0.13
+    },
+    "easing": {
+      "fold": [
+        0.58,
+        0.03,
+        0.24,
+        0.99
+      ]
+    },
+    "spring": null,
+    "repeat": "infinite"
+  },
+  "properties": {
+    "default_size_px": 86,
+    "editor_size_range_px": [
+      16,
+      160
+    ],
+    "perspective_size_ratio": 1.7,
+    "leaf_ink_pct": [
+      20,
+      37,
+      67
+    ],
+    "peak_rotate_y_deg": -68,
+    "front_delay_ratio": -0.13
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "keyframe_pct": "0%,15%,90%,100%",
+      "rotate_z_deg": -38,
+      "rotate_y_deg": 0
+    },
+    "to": {
+      "peak_pct": 49,
+      "rotate_z_deg": -52,
+      "rotate_y_deg": -68,
+      "settle_rotate_y_deg": 8
+    }
+  },
+  "synchronization": "通过 --size/--color/--period 契约与 3 枚 .leaf 在 preserve-3d 空间内用负延迟保持首帧即动态；预览经 Shadow DOM 挂载，由 shadowRoot.getAnimations() 精确 pause()/play() 实现离屏与滚动冻结不重置。",
+  "interruption": "离屏卸载节点，暂停或快速滚动时冻结在当前帧，恢复无缝续播。",
+  "gesture": null,
+  "accessibility": "外层 role=\"status\" aria-label=\"Loading\"，内部图形 aria-hidden=\"true\"，内置 prefers-reduced-motion 暂停动画。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Vanilla ES Modules",
+    "Web Animations API",
+    "CSS Container Queries",
+    "Shadow DOM",
+    "View Transitions API"
+  ],
+  "sources": [
+    {
+      "path": "gallery/loaders/originals.mjs",
+      "symbol": "paper-fold definition",
+      "line": 5,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "f48cf7a012041f445a25846f410f857a3ebf87e60ddefbee2adcc9977406d29c",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/loaders/originals.mjs#L5"
+    },
+    {
+      "path": "gallery/loaders/originals.mjs",
+      "symbol": "paper-fold defaults",
+      "line": 11,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "f48cf7a012041f445a25846f410f857a3ebf87e60ddefbee2adcc9977406d29c",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/loaders/originals.mjs#L11"
+    },
+    {
+      "path": "gallery/loaders/originals.mjs",
+      "symbol": "paper-fold animation",
+      "line": 32,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "f48cf7a012041f445a25846f410f857a3ebf87e60ddefbee2adcc9977406d29c",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/loaders/originals.mjs#L32"
+    },
+    {
+      "path": "gallery/loaders/preview.mjs",
+      "symbol": "Shadow DOM play/pause",
+      "line": 10,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "cf0da109f93056427aa1a1fdbaa38ffc526901b91b1d8f6efd78066e8740630d",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/loaders/preview.mjs#L10"
+    },
+    {
+      "path": "gallery/loaders/editor.mjs",
+      "symbol": "parametric ranges",
+      "line": 17,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "4a493fde832b9406b47a8affde3aa03af64fe8526efe23820567855eb66f8548",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/loaders/editor.mjs#L17"
+    },
+    {
+      "path": "assets/site.mjs",
+      "symbol": "showLoadingAccent",
+      "line": 144,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "0089d9a4cc044dccabfd03013502c6466bfd1c6dcc11ed827d31a038103899b0",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/site.mjs#L144"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "纯 CSS 3D transform 关键帧无 JS 每帧负担，尺寸紧凑且画廊自动节流离屏实例。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "8618",
+  "display_name": "纸张折叠 3D 透视折页加载器（8618）",
+  "example_paths": [
+    "projects/ui-moments/animations/paper-fold-loader/preview/demo.html"
+  ],
+  "related_resources": [
+    "ui-moments.example.motion-paper-fold-loader"
+  ],
+  "preview_path": "projects/ui-moments/animations/paper-fold-loader/preview/demo.html"
+}

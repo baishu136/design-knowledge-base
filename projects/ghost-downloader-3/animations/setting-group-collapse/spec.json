@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "id": "ghost-downloader-3.animation.setting-group-collapse",
+  "name": "设置卡片组高度展开与收起",
+  "project": "ghost-downloader-3",
+  "category": "accordion-collapse",
+  "effect": "点击设置组或嵌套设置卡时容器高度 200ms OutCubic 平滑伸展或折叠至 0，展开后解除高度锁死；右侧箭头旋转委托 QFW ExpandButton。",
+  "applicable": "桌面设置手风琴分组与二次展开配置卡。",
+  "not_applicable": "高频动态列表或含上百个重型子项的容器。",
+  "trigger": "点击分组标题/箭头、搜索自动展开或点击嵌套折叠卡。",
+  "start_state": {
+    "maximum_height_px": 0,
+    "chevron_deg": 0
+  },
+  "end_state": {
+    "maximum_height_px": "sizeHint().height() then 16777215",
+    "chevron_deg": 180
+  },
+  "timing": {
+    "duration_ms": {
+      "height": 200,
+      "chevron_rotation": null
+    },
+    "delay_ms": null,
+    "easing": {
+      "type": "qt-out-cubic",
+      "qt_enum": "QEasingCurve.Type.OutCubic"
+    },
+    "spring": null,
+    "repeat": false
+  },
+  "properties": {
+    "animated_property": "maximumHeight",
+    "collapsed_height_px": 0,
+    "expanded_chevron_deg": 180,
+    "chevron_delegated_to": "qfluentwidgets.ExpandButton"
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "maximum_height_px": 0,
+      "chevron_deg": 0
+    },
+    "to": {
+      "maximum_height_px": "sizeHint().height() then 16777215",
+      "chevron_deg": 180
+    }
+  },
+  "synchronization": "QPropertyAnimation(b\"maximumHeight\") 驱动 200ms OutCubic 过渡，展开完成回调释放为 QWIDGETSIZE_MAX 以便子项增删；箭头旋转完全委托给外部 ExpandButton，其时长曲线保持 null 不猜测。",
+  "interruption": "快速反向先 stop() 并以当前实测 height() 为起点折返；目录锚点跳转传 animate=False 瞬时展开以精准计算滚动坐标。",
+  "gesture": null,
+  "accessibility": "未检查系统减动偏好；提供 animate=False 编程跳过入口。",
+  "dependencies": [
+    "Python >=3.13",
+    "PySide6 ~=6.10.3",
+    "pyside6-fluent-widgets 1.11.3.6 (soft fork)",
+    "pysidesix-frameless-window 0.8.2",
+    "Win32 DWM / PyObjC / KWin Shadow"
+  ],
+  "sources": [
+    {
+      "path": "app/view/components/setting_card_group.py",
+      "symbol": "CollapsibleSettingCard expandAnim",
+      "line": 59,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "9ebf07036d051e3ebe17dc4f42e754ba090d0bb1914b5a3bd9900c9e733039a3",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/setting_card_group.py#L59"
+    },
+    {
+      "path": "app/view/components/setting_card_group.py",
+      "symbol": "CollapsibleSettingCardGroup collapseAnim",
+      "line": 150,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "9ebf07036d051e3ebe17dc4f42e754ba090d0bb1914b5a3bd9900c9e733039a3",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/setting_card_group.py#L150"
+    },
+    {
+      "path": "app/view/components/setting_card_group.py",
+      "symbol": "ExpandButton initial angle",
+      "line": 157,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "9ebf07036d051e3ebe17dc4f42e754ba090d0bb1914b5a3bd9900c9e733039a3",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/setting_card_group.py#L157"
+    },
+    {
+      "path": "app/view/components/setting_card_group.py",
+      "symbol": "ExpandButton delegated toggle",
+      "line": 266,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "9ebf07036d051e3ebe17dc4f42e754ba090d0bb1914b5a3bd9900c9e733039a3",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/setting_card_group.py#L266"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "每帧修改 maximumHeight 触发父垂直布局重排与滚动范围重算，卡片极多时需留意布局开销。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "GPL-3.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "9314",
+  "display_name": "设置卡片组高度展开与收起（9314）",
+  "example_paths": [
+    "projects/ghost-downloader-3/components/collapsible-setting-group-nav/examples/demo.html"
+  ],
+  "related_resources": [
+    "ghost-downloader-3.component.collapsible-setting-group-nav",
+    "ghost-downloader-3.example.component-collapsible-setting-group-nav"
+  ],
+  "preview_path": "projects/ghost-downloader-3/components/collapsible-setting-group-nav/examples/demo.html"
+}

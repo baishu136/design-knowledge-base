@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.0",
+  "id": "uiverse-galaxy.animation.dual-block-chase-loader",
+  "name": "双色块对角追逐四象限加载器",
+  "project": "uiverse-galaxy",
+  "category": "loading-indicator",
+  "effect": "两个 30px 互补色块对角排布，以 2.4s 周期沿正方形四边步进互换位置，每象限末端带柔和过冲弹停。",
+  "applicable": "全屏或卡片级不确定时长加载占位。",
+  "not_applicable": "确定进度百分比任务或未缩放容器的极小行内按钮。",
+  "trigger": "元素挂载自动无限循环（纯 CSS @keyframes infinite）。",
+  "start_state": {
+    "before_translate_pct": [
+      0,
+      0
+    ],
+    "after_translate_pct": [
+      0,
+      0
+    ]
+  },
+  "end_state": {
+    "cycle_waypoints_pct": [
+      [
+        0,
+        0
+      ],
+      [
+        100,
+        0
+      ],
+      [
+        100,
+        100
+      ],
+      [
+        0,
+        100
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "timing": {
+    "duration_ms": 2400,
+    "delay_ms": null,
+    "easing": {
+      "type": "cubic-bezier",
+      "parameters": [
+        0,
+        0,
+        0.24,
+        1.21
+      ]
+    },
+    "spring": null,
+    "repeat": "infinite"
+  },
+  "properties": {
+    "block_size_px": 30,
+    "container_size_px": 100,
+    "step_interval_pct": 25,
+    "first_block_color": "#005bba",
+    "second_block_color": "#fed500"
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "before_translate_pct": [
+        0,
+        0
+      ],
+      "after_translate_pct": [
+        0,
+        0
+      ]
+    },
+    "to": {
+      "cycle_waypoints_pct": [
+        [
+          0,
+          0
+        ],
+        [
+          100,
+          0
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          0,
+          100
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "synchronization": "单空节点 .spinner 借 ::before 与 ::after 生成对角双色块，@keyframes up 与 down 在 0%/25%/50%/75%/100% 反向执行 ±100% 平移；因过冲曲线作用于每对相邻关键帧之间，每个 600ms 步进末端都会独立回弹停顿。",
+  "interruption": "无中断状态机；加载完毕卸载 DOM 或隐藏即停止，平滑离场需外层容器淡出。",
+  "gesture": null,
+  "accessibility": "空 div 缺乏读屏语义且无限循环无减动分支；生产须补 role=\"status\"、sr-only 文案及 prefers-reduced-motion 静态/低频降级。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Tailwind CSS (subset)",
+    "Inline SVG"
+  ],
+  "sources": [
+    {
+      "path": "loaders/satyamchaudharydev_afraid-horse-51.html",
+      "symbol": ".spinner --size",
+      "line": 6,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "476c4c9ed3e1d3295c5fdd0f476f1ee0f2391022a0b5a5f7a6f38ec2b0f0623c",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/satyamchaudharydev_afraid-horse-51.html#L6"
+    },
+    {
+      "path": "loaders/satyamchaudharydev_afraid-horse-51.html",
+      "symbol": ".spinner custom properties",
+      "line": 7,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "476c4c9ed3e1d3295c5fdd0f476f1ee0f2391022a0b5a5f7a6f38ec2b0f0623c",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/satyamchaudharydev_afraid-horse-51.html#L7"
+    },
+    {
+      "path": "loaders/satyamchaudharydev_afraid-horse-51.html",
+      "symbol": ".spinner::before up animation",
+      "line": 22,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "476c4c9ed3e1d3295c5fdd0f476f1ee0f2391022a0b5a5f7a6f38ec2b0f0623c",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/satyamchaudharydev_afraid-horse-51.html#L22"
+    },
+    {
+      "path": "loaders/satyamchaudharydev_afraid-horse-51.html",
+      "symbol": ".spinner::after down animation",
+      "line": 31,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "476c4c9ed3e1d3295c5fdd0f476f1ee0f2391022a0b5a5f7a6f38ec2b0f0623c",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/satyamchaudharydev_afraid-horse-51.html#L31"
+    },
+    {
+      "path": "loaders/satyamchaudharydev_afraid-horse-51.html",
+      "symbol": "@keyframes down",
+      "line": 34,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "476c4c9ed3e1d3295c5fdd0f476f1ee0f2391022a0b5a5f7a6f38ec2b0f0623c",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/satyamchaudharydev_afraid-horse-51.html#L34"
+    },
+    {
+      "path": "loaders/satyamchaudharydev_afraid-horse-51.html",
+      "symbol": "@keyframes up",
+      "line": 52,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "476c4c9ed3e1d3295c5fdd0f476f1ee0f2391022a0b5a5f7a6f38ec2b0f0623c",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/satyamchaudharydev_afraid-horse-51.html#L52"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "100% 仅动画化百分比 transform，零重排零重绘，属轻量合成层动画；不可见或离屏时务必暂停或卸载。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "7617",
+  "display_name": "双色块对角追逐四象限加载器（7617）",
+  "example_paths": [
+    "projects/uiverse-galaxy/animations/dual-block-chase-loader/preview/demo.html"
+  ],
+  "related_resources": [
+    "uiverse-galaxy.example.motion-dual-block-chase-loader"
+  ],
+  "preview_path": "projects/uiverse-galaxy/animations/dual-block-chase-loader/preview/demo.html"
+}

@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0",
+  "id": "uiverse-galaxy.animation.bubble-toggle-overshoot",
+  "name": "胶囊开关弹性过冲滑移与双图标互换",
+  "project": "uiverse-galaxy",
+  "category": "state-toggle",
+  "effect": "选中时轨道灰转绿，圆形滑块带弹性过冲右移并镜像投影，拖尾短条同步滑动，内部叉号缩至 0、对勾弹至 1。",
+  "applicable": "设置面板二态功能开关。",
+  "not_applicable": "三态选择、跟手拖拽开关或未改 transform 前的密集大表格批量切换。",
+  "trigger": "<input type=\"checkbox\"> 的 :checked 状态切换。",
+  "start_state": {
+    "checked": false,
+    "bg": "rgb(131, 131, 131)",
+    "circle_left_px": 3,
+    "cross_scale": 1,
+    "checkmark_scale": 0
+  },
+  "end_state": {
+    "checked": true,
+    "bg": "rgb(0, 218, 80)",
+    "circle_left_px": 25,
+    "cross_scale": 0,
+    "checkmark_scale": 1
+  },
+  "timing": {
+    "duration_ms": {
+      "switch": 200,
+      "circle": 200,
+      "icon": 200,
+      "effect_line": 200
+    },
+    "delay_ms": null,
+    "easing": {
+      "primary": {
+        "type": "cubic-bezier",
+        "parameters": [
+          0.27,
+          0.2,
+          0.25,
+          1.51
+        ]
+      },
+      "effect_line": "ease-in-out"
+    },
+    "spring": null,
+    "repeat": false
+  },
+  "properties": {
+    "switch_width_px": 46,
+    "switch_height_px": 24,
+    "circle_diameter_px": 18,
+    "offset_px": 3,
+    "border_radius_px": 999
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "checked": false,
+      "bg": "rgb(131, 131, 131)",
+      "circle_left_px": 3,
+      "cross_scale": 1,
+      "checkmark_scale": 0
+    },
+    "to": {
+      "checked": true,
+      "bg": "rgb(0, 218, 80)",
+      "circle_left_px": 25,
+      "cross_scale": 0,
+      "checkmark_scale": 1
+    }
+  },
+  "synchronization": "利用 :checked + .slider 同步驱动四轨：底色、滑块 left 与双图标 scale 共享 200ms 过冲曲线（y2=1.51），拖尾伪元素走 200ms ease-in-out，在终点附近形成“圆球微弹超前、拖尾追上”的气泡质感。",
+  "interruption": "原生 :checked 瞬切，CSS Transition 实时反转未完成轨道，高频连点不失步。",
+  "gesture": null,
+  "accessibility": "原片段用 display:none 隐藏 checkbox 会导致键盘不可达，且无 prefers-reduced-motion；迁移必须改为视觉隐藏 + role=\"switch\" + 焦点环 + 减动归零。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Tailwind CSS (subset)",
+    "Inline SVG"
+  ],
+  "sources": [
+    {
+      "path": "Toggle-switches/Galahhad_modern-quail-75.html",
+      "symbol": ".switch custom properties",
+      "line": 22,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "553e7671a705457fd65beef9157f67d0fba1f89223189600b76be4355badff79",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/Galahhad_modern-quail-75.html#L22"
+    },
+    {
+      "path": "Toggle-switches/Galahhad_modern-quail-75.html",
+      "symbol": "--switch-transition",
+      "line": 27,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "553e7671a705457fd65beef9157f67d0fba1f89223189600b76be4355badff79",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/Galahhad_modern-quail-75.html#L27"
+    },
+    {
+      "path": "Toggle-switches/Galahhad_modern-quail-75.html",
+      "symbol": ".slider::before",
+      "line": 125,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "553e7671a705457fd65beef9157f67d0fba1f89223189600b76be4355badff79",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/Galahhad_modern-quail-75.html#L125"
+    },
+    {
+      "path": "Toggle-switches/Galahhad_modern-quail-75.html",
+      "symbol": ".switch input:checked+.slider .checkmark",
+      "line": 140,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "553e7671a705457fd65beef9157f67d0fba1f89223189600b76be4355badff79",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/Galahhad_modern-quail-75.html#L140"
+    },
+    {
+      "path": "Toggle-switches/Galahhad_modern-quail-75.html",
+      "symbol": ".switch input:checked+.slider .circle",
+      "line": 156,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "553e7671a705457fd65beef9157f67d0fba1f89223189600b76be4355badff79",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/Galahhad_modern-quail-75.html#L156"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "图标 scale 属合成层，但滑块与拖尾条用 left 与 transition:all 会逐帧触发布局重排；迁移建议改为 transform: translateX(22px)。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "7612",
+  "display_name": "胶囊开关弹性过冲滑移与双图标互换（7612）",
+  "example_paths": [
+    "projects/uiverse-galaxy/components/bubble-icon-toggle/examples/demo.html"
+  ],
+  "related_resources": [
+    "uiverse-galaxy.component.bubble-icon-toggle",
+    "uiverse-galaxy.example.component-bubble-icon-toggle"
+  ],
+  "preview_path": "projects/uiverse-galaxy/components/bubble-icon-toggle/examples/demo.html"
+}

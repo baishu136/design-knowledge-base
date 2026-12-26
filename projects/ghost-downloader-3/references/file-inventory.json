@@ -1,0 +1,3040 @@
+{
+  "files": [
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE/en.md",
+      "sha256": "caa33b185274fe9221a164e1e79a288528263019df1af0a7b2c08505098ed78b"
+    },
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "sha256": "fe19b2ef76b077be104ea027784a42372c237f720c74cc058dc2c776f818ad85"
+    },
+    {
+      "path": ".github/triage-prompt.md",
+      "sha256": "922ebb6bae7f58032319f663ddfe5be1c55dcdda745061f5e130280d7df5b5b2"
+    },
+    {
+      "path": ".github/triage-screen-prompt.md",
+      "sha256": "48ae3248fbd8804653a9c641102c61e289e4ea3249e30f053c8e8e3de5f4984b"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "6ebdb617a8104a7756d0cf36578ab01103dc9f07e4dc6feb751296b9c402faf7"
+    },
+    {
+      "path": "android/AGENTS.md",
+      "sha256": "6ebdb617a8104a7756d0cf36578ab01103dc9f07e4dc6feb751296b9c402faf7"
+    },
+    {
+      "path": "android/app/src/main/AndroidManifest.xml",
+      "sha256": "3edcdcef21b0caa31fd7244f681b7de27e5a2ab4777ac0953913a4b327a1a5c5"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/App.kt",
+      "sha256": "c9abecc2acc25a2e83fcedde9b6c299c102e6e55ec4b4c208faffd9fe0c11c7d"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/bridge/Bridge.kt",
+      "sha256": "43919d82625efc0c3d45357acba465bdd99c0da9a3bade3a2f590ad7f9e8d18e"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/bridge/BridgeFlows.kt",
+      "sha256": "cf5157319e9d1fec1b1605ad57c5efc8f922132a2c1373a245f352ce6e0c9de9"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/bridge/SettingRanges.kt",
+      "sha256": "f004fdf736a2db3f902c88965874103eabdc4ae2f4e8c96231f157279aa3c775"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/DraftActivity.kt",
+      "sha256": "d47f0f4ba4e5d46c80314b31eeb9007891133c8b6c5fbdc16ff4ddf29eae171a"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/features/arxiv_pack/ArxivSettings.kt",
+      "sha256": "65c20cb23fa02f49357bf1e8fa1f39398dff2ccc6c66e40658ba87510dcc4eb9"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/features/arxiv_pack/ArxivUi.kt",
+      "sha256": "1c432b9b4251915662bbf96d97d44202ae62d1bf3293ab59e499ad82cf688eb1"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/features/bili_pack/BilibiliLogin.kt",
+      "sha256": "bd0ad9905ac340e0be3d6c82b2c7db2e9f2629ad29612ce6dc6c76c8ec22612f"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/features/bili_pack/BilibiliSettings.kt",
+      "sha256": "cad055ac167e73a9c1031a8546ef1735baa2956cd578bcff13b4adfed1a8a0ea"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/features/bili_pack/BilibiliUi.kt",
+      "sha256": "50f675ab013cc1cc2a90bc97547e74279d22b374a01b3e933f012c189654fea3"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/features/bili_pack/GeetestCaptcha.kt",
+      "sha256": "69a2bb6d70a5f41fe12a0c7a5f1ec5e3b1416dcd01520d0857169977874a69ba"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/features/bili_pack/LoginSheet.kt",
+      "sha256": "d603baf320708b39e720d3ae331b533269773d1480026d44430686fb7c904514"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/features/bittorrent_pack/BitTorrentSettings.kt",
+      "sha256": "394aa7abdc86654e199ffda21e60fa4c9126bd96aa8d5c5067df794627abceda"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/features/bittorrent_pack/BitTorrentUi.kt",
+      "sha256": "d45c0fe44c0afd3fde94e78eb4a1808a9b1d4033695bf52f921d9d2043533815"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/features/ed2k_pack/ED2kSettings.kt",
+      "sha256": "e6c1f83523535dca0aabdad481f9d889dd3e8dd0b53f15084840f21ce8b6877d"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/features/ed2k_pack/Ed2kUi.kt",
+      "sha256": "94bb384cf43ade88cab9f6589c88b04e768d3c5fbed75f57e3d5f91169d3fc36"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/features/ffmpeg_pack/FFmpegUi.kt",
+      "sha256": "f872b6b98666c04b4381c2689e2e5e1fce699c675cb8cc188ff0f82433a157a0"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/features/github_pack/GitHubSettings.kt",
+      "sha256": "d8ead3e790b661f1ba9b84c22c64693bcc5c9fa5baf9998abec9950e87ef288d"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/features/github_pack/GitHubUi.kt",
+      "sha256": "32ff473d966a2c07eadcb3cc7e897cb2abef8ea0a1bbac73b8c60fa658866fed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/features/huggingface_pack/HuggingFaceSettings.kt",
+      "sha256": "693a7692aca2b0482a06eb36d5a05dc945e10fc7d92a36f5b9b792073016776c"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/features/huggingface_pack/HuggingFaceUi.kt",
+      "sha256": "8890d515e0c64f70c2e62ee07e3b35afe7abdff8efab59c1d50c793303a9b8c0"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/features/m3u8_pack/M3U8Settings.kt",
+      "sha256": "919b648c3cd120b5d02c6a68bd0c599ba970fcb3953436aecfe8ae5a87eee7d0"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/features/m3u8_pack/M3u8Ui.kt",
+      "sha256": "6bb58e19a8c832d09bd5e629c639557e7c9930ac9edb61315edd3fc9b3ee1b40"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/features/yt_dlp_pack/YtDlpSettings.kt",
+      "sha256": "1e84f1c6cf508a587a150cd40eaca5d0da9854a2908d88aad30fdb0c6e23c487"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/features/yt_dlp_pack/YtDlpUi.kt",
+      "sha256": "51f196a83e6fdb8d5d106b260159a3d88a6e363e83ed3ab14a59a938ea9f217b"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/i18n/EngineStrings.kt",
+      "sha256": "a23e4de5e32cca039d22488d4e6b2d393d5ebd7ac668e3afb967dbb6cc123533"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/i18n/EngineText.kt",
+      "sha256": "62536146cb52366ef9741e18212e72da3aaaec716ca573044d646dedd009393b"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/MainActivity.kt",
+      "sha256": "8a9c4bf07c8556cdff24ab5584a836e1dcdd00e49af004de9833427a3ee55446"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/model/Category.kt",
+      "sha256": "42834c03250dbbc8b388af2b997c6c11dcefd4a96bc4073d4f330950e1158b07"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/model/Draft.kt",
+      "sha256": "7fc9add1700a287edafe305de170cc4ab3878aed90babd2d86c85d4c9fff86fb"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/model/NameConflict.kt",
+      "sha256": "ae3dab16b078e96d392d2a87c5ed87788e8d6e7518a3af1999f4a26064c87bf3"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/model/Notice.kt",
+      "sha256": "cfc9fb121c816341451b543662a603446e75360651fb28ca63da7018142a7063"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/model/PairRequest.kt",
+      "sha256": "8b51509f18e82c6799711460aab0cd96cc76a36a5226bf6065285a8a1a39ef1c"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/model/SettingsState.kt",
+      "sha256": "cf5d0f04956ccb5c8eb8a693d7a8d2834702a9d2a5b12fe07b96d2100c1795bb"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/model/Task.kt",
+      "sha256": "cf1a2282f9665ce016a1ccb9d59ae425147036e9ca8943b185aa611aa0c5b9f9"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/model/TaskOptions.kt",
+      "sha256": "c8c89efb9bcb4da1a866b763a9bad02d776c5a83795242aa32f19d71202e1448"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/packs/PackKeys.kt",
+      "sha256": "1d37680a2b842486c2e057677a82a9d82be27449d7329dec10544f268f62919e"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/packs/PackRegistry.kt",
+      "sha256": "a672eb8f4f0f3a2bf1567889892f57631b13f267f172cbd41895c27cbcff1132"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/packs/PackUi.kt",
+      "sha256": "5a293fb95497462f179a41c7ab57cebb26d2bb0b1d72e1dce6d0065ba6b76cd2"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/service/BrowserPairing.kt",
+      "sha256": "5fd922072099e8da382457c3479de5ff9209175547b955e0977b9f256e2e0611"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/service/KeepAliveAction.kt",
+      "sha256": "16ff7c6f0ebea44e73955a58a9b2d0efb7b505b5fd13045407f0fe4ab074848a"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/service/KeepAliveService.kt",
+      "sha256": "694e5cf78b76babf283d90d6de33f84c3eecce094d70ded352cf7701a0319d4d"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/service/Notices.kt",
+      "sha256": "70317b068557350ddcea1f6a301ac6d6dc63a803eb5eeba76d487af1e57e6c23"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/service/SystemNotice.kt",
+      "sha256": "f2660bc2dd134f7dde6d5db6af6835adfe2031bfa03e0fd6d5b8572b2e0fd237"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/service/TaskNoticeAction.kt",
+      "sha256": "38c07a70fa61be49c344e057879a4df698327fd3af8582d58e41c8d253aab1f0"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/category/Category.kt",
+      "sha256": "f5916aa866f762174a2457cce6507cb9861c1f9ce1cadf9a48d6bfa62f455393"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/ChoiceField.kt",
+      "sha256": "0e67d66d04dd26bb64684613f3291f5980ea5690d988993c962163f2d4d4fadf"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/draft/DiscardDialog.kt",
+      "sha256": "214d3148dba0aea89edbd2ff0027a319b9af403b36ca648ce7362404f5905f7e"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/draft/DraftCard.kt",
+      "sha256": "ec9db8344362d932fb0190e8ff06b15cdf4bfc32a50e7ecda472f49ba6550bd9"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/draft/DraftControls.kt",
+      "sha256": "3145d5782f6ab7c57fd46a018b90c0d9c85678ff69965b0080c997414a80455e"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/draft/DraftList.kt",
+      "sha256": "ae40b768398ebfe4712b0c0b912405a5cef3e5fdaa6c4e6620373cf09cdded08"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/draft/DraftPreview.kt",
+      "sha256": "9d9d0b93b307b2dbc7c608872f9728f184e07531b4a2a256d5c9e015b3e6c624"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/draft/DraftViewModel.kt",
+      "sha256": "fa0373f8a2a3dfa5a50af4ec98664eb63258f96875054fdfd402d6b9f8025731"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/draft/FileSelectSheet.kt",
+      "sha256": "72be5de0314fed99bbf185505857afff49dd4b285e46b06c25bd178094460228"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/ErrorText.kt",
+      "sha256": "381d96d8593dbd7aa8be6c1b7d5b0a056f1bb3bbdfda9948420864b900b8fb8a"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/FileTrimSheet.kt",
+      "sha256": "347232ba886feef4baeaa40c1806b2ae997c69d21ba833a6d9dbc69f39eebe34"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidAddButton.kt",
+      "sha256": "f8db90b61e3ef99b25b335937a881fe9c758fc56aa2e538ff62519ac85982463"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidBottomBar.kt",
+      "sha256": "898a41a20fbf308a675e922bff99dd52ebfd398eb43e52fd907c02d694081dee"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidBottomTabs.kt",
+      "sha256": "2ef84d8f3e56c123ac7c7e5cf0bb0461a2a8ffba4dc1b974ee422fbb07432b5f"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidDrag.kt",
+      "sha256": "42b295bdc0705e35f48308d972d6aee139ebb04286bf36e90169857ee99265be"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidGesture.kt",
+      "sha256": "4a3643b8d889b827b32ee57fe6bf038bbb20aaf086947462e1405d3980919b06"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/liquid/LiquidHighlight.kt",
+      "sha256": "a7b19d58f889223a42db94b4e9636e92e440e6f2f2e91492299426223d5000c8"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/notice/LocalSnackbar.kt",
+      "sha256": "cb8829cf5ac5e4e30010f464da719eacbdf836c51e57f5e4f591bcb0232edc5a"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/notice/NameConflictDialog.kt",
+      "sha256": "37de677b13926e6965eec83118e00b39fcf92b175981c6860c88b23c18133bc1"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/notice/NoticeMessage.kt",
+      "sha256": "02d54652ec04cfe69329035a024669b9c6546803d54511c0c01fea7d5cdb8dd6"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/notice/PairDialog.kt",
+      "sha256": "214c57def7ed52c1359e51255360cad805b316c7ab16ceebd9a1af7bb22c77cc"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/RenameDialog.kt",
+      "sha256": "62588aabdfed358a5f4a3abebeea9cf676a9b6c959415aa2d0c5b70916a03c93"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/SelectableFileList.kt",
+      "sha256": "d799e37dc58efe37f02e744aadc8c2e886092d0bb04527b679445943aba59bef"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/settings/AppearanceRows.kt",
+      "sha256": "e68f55efc380b085cec936ada3ed5f9ab7bd7567f6c55272d13546cf09da03b4"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/settings/BootstrapList.kt",
+      "sha256": "373e59737dc1a65909eacd8710c6ac4f252def1ef2261f367dd1a0abb1d12d03"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/settings/BrowserExtensionInstall.kt",
+      "sha256": "243d57f57c51876381d149e888c431dea1a98f4fe37c2567a3f743aa3f972321"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/settings/ClientProfileRow.kt",
+      "sha256": "41a656a8f632b616725df8b3fb7c68be50f1ad09cc19429f7c08ec8ececd53fb"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/settings/FileSettingRow.kt",
+      "sha256": "a7e97c69943ad25a2b3e86cc5326af51cad062b9d5445795acecf8018bd99dac"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/settings/HeaderInput.kt",
+      "sha256": "d7fc1e320a48ff754ec639d2263295102f1ccf5769ef1f32540ff7d3468f9e7a"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/settings/HeadersEditor.kt",
+      "sha256": "57dcf7f7e4f24e9c85dfc9cd498584d8d90792fcd2da78c53f55da917b37d4d9"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/settings/PathSettingRow.kt",
+      "sha256": "b48de24c288da4b20135394c9dfc341ca25f966c5ff6c73e0d720cf9abeb75bc"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/settings/PermissionRows.kt",
+      "sha256": "d3cd6c5f57656fdc0252c95fdceec5b3e8ef166b4b35ee11188f1ddc5a012e1b"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/settings/ReleaseInfoSheet.kt",
+      "sha256": "5e9f81238e7383c1e4120cdbabc27aff283d0b36d1085567eae6be31569151f7"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/settings/RuntimeRows.kt",
+      "sha256": "1c83e1650beb52c2658d9c66ce3b5be12266339caed8b819bd523fb694550ce1"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/settings/SettingsAnchor.kt",
+      "sha256": "e5e51401049bac6e1aa7df22bd400f0720a44eefa0db265269d92273c0a62f4e"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/settings/SettingsEditor.kt",
+      "sha256": "65b08698a73d66352d7aab99df2c10469cfbcd8d1ce223722050c7beac273da1"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/settings/SettingsRows.kt",
+      "sha256": "73ad75dc9fa941378f99d3f584c5326c249c79ca2400f7258ce25a2f5b99169d"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/settings/SettingsScaffold.kt",
+      "sha256": "4a02894cc94ae5c62191f7577425a6bbf647c098285f91cd9a03fa485693bb9d"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/settings/SettingsSearch.kt",
+      "sha256": "c519f6c0b6bd35eaf95e74bc4c7fbc83e8cfd7e79d009788f55635d661baebe9"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/settings/SiteSettingRows.kt",
+      "sha256": "400c55f175fe581ac77079f9c3dcfa64fb16f85372523335f81aa6889da2880a"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/settings/UpdateCard.kt",
+      "sha256": "35cb2aaa7aa84643c7327852f5ed5f2355401db02149f7183a8021c7ec676d82"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/SubworkerSlider.kt",
+      "sha256": "5c6bf6cbb7a5c0b1e894313fb5e02c96b4a618cecd4a284d53d34261b1de81f3"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/ChecksumSheet.kt",
+      "sha256": "d22b2c77a7f3ddcd920c67638778a204b6f6c938f12f5665bb581afb861d15c7"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/DeleteTasksDialog.kt",
+      "sha256": "27df61758d7b26a3ffafb48ebcc314b7184c969c0062a8ce60cecfdb6693efc1"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/SelectionState.kt",
+      "sha256": "8d71ae4e435851866ca59636e0608dbf217a856c426d35799c4c8a15aa05deb5"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/SortChipRow.kt",
+      "sha256": "ae0c6bdfd1543ffff637d68dbf58dd0eab1a5a531cab889d44fba81cee06c5b2"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/TaskActions.kt",
+      "sha256": "e9e7d135c60c7527757701d7767aa25ff53043b419bc62ced3d9c87a957f4c12"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/TaskCard.kt",
+      "sha256": "f19cfddc5f703d17dff4dbd974c55044893842560e32a6bd2ff21ec37288408c"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/TaskControls.kt",
+      "sha256": "ecb7bf275e78a212128dfae75b5be4939193dfdf20591c5ff8d9edd2e03a33d9"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/TaskListState.kt",
+      "sha256": "ea885a70e458c6b04556fce8a2c5f1de9478738f7d6b5f9789345619b09a0f27"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/TaskMenu.kt",
+      "sha256": "9cc2a76680ed36c9ebb23bed98712e4c391c9be45267ddebc7b77992632e69ed"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/TaskProgress.kt",
+      "sha256": "c86fb887323e3cda2031a3689948bfc6f410279897ec38eaf84d88bf6027ee90"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/TaskSelectionBar.kt",
+      "sha256": "05fc23f8967992c38761d528785148e89f0137ab8a4aa882922730ec61c87387"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/TaskStatusLine.kt",
+      "sha256": "637e1d424a9bead624c0659b47a45dc64e2fbe88c94e096a4540d9dfe22cbfee"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/TasksTopBar.kt",
+      "sha256": "d365947e07cf6c435c2ec1c9774980be84dfb109a09c415be026d1dd33772961"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/components/task/TaskViewModel.kt",
+      "sha256": "8e1c0aaf484c0a2e0a83b0cf5bad3a4a726719f7be8ed808ecc0a9f4b534aaf3"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/navigation/Navigation.kt",
+      "sha256": "160377ce499e10e88d3733050c4958c132c8bc77b1eea15e65ceb67edf35fc92"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/navigation/RetainedTab.kt",
+      "sha256": "2411d04e46228ca1776aebbc827924604a8ec7293f8c5b6228a80cfa23cc7493"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/navigation/SettingsNavHost.kt",
+      "sha256": "29e186dedb4d6587dc34fbb3b0dd970811edb377d8d9c5ccf8b349e80760799a"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/navigation/SharedTransition.kt",
+      "sha256": "c6069d32863a7251797e90e2401d10b46cd5b0440844104f6b3b1f47a5bfa3d2"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/navigation/TaskNavHost.kt",
+      "sha256": "010b2269746b99e4e35b145ad2a7bd2310585b08f3b4c7bae92e197356862aba"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/DraftEditPage.kt",
+      "sha256": "605818b62f109d3dbf6c2f7e27a089e64bda4755691da96532426469832b49b3"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/DraftPage.kt",
+      "sha256": "82a3ad50cdc0aade71ee64c3df20c7e991244fec95caacd8ad867fec32d0ecef"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/OobePage.kt",
+      "sha256": "8d5f56def3b8a2558ce796b28a1c1f39353aafd0a95d7c31232049d5d664c367"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/settings/AboutPage.kt",
+      "sha256": "2de896fa296bb6bb9577dce8ab05ee8a52cc0fccdfbb0897ade36a5cebba807b"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/settings/AppearancePage.kt",
+      "sha256": "96b9be977c113cc311a84b27f37a43dd7e3d4d50fb50f67a540e020a2cfe6ef7"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/settings/CategoryEditPage.kt",
+      "sha256": "dd375fed6fbf6244dbe339ca6572689f81c0c51a7afb2e2373d0e57971bca12a"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/settings/CategoryPage.kt",
+      "sha256": "13b18823089fa43a8c98ab3d00ac9b1621f8c024dcb899f80f9b30ea00803662"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/settings/CategoryViewModel.kt",
+      "sha256": "fa46cb6829ff8dcfa3db1c9f31db75a08a0704b871c7daa1a0042478da080a33"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/settings/ClientProfilePage.kt",
+      "sha256": "457ffa002f3d38bc071513a20f7958fb3718921ecfa7eb42ce1e1406785a2b27"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/settings/DownloadPage.kt",
+      "sha256": "fd464c8dd343f009d66387adcf47a47dca05a94af9e79eede7db649c457f8db8"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/settings/HeadersPresetEditPage.kt",
+      "sha256": "330ceefec7d3029d274a7a7bc9b5654b98ae11cc5125daf8a9a2ac801da319e3"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/settings/HeadersPresetsPage.kt",
+      "sha256": "c3f0c0ca586c5b7da786d4dc136e4280a6826a1cc14bfbf06650dafd6e426116"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/settings/IdentityPresetEditPage.kt",
+      "sha256": "d9a5f6250b562320a6f4a9edacb74b3092e772b97743b031a5e7f9ea4f26209b"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/settings/IdentityPresetsPage.kt",
+      "sha256": "8da314a632a7eee1daa46cf7c26d5e1c03e7d9a273229b565e1375659f139540"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/settings/IdentityViewModel.kt",
+      "sha256": "f948c5a07bdda243e62acd1af0190d84fe4bb85cec2edd0e3e46951e584facf3"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/settings/LicensesPage.kt",
+      "sha256": "b623d1b2017cb88fa55b92a916c158b8b287bbb71e1704b91e2b76da89017dc3"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/settings/NetworkPage.kt",
+      "sha256": "68d4497ca6fce542a0ba9c7986ab231f7c80913357fbf21f80638d15fee7b7b2"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/settings/PackInfoPage.kt",
+      "sha256": "f76df0ae23fee4b9eb54ba17268d6af53f6a4ee866f2b3439759f57c7b673b6d"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/settings/PackSettingsPage.kt",
+      "sha256": "b9371615eec3677801b477f8d9c529dfa9b193f030becdb64756bfa0fe3eda4e"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/settings/PermissionsPage.kt",
+      "sha256": "d3750e97bf11cbb6f33c8d894dcbcc618d83dfd4385a1c3ccfa99604dc280761"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/settings/ProxyPage.kt",
+      "sha256": "00e49be878f745bad28957e7f18e14acb18dbe05cc3cf67b2a20fbb30e41cc88"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/settings/RuntimesPage.kt",
+      "sha256": "00ffc9da14ea7b6e5ce3a293083d24f62ba7da74ecd8a01165a68d9575534c44"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/settings/ServicePage.kt",
+      "sha256": "1eacdf18189297d6af15e624aac73afe0929abb12b279ff3a842624be318f9c1"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/settings/SettingsHomePage.kt",
+      "sha256": "3ab16cbbc21faf6647a936886da9d0cd9d69f683545d83707516e9bfe67ba83a"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/settings/SettingsViewModel.kt",
+      "sha256": "0b49d9bc8b5b930d15c2f98ccdc196ff465a943c5062d4e5dd5c2f375c38f536"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/settings/UpdateViewModel.kt",
+      "sha256": "a10899bab27593b9d45f753504f82c5fa5c45274099b97222cdfeccb1be394a6"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/TaskDetailPage.kt",
+      "sha256": "2bb2c0b120cb10ad0c0d99ad2cabf7202bae0d1be424dcc2a6ba604aeb4708d0"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/TaskEditPage.kt",
+      "sha256": "38454767d3e41eb00bf3301896213e63cbc4c49cba9eda30f7c9592db762af96"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/TaskFilesPage.kt",
+      "sha256": "84d59785935d8a98e58a0e886bd8676914fe96f62ea9e6190d2eafa28ed3b46f"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/pages/TasksPage.kt",
+      "sha256": "2f717a300d344e378e4f4b56c654397210c20ace380cf3731fdd8523573c95ff"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/platform/FileOps.kt",
+      "sha256": "f0b607114ba27bf1234ff36daf014331170e85a1819e95f5aaa5b82b7f6f2846"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/platform/FolderPicker.kt",
+      "sha256": "81b8a310efc72d9e7ad0a3b11921ec521ccacdfae5c1bbb4e1eed9012437fe91"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/platform/Intents.kt",
+      "sha256": "b3403a8c9c580f71ad3564bd539d9110e46bfd96cd63c7ca850347253ae6bc55"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/platform/IntentUrls.kt",
+      "sha256": "a2cb7f44722d1bb600f36c03b71783e21271a444a0febcedffca9bf69a2a6d8c"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/platform/LanguagePreference.kt",
+      "sha256": "a13490ed021d4b72b402e5f26bb85cdcb53ec2295a56771da91cdce480c14297"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/platform/Permissions.kt",
+      "sha256": "eee7a86a04f8077b38f8866a1c31e0c2d40c48bb63fb86006e2e44f079eaaac4"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/platform/RecentsPreference.kt",
+      "sha256": "070c62c7cfac936a4f1729320d876d80b5d5c7af014c4710588f6d5a199a16f2"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/platform/Storage.kt",
+      "sha256": "ca62c027512d42d64b4f746a7b90e5dca442867d2a87f8c9a8f8f52b2bed6f1d"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/platform/ThemePreference.kt",
+      "sha256": "7ad3474de5816636f77743be168a6355bd33d36a1ea08d9eb6c283f8f5684ae5"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/theme/Theme.kt",
+      "sha256": "885dbef8a9a5ec76940afac5e5f55391b9f7b6458c8c09604dfae3e5c871c679"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/util/FileType.kt",
+      "sha256": "175b416d00f1d7cad687e4f0f8ff9ffb77861ddf58a78aaa2a066539a13e804c"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/util/Folders.kt",
+      "sha256": "c164a7073d2dbba8852bc01bdcd9bf852ce485d504fbd97115c679242e4c2459"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/util/Format.kt",
+      "sha256": "ef1485442f508e6a81dd8ec03cc58dd79fa3b8f4536eca09d574fcede486171e"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/ui/util/Lists.kt",
+      "sha256": "e6b7f0ca4cd6fda76c38c9784a5334c9debd59f4522368f3b476f2ca5ebe2b07"
+    },
+    {
+      "path": "android/app/src/main/java/com/xychr/ghostdownloader/WakeLinkActivity.kt",
+      "sha256": "0ebf034e8610d8b341dff6567a1e2946b0334d8ec64a69657edbd9b79bb279e6"
+    },
+    {
+      "path": "android/app/src/main/python/app/config/cfg.py",
+      "sha256": "19f09d4cf3432264adb933c33972047e39bf588309556822545c5864952c7ca5"
+    },
+    {
+      "path": "android/app/src/main/python/app/config/paths.py",
+      "sha256": "0bd2ad02c25761d46fef3ac7347ef78c9ff8aa917a1f10734be767d853947e60"
+    },
+    {
+      "path": "android/app/src/main/python/app/platform/file_association.py",
+      "sha256": "e13fd0c59793f5d1f6a8ae3444a55643b148d23106f7c78fe8d5e0d4bce14e35"
+    },
+    {
+      "path": "android/app/src/main/python/app/platform/file_watcher.py",
+      "sha256": "7d6f7716f3dc7357dc3cec315ce3dfa4e5e529ea6bf1ea5ea8b4b6fc6ac99a80"
+    },
+    {
+      "path": "android/app/src/main/python/bridge.py",
+      "sha256": "ee5b9edc267fb3778ee06a2a7db4cdd3c6c0e2f9b9f2adf17f040f0fe5b8343c"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_about.xml",
+      "sha256": "af17ea8c1a190e84f743c8db8c5b91e82d2d872133cc65e3ffa3ef6bb9d882d3"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_account_box.xml",
+      "sha256": "3ead11b82a2ad09450e1bc785079e1a11dcbb3642c1d2d253972ad3895499dba"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_add.xml",
+      "sha256": "800ee71bfe643b311f1b279a250afe97ce734e2c95fd9c568c06afdeff4d7421"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_arrow_back.xml",
+      "sha256": "f8207cc991b3c910d8df82ecb3b477728676a61c813ac9f5f734c4d96b47b1cb"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_arrow_drop_down.xml",
+      "sha256": "904b69a16da169b2050dc9ac5da456e4c916341aa985fd2efabffc2594f76438"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_arrow_upward.xml",
+      "sha256": "43ffd0c15db611868b1c845e4aa7e5a6a277e7802d3d547e140e989e5b61ef3f"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_cat_application.xml",
+      "sha256": "5b94af540cccbb2b1965a2b9391d2a9d0559bab907b5249ad189f9d6b2157532"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_cat_archive.xml",
+      "sha256": "593139fd1c012474dc93f331645111bc9eef642667f80c7a2e63b74dfe6c02f5"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_cat_book.xml",
+      "sha256": "fd102203c942b84fbaefb5a718d5e9699cc2cf7138f68e393e7c0c6c443f5773"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_cat_chat.xml",
+      "sha256": "38d94fa80e95878b45429d2f2a603e952ed85acd6a783824429a2ac469ad94c7"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_cat_code.xml",
+      "sha256": "67bffce34278c99541eb4d5ea4c9e9b7c11478325b52993d88bcc58ec4f27786"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_cat_dataset.xml",
+      "sha256": "a0fa48f501a25ef9efc0e982efc936227f7cbc27631af7c9603973e10d57da86"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_cat_document.xml",
+      "sha256": "e93317bf0f6d8cba5adb6a7add03259b21dff7ccb5ecf631bc0f1f865526f053"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_cat_game.xml",
+      "sha256": "295d9140ace74a9b4561b7dd59cc2124539faff9c0409a2d26b1a4ee5aa4b827"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_cat_link.xml",
+      "sha256": "6e90152c68b5a570600131a43a4216d2c04e4867fb04e4203e26cc361ece122d"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_cat_music.xml",
+      "sha256": "119557f1a523d084f1a2a122f0ff3d061ef3324bcf2d4c5ae341a9cd48b33785"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_cat_other.xml",
+      "sha256": "adaf4983eedf0a1dbb2aa5db2b50b906288e0525c4bfbca93a8b8985325c6bce"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_cat_photo.xml",
+      "sha256": "2d57c8bb2372de8ab6614a2723cdab992b2ef356672c9f123ea951b252fd6e07"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_cat_video.xml",
+      "sha256": "ed1dea6b3e2943e8b78a37ac092c5881bee40bf4fd1f54c7024b51a4aad9509e"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_check.xml",
+      "sha256": "64471999d9cc02e1ff041d8c35e11a44e8f1b9033af8f73587818c2f5697265a"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_chevron_right.xml",
+      "sha256": "1a9f02e076d0a13d07d9fde4078822e4aae9623aa0570689ace09d444900a1bb"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_close.xml",
+      "sha256": "c5b1ae904ddbb58c92df214b48bd50901ffd1e2d88564ef3cfc92e6cd22c672e"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_copy.xml",
+      "sha256": "309373251346c1347d223f68d7c398662fc93912fa5ea060764cd7fbfc49fd51"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_cut.xml",
+      "sha256": "befcff00633a9c5ee15cece4acfdacc91780c2423c7842f3135c0e19d1560d1b"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_delete.xml",
+      "sha256": "39fb70aaa4824b0b6de3239a36f684cb94c89a8047baebacda19651c0b5e3699"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_download.xml",
+      "sha256": "746e8dacfcba19366e0f034059607b4f39342ad177b35088ee825486c60b37e7"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_edit.xml",
+      "sha256": "632eea5f4db0a732d681e05b942fe14d0e5aefba6df58a1f53419074bcfbd013"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_file.xml",
+      "sha256": "adaf4983eedf0a1dbb2aa5db2b50b906288e0525c4bfbca93a8b8985325c6bce"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_filter_list.xml",
+      "sha256": "23033f70f8460f347fd73ae49012459428662d93bd5b486e2b405345cd4db2b9"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_fingerprint.xml",
+      "sha256": "e3d9a15063c6b670235589b14af8a720c5be61c1827c0d11bce603a64e39370e"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_folder.xml",
+      "sha256": "887c3091f6672965062860daba88707a0356aa200b71df8dd1f1781600aa85da"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_folder_off.xml",
+      "sha256": "9df28a3e2fe84164f1cef4fdd859cab6976daa6c37925baa09d4c5754250ba46"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_folder_open.xml",
+      "sha256": "0b7b777c1acbb9ee2ac8c68386b0fab7485a7551db2e483e4770bf44be4a8969"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_home.xml",
+      "sha256": "ce031774508fdb0710f368f1b040a63da77a6dd63a9dba6d7ac3b3afe21bdb98"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_home_filled.xml",
+      "sha256": "ce888a786e3376841d34cecf72043daa046fbffe8207f865bad703beab824743"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_inbox.xml",
+      "sha256": "28a7798aea5a36324696fff9420fa95a22e5ce0a239f71a7640f66ca9fbbceaf"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_info.xml",
+      "sha256": "af17ea8c1a190e84f743c8db8c5b91e82d2d872133cc65e3ffa3ef6bb9d882d3"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_language.xml",
+      "sha256": "644beb864895672942947b174206a2f1c31829da319e7b754547037020afa3d3"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_more_vert.xml",
+      "sha256": "fc8450ff0fab05a0dffaf5ecea3a78a7836b2c0431d67a0364ae64d2c55c093d"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_network.xml",
+      "sha256": "644beb864895672942947b174206a2f1c31829da319e7b754547037020afa3d3"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_notification_download.xml",
+      "sha256": "f114f25f21daec24fff8515ffab14451a0c31e88098f528bc0c7512b9c8aaccb"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_open_in_new.xml",
+      "sha256": "f796ace0d6e7b4fb150967425abf6372c0e6c82bd14051bcc49fd711b1647554"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_packs.xml",
+      "sha256": "e0f20d6ad203237d9b669891a673cd4f598fa97b0adde25f1c82919cb63fe687"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_paste.xml",
+      "sha256": "31fa0ec98d1590b9438aa1a3472dd5bdb8d7849a03222af166986d90504b8a21"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_pause.xml",
+      "sha256": "6c027b72060a3fb3a3c5ce93d978a077da700eadbd5dd0e39175f7884b77010a"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_permissions.xml",
+      "sha256": "962550e7d976d64087f68430a230d1758b74adb97d303f78bfedfb73077b8e8a"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_play.xml",
+      "sha256": "3bf107dd13113a0c04a204a8138a1cdf61f991cd250bc0c91f2bc8b2de30c20e"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_refresh.xml",
+      "sha256": "90c4c23a9aa61c70c9502a8685043c103b91fe010e2ce841e7126e470c511ec2"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_restore.xml",
+      "sha256": "47f21c228445b16a4e441d071ed45c8f088fa59fbd691cce78c9ba261f038744"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_runtimes.xml",
+      "sha256": "d85b6a99372ca936bcb471d49f69789eaa125ca6174e6f9926ffb62beecf92db"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_schedule.xml",
+      "sha256": "9aa00b4622dacffdcb61246b98d86e2d5a81ff1b7746c090e351387d43c78e9d"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_search.xml",
+      "sha256": "5a590430e0b3586e080cd55a613065a5f08257a271dba0bbe7ba6d549d85ee5a"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_service.xml",
+      "sha256": "453c67529380a50cec634cd1823e377f755f5a23ac97dab5a53fe1abf1050447"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_settings.xml",
+      "sha256": "2c8fb435c15326b40245d2d1fa4b19866b12e8e9cb2e4e6544f427db0e371641"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_settings_filled.xml",
+      "sha256": "593ecb203a98539b5bc1fad2b7732d3de7c616d2c91b1b17d37546ab4118dcda"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_share.xml",
+      "sha256": "2d653aa7d65436fa8c16302f77bc799e1597d6d02860f2ad6dd0978658fdd1c5"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_sort.xml",
+      "sha256": "fd6c70ae11f99374a9a9cce931bae15ae242d50f39d74d64711e71b26e55df68"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/splash_ghost_icon.xml",
+      "sha256": "f786ee15a666b5552c8897a2efccc65ff72afe862d7932f4866e29e2a98586b2"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-anydpi/ic_launcher.xml",
+      "sha256": "6209f466e8799f962ee962474b5c698c5fe02f596a7b4ae97445be5c93c1e98f"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-anydpi/ic_launcher_round.xml",
+      "sha256": "6209f466e8799f962ee962474b5c698c5fe02f596a7b4ae97445be5c93c1e98f"
+    },
+    {
+      "path": "android/app/src/main/res/values/colors_splash.xml",
+      "sha256": "13a76f71c1cf4634f996f5e48bccc8143d2482c36852fa83662699cd84114131"
+    },
+    {
+      "path": "android/app/src/main/res/values/strings.xml",
+      "sha256": "3f08c6da2d8e596a8e5b57242f4a7272e3192e51779521eba20dd87b4079da19"
+    },
+    {
+      "path": "android/app/src/main/res/values/strings_engine.xml",
+      "sha256": "d0ca586e1d7787a4323dbadd1de621eab2239bcc445e570d09d133622e0df014"
+    },
+    {
+      "path": "android/app/src/main/res/values/strings_identity.xml",
+      "sha256": "cd3317749c1d0acb9e37b41555ed979c22f829ce32b099973760327f7164d2dd"
+    },
+    {
+      "path": "android/app/src/main/res/values/strings_settings.xml",
+      "sha256": "6389b70c2cfcf85924d78faf65f16ed4b6fb90fa0b9ceec7bed560fe531fa6ab"
+    },
+    {
+      "path": "android/app/src/main/res/values/strings_settings_edit.xml",
+      "sha256": "c9feaf8be40b8a6fa858f6d416d7e9104cdc1d308c6ecfa1f7d949b2681f96e4"
+    },
+    {
+      "path": "android/app/src/main/res/values/strings_settings_flow.xml",
+      "sha256": "24a4491b1aa091f3a3c88dcd4cee1c2182d10c73cd13025819fe4b94443292d3"
+    },
+    {
+      "path": "android/app/src/main/res/values/strings_task_bar.xml",
+      "sha256": "cb84c3476aae66e0746b9e915c581d52cfb4cae49c74c65ffac0d2394bb02988"
+    },
+    {
+      "path": "android/app/src/main/res/values/strings_tasks.xml",
+      "sha256": "c1383a2b2ce8be0d396ea4e87e40e4b42e46a2d8c23e2c5e139eaa52e9cb185b"
+    },
+    {
+      "path": "android/app/src/main/res/values/themes.xml",
+      "sha256": "64a1028563db9a44619f59df571c5dc4a740257bb5d402e61b7137873aaeacb6"
+    },
+    {
+      "path": "android/app/src/main/res/values-ar-rSA/strings.xml",
+      "sha256": "940115da074981c57222b220e83d698402f9a094a67265729651ea5ceff16949"
+    },
+    {
+      "path": "android/app/src/main/res/values-ar-rSA/strings_engine.xml",
+      "sha256": "d40074d6dd641a892598165f9f1bfe5ea78a4cad348c0a20048421b9728ebb44"
+    },
+    {
+      "path": "android/app/src/main/res/values-ar-rSA/strings_fallback.xml",
+      "sha256": "e281ec467962f20057c9eb4f9a83586bff68393d4410faeb92fce9e73328d2e9"
+    },
+    {
+      "path": "android/app/src/main/res/values-ar-rSA/strings_identity.xml",
+      "sha256": "6429c390f4bad25a1660fcd9e73ce5a17840b1a2d0de379f16e10ad0846968bb"
+    },
+    {
+      "path": "android/app/src/main/res/values-ar-rSA/strings_settings.xml",
+      "sha256": "c86eec64c990752801bab2b30919276f8443ab7219ea3debcaf1cfc571b3842e"
+    },
+    {
+      "path": "android/app/src/main/res/values-ar-rSA/strings_settings_edit.xml",
+      "sha256": "37c24f9a0dfcb2e91edee3ac2b8fba04664ab36faf3c6308e82576683708dcec"
+    },
+    {
+      "path": "android/app/src/main/res/values-ar-rSA/strings_settings_flow.xml",
+      "sha256": "4b412aa1d5a3051181c37422e4287559df06fad736c7ce310da4b33405eb90cf"
+    },
+    {
+      "path": "android/app/src/main/res/values-ar-rSA/strings_task_bar.xml",
+      "sha256": "4506fd63a90217893e60b3e6c7610786dd6c8e90f037bf1dd59a8b339dd74669"
+    },
+    {
+      "path": "android/app/src/main/res/values-ar-rSA/strings_tasks.xml",
+      "sha256": "336b029f5bef9a4e66315da1ffb64009177a97ea14bb780a15b50bbe93490b60"
+    },
+    {
+      "path": "android/app/src/main/res/values-de-rDE/strings.xml",
+      "sha256": "d98d891ae6eea7bae8985ded3910ac74daeea7a6689a4944ce81f5d97d5e585b"
+    },
+    {
+      "path": "android/app/src/main/res/values-de-rDE/strings_engine.xml",
+      "sha256": "b12d8c557cef013040815a7fd8ac01cd03df30dcb2991b7ad125cd90feedcd9d"
+    },
+    {
+      "path": "android/app/src/main/res/values-de-rDE/strings_fallback.xml",
+      "sha256": "ae1567948f6d6681300211857732e41fa0c56410c123e8144b6495ab25d6c951"
+    },
+    {
+      "path": "android/app/src/main/res/values-de-rDE/strings_identity.xml",
+      "sha256": "8974acbc4de827f72b9b26ba51fe0d4e3f18b6c2dab2f0fce551b50f8c5fd901"
+    },
+    {
+      "path": "android/app/src/main/res/values-de-rDE/strings_settings.xml",
+      "sha256": "b1e72cbf467d46a16d5d1cb777bc40695e9e0759fa590995b995d0d7452c7edf"
+    },
+    {
+      "path": "android/app/src/main/res/values-de-rDE/strings_settings_edit.xml",
+      "sha256": "5e4fc222d8b7b61b09f1c17faa30eebb4934486f1db291312dee040cad799867"
+    },
+    {
+      "path": "android/app/src/main/res/values-de-rDE/strings_settings_flow.xml",
+      "sha256": "adf22c3bdb700c0269e45012b961392c6afd7e81c95ed011842c540cc4586d36"
+    },
+    {
+      "path": "android/app/src/main/res/values-de-rDE/strings_task_bar.xml",
+      "sha256": "d1775793e98e714934b98f8dc3e5b82a3bcc528ac7d548384daf082ea425835d"
+    },
+    {
+      "path": "android/app/src/main/res/values-de-rDE/strings_tasks.xml",
+      "sha256": "2372fc1abb9266aec4c7917a45de047efd62adb8833128855178c616ea3ad92b"
+    },
+    {
+      "path": "android/app/src/main/res/values-en/strings.xml",
+      "sha256": "73eddfdadd8a7e4ad460a64d572e6217bcdbab4e05e3388d666a5d44d70709c5"
+    },
+    {
+      "path": "android/app/src/main/res/values-en/strings_engine.xml",
+      "sha256": "d3f6e555abdab602c05eded80cb3fd678e148ad5385ae50d6a4beeda17842de0"
+    },
+    {
+      "path": "android/app/src/main/res/values-en/strings_identity.xml",
+      "sha256": "7cb1e08e3319165cadc7fec0de45f357510dbf924b5de380b7e8be03f33b4e75"
+    },
+    {
+      "path": "android/app/src/main/res/values-en/strings_settings.xml",
+      "sha256": "c1c3988e0bd38d464574ea244c6f24a07b6034ec13d130f08136fa902e460d69"
+    },
+    {
+      "path": "android/app/src/main/res/values-en/strings_settings_edit.xml",
+      "sha256": "31929b15b40ac2c2a5d3bd310f23a0d421f9988305595467583f09833a1d3722"
+    },
+    {
+      "path": "android/app/src/main/res/values-en/strings_settings_flow.xml",
+      "sha256": "256f9bbcc6650dcc056b5fc5de238779700c5eef25c0cd96a36c652cb903f6e4"
+    },
+    {
+      "path": "android/app/src/main/res/values-en/strings_task_bar.xml",
+      "sha256": "0b1f432f7b0a474022ffba4b60f7f5971b925fd7663ceee28358f0d53c0b6b09"
+    },
+    {
+      "path": "android/app/src/main/res/values-en/strings_tasks.xml",
+      "sha256": "9749b34752098af974bb1cc16c1d6179e97e732a7d5e40fcc8a6bda840250c17"
+    },
+    {
+      "path": "android/app/src/main/res/values-es/strings.xml",
+      "sha256": "9c6d49e71c6b97df6341e7d4a6f41c16a995b732865e957b63109c4c823e6eea"
+    },
+    {
+      "path": "android/app/src/main/res/values-es/strings_engine.xml",
+      "sha256": "c89ca6dffb8451d6745d55105d176b40b675edaf08f99e8d903c0d862b650efb"
+    },
+    {
+      "path": "android/app/src/main/res/values-es/strings_fallback.xml",
+      "sha256": "57dee77e8899046bd9e60ae88cb3685415293e94f637cf2e8d127ad326247ad4"
+    },
+    {
+      "path": "android/app/src/main/res/values-es/strings_identity.xml",
+      "sha256": "4f126192922165f282689c9aff6fa8c7f2d4f8548c5fa717dc8687418e24b4c4"
+    },
+    {
+      "path": "android/app/src/main/res/values-es/strings_settings.xml",
+      "sha256": "7e082810319b1787b945a1f07bddd996dc8ad13edbcd7afeecb6b5a3aee84d2e"
+    },
+    {
+      "path": "android/app/src/main/res/values-es/strings_settings_edit.xml",
+      "sha256": "a153fd1414cea8faa8baa9484df482302306c5d158395e00c4650baa7ab0ae35"
+    },
+    {
+      "path": "android/app/src/main/res/values-es/strings_settings_flow.xml",
+      "sha256": "99bab01c485d6551301fe3724cfde82fdc891e378c1766ef35c42be853635b91"
+    },
+    {
+      "path": "android/app/src/main/res/values-es/strings_task_bar.xml",
+      "sha256": "3475e94b1b08de48baaf24e78de702d5dde44f106218abae891405f51e24c522"
+    },
+    {
+      "path": "android/app/src/main/res/values-es/strings_tasks.xml",
+      "sha256": "9e5cb21a245acf3259fdda96d6484ca7dc8a2059f2cf9bd341c280af315171ac"
+    },
+    {
+      "path": "android/app/src/main/res/values-fr-rFR/strings.xml",
+      "sha256": "2748ae4548cb93253b34d77f52c8a4490f78f36f8e12d87741542c7b823fe422"
+    },
+    {
+      "path": "android/app/src/main/res/values-fr-rFR/strings_engine.xml",
+      "sha256": "be9f945c87893bbd46c18e00b20ebb292527b4af80fce25acfb1d0edfd40942a"
+    },
+    {
+      "path": "android/app/src/main/res/values-fr-rFR/strings_fallback.xml",
+      "sha256": "ae1567948f6d6681300211857732e41fa0c56410c123e8144b6495ab25d6c951"
+    },
+    {
+      "path": "android/app/src/main/res/values-fr-rFR/strings_identity.xml",
+      "sha256": "ebd0a2baa26205a828f25372d886890c5df28002badb437cd7ec314ccd1f4156"
+    },
+    {
+      "path": "android/app/src/main/res/values-fr-rFR/strings_settings.xml",
+      "sha256": "0c5225233f9380f45367426f29a7fae64fdea9d2a75aa79a56904d8660face6d"
+    },
+    {
+      "path": "android/app/src/main/res/values-fr-rFR/strings_settings_edit.xml",
+      "sha256": "5e9ae379ab0d469fcd982bf634d86367ef113efdbf6869e2fee5e6472a9252b2"
+    },
+    {
+      "path": "android/app/src/main/res/values-fr-rFR/strings_settings_flow.xml",
+      "sha256": "753234683aded3b777a608e43b3460ae2c5b89815e99019eec931da7b07b272c"
+    },
+    {
+      "path": "android/app/src/main/res/values-fr-rFR/strings_task_bar.xml",
+      "sha256": "8266d334dc16b04116e406107ba03ce958fefc8e5a5fc0f124210e37af267b93"
+    },
+    {
+      "path": "android/app/src/main/res/values-fr-rFR/strings_tasks.xml",
+      "sha256": "30b6e73ea9a5b84a04aab67bb3250fcd3bf2f109ea5d076b4c936d5b22dbe09b"
+    },
+    {
+      "path": "android/app/src/main/res/values-in-rID/strings.xml",
+      "sha256": "ed2eb39907d8d1fcd81cbff1742df21313a01a384633c24bc0a05dc4a476e423"
+    },
+    {
+      "path": "android/app/src/main/res/values-in-rID/strings_engine.xml",
+      "sha256": "117764a4a0b28d4c75aa40b576cf6d56dcad95229fafd3ab87555fb64e8af6a9"
+    },
+    {
+      "path": "android/app/src/main/res/values-in-rID/strings_fallback.xml",
+      "sha256": "0ed6329fae55e6aead66990fc099113263c3daf724a4a8ed50da492d48a6a448"
+    },
+    {
+      "path": "android/app/src/main/res/values-in-rID/strings_identity.xml",
+      "sha256": "c7affc417c5aa821bc08a793cea32b2b6cb8de61f1ebe6d630056761c4deec53"
+    },
+    {
+      "path": "android/app/src/main/res/values-in-rID/strings_settings.xml",
+      "sha256": "35ea1180b9dfc18bf2eced1744f9b18f354a97cab68e7dc9946f0223df550621"
+    },
+    {
+      "path": "android/app/src/main/res/values-in-rID/strings_settings_edit.xml",
+      "sha256": "1c826da8db216efcba4a3cbf3646fb34b83079b88b3f63ebe14ef01b5d7e1dfb"
+    },
+    {
+      "path": "android/app/src/main/res/values-in-rID/strings_settings_flow.xml",
+      "sha256": "f13dd027a238741577f2d371fe5272a7471db6503af3929e3a352755c9b9d62a"
+    },
+    {
+      "path": "android/app/src/main/res/values-in-rID/strings_task_bar.xml",
+      "sha256": "aaf61c3bb26130a9a8dcb379a141d5d95a7dbe3e29962bee89720698bb5126a5"
+    },
+    {
+      "path": "android/app/src/main/res/values-in-rID/strings_tasks.xml",
+      "sha256": "939f98f347c8c7f52749056a8d5f996033aafca70427c92f89344da7aec31c30"
+    },
+    {
+      "path": "android/app/src/main/res/values-it-rIT/strings.xml",
+      "sha256": "ec848a981268a0cd0bb2e9ffc79f75581904650fd71c08e1438cd8f674f3746e"
+    },
+    {
+      "path": "android/app/src/main/res/values-it-rIT/strings_engine.xml",
+      "sha256": "763f70a737b728bb5b5f00427f8007d2ae1d202a3fdda69d75f2121ef7bc6f6c"
+    },
+    {
+      "path": "android/app/src/main/res/values-it-rIT/strings_fallback.xml",
+      "sha256": "86287b0ca96e341953d87f2e14e4c876f6ee009c07b1a67cdc1704070dfb59b1"
+    },
+    {
+      "path": "android/app/src/main/res/values-it-rIT/strings_identity.xml",
+      "sha256": "737495eb2c8f5b40b73f3eb23b3dcc1049dc25b222bb15e3859bb030a67eccc1"
+    },
+    {
+      "path": "android/app/src/main/res/values-it-rIT/strings_settings.xml",
+      "sha256": "88a3d2d03677339ea39de0724125a5e3a53e4b2ba68b6240138d5705e899c2e0"
+    },
+    {
+      "path": "android/app/src/main/res/values-it-rIT/strings_settings_edit.xml",
+      "sha256": "49d5b7ea49faddcd621ab72c6f6508a211236a92db9224b8014db4675fa42949"
+    },
+    {
+      "path": "android/app/src/main/res/values-it-rIT/strings_settings_flow.xml",
+      "sha256": "d96f07db349c00154260d1c640c4834418286b0fe32575055c0db1981aea8092"
+    },
+    {
+      "path": "android/app/src/main/res/values-it-rIT/strings_task_bar.xml",
+      "sha256": "ba4c5d65bd49acb89f75fb015b7ed04401a2836758cd8ad682fe6a2a5cd2278c"
+    },
+    {
+      "path": "android/app/src/main/res/values-it-rIT/strings_tasks.xml",
+      "sha256": "2b2e8f556908a431a67c10fff8d1a4116ca371fea8ce7d92e8db111f1e7422d1"
+    },
+    {
+      "path": "android/app/src/main/res/values-ja/strings.xml",
+      "sha256": "649a8afc96c58259e161183569ce7eed5a1e8a12acd1ea5d39b39a6d495550c8"
+    },
+    {
+      "path": "android/app/src/main/res/values-ja/strings_engine.xml",
+      "sha256": "3f13df5b0d71192dba9a5855ef29e32ed338a184abb270e06cfffe4c537a20ef"
+    },
+    {
+      "path": "android/app/src/main/res/values-ja/strings_fallback.xml",
+      "sha256": "ae1567948f6d6681300211857732e41fa0c56410c123e8144b6495ab25d6c951"
+    },
+    {
+      "path": "android/app/src/main/res/values-ja/strings_identity.xml",
+      "sha256": "d644163709ed2c316adcb8d725ad90857643d6635b277a320b4c059db796f43c"
+    },
+    {
+      "path": "android/app/src/main/res/values-ja/strings_settings.xml",
+      "sha256": "d0a680fcbf1a7325bcc09af2da14f12a2879e7b1afbd147b426de2f46a1d7e5d"
+    },
+    {
+      "path": "android/app/src/main/res/values-ja/strings_settings_edit.xml",
+      "sha256": "7382d7bb5029b032f7699c985ed5a0d41fbab6e2068384d578ceb90500e20b99"
+    },
+    {
+      "path": "android/app/src/main/res/values-ja/strings_settings_flow.xml",
+      "sha256": "6b193e254687a368a900872a1178f309600824da81719e85ce80892c4a4db847"
+    },
+    {
+      "path": "android/app/src/main/res/values-ja/strings_task_bar.xml",
+      "sha256": "33945989ba0a00b5b963f466ad86b3a1fe8314ba96104fc7b0523f8fec2266d6"
+    },
+    {
+      "path": "android/app/src/main/res/values-ja/strings_tasks.xml",
+      "sha256": "f094b95f2ef0ec706b3d7aa38b54ed23bf4f6000935db3ff908622c78d2871cd"
+    },
+    {
+      "path": "android/app/src/main/res/values-ko-rKR/strings.xml",
+      "sha256": "f275478d0f6b615bd60edd159482271406a8287361833784f6f28391f8d40c71"
+    },
+    {
+      "path": "android/app/src/main/res/values-ko-rKR/strings_engine.xml",
+      "sha256": "8759707e4610b6a86152001560d3e5f6edd9d94ec4ff97a5668e46fee95350a6"
+    },
+    {
+      "path": "android/app/src/main/res/values-ko-rKR/strings_fallback.xml",
+      "sha256": "ae1567948f6d6681300211857732e41fa0c56410c123e8144b6495ab25d6c951"
+    },
+    {
+      "path": "android/app/src/main/res/values-ko-rKR/strings_identity.xml",
+      "sha256": "91d1c0edc914ba8f44ddb95d603567275f39d1f0b2391bb5deaaf7d3f8d08b89"
+    },
+    {
+      "path": "android/app/src/main/res/values-ko-rKR/strings_settings.xml",
+      "sha256": "1987e2928f2503a18395138702dd20a9770dd03aba35d42e364648d5ea13201d"
+    },
+    {
+      "path": "android/app/src/main/res/values-ko-rKR/strings_settings_edit.xml",
+      "sha256": "0266988a026c0eb29968df1690cffa0a54eae340df2e983a2fe9fc57e3376df1"
+    },
+    {
+      "path": "android/app/src/main/res/values-ko-rKR/strings_settings_flow.xml",
+      "sha256": "cb822f2f422f64032fad2c549a579abcb5ded5c7dfeec4f6891efbb2ad8042c6"
+    },
+    {
+      "path": "android/app/src/main/res/values-ko-rKR/strings_task_bar.xml",
+      "sha256": "78bb789f554f778c9060e504119fb52fb465148bad1c8a65734cbeb5d7e2d2d7"
+    },
+    {
+      "path": "android/app/src/main/res/values-ko-rKR/strings_tasks.xml",
+      "sha256": "a209b667a02d2344742e45a71c5a1de4490ad2311ce1c9e1603f00f43b269975"
+    },
+    {
+      "path": "android/app/src/main/res/values-ms-rMY/strings.xml",
+      "sha256": "8fdd489407c08ae2f93c4cddafbead7038908ec30c1d7dca4483e0f6703c0426"
+    },
+    {
+      "path": "android/app/src/main/res/values-ms-rMY/strings_engine.xml",
+      "sha256": "7c8a4c2ea68353f8d08a2d9998f95753943a658e84c9893e4ce3b28876be1211"
+    },
+    {
+      "path": "android/app/src/main/res/values-ms-rMY/strings_fallback.xml",
+      "sha256": "0cf87da0f524667f91b4f278522f0958f52353d185a93512203dcfef9af2e798"
+    },
+    {
+      "path": "android/app/src/main/res/values-ms-rMY/strings_identity.xml",
+      "sha256": "0ac18be6c1ccc977ccaaddeedb2068197d3a1f50af4c1fac39a3c5906da64951"
+    },
+    {
+      "path": "android/app/src/main/res/values-ms-rMY/strings_settings.xml",
+      "sha256": "8fdd489407c08ae2f93c4cddafbead7038908ec30c1d7dca4483e0f6703c0426"
+    },
+    {
+      "path": "android/app/src/main/res/values-ms-rMY/strings_settings_edit.xml",
+      "sha256": "8fdd489407c08ae2f93c4cddafbead7038908ec30c1d7dca4483e0f6703c0426"
+    },
+    {
+      "path": "android/app/src/main/res/values-ms-rMY/strings_settings_flow.xml",
+      "sha256": "8fdd489407c08ae2f93c4cddafbead7038908ec30c1d7dca4483e0f6703c0426"
+    },
+    {
+      "path": "android/app/src/main/res/values-ms-rMY/strings_task_bar.xml",
+      "sha256": "8fdd489407c08ae2f93c4cddafbead7038908ec30c1d7dca4483e0f6703c0426"
+    },
+    {
+      "path": "android/app/src/main/res/values-ms-rMY/strings_tasks.xml",
+      "sha256": "8fdd489407c08ae2f93c4cddafbead7038908ec30c1d7dca4483e0f6703c0426"
+    },
+    {
+      "path": "android/app/src/main/res/values-night/colors_splash.xml",
+      "sha256": "e6b43d6271d6bd4e684f310676b3104ead8358b1d779e82effea174bb293e56c"
+    },
+    {
+      "path": "android/app/src/main/res/values-night/themes.xml",
+      "sha256": "97701050f9303bd8ec68661ecb7decc97e7d4c7fba05a2f2a4f411f0f8193658"
+    },
+    {
+      "path": "android/app/src/main/res/values-night-v31/colors_splash.xml",
+      "sha256": "ef5c390a1cf5b1248b4b3099b4fbc6757661691fcd96b358a97772bce5674249"
+    },
+    {
+      "path": "android/app/src/main/res/values-pt-rBR/strings.xml",
+      "sha256": "f56349bce3aa0431eb5ac172a4257b2509cfe05d59ab3e638989252db5782bb0"
+    },
+    {
+      "path": "android/app/src/main/res/values-pt-rBR/strings_engine.xml",
+      "sha256": "b7560ced93e37b7ccb477b1c71e94e49122cc8bedaad0b4c839ad13a1bcc15c2"
+    },
+    {
+      "path": "android/app/src/main/res/values-pt-rBR/strings_fallback.xml",
+      "sha256": "5f697570048c7e718751fc4bd5473c9f9a9435755dc42aa1126f61bf86bb5105"
+    },
+    {
+      "path": "android/app/src/main/res/values-pt-rBR/strings_identity.xml",
+      "sha256": "a81b4246b8d29bee38d822e2a6adc8456cf6c00bf5d9fc89ae75dbaefdb5109e"
+    },
+    {
+      "path": "android/app/src/main/res/values-pt-rBR/strings_settings.xml",
+      "sha256": "61287b022421ae808c3c4f98e435782f1e5256dadd6a00be1739c9f387b4cdb8"
+    },
+    {
+      "path": "android/app/src/main/res/values-pt-rBR/strings_settings_edit.xml",
+      "sha256": "7b4dcb9f9febfe363dfb079bebc4167acdb7ae30faf91ff6237d7f56814a4944"
+    },
+    {
+      "path": "android/app/src/main/res/values-pt-rBR/strings_settings_flow.xml",
+      "sha256": "459898d00796fc60f8ffd11bd4e66aecbf6be81bfc0bae501c840ddcd8dc7d00"
+    },
+    {
+      "path": "android/app/src/main/res/values-pt-rBR/strings_task_bar.xml",
+      "sha256": "99623a0353b661827bb7107f16b00478abfaeed43852103f1c5da09147227f83"
+    },
+    {
+      "path": "android/app/src/main/res/values-pt-rBR/strings_tasks.xml",
+      "sha256": "f26c26ef13fcab165e456e2612ab533a0e376844b2f81a73ede5c6496732beeb"
+    },
+    {
+      "path": "android/app/src/main/res/values-ru/strings.xml",
+      "sha256": "3d1558232725aea46d7c733cffcee629965b4109d8ee5357fc5567739270d953"
+    },
+    {
+      "path": "android/app/src/main/res/values-ru/strings_engine.xml",
+      "sha256": "7590a7782b1e9b5f667ae82f26f0903ad5259097527c886d2256026db2a22811"
+    },
+    {
+      "path": "android/app/src/main/res/values-ru/strings_fallback.xml",
+      "sha256": "ae1567948f6d6681300211857732e41fa0c56410c123e8144b6495ab25d6c951"
+    },
+    {
+      "path": "android/app/src/main/res/values-ru/strings_identity.xml",
+      "sha256": "772c6a5d78176fc51a7c967cea0fd196e1724c3594072cb1fdacda8a7488701e"
+    },
+    {
+      "path": "android/app/src/main/res/values-ru/strings_settings.xml",
+      "sha256": "f39e89bb8f2db4c849abe028dce8697f6e3707e37961bc1aebc25f5aeb3d88ef"
+    },
+    {
+      "path": "android/app/src/main/res/values-ru/strings_settings_edit.xml",
+      "sha256": "dc22e1129b4eaaedaacd67bc00f4b96eece1e412678d1521397689e059191ce3"
+    },
+    {
+      "path": "android/app/src/main/res/values-ru/strings_settings_flow.xml",
+      "sha256": "624d56cf4356e0e5e76753a02c2ca410a7b00fd746d1e02e67d3cc51c83bcc57"
+    },
+    {
+      "path": "android/app/src/main/res/values-ru/strings_task_bar.xml",
+      "sha256": "68084fadca6a92b93f9e349cb21ff8d8f0a22163ac9a9526297bbea7605bb6e0"
+    },
+    {
+      "path": "android/app/src/main/res/values-ru/strings_tasks.xml",
+      "sha256": "fba4f656bd97bff7e511b3e347ea8c5a48ab53e575c76d80af3c86524d4ec9d0"
+    },
+    {
+      "path": "android/app/src/main/res/values-tr-rTR/strings.xml",
+      "sha256": "8fdd489407c08ae2f93c4cddafbead7038908ec30c1d7dca4483e0f6703c0426"
+    },
+    {
+      "path": "android/app/src/main/res/values-tr-rTR/strings_engine.xml",
+      "sha256": "6296471336ecbb3360240bd7b30a0953af4cf49712fd5d6389dd2ccc4f7a5e75"
+    },
+    {
+      "path": "android/app/src/main/res/values-tr-rTR/strings_fallback.xml",
+      "sha256": "0cf87da0f524667f91b4f278522f0958f52353d185a93512203dcfef9af2e798"
+    },
+    {
+      "path": "android/app/src/main/res/values-tr-rTR/strings_identity.xml",
+      "sha256": "0ac18be6c1ccc977ccaaddeedb2068197d3a1f50af4c1fac39a3c5906da64951"
+    },
+    {
+      "path": "android/app/src/main/res/values-tr-rTR/strings_settings.xml",
+      "sha256": "8fdd489407c08ae2f93c4cddafbead7038908ec30c1d7dca4483e0f6703c0426"
+    },
+    {
+      "path": "android/app/src/main/res/values-tr-rTR/strings_settings_edit.xml",
+      "sha256": "8fdd489407c08ae2f93c4cddafbead7038908ec30c1d7dca4483e0f6703c0426"
+    },
+    {
+      "path": "android/app/src/main/res/values-tr-rTR/strings_settings_flow.xml",
+      "sha256": "8fdd489407c08ae2f93c4cddafbead7038908ec30c1d7dca4483e0f6703c0426"
+    },
+    {
+      "path": "android/app/src/main/res/values-tr-rTR/strings_task_bar.xml",
+      "sha256": "8fdd489407c08ae2f93c4cddafbead7038908ec30c1d7dca4483e0f6703c0426"
+    },
+    {
+      "path": "android/app/src/main/res/values-tr-rTR/strings_tasks.xml",
+      "sha256": "8fdd489407c08ae2f93c4cddafbead7038908ec30c1d7dca4483e0f6703c0426"
+    },
+    {
+      "path": "android/app/src/main/res/values-v31/colors_splash.xml",
+      "sha256": "18b1a2c70a04935da502ae7d3e1c25048e767cbfe4e61203c022477e362cf3f3"
+    },
+    {
+      "path": "android/app/src/main/res/values-vi-rVN/strings.xml",
+      "sha256": "75e5aece2b409f6af5de19ccd846d7e61f27d8c5d777c239a480f761512333c7"
+    },
+    {
+      "path": "android/app/src/main/res/values-vi-rVN/strings_engine.xml",
+      "sha256": "cc154fbc1f938020c05101dd738ff84dce1538c0d6f52e0432a71c90d4fe05ba"
+    },
+    {
+      "path": "android/app/src/main/res/values-vi-rVN/strings_fallback.xml",
+      "sha256": "5f697570048c7e718751fc4bd5473c9f9a9435755dc42aa1126f61bf86bb5105"
+    },
+    {
+      "path": "android/app/src/main/res/values-vi-rVN/strings_identity.xml",
+      "sha256": "479b008626c4b2b8b60bf236dccb42176b209c6f63c4932761b0aaadb601d710"
+    },
+    {
+      "path": "android/app/src/main/res/values-vi-rVN/strings_settings.xml",
+      "sha256": "98cca7e36bce04c9846180bff3a4ddce912a744d7f2292d3fce077e4de0bab0b"
+    },
+    {
+      "path": "android/app/src/main/res/values-vi-rVN/strings_settings_edit.xml",
+      "sha256": "38c45825ff50da9a820857a180f3cc10046a3980fcc67413d9c524014fea25fd"
+    },
+    {
+      "path": "android/app/src/main/res/values-vi-rVN/strings_settings_flow.xml",
+      "sha256": "63baa0720348c522bf876eef3b3d56dfc6e5b3c2b18ebc7079d3a2fabb48c96a"
+    },
+    {
+      "path": "android/app/src/main/res/values-vi-rVN/strings_task_bar.xml",
+      "sha256": "81b2297edec09bf88d7a0d2a0c90b6627456567f3c6cff2357fb52672950ac31"
+    },
+    {
+      "path": "android/app/src/main/res/values-vi-rVN/strings_tasks.xml",
+      "sha256": "6bb22d01dffc15ff8e37f8a59dd02ac4fc8bc554f6c5c539d50598cbd97459dd"
+    },
+    {
+      "path": "android/app/src/main/res/values-zh-rHK/strings.xml",
+      "sha256": "303c35237f6b20febd2454d6f4781d8df9b18d830572c354f09117e3df7be116"
+    },
+    {
+      "path": "android/app/src/main/res/values-zh-rHK/strings_engine.xml",
+      "sha256": "419ce4d68384590d4f407b9bb6b26dce03c361115663d368ff81b8015dd26464"
+    },
+    {
+      "path": "android/app/src/main/res/values-zh-rHK/strings_fallback.xml",
+      "sha256": "ae1567948f6d6681300211857732e41fa0c56410c123e8144b6495ab25d6c951"
+    },
+    {
+      "path": "android/app/src/main/res/values-zh-rHK/strings_identity.xml",
+      "sha256": "9013020b33c70c254ad17b5968bf17e593413a6cb94291600d1945686af3765b"
+    },
+    {
+      "path": "android/app/src/main/res/values-zh-rHK/strings_settings.xml",
+      "sha256": "f5cc75f13002f5d40506b1561effb44566df30cac0b8b50a3329abd5ab3809c6"
+    },
+    {
+      "path": "android/app/src/main/res/values-zh-rHK/strings_settings_edit.xml",
+      "sha256": "51009bb761639f5fb1a0ade5c324b7d1cc1b67f48c44bf7fc843713542fb8c80"
+    },
+    {
+      "path": "android/app/src/main/res/values-zh-rHK/strings_settings_flow.xml",
+      "sha256": "046d05b18a9d21b632d70e7b5794d8910a86b1ddb46187bd8d7d1d4a6c92c4e2"
+    },
+    {
+      "path": "android/app/src/main/res/values-zh-rHK/strings_task_bar.xml",
+      "sha256": "6d1ebc4d1613c4e102ae44b7b3845dc093cf2d31d8b00211b955b2eefa30fbed"
+    },
+    {
+      "path": "android/app/src/main/res/values-zh-rHK/strings_tasks.xml",
+      "sha256": "a30105210a634978263a55fba59b73e7656162806aa5cbebcf8c00fdfe30336e"
+    },
+    {
+      "path": "android/app/src/main/res/values-zh-rTW/strings.xml",
+      "sha256": "f9c6b0267bf64846f7b97726c0897353f71112c470d651932c495847ddc28810"
+    },
+    {
+      "path": "android/app/src/main/res/values-zh-rTW/strings_engine.xml",
+      "sha256": "e72fa4c1d7ff8f80238b78f6a1d3d3e519658abb11ea71c5f612a73094b428de"
+    },
+    {
+      "path": "android/app/src/main/res/values-zh-rTW/strings_fallback.xml",
+      "sha256": "ae1567948f6d6681300211857732e41fa0c56410c123e8144b6495ab25d6c951"
+    },
+    {
+      "path": "android/app/src/main/res/values-zh-rTW/strings_identity.xml",
+      "sha256": "7caed3a94d52810c6913d9d6f640f77a2a72132baafc4307ffff883e344a90d0"
+    },
+    {
+      "path": "android/app/src/main/res/values-zh-rTW/strings_settings.xml",
+      "sha256": "f86177c8678703daafb94f9dcf328aaf0ad224cfbb8256f7c9a4b30a4d891050"
+    },
+    {
+      "path": "android/app/src/main/res/values-zh-rTW/strings_settings_edit.xml",
+      "sha256": "16e39a624b9c50e51b10be7f27e3cb38eec1db63365e2110ab746f471b3d0ff6"
+    },
+    {
+      "path": "android/app/src/main/res/values-zh-rTW/strings_settings_flow.xml",
+      "sha256": "a1245b8bfaaa647ae8b2dae69cbce10d0b0a770a42a3dcabcba2acd236d1998d"
+    },
+    {
+      "path": "android/app/src/main/res/values-zh-rTW/strings_task_bar.xml",
+      "sha256": "6d1ebc4d1613c4e102ae44b7b3845dc093cf2d31d8b00211b955b2eefa30fbed"
+    },
+    {
+      "path": "android/app/src/main/res/values-zh-rTW/strings_tasks.xml",
+      "sha256": "f56b228d29f8eacf0ef5edb8c6e4883bf08547ea2b263a2e08d7c027495bcbdd"
+    },
+    {
+      "path": "android/app/src/main/res/xml/backup_rules.xml",
+      "sha256": "6cf1a27e6807b1d24e41d3fbe7ddc1bfe1f42226027964f6eaf477d71b43b283"
+    },
+    {
+      "path": "android/app/src/main/res/xml/data_extraction_rules.xml",
+      "sha256": "cb1fc47ab4a984530ed60e0e6ee638929c3038290e7e7e0b4b03a3a30fbe7381"
+    },
+    {
+      "path": "android/app/src/main/res/xml/file_paths.xml",
+      "sha256": "56fa5a4804b78d1f94024df0b8e683ddab77a15348c8c44fbb818f6cdbaa34ba"
+    },
+    {
+      "path": "android/app/src/test/java/com/xychr/ghostdownloader/bridge/BridgeFlowsTest.kt",
+      "sha256": "5a30abdea81ec80f653d97d1d1af102ca3c7f057703cf57d839a4856728725b0"
+    },
+    {
+      "path": "android/app/src/test/java/com/xychr/ghostdownloader/bridge/BridgeTest.kt",
+      "sha256": "3d5f65ae4974da4c9c695b9da3a2a525e751eeb8aad76606eb12a43ec51b0a6d"
+    },
+    {
+      "path": "android/app/src/test/java/com/xychr/ghostdownloader/draft/DraftControlTest.kt",
+      "sha256": "8f0f1b830d835d61acf81e69b3a79c086cabd84618aa5aeaf1f5a8a20ba664b0"
+    },
+    {
+      "path": "android/app/src/test/java/com/xychr/ghostdownloader/draft/DraftRefreshTest.kt",
+      "sha256": "63d0951cc0158b40094c4555e03eec83bda5c7274783c8466fb0df66ce6e88b4"
+    },
+    {
+      "path": "android/app/src/test/java/com/xychr/ghostdownloader/draft/DraftWorkflowTest.kt",
+      "sha256": "f6da85c393d6ad4c1b70bb5d516bc4153ee0210e2448b0159f7e9f49c88306ee"
+    },
+    {
+      "path": "android/app/src/test/java/com/xychr/ghostdownloader/DraftStateTest.kt",
+      "sha256": "eb9921955c1fe7638cd9ff47e3b54b901ec72929f7220dc13b1894b36d57676b"
+    },
+    {
+      "path": "android/app/src/test/java/com/xychr/ghostdownloader/FormatTaskSizeTest.kt",
+      "sha256": "21fb898682a4621188ffaf7520995b084d87277c8f4e359c46be12f1a23834d4"
+    },
+    {
+      "path": "android/app/src/test/java/com/xychr/ghostdownloader/IconLicenseTest.kt",
+      "sha256": "cb2f6df124d615807a4dc926dc80bb033e6304900b8d03d3e3f91d05b9f0b14d"
+    },
+    {
+      "path": "android/app/src/test/java/com/xychr/ghostdownloader/IntentUrlsTest.kt",
+      "sha256": "b906493a983d85f713a2997277a52044bbba3cfe0dad463f8e9ebde1ce79263a"
+    },
+    {
+      "path": "android/app/src/test/java/com/xychr/ghostdownloader/PackTaskUiTest.kt",
+      "sha256": "92694038759dceddfb0a91a73c1f4967683b5224ef62cad4898eccde3ef98b90"
+    },
+    {
+      "path": "android/app/src/test/java/com/xychr/ghostdownloader/SelectableFileListTest.kt",
+      "sha256": "3f14b35bbaceb658a5e1653c770a4d4c31a7b79f8842643305da3507a9663f05"
+    },
+    {
+      "path": "android/app/src/test/java/com/xychr/ghostdownloader/settings/HeaderInputTest.kt",
+      "sha256": "e138405aa898434c480d1016a41efa36ac4ffc383f811dda5144487af4934fb7"
+    },
+    {
+      "path": "android/app/src/test/java/com/xychr/ghostdownloader/settings/ProxyInputTest.kt",
+      "sha256": "5c9c311f7e87c2e5d1cfbf54b94cd430192806a36e7ce5e53bd5c28b3cd5a7e3"
+    },
+    {
+      "path": "android/app/src/test/java/com/xychr/ghostdownloader/settings/SettingsEditTest.kt",
+      "sha256": "7a0c1748149cb837377570939d8b29aef531588995b12574a7c19b3fa140fa0a"
+    },
+    {
+      "path": "android/app/src/test/java/com/xychr/ghostdownloader/settings/SiteSettingRowsTest.kt",
+      "sha256": "aa11401d2f9fb53ce1190c5ba0ef3b74def27f6fcf2881bf59ee6f163ed47b83"
+    },
+    {
+      "path": "android/app/src/test/java/com/xychr/ghostdownloader/TaskActionsTest.kt",
+      "sha256": "954f3f8047dd88352c77117075661235b975c08191cf804ac73a7cf8db7ac18e"
+    },
+    {
+      "path": "android/app/src/test/java/com/xychr/ghostdownloader/TaskEditingTest.kt",
+      "sha256": "9043ef821d57c8d00aad20aced344f2d15f128cc179a346084134c44e800ec47"
+    },
+    {
+      "path": "android/app/src/test/java/com/xychr/ghostdownloader/TaskListStateTest.kt",
+      "sha256": "e35f356a88ef6a9680943055aa3027e9950d783a62a17a8431de058f3f65f513"
+    },
+    {
+      "path": "android/app/src/test/java/com/xychr/ghostdownloader/TaskOrderTest.kt",
+      "sha256": "b3738f0e23269233bc4e5733f85f5c3dfc124844514bb55df1cd5a735b8dade3"
+    },
+    {
+      "path": "android/app/src/test/java/com/xychr/ghostdownloader/TaskSectionsTest.kt",
+      "sha256": "df60e2d8f69de7c7bac0051b501d8dd7bc04d7dac52a9a21b16c5742fb05f6f5"
+    },
+    {
+      "path": "android/CLAUDE.md",
+      "sha256": "2e10ce055174fa975f5e73d99700332fdb53e526e05bb45f8ccec721fc070c04"
+    },
+    {
+      "path": "android/docs/adr/0002-android-background-keep-alive.md",
+      "sha256": "8727c7f087ca3a82afd8e26df45822dd6d336495f437b8a05c845b586899f9c8"
+    },
+    {
+      "path": "android/GLOSSARY.md",
+      "sha256": "1b1e0eb3cd7a655b6bf88f66c760d59fafbb9778f99312d012516faf735afc05"
+    },
+    {
+      "path": "android/gradle/libs.versions.toml",
+      "sha256": "493de6585c9f005002f1bc0e133c252881a2cc999e65670092dd01a67fcc656b"
+    },
+    {
+      "path": "app/assets/file_icons/build_icons.py",
+      "sha256": "892e92e66d5d1778cd04227cffd91de3345057f918a9d4c4e36a8dadc8c2e762"
+    },
+    {
+      "path": "app/bootstrap_list.py",
+      "sha256": "6c87dda60fefa4ef336da88e7be315f7022c1a2365314344b2543bf463767b2f"
+    },
+    {
+      "path": "app/checksum.py",
+      "sha256": "f3ecb0021939ac3901dcb15ea1cffb2d656b71085968688bbe702ec705b8cad0"
+    },
+    {
+      "path": "app/cli.py",
+      "sha256": "beab72439052f61ee4ae40a3511d4cfae790020abc8fef35d5bf8f9b0530a223"
+    },
+    {
+      "path": "app/client.py",
+      "sha256": "03faf22843b99d94a63b3e1c3cba6e156f1b37b38b272a4cf7c372d0b460cda0"
+    },
+    {
+      "path": "app/config/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app/config/cfg.py",
+      "sha256": "cea2b78c18ee88d4821e5a079e5ba669c5d173b8808f680ed3fd7419eb2b38d1"
+    },
+    {
+      "path": "app/config/constants.py",
+      "sha256": "961940ca8be66da1878688a1e70562b72848865735506884de0509392ed9c2dd"
+    },
+    {
+      "path": "app/config/paths.py",
+      "sha256": "8d8efbfdddd4a99d604f9885c8b8bee07b560f55849e403680ccba4a3d7e36ad"
+    },
+    {
+      "path": "app/config/serializers.py",
+      "sha256": "fcd300f8fc64befedc21bc0ab50f9d0b7b1fc41825a7d3e48e4fa104b5702063"
+    },
+    {
+      "path": "app/engine.py",
+      "sha256": "aee5e0dc8e6efe65af353408be05b2d3c0eaf68403a933036fa14ea9ed072594"
+    },
+    {
+      "path": "app/format.py",
+      "sha256": "3260ce9f6725b403799479dad7fb2e7a2bc2d46f93c0991c434f9515dffd9f00"
+    },
+    {
+      "path": "app/headers.py",
+      "sha256": "db651c0d0f7bfee55df558da31532d59aa350b7984c44e3c1a8be596c0756653"
+    },
+    {
+      "path": "app/i18n.py",
+      "sha256": "f040dd1e659117183c11101d4543bf4f7c89c5510b274ad204ef245cebdeba89"
+    },
+    {
+      "path": "app/install.py",
+      "sha256": "e36647852c5dc9755887a2a4bbb2227eee2790a52741ce238782d8d7270a7c65"
+    },
+    {
+      "path": "app/loader.py",
+      "sha256": "707ebcdfe3e7ebd0f4cc7efde5befb90ecf957a1747ed1a407401078161a80c2"
+    },
+    {
+      "path": "app/models/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app/models/pack.py",
+      "sha256": "2f622735937dec94d6241dbdb838107a93dabe120efaf798de3af4b486298c06"
+    },
+    {
+      "path": "app/models/serialization.py",
+      "sha256": "179224cb07549bdff9b6b2ad06e7897d9b5d4859f1040e5aecf9d54f7ba56e47"
+    },
+    {
+      "path": "app/models/task.py",
+      "sha256": "0286a3f9b27d9e28a2d5831ce475d84972f6ffefecee1138f75439581c832d67"
+    },
+    {
+      "path": "app/platform/android.py",
+      "sha256": "4c6fd822b02964dc7f4464d6e8c76355aed8ba569a126e2d6ab13395517a0e8c"
+    },
+    {
+      "path": "app/platform/application.py",
+      "sha256": "6146c429c6f42bfe106a4da0248759ab00a4bacdaf70eb4e1d38765fc2142729"
+    },
+    {
+      "path": "app/platform/arch.py",
+      "sha256": "5f1497b64b002f2d4f85d72505b3906d2179e621a0fecf5e51db7cca765a0ea1"
+    },
+    {
+      "path": "app/platform/cli_install.py",
+      "sha256": "2deb0ac9da41dd1a30d9ec96152763d7ac58fad14f4bebce7493d57dcb37371c"
+    },
+    {
+      "path": "app/platform/desktop.py",
+      "sha256": "49de9e1d6ec6289ee947405756c03bfb4cfa64b96e071609f46e10d223ae8bef"
+    },
+    {
+      "path": "app/platform/desktop_keepalive.py",
+      "sha256": "5e0eb8f3ada269eba864a6f21de335f6781cead38c419f39453bd1f0de41fd68"
+    },
+    {
+      "path": "app/platform/desktop_notification.py",
+      "sha256": "d9f18172e0420f0d22772395050de24eecb36ac0f3ceb0da06a98cf2b7eb41df"
+    },
+    {
+      "path": "app/platform/file_association.py",
+      "sha256": "8f8995d93631ea7b2e6acbe56d8622e0409f42fcbe5685dded5b4a9ba9090b49"
+    },
+    {
+      "path": "app/platform/file_writer.py",
+      "sha256": "b9d259f33050527ab7b57912c3adc9baac4976e07f2036e6ed70ff81b1662cb4"
+    },
+    {
+      "path": "app/platform/filesystem.py",
+      "sha256": "605a6d93f60315d72a842298bc862c9cdd8b69e5d224bcced20aee83ae829ff9"
+    },
+    {
+      "path": "app/platform/hidden_subprocess.py",
+      "sha256": "c3213b46caef532f593a6a468da0b98827c435e188855f0afcce52ea5b7441aa"
+    },
+    {
+      "path": "app/platform/instance.py",
+      "sha256": "ce27f8ccaae878ad0df1bd0b1a0e748dece621e2457aeaeb981648e6d61e8f54"
+    },
+    {
+      "path": "app/platform/proxy.py",
+      "sha256": "24bcc7e2a5851039341694392f8815a61446f72e3e4cf68ff998cf9472fe4dac"
+    },
+    {
+      "path": "app/platform/run_at_login.py",
+      "sha256": "50ad209819bc0f3e73303069d335ec871b99a68c029e939ed4c2872004e24453"
+    },
+    {
+      "path": "app/platform/shadow.py",
+      "sha256": "e3716e179754560b5f49a545ba5c8703e77ee974046727201700448925f94a69"
+    },
+    {
+      "path": "app/platform/sysio.py",
+      "sha256": "03965d0ce80721d24380783945047101bfa87e188edd8d0fafef0062ebd72887"
+    },
+    {
+      "path": "app/platform/taskbar.py",
+      "sha256": "034ab9533814b028a8dddcc6c9eecbe68a87da64e496c35343a409bf9090ae9a"
+    },
+    {
+      "path": "app/platform/url_scheme.py",
+      "sha256": "e41de7643339125099e4a29c7ce505d21ed86ce218d1d7d6e6f92775201fd31d"
+    },
+    {
+      "path": "app/platform/windows.py",
+      "sha256": "492ae96f448593ca0b4720373979da93b93239692222c08a206fe8a546d32431"
+    },
+    {
+      "path": "app/services/aria2_rpc.py",
+      "sha256": "dd84aa1c573efc30bc1e1cd5cfe2f39ff03c1c97b7dbee8c2b0d91466ded2ff9"
+    },
+    {
+      "path": "app/services/browser_service.py",
+      "sha256": "c33d094c6f375ea199eb02262413b3a373754dabff030f2b4026cbc6ae2db204"
+    },
+    {
+      "path": "app/services/category_service.py",
+      "sha256": "cca4cd25756ffd6d7353da230957f931c31f0f8fdd8db82ad55185010260d019"
+    },
+    {
+      "path": "app/services/coroutine_runner.py",
+      "sha256": "72673aff5a335bc2880c34bc42bd3e9b1a9f5bf67ee8b1e594e7f4e7495aba3b"
+    },
+    {
+      "path": "app/services/feature_service.py",
+      "sha256": "2a0ab018c3444b51b6e820d6c7f67250608e63bfc031182e5c19642478b15b14"
+    },
+    {
+      "path": "app/services/name_conflict_queue.py",
+      "sha256": "478a58d384ff61cb7d5faf98ff5a0855a819f9db3f286027d92abd0702deb8b9"
+    },
+    {
+      "path": "app/services/plan.py",
+      "sha256": "59e9bdd4635078d598b79da3de0bbdad8dcef2d3a50472c1dcbccbbb6241a925"
+    },
+    {
+      "path": "app/services/port_listener.py",
+      "sha256": "3f448375d91fde3a8e66fe9756ec350373ff01c643d5ba45c08d2efe051a07b7"
+    },
+    {
+      "path": "app/services/runtime_status.py",
+      "sha256": "d5d56a7e6ac0d648c6ad274f00f4450dc6958262161efa10a662ae5c419d90fe"
+    },
+    {
+      "path": "app/services/speed_meter.py",
+      "sha256": "5b504a21f3661eb98cad05de58c2eb3994ee1285a50ce6e4022b3e2976551d11"
+    },
+    {
+      "path": "app/services/task_draft.py",
+      "sha256": "7c20fe4ee52b3521a3e1257046b43ca3b34e115f677fc94bb5fefe1198a5f0c8"
+    },
+    {
+      "path": "app/services/task_service.py",
+      "sha256": "7453869ffe7791e3be77e6f1a035c44a692b35746d13d3f20c2a43192f4544dc"
+    },
+    {
+      "path": "app/services/update_service.py",
+      "sha256": "2c96d374b1781845da0a8392c81f168b3a5c2e437f414c57564ffcfdd4c42e4d"
+    },
+    {
+      "path": "app/services/websocket_stream.py",
+      "sha256": "926d447ec3f95064261946689d6ea5b7047795219d3e5a4d5b0a8d6b64755251"
+    },
+    {
+      "path": "app/signal.py",
+      "sha256": "fd8cd1bf38f6de3cc77fb8273583bdba945f4ddefb72a2ed87c9868c7994a60c"
+    },
+    {
+      "path": "app/signal_bus.py",
+      "sha256": "d616b3de01b9cef3e264c04e6c87de59ce197c90259922c222de4a303a3da52e"
+    },
+    {
+      "path": "app/sources.py",
+      "sha256": "89517b4ec443d2bf772b85cfc18f0c3269ac2ffaf59966811cac3e38043bb63f"
+    },
+    {
+      "path": "app/startup.py",
+      "sha256": "1c22768504fa71aad6f8a20460e60d3f3272887287175e5ebe44b08b69057d9c"
+    },
+    {
+      "path": "app/update.py",
+      "sha256": "e15108891f85ebbfb0e1cf9d57818abb0640733945bdb4ae2a178dd63a0281d0"
+    },
+    {
+      "path": "app/view/cards/draft_cards.py",
+      "sha256": "c4ddcd8041a79075e28c00b7ba47b1d949ac68feffb0d7d04edd1cfdfe2472f0"
+    },
+    {
+      "path": "app/view/cards/task_cards.py",
+      "sha256": "4abde4c5ecf4e01e07285c0a855f4d75fcfd71d26bc91ecb12b21235d7be43a7"
+    },
+    {
+      "path": "app/view/components/band_selector.py",
+      "sha256": "66554e4c0aaa4390d2765b9a0b7329e275d1961c4f6bb77819a32f7630420ca3"
+    },
+    {
+      "path": "app/view/components/banners.py",
+      "sha256": "955577c21b58c943e7f46e4aa271345dbffa677047db5f1ce54ce271028f1c5e"
+    },
+    {
+      "path": "app/view/components/bootstrap_list.py",
+      "sha256": "c678bdb5a6718128ec8114145d9f4d267e077a772326ef8a7a53f7125a69b5e5"
+    },
+    {
+      "path": "app/view/components/card_groups.py",
+      "sha256": "f58e26160f9833725fff39ac5b90c289ecef420fcc293d08dea13146e3459ca2"
+    },
+    {
+      "path": "app/view/components/category_settings.py",
+      "sha256": "1d34956db0a1de111a0763c29903b12163100171632d8c9314e068d6100b3b9f"
+    },
+    {
+      "path": "app/view/components/editors.py",
+      "sha256": "873f5a7c67fb970166bccc5f3f40cae6fcc00da8ae7ab1266116c8a19b9e6e50"
+    },
+    {
+      "path": "app/view/components/headers_editor.py",
+      "sha256": "4526173f0858aaf3616c4a44af303464f05a3e3c1895a8b0e3c9644efca655ea"
+    },
+    {
+      "path": "app/view/components/install_button.py",
+      "sha256": "f5c6defc396561b6da5919564ecd83a59f40d134a715dc17753abdd9129499d4"
+    },
+    {
+      "path": "app/view/components/labels.py",
+      "sha256": "c080412ce88a643a3b3b5fffb659ade791f9201d9637ed9264fb167fb84f1172"
+    },
+    {
+      "path": "app/view/components/markdown_viewer.py",
+      "sha256": "b05b3570441ea1042fce6b39a7e04afa5a393acfdf5a9dde447a1ed730c8e5ed"
+    },
+    {
+      "path": "app/view/components/option_cards.py",
+      "sha256": "b4d80ee8c6d0d36665bc6492506abc9608784ed11cca58ce89b7a9609eddf222"
+    },
+    {
+      "path": "app/view/components/progress_toast.py",
+      "sha256": "16b80c22d156e104d0d5bff21f88f28e91ae57bf52a437e4b9bad442c57efe0d"
+    },
+    {
+      "path": "app/view/components/range_slider.py",
+      "sha256": "9fd2b35ab856b9d3af8d4664b149f374fe9fa5ae34c3af4461a885de75dd36fd"
+    },
+    {
+      "path": "app/view/components/scroll_area.py",
+      "sha256": "8c5925ae9b8218e5895ab65bde44bb1e654cd49bbfd08c835c9202d432dc1723"
+    },
+    {
+      "path": "app/view/components/setting_card_group.py",
+      "sha256": "9ebf07036d051e3ebe17dc4f42e754ba090d0bb1914b5a3bd9900c9e733039a3"
+    },
+    {
+      "path": "app/view/components/setting_cards.py",
+      "sha256": "3f63b780e56d4380cbaed7ee947f77db579d85d5cd99f2f0b94131050a060cc5"
+    },
+    {
+      "path": "app/view/components/table_view.py",
+      "sha256": "558107bfc9d0d3d1a17044dae45a6cb60a5803aa00ece7e8ff7a70651032e8c0"
+    },
+    {
+      "path": "app/view/components/token_line_edit.py",
+      "sha256": "5c08a5ac98ddc91cfef3b644a22f00ac0d172c59469c690f1cd98c6f3cdebef6"
+    },
+    {
+      "path": "app/view/components/track_bar.py",
+      "sha256": "37e38829735710d8330a43e5536fa4eb79698baa09057a6ec21cc31e90037ddd"
+    },
+    {
+      "path": "app/view/components/tree_view.py",
+      "sha256": "14ad0290157a70666787527948484d38a104329b2c4d42728d3d3d8388af38ff"
+    },
+    {
+      "path": "app/view/dialogs/batch_url.py",
+      "sha256": "4930bfa890a8d2eb5fe8095b907a320a1a44d24948f47de400329ebcc6bdcb82"
+    },
+    {
+      "path": "app/view/dialogs/category_edit.py",
+      "sha256": "a0312a002d7e39f8f1234fc5e66d48afcb9084988af964201248f2d627d31286"
+    },
+    {
+      "path": "app/view/dialogs/edit_task.py",
+      "sha256": "5d2b994e1032f53bb82590230a4c5f9f298da88201c573fb7224cc9218768cd6"
+    },
+    {
+      "path": "app/view/dialogs/extension_install.py",
+      "sha256": "7eddf5c3125fa1d167137b033c6694b415f9cfc0a9967c90c88390683cbd6318"
+    },
+    {
+      "path": "app/view/dialogs/file_select.py",
+      "sha256": "efc31b74151356e99ba4501f0466233728bdf87d6221e704015c85e3712d4e95"
+    },
+    {
+      "path": "app/view/dialogs/headers_preset_edit.py",
+      "sha256": "2a57cebec532d37f2d5c59b596ca1c18fa29664a324ac420d2b53e9bb18343a9"
+    },
+    {
+      "path": "app/view/dialogs/name_conflict.py",
+      "sha256": "46e300de9d757f3f6b80ef24ffc22ea3ce39ecf0fd8af817f34e9466b19b8be5"
+    },
+    {
+      "path": "app/view/dialogs/pack_info.py",
+      "sha256": "3aa39a3f0277a8a12955a8ffe507cef24320860156b95dd8376496dcd33efc1f"
+    },
+    {
+      "path": "app/view/dialogs/plan_task.py",
+      "sha256": "57d3fefdb69b31384c92d954246ffc9e40305b9a030d6c6efdcd1e91a62282ac"
+    },
+    {
+      "path": "app/view/dialogs/preset_edit.py",
+      "sha256": "dd657a91133e9fed9ddcc4a7260b9a87f6be7b6d340a793b55b2ba4cfb971325"
+    },
+    {
+      "path": "app/view/dialogs/release_info.py",
+      "sha256": "aa81125580181154121121becd0072863fe629e763e1498c70f24ebd6136a3c4"
+    },
+    {
+      "path": "app/view/dialogs/subtitle_select.py",
+      "sha256": "2b7d340553919dac3cf7dc08ee0b401e71ca37c53c75f8eb468f5c0b35c8842f"
+    },
+    {
+      "path": "app/view/dialogs/task_draft.py",
+      "sha256": "cfac85a8ab2acbddcc9df65ef5b93dfe43e503ec78ef56e7ea8d33ab4781852c"
+    },
+    {
+      "path": "app/view/dialogs/task_drawer.py",
+      "sha256": "476bac3438804e0ef68f1ac89d23a5f9d85bf9f55f7af16113dee46b1a2e9851"
+    },
+    {
+      "path": "app/view/pages/setting_page.py",
+      "sha256": "3418d4f4bc0dc1f02fea449c923c8ed00bd050cb7df16963a735eeadc052f313"
+    },
+    {
+      "path": "app/view/pages/task_page.py",
+      "sha256": "5aef6855749739e76d2edf25f6471edde0b7f02784d53a8e2eeaca7052ee84aa"
+    },
+    {
+      "path": "app/view/qfw_patch.py",
+      "sha256": "7055b079f0bb6b59ca47ac039944230f09de9d90ae0013f42f069e706e9ad512"
+    },
+    {
+      "path": "app/view/shell/clipboard_listener.py",
+      "sha256": "0c2749ee349607ebc90cd591003a121bf2013856321e640880fc8d90e8c121bb"
+    },
+    {
+      "path": "app/view/shell/dock.py",
+      "sha256": "0286e946e6390ec449c9d1de322da9c12b1a0410cc0a32e16eca8708442a8c66"
+    },
+    {
+      "path": "app/view/shell/mac_status_item.py",
+      "sha256": "e281f406abdea61ea72d4ef5f311255a355609a0ef6b09c4e9e4e638358906ab"
+    },
+    {
+      "path": "app/view/shell/notifier.py",
+      "sha256": "f47dac1ff03fe536ea1067fcbdc6aa4f5e9c8a747f4358881883252fb1b8322b"
+    },
+    {
+      "path": "app/view/shell/task_popup.py",
+      "sha256": "643350676366dded28811d565fac330bd6b83d0de56a67c9dc504c5a67c54b98"
+    },
+    {
+      "path": "app/view/shell/tray.py",
+      "sha256": "5d4df2ece916468500c21372826a6b1c9780b68a426a65147b5833f4b656d681"
+    },
+    {
+      "path": "app/view/windows/main_window.py",
+      "sha256": "8b60aaf6154d90be7dee5c47e7a9d53e8d564370e545616f8b72866a80eb43db"
+    },
+    {
+      "path": "app/view/windows/oobe_window.py",
+      "sha256": "a0ae0be0f82e318ce9883028ac970d53e0e4785ef8d2a2905e16c81b4edc084a"
+    },
+    {
+      "path": "CLAUDE.md",
+      "sha256": "18cd4c7f784b71b2bc17bff4790235cd4f9fc5aa59cf30c82d5b8274320bbdb5"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "caa225325b86803756f7307e972058f5898d8aa2fa81dce49d40c17d681018bb"
+    },
+    {
+      "path": "docs/adr/0001-keep-speed-limit-enable-flag.md",
+      "sha256": "11945a245fca3894161e72d56b4d6715ed5bebed037c5768ff64a20f00a74d2d"
+    },
+    {
+      "path": "docs/adr/0002-minimal-lgpl-self-built-ffmpeg.md",
+      "sha256": "60dbc39db9234dbc9974e3ba02b7bde308c72f43bdff7c612d3b51718ec8945f"
+    },
+    {
+      "path": "docs/adr/0007-yt-dlp-library-mode-with-wreq.md",
+      "sha256": "8b47e82ecd38a3922f69e90544175006cf82c2e8aa9f3d3d7d76d60feb18c551"
+    },
+    {
+      "path": "docs/adr/0008-flag-based-file-selection.md",
+      "sha256": "efb9ab868371b8bf255f8c1d491eb0d181b32cba518ffae9272d7a41fdad0f22"
+    },
+    {
+      "path": "docs/adr/0009-gitcode-raw-via-cnb.md",
+      "sha256": "9fd1dc7fcf907d7a4d06b6d039c162a39fc481ba685ad6bea6e1c96077b8ca48"
+    },
+    {
+      "path": "docs/adr/0010-compose-command-errors-are-view-bugs.md",
+      "sha256": "55921f0933daca0f84b164810fe38a8d96be163ad093e5ecaa09849761cb4685"
+    },
+    {
+      "path": "docs/adr/0011-seeding-is-not-a-task-run.md",
+      "sha256": "3cfc43b60a3b589e283b3c1ca3fbe01d71b90ecee9f4bb24f100fb0b73395f80"
+    },
+    {
+      "path": "docs/adr/0012-thread-ownership.md",
+      "sha256": "3fa539f2ff23b668867de4c75326eb642010f0aafe20b8c7715909d8c72d286f"
+    },
+    {
+      "path": "docs/adr/0013-browser-service-drops-websockets-serve.md",
+      "sha256": "c2017a26f3bac17e1e8901b9f706ada029148ec517b308cf6c749c4073db5139"
+    },
+    {
+      "path": "docs/adr/0014-disk-is-the-truth-for-name-conflict.md",
+      "sha256": "544c9b52479ac7c427bbeed23a8f81b1f110d252cde1eda65193988f24813927"
+    },
+    {
+      "path": "docs/adr/0015-part-path-beside-each-output.md",
+      "sha256": "e690b97acee73f401ae28229a886ab3d5e771eea66384bd4f7504fc3dca6002b"
+    },
+    {
+      "path": "docs/adr/0016-app-fetches-bootstrap-lists.md",
+      "sha256": "00eb03f22c4a9e9b244c81fe69f0a5c21b4e1e8af2fe23aaea2976784d990c78"
+    },
+    {
+      "path": "docs/adr/0017-runtime-install-is-not-a-task.md",
+      "sha256": "f39da015660d7df903682ea9566d3eb87c2847a12da425249b624226f14d64d0"
+    },
+    {
+      "path": "docs/adr/0018-kelpie-replaces-goed2kd.md",
+      "sha256": "8805646f95c1db20b08c323382360b369194b7d6beeacdb11965f101f6aae368"
+    },
+    {
+      "path": "docs/adr/0019-animation-interval-via-private-symbol.md",
+      "sha256": "dea5de1d9d7a2f791a7794db32649743be9d8cdb6704d5c1934b4a9ac147a2ac"
+    },
+    {
+      "path": "docs/adr/0020-argv-to-primary-instance-over-local-socket.md",
+      "sha256": "0198556553125592fd668fdfa6b73153c2b9c61ac10bca37341cc8f494644324"
+    },
+    {
+      "path": "docs/adr/0021-windows-command-line-tool-is-a-forwarding-exe.md",
+      "sha256": "c49c7adf3b12008a0afb26a02e4177ec4be9229bdb6fb2eea4c13614d120769c"
+    },
+    {
+      "path": "docs/adr/0022-app-id-is-com-xychr-ghostdownloader.md",
+      "sha256": "7669d58d32dd5b593aa62544a89c2f11c3879256be4a53e5e442f14b9601cab6"
+    },
+    {
+      "path": "docs/adr/0023-add-failure-returns-to-draft.md",
+      "sha256": "de6e6e83aa044e0a4750d4293636a99af482df4a56129fc40506898174192128"
+    },
+    {
+      "path": "docs/adr/0024-data-folder-paths-stored-as-placeholder.md",
+      "sha256": "fa1a43978419ebe46833101231e9264ec45de0ab773c55db40f8f4f1551a6e3e"
+    },
+    {
+      "path": "docs/adr/0025-probe-then-dispatch-by-content.md",
+      "sha256": "e0ab3528c2d22141819a24b071030f27e963c6c028bf23acd03eed4df828722a"
+    },
+    {
+      "path": "docs/adr/0026-browser-service-candidate-ports.md",
+      "sha256": "57f8c105d37226b3675a5e081a27cfd7a2638b67bdc906f695e70dd953c4d4c6"
+    },
+    {
+      "path": "docs/adr/0027-notice-uses-desktop-notifier-types.md",
+      "sha256": "66339e0bec8cb16b14a7b8cfdaf393c071ccaf928c6deec28867006edffb4b0e"
+    },
+    {
+      "path": "docs/adr/0028-notice-sound-without-qtmultimedia.md",
+      "sha256": "1607900ceac6610db94a7cfaf876806adf61e65df7acf846fefa6648c955b1de"
+    },
+    {
+      "path": "docs/adr/0029-presence-via-appbar-wts-and-logind.md",
+      "sha256": "486497a2b20865c4239dde66f203da9227ecf6e51b26a718494b790c24fa0f7d"
+    },
+    {
+      "path": "docs/adr/0030-linux-window-shadow-via-kwin-protocol.md",
+      "sha256": "a73526aa50425efa0d21ee023c4a6fed45c4f944b2b44261f9855b237d019c7c"
+    },
+    {
+      "path": "docs/adr/0031-popup-uses-accent-acrylic.md",
+      "sha256": "efd725ddfa2c40a3477d1a500792131fec9c8941f9662a0d9efa8e1dcbef7fda"
+    },
+    {
+      "path": "docs/adr/0032-task-popup-owns-taskbar-button.md",
+      "sha256": "e7e8499b4ee668d79d88f09554b8864a0055f8a2c53d2e9cffccafdf8cd21c39"
+    },
+    {
+      "path": "docs/adr/0033-builtin-names-persist-source-key.md",
+      "sha256": "2407cb2c9920f64bd362d1b6aac0a1f3c3666ba79b9732859e053c4bd170fd0c"
+    },
+    {
+      "path": "docs/adr/0034-bundle-fcitx5-qt-plugin-for-linux.md",
+      "sha256": "82ead0f5ab332c322566a02f5354b7d3729befdda845abda3156b9e01c609633"
+    },
+    {
+      "path": "docs/adr/0035-crowdin-is-the-only-translation-writer.md",
+      "sha256": "661374287d8daf654bec6973acfd1a64578e3f924a12c388ed8c3536d6df094b"
+    },
+    {
+      "path": "docs/adr/0036-m3u8-subtitles-are-side-files.md",
+      "sha256": "aae2431385743ecefd046c041c292b836e0a0811b3e001344256645b3d70d7c9"
+    },
+    {
+      "path": "docs/adr/0037-linux-self-update-for-writable-dir-only.md",
+      "sha256": "349884ffb31667e8349d9227c0168e72cd64eb56eed17d81d926d3ac75c66d43"
+    },
+    {
+      "path": "docs/adr/0038-android-patch-uses-hdiffpatch.md",
+      "sha256": "532f521563548fdf0c2beca387c05a029f006d44c377f495d4a22686aea6e661"
+    },
+    {
+      "path": "docs/adr/0038-fork-qfluentwidgets-for-memory-and-startup.md",
+      "sha256": "9436eb664a057a171d921c33f8715c16706e761a8e4bfac1710bf013b37e4e78"
+    },
+    {
+      "path": "docs/adr/0039-m3u8-manifest-parsed-with-stdlib.md",
+      "sha256": "657dfb4a48338e4e50a41ec20241a405f46a388606c604563ac8e83c43c5ea15"
+    },
+    {
+      "path": "docs/adr/0040-explicit-on-demand-resource-probe.md",
+      "sha256": "400fc06c70c76afb9ed04dc2cb4275fb5bc7fe0bd608458061480734c118b34f"
+    },
+    {
+      "path": "docs/adr/0041-firefox-http2-window-override.md",
+      "sha256": "162b0243aa34f4babea0d8357063ea850910b275affc184b16ca7e7d41153325"
+    },
+    {
+      "path": "features/arxiv_pack/android.py",
+      "sha256": "503bebc7a40fe59377cb0f57229f96932a077932d70c479b983984b8b002e318"
+    },
+    {
+      "path": "features/arxiv_pack/cards.py",
+      "sha256": "0fc8a2621638a308d0862c2e36988b71ce57485e0ed5c07fd6f0c397257d0ef3"
+    },
+    {
+      "path": "features/arxiv_pack/config.py",
+      "sha256": "4ea252d6caed9a88e880ecb7d8a823ab398b91a403c2537e8b0b644209deac19"
+    },
+    {
+      "path": "features/arxiv_pack/manifest.toml",
+      "sha256": "f674aa65cea402fbeb17d50cfed40c5dfbcf6e91f94d934b1f9c04d684243a61"
+    },
+    {
+      "path": "features/arxiv_pack/pack.py",
+      "sha256": "52bb2b7e0288007b09336408089526733063963451c55aa912c8dad99517784e"
+    },
+    {
+      "path": "features/arxiv_pack/task.py",
+      "sha256": "39d45f2d0d3763108d0601c9ff87054710eb762cc286a0d32d8db6f0cb918c93"
+    },
+    {
+      "path": "features/bili_pack/account.py",
+      "sha256": "14e1b5909baf31e97b1c36dce5496d091648f29a7988dd7b6c740d902e56fd44"
+    },
+    {
+      "path": "features/bili_pack/android.py",
+      "sha256": "ef15b0ea25304c3839f8c65936dc55875c52fd9430f8bb66491aab2edb8e1a44"
+    },
+    {
+      "path": "features/bili_pack/cards.py",
+      "sha256": "ed1a485475166b6f8586acb4678245ff3d0c1e23ac2d6e9b81613b530d9ffa0a"
+    },
+    {
+      "path": "features/bili_pack/config.py",
+      "sha256": "d287a7b45fc0d54c073c80024bb9abf0fad97b5f68aefd924118b00aec2b9147"
+    },
+    {
+      "path": "features/bili_pack/danmaku.py",
+      "sha256": "cffcd0855ab7b7d3c367946e862a582a74452d566deded4ccf48988bfe16e422"
+    },
+    {
+      "path": "features/bili_pack/i18n.py",
+      "sha256": "59ba1ec230f8d30e6d6400dfd59bf1dca2506a38437651d8aaf4bc94319faca7"
+    },
+    {
+      "path": "features/bili_pack/manifest.toml",
+      "sha256": "48a454d7b709b2583c5a18da304d3aa5e56f98322fb7ced306658b3704ae5171"
+    },
+    {
+      "path": "features/bili_pack/pack.py",
+      "sha256": "fa5ea2f1b7c46e1bad5dc0ecbcd162e17b4725095ee29a32861d3a50c1bc5613"
+    },
+    {
+      "path": "features/bili_pack/parse.py",
+      "sha256": "1ee14f4e5a5bcfd3a44773abe495d5b3a2dbbbe2909e5dc6e2e1fbb9556b2c54"
+    },
+    {
+      "path": "features/bili_pack/setting_cards.py",
+      "sha256": "b58793e8b89cf3bb11e4ba1ca4fb40692e450581c3559485981a0ea25aea2e61"
+    },
+    {
+      "path": "features/bili_pack/stream.py",
+      "sha256": "e830352b527b2745ee92ce03027db7fb98dac05019c220e83d21d16d6ad62086"
+    },
+    {
+      "path": "features/bili_pack/task.py",
+      "sha256": "f4e1f4401dea5f222620a778fb9d4d5eb9a2620499f408b74017b344d4e57461"
+    },
+    {
+      "path": "features/bittorrent_pack/android.py",
+      "sha256": "1ce06fb54282f2bfba6c86846a9dcff699617435eee8f29f1e343c79c90c8357"
+    },
+    {
+      "path": "features/bittorrent_pack/cards.py",
+      "sha256": "c7c007dfb42ca6dd7a8e233c7926e333acdda3dd251cf8f007f26fbe255cf1af"
+    },
+    {
+      "path": "features/bittorrent_pack/config.py",
+      "sha256": "cd4a37a2a5890d542c0887ffe584ce16b011ca5fa34bfcfbab49950b82f8b9ad"
+    },
+    {
+      "path": "features/bittorrent_pack/detail_cards.py",
+      "sha256": "bd99d7b940550376ee24e7a30396911f7a9292660959865102a513c23533c8cc"
+    },
+    {
+      "path": "features/bittorrent_pack/i18n.py",
+      "sha256": "155738a1f8e3ae8b70fd1326075bde95ad24a55b7dddf0000a7512448889326d"
+    },
+    {
+      "path": "features/bittorrent_pack/manifest.toml",
+      "sha256": "cd95b736a59f7c3f2d6d40ee137bc18bd2b0fa4d6bf6e907f96a92239dca4e00"
+    },
+    {
+      "path": "features/bittorrent_pack/pack.py",
+      "sha256": "e227e8d8e6d2d2fb0c6d52f0ddd4abb7ce83b916ed25cdff356a7466cedd0327"
+    },
+    {
+      "path": "features/bittorrent_pack/session.py",
+      "sha256": "4c378332bd2cac25656c2a5022adfe44b25e677b6d84386fb5e2e763b2c4f90f"
+    },
+    {
+      "path": "features/bittorrent_pack/swarm.py",
+      "sha256": "ed192c50ca0b4322582f2836ac101cf6ccd8c310ce8e74e4af9245d1d84efab6"
+    },
+    {
+      "path": "features/bittorrent_pack/task.py",
+      "sha256": "e8cef4dcc4b037371a95fad7fc117c602f1af43a8bab05eb10d8eb3b93f94b20"
+    },
+    {
+      "path": "features/bittorrent_pack/trackers.py",
+      "sha256": "e4c4257857c53accd8c3d13950d9c25aef5ee41cc7ab3be1739dbf9c80a9f394"
+    },
+    {
+      "path": "features/ed2k_pack/android.py",
+      "sha256": "391886ac8c4253823a10fad9c24575c20ddf00dabd9691d9c0cb7cdb4a04b243"
+    },
+    {
+      "path": "features/ed2k_pack/cards.py",
+      "sha256": "6dcfbb9374e9b8b65915b8d659aef3aba910923e77e2dd28e5fccc900f58c2bc"
+    },
+    {
+      "path": "features/ed2k_pack/config.py",
+      "sha256": "8731a6e78e8f24f68a78dc3cbbda56b07b6f4cb7d6813753659ee6d12c7887fe"
+    },
+    {
+      "path": "features/ed2k_pack/detail_cards.py",
+      "sha256": "7d4aacc8d26fb1dbc3fb19035d97a1c64947a2fddcdc5739da8b74a222f660c7"
+    },
+    {
+      "path": "features/ed2k_pack/i18n.py",
+      "sha256": "049730b94095d9a7d3aa9e8fcad5a8960e322af145647245afb750ace7867afb"
+    },
+    {
+      "path": "features/ed2k_pack/kelpie/__init__.py",
+      "sha256": "7218015284d62e5f7fe56b8fb91ee175932f2f4603c91b33121950d2350681c0"
+    },
+    {
+      "path": "features/ed2k_pack/kelpie/errors.py",
+      "sha256": "937aa86405f2a68a41bbd05a5e01811aee28a60a7f440684e23f7118770fd994"
+    },
+    {
+      "path": "features/ed2k_pack/kelpie/kelpie.py",
+      "sha256": "574ff87297c9a61638667c74f8bc95c2287b099ea8b23c6b6cab01445f6a4429"
+    },
+    {
+      "path": "features/ed2k_pack/kelpie/models.py",
+      "sha256": "fcda1ab9bc895a301ec0d69c3f69c84de5c48bbb7bc2b3b96431f91b9747ef75"
+    },
+    {
+      "path": "features/ed2k_pack/lists.py",
+      "sha256": "20a5c97248ad94825eac4f7d1b0169cc0a53a5d4a480cb77a02d47af55c79456"
+    },
+    {
+      "path": "features/ed2k_pack/manifest.toml",
+      "sha256": "f433bfdf0af4a4017b538266480f1b051974372f6213c19427a3321acea5cd4d"
+    },
+    {
+      "path": "features/ed2k_pack/pack.py",
+      "sha256": "ab165c4ca8476547fd8f16d6174b04e87d982fd2d6e5cc07a9284e14c89a251d"
+    },
+    {
+      "path": "features/ed2k_pack/session.py",
+      "sha256": "cb59ae2781e6d0e1e89674a8710bf634eb8986781d2c646e7c50dd155512bd7f"
+    },
+    {
+      "path": "features/ed2k_pack/task.py",
+      "sha256": "1c1f0843c63ce54af388948eb964543ec6a175e14eafac9c424a064d582e4c3e"
+    },
+    {
+      "path": "features/ffmpeg_pack/android.py",
+      "sha256": "0157e3165a3c4e3d937e7f9039ed72040c65bf1a2faab6a1ace67016ec1ea53c"
+    },
+    {
+      "path": "features/ffmpeg_pack/cards.py",
+      "sha256": "ef0bd62f0e0c1dc0699e28303f063bfcf996a9900e3cd7bf5902c74401b3e3c5"
+    },
+    {
+      "path": "features/ffmpeg_pack/config.py",
+      "sha256": "f58c44b2219666807526e5ba6ef4a794efeb37e3fa89922486f7a97fe827b3eb"
+    },
+    {
+      "path": "features/ffmpeg_pack/container.py",
+      "sha256": "b2b607b1252bc7b3d80938be999caaeefbedb1393cfcf2116a86bde0baa73d5c"
+    },
+    {
+      "path": "features/ffmpeg_pack/i18n.py",
+      "sha256": "548dd662f90a91ae25da6838a36d45b48d4c3d61f1490fe5c5903e6cf39ba667"
+    },
+    {
+      "path": "features/ffmpeg_pack/manifest.toml",
+      "sha256": "c57a4ebbeb7178a1b2c6035a0ae8aaabc97765e7af38a11c687caaed9fd90d92"
+    },
+    {
+      "path": "features/ffmpeg_pack/pack.py",
+      "sha256": "78c931884db0850c470dc4da627251b4dc0fdc855901b3f6e1d013446d66ffae"
+    },
+    {
+      "path": "features/ffmpeg_pack/task.py",
+      "sha256": "6bba7ec02d00297255cb4294dc3080d575171137d1ff69e3985002a67ee1dafa"
+    },
+    {
+      "path": "features/ftp_pack/android.py",
+      "sha256": "2dd1e4a32547433b0ca96fd1da585b94d5c7c694f8b29146116ec91e77a6636b"
+    },
+    {
+      "path": "features/ftp_pack/cards.py",
+      "sha256": "8fe64941c593a51a0e772fec9a5c3c56070b07bf5353e3fb00fd50bc39c027b1"
+    },
+    {
+      "path": "features/ftp_pack/config.py",
+      "sha256": "75b51e0b77eed75da1619c455124964262f26c5cb17ab190a734b89cf403a0f6"
+    },
+    {
+      "path": "features/ftp_pack/i18n.py",
+      "sha256": "379fd4191fe961f78922f68b96b33870c17a3af4cc7cb5592cc4d3cd9bc9f2c1"
+    },
+    {
+      "path": "features/ftp_pack/manifest.toml",
+      "sha256": "821f1575a802ac777935a27970ac1f2ea430b87b7c414e6adb9f3014d7968bf9"
+    },
+    {
+      "path": "features/ftp_pack/pack.py",
+      "sha256": "20e676da5ec2e21291e3df6b2ff7e54d929d85cc2ff7891c9614a2ba3d154ccf"
+    },
+    {
+      "path": "features/ftp_pack/task.py",
+      "sha256": "f6a3136218ddcf34d650c73f9a6a267930ac2261b155a6762716fbc5430e249a"
+    },
+    {
+      "path": "features/github_pack/android.py",
+      "sha256": "5801ae786e1a77c0b17e858f3773b0c4ca5675e6b11b637c2754a2c567084fdb"
+    },
+    {
+      "path": "features/github_pack/config.py",
+      "sha256": "c0d0a5974467bcdd524a91247b55f4aacdd8ebeb9f2d116828c733360e5d1293"
+    },
+    {
+      "path": "features/github_pack/manifest.toml",
+      "sha256": "293189cee5b7f33fe52e8df5f082584f608558f7b0a12be818fb5f352ed55da2"
+    },
+    {
+      "path": "features/github_pack/pack.py",
+      "sha256": "f8ef99136d8543ad7315607f120ba0f28ac5f7f86f5d6a728ebf3d7849506417"
+    },
+    {
+      "path": "features/github_pack/probe.py",
+      "sha256": "2da577a89c020e328f26198dcaffd76222d43a97020e678d4671492c389a1a5e"
+    },
+    {
+      "path": "features/github_pack/setting_cards.py",
+      "sha256": "468f9acc6bf8148135fbd4b9046303a5198e53991b7beb385f25a3888dfed811"
+    },
+    {
+      "path": "features/http_pack/android.py",
+      "sha256": "46fab1752bcdec35199f102c306b9fd53b58acb6cdd412e6cab62871d0f63f98"
+    },
+    {
+      "path": "features/http_pack/cards.py",
+      "sha256": "7be9a9ff7fa6c4c5c1cc4b00fb6dc6bb418763b7076528f491ce08180c93f78f"
+    },
+    {
+      "path": "features/http_pack/i18n.py",
+      "sha256": "1f32c11de3bc913ed9a0068be966b384df53d98ef2cdc29462744dbd6200ce60"
+    },
+    {
+      "path": "features/http_pack/manifest.toml",
+      "sha256": "ee7ab39e362850cb46b01371d334ea905c0e6bcb4bd5d95b06fadc3a863a4e8a"
+    },
+    {
+      "path": "features/http_pack/pack.py",
+      "sha256": "e7416fab04670b12e498089f071a979b7c88dd7b2fd4a9d6248eeb6294efaf5b"
+    },
+    {
+      "path": "features/http_pack/task.py",
+      "sha256": "c69484aae8e1fdde11e80c4905a986cc9d78fbdc155ec51b41455638dc1ef122"
+    },
+    {
+      "path": "features/huggingface_pack/android.py",
+      "sha256": "76aed7847d450f0babbe643eab88b59896f47e0d2798cbe5868746bace6fa6f8"
+    },
+    {
+      "path": "features/huggingface_pack/cards.py",
+      "sha256": "24a3bdb530c3b960658ce4b5dff5171ff5b7277eed35b7ab3353e0e76fce3bfa"
+    },
+    {
+      "path": "features/huggingface_pack/config.py",
+      "sha256": "a9a6eb501decf228be0d7c9a62f9f5d1b3a687a6f94588cac3c9fe34fcf6838d"
+    },
+    {
+      "path": "features/huggingface_pack/i18n.py",
+      "sha256": "8b6c260bcfd3b7b0e5e8e6684fc2760e941425834e437548c96afaa700e73b75"
+    },
+    {
+      "path": "features/huggingface_pack/manifest.toml",
+      "sha256": "02c034d243db071def8c67c553f8c4298bd35242bca7f5dd26f9a37f254ce7fe"
+    },
+    {
+      "path": "features/huggingface_pack/pack.py",
+      "sha256": "3496dc16e429e1b1779f58cfa26699fdc29aa372c2281f9317a0056f9f1b4e09"
+    },
+    {
+      "path": "features/huggingface_pack/setting_cards.py",
+      "sha256": "b709f038a0b4607a21d53c4885743731040583741ba7fdec42b43080d7ec4342"
+    },
+    {
+      "path": "features/huggingface_pack/task.py",
+      "sha256": "259b5d2252f9885bf1395a8db21c9b729c87c4fad5dcbd0ed55c28ff13b03a02"
+    },
+    {
+      "path": "features/jack_yao/manifest.toml",
+      "sha256": "222d356bacef5adfd8e000e6bbf3c61ade880bb60a586c19e26dc4b351b33038"
+    },
+    {
+      "path": "features/jack_yao/pack.py",
+      "sha256": "de33e65b2ad4d6ac3a3ba40abbb8d2cdedb29ebaefc62152b5202116530ef557"
+    },
+    {
+      "path": "features/m3u8_pack/android.py",
+      "sha256": "13ca46b0df8f7d0729d11d72b7aca73c6c9ddd2a2292ac1cf5c418a8488577b2"
+    },
+    {
+      "path": "features/m3u8_pack/cards.py",
+      "sha256": "21b3234129e17466b0c0aaf508d04872b991c77f66e87c2603ab8cd4e8206a25"
+    },
+    {
+      "path": "features/m3u8_pack/config.py",
+      "sha256": "a932ba0fdf44ccccfb00a9b228ff68ff9ad9f13693b6404d7a387ea2b8109de3"
+    },
+    {
+      "path": "features/m3u8_pack/i18n.py",
+      "sha256": "87c8208114dc03ffc67c89642e8ad40444400e03dc4c851f2f43f74c8c044318"
+    },
+    {
+      "path": "features/m3u8_pack/manifest.py",
+      "sha256": "f6be8f4ba66a4870a443e383a51cc1b434e4120f2a8d31dfd92a5e13303f0a00"
+    },
+    {
+      "path": "features/m3u8_pack/manifest.toml",
+      "sha256": "5d586da2134a967ce60f54d511d63c782ef90d750c267b3c82ee2c0c29a6d66c"
+    },
+    {
+      "path": "features/m3u8_pack/pack.py",
+      "sha256": "3626e84b059e5035f588eac4e5bb5d7b1f635dce3edddce2d56f4bf82be10f18"
+    },
+    {
+      "path": "features/m3u8_pack/proxy.py",
+      "sha256": "95fa455d78cb943f8b0ffb9750b9986355c80f6cae45dd91b2dd69aa9dfc286a"
+    },
+    {
+      "path": "features/m3u8_pack/task.py",
+      "sha256": "76dc063d0031d72cc81f98978f9b6e96c39aebc1b9139bc6f9f424d081fa15fd"
+    },
+    {
+      "path": "features/m3u8_pack/vimeo.py",
+      "sha256": "c45964c27a3660f2ceb970eef47e9212983355a82c6a12a66557446bbdf7e880"
+    },
+    {
+      "path": "features/wrapped_link_pack/config.py",
+      "sha256": "6c0f3362fd3c70bd75448706a4d3ac6ee8d9f517b2944ece6b29a87f3bd65603"
+    },
+    {
+      "path": "features/wrapped_link_pack/i18n.py",
+      "sha256": "2e57bfabb0a75078eb7271e44937c2b67168a3d6d692b9edc8add6d626309084"
+    },
+    {
+      "path": "features/wrapped_link_pack/manifest.toml",
+      "sha256": "139dc2cac175f895ff007a1fa9422402fbbee25b1e5d17d3ec5763a17adb7fb7"
+    },
+    {
+      "path": "features/wrapped_link_pack/pack.py",
+      "sha256": "ae7e284f3b6cc7a09b13040352b09f57d85fca794778da3a45d8469ed13976cd"
+    },
+    {
+      "path": "features/yt_dlp_pack/android.py",
+      "sha256": "e3663335df7f31db2d86bde615ed77109f436d94df4dc789fc4a60074d12fa1c"
+    },
+    {
+      "path": "features/yt_dlp_pack/cards.py",
+      "sha256": "3ab58f4442df33e1a11cbe67c1eb292162509fbe371745fc2f2439ae1817d6f3"
+    },
+    {
+      "path": "features/yt_dlp_pack/choices.py",
+      "sha256": "6e2c8d23e41accedcfdd87965388135d20ac8a62cf9393af15587a91b8bdce34"
+    },
+    {
+      "path": "features/yt_dlp_pack/config.py",
+      "sha256": "8c27fa6eb88c1d142cbad27c67b97a2ae67eecb272116eb7bb97dad2f74cb4d1"
+    },
+    {
+      "path": "features/yt_dlp_pack/i18n.py",
+      "sha256": "9ea47728f0d34d1ae17fe4984248397cddeb9facde19b06765bed671dc312bf8"
+    },
+    {
+      "path": "features/yt_dlp_pack/manifest.toml",
+      "sha256": "72a586207b3696c32303f5b321502baa782a5a66d5c3e2f0a20e4ba036a83038"
+    },
+    {
+      "path": "features/yt_dlp_pack/pack.py",
+      "sha256": "648f959ee6c8a03e5dad7685c85cd3ed67ec3d3d7e84e37b914a60cf88fdc2ed"
+    },
+    {
+      "path": "features/yt_dlp_pack/setting_cards.py",
+      "sha256": "3e3a4b7ab48e6c38979883f1a302905c3f7bb94b313d0eeca1c8376244be2562"
+    },
+    {
+      "path": "features/yt_dlp_pack/task.py",
+      "sha256": "79add5eb9b1b97dc6046f89c564920f130d2affc5b441af8ed3561f07af997bf"
+    },
+    {
+      "path": "features/zip_pack/android.py",
+      "sha256": "8fcefcea1de27985fe5ecc1e500bebbe9382676fb6a7737c5ce6ca99211cb2ee"
+    },
+    {
+      "path": "features/zip_pack/cards.py",
+      "sha256": "9d9ccb63eb0072a0b339f8fd84172ff8ca5f4a68e1bd79f0f5e1a4eedadaa63c"
+    },
+    {
+      "path": "features/zip_pack/manifest.toml",
+      "sha256": "1ff01a49d5a7a32738753f268851274536fd1399ff8dd6f90abcc3a7cf75b139"
+    },
+    {
+      "path": "features/zip_pack/pack.py",
+      "sha256": "39f6a62a29c5362aa17352ead8f3e8ff516030577a967a4a83e38df952efbc4b"
+    },
+    {
+      "path": "features/zip_pack/sparse.py",
+      "sha256": "ffed2dd9d94d89fa0cdffd82774a58554787fb4fc71692a4141a20aff8774dd4"
+    },
+    {
+      "path": "features/zip_pack/task.py",
+      "sha256": "2f751ad2f681ee274ebc2fea25a270e7133c68fa1e6e908513f7ae171171f221"
+    },
+    {
+      "path": "Ghost-Downloader-3.py",
+      "sha256": "9cee5e2b50a822f013a4b27f8d5fd4c0840cc4a08f947031d84aed903fac9dcb"
+    },
+    {
+      "path": "GLOSSARY-MAP.md",
+      "sha256": "37c4ac09bce6545bd75b98932fad97215b1fc8a0a387bc0dbf0a290d8a2070a0"
+    },
+    {
+      "path": "GLOSSARY.md",
+      "sha256": "1a74b3e34986739ae032e8ef674e04d636160ef05918c7ebbf8293f9f68014f8"
+    },
+    {
+      "path": "GROK.md",
+      "sha256": "cce97d6e4925459c813ce97359d59d7046f46cfe8496ba1c7e540e7e562c286f"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "cd0eec8ff4c724cdcbd316610855199e18d975c687acace0780401523810dde3"
+    },
+    {
+      "path": "README.md",
+      "sha256": "a4bb3afe86a7eae14999259a449ec7cf2bcf349223830bb4ea4366dcd06a5af4"
+    },
+    {
+      "path": "README_zh.md",
+      "sha256": "7c79f093c62b29a3d8e69c208033e883f75a9156a28587b49117dcbd73de1365"
+    },
+    {
+      "path": "scripts/build_fcitx5_plugin.py",
+      "sha256": "b6513fa826347c58b948dcc2f07816cac128f6ed074676d4749079bef8b8536c"
+    },
+    {
+      "path": "scripts/build_pack.py",
+      "sha256": "e9745136e02de2ef2968aedb790c0bcff7f4f1213029f10d3cace61ebdd59e79"
+    },
+    {
+      "path": "scripts/build_sysio.py",
+      "sha256": "bbe367b268e53857d883329ba98fd5bc56516779f404f86ebc3184e8f2c8f07d"
+    },
+    {
+      "path": "scripts/convert_to_pyqt6.py",
+      "sha256": "7be64a8689c7d68866e0944af93a557a2e20d6d0fd49b7363d464755a517614c"
+    },
+    {
+      "path": "scripts/deploy.py",
+      "sha256": "020f68131c802be039517e38e602a83900a2f6c900c8013e798304f4bbe133f0"
+    },
+    {
+      "path": "scripts/fetch_installer_languages.py",
+      "sha256": "1521b35ef365f4c6f8f7343160bfa9002968713fdfff1bc3dd175f516d963c4a"
+    },
+    {
+      "path": "scripts/list_i18n_languages.py",
+      "sha256": "a38659170c7c0edd88165611265a275b3a52f6232268af1b29d7e68c9c9685c0"
+    },
+    {
+      "path": "scripts/restructure_macos_bundle.py",
+      "sha256": "b04f90137b4dc121dc5a67d15cd150f44bbfb7f3cef2600367a5519a66786ea5"
+    },
+    {
+      "path": "scripts/sync_i18n_res.py",
+      "sha256": "2d14f44427b29ab6a7e8c229d7e7dad333026f529ffd1a55e9dbb55b16c86d42"
+    },
+    {
+      "path": "scripts/translate_i18n.py",
+      "sha256": "f1f694ed34532bd94f4c36d8d826066dfa90973f2019df4a76ee5c2dc2a15fb3"
+    },
+    {
+      "path": "scripts/update_bootstrap_snapshots.py",
+      "sha256": "bfa3ace2f8aab13048d1c8237da9d9494805bb1f7c739945cba4c2413ed76e5b"
+    },
+    {
+      "path": "tests/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/AGENTS.md",
+      "sha256": "6ebdb617a8104a7756d0cf36578ab01103dc9f07e4dc6feb751296b9c402faf7"
+    },
+    {
+      "path": "tests/arxiv_pack/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/arxiv_pack/test_task.py",
+      "sha256": "a50945d770cbb0b876e5d3ee5680cd364b2cc62b3a781ab2630b1df67a63cf6e"
+    },
+    {
+      "path": "tests/bili_pack/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/bili_pack/test_danmaku.py",
+      "sha256": "5bf14549863917c36d78f332f81bf2b285f67264cf2f5df2645e8c0c2ff7314f"
+    },
+    {
+      "path": "tests/bili_pack/test_task.py",
+      "sha256": "e8dcfaef9a4e5231a7ca13adecf4caf64cdd8694b9039c6705d4c66821ce9578"
+    },
+    {
+      "path": "tests/bili_pack/test_task_parser.py",
+      "sha256": "9724ea457cbd44f954aee8c58389998486d587c50290078bc3ebcde00898de41"
+    },
+    {
+      "path": "tests/bittorrent_pack/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/bittorrent_pack/test_session.py",
+      "sha256": "3575f095254b4aad9c93c01bdd45d6c6db9f31670e208c69f7c6fff7a9b9ee95"
+    },
+    {
+      "path": "tests/bittorrent_pack/test_swarm.py",
+      "sha256": "1b451cae7293cd00275172ca012ca7ecd063d21e58a10f179e3a40d105f76499"
+    },
+    {
+      "path": "tests/bittorrent_pack/test_task.py",
+      "sha256": "fa04b98bb010e4919c23a18ec9865ff9ea7efd9d4031838cae9c5eee88757850"
+    },
+    {
+      "path": "tests/bittorrent_pack/test_task_parser.py",
+      "sha256": "ec3f5518926603dee75ea6b16bfe8d05a3d8e8af7af04cebe572b712d69e960b"
+    },
+    {
+      "path": "tests/CLAUDE.md",
+      "sha256": "87379fbb6ab17cf8d0322042f0889f9cd9a17dbae311084558e39d9cc434da3a"
+    },
+    {
+      "path": "tests/conftest.py",
+      "sha256": "96218a3a6ff3b4385b7dde1a9eda47a5f651baa10c675ebcec4f6e2347524245"
+    },
+    {
+      "path": "tests/ed2k_pack/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/ed2k_pack/test_bootstrap_list.py",
+      "sha256": "82d137bc3ea0f4114569bfd55375709772502bdef03d471853fe2cfea4e7ae4a"
+    },
+    {
+      "path": "tests/ed2k_pack/test_kelpie.py",
+      "sha256": "4be358a96194c6e70c0799cb6df365cd4b15248e0ac45529b8e21b1976d13bbb"
+    },
+    {
+      "path": "tests/ed2k_pack/test_task_parser.py",
+      "sha256": "8dffec49d2a6c23d47bf021fff32d429f428d75fe45226b10baafea360dcafaa"
+    },
+    {
+      "path": "tests/ffmpeg_pack/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/ffmpeg_pack/test_container.py",
+      "sha256": "6842d23f1195c7d0b668f64119cd48b7d6afaf60ca95e7e17f825d2c5da26d33"
+    },
+    {
+      "path": "tests/ffmpeg_pack/test_task.py",
+      "sha256": "1036ecdf111f88fa974e6211b91848e9a63b02aa6f386de5dff69297e7b6fa8c"
+    },
+    {
+      "path": "tests/ftp_pack/test_task.py",
+      "sha256": "b337ee52c71f304e34504a71c370ba36d7be23fc5d898d0d78bcadf869273308"
+    },
+    {
+      "path": "tests/github_pack/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/github_pack/test_probe.py",
+      "sha256": "82ffd7c65e958348300c5247e2a774d772ebbae3ad52dc950a7abad53a17b353"
+    },
+    {
+      "path": "tests/github_pack/test_task.py",
+      "sha256": "af159b66c16387bb935aa4663a9cbc708442c9c3f00793b924f5cda20ee64be0"
+    },
+    {
+      "path": "tests/helpers.py",
+      "sha256": "ff7b9f39b19933cd1553942b59a81ffc21b23cad7efc111575297f9295dd6cc7"
+    },
+    {
+      "path": "tests/http_pack/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/http_pack/test_relink.py",
+      "sha256": "31cffaebce31e4a407f11a64ed6f448c640ba6645d0fec76cfa8ca2fba68395b"
+    },
+    {
+      "path": "tests/http_pack/test_subworker.py",
+      "sha256": "64fe02ddf82bce889ed8308f3b14f61d06e4336668eb90331ae0ce68f118b02c"
+    },
+    {
+      "path": "tests/http_pack/test_task_parser.py",
+      "sha256": "1bded8be97dcec7b49db3bc39d856399cdf3f6396de28c3a2131c19b798ffd02"
+    },
+    {
+      "path": "tests/huggingface_pack/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/huggingface_pack/test_task.py",
+      "sha256": "2b30ff077e403156b8705cc1a260f6f97559d12ed99cf58abeba073a69262854"
+    },
+    {
+      "path": "tests/import_android_packs.py",
+      "sha256": "46ff4bccdaf77e1b54d078bfedbd9e6f075f22f0ce8ee6b5444472f9f5a99a1f"
+    },
+    {
+      "path": "tests/m3u8_pack/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/m3u8_pack/test_manifest.py",
+      "sha256": "75c2d200b69def98d5d8d5b1eb72b1663c9d502dcc1c9f62da2346610c3383e8"
+    },
+    {
+      "path": "tests/m3u8_pack/test_proxy.py",
+      "sha256": "93bf673720030d58cc6a56d32e5900aaff61a2b23fe19b791816d26d34cff6a9"
+    },
+    {
+      "path": "tests/m3u8_pack/test_task.py",
+      "sha256": "51c746af9c504fc0c38ed6faf10783a70067a4f5f495071a471fccd1f75e0eef"
+    },
+    {
+      "path": "tests/m3u8_pack/test_task_error.py",
+      "sha256": "e706b0f1fe067ae059242793347c0dd5fdab10410f3d0ec5d3fd66ac294704cf"
+    },
+    {
+      "path": "tests/m3u8_pack/test_task_parser.py",
+      "sha256": "25d4c4f8630275031a0814bded5673bb0945882597f502e2cff1e0437df7f471"
+    },
+    {
+      "path": "tests/m3u8_pack/test_task_step.py",
+      "sha256": "8a3c0d93e29be085640555e994b5bf8fa46d5c67f162557c7a10f408e47f5273"
+    },
+    {
+      "path": "tests/test_android.py",
+      "sha256": "95fef785a75d855296536f8f3cf6c209f1917e7764b05814776968e1160894fa"
+    },
+    {
+      "path": "tests/test_application.py",
+      "sha256": "2e93039d3f076eb6f9444ec97075010ae3921313e8c214817d8a660ea9306dc5"
+    },
+    {
+      "path": "tests/test_aria2_rpc_service.py",
+      "sha256": "3ad059ade06456f7ddece6c561abeb3b2441983f22a8e5e577c7ff2bef21a247"
+    },
+    {
+      "path": "tests/test_binary_runtime.py",
+      "sha256": "8b2f161cce808f3785b7bd52a432cf6f52541f3ac88057fcfc2773cea720e6a1"
+    },
+    {
+      "path": "tests/test_bootstrap_list.py",
+      "sha256": "de48121317f37e981d1c7e251a012dfed5bebcfcdcc7352b7932a974d219cc55"
+    },
+    {
+      "path": "tests/test_browser_service.py",
+      "sha256": "0d2488bbaf7028c8d852fb0c8f69113879a00d97edc8a4db2462a1e99bc1d5e2"
+    },
+    {
+      "path": "tests/test_category.py",
+      "sha256": "054c4073e5e6a69e2436c5a0860f83930f93bfbe2e13ded0c0480532f4bf9c2f"
+    },
+    {
+      "path": "tests/test_checksum.py",
+      "sha256": "3190eaac0bc511615928e072add6d99ba704cf500171c37666780cec39960787"
+    },
+    {
+      "path": "tests/test_cli.py",
+      "sha256": "ae96d689a17378338c80b387b44ee9c00be75b29f5ab5162b1ff1463f4551b06"
+    },
+    {
+      "path": "tests/test_client.py",
+      "sha256": "959e49c3d473ebc760a1dbdfb07b56049822c9d8aef5106559f00360ac23576f"
+    },
+    {
+      "path": "tests/test_coroutine_runner.py",
+      "sha256": "243e902358fe889fc4c2b6a0be9d25f2dc65490ebd7212e4829db30a7d0a143c"
+    },
+    {
+      "path": "tests/test_data_folder.py",
+      "sha256": "d749b4dc6f8d13dafcb6bedba9a96787f3450a25a7273bfba682aae6c7b514be"
+    },
+    {
+      "path": "tests/test_default_folder.py",
+      "sha256": "97ce055fc6bee522efc90c0b9e596bb0233d30c23f2459bf3917c5c3001c5608"
+    },
+    {
+      "path": "tests/test_deploy.py",
+      "sha256": "6fe7502eb8ca2667e4c59b3b79dece504f4be98be0f2dcf0a7a7ce57397a4946"
+    },
+    {
+      "path": "tests/test_feature_pack.py",
+      "sha256": "994a2d0bb83734447eb39f27a061912630c29b800703908caac8f0f3e6a357a1"
+    },
+    {
+      "path": "tests/test_file_writer.py",
+      "sha256": "69bf55a2d3cca8f4bb245f245044be4e25f2bdfea0fc97a7c58f57218196a1de"
+    },
+    {
+      "path": "tests/test_filesystem.py",
+      "sha256": "faf44cd9b90a15e524c9b15186667dcee555cb5dea1bf18a50e999202e15a0f3"
+    },
+    {
+      "path": "tests/test_headers.py",
+      "sha256": "176df3752a765aabf3887e29c6e33e0c3b1ca3af9a87dd176094b1c9ead17b5e"
+    },
+    {
+      "path": "tests/test_name_conflict.py",
+      "sha256": "84d6950ff068360d4f196de16a3de7fe2562c658885e17ed3606e1de0b7b568c"
+    },
+    {
+      "path": "tests/test_passive_capture.py",
+      "sha256": "db4b87846fc6814ac81b677631961ae9c6da998f0697f9f4a0d908537476b834"
+    },
+    {
+      "path": "tests/test_port_listener.py",
+      "sha256": "b448378661e23bb770f81fd970ceebc097eab8f40e21ab75a7329a77a6f21415"
+    },
+    {
+      "path": "tests/test_proxy.py",
+      "sha256": "1217e668f5d26049b5ab1805a24066e8a791bc6569963d20c36dd238c1e2153a"
+    },
+    {
+      "path": "tests/test_seeding.py",
+      "sha256": "05a25066db1101859a0c5872b635fa7beae205e0e733aa059695bc5cb6a91d30"
+    },
+    {
+      "path": "tests/test_signal.py",
+      "sha256": "8121cd5df72a6a9a04d2de1b215827f4e1ffbe4d9ad66a82d883f302d23b65ec"
+    },
+    {
+      "path": "tests/test_speed_meter.py",
+      "sha256": "9e9e7cc0a5b97e2fb78be6c7c51edaba806a5871b493d428e01ee75ea680ad31"
+    },
+    {
+      "path": "tests/test_sysio.py",
+      "sha256": "ff178cd1b1c37527141bf8407321c788287faedf7be4f74cbc055ff49c7d10ea"
+    },
+    {
+      "path": "tests/test_task.py",
+      "sha256": "85898efc34ac8101acdf22351a93bb8370b4f3fda60cb37e2877d184db4c38f0"
+    },
+    {
+      "path": "tests/test_task_draft.py",
+      "sha256": "555c8986cef78aa61976ff7fc739b013bfdfdbc6dae00c216c878c06cff51483"
+    },
+    {
+      "path": "tests/test_task_service.py",
+      "sha256": "84dca2c109e7dca564df2bcde656ae14533edf8775ab4e3d67411c0a9cb7c346"
+    },
+    {
+      "path": "tests/test_translate_i18n.py",
+      "sha256": "f6283dbede7368c7abc7efe7d432d59682ac0177e7158dfe8618b893bedaf405"
+    },
+    {
+      "path": "tests/test_websocket_stream.py",
+      "sha256": "43bd8e3275adf0dfa920882b5764b53356e883096e7d0c1bea0845f62ef8ad90"
+    },
+    {
+      "path": "tests/wrapped_link_pack/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/wrapped_link_pack/test_wrapped_link.py",
+      "sha256": "cff8ec8adb184dae43cfba7f55833335f71e44934d2706f349c3dcdef98d65d1"
+    },
+    {
+      "path": "tests/yt_dlp_pack/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/yt_dlp_pack/test_binary_runtime.py",
+      "sha256": "763d521075acab0a50e920080e82ad81cb784adc0979ea63a7ae9d0b722b0c6a"
+    },
+    {
+      "path": "tests/yt_dlp_pack/test_choices.py",
+      "sha256": "6d147d9f5edb28a2747670f345db52171cc52dd93d4ae417873446fac318d921"
+    },
+    {
+      "path": "tests/yt_dlp_pack/test_task.py",
+      "sha256": "fca215b8709f05b44c685ed42b0612d09fa03434de4a4749d2bbb455da54d5c7"
+    },
+    {
+      "path": "tests/zip_pack/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/zip_pack/test_task.py",
+      "sha256": "477d332d328684d8bb29d31cb875646c3107e953f1e4215337325b56850379d1"
+    }
+  ]
+}

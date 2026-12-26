@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "id": "uiverse-galaxy.component.flip-3d-card",
+  "name": "双面 3D 翻转卡片",
+  "project": "uiverse-galaxy",
+  "purpose": "在有限面积内承载正面摘要与背面详情双层内容（来源 Cards/joe-watson-sbf_little-goat-24.html，作者 joe-watson-sbf）。",
+  "structure": "透视外框 .flip-card → 3D 旋转容器 .flip-card-inner（preserve-3d）→ 绝对重叠的 .flip-card-front 与预旋转 180° 的 .flip-card-back。",
+  "parameters": "原固定尺寸 190px×254px、perspective 1000px、圆角 1rem、1px coral 描边、投影 0 8px 14px rgba(0,0,0,.2)；翻转过渡 transform 0.8s；两面 backface-visibility: hidden。",
+  "states": "静止 0deg 显正面；悬停外框 180deg 显背面。缺失键盘触发、点击切换、背面焦点隔离与减动降级。",
+  "api": "纯展示悬停驱动；迁移后宜改为受控 data-flipped 布尔态并绑定按钮切换。",
+  "behavior": "悬停检测挂在静止外框 .flip-card 而非旋转中内层，避免侧转脱焦抖动；中途移出平滑反转向 0deg。",
+  "migration": "增加按钮点击/键盘翻转态以支持触屏和键盘；隐藏面设置 inert 防止 Tab 落入背面；解除 .title 全局类冲突和固定 px 尺寸；减动偏好下退化为透明度淡入淡出。",
+  "minimal_usage": "<div class=\"u-flip-card\" data-flipped=\"false\"><div class=\"u-flip-card-inner\"><div class=\"u-flip-card-front\">...</div><div class=\"u-flip-card-back\" inert>...</div></div></div>",
+  "not_applicable": "内含滚动区/表单录入的卡片、需要直接划选复制对比的资料表。",
+  "sources": [
+    {
+      "path": "Cards/joe-watson-sbf_little-goat-24.html",
+      "symbol": ".flip-card",
+      "line": 19,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "6645a808bc46143a4cb5018d63525cbb86a392d55297dc1a63e454b4b512de63",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/joe-watson-sbf_little-goat-24.html#L19"
+    },
+    {
+      "path": "Cards/joe-watson-sbf_little-goat-24.html",
+      "symbol": ".flip-card-inner",
+      "line": 36,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "6645a808bc46143a4cb5018d63525cbb86a392d55297dc1a63e454b4b512de63",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/joe-watson-sbf_little-goat-24.html#L36"
+    },
+    {
+      "path": "Cards/joe-watson-sbf_little-goat-24.html",
+      "symbol": ".flip-card:hover .flip-card-inner",
+      "line": 39,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "6645a808bc46143a4cb5018d63525cbb86a392d55297dc1a63e454b4b512de63",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/joe-watson-sbf_little-goat-24.html#L39"
+    },
+    {
+      "path": "Cards/joe-watson-sbf_little-goat-24.html",
+      "symbol": ".flip-card-front/.flip-card-back",
+      "line": 51,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "6645a808bc46143a4cb5018d63525cbb86a392d55297dc1a63e454b4b512de63",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/joe-watson-sbf_little-goat-24.html#L51"
+    },
+    {
+      "path": "Cards/joe-watson-sbf_little-goat-24.html",
+      "symbol": ".flip-card-back",
+      "line": 64,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "6645a808bc46143a4cb5018d63525cbb86a392d55297dc1a63e454b4b512de63",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/joe-watson-sbf_little-goat-24.html#L64"
+    }
+  ],
+  "related_resources": [
+    "uiverse-galaxy.animation.card-3d-y-flip",
+    "uiverse-galaxy.example.component-flip-3d-card"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Tailwind CSS (subset)",
+    "Inline SVG"
+  ],
+  "license": "MIT",
+  "code": "7104",
+  "display_name": "双面 3D 翻转卡片（7104）",
+  "example_paths": [
+    "projects/uiverse-galaxy/components/flip-3d-card/examples/demo.html"
+  ],
+  "preview_path": "projects/uiverse-galaxy/components/flip-3d-card/examples/demo.html"
+}

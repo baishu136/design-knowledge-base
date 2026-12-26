@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "project": "ui-moments",
+  "animation_id": "ui-moments.animation.swipe-velocity-confirm",
+  "id": "ui-moments.example.motion-swipe-velocity-confirm",
+  "name": "滑动确认末端磁吸与速度阈值判定（8616）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+  "upstream_license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "scope": "向右拖动滑块过 88% 或快速甩过 32%（>450 px/s）提交确认，最后 12 px 呈平方根磁吸；中途取消携 0.4× 速度弹回。",
+  "differences": "独立 Web 重写。精确复现 gallery/originals/gestures.html 的 220×52 轨道、12 px 平方根磁吸、88% 位置 / 450 px/s 速度双判定与解析阻尼弹簧。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 滑动推进至确认提交",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "gallery/originals/gestures.html",
+      "symbol": "swipe-confirm CSS",
+      "line": 119,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html#L119"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "symbol": "swipe magnetic snap",
+      "line": 411,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html#L411"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "symbol": "swipe velocity commit",
+      "line": 417,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html#L417"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "symbol": "swipe completion pop",
+      "line": 387,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html#L387"
+    },
+    {
+      "path": "gallery/originals/interaction.mjs",
+      "symbol": "springValue decay",
+      "line": 31,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.mjs#L31"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

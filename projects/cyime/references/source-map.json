@@ -1,0 +1,954 @@
+[
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt",
+    "symbol": "CyMotion.INSTANT",
+    "line": 31,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "af78c414e2f508539a26353a8e8a5760754233d49be4cfd2405d000987307d8a",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt#L31"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt",
+    "symbol": "CyMotion.EXIT_FAST",
+    "line": 41,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "af78c414e2f508539a26353a8e8a5760754233d49be4cfd2405d000987307d8a",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt#L41"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt",
+    "symbol": "CyMotion.LONG",
+    "line": 37,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "af78c414e2f508539a26353a8e8a5760754233d49be4cfd2405d000987307d8a",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt#L37"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt",
+    "symbol": "CyMotion.LONG_EXIT",
+    "line": 39,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "af78c414e2f508539a26353a8e8a5760754233d49be4cfd2405d000987307d8a",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt#L39"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt",
+    "symbol": "CyMotion.EmphasizedDecelerate",
+    "line": 48,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "af78c414e2f508539a26353a8e8a5760754233d49be4cfd2405d000987307d8a",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt#L48"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt",
+    "symbol": "CyMotion.MOVE_DAMPING",
+    "line": 58,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "af78c414e2f508539a26353a8e8a5760754233d49be4cfd2405d000987307d8a",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt#L58"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt",
+    "symbol": "CyMotion.MOVE_STIFFNESS",
+    "line": 59,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "af78c414e2f508539a26353a8e8a5760754233d49be4cfd2405d000987307d8a",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt#L59"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt",
+    "symbol": "CyMotion.POP_DAMPING",
+    "line": 61,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "af78c414e2f508539a26353a8e8a5760754233d49be4cfd2405d000987307d8a",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt#L61"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt",
+    "symbol": "CyMotion.POP_STIFFNESS",
+    "line": 62,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "af78c414e2f508539a26353a8e8a5760754233d49be4cfd2405d000987307d8a",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt#L62"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/KeyboardPalette.kt",
+    "symbol": "softDarkKeyContainer",
+    "line": 58,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "4ca3542573d881a2fb72d3f8a86ac0f03721b05906890d122feade7f087ee653",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/KeyboardPalette.kt#L58"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/KeyboardPalette.kt",
+    "symbol": "softDarkKeyContainer lerp",
+    "line": 59,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "4ca3542573d881a2fb72d3f8a86ac0f03721b05906890d122feade7f087ee653",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/KeyboardPalette.kt#L59"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/KeyboardPalette.kt",
+    "symbol": "SoftBlue accentLight",
+    "line": 95,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "4ca3542573d881a2fb72d3f8a86ac0f03721b05906890d122feade7f087ee653",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/KeyboardPalette.kt#L95"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/KeyboardPalette.kt",
+    "symbol": "SoftBlue accentDark",
+    "line": 96,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "4ca3542573d881a2fb72d3f8a86ac0f03721b05906890d122feade7f087ee653",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/KeyboardPalette.kt#L96"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/KeyboardPalette.kt",
+    "symbol": "PureBlack keyBgDark",
+    "line": 72,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "4ca3542573d881a2fb72d3f8a86ac0f03721b05906890d122feade7f087ee653",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/KeyboardPalette.kt#L72"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/KeyboardPalette.kt",
+    "symbol": "PureBlack specialKeyDark",
+    "line": 73,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "4ca3542573d881a2fb72d3f8a86ac0f03721b05906890d122feade7f087ee653",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/KeyboardPalette.kt#L73"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/KeyboardPalette.kt",
+    "symbol": "SoftLavender accent",
+    "line": 132,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "4ca3542573d881a2fb72d3f8a86ac0f03721b05906890d122feade7f087ee653",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/KeyboardPalette.kt#L132"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/TonalThemes.kt",
+    "symbol": "TonalThemes sakura",
+    "line": 35,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "d40947999489b6da36dafe0006f4ddda2e878ddc245b9974e9159f5ac0d3962c",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/TonalThemes.kt#L35"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/DynamicThemes.kt",
+    "symbol": "DynamicThemes",
+    "line": 18,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "766fe666ff49ec98f6ab3ed81c4fa7c3673bbaafcf443d273a143d7d5b830c7e",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/DynamicThemes.kt#L18"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CustomImageTheme.kt",
+    "symbol": "OVERLAY_ALPHA",
+    "line": 36,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "bbb326d73c4b19a174dd6c02afb1c7c7c1a08728d2c79186ca07c7a25b20cb64",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/CustomImageTheme.kt#L36"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/KeyShape.kt",
+    "symbol": "ROUNDER_RADIUS",
+    "line": 37,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "1b5cad3a3c1d71ad592afcbb047e453a73a292fa08a410b1e38cf2c767b95751",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/KeyShape.kt#L37"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/LiquidGlassStrength.kt",
+    "symbol": "LiquidGlassStrength.STRONGEST",
+    "line": 63,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "4203937073a356c9d578023e7113b8eff533db626df80a0e2126a710489143ec",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/LiquidGlassStrength.kt#L63"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/LiquidGlassStrength.kt",
+    "symbol": "LiquidLens STRONGEST",
+    "line": 65,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "4203937073a356c9d578023e7113b8eff533db626df80a0e2126a710489143ec",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/LiquidGlassStrength.kt#L65"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/LiquidGlassStrength.kt",
+    "symbol": "LiquidLens class",
+    "line": 90,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "4203937073a356c9d578023e7113b8eff533db626df80a0e2126a710489143ec",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/LiquidGlassStrength.kt#L90"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/LiquidGlass.kt",
+    "symbol": "liquidGlassCap",
+    "line": 104,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "ed39b70acdb13f05c624024c0c1e043532c7b1887235f3a9be0334f0364e8562",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/LiquidGlass.kt#L104"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/LiquidGlass.kt",
+    "symbol": "LiquidLensShader",
+    "line": 233,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "ed39b70acdb13f05c624024c0c1e043532c7b1887235f3a9be0334f0364e8562",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/LiquidGlass.kt#L233"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/GlassTopFeather.kt",
+    "symbol": "GLASS_TOP_FEATHER_STEPS",
+    "line": 28,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "92652716ef97a0a6b00db20e3c8fd783d3177272fd3cf04c14ab04db9061d20e",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/GlassTopFeather.kt#L28"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/GlassTopFeather.kt",
+    "symbol": "GLASS_TOP_FEATHER_HEIGHT",
+    "line": 27,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "92652716ef97a0a6b00db20e3c8fd783d3177272fd3cf04c14ab04db9061d20e",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/GlassTopFeather.kt#L27"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMaterial.kt",
+    "symbol": "materialSurface",
+    "line": 32,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "ce9f5b08bac6690cce5f0ed0a655022dc61684cace0648dac6607793861d884b",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/CyMaterial.kt#L32"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/MaterialRecipes.kt",
+    "symbol": "MaterialLevel",
+    "line": 4,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "98f6716c3c5ca166d7ffd14353716a59e67f6addd61bc81d6fb2288d89fd7c29",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/MaterialRecipes.kt#L4"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/KeyboardBackgroundMotion.kt",
+    "symbol": "MAX_FRAME_INTERVAL_MS",
+    "line": 89,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "d9bdd0ae80b83be52f0d7fbcd1cc889b1163bb721c1c1388a2629b9bed7a66aa",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/KeyboardBackgroundMotion.kt#L89"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyVisualPolicy.kt",
+    "symbol": "MaxGapFraction",
+    "line": 61,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "d86150b6c73fe66ec32ef8fa3b56cac1a806345956aa52c0691c6c10b6136de6",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyVisualPolicy.kt#L61"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyVisualPolicy.kt",
+    "symbol": "WideKeysGapFactor",
+    "line": 75,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "d86150b6c73fe66ec32ef8fa3b56cac1a806345956aa52c0691c6c10b6136de6",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyVisualPolicy.kt#L75"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyVisualPolicy.kt",
+    "symbol": "Qwerty gaps",
+    "line": 31,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "d86150b6c73fe66ec32ef8fa3b56cac1a806345956aa52c0691c6c10b6136de6",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyVisualPolicy.kt#L31"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyVisualPolicy.kt",
+    "symbol": "T9 gaps",
+    "line": 49,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "d86150b6c73fe66ec32ef8fa3b56cac1a806345956aa52c0691c6c10b6136de6",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyVisualPolicy.kt#L49"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardGeometry.kt",
+    "symbol": "KEYBOARD_MIN_ROW_MM",
+    "line": 90,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "702a7e8b6f7ee3e054c632972b1e8ded0bb7fad5a668d5425ba0982535542a27",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardGeometry.kt#L90"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardGeometry.kt",
+    "symbol": "FLOATING_RESIZE_MIN_HEIGHT_DP",
+    "line": 17,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "702a7e8b6f7ee3e054c632972b1e8ded0bb7fad5a668d5425ba0982535542a27",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardGeometry.kt#L17"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FrostedKeyColors.kt",
+    "symbol": "PRESSED_KEY_TINT",
+    "line": 10,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "796502a619c4dc2aa4ae3cab805b629b898756f7ed0f91d485cb3fcfe1a8f228",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FrostedKeyColors.kt#L10"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FrostedKeyColors.kt",
+    "symbol": "GLASS_LABEL_CONTRAST",
+    "line": 132,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "796502a619c4dc2aa4ae3cab805b629b898756f7ed0f91d485cb3fcfe1a8f228",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FrostedKeyColors.kt#L132"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FrostedKeyColors.kt",
+    "symbol": "WHITE_GLASS_PANEL_OPACITY",
+    "line": 110,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "796502a619c4dc2aa4ae3cab805b629b898756f7ed0f91d485cb3fcfe1a8f228",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FrostedKeyColors.kt#L110"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FrostedKeyColors.kt",
+    "symbol": "GLASS_HINT_ALPHA",
+    "line": 129,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "796502a619c4dc2aa4ae3cab805b629b898756f7ed0f91d485cb3fcfe1a8f228",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FrostedKeyColors.kt#L129"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/Fonts.kt",
+    "symbol": "CHAI_PUA_FONT",
+    "line": 22,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "284650d266b8123c280bb97ec23ae8efab922c38aadad560913d635d5e554a11",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/Fonts.kt#L22"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardKeyMetrics.kt",
+    "symbol": "LabelSize",
+    "line": 13,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "e7c4fbfcf34c06c36f0d0011314ff04266ae95d1f77de9784e3b503bbf16546b",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardKeyMetrics.kt#L13"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardKeyMetrics.kt",
+    "symbol": "FunctionIconSize",
+    "line": 12,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "e7c4fbfcf34c06c36f0d0011314ff04266ae95d1f77de9784e3b503bbf16546b",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardKeyMetrics.kt#L12"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateBarScale.kt",
+    "symbol": "CANDIDATE_TEXT_SIZE_MAX_SP",
+    "line": 56,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "b53cd1c545891933c4e413fbac0e44683dcc5355a4d1895ee3a5f6b16e175132",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateBarScale.kt#L56"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateBarScale.kt",
+    "symbol": "CANDIDATE_BAR_BASE_HEIGHT_DP",
+    "line": 10,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "b53cd1c545891933c4e413fbac0e44683dcc5355a4d1895ee3a5f6b16e175132",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateBarScale.kt#L10"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateBarScale.kt",
+    "symbol": "candidateBarScale",
+    "line": 24,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "b53cd1c545891933c4e413fbac0e44683dcc5355a4d1895ee3a5f6b16e175132",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateBarScale.kt#L24"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/GlassTextHalo.kt",
+    "symbol": "GLASS_HALO_CORE_RADIUS",
+    "line": 34,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "d63126b5ab8f1cdda0a9f5731ffaff6a40ad9457a596eac74d7ec65a9de29878",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/GlassTextHalo.kt#L34"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/GlassTextHalo.kt",
+    "symbol": "GLASS_HALO_SOFT_RADIUS",
+    "line": 36,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "d63126b5ab8f1cdda0a9f5731ffaff6a40ad9457a596eac74d7ec65a9de29878",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/GlassTextHalo.kt#L36"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyButton.kt",
+    "symbol": "LocalKeyCornerRadius",
+    "line": 78,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "38cc71c1f0f4aa2994565b1292322f9b58cf35c3a3698115850a6d2cf7456ada",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyButton.kt#L78"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyButton.kt",
+    "symbol": "KeyButton",
+    "line": 142,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "38cc71c1f0f4aa2994565b1292322f9b58cf35c3a3698115850a6d2cf7456ada",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyButton.kt#L142"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyCorners.kt",
+    "symbol": "CornerRoute",
+    "line": 15,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "f75530c5d3307fadbb16d85bf48692dfff2029bc738aed334c40109652dad61d",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyCorners.kt#L15"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceLanguageFlash.kt",
+    "symbol": "HOLD_MS",
+    "line": 17,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "b2df7c49cd77ce5cbffc6e0c5e65fb9ca2948af402aa3bb8f3345c5451eccb2c",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceLanguageFlash.kt#L17"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/ToolbarButtonIcon.kt",
+    "symbol": "ownPluginButtonIcon",
+    "line": 123,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "8feb414f588edbc9cb9bb235e21b5d0dc2ea72a9df96913d0d6b6e875f4d759c",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/ToolbarButtonIcon.kt#L123"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/keyboard/KeyboardDimensions.kt",
+    "symbol": "KeyHeight",
+    "line": 11,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "d61976d7ef211980cb3828069ec933608635605da08c7835c04af38ba77e5ff8",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/keyboard/KeyboardDimensions.kt#L11"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/keyboard/KeyboardDimensions.kt",
+    "symbol": "BubbleHeightDown",
+    "line": 13,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "d61976d7ef211980cb3828069ec933608635605da08c7835c04af38ba77e5ff8",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/keyboard/KeyboardDimensions.kt#L13"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/keyboard/ToolbarButton.kt",
+    "symbol": "DEFAULT_VISIBLE",
+    "line": 93,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "8a094c55eee3078fa85a6ca163549d7782cf049eb76a9d9ec054a79ee9a45fba",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/keyboard/ToolbarButton.kt#L93"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/settings/FrostedGlassPreferences.kt",
+    "symbol": "blurRadiusDp",
+    "line": 9,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "1a1aa2cc6936529aed07d852e9588ffa7b1b6742c87db145b534a2f268794e0b",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/settings/FrostedGlassPreferences.kt#L9"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/settings/SettingsPreferences.kt",
+    "symbol": "DEFAULT_CANDIDATE_TEXT_SIZE",
+    "line": 2142,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "6b6ea3a9e2dde2f6a889b5cd79d4a79637a816afb063975dbd151e2180d34c81",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/settings/SettingsPreferences.kt#L2142"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingKeyboardContainer.kt",
+    "symbol": "FloatingKeyboardCardCorner",
+    "line": 95,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "99d5678dbdd9d8a9fc8f8fcc7bb4d9e56be02a66551ce7d37395410c46168df9",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingKeyboardContainer.kt#L95"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingKeyboardContainer.kt",
+    "symbol": "FloatingKeyboardContainer",
+    "line": 130,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "99d5678dbdd9d8a9fc8f8fcc7bb4d9e56be02a66551ce7d37395410c46168df9",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingKeyboardContainer.kt#L130"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt",
+    "symbol": "floatingLockOutline",
+    "line": 265,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "40da1fd69846ff28da8fccacce974fc2de1d084732bd87065810da9750ae5dc2",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt#L265"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt",
+    "symbol": "FLOATING_LOCK_HOLD_MS",
+    "line": 100,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "40da1fd69846ff28da8fccacce974fc2de1d084732bd87065810da9750ae5dc2",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt#L100"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt",
+    "symbol": "FLOATING_UNLOCK_HOLD_MS",
+    "line": 102,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "40da1fd69846ff28da8fccacce974fc2de1d084732bd87065810da9750ae5dc2",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt#L102"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt",
+    "symbol": "FLOATING_HOLD_QUIET_MS",
+    "line": 104,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "40da1fd69846ff28da8fccacce974fc2de1d084732bd87065810da9750ae5dc2",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt#L104"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt",
+    "symbol": "FLOATING_LOCK_SHAKE_MS",
+    "line": 173,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "40da1fd69846ff28da8fccacce974fc2de1d084732bd87065810da9750ae5dc2",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt#L173"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingDockGesture.kt",
+    "symbol": "FLOATING_DOCK_DURATION_MILLIS",
+    "line": 34,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "954438d6bfcf1a11973c9ec3444c2a8750d78f72dee7a0f3c28dfc52e7a2907f",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingDockGesture.kt#L34"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardPositionHighlight.kt",
+    "symbol": "POSITION_HIGHLIGHT_HOLD_MILLIS",
+    "line": 27,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "8c20568baf254f4e6afcf370777824512c2fec07c97286c6966cfcdae36f8c0f",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardPositionHighlight.kt#L27"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingRotation.kt",
+    "symbol": "FLOATING_ROTATION_SNAP_DEGREES",
+    "line": 10,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "7d05f14d44ec8a2ef0c978b1f87ea3ad8c70bd2044287236187e368fca62bc38",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingRotation.kt#L10"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingRotation.kt",
+    "symbol": "floatingRotatedOffsetBounds",
+    "line": 55,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "7d05f14d44ec8a2ef0c978b1f87ea3ad8c70bd2044287236187e368fca62bc38",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingRotation.kt#L55"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitKeyboardGeometry.kt",
+    "symbol": "MIN_SCREEN_WIDTH_DP",
+    "line": 69,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "4d88fd7a331fd8614d697b19a033901452ca7b9c0236b9d4e78213b3b926f674",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitKeyboardGeometry.kt#L69"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitKeyboardGeometry.kt",
+    "symbol": "SplitKeyboardGap",
+    "line": 253,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "4d88fd7a331fd8614d697b19a033901452ca7b9c0236b9d4e78213b3b926f674",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitKeyboardGeometry.kt#L253"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitKeyboardGeometry.kt",
+    "symbol": "JOIN_GAP_FRACTION",
+    "line": 52,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "4d88fd7a331fd8614d697b19a033901452ca7b9c0236b9d4e78213b3b926f674",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitKeyboardGeometry.kt#L52"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitKeyboardGeometry.kt",
+    "symbol": "JOIN_TRAVEL_FRACTION",
+    "line": 55,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "4d88fd7a331fd8614d697b19a033901452ca7b9c0236b9d4e78213b3b926f674",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitKeyboardGeometry.kt#L55"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitJoinMotion.kt",
+    "symbol": "SplitJoin spring",
+    "line": 71,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "1e2e881e49e6f8250d38c874b3e763b18777d5e03877cd17b16919b352a3a926",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitJoinMotion.kt#L71"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitJoinMotion.kt",
+    "symbol": "SplitJoin overshoot 0.12",
+    "line": 40,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "1e2e881e49e6f8250d38c874b3e763b18777d5e03877cd17b16919b352a3a926",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitJoinMotion.kt#L40"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SwipeBubbleOverlay.kt",
+    "symbol": "KeyboardSwipeBubbleOverlay",
+    "line": 49,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "eef52d732f02560a7c8544c23f3378553b2889e0f9f872024e4f6ee1ffdd068e",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SwipeBubbleOverlay.kt#L49"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SwipeBubbleOverlay.kt",
+    "symbol": "ChoiceBubbleMotion",
+    "line": 116,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "eef52d732f02560a7c8544c23f3378553b2889e0f9f872024e4f6ee1ffdd068e",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SwipeBubbleOverlay.kt#L116"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SwipeBubble.kt",
+    "symbol": "paintSwipeBubble",
+    "line": 357,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "ec89fdb40079b659ab7079762d421aa8e94b89397cc701d42dabb1b71e8d3af9",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SwipeBubble.kt#L357"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SwipeBubble.kt",
+    "symbol": "PRESS_BUBBLE_RELEASE_DELAY_MS",
+    "line": 88,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "ec89fdb40079b659ab7079762d421aa8e94b89397cc701d42dabb1b71e8d3af9",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SwipeBubble.kt#L88"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/PressBubbleLayer.kt",
+    "symbol": "PressBubbleDrawable",
+    "line": 89,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "ec91ca5a2daa370842512e674985b339a7a303a80c35c8b5bf5101f6232dbb12",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/PressBubbleLayer.kt#L89"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateBar.kt",
+    "symbol": "CandidateBarVisuals",
+    "line": 158,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "6607ac521c917676bffe4e652aba77ba130987f02371ac9c2525e3f4450fda92",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateBar.kt#L158"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidatePullGestures.kt",
+    "symbol": "PullToExpandCandidates",
+    "line": 202,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "ab8a67329eba77adfc9b8e19d58d600f383bf002742aeb7644cb3174158281b9",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidatePullGestures.kt#L202"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidatePullGestures.kt",
+    "symbol": "RubberBand.RELEASE_MS",
+    "line": 72,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "ab8a67329eba77adfc9b8e19d58d600f383bf002742aeb7644cb3174158281b9",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidatePullGestures.kt#L72"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidatePullGestures.kt",
+    "symbol": "PULL_RESISTANCE",
+    "line": 75,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "ab8a67329eba77adfc9b8e19d58d600f383bf002742aeb7644cb3174158281b9",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidatePullGestures.kt#L75"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateFling.kt",
+    "symbol": "CANDIDATE_FLING_FRICTION",
+    "line": 27,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "9e7a2facddf34b9c1d6cbf9b97a278d9b9e55252938dba289aa9e8488d399142",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateFling.kt#L27"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/ReorderableToolbar.kt",
+    "symbol": "TOOLBAR_REORDER_HOLD_MS",
+    "line": 190,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "9b2526511942a669aafe103de834948f0858c4ef04c93fb9ba4dcb9ad801ced7",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/ReorderableToolbar.kt#L190"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardPanelReveal.kt",
+    "symbol": "KeyboardPanelReveal",
+    "line": 86,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "8fdb4265b1d15eabb151675152a5b80df5c8bb095115a30ddbc9e67c497a3a1e",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardPanelReveal.kt#L86"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardPanelMotion.kt",
+    "symbol": "rememberHandwritingExpansion",
+    "line": 20,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "1a5eec9553f2bdf38e749beadaf54d4483b3ee85ed01e98bfbb1e19e2581f07c",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardPanelMotion.kt#L20"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/HandwritingKeyboardLayout.kt",
+    "symbol": "HandwritingKeyboardLayout",
+    "line": 126,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "812f237b400c6b37ef7833d0ce55281fafeab43aa207ee3181fe0f2407dab26b",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/HandwritingKeyboardLayout.kt#L126"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/handwriting/StrokeRenderer.kt",
+    "symbol": "sPenWidthFactor",
+    "line": 33,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "e1b223a056bfefea20324f85784e6608fcbe8a46fecb0634aad55a12e2654dc2",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/handwriting/StrokeRenderer.kt#L33"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/caption/CaptionController.kt",
+    "symbol": "FONT_SP",
+    "line": 1306,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "6bd1f4ace2896220ee2dc7c5ff264ad40739d7f6e41105f05b579a3139b4a105",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/caption/CaptionController.kt#L1306"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/caption/CaptionStyle.kt",
+    "symbol": "PanelCorner",
+    "line": 48,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "6505390ac2ce7f7c3cc7528188ca2f9cbed50c116c336c2be3bf6b04fb410171",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/caption/CaptionStyle.kt#L48"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/caption/CaptionBarWindow.kt",
+    "symbol": "LANDSCAPE_SHARE",
+    "line": 18,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "c2de2374a9313692ad4c1a6672f235530a0ab433572979258bd3db39ef625b21",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/caption/CaptionBarWindow.kt#L18"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/caption/CaptionBarWindow.kt",
+    "symbol": "TOP_SAFE_MARGIN_DP",
+    "line": 23,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "c2de2374a9313692ad4c1a6672f235530a0ab433572979258bd3db39ef625b21",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/caption/CaptionBarWindow.kt#L23"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/caption/CallCaptionBar.kt",
+    "symbol": "CallCaptionBar",
+    "line": 77,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "89796b9134d559363f55ecd8c950ef4997bde131479bea347275d26067ddaf28",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/caption/CallCaptionBar.kt#L77"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/caption/SoundRibbon.kt",
+    "symbol": "ATTACK",
+    "line": 22,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "d314af2ea7d1a5aa5e55f504eda1dbfca1f17543d642828c20b9d08aa5f19b0b",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/caption/SoundRibbon.kt#L22"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/caption/ProgressiveText.kt",
+    "symbol": "CATCH_UP_S",
+    "line": 41,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "96e309667c1e8e02e68510b82b2104beded12e97ca23baca07181967bdcbf798",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/caption/ProgressiveText.kt#L41"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/caption/CaptionFrames.kt",
+    "symbol": "CAPTION_TICK_MS",
+    "line": 15,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "3ad204e5067ba6f2d4bf465ecb2f903835a6517d97f4010bf0e96ca7090bd287",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/caption/CaptionFrames.kt#L15"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt",
+    "symbol": "keyGlowScale",
+    "line": 258,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "d735b4ab04ede90cda9993d055f77d040b69cc9594f6e786b6cc52a4e568f874",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt#L258"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt",
+    "symbol": "KEY_GLOW_DURATION_MS",
+    "line": 32,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "d735b4ab04ede90cda9993d055f77d040b69cc9594f6e786b6cc52a4e568f874",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt#L32"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt",
+    "symbol": "KEY_CAP_DURATION_MS",
+    "line": 33,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "d735b4ab04ede90cda9993d055f77d040b69cc9594f6e786b6cc52a4e568f874",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt#L33"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt",
+    "symbol": "KEY_GLOW_HOLD_ALPHA",
+    "line": 35,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "d735b4ab04ede90cda9993d055f77d040b69cc9594f6e786b6cc52a4e568f874",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt#L35"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt",
+    "symbol": "KEY_GLOW_RELEASE_MS",
+    "line": 36,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "d735b4ab04ede90cda9993d055f77d040b69cc9594f6e786b6cc52a4e568f874",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt#L36"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGapLight.kt",
+    "symbol": "GAP_LIGHT_WAVE_DP_PER_MS",
+    "line": 131,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "df4c9f1136e34e2e96ad1451a1ab021f35db8f7c3ab89dcf99fbfc9ed34eb179",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGapLight.kt#L131"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGapLight.kt",
+    "symbol": "GAP_LIGHT_RISE_MS",
+    "line": 132,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "df4c9f1136e34e2e96ad1451a1ab021f35db8f7c3ab89dcf99fbfc9ed34eb179",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGapLight.kt#L132"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGapLight.kt",
+    "symbol": "GAP_LIGHT_SWEEP_MS",
+    "line": 133,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "df4c9f1136e34e2e96ad1451a1ab021f35db8f7c3ab89dcf99fbfc9ed34eb179",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGapLight.kt#L133"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/GapLightNet.kt",
+    "symbol": "GAP_LIGHT_PRESS_MS",
+    "line": 218,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "a825b38723eb0bca4d739e14ed6cbfe0b1ae0d0e069add9dc3d1b98534826298",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/GapLightNet.kt#L218"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/GapLightNet.kt",
+    "symbol": "GAP_LIGHT_TAIL_STEPS",
+    "line": 215,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "a825b38723eb0bca4d739e14ed6cbfe0b1ae0d0e069add9dc3d1b98534826298",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/GapLightNet.kt#L215"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/GapLightNet.kt",
+    "symbol": "GAP_LIGHT_VOICE_GLIDE_MS",
+    "line": 223,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "a825b38723eb0bca4d739e14ed6cbfe0b1ae0d0e069add9dc3d1b98534826298",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/GapLightNet.kt#L223"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt",
+    "symbol": "SPACE_VOICE_LOCK_FLASH_IN_MS",
+    "line": 307,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "217df39e9464d8605768c7fb05e7fdf8d79b3cee59b74d2ddeb5e42469ee2433",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt#L307"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt",
+    "symbol": "SPACE_VOICE_LOCK_FLASH_OUT_MS",
+    "line": 308,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "217df39e9464d8605768c7fb05e7fdf8d79b3cee59b74d2ddeb5e42469ee2433",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt#L308"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt",
+    "symbol": "voiceLock pop spring",
+    "line": 191,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "217df39e9464d8605768c7fb05e7fdf8d79b3cee59b74d2ddeb5e42469ee2433",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt#L191"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt",
+    "symbol": "voiceLockLeft spring",
+    "line": 195,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "217df39e9464d8605768c7fb05e7fdf8d79b3cee59b74d2ddeb5e42469ee2433",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt#L195"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/BottomLiftFeel.kt",
+    "symbol": "BOTTOM_LIFT_SELECT_MS",
+    "line": 4,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "a2f5acea850f849cadd576c3057b65aff37edf07cf0592a8917b498ca3ff5430",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/BottomLiftFeel.kt#L4"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/BottomLiftCursorStrip.kt",
+    "symbol": "bottomLift select spring",
+    "line": 84,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "79b47377cbdb421e69f997930791073147088f783a486af5f313643c77766602",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/BottomLiftCursorStrip.kt#L84"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/service/XimeInputMethodService.kt",
+    "symbol": "HIDDEN_QUIET_DELAY_MS",
+    "line": 213,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "f081b24b0e9eb103b3a643f03d53685e0794bf384e115f2857abd87285b438f4",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/service/XimeInputMethodService.kt#L213"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/service/ImeGlassBlurWindow.kt",
+    "symbol": "ImeGlassBlurWindow.park",
+    "line": 199,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "3582df0f1966767c037d3cec915dabfa0e5e003fd11574fbff8e14e18dd8214f",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/service/ImeGlassBlurWindow.kt#L199"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/service/FeedbackManager.kt",
+    "symbol": "STALE_SOUND_MS",
+    "line": 167,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "90f5344a5b38fdedc7b0a52078dad808ddf0c77f0b4be3f550045e98404b9a0a",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/service/FeedbackManager.kt#L167"
+  },
+  {
+    "path": "app/src/main/java/com/kingzcheung/xime/rime/InputCommandQueue.kt",
+    "symbol": "InputCommandQueue",
+    "line": 19,
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "sha256": "2ba11a04926374020317fa70c2d0146f8bf49bad9a9d200046feb69ed096d8ad",
+    "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/rime/InputCommandQueue.kt#L19"
+  }
+]

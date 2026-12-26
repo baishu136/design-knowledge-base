@@ -35,6 +35,16 @@ Web 双层选项可从 `smooth-option-switcher.component.plan-switcher` 进入�
 
 小屏方向键交互可从 `lilt.animation.cursor-glide` 和 `lilt.animation.scroll-wave` 进入。[Lilt 组件演示](demos.html#lilt.component.list)使用独立 Web 实现。Response 字段是求解器响应参数，不能写入固定时长。Go 样例的编译状态单独记录。
 
+纯 CSS 零脚本微交互片段可从 `uiverse-galaxy.component.pushable-3d-button` 与 `uiverse-galaxy.animation.wave-label-underline-reveal` 进入。迁移前必须隔离裸标签选择器、将 `display:none` 改为可聚焦隐藏并补齐 `prefers-reduced-motion`；单文件局部 `--*` 变量不可当全库 Token，且保留原社区作者署名。
+
+无彩极简触觉控件与解析阻尼弹簧可从 `ui-moments.animation.jelly-directional-stretch` 与 `ui-moments.component.detent-dial` 进入。仅复用 MIT 原创核心（36 控件与 18 加载器），不混入 Geist OFL-1.1 字体或仓内 Fluent UI / Astryx 第三方示例；画廊自动复位计时器须替换为真实业务回调。
+
+桌面 Fluent 高密度下载工作台与不抢焦亚克力通知栈可从 `ghost-downloader-3.component.acrylic-popup-stack` 与 `ghost-downloader-3.animation.segmented-progress-easing` 进入。项目主线为 GPL-3.0 Qt/PySide6 桌面端，凡委托外部 `pyside6-fluent-widgets` 的动画参数保持 `null`，且不与同仓 `android/` Compose 工程混写 Token。
+
+Android 离线中文输入法物理键盘、液态透镜键帽与实时字幕可从 `cyime.component.tri-state-floating-keyboard-container` 与 `cyime.animation.keycap-hermite-press-glow` 进入。遵守 GPL-3.0 并排除 CyIME/Xime 商标、官方包名与非商用离线模型；AGSL 仅 API 33+ 生效，迁移须保留轻量回退路径。
+
+本地优先多形态 AI 用量监控桌面应用可从 `token-monitor.animation.numeric-glyph-roll`、`token-monitor.component.edge-dock-rail-and-card` 与 `token-monitor.component.macos-notch-panel` 进入。核心桌面端采用 MIT 零框架纯 Web 平台 API（WAAPI / Popover / Anchor Positioning / SVG 局部模糊），严守与第三方厂商图标、Basil CC-BY-4.0 图标及官网 `site/` Commons Clause 光效资产的边界。
+
 ## 每个组件必须提供 HTML 演示
 
 1. 新增和更新任何项目的组件时，同步交付可离线打开、能操作的 HTML。默认位置为 `projects/<项目>/components/<组件>/examples/demo.html`，同目录放 `example.json`。不得用截图、空壳或只展示源码的页面替代。只有父子组件需要组合演示完整交互时，才可共用同一项目的页面。每个组件仍需独立索引、直达链接和测试场景。

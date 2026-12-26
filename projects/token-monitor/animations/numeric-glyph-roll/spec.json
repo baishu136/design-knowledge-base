@@ -1,0 +1,205 @@
+{
+  "schema_version": "1.0",
+  "id": "token-monitor.animation.numeric-glyph-roll",
+  "name": "四通道二阶物理数字滚轮动效",
+  "project": "token-monitor",
+  "category": "keyframe",
+  "effect": "复刻 iOS 26.5 SwiftUI `.contentTransition(.numericText)` 质感：未变前后缀平滑位移，变动数位按增减方向自左向右空间波浪滚入/滚出，叠加 4 条闭式二阶阻尼响应（位移过冲、缩放、透明度与墨迹自适应高斯模糊）；另提供 420ms 四次缓出计数模式。",
+  "applicable": "高显著度 KPI 总量、费用、配额与大字实时读数。",
+  "not_applicable": "未经视口预算裁切的数百行密集表格同时高频刷新。",
+  "trigger": "Token 总量、费用、Edge Dock/Notch 读数或明细行数值变化，及周期切换（`period: true` / `whole: true`）。",
+  "start_state": {
+    "translate_y_em": "±0.59375 * ink",
+    "scale": 0.3984375,
+    "opacity": 0,
+    "blur_em": "0.16 * ink"
+  },
+  "end_state": {
+    "translate_y_em": 0,
+    "scale": 1,
+    "opacity": 1,
+    "blur_em": 0,
+    "restored_plain_text": true
+  },
+  "timing": {
+    "duration_ms": {
+      "glyph": 650,
+      "layout": 250,
+      "live_wave": 150,
+      "period_wave_cap": 250,
+      "total_budget": 900,
+      "row_count_default": 420
+    },
+    "delay_ms": {
+      "per_glyph": "spatial wave 0..150ms (live) or min(250, 32*dx/fontSize)ms (period); 0ms on interrupted/whole"
+    },
+    "easing": {
+      "sampled_glyph": "linear",
+      "companion_layout": "cubic-bezier(0, 0, 0.58, 1)",
+      "count_mode": "1 - (1 - t)^4"
+    },
+    "spring": {
+      "position_damping": 0.55,
+      "position_period_s": 0.353,
+      "body_damping": 1,
+      "body_period_s": 0.278,
+      "blur_damping": 0.91,
+      "blur_period_s": 0.398,
+      "smear_damping": 1,
+      "smear_period_s": 0.22
+    },
+    "repeat": null
+  },
+  "properties": {
+    "travel_ink_ratio": 0.59375,
+    "min_scale": 0.3984375,
+    "scale_span": 0.6015625,
+    "blur_em_ink_ratio": 0.16,
+    "piecewise_error_tolerance": 0.002,
+    "base_samples": 49,
+    "period_pace_ms_per_em": 32,
+    "retarget_layers": 2,
+    "retarget_floor": 0.25,
+    "canvas_ink_ratio_fallback": 0.72
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": [
+    "48 段区间采样 4 条闭式二阶阻尼阶跃响应，二分抽稀至误差 <= 0.002 并缓存常规帧",
+    "beginRolls() 两阶段批量读写 DOMRect 防布局抖动，统一对齐 document.timeline.currentTime",
+    "固定宽实时读数（beginDigitRoll）移除 filter 仅动 transform/opacity 走纯合成层"
+  ],
+  "synchronization": "利用 WAAPI 播放抽稀后的物理关键帧包络，通过负边距 `mask-image` 在不改变行盒高度的前提下柔化裁切进出字形；完整读数保留在视觉隐藏的 `.token-number-reading` 供读屏读取，动态字形层标 `aria-hidden=\"true\"`。分析上，四通道独立阻尼周期让位移动画略带弹性回弹的同时，模糊与主体缩放按临界/高阻尼收敛避免晃眼。",
+  "interruption": "`capture(el)` 读取在途字形当前计算态；周期连切每位最多保留 `retargetLayers = 2` 个退场层并舍弃透明度 `< 0.25` 残影，每个旧字形保留独立 `departedAt` 与 `exitDirection` 续跑。",
+  "gesture": null,
+  "accessibility": "接入 `reducedMotion()` 直接调用 `settle()` 瞬切终值；读屏始终读取完整 `.token-number-reading` 而非零散单字。",
+  "dependencies": [
+    "Electron 45.8.2",
+    "Node >=22.22.0",
+    "Vanilla HTML/CSS/JS (zero UI framework)",
+    "Web Animations API",
+    "CSS Popover & Anchor Positioning",
+    "Canvas 2D & SVG Filters",
+    "koffi FFI (macOS Liquid Glass / Win32)",
+    "Windows Direct2D HostBackdrop (C#/.NET)"
+  ],
+  "sources": [
+    {
+      "path": "src/electron/tokenNumberAnimation.js",
+      "symbol": "glyphDuration",
+      "line": 21,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "54197847fb6dd3b1d780f0a6dcbfcfd62681f1fe8e1c0f91bcf8a0dc16afb522",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/tokenNumberAnimation.js#L21"
+    },
+    {
+      "path": "src/electron/tokenNumberAnimation.js",
+      "symbol": "layoutDuration",
+      "line": 23,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "54197847fb6dd3b1d780f0a6dcbfcfd62681f1fe8e1c0f91bcf8a0dc16afb522",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/tokenNumberAnimation.js#L23"
+    },
+    {
+      "path": "src/electron/tokenNumberAnimation.js",
+      "symbol": "easing",
+      "line": 24,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "54197847fb6dd3b1d780f0a6dcbfcfd62681f1fe8e1c0f91bcf8a0dc16afb522",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/tokenNumberAnimation.js#L24"
+    },
+    {
+      "path": "src/electron/tokenNumberAnimation.js",
+      "symbol": "wave",
+      "line": 30,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "54197847fb6dd3b1d780f0a6dcbfcfd62681f1fe8e1c0f91bcf8a0dc16afb522",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/tokenNumberAnimation.js#L30"
+    },
+    {
+      "path": "src/electron/tokenNumberAnimation.js",
+      "symbol": "periodPace",
+      "line": 31,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "54197847fb6dd3b1d780f0a6dcbfcfd62681f1fe8e1c0f91bcf8a0dc16afb522",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/tokenNumberAnimation.js#L31"
+    },
+    {
+      "path": "src/electron/tokenNumberAnimation.js",
+      "symbol": "periodWave",
+      "line": 32,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "54197847fb6dd3b1d780f0a6dcbfcfd62681f1fe8e1c0f91bcf8a0dc16afb522",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/tokenNumberAnimation.js#L32"
+    },
+    {
+      "path": "src/electron/tokenNumberAnimation.js",
+      "symbol": "retargetLayers",
+      "line": 36,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "54197847fb6dd3b1d780f0a6dcbfcfd62681f1fe8e1c0f91bcf8a0dc16afb522",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/tokenNumberAnimation.js#L36"
+    },
+    {
+      "path": "src/electron/tokenNumberAnimation.js",
+      "symbol": "retargetFloor",
+      "line": 37,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "54197847fb6dd3b1d780f0a6dcbfcfd62681f1fe8e1c0f91bcf8a0dc16afb522",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/tokenNumberAnimation.js#L37"
+    },
+    {
+      "path": "src/electron/tokenNumberAnimation.js",
+      "symbol": "position response",
+      "line": 137,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "54197847fb6dd3b1d780f0a6dcbfcfd62681f1fe8e1c0f91bcf8a0dc16afb522",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/tokenNumberAnimation.js#L137"
+    },
+    {
+      "path": "src/electron/tokenNumberAnimation.js",
+      "symbol": "travel ink ratio",
+      "line": 146,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "54197847fb6dd3b1d780f0a6dcbfcfd62681f1fe8e1c0f91bcf8a0dc16afb522",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/tokenNumberAnimation.js#L146"
+    },
+    {
+      "path": "src/electron/renderer/rowNumberMotion.js",
+      "symbol": "rowNumberMotion.animate",
+      "line": 86,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "cb65c9cc0fb73fd78bcc6ac3ea140759e21d1c7f5996ecc81e471e8847115712",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/rowNumberMotion.js#L86"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "批量读写与关键帧缓存大幅降低 CPU 开销；但主大数字的 `filter: blur(...)` 会分配临时光栅表面，低端 GPU 上高频连续跳动须实机核验（实时高频读数已通过 `beginDigitRoll` 剔除 blur）。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "9911",
+  "display_name": "四通道二阶物理数字滚轮动效（9911）",
+  "example_paths": [
+    "projects/token-monitor/animations/numeric-glyph-roll/preview/demo.html"
+  ],
+  "related_resources": [
+    "token-monitor.example.motion-numeric-glyph-roll"
+  ],
+  "preview_path": "projects/token-monitor/animations/numeric-glyph-roll/preview/demo.html"
+}

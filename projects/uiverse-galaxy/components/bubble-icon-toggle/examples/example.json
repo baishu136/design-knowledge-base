@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "project": "uiverse-galaxy",
+  "component_id": "uiverse-galaxy.component.bubble-icon-toggle",
+  "id": "uiverse-galaxy.example.component-bubble-icon-toggle",
+  "name": "胶囊图标弹性切换开关 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "upstream_repository": "https://github.com/uiverse-io/galaxy",
+  "upstream_license": "MIT",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "Toggle-switches/Galahhad_modern-quail-75.html",
+      "symbol": ".switch custom properties",
+      "line": 22,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "553e7671a705457fd65beef9157f67d0fba1f89223189600b76be4355badff79",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/Galahhad_modern-quail-75.html#L22"
+    },
+    {
+      "path": "Toggle-switches/Galahhad_modern-quail-75.html",
+      "symbol": "--switch-checked-bg",
+      "line": 25,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "553e7671a705457fd65beef9157f67d0fba1f89223189600b76be4355badff79",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/Galahhad_modern-quail-75.html#L25"
+    },
+    {
+      "path": "Toggle-switches/Galahhad_modern-quail-75.html",
+      "symbol": "--switch-transition",
+      "line": 27,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "553e7671a705457fd65beef9157f67d0fba1f89223189600b76be4355badff79",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/Galahhad_modern-quail-75.html#L27"
+    },
+    {
+      "path": "Toggle-switches/Galahhad_modern-quail-75.html",
+      "symbol": "--circle-diameter",
+      "line": 29,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "553e7671a705457fd65beef9157f67d0fba1f89223189600b76be4355badff79",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/Galahhad_modern-quail-75.html#L29"
+    },
+    {
+      "path": "Toggle-switches/Galahhad_modern-quail-75.html",
+      "symbol": ".switch input hidden",
+      "line": 48,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "553e7671a705457fd65beef9157f67d0fba1f89223189600b76be4355badff79",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/Galahhad_modern-quail-75.html#L48"
+    },
+    {
+      "path": "Toggle-switches/Galahhad_modern-quail-75.html",
+      "symbol": ".slider::before",
+      "line": 125,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "553e7671a705457fd65beef9157f67d0fba1f89223189600b76be4355badff79",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/Galahhad_modern-quail-75.html#L125"
+    },
+    {
+      "path": "Toggle-switches/Galahhad_modern-quail-75.html",
+      "symbol": ".switch input:checked+.slider .checkmark",
+      "line": 140,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "553e7671a705457fd65beef9157f67d0fba1f89223189600b76be4355badff79",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/Galahhad_modern-quail-75.html#L140"
+    },
+    {
+      "path": "Toggle-switches/Galahhad_modern-quail-75.html",
+      "symbol": ".switch input:checked+.slider .circle",
+      "line": 156,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "553e7671a705457fd65beef9157f67d0fba1f89223189600b76be4355badff79",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/Galahhad_modern-quail-75.html#L156"
+    }
+  ],
+  "scope": "点击或按空格切换开关，观察滑块 200 ms 过冲、拖尾短线与内部叉号/对勾互换。",
+  "differences": "隔离重写自 Toggle-switches/Galahhad_modern-quail-75.html。修补原片段 display:none 导致的键盘不可达问题，改为视觉隐藏 + role=\"switch\" + :focus-visible 轮廓，并保留原 46×24 几何与 0.2s 过冲曲线。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。点击与空格切换、2 倍放大与禁用态",
+  "runtime_evidence": "component-validation.json"
+}

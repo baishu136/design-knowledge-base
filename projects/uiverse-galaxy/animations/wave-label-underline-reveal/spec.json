@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "id": "uiverse-galaxy.animation.wave-label-underline-reveal",
+  "name": "逐字波浪浮动标签与中心双向展开下划线",
+  "project": "uiverse-galaxy",
+  "category": "focus-reveal",
+  "effect": "聚焦时标签各字符按 50ms 级联上浮 20px 并缩字变蓝，同时 2px 底线自中点向两侧对称展开至满宽。",
+  "applicable": "短标题（≤8 字符）单行登录或表单字段。",
+  "not_applicable": "长标签、多行文本域或未改 :not(:placeholder-shown) 的非必填字段。",
+  "trigger": ".input:focus（上浮+下划线）与 .input:valid（失焦保持标签高位）。",
+  "start_state": {
+    "label_translate_y_px": 0,
+    "label_font_size_px": 18,
+    "label_color": "#999",
+    "bar_half_width_pct": 0
+  },
+  "end_state": {
+    "label_translate_y_px": -20,
+    "label_font_size_px": 14,
+    "label_color": "#5264AE",
+    "bar_half_width_pct": 50
+  },
+  "timing": {
+    "duration_ms": {
+      "char": 200,
+      "bar": 200
+    },
+    "delay_ms": {
+      "char_step": 50
+    },
+    "easing": "ease",
+    "spring": null,
+    "repeat": false
+  },
+  "properties": {
+    "input_width_px": 200,
+    "bar_height_px": 2,
+    "char_count_sample": 4,
+    "max_sample_stagger_ms": 150
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "label_translate_y_px": 0,
+      "label_font_size_px": 18,
+      "label_color": "#999",
+      "bar_half_width_pct": 0
+    },
+    "to": {
+      "label_translate_y_px": -20,
+      "label_font_size_px": 14,
+      "label_color": "#5264AE",
+      "bar_half_width_pct": 50
+    }
+  },
+  "synchronization": "通用兄弟组合器 ~ 将 input 伪类映射至 .bar 与 .label-char。内联 --index 乘 0.05s 零 JS 生成字符波浪；.bar:before(left:50%) 与 :after(right:50%) 同步将 width 从 0 扩至 50% 拼成中心展开底线。",
+  "interruption": "快速失焦时各字符退场仍带原延迟，末尾字符滞后回落；生产若希望退场利落可将常态 delay 置 0s。",
+  "gesture": null,
+  "accessibility": "源码清除 outline:none 且拆字干扰读屏；生产须保留焦点提示、拆分节点设 aria-hidden 并配完整 sr-only 标签，减动下归零延迟。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Tailwind CSS (subset)",
+    "Inline SVG"
+  ],
+  "sources": [
+    {
+      "path": "Inputs/AbanoubMagdy1_afraid-yak-99.html",
+      "symbol": ".wave-group HTML --index",
+      "line": 5,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "c6d57ff2af73d470d743f01c041c0d3145424f3acae0b48a937904fb22d954c3",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/AbanoubMagdy1_afraid-yak-99.html#L5"
+    },
+    {
+      "path": "Inputs/AbanoubMagdy1_afraid-yak-99.html",
+      "symbol": ".wave-group .label-char",
+      "line": 44,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "c6d57ff2af73d470d743f01c041c0d3145424f3acae0b48a937904fb22d954c3",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/AbanoubMagdy1_afraid-yak-99.html#L44"
+    },
+    {
+      "path": "Inputs/AbanoubMagdy1_afraid-yak-99.html",
+      "symbol": ".wave-group floating label active",
+      "line": 49,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "c6d57ff2af73d470d743f01c041c0d3145424f3acae0b48a937904fb22d954c3",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/AbanoubMagdy1_afraid-yak-99.html#L49"
+    },
+    {
+      "path": "Inputs/AbanoubMagdy1_afraid-yak-99.html",
+      "symbol": ".wave-group .bar:before/.bar:after",
+      "line": 66,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "c6d57ff2af73d470d743f01c041c0d3145424f3acae0b48a937904fb22d954c3",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/AbanoubMagdy1_afraid-yak-99.html#L66"
+    },
+    {
+      "path": "Inputs/AbanoubMagdy1_afraid-yak-99.html",
+      "symbol": ".wave-group underline focus expand",
+      "line": 80,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "c6d57ff2af73d470d743f01c041c0d3145424f3acae0b48a937904fb22d954c3",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/AbanoubMagdy1_afraid-yak-99.html#L80"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "原实现过渡 font-size 与 width 且写 transition:all 会触发重排；迁移推荐改为 transform scale + scaleX 零重排实现。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "7613",
+  "display_name": "逐字波浪浮动标签与中心双向展开下划线（7613）",
+  "example_paths": [
+    "projects/uiverse-galaxy/components/wave-label-input/examples/demo.html"
+  ],
+  "related_resources": [
+    "uiverse-galaxy.component.wave-label-input",
+    "uiverse-galaxy.example.component-wave-label-input"
+  ],
+  "preview_path": "projects/uiverse-galaxy/components/wave-label-input/examples/demo.html"
+}

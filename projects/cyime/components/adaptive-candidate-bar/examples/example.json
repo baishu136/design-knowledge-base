@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "project": "cyime",
+  "component_id": "cyime.component.adaptive-candidate-bar",
+  "id": "cyime.example.component-adaptive-candidate-bar",
+  "name": "自适应候选栏与向下揭幕面板 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+  "upstream_repository": "https://github.com/Cyletix/CyIME",
+  "upstream_license": "GPL-3.0",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateBar.kt",
+      "symbol": "CandidateBarVisuals",
+      "line": 158,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "6607ac521c917676bffe4e652aba77ba130987f02371ac9c2525e3f4450fda92",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateBar.kt#L158"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateBarScale.kt",
+      "symbol": "candidateBarScale",
+      "line": 24,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "b53cd1c545891933c4e413fbac0e44683dcc5355a4d1895ee3a5f6b16e175132",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateBarScale.kt#L24"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidatePullGestures.kt",
+      "symbol": "PullToExpandCandidates",
+      "line": 202,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "ab8a67329eba77adfc9b8e19d58d600f383bf002742aeb7644cb3174158281b9",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidatePullGestures.kt#L202"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/ReorderableToolbar.kt",
+      "symbol": "TOOLBAR_REORDER_HOLD_MS",
+      "line": 190,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "9b2526511942a669aafe103de834948f0858c4ef04c93fb9ba4dcb9ad801ced7",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/ReorderableToolbar.kt#L190"
+    }
+  ],
+  "scope": "在候选栏右拉越过 48 px 门槛展开更多候选，观察 0.5× 橡皮筋与 240/180 ms 向下揭幕（收起不挡下方按键）；支持字号自适应。",
+  "differences": "独立复现 CandidateBar / CandidatePullGestures / KeyboardPanelReveal 的 0.5× 阻尼拉动、150 ms 回弹、240/180 ms 揭幕与收起裁切触摸区；不含真实 Rime 词库引擎。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。揭幕展开、收起即时放行触摸与字号自适应",
+  "runtime_evidence": "component-validation.json"
+}

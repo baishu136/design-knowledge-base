@@ -111,6 +111,22 @@ async function exercise(page,id){
     case 'launch-flood':await page.waitForFunction(()=>document.querySelector('#flood').textContent==='已覆盖');
       assert(await page.locator('#flood').evaluate(n=>n.offsetWidth===n.parentElement.clientWidth&&n.offsetHeight===n.parentElement.clientHeight));return '四边覆盖信号与最终宽高';
     case 'session-activity':await has('进入');await act();await has('退出');return '会话进入与退出';
+    case 'dual-block-chase-loader':await has('已暂停');await act();await has('继续播放');return '暂停保持与恢复 2.4 s 对角追逐';
+    case 'jelly-directional-stretch':await has('方向冲击');await page.focus('#jpad');await page.keyboard.press('ArrowRight');await has('方向冲击');return '按钮冲击与方向键定向拉伸回弹';
+    case 'swipe-velocity-confirm':await page.waitForFunction(()=>document.querySelector('#swp').classList.contains('done'));await has('确认成功');return '滑动推进至确认提交';
+    case 'like-burst-feedback':await has('已点赞');assert.equal(await page.textContent('#cnt span:last-child'),'129');await act();await has('已取消');return '四轨爆发滚数 128→129 与取消回弹';
+    case 'paper-fold-loader':await has('已暂停');await act();await has('继续播放');return '负相位 3D 折页暂停与恢复';
+    case 'install-button-spinner':await has('准备阶段');assert(await visible('#icv'));await act();await has('68%');await act();assert(await visible('#itxt'));return '空闲-不确定双相弧-确定进度三态轮转';
+    case 'editable-label-underline':await has('下划线展开');assert(await page.locator('#elbl').evaluate(n=>n.classList.contains('lit')));await act();await has('下划线收回');return '150 ms OutCubic 下划线展开与收回';
+    case 'progress-toast-fill':await has('32%');await act();await has('74%');await act();await has('就绪');return '指数趋近进度线与就绪语义色切换';
+    case 'keycap-hermite-press-glow':await has('235 ms');await act();await has('中');return '15 帧 Hermite 压弹与四象限旋转粒子';
+    case 'key-gap-light-network-pulse':await has('键缝最短路脉冲');await act();await act();await has('260 ms');return '键缝脉冲与回车 260 ms 全盘横扫';
+    case 'split-keyboard-join-spring':await pause(520);await has('合拢完成');await act();await has('恢复分体态');return '0.64/480 弹簧合拢回弹与复原';
+    case 'space-voice-lock-and-bottom-lift-charge':await has('阶段 1');await act();await has('阶段 2');await act();await pause(1060);await has('蓄力满 1000 ms');return '空格双锁浮出、磁吸闪环与 1000 ms 底栏蓄力';
+    case 'numeric-glyph-roll':await has('134,820');await page.check('#count-mode');await act();await pause(460);await has('129,105');return '四通道物理滚轮与 420 ms 缓出计数切换';
+    case 'breakdown-flip-reorder':await has('快照 #2');assert.equal(await page.locator('.bd-row').count(),4);await act();await has('快照 #3');return '280 ms FLIP 排名重排与 240 ms 错峰入场';
+    case 'topology-waveguide-pulse':await has('已暂停');await act();await has('继续播放');return '2.9 s 拓扑波导光束暂停与恢复';
+    case 'hover-overflow-marquee':await pause(300);await has('100 px/s');await act();await has('已复位');return '240 ms 延迟起动、100 px/s 恒速左移与立即复位';
     default:throw new Error('Missing scenario '+id);
   }
 }

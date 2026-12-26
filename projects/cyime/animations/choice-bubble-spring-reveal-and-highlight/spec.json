@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "id": "cyime.animation.choice-bubble-spring-reveal-and-highlight",
+  "name": "长按胶囊弹簧展开与跟手圆盘高亮",
+  "project": "cyime",
+  "category": "overlay-transition",
+  "effect": "长按压暗键区，浮标以 0.8/800 弹簧横向展开多格胶囊，横滑时强调圆盘以 0.7/1000 弹簧回弹追踪并连续插值字号字重；普通按压抬手滞留 60ms 后 90ms 快淡出。",
+  "applicable": "重音/符号长按选择器与单键按压预览。",
+  "not_applicable": "松手后仍需停留等待二次点击的持久菜单。",
+  "trigger": "长按超时展开、横滑跨越选项格或松手结束手势。",
+  "start_state": {
+    "reveal": 0.0,
+    "scrim_progress": 0.0
+  },
+  "end_state": {
+    "reveal": 1.0,
+    "exit_alpha": 0.0,
+    "clear_frames": 3
+  },
+  "timing": {
+    "duration_ms": {
+      "press_hold": 60,
+      "fade_in": 120,
+      "fade_out": 90,
+      "spring_settle": null
+    },
+    "delay_ms": {
+      "press_release_fade": 60
+    },
+    "easing": {
+      "enter": "LinearOutSlowInEasing",
+      "exit": "FastOutLinearInEasing"
+    },
+    "spring": {
+      "pop": {
+        "damping_ratio": 0.8,
+        "stiffness": 800.0
+      },
+      "move": {
+        "damping_ratio": 0.7,
+        "stiffness": 1000.0
+      }
+    },
+    "repeat": false
+  },
+  "properties": {
+    "move_damping": 0.7,
+    "move_stiffness": 1000.0,
+    "pop_damping": 0.8,
+    "pop_stiffness": 800.0,
+    "exit_fast_ms": 90,
+    "release_delay_ms": 60
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "reveal": 0.0,
+      "scrim_progress": 0.0
+    },
+    "to": {
+      "reveal": 1.0,
+      "exit_alpha": 0.0,
+      "clear_frames": 3
+    }
+  },
+  "synchronization": "单次长按会话持有 4 个 Animatable，仅在 Canvas/Drawable 绘制期读值；snapshotFlow 格号变化直接发起新 animateTo 继承当前速度；松手淡透后多留 3 帧拆窗防退场闪屏。",
+  "interruption": "淡出中按新键立即丢弃旧淡出瞬切新键浮标；提交只读实时手指坐标不受弹簧滞后影响。",
+  "gesture": "全连续手势驱动，下滑移出胶囊隐藏高亮圆盘松手取消。",
+  "accessibility": "遵循 Compose 系统动画时长缩放。",
+  "dependencies": [
+    "Kotlin 2.4.20",
+    "Jetpack Compose BOM 2026.06.01",
+    "Material3",
+    "AGSL RuntimeShader (API 33+)",
+    "Android Window Blur",
+    "librime JNI",
+    "ONNX Runtime / sherpa-onnx"
+  ],
+  "sources": [
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SwipeBubbleOverlay.kt",
+      "symbol": "ChoiceBubbleMotion",
+      "line": 116,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "eef52d732f02560a7c8544c23f3378553b2889e0f9f872024e4f6ee1ffdd068e",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SwipeBubbleOverlay.kt#L116"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt",
+      "symbol": "CyMotion.MOVE_DAMPING",
+      "line": 58,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "af78c414e2f508539a26353a8e8a5760754233d49be4cfd2405d000987307d8a",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt#L58"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt",
+      "symbol": "CyMotion.MOVE_STIFFNESS",
+      "line": 59,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "af78c414e2f508539a26353a8e8a5760754233d49be4cfd2405d000987307d8a",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt#L59"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt",
+      "symbol": "CyMotion.POP_DAMPING",
+      "line": 61,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "af78c414e2f508539a26353a8e8a5760754233d49be4cfd2405d000987307d8a",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt#L61"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt",
+      "symbol": "CyMotion.POP_STIFFNESS",
+      "line": 62,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "af78c414e2f508539a26353a8e8a5760754233d49be4cfd2405d000987307d8a",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt#L62"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt",
+      "symbol": "CyMotion.EXIT_FAST",
+      "line": 41,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "af78c414e2f508539a26353a8e8a5760754233d49be4cfd2405d000987307d8a",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt#L41"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SwipeBubble.kt",
+      "symbol": "PRESS_BUBBLE_RELEASE_DELAY_MS",
+      "line": 88,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "ec89fdb40079b659ab7079762d421aa8e94b89397cc701d42dabb1b71e8d3af9",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SwipeBubble.kt#L88"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "复用静态 Path/Paint 零逐帧 GC；普通按压走 rootView.overlay 免建弹窗窗口。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "GPL-3.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "9813",
+  "display_name": "长按胶囊弹簧展开与跟手圆盘高亮（9813）",
+  "example_paths": [
+    "projects/cyime/components/key-choice-bubble-overlay/examples/demo.html"
+  ],
+  "related_resources": [
+    "cyime.component.key-choice-bubble-overlay",
+    "cyime.example.component-key-choice-bubble-overlay"
+  ],
+  "preview_path": "projects/cyime/components/key-choice-bubble-overlay/examples/demo.html"
+}

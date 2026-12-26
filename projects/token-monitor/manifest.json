@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "id": "token-monitor",
+  "name": "Token Monitor",
+  "description": "本地优先多形态 AI Token 与成本监控桌面应用：零前端框架手工渲染，围绕主悬浮小组件、宽屏 Dashboard、贴边凹弧 Edge Dock、macOS 灵动刘海 Notch 与悬浮气泡共享去色相光学玻璃语言、tabular-nums 零抖动数字体系与闭式解析弹簧引擎。",
+  "repository": "https://github.com/Javis603/token-monitor",
+  "branch": "main",
+  "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+  "version": "0.114.0",
+  "analysis_date": "2026-12-26",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "stack": [
+    "Electron 45.8.2",
+    "Node >=22.22.0",
+    "Vanilla HTML/CSS/JS (zero UI framework)",
+    "Web Animations API",
+    "CSS Popover & Anchor Positioning",
+    "Canvas 2D & SVG Filters",
+    "koffi FFI (macOS Liquid Glass / Win32)",
+    "Windows Direct2D HostBackdrop (C#/.NET)"
+  ],
+  "source_directories": {
+    "electron": [
+      "src/electron"
+    ],
+    "renderer": [
+      "src/electron/renderer"
+    ],
+    "shared": [
+      "src/shared"
+    ],
+    "windows_dock": [
+      "src/windows-dock"
+    ],
+    "native_macos": [
+      "native/macos"
+    ],
+    "plugins": [
+      "plugins"
+    ],
+    "docs": [
+      "docs"
+    ]
+  },
+  "source_snapshot": "source-repositories/token-monitor-3b2f86ce0143",
+  "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+  "coverage": {
+    "status": "core-system-and-selected-high-value-resources",
+    "scanned_text_files": 1987,
+    "discovery_hits": 1727,
+    "components": 6,
+    "animations": 7,
+    "original_app_runtime": false
+  },
+  "design_features": "本地优先多形态 AI Token 与成本监控桌面应用：零前端框架手工渲染，围绕主悬浮小组件、宽屏 Dashboard、贴边凹弧 Edge Dock、macOS 灵动刘海 Notch 与悬浮气泡共享去色相光学玻璃语言、tabular-nums 零抖动数字体系与闭式解析弹簧引擎。",
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "not_portable": [
+    "macOS koffi + AppKit / CoreGraphics 原生桥接（macLiquidGlass.js、macVibrancyMask.js、macHaptics.js、macNativeWave.js、macProgressiveBlur.js、macScrollGesture.js）强绑定 Darwin/macOS ABI",
+    "Windows Direct2D COM 虚表与 WinRT HostBackdropBrush 辅助进程（src/windows-dock/DockBackdrop.cs）及 WM_MOUSEACTIVATE 非激活输入钩子（windowsNonActivatingInput.js）强绑定 Win32/Win11",
+    "独立原生扩展与非桌面子工程（native/macos SwiftUI WidgetKit、src/agent/tui Ink、site/ React 官网含 Commons Clause 光效资产、worker/leaderboard Cloudflare Worker）不得与桌面设计语言混写"
+  ],
+  "backlog": "BACKLOG.md",
+  "version_source": "package.json (0.114.0; leaderboard/package.json 0.1.0; site/ private marketing web)",
+  "priority_modules": [
+    "src/electron/renderer/styles.css",
+    "src/electron/renderer/themePresets.js",
+    "src/electron/tokenNumberAnimation.js",
+    "src/electron/edgeDock/geometry.js",
+    "src/electron/notch/controller.js",
+    "src/electron/cardSpring.js",
+    "src/electron/renderer/selectControl.js",
+    "src/electron/renderer/liveRateCard.js",
+    "src/electron/renderer/overlayScrollbar.js",
+    "src/electron/renderer/contentBlur.js",
+    "src/electron/renderer/breakdownMotion.js",
+    "src/electron/renderer/dashboard/topologyBeams.js",
+    "src/electron/renderer/overflowText.js"
+  ],
+  "motion_review": {
+    "date": "2026-12-26",
+    "branch": "main",
+    "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+    "commit_date": "2026-12-26T06:49:46Z",
+    "baseline": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+    "source_snapshot": null,
+    "verified_blobs": 2439,
+    "archive_sha256": "3a1be49996edaa9fcc241ab320ce51d70adfbd6a36b9230dddaa21e5993923c2"
+  }
+}

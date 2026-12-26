@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "ui-moments.component.odometer-stepper",
+  "name": "Odometer Stepper 滚轮步进器",
+  "project": "ui-moments",
+  "purpose": "0–99 机械里程表风格数字步进器，跨位方向一致且支持长按渐进加速与触边轻晃。",
+  "structure": "高 54px 胶囊 .stepper 内排减号 .step、两列滚轮视窗 .reels[role=\"spinbutton\"]（每列 .strip 含 11 格 0..9,0）及加号 .step。",
+  "parameters": "按钮 44×44px（按压 scale .86）；数字 26px/650 tabular-nums，行高 1.5em，上下 22%/78% 渐变遮罩，前导零透明度 .28；滚动 420ms；长按首延 420ms、间隔 140ms×0.86 下限 45ms；触边轻晃 300ms ±4px。",
+  "states": "常规、按钮按压连发（data-pressing）、边界软禁用（aria-disabled=\"true\" 透明度 .38，仍允许点击触发触边轻晃）、聚焦态。",
+  "api": "role=\"spinbutton\" 支持 Arrow(±1)/PageUp/PageDown(±10)/Home/End，同步更新 aria-valuenow 与按钮 aria-disabled。",
+  "behavior": "连发中断用 DOMMatrixReadOnly 读取在途 m42 像素无缝续接；第 11 格 0 完成瞬间静默归位第 1 格 0，9→0 与 0→9 绝不倒转。",
+  "migration": "扩展更多位数时动态生成 .reel 列；按钮故意采用 aria-disabled 保留触边反馈，表单接入时须在事件层拦截越界提交。",
+  "minimal_usage": "<div class=\"stepper\"><button class=\"step\" data-step=\"-1\">−</button><div class=\"reels\" role=\"spinbutton\" tabindex=\"0\" aria-valuemin=\"0\" aria-valuemax=\"99\" aria-valuenow=\"8\">...</div><button class=\"step\" data-step=\"1\">+</button></div>",
+  "not_applicable": "浮点小数、货币大数或需直接自由键入任意数字的表单项。",
+  "sources": [
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "odometer-stepper CSS",
+      "line": 237,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L237"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "odometer-stepper HTML",
+      "line": 429,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L429"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "odometer-stepper JS",
+      "line": 747,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L747"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "odometer roll WAAPI",
+      "line": 786,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L786"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "odometer accelerate",
+      "line": 829,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L829"
+    }
+  ],
+  "related_resources": [
+    "ui-moments.animation.odometer-digit-roll",
+    "ui-moments.example.component-odometer-stepper"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Vanilla ES Modules",
+    "Web Animations API",
+    "CSS Container Queries",
+    "Shadow DOM",
+    "View Transitions API"
+  ],
+  "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "code": "8104",
+  "display_name": "Odometer Stepper 滚轮步进器（8104）",
+  "example_paths": [
+    "projects/ui-moments/components/odometer-stepper/examples/demo.html"
+  ],
+  "preview_path": "projects/ui-moments/components/odometer-stepper/examples/demo.html"
+}

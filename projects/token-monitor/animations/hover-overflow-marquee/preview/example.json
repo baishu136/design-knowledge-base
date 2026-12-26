@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "project": "token-monitor",
+  "animation_id": "token-monitor.animation.hover-overflow-marquee",
+  "id": "token-monitor.example.motion-hover-overflow-marquee",
+  "name": "恒速悬停溢出文字跑马灯与无障碍手动降级（9917）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+  "upstream_license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+  "scope": "悬停或点击按钮触发 240 ms 延迟后的 100 px/s 恒速左移；抵达尾端自动撤去 24 px 渐隐遮罩。减动下改为手动横滑。",
+  "differences": "独立 Web 重写。精确复现 overflowText.js 的 240 ms 悬停起动延迟、max(240, distance*10) 恒速 100 px/s 线性推进、右侧 24 px 渐隐遮罩撤除与 .is-overflow-static 无障碍手动滚动降级。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 240 ms 延迟起动、100 px/s 恒速左移与立即复位",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "src/electron/renderer/overflowText.js",
+      "symbol": "duration 100px/s",
+      "line": 39,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "b05b1114904247004dd85f3d07c0763e8c195936bce47efa9e221b588f1fd9ea",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/overflowText.js#L39"
+    },
+    {
+      "path": "src/electron/renderer/overflowText.js",
+      "symbol": "reduced motion static fallback",
+      "line": 47,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "b05b1114904247004dd85f3d07c0763e8c195936bce47efa9e221b588f1fd9ea",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/overflowText.js#L47"
+    },
+    {
+      "path": "src/electron/renderer/overflowText.js",
+      "symbol": "hover start delay",
+      "line": 141,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "b05b1114904247004dd85f3d07c0763e8c195936bce47efa9e221b588f1fd9ea",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/overflowText.js#L141"
+    },
+    {
+      "path": "src/electron/renderer/styles.css",
+      "symbol": ".fade-overflow.has-overflow-fade",
+      "line": 9098,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "ab5473e8de22578badb248f7d66be65ce16964dc9a826fe7a9e5ce182ba421b6",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/styles.css#L9098"
+    },
+    {
+      "path": "src/electron/renderer/styles.css",
+      "symbol": "fade mask 24px",
+      "line": 9099,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "ab5473e8de22578badb248f7d66be65ce16964dc9a826fe7a9e5ce182ba421b6",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/styles.css#L9099"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "project": "ghost-downloader-3",
+  "animation_id": "ghost-downloader-3.animation.editable-label-underline",
+  "id": "ghost-downloader-3.example.motion-editable-label-underline",
+  "name": "可编辑文件名悬停下划线滑展（9315）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+  "upstream_license": "GPL-3.0",
+  "scope": "悬停或聚焦文件名，观察基线下 2 px 处 150 ms OutCubic 左至右滑展 1 px 下划线；点击可进入编辑并清除下划线。",
+  "differences": "独立 Web 重写。精确复现 app/view/components/labels.py（EditableLabel）的 150 ms OutCubic 下划线滑展、基线 +2 px 偏移与隐藏归零逻辑，另补键盘 :focus-visible 可达性。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 150 ms OutCubic 下划线展开与收回",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "app/view/components/labels.py",
+      "symbol": "EditableLabel underline duration",
+      "line": 124,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "c080412ce88a643a3b3b5fffb659ade791f9201d9637ed9264fb167fb84f1172",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/labels.py#L124"
+    },
+    {
+      "path": "app/view/components/labels.py",
+      "symbol": "EditableLabel OutCubic",
+      "line": 125,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "c080412ce88a643a3b3b5fffb659ade791f9201d9637ed9264fb167fb84f1172",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/labels.py#L125"
+    },
+    {
+      "path": "app/view/components/labels.py",
+      "symbol": "EditableLabel baseline +2",
+      "line": 191,
+      "commit": "17b7576163af86ffad8d98210b7c6e95df344d3d",
+      "sha256": "c080412ce88a643a3b3b5fffb659ade791f9201d9637ed9264fb167fb84f1172",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/17b7576163af86ffad8d98210b7c6e95df344d3d/app/view/components/labels.py#L191"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "project": "ui-moments",
+  "animation_id": "ui-moments.animation.paper-fold-loader",
+  "id": "ui-moments.example.motion-paper-fold-loader",
+  "name": "纸张折叠 3D 透视折页加载器（8618）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+  "upstream_license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "scope": "暂停/继续或调节周期与尺寸，观察三张折页在 3D 透视内负相位依次掀起并 72% 轻微回摆。",
+  "differences": "独立 Web 重写。精确复现 gallery/loaders/originals.mjs（paper-fold）的 86 px、2.4 s、perspective 1.7×、20/37/67% 浓淡与 -0.065/-0.13 负相位延迟。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 负相位 3D 折页暂停与恢复",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "gallery/loaders/originals.mjs",
+      "symbol": "paper-fold definition",
+      "line": 5,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "f48cf7a012041f445a25846f410f857a3ebf87e60ddefbee2adcc9977406d29c",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/loaders/originals.mjs#L5"
+    },
+    {
+      "path": "gallery/loaders/originals.mjs",
+      "symbol": "paper-fold defaults",
+      "line": 11,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "f48cf7a012041f445a25846f410f857a3ebf87e60ddefbee2adcc9977406d29c",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/loaders/originals.mjs#L11"
+    },
+    {
+      "path": "gallery/loaders/originals.mjs",
+      "symbol": "paper-fold animation",
+      "line": 32,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "f48cf7a012041f445a25846f410f857a3ebf87e60ddefbee2adcc9977406d29c",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/loaders/originals.mjs#L32"
+    },
+    {
+      "path": "gallery/loaders/preview.mjs",
+      "symbol": "Shadow DOM play/pause",
+      "line": 10,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "cf0da109f93056427aa1a1fdbaa38ffc526901b91b1d8f6efd78066e8740630d",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/loaders/preview.mjs#L10"
+    },
+    {
+      "path": "gallery/loaders/editor.mjs",
+      "symbol": "parametric ranges",
+      "line": 17,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "4a493fde832b9406b47a8affde3aa03af64fe8526efe23820567855eb66f8548",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/loaders/editor.mjs#L17"
+    },
+    {
+      "path": "assets/site.mjs",
+      "symbol": "showLoadingAccent",
+      "line": 144,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "0089d9a4cc044dccabfd03013502c6466bfd1c6dcc11ed827d31a038103899b0",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/assets/site.mjs#L144"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

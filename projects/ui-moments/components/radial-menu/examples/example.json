@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "project": "ui-moments",
+  "component_id": "ui-moments.component.radial-menu",
+  "id": "ui-moments.example.component-radial-menu",
+  "name": "Radial Menu 扇形菜单 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+  "upstream_repository": "https://github.com/guanmo-ai/ui-moments",
+  "upstream_license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "gallery/originals/gestures.html",
+      "symbol": "radial-menu CSS",
+      "line": 185,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html#L185"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "symbol": "radial-menu HTML",
+      "line": 311,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html#L311"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "symbol": "radial-menu JS",
+      "line": 640,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html#L640"
+    },
+    {
+      "path": "gallery/originals/gestures.html",
+      "symbol": "radial arc geometry",
+      "line": 646,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "b922bfdc713457e2b8e1f3276946787601ec2c36bc593cee7b55125df45510ce",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/gestures.html#L646"
+    }
+  ],
+  "scope": "点击主按钮展开 4 个圆弧错峰动作；收起时子项自动 inert 屏蔽焦点，按 Esc 关闭并归还焦点。",
+  "differences": "独立重写自 gallery/originals/gestures.html（radial-menu）。精确复现 200° 起 46.7° 步进、66 px 半径、45 ms 展开 / 30 ms 反向收起错峰与 inert 保护。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。扇形展开、收起 inert 隔离、Esc 归还焦点与子项触发",
+  "runtime_evidence": "component-validation.json"
+}

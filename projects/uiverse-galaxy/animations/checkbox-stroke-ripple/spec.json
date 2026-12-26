@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0",
+  "id": "uiverse-galaxy.animation.checkbox-stroke-ripple",
+  "name": "非对称 SVG 路径描边与波纹扩散",
+  "project": "uiverse-galaxy",
+  "category": "selection-feedback",
+  "effect": "勾选时 SVG 勾号 400ms 平滑绘出且中心爆出 1.5s 扩散至 20 倍的淡出波纹；取消时勾号 200ms 快速擦除。",
+  "applicable": "表单勾选、待办打勾、条款同意。",
+  "not_applicable": "千行数据表同帧全选批量播放 scale(20) 波纹。",
+  "trigger": "隐藏原生 <input type=\"checkbox\"> 的 :checked 状态切换。",
+  "start_state": {
+    "checked": false,
+    "stroke_dashoffset_px": 31,
+    "ripple_scale": 0,
+    "ripple_opacity": 0
+  },
+  "end_state": {
+    "checked": true,
+    "stroke_dashoffset_px": 0,
+    "ripple_scale": 20,
+    "ripple_opacity": 0
+  },
+  "timing": {
+    "duration_ms": {
+      "stroke_check": 400,
+      "stroke_uncheck": 200,
+      "ripple": 1500,
+      "focus_shadow": 400
+    },
+    "delay_ms": null,
+    "easing": {
+      "check_and_ripple": {
+        "type": "cubic-bezier",
+        "parameters": [
+          0.11,
+          0.29,
+          0.18,
+          0.98
+        ]
+      },
+      "uncheck": "ease-in"
+    },
+    "spring": null,
+    "repeat": false
+  },
+  "properties": {
+    "stroke_dasharray_px": [
+      30,
+      31
+    ],
+    "stroke_width": 3,
+    "ripple_end_scale": 20,
+    "focus_ring_em": 0.25
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "checked": false,
+      "stroke_dashoffset_px": 31,
+      "ripple_scale": 0,
+      "ripple_opacity": 0
+    },
+    "to": {
+      "checked": true,
+      "stroke_dashoffset_px": 0,
+      "ripple_scale": 20,
+      "ripple_opacity": 0
+    }
+  },
+  "synchronization": "双轨协同：SVG 路径借 dasharray 30px,31px 与 dashoffset 31px→0px 实现进场 0.4s 慢画、退场 0.2s 快擦；:checked + .checkbox__symbol:after 挂载单次 1.5s @keyframes ripple-33 零额外节点生成波纹。",
+  "interruption": "描边由 Transition 驱动可即时反向；取消勾选移除动画名使波纹立即中止，再次勾选重新播。",
+  "gesture": null,
+  "accessibility": "全仓少数自带 .visuallyhidden、aria-hidden=\"true\" 与 :focus 光环的优良实现；迁移只需补充 prefers-reduced-motion 与 :focus-visible。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Tailwind CSS (subset)",
+    "Inline SVG"
+  ],
+  "sources": [
+    {
+      "path": "Checkboxes/Shoh2008_perfect-mouse-3.html",
+      "symbol": ".checkbox-wrapper-33 tokens",
+      "line": 18,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "48b31be9153dd861b2cafee839998a10c77db6072278409d212a60efbea702b6",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Checkboxes/Shoh2008_perfect-mouse-3.html#L18"
+    },
+    {
+      "path": "Checkboxes/Shoh2008_perfect-mouse-3.html",
+      "symbol": "--t-base",
+      "line": 21,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "48b31be9153dd861b2cafee839998a10c77db6072278409d212a60efbea702b6",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Checkboxes/Shoh2008_perfect-mouse-3.html#L21"
+    },
+    {
+      "path": "Checkboxes/Shoh2008_perfect-mouse-3.html",
+      "symbol": "--t-fast",
+      "line": 22,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "48b31be9153dd861b2cafee839998a10c77db6072278409d212a60efbea702b6",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Checkboxes/Shoh2008_perfect-mouse-3.html#L22"
+    },
+    {
+      "path": "Checkboxes/Shoh2008_perfect-mouse-3.html",
+      "symbol": "--e-out",
+      "line": 24,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "48b31be9153dd861b2cafee839998a10c77db6072278409d212a60efbea702b6",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Checkboxes/Shoh2008_perfect-mouse-3.html#L24"
+    },
+    {
+      "path": "Checkboxes/Shoh2008_perfect-mouse-3.html",
+      "symbol": ".icon-checkbox path",
+      "line": 91,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "48b31be9153dd861b2cafee839998a10c77db6072278409d212a60efbea702b6",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Checkboxes/Shoh2008_perfect-mouse-3.html#L91"
+    },
+    {
+      "path": "Checkboxes/Shoh2008_perfect-mouse-3.html",
+      "symbol": "checked ripple trigger",
+      "line": 99,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "48b31be9153dd861b2cafee839998a10c77db6072278409d212a60efbea702b6",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Checkboxes/Shoh2008_perfect-mouse-3.html#L99"
+    },
+    {
+      "path": "Checkboxes/Shoh2008_perfect-mouse-3.html",
+      "symbol": "checked stroke draw",
+      "line": 106,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "48b31be9153dd861b2cafee839998a10c77db6072278409d212a60efbea702b6",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Checkboxes/Shoh2008_perfect-mouse-3.html#L106"
+    },
+    {
+      "path": "Checkboxes/Shoh2008_perfect-mouse-3.html",
+      "symbol": "@keyframes ripple-33",
+      "line": 125,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "48b31be9153dd861b2cafee839998a10c77db6072278409d212a60efbea702b6",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Checkboxes/Shoh2008_perfect-mouse-3.html#L125"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "波纹仅动画化 scale/opacity，但 scale(20) 扩大临时图层边界；SVG dashoffset 触发微小 1em 区域矢量重绘，单控件极轻，千行全选需节制。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "7615",
+  "display_name": "非对称 SVG 路径描边与波纹扩散（7615）",
+  "example_paths": [
+    "projects/uiverse-galaxy/components/svg-ripple-checkbox/examples/demo.html"
+  ],
+  "related_resources": [
+    "uiverse-galaxy.component.svg-ripple-checkbox",
+    "uiverse-galaxy.example.component-svg-ripple-checkbox"
+  ],
+  "preview_path": "projects/uiverse-galaxy/components/svg-ripple-checkbox/examples/demo.html"
+}

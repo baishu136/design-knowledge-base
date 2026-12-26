@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "project": "ui-moments",
+  "component_id": "ui-moments.component.detent-dial",
+  "id": "ui-moments.example.component-detent-dial",
+  "name": "Detent Dial 刻度旋钮 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+  "upstream_repository": "https://github.com/guanmo-ai/ui-moments",
+  "upstream_license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "detent-dial CSS",
+      "line": 161,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L161"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "detent-dial HTML",
+      "line": 401,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L401"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "detent-dial JS",
+      "line": 559,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L559"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "detent dial math",
+      "line": 565,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L565"
+    },
+    {
+      "path": "gallery/originals/interaction.mjs",
+      "symbol": "bindDrag",
+      "line": 52,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.mjs#L52"
+    },
+    {
+      "path": "gallery/originals/interaction.mjs",
+      "symbol": "rubberBand",
+      "line": 3,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.mjs#L3"
+    },
+    {
+      "path": "gallery/originals/interaction.mjs",
+      "symbol": "springValue",
+      "line": 11,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "5fa745bec6b0b8310b73893f0c5174010df12c1432d6be6a16f6293ced8243a4",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/interaction.mjs#L11"
+    }
+  ],
+  "scope": "沿圆周拖动旋钮感受档位吸力与超界橡皮筋，或用方向键、PageUp/Down、Home/End 调节 0–10 档。",
+  "differences": "独立重写自 gallery/originals/index.html（detent-dial）与 interaction.mjs。精确复现 ±135° 扫角、0.32 档位柔度、22° 橡皮筋与 exp(-15t)cos/sin(13t) 解析阻尼弹簧（0.48 s 落位）。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。键盘步进、极值跳转与刻度同步",
+  "runtime_evidence": "component-validation.json"
+}

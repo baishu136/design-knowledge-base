@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "id": "token-monitor.component.scoped-svg-content-blur",
+  "name": "顶层浮层局部 SVG 高斯模糊遮罩",
+  "project": "token-monitor",
+  "purpose": "在启用原生透明玻璃的 Electron 桌面窗中，按活跃 Top-Layer 浮层（下拉菜单、抽屉、帮助气泡等）矩形并集动态生成 SVG 滤镜，仅对被浮层遮挡的下层页面源区域施加精确局部高斯模糊，解决嵌套 Top-Layer 无法独立 `backdrop-filter` 与整窗模糊耗尽 GPU 的痛点。",
+  "structure": "在 `document.body` 注入不可见 `<svg class=\"content-blur-definitions\" aria-hidden=\"true\">`，为每个被遮挡源节点维护唯一 `<filter id=\"content-blur-N\">`（管线：`feGaussianBlur` → 按浮层 `opacity` 设 `flood-opacity` 的 `feFlood` + `feMerge` → 互补 `feComposite(out/in)` → `feComposite(arithmetic, k2:1, k3:1)`），写入 `--content-blur-filter`。",
+  "parameters": "高斯标准差 `stdDeviation = 6`（`sRGB`）、边缘防黑晕外扩 `18px`（`3 × stdDeviation`）、局部坐标 `0.01px` 精度缓存防重复建 DOM；监听 17 类顶层浮层选择器。",
+  "states": "idle（无活跃浮层时彻底断开 Observer 并卸载 `<filter>` 零空闲开销）、active（捕获阶段 `beforetoggle` 入栈，退场由 `:popover-open`/`:modal` 完整包裹退出过渡）、disabled（页面隐藏、`native-reduced-transparency` 或 `native-material-opaque` 时停用释放）。",
+  "api": "`TokenMonitorContentBlur.create({ document, window, root })` 返回 `{ dispose }` 并自动绑定 `pagehide` 清理。",
+  "behavior": "`isAnimating()` 仅追踪有限时长（`endTime !== Infinity`）WAAPI 动画，刻意忽略无限旋转 Loading 图标防止静止菜单期间空转 rAF 耗电。",
+  "migration": "标准 SVG 滤镜 + DOM API，可直接迁入任意使用 Top-Layer `<dialog>`/`popover` 的现代 Web 应用，实现“嵌套弹窗逐层模糊下层且自身保持锐利”。",
+  "minimal_usage": "const blurCtrl = TokenMonitorContentBlur.create({ document, window, root: document.getElementById(\"dashShell\") });",
+  "not_applicable": "仅模糊页面内 DOM 内容，不能替代 OS 原生材质模糊窗口背后其他桌面应用；透明降级模式必须主动关闭。",
+  "sources": [
+    {
+      "path": "src/electron/renderer/contentBlur.js",
+      "symbol": "feGaussianBlur stdDeviation=6",
+      "line": 108,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "e8847efa639ab31f68f06108bc42b60da00045f72e7725f3ac7c754e0404cbfc",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/contentBlur.js#L108"
+    },
+    {
+      "path": "src/electron/renderer/contentBlur.js",
+      "symbol": "feComposite arithmetic",
+      "line": 119,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "e8847efa639ab31f68f06108bc42b60da00045f72e7725f3ac7c754e0404cbfc",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/contentBlur.js#L119"
+    },
+    {
+      "path": "src/electron/renderer/contentBlur.js",
+      "symbol": "beforetoggle listener",
+      "line": 173,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "e8847efa639ab31f68f06108bc42b60da00045f72e7725f3ac7c754e0404cbfc",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/contentBlur.js#L173"
+    }
+  ],
+  "related_resources": [
+    "token-monitor.example.component-scoped-svg-content-blur"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Electron 45.8.2",
+    "Node >=22.22.0",
+    "Vanilla HTML/CSS/JS (zero UI framework)",
+    "Web Animations API",
+    "CSS Popover & Anchor Positioning",
+    "Canvas 2D & SVG Filters",
+    "koffi FFI (macOS Liquid Glass / Win32)",
+    "Windows Direct2D HostBackdrop (C#/.NET)"
+  ],
+  "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+  "code": "9606",
+  "display_name": "顶层浮层局部 SVG 高斯模糊遮罩（9606）",
+  "example_paths": [
+    "projects/token-monitor/components/scoped-svg-content-blur/examples/demo.html"
+  ],
+  "preview_path": "projects/token-monitor/components/scoped-svg-content-blur/examples/demo.html"
+}

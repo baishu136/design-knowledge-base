@@ -1,0 +1,234 @@
+{
+  "project": "token-monitor",
+  "version": {
+    "date": "2026-12-26",
+    "branch": "main",
+    "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+    "commit_date": "2026-12-26T06:49:46Z",
+    "baseline": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+    "source_snapshot": null,
+    "verified_blobs": 2439,
+    "archive_sha256": "3a1be49996edaa9fcc241ab320ce51d70adfbd6a36b9230dddaa21e5993923c2"
+  },
+  "method": "首次建档即以固定提交按 Git 树校验全部 2,439 个文件；解析弹簧动态时长与未显式传入 WAAPI easing 的轨道严格保持 null。",
+  "animations": [
+    {
+      "code": "9911",
+      "id": "token-monitor.animation.numeric-glyph-roll",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "added": false,
+      "files": [
+        {
+          "path": "src/electron/tokenNumberAnimation.js",
+          "source_sha256": "54197847fb6dd3b1d780f0a6dcbfcfd62681f1fe8e1c0f91bcf8a0dc16afb522",
+          "review_sha256": "54197847fb6dd3b1d780f0a6dcbfcfd62681f1fe8e1c0f91bcf8a0dc16afb522",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/tokenNumberAnimation.js"
+        },
+        {
+          "path": "src/electron/renderer/rowNumberMotion.js",
+          "source_sha256": "cb65c9cc0fb73fd78bcc6ac3ea140759e21d1c7f5996ecc81e471e8847115712",
+          "review_sha256": "cb65c9cc0fb73fd78bcc6ac3ea140759e21d1c7f5996ecc81e471e8847115712",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/rowNumberMotion.js"
+        }
+      ],
+      "review": "复现 650 ms 四通道二阶阻尼滚轮（位置 0.55/0.353 s）、150 ms 空间波浪与 420 ms 四次缓出计数模式，独立 Web 重写。"
+    },
+    {
+      "code": "9912",
+      "id": "token-monitor.animation.notch-spring-morph",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "added": false,
+      "files": [
+        {
+          "path": "src/electron/notch/controller.js",
+          "source_sha256": "f8ecaf355dc37e1e4d4adfba92d6d9db85c8a7177eb18b9bf7be48a6625bfff4",
+          "review_sha256": "f8ecaf355dc37e1e4d4adfba92d6d9db85c8a7177eb18b9bf7be48a6625bfff4",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/notch/controller.js"
+        },
+        {
+          "path": "src/electron/notch/geometry.js",
+          "source_sha256": "fd0916e1ed54d80a6f0fe847caaf7f5a8b330b77cb18bd39fa054f6d0018e68d",
+          "review_sha256": "fd0916e1ed54d80a6f0fe847caaf7f5a8b330b77cb18bd39fa054f6d0018e68d",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/notch/geometry.js"
+        },
+        {
+          "path": "src/electron/renderer/notch/renderer.js",
+          "source_sha256": "be1bc025af2050248ead5ece39fff5313441d7802e495186a86ecee0a14319f7",
+          "review_sha256": "be1bc025af2050248ead5ece39fff5313441d7802e495186a86ecee0a14319f7",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/notch/renderer.js"
+        },
+        {
+          "path": "src/electron/renderer/notch/notch.css",
+          "source_sha256": "88b20fd44108ff4ef2d6df5eedd42e74997169c73720cc08394cbd5988c5d8e3",
+          "review_sha256": "88b20fd44108ff4ef2d6df5eedd42e74997169c73720cc08394cbd5988c5d8e3",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/notch/notch.css"
+        }
+      ],
+      "review": "复现四态解析弹簧（open 0.45/0.62、close 0.42/1、peek 0.32/0.68）、10 px 焦散渐显与 7 日柱错峰；动态时长保持 null，不含 AppKit 遮罩。"
+    },
+    {
+      "code": "9913",
+      "id": "token-monitor.animation.edge-dock-card-spring",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "added": false,
+      "files": [
+        {
+          "path": "src/electron/cardSpring.js",
+          "source_sha256": "da8bf008d470a8e3b1f09404eb8f31beb697860cc6f18f1669160edc461ff7de",
+          "review_sha256": "da8bf008d470a8e3b1f09404eb8f31beb697860cc6f18f1669160edc461ff7de",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/cardSpring.js"
+        },
+        {
+          "path": "src/electron/cardMotion.js",
+          "source_sha256": "b9eb833960029cd60fe6d5b58960cf9b1c5aa3e97e61bdf6195862433000a021",
+          "review_sha256": "b9eb833960029cd60fe6d5b58960cf9b1c5aa3e97e61bdf6195862433000a021",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/cardMotion.js"
+        },
+        {
+          "path": "src/electron/cardWindow.js",
+          "source_sha256": "327fd5a542a8df82d29f4fa5955394d218977ea887954684839389834cb5fd58",
+          "review_sha256": "327fd5a542a8df82d29f4fa5955394d218977ea887954684839389834cb5fd58",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/cardWindow.js"
+        },
+        {
+          "path": "src/electron/renderer/cardSwitch.js",
+          "source_sha256": "31cf0ee00422da9a28c4ae79733b458eb64490502f55a39b3ee6acfb4d461f7e",
+          "review_sha256": "31cf0ee00422da9a28c4ae79733b458eb64490502f55a39b3ee6acfb4d461f7e",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/cardSwitch.js"
+        },
+        {
+          "path": "src/electron/edgeDock/controller.js",
+          "source_sha256": "55533741dcad0de348d7d2ae1855fb11c815f30feeb7a6b0794171c5da2ae099",
+          "review_sha256": "55533741dcad0de348d7d2ae1855fb11c815f30feeb7a6b0794171c5da2ae099",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/edgeDock/controller.js"
+        },
+        {
+          "path": "src/electron/renderer/edgeDock/dock.css",
+          "source_sha256": "9b5882fd465d9acbd0901a3be03b27e4d6eee6aebd9b467f27c04e98f4566f3b",
+          "review_sha256": "9b5882fd465d9acbd0901a3be03b27e4d6eee6aebd9b467f27c04e98f4566f3b",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/edgeDock/dock.css"
+        }
+      ],
+      "review": "复现 0.5 s / 0.86 跨窗定位弹簧（上限 650 ms）、160 ms 幽灵交叉淡入与 160 ms 悬浮胶囊变形，单页近似三窗体宿主。"
+    },
+    {
+      "code": "9914",
+      "id": "token-monitor.animation.breakdown-flip-reorder",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "added": false,
+      "files": [
+        {
+          "path": "src/electron/renderer/breakdownRenderPolicy.js",
+          "source_sha256": "375bcde1fbe4317a3814d94e207dd119d93a1ffd49c1bef1316e6c698e9c2b2a",
+          "review_sha256": "375bcde1fbe4317a3814d94e207dd119d93a1ffd49c1bef1316e6c698e9c2b2a",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/breakdownRenderPolicy.js"
+        },
+        {
+          "path": "src/electron/renderer/breakdownMotion.js",
+          "source_sha256": "6d3bb74cb9a0cc6fb2e78518f15ebcef7fc605c2ef7c6d20d15f395de6b125d2",
+          "review_sha256": "6d3bb74cb9a0cc6fb2e78518f15ebcef7fc605c2ef7c6d20d15f395de6b125d2",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/breakdownMotion.js"
+        },
+        {
+          "path": "src/electron/renderer/rowNumberMotion.js",
+          "source_sha256": "cb65c9cc0fb73fd78bcc6ac3ea140759e21d1c7f5996ecc81e471e8847115712",
+          "review_sha256": "cb65c9cc0fb73fd78bcc6ac3ea140759e21d1c7f5996ecc81e471e8847115712",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/rowNumberMotion.js"
+        },
+        {
+          "path": "src/electron/renderer/styles.css",
+          "source_sha256": "ab5473e8de22578badb248f7d66be65ce16964dc9a826fe7a9e5ce182ba421b6",
+          "review_sha256": "ab5473e8de22578badb248f7d66be65ce16964dc9a826fe7a9e5ce182ba421b6",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/styles.css"
+        }
+      ],
+      "review": "复现 280 ms WAAPI FLIP 换位、240 ms 入场 18 ms 错峰（7 px 上浮）与 420 ms 占比条同步缩放，不含 40 行超大规模数据。"
+    },
+    {
+      "code": "9915",
+      "id": "token-monitor.animation.topology-waveguide-pulse",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "added": false,
+      "files": [
+        {
+          "path": "src/electron/renderer/dashboard/topologyBeams.js",
+          "source_sha256": "e57e8bd9f7f95ac1e1933dcbe2ba3a67566826191bff2e30d0d2cb8ee94628be",
+          "review_sha256": "e57e8bd9f7f95ac1e1933dcbe2ba3a67566826191bff2e30d0d2cb8ee94628be",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/dashboard/topologyBeams.js"
+        },
+        {
+          "path": "src/electron/renderer/dashboard/dashboard.css",
+          "source_sha256": "bd98cd5a7bf10e5454e724ed6aa6da88a6ef1b80303994967419a584e2c2e0be",
+          "review_sha256": "bd98cd5a7bf10e5454e724ed6aa6da88a6ef1b80303994967419a584e2c2e0be",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/dashboard/dashboard.css"
+        }
+      ],
+      "review": "复现 2900 ms 拓扑波导周期、TRAVEL_END=0.22 / BEAM_END=0.25、偏态钟形波峰与 4 层无 shadowBlur 同轴描边。"
+    },
+    {
+      "code": "9916",
+      "id": "token-monitor.animation.live-rate-sparkline-morph",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "added": false,
+      "files": [
+        {
+          "path": "src/electron/renderer/liveRateCard.js",
+          "source_sha256": "52c733919310c109cc442ce1a3705981d83455843bafa27d1c0db6c2b7bf358c",
+          "review_sha256": "52c733919310c109cc442ce1a3705981d83455843bafa27d1c0db6c2b7bf358c",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/liveRateCard.js"
+        },
+        {
+          "path": "src/electron/renderer/styles.css",
+          "source_sha256": "ab5473e8de22578badb248f7d66be65ce16964dc9a826fe7a9e5ce182ba421b6",
+          "review_sha256": "ab5473e8de22578badb248f7d66be65ce16964dc9a826fe7a9e5ce182ba421b6",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/styles.css"
+        }
+      ],
+      "review": "复现单调保形三次贝塞尔（inset 0.14）500 ms 路径插值、480 ms 终点脉冲与 620 ms 闪电柔光；WAAPI 未显式传 easing 保持 null。"
+    },
+    {
+      "code": "9917",
+      "id": "token-monitor.animation.hover-overflow-marquee",
+      "source_commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "added": false,
+      "files": [
+        {
+          "path": "src/electron/renderer/overflowText.js",
+          "source_sha256": "b05b1114904247004dd85f3d07c0763e8c195936bce47efa9e221b588f1fd9ea",
+          "review_sha256": "b05b1114904247004dd85f3d07c0763e8c195936bce47efa9e221b588f1fd9ea",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/overflowText.js"
+        },
+        {
+          "path": "src/electron/renderer/styles.css",
+          "source_sha256": "ab5473e8de22578badb248f7d66be65ce16964dc9a826fe7a9e5ce182ba421b6",
+          "review_sha256": "ab5473e8de22578badb248f7d66be65ce16964dc9a826fe7a9e5ce182ba421b6",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/styles.css"
+        }
+      ],
+      "review": "复现 240 ms 悬停起动、100 px/s 恒速左移、尾端自动撤除 24 px 渐隐遮罩与减动下手动横滑降级。"
+    }
+  ],
+  "candidates": []
+}

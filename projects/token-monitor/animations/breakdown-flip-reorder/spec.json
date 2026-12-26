@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "id": "token-monitor.animation.breakdown-flip-reorder",
+  "name": "高密度明细行 FLIP 重排、错峰入场与条形缩放",
+  "project": "token-monitor",
+  "category": "layout",
+  "effect": "用量排名或周期切换刷新列表时，保留行沿 Y 轴以 280ms FLIP 滑入新名次，新增行以 7px 上浮 + 18ms 错峰（上限 6 项）在 240ms 内淡入，占比条纯 GPU `scaleX` 与数字 420ms 同步推进；超 40 行自动熔断保护帧率。",
+  "applicable": "实时排行榜、多模型/多设备用量占比列表与动态权重分布。",
+  "not_applicable": "超过 40 行同时剧烈重排的巨型表格（应直接走列表虚拟化或本模块内置降级路径）。",
+  "trigger": "快照更新引起排名/数值变化或切换周期（`synchronized: true`）。",
+  "start_state": {
+    "moved_translate_y_px": "deltaY (|deltaY| > 0.5)",
+    "entering_opacity": 0,
+    "entering_translate_y_px": 7,
+    "bar_scale_x": "previousScale or 0"
+  },
+  "end_state": {
+    "moved_translate_y_px": 0,
+    "entering_opacity": 1,
+    "entering_translate_y_px": 0,
+    "bar_scale_x": "var(--bar-scale)"
+  },
+  "timing": {
+    "duration_ms": {
+      "reorder": 280,
+      "enter": 240,
+      "bar_and_count": 420
+    },
+    "delay_ms": {
+      "stagger_step": 18,
+      "stagger_max_items": 6,
+      "synchronized_period_switch": 0
+    },
+    "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "max_animated_rows": 40,
+    "session_page_size": 100,
+    "enter_offset_y_px": 7,
+    "min_delta_y_px": 0.5,
+    "bar_min_visible_percent": 2
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": [
+    "capture() 批量读取在列行 top、barScale 与视口内数值快照",
+    "DOM 更新后 animateFrom() 派发 280ms FLIP、240ms 错峰入场与 scaleX 进度缩放",
+    "数值读数汇总至单次 rollBatch 批处理启动，滚出视口行由 settleOffscreen() 主动结算"
+  ],
+  "synchronization": "硬预算门控（`MAX_ANIMATED_BREAKDOWN_ROWS = 40`）+ WAAPI FLIP + 单 rAF 调度多行数字 + GPU `scaleX` 占比条，将布局读取与样式写入严格分层。",
+  "interruption": "中途再次刷新时 `capture()` 直接读取在途行实时 `getBoundingClientRect().top` 与 `fillWidth / trackWidth` 作为新起点，实现零跳变平滑重定向；目标未变则跳过。",
+  "gesture": null,
+  "accessibility": "`reducedMotion()` 开启时 `select()` 返回 `null` 彻底跳过 FLIP，CSS 将 `.bar-fill` 过渡置 `none`。",
+  "dependencies": [
+    "Electron 45.8.2",
+    "Node >=22.22.0",
+    "Vanilla HTML/CSS/JS (zero UI framework)",
+    "Web Animations API",
+    "CSS Popover & Anchor Positioning",
+    "Canvas 2D & SVG Filters",
+    "koffi FFI (macOS Liquid Glass / Win32)",
+    "Windows Direct2D HostBackdrop (C#/.NET)"
+  ],
+  "sources": [
+    {
+      "path": "src/electron/renderer/breakdownRenderPolicy.js",
+      "symbol": "MAX_ANIMATED_BREAKDOWN_ROWS",
+      "line": 12,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "375bcde1fbe4317a3814d94e207dd119d93a1ffd49c1bef1316e6c698e9c2b2a",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/breakdownRenderPolicy.js#L12"
+    },
+    {
+      "path": "src/electron/renderer/breakdownMotion.js",
+      "symbol": "FLIP reorder animate",
+      "line": 105,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "6d3bb74cb9a0cc6fb2e78518f15ebcef7fc605c2ef7c6d20d15f395de6b125d2",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/breakdownMotion.js#L105"
+    },
+    {
+      "path": "src/electron/renderer/breakdownMotion.js",
+      "symbol": "enter stagger",
+      "line": 110,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "6d3bb74cb9a0cc6fb2e78518f15ebcef7fc605c2ef7c6d20d15f395de6b125d2",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/breakdownMotion.js#L110"
+    },
+    {
+      "path": "src/electron/renderer/breakdownMotion.js",
+      "symbol": "enter animate",
+      "line": 114,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "6d3bb74cb9a0cc6fb2e78518f15ebcef7fc605c2ef7c6d20d15f395de6b125d2",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/breakdownMotion.js#L114"
+    },
+    {
+      "path": "src/electron/renderer/rowNumberMotion.js",
+      "symbol": "rowNumberMotion default duration",
+      "line": 86,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "cb65c9cc0fb73fd78bcc6ac3ea140759e21d1c7f5996ecc81e471e8847115712",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/rowNumberMotion.js#L86"
+    },
+    {
+      "path": "src/electron/renderer/styles.css",
+      "symbol": ".bar-fill",
+      "line": 6518,
+      "commit": "3b2f86ce0143827fde93683bbb5ed8d81727efe7",
+      "sha256": "ab5473e8de22578badb248f7d66be65ce16964dc9a826fe7a9e5ce182ba421b6",
+      "url": "https://github.com/Javis603/token-monitor/blob/3b2f86ce0143827fde93683bbb5ed8d81727efe7/src/electron/renderer/styles.css#L6518"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "40 行硬上限避免百条会话同步回流风暴；全程仅动 `transform`/`opacity`/`scaleX`，无逐帧布局重排。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "9914",
+  "display_name": "高密度明细行 FLIP 重排、错峰入场与条形缩放（9914）",
+  "example_paths": [
+    "projects/token-monitor/animations/breakdown-flip-reorder/preview/demo.html"
+  ],
+  "related_resources": [
+    "token-monitor.example.motion-breakdown-flip-reorder"
+  ],
+  "preview_path": "projects/token-monitor/animations/breakdown-flip-reorder/preview/demo.html"
+}

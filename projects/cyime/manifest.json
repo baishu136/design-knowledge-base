@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "id": "cyime",
+  "name": "CyIME",
+  "description": "基于 Rime 引擎的 Android 多形态离线中文输入法：固定/悬浮/分体三态自适应物理尺度、95%+ Compose 配受控原生覆盖层渲染管线、WCAG 4.5:1 自保玻璃与 AGSL 液态透镜材质、实测 Hermite 压弹/键缝光网与无障碍离线实时字幕。",
+  "repository": "https://github.com/Cyletix/CyIME",
+  "branch": "main",
+  "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+  "version": "1.16.13",
+  "analysis_date": "2026-12-26",
+  "platforms": [
+    "Android"
+  ],
+  "stack": [
+    "Kotlin 2.4.20",
+    "Jetpack Compose BOM 2026.06.01",
+    "Material3",
+    "AGSL RuntimeShader (API 33+)",
+    "Android Window Blur",
+    "librime JNI",
+    "ONNX Runtime / sherpa-onnx"
+  ],
+  "source_directories": {
+    "keyboard": [
+      "app/src/main/java/com/kingzcheung/xime/ui/keyboard"
+    ],
+    "themes": [
+      "app/src/main/java/com/kingzcheung/xime/ui/theme"
+    ],
+    "caption": [
+      "app/src/main/java/com/kingzcheung/xime/ui/caption"
+    ],
+    "handwriting": [
+      "app/src/main/java/com/kingzcheung/xime/handwriting"
+    ],
+    "service": [
+      "app/src/main/java/com/kingzcheung/xime/service"
+    ],
+    "rime": [
+      "app/src/main/java/com/kingzcheung/xime/rime"
+    ]
+  },
+  "source_snapshot": "source-repositories/cyime-d989f28c0360",
+  "license": "GPL-3.0",
+  "coverage": {
+    "status": "core-system-and-selected-high-value-resources",
+    "scanned_text_files": 2808,
+    "discovery_hits": 1633,
+    "components": 6,
+    "animations": 7,
+    "original_app_runtime": false
+  },
+  "design_features": "基于 Rime 引擎的 Android 多形态离线中文输入法：固定/悬浮/分体三态自适应物理尺度、95%+ Compose 配受控原生覆盖层渲染管线、WCAG 4.5:1 自保玻璃与 AGSL 液态透镜材质、实测 Hermite 压弹/键缝光网与无障碍离线实时字幕。",
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "not_portable": [
+    "Android InputMethodService、rootView.overlay Drawable、Window setBackgroundBlurRadius 与三星 SemBlurInfo 强绑定 Android 平台",
+    "AGSL RuntimeShader 仅在 Android 13+ (API 33+) 生效，低版本与跨平台须提供轻量描边降级路径",
+    "多进程 :asr/:inference/:ocr 与 librime JNI / 离线 ONNX 模型权重不属于可移植 UI 资产"
+  ],
+  "backlog": "BACKLOG.md",
+  "version_source": "app/build.gradle.kts (versionName 1.16.13 / versionCode 20261638)",
+  "min_sdk": 28,
+  "target_sdk": 35,
+  "priority_modules": [
+    "app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt",
+    "app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingKeyboardContainer.kt",
+    "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SwipeBubbleOverlay.kt",
+    "app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateBar.kt",
+    "app/src/main/java/com/kingzcheung/xime/ui/theme/LiquidGlass.kt",
+    "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt",
+    "app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGapLight.kt",
+    "app/src/main/java/com/kingzcheung/xime/ui/caption/CallCaptionBar.kt"
+  ],
+  "motion_review": {
+    "date": "2026-12-26",
+    "branch": "main",
+    "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "commit_date": "2026-12-22T19:58:23Z",
+    "baseline": "d989f28c0360387ee625e99d62989c4d8768835c",
+    "source_snapshot": null,
+    "verified_blobs": 3779,
+    "archive_sha256": "42699d7de70bb771487ccd3f758937eda278868e87e4903b735c15dc1a7f08f0"
+  }
+}

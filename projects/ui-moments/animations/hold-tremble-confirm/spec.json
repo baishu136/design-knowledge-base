@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0",
+  "id": "ui-moments.animation.hold-tremble-confirm",
+  "name": "长按蓄力填充、预警微颤与收缩对勾",
+  "project": "ui-moments",
+  "category": "feedback",
+  "effect": "按住 1100ms 蓄力填满，至 55% 文字微颤预警；提前松手弹簧回退并短按提示，满时收缩为 50px 正圆反白描勾。",
+  "applicable": "高危破坏性操作确认按钮。",
+  "not_applicable": "常规高频提交或列表中大面积批量使用。",
+  "trigger": "指针或键盘 Space/Enter 持续按住。",
+  "start_state": {
+    "holding": false,
+    "done": false,
+    "width_px": 168,
+    "fill_scale_x": 0,
+    "check_dashoffset": 24
+  },
+  "end_state": {
+    "holding": false,
+    "done": true,
+    "width_px": 50,
+    "fill_scale_x": 1,
+    "check_dashoffset": 0
+  },
+  "timing": {
+    "duration_ms": {
+      "hold_fill": 1100,
+      "tremble_cycle": 110,
+      "width_morph": 550,
+      "press_scale": 250,
+      "check_draw": 400,
+      "tap_hint_threshold": 240,
+      "hint_visible": 1400,
+      "auto_reset": 1800,
+      "rewind_cutoff": 480
+    },
+    "delay_ms": {
+      "tremble_ratio": 0.55,
+      "check_draw": 200
+    },
+    "easing": {
+      "hold_fill": [
+        0.45,
+        0,
+        0.6,
+        1
+      ],
+      "width_morph": [
+        0.3,
+        1.45,
+        0.5,
+        1
+      ],
+      "check_draw": [
+        0.16,
+        1,
+        0.3,
+        1
+      ]
+    },
+    "spring": {
+      "rewind": {
+        "decay_rate": 15,
+        "damped_freq_rad_s": 13,
+        "cutoff_s": 0.48
+      }
+    },
+    "repeat": "tremble infinite after 55% while holding"
+  },
+  "properties": {
+    "button_width_idle_px": 168,
+    "button_width_done_px": 50,
+    "holding_scale": 0.965,
+    "tremble_x_px": 0.6,
+    "check_stroke_dasharray": 24
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "holding": false,
+      "done": false,
+      "width_px": 168,
+      "fill_scale_x": 0,
+      "check_dashoffset": 24
+    },
+    "to": {
+      "holding": false,
+      "done": true,
+      "width_px": 50,
+      "fill_scale_x": 1,
+      "check_dashoffset": 0
+    }
+  },
+  "synchronization": "蓄力用 WAAPI scale(0→1) 与延迟 55% 启动的微颤并行，1100ms 定时提交；提前松手读 getComputedStyle(fill).scale 交给 springValue 弹回 0；完成后 data-done 触发胶囊缩圆、文案 blur 淡出与对勾 dashoffset 描边。",
+  "interruption": "松手、pointercancel、blur、visibilitychange、keyup 均立即清定时器并从实时进度回弹；完成态阻塞重入。",
+  "gesture": "单点按住并拦截 contextmenu 防止长按菜单打断。",
+  "accessibility": "键盘长按等价、aria-live 播报短按提示与完成；减动下仍须按满 1100ms 维持防误触。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Vanilla ES Modules",
+    "Web Animations API",
+    "CSS Container Queries",
+    "Shadow DOM",
+    "View Transitions API"
+  ],
+  "sources": [
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "hold duration",
+      "line": 662,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L662"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "hold tremble",
+      "line": 685,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L685"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "hold morph transition",
+      "line": 223,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L223"
+    },
+    {
+      "path": "gallery/originals/index.html",
+      "symbol": "hold check stroke",
+      "line": 229,
+      "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+      "sha256": "aae4c3740ea85a7f5e7810db21a08f5d629351548333d07d69ec915bbc640dcd",
+      "url": "https://github.com/guanmo-ai/ui-moments/blob/a82d4693aa965034e676f0abf3bd4fcbdac8243c/gallery/originals/index.html#L229"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "蓄力阶段纯 scale/translate；完成瞬间 width 与 blur(3px) 仅作用于单按钮一次。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "8613",
+  "display_name": "长按蓄力填充、预警微颤与收缩对勾（8613）",
+  "example_paths": [
+    "projects/ui-moments/components/hold-confirm/examples/demo.html"
+  ],
+  "related_resources": [
+    "ui-moments.component.hold-confirm",
+    "ui-moments.example.component-hold-confirm"
+  ],
+  "preview_path": "projects/ui-moments/components/hold-confirm/examples/demo.html"
+}

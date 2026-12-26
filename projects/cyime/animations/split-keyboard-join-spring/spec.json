@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0",
+  "id": "cyime.animation.split-keyboard-join-spring",
+  "name": "分体键盘吸合双半拉伸与合拢回弹",
+  "project": "cyime",
+  "category": "layout-morph",
+  "effect": "分体中缝拉窄过 8%（或续拖 3%）松手后，两半携松手初速度以 0.64/480 欠阻尼弹簧靠拢并逐排裁切拉伸，触碰瞬间切为整盘并产生 12% 轻压回弹。",
+  "applicable": "大屏/折叠屏分体工具栏或双栏面板拖合为单栏。",
+  "not_applicable": "左右两半结构不可对接的异构布局。",
+  "trigger": "分体调节中缝拖过 joinAt 阈值后松手。",
+  "start_state": {
+    "progress": 0.0,
+    "joined": false
+  },
+  "end_state": {
+    "progress": 1.0,
+    "joined": true,
+    "overshoot_width_factor": 0.12
+  },
+  "timing": {
+    "duration_ms": null,
+    "delay_ms": 0,
+    "easing": null,
+    "spring": {
+      "damping_ratio": 0.64,
+      "stiffness": 480.0,
+      "visibility_threshold": 0.001
+    },
+    "repeat": false
+  },
+  "properties": {
+    "damping_ratio": 0.64,
+    "stiffness": 480.0,
+    "overshoot_factor": 0.12,
+    "join_gap_fraction": 0.08,
+    "join_travel_fraction": 0.03
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "progress": 0.0,
+      "joined": false
+    },
+    "to": {
+      "progress": 1.0,
+      "joined": true,
+      "overshoot_width_factor": 0.12
+    }
+  },
+  "synchronization": "起点冻结各排实测缝边，全程不拷贝位图、不重组按键，在单次 drawWithContent 内对左右两半逐排 clipRect+scale 拉伸，p>=1 触碰瞬间切换真实布局并转整卡回弹。",
+  "interruption": "finally 兜底确保切换真实布局收敛。",
+  "gesture": "速度连续承接自中缝内侧拖拽手势。",
+  "accessibility": "基于 Compose animate，缩放为 0 时直接触达 p=1 切整盘。",
+  "dependencies": [
+    "Kotlin 2.4.20",
+    "Jetpack Compose BOM 2026.06.01",
+    "Material3",
+    "AGSL RuntimeShader (API 33+)",
+    "Android Window Blur",
+    "librime JNI",
+    "ONNX Runtime / sherpa-onnx"
+  ],
+  "sources": [
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitJoinMotion.kt",
+      "symbol": "SplitJoin spring",
+      "line": 71,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "1e2e881e49e6f8250d38c874b3e763b18777d5e03877cd17b16919b352a3a926",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitJoinMotion.kt#L71"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitJoinMotion.kt",
+      "symbol": "SplitJoin overshoot 0.12",
+      "line": 40,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "1e2e881e49e6f8250d38c874b3e763b18777d5e03877cd17b16919b352a3a926",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitJoinMotion.kt#L40"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitKeyboardGeometry.kt",
+      "symbol": "JOIN_GAP_FRACTION",
+      "line": 52,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "4d88fd7a331fd8614d697b19a033901452ca7b9c0236b9d4e78213b3b926f674",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitKeyboardGeometry.kt#L52"
+    },
+    {
+      "path": "app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitKeyboardGeometry.kt",
+      "symbol": "JOIN_TRAVEL_FRACTION",
+      "line": 55,
+      "commit": "d989f28c0360387ee625e99d62989c4d8768835c",
+      "sha256": "4d88fd7a331fd8614d697b19a033901452ca7b9c0236b9d4e78213b3b926f674",
+      "url": "https://github.com/Cyletix/CyIME/blob/d989f28c0360387ee625e99d62989c4d8768835c/app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitKeyboardGeometry.kt#L55"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "复用单一渲染层，零位图复制与零逐帧重测。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "GPL-3.0",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "9814",
+  "display_name": "分体键盘吸合双半拉伸与合拢回弹（9814）",
+  "example_paths": [
+    "projects/cyime/animations/split-keyboard-join-spring/preview/demo.html"
+  ],
+  "related_resources": [
+    "cyime.example.motion-split-keyboard-join-spring"
+  ],
+  "preview_path": "projects/cyime/animations/split-keyboard-join-spring/preview/demo.html"
+}

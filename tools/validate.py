@@ -275,6 +275,208 @@ for slug,pattern,pointer,scale in [
     ('billing-glide',r'(?s)#monthly:checked.*?transition: (0\.5)s','timing.duration_ms.selected_text',1000),
 ]:
     bindings.append((switch,slug,css,pattern,pointer,scale))
+# Bindings for Uiverse Galaxy, UI Moments, Ghost Downloader 3, and CyIME (all 28 animations).
+for pid,slug,path,rows in [
+    ('uiverse-galaxy','pushable-depth-press','Buttons/cssbuttons-io_evil-monkey-41.html',[
+        (r'transition: transform\s+(600)ms','timing.duration_ms.release'),
+        (r'transition: transform\s+(250)ms','timing.duration_ms.hover'),
+        (r'transition: transform (34)ms;','timing.duration_ms.press')]),
+    ('uiverse-galaxy','bubble-toggle-overshoot','Toggle-switches/Galahhad_modern-quail-75.html',[
+        (r'--switch-width:\s*(46)px;','properties.switch_width_px'),
+        (r'--switch-height:\s*(24)px;','properties.switch_height_px'),
+        (r'--circle-diameter:\s*(18)px;','properties.circle_diameter_px'),
+        (r'--switch-transition: all (\.2)s','timing.duration_ms.switch',1000)]),
+    ('uiverse-galaxy','wave-label-underline-reveal','Inputs/AbanoubMagdy1_afraid-yak-99.html',[
+        (r'calc\(var\(--index\) \* (\.05)s\)','timing.delay_ms.char_step',1000),
+        (r'transition:\s*(0\.2)s ease all;','timing.duration_ms.bar',1000),
+        (r'translateY\((-20)px\)','end_state.label_translate_y_px')]),
+    ('uiverse-galaxy','card-3d-y-flip','Cards/joe-watson-sbf_little-goat-24.html',[
+        (r'perspective:\s*(1000)px;','properties.perspective_px'),
+        (r'transition: transform (0\.8)s;','timing.duration_ms',1000),
+        (r'rotateY\((180)deg\)','end_state.rotate_y_deg')]),
+    ('uiverse-galaxy','checkbox-stroke-ripple','Checkboxes/Shoh2008_perfect-mouse-3.html',[
+        (r'--t-base:\s*(0\.4)s;','timing.duration_ms.stroke_check',1000),
+        (r'--t-fast:\s*(0\.2)s;','timing.duration_ms.stroke_uncheck',1000)]),
+    ('uiverse-galaxy','tooltip-elastic-popup','Tooltips/elijahgummer_slimy-bobcat-84.html',[
+        (r'transition: all (0\.3)s cubic-bezier\(0\.68','timing.duration_ms',1000),
+        (r'cubic-bezier\((0\.68), -0\.55, 0\.27, 1\.55\)','timing.easing.parameters.0')]),
+    ('uiverse-galaxy','dual-block-chase-loader','loaders/satyamchaudharydev_afraid-horse-51.html',[
+        (r'--size:\s*(30)px;','properties.block_size_px'),
+        (r'animation: up (2\.4)s cubic-bezier','timing.duration_ms',1000)]),
+    ('ui-moments','ink-bleed-switch','gallery/originals/index.html',[
+        (r'transition: translate (\.52)s var\(--spring\);','timing.duration_ms.knob_translate',1000)]),
+    ('ui-moments','detent-spring-dial','gallery/originals/index.html',[
+        (r'sweep = (135),','properties.sweep_deg'),
+        (r'\(pointerTurn - detent\) \* (\.32)','properties.detent_compliance')]),
+    ('ui-moments','detent-spring-dial','gallery/originals/interaction.mjs',[
+        (r'time >= (\.48)\)','timing.spring.cutoff_s'),
+        (r'Math\.exp\(-(15) \* time\)','timing.spring.decay_rate'),
+        (r'Math\.cos\((13) \* time\)','timing.spring.damped_freq_rad_s')]),
+    ('ui-moments','hold-tremble-confirm','gallery/originals/index.html',[
+        (r'const duration = (1100);','timing.duration_ms.hold_fill'),
+        (r'duration: (110), iterations: Infinity, delay: duration \* \.55','timing.duration_ms.tremble_cycle'),
+        (r'delay: duration \* (\.55)','timing.delay_ms.tremble_ratio'),
+        (r'\.hold\[data-done\] \{ width: (50)px;','properties.button_width_done_px')]),
+    ('ui-moments','odometer-digit-roll','gallery/originals/index.html',[
+        (r"duration: (420), easing: 'cubic-bezier\(\.25,1\.35,\.45,1\)'",'timing.duration_ms.digit_roll'),
+        (r'Math\.max\((45), interval \* \.86\)','timing.repeat.hold_min_interval_ms'),
+        (r'interval \* (\.86)','timing.repeat.hold_decay_factor'),
+        (r'setTimeout\(tick, (420)\)','timing.delay_ms.hold_repeat_start')]),
+    ('ui-moments','jelly-directional-stretch','gallery/originals/visual.html',[
+        (r'Math\.min\((\.18), Math\.hypot\(x, y\) / 280\)','properties.stretch_max'),
+        (r'Math\.hypot\(x, y\) / (280)','properties.stretch_divisor_px'),
+        (r'rubberBand\([^,]+, -limit, limit, (18)\)','properties.rubber_band_limit_px'),
+        (r'vx / scale \* (\.35)','properties.release_velocity_scale')]),
+    ('ui-moments','swipe-velocity-confirm','gallery/originals/gestures.html',[
+        (r'width: (220)px; height: 52px;','properties.track_width_px'),
+        (r'x >= max\(\) \* (\.88)','properties.commit_position_ratio'),
+        (r'velocity > (450)','properties.commit_flick_velocity_px_s'),
+        (r"duration: (260), easing: 'cubic-bezier\(\.2,\.9,\.34,1\.16\)'",'timing.duration_ms.completion_bounce')]),
+    ('ui-moments','like-burst-feedback','gallery/originals/actions.html',[
+        (r'const roll = \{ duration: (380),','timing.duration_ms.count_roll'),
+        (r'duration: (560), delay: 60,','timing.duration_ms.sparks'),
+        (r'duration: 560, delay: (60),','timing.delay_ms.sparks'),
+        (r'width: (54)px; height: 54px;','properties.button_size_px')]),
+    ('ui-moments','paper-fold-loader','gallery/loaders/originals.mjs',[
+        (r"defaults: \{size: (86), color: '#a44333', speed: 2\.4\}",'properties.default_size_px'),
+        (r"defaults: \{size: 86, color: '#a44333', speed: (2\.4)\}",'timing.duration_ms',1000),
+        (r'calc\(var\(--period\) \* (-\.13)\)','properties.front_delay_ratio')]),
+    ('ghost-downloader-3','popup-slide-stack','app/platform/desktop_notification.py',[
+        (r'WIDTH = (364)','properties.width_px'),
+        (r'SCREEN_MARGIN = (12)','properties.screen_margin_px'),
+        (r'SPACING = (8)','properties.stack_spacing_px'),
+        (r'ENTER_DURATION, EXIT_DURATION, MOVE_DURATION = (333), 167, 250','timing.duration_ms.enter'),
+        (r'ENTER_DURATION, EXIT_DURATION, MOVE_DURATION = 333, (167), 250','timing.duration_ms.exit'),
+        (r'ENTER_DURATION, EXIT_DURATION, MOVE_DURATION = 333, 167, (250)','timing.duration_ms.move')]),
+    ('ghost-downloader-3','segmented-progress-easing','features/http_pack/cards.py',[
+        (r'FILL_EASING = (0\.25)','properties.fill_easing'),
+        (r'setInterval\((16)\)','properties.timer_interval_ms')]),
+    ('ghost-downloader-3','install-button-spinner','app/view/components/install_button.py',[
+        (r'RING_SIZE = (16)','properties.ring_size_px'),
+        (r'STOP_SIZE = (6)','properties.stop_size_px'),
+        (r'_spinAni\.setDuration\((2000)\)','timing.duration_ms'),
+        (r'setOpacity\((0\.3628)\)','properties.disabled_opacity'),
+        (r'setOpacity\((0\.786)\)','properties.pressed_opacity')]),
+    ('ghost-downloader-3','setting-group-collapse','app/view/components/setting_card_group.py',[
+        (r'_collapseAnim\.setDuration\((200)\)','timing.duration_ms.height'),
+        (r'setAngle\(0 if self\._collapsed else (180)\)','properties.expanded_chevron_deg')]),
+    ('ghost-downloader-3','editable-label-underline','app/view/components/labels.py',[
+        (r'_underlineAnim\.setDuration\((150)\)','timing.duration_ms'),
+        (r'fm\.ascent\(\) \+ (2)','properties.baseline_offset_px')]),
+    ('ghost-downloader-3','progress-toast-fill','app/view/components/progress_toast.py',[
+        (r'BAR_HEIGHT = (3)','properties.bar_height_px'),
+        (r'CORNER_RADIUS = (6)','properties.corner_radius_px'),
+        (r'FILL_EASING = (0\.25)','properties.fill_easing'),
+        (r'abs\(diff\) < (0\.5):','properties.snap_threshold_pct')]),
+    ('cyime','keycap-hermite-press-glow','app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGlow.kt',[
+        (r'KEY_GLOW_DURATION_MS = (500)','timing.duration_ms.glow'),
+        (r'KEY_CAP_DURATION_MS = (235)','timing.duration_ms.cap'),
+        (r'KEY_GLOW_HOLD_ALPHA = (0\.4)f','properties.hold_alpha'),
+        (r'KEY_GLOW_RELEASE_MS = (180)','timing.duration_ms.release_fade')]),
+    ('cyime','key-gap-light-network-pulse','app/src/main/java/com/kingzcheung/xime/ui/keyboard/GapLightNet.kt',[
+        (r'GAP_LIGHT_PRESS_MS = (200)','timing.duration_ms.press'),
+        (r'GAP_LIGHT_VOICE_GLIDE_MS = (80)L','timing.duration_ms.voice_glide')]),
+    ('cyime','key-gap-light-network-pulse','app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyGapLight.kt',[
+        (r'GAP_LIGHT_WAVE_DP_PER_MS = (2\.6)f','properties.wave_dp_per_ms'),
+        (r'GAP_LIGHT_RISE_MS = (190)','timing.duration_ms.space_rise'),
+        (r'GAP_LIGHT_SWEEP_MS = (260)','timing.duration_ms.enter_sweep')]),
+    ('cyime','choice-bubble-spring-reveal-and-highlight','app/src/main/java/com/kingzcheung/xime/ui/theme/CyMotion.kt',[
+        (r'MOVE_DAMPING = (0\.7)f','timing.spring.move.damping_ratio'),
+        (r'MOVE_STIFFNESS = (1000)f','timing.spring.move.stiffness'),
+        (r'POP_DAMPING = (0\.8)f','timing.spring.pop.damping_ratio'),
+        (r'POP_STIFFNESS = (800)f','timing.spring.pop.stiffness')]),
+    ('cyime','split-keyboard-join-spring','app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitJoinMotion.kt',[
+        (r'spring\(dampingRatio = (0\.64)f, stiffness = 480f','timing.spring.damping_ratio'),
+        (r'spring\(dampingRatio = 0\.64f, stiffness = (480)f','timing.spring.stiffness'),
+        (r'\(1f - progress\) \* (0\.12)f','properties.overshoot_factor')]),
+    ('cyime','split-keyboard-join-spring','app/src/main/java/com/kingzcheung/xime/ui/keyboard/SplitKeyboardGeometry.kt',[
+        (r'JOIN_GAP_FRACTION = (0\.08)f','properties.join_gap_fraction'),
+        (r'JOIN_TRAVEL_FRACTION = (0\.03)f','properties.join_travel_fraction')]),
+    ('cyime','floating-lock-sweep-and-nudge','app/src/main/java/com/kingzcheung/xime/ui/keyboard/FloatingLockHandle.kt',[
+        (r'FLOATING_LOCK_HOLD_MS = (1000)','timing.duration_ms.lock_hold'),
+        (r'FLOATING_UNLOCK_HOLD_MS = (500)','timing.duration_ms.unlock_hold'),
+        (r'FLOATING_HOLD_QUIET_MS = (120)','timing.duration_ms.quiet'),
+        (r'FLOATING_LOCK_SHAKE_MS = (360)','timing.duration_ms.shake')]),
+    ('cyime','space-voice-lock-and-bottom-lift-charge','app/src/main/java/com/kingzcheung/xime/ui/keyboard/SpaceVoiceLock.kt',[
+        (r'SPACE_VOICE_LOCK_FLASH_IN_MS = (110)','timing.duration_ms.flash_in'),
+        (r'SPACE_VOICE_LOCK_FLASH_OUT_MS = (380)','timing.duration_ms.flash_out'),
+        (r'spring\(dampingRatio = (0\.62)f, stiffness = 520f\)','timing.spring.lock_pop.damping_ratio'),
+        (r'spring\(dampingRatio = 0\.62f, stiffness = (520)f\)','timing.spring.lock_pop.stiffness'),
+        (r'spring\(dampingRatio = (0\.55)f, stiffness = 700f\)','timing.spring.lock_ready.damping_ratio'),
+        (r'spring\(dampingRatio = 0\.55f, stiffness = (700)f\)','timing.spring.lock_ready.stiffness')]),
+    ('cyime','candidate-rubberband-and-panel-curtain','app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidatePullGestures.kt',[
+        (r'RELEASE_MS = (150)','timing.duration_ms.rubber_release'),
+        (r'PULL_RESISTANCE = (0\.5)f','properties.pull_resistance')]),
+    ('cyime','candidate-rubberband-and-panel-curtain','app/src/main/java/com/kingzcheung/xime/ui/keyboard/CandidateFling.kt',[
+        (r'CANDIDATE_FLING_FRICTION = (4)f','properties.fling_friction_multiplier')]),
+    ('cyime','candidate-rubberband-and-panel-curtain','app/src/main/java/com/kingzcheung/xime/ui/keyboard/KeyboardPanelReveal.kt',[
+        (r'\(1f - p\) \* (10)\.dp\.toPx\(\)','properties.panel_drop_dp')]),
+    ('token-monitor','numeric-glyph-roll','src/electron/tokenNumberAnimation.js',[
+        (r'const glyphDuration = (650);','timing.duration_ms.glyph'),
+        (r'const layoutDuration = (250);','timing.duration_ms.layout'),
+        (r'const wave = (150);','timing.duration_ms.live_wave'),
+        (r'const periodPace = (32);','properties.period_pace_ms_per_em'),
+        (r'const periodWave = (250);','timing.duration_ms.period_wave_cap'),
+        (r'const retargetLayers = (2);','properties.retarget_layers'),
+        (r'const retargetFloor = (0\.25);','properties.retarget_floor'),
+        (r'response\(seconds, (0\.55), 0\.353\)','timing.spring.position_damping'),
+        (r'response\(seconds, 0\.55, (0\.353)\)','timing.spring.position_period_s')]),
+    ('token-monitor','notch-spring-morph','src/electron/notch/controller.js',[
+        (r'open: \{ response: (0\.45), damping: 0\.62 \}','timing.spring.open.response'),
+        (r'open: \{ response: 0\.45, damping: (0\.62) \}','timing.spring.open.damping'),
+        (r'close: \{ response: (0\.42), damping: 1 \}','timing.spring.close.response'),
+        (r'peek: \{ response: (0\.32), damping: 0\.68 \}','timing.spring.peek.response')]),
+    ('token-monitor','notch-spring-morph','src/electron/notch/geometry.js',[
+        (r'overshoot: (0\.12),','properties.overshoot_share')]),
+    ('token-monitor','notch-spring-morph','src/electron/renderer/notch/notch.css',[
+        (r'blur\(calc\(\(1 - var\(--notch-content-progress, 0\)\) \* (10)px\)\)','properties.content_blur_px')]),
+    ('token-monitor','edge-dock-card-spring','src/electron/cardSpring.js',[
+        (r'const CARD_MOVE_MS = (650);','timing.duration_ms.move'),
+        (r'CARD_SPRING = Object\.freeze\(\{ response: (0\.5), damping: 0\.86 \}\)','timing.spring.response'),
+        (r'CARD_SPRING = Object\.freeze\(\{ response: 0\.5, damping: (0\.86) \}\)','timing.spring.damping')]),
+    ('token-monitor','edge-dock-card-spring','src/electron/renderer/cardSwitch.js',[
+        (r"const timing = \{ duration: (160), easing: 'ease-in-out'",'timing.duration_ms.crossfade')]),
+    ('token-monitor','edge-dock-card-spring','src/electron/cardWindow.js',[
+        (r'const CARD_FADE_IN_MS = (150);','timing.duration_ms.fade_in'),
+        (r'const CARD_FADE_OUT_MS = (120);','timing.duration_ms.fade_out')]),
+    ('token-monitor','edge-dock-card-spring','src/electron/edgeDock/controller.js',[
+        (r'const RAIL_UNFURL_MS = (600);','timing.duration_ms.rail_unfurl')]),
+    ('token-monitor','breakdown-flip-reorder','src/electron/renderer/breakdownRenderPolicy.js',[
+        (r'const MAX_ANIMATED_BREAKDOWN_ROWS = (40);','properties.max_animated_rows')]),
+    ('token-monitor','breakdown-flip-reorder','src/electron/renderer/breakdownMotion.js',[
+        (r"\], \{ duration: (280), easing: 'cubic-bezier\(0\.22, 1, 0\.36, 1\)' \}\);",'timing.duration_ms.reorder'),
+        (r"\], \{ duration: (240), delay, easing: 'cubic-bezier\(0\.22, 1, 0\.36, 1\)', fill: 'backwards' \}\);",'timing.duration_ms.enter'),
+        (r'Math\.min\(enteringIndex, 6\) \* (18);','timing.delay_ms.stagger_step'),
+        (r'translate3d\(0, (7)px, 0\)','properties.enter_offset_y_px')]),
+    ('token-monitor','breakdown-flip-reorder','src/electron/renderer/rowNumberMotion.js',[
+        (r'function animate\(el, from, to, duration = (420),','timing.duration_ms.bar_and_count')]),
+    ('token-monitor','topology-waveguide-pulse','src/electron/renderer/dashboard/topologyBeams.js',[
+        (r'let durationMs = (2900);','timing.duration_ms'),
+        (r'const TRAVEL_END = (0\.22);','properties.travel_end_phase'),
+        (r'const FADE_IN_END = (0\.025);','properties.fade_in_end_phase'),
+        (r'const BEAM_END = (0\.25);','properties.beam_end_phase'),
+        (r'smoothstep\(0, (160), Math\.max','properties.rate_saturation_tps')]),
+    ('token-monitor','topology-waveguide-pulse','src/electron/renderer/dashboard/dashboard.css',[
+        (r'--topo-dur: (2\.9)s;','timing.duration_ms',1000)]),
+    ('token-monitor','live-rate-sparkline-morph','src/electron/renderer/liveRateCard.js',[
+        (r'const TRANSITION_MS = (500);','timing.duration_ms.path_morph'),
+        (r"\], \{ duration: (480), easing: 'ease-in-out' \}\);",'timing.duration_ms.dot_pulse'),
+        (r"\{ r: '(3\.55)px', opacity: 0\.78, offset: 0\.38 \}",'properties.dot_peak_radius_px'),
+        (r'const inset = \(b\.x - a\.x\) \* (0\.14);','properties.bezier_handle_inset_ratio')]),
+    ('token-monitor','live-rate-sparkline-morph','src/electron/renderer/styles.css',[
+        (r'animation: live-token-rate-flash (620)ms cubic-bezier\(0\.22, 1, 0\.36, 1\);','timing.duration_ms.footer_flash')]),
+    ('token-monitor','hover-overflow-marquee','src/electron/renderer/overflowText.js',[
+        (r'\}, (240)\);','timing.delay_ms'),
+        (r'motion\.duration = Math\.max\((240), Math\.abs\(distance - motion\.from\) \* 10\);','timing.duration_ms.min'),
+        (r'Math\.abs\(distance - motion\.from\) \* (10)\);','properties.ms_per_px')]),
+    ('token-monitor','hover-overflow-marquee','src/electron/renderer/styles.css',[
+        (r'mask-image: linear-gradient\(to right, #000 calc\(100% - (24)px\), transparent\);','properties.fade_mask_width_px')]),
+]:
+    bind(pid,slug,path,rows)
+for pid in ('uiverse-galaxy','ui-moments','ghost-downloader-3','cyime','token-monitor'):
+    check(load(ROOT/f'projects/{pid}/references/acquisition.json')['commit']==manifests[pid]['commit'],f'{pid} acquisition differs')
+    for f in ROOT.glob(f'projects/{pid}/animations/*/spec.json'):
+        check(any(b[:2]==(pid,f.parent.name) for b in bindings),f'Unbound {pid} animation '+f.parent.name)
 evidence=[]
 for binding in bindings:
     pid,slug,path,pattern,pointer,*factor=binding
@@ -289,13 +491,16 @@ for binding in bindings:
     check(actual==expected,'Parameter differs '+pid+'/'+slug+'/'+pointer)
     evidence.append(dict(project=pid,animation=slug,source_commit=owner,source_path=path,line=source[:match.start(1)].count('\n')+1,pattern=pattern,spec_pointer=pointer,value=actual))
 # Check delegated values were not filled with guessed numbers.
-for pid,slug in [('mihon','shared-axis-navigation'),('cherry-studio-app','image-zoom'),('cherry-studio-app','native-bottom-sheet'),('cherry-studio','smooth-scroll')]:
+for pid,slug in [('mihon','shared-axis-navigation'),('cherry-studio-app','image-zoom'),('cherry-studio-app','native-bottom-sheet'),('cherry-studio','smooth-scroll'),('ghost-downloader-3','segmented-progress-easing'),('cyime','split-keyboard-join-spring'),('token-monitor','notch-spring-morph')]:
     spec=load(ROOT/f'projects/{pid}/animations/{slug}/spec.json')
     check(spec['timing']['duration_ms'] is None,'Guessed duration '+pid+'/'+slug)
     if slug=='shared-axis-navigation':
         content=(WORK/manifests[pid]['source_snapshot']/'app/src/main/java/eu/kanade/presentation/util/Navigator.kt').read_text(encoding='utf-8-sig')
         check('materialSharedAxisX(' in content and 'rememberSlideDistance()' in content,'Shared-axis delegated source changed')
         evidence.append(dict(project=pid,animation=slug,delegated=True,source_path='app/src/main/java/eu/kanade/presentation/util/Navigator.kt',duration=None))
+check(load(ROOT/'projects/ghost-downloader-3/animations/setting-group-collapse/spec.json')['timing']['duration_ms']['chevron_rotation'] is None,'Guessed chevron duration ghost-downloader-3/setting-group-collapse')
+check(load(ROOT/'projects/ghost-downloader-3/animations/progress-toast-fill/spec.json')['timing']['duration_ms']['toast_show_hide'] is None,'Guessed toast show/hide ghost-downloader-3/progress-toast-fill')
+check(load(ROOT/'projects/token-monitor/animations/live-rate-sparkline-morph/spec.json')['timing']['easing']['path_morph'] is None,'Guessed WAAPI easing token-monitor/live-rate-sparkline-morph')
 checks['parameter_evidence_bindings']=len(evidence)
 
 runtime=subprocess.run(['node',str(ROOT/'tools/check-examples.mjs')],capture_output=True,text=True)
