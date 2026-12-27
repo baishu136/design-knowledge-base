@@ -1367,5 +1367,76 @@
       "verified_blobs": 83,
       "archive_sha256": null
     }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "flutter-slidable",
+    "name": "Flutter Slidable",
+    "description": "列表项两端的侧滑操作面板。相同滑动量可以驱动固定露出、伸展、整组平移或逐项抽屉。版本取自 master 的 pubspec，不代表应用商店发布状态。",
+    "repository": "https://github.com/letsar/flutter_slidable",
+    "branch": "master",
+    "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+    "version": "5.3.0",
+    "analysis_date": "2026-12-28",
+    "platforms": [
+      "Flutter"
+    ],
+    "stack": [
+      "Dart",
+      "Flutter widgets",
+      "RenderBox",
+      "material_ui"
+    ],
+    "source_directories": {
+      "ui": [
+        "lib/src/slidable.dart",
+        "lib/src/action_pane.dart",
+        "lib/src/actions.dart"
+      ],
+      "motion": [
+        "lib/src/controller.dart",
+        "lib/src/action_pane_motions.dart",
+        "lib/src/flex_entrance_transition.dart"
+      ],
+      "theme": [
+        "lib/src/actions.dart"
+      ]
+    },
+    "source_snapshot": "source-repositories/flutter_slidable",
+    "license": "MIT",
+    "coverage": {
+      "status": "core-system-and-selected-high-value-resources",
+      "scanned_text_files": 60,
+      "discovery_hits": 565,
+      "components": 1,
+      "animations": 4,
+      "original_app_runtime": false
+    },
+    "design_features": "列表项两端的侧滑操作面板。相同滑动量可以驱动固定露出、伸展、整组平移或逐项抽屉。版本取自 master 的 pubspec，不代表应用商店发布状态。",
+    "verification": [
+      "source-verified"
+    ],
+    "runtime_verified": false,
+    "not_portable": [
+      "业务状态容器、私有模块路径与平台导航不能整体复制",
+      "第三方组件的未追溯默认动效不能当作项目 Token"
+    ],
+    "backlog": "BACKLOG.md",
+    "version_source": "pubspec.yaml",
+    "priority_modules": [
+      "lib/src/controller.dart",
+      "lib/src/action_pane_motions.dart",
+      "lib/src/flex_entrance_transition.dart"
+    ],
+    "motion_review": {
+      "date": "2026-12-28",
+      "branch": "master",
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "commit_date": "2026-12-27T15:58:44+01:00",
+      "baseline": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "source_snapshot": null,
+      "verified_blobs": 115,
+      "archive_sha256": null
+    }
   }
 ]

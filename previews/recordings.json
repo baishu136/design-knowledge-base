@@ -3265,6 +3265,134 @@
       "browser": "156.0.8078.4",
       "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
+    "8701": {
+      "id": "flutter-slidable.animation.behind-reveal",
+      "code": "8701",
+      "path": "previews/flutter-slidable/8701.gif",
+      "demo": "projects/flutter-slidable/components/action-row/examples/demo.html",
+      "source_sha256": "9c19f25767a517a4860c11d8ea0d412710fecc24d1f64776ffe2da079e676342",
+      "sha256": "0c535a88de3da8775a4a93450392f64725f168d930564cfcdf07dedc070e547d",
+      "width": 340,
+      "height": 245,
+      "frames": 16,
+      "actions": [
+        "#behind",
+        "#halfRow",
+        700,
+        "#openRow",
+        640,
+        "#closeRow",
+        470
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 185,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "7b86779302478a63cf090f847dd6dde91bd66e467296b79c3f6dac30256a18ff"
+    },
+    "8702": {
+      "id": "flutter-slidable.animation.stretch-reveal",
+      "code": "8702",
+      "path": "previews/flutter-slidable/8702.gif",
+      "demo": "projects/flutter-slidable/components/action-row/examples/demo.html",
+      "source_sha256": "9c19f25767a517a4860c11d8ea0d412710fecc24d1f64776ffe2da079e676342",
+      "sha256": "efbfff595dae80bc788858403da35bf1b9708cef77155974c72e37f2a5cfab9a",
+      "width": 340,
+      "height": 245,
+      "frames": 17,
+      "actions": [
+        "#stretch",
+        "#halfRow",
+        700,
+        "#openRow",
+        640,
+        "#closeRow",
+        470
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 185,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "7b86779302478a63cf090f847dd6dde91bd66e467296b79c3f6dac30256a18ff"
+    },
+    "8703": {
+      "id": "flutter-slidable.animation.scroll-reveal",
+      "code": "8703",
+      "path": "previews/flutter-slidable/8703.gif",
+      "demo": "projects/flutter-slidable/components/action-row/examples/demo.html",
+      "source_sha256": "9c19f25767a517a4860c11d8ea0d412710fecc24d1f64776ffe2da079e676342",
+      "sha256": "1b54eac73425dbcef96647ba63e706bfe1d16a2163e4a5addbc2345b5048260c",
+      "width": 340,
+      "height": 245,
+      "frames": 16,
+      "actions": [
+        "#scroll",
+        "#halfRow",
+        700,
+        "#openRow",
+        640,
+        "#closeRow",
+        470
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 185,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "7b86779302478a63cf090f847dd6dde91bd66e467296b79c3f6dac30256a18ff"
+    },
+    "8704": {
+      "id": "flutter-slidable.animation.drawer-reveal",
+      "code": "8704",
+      "path": "previews/flutter-slidable/8704.gif",
+      "demo": "projects/flutter-slidable/components/action-row/examples/demo.html",
+      "source_sha256": "9c19f25767a517a4860c11d8ea0d412710fecc24d1f64776ffe2da079e676342",
+      "sha256": "80315d5096d9839947205fd87e56269a1a215bcb34dedc701d289bf4a16ab14a",
+      "width": 340,
+      "height": 245,
+      "frames": 16,
+      "actions": [
+        "#drawer",
+        "#halfRow",
+        700,
+        "#openRow",
+        640,
+        "#closeRow",
+        470
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 185,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "7b86779302478a63cf090f847dd6dde91bd66e467296b79c3f6dac30256a18ff"
+    },
     "9311": {
       "id": "ghost-downloader-3.animation.popup-slide-stack",
       "code": "9311",

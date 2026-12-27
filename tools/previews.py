@@ -16,6 +16,7 @@ if len(set(CODES.values())) != len(CODES) or any(not re.fullmatch(r'[1-9]\d{3}',
 
 # Only reuse a component when the animation can be triggered there.
 SHARED = {
+    'flutter-slidable':dict.fromkeys(['behind-reveal','stretch-reveal','scroll-reveal','drawer-reveal'],'action-row'),
     'fluid-slider-android':dict.fromkeys(['bubble-lift','metaball-bridge'],'fluid-slider'),
     'paper-onboarding':dict.fromkeys(['point-flood','page-focus','content-exchange'],'intro-pages'),
     'embla-carousel':dict.fromkeys(['snap-seek','edge-return'],'snap-rail'),
@@ -179,6 +180,11 @@ CONTROL_CATEGORIES = [
 ]
 
 CATEGORY_MAP = {
+    'flutter-slidable.component.action-row':'列表与滚动',
+    'flutter-slidable.animation.behind-reveal':'列表与滚动',
+    'flutter-slidable.animation.stretch-reveal':'列表与滚动',
+    'flutter-slidable.animation.scroll-reveal':'列表与滚动',
+    'flutter-slidable.animation.drawer-reveal':'列表与滚动',
     'fluid-slider-android.component.fluid-slider':'滑块与旋钮',
     'fluid-slider-android.animation.bubble-lift':'滑块与旋钮',
     'fluid-slider-android.animation.metaball-bridge':'滑块与旋钮',
@@ -490,6 +496,10 @@ def summarize_timing(spec, kind):
 
 
 HINTS = {
+    'behind-reveal':'选固定后点半程，后层位置保持不变。',
+    'stretch-reveal':'选伸展后点半程，三项同步分配露出宽度。',
+    'scroll-reveal':'选整组后点半程，按钮等宽且同步平移。',
+    'drawer-reveal':'选抽屉后点半程，看后面的操作如何遮盖前一项。',
     'bubble-lift':'按住数值条或点抬起，观察超调。松手或点放下看回落。',
     'metaball-bridge':'拖动读数或点演示横拖，观察条与圆之间的连接形状。',
     'point-flood':'点下一页，观察新背景从目标分页点开始扩张。',

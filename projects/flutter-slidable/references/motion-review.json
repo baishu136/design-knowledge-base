@@ -1,0 +1,200 @@
+{
+  "project": "flutter-slidable",
+  "version": {
+    "date": "2026-12-28",
+    "branch": "master",
+    "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+    "commit_date": "2026-12-27T15:58:44+01:00",
+    "baseline": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+    "source_snapshot": null,
+    "verified_blobs": 115,
+    "archive_sha256": null
+  },
+  "method": "master 浅克隆，115 个 Git blob，git fsck --full 通过。未安装 Flutter 或运行上游脚本。",
+  "animations": [
+    {
+      "code": "8701",
+      "id": "flutter-slidable.animation.behind-reveal",
+      "source_commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "added": false,
+      "files": [
+        {
+          "path": "lib/src/action_pane_motions.dart",
+          "source_sha256": "0ee1d23032278452e9dcb82f5f0e5e3b9469b3d42b46778b664426db8cbc3b77",
+          "review_sha256": "0ee1d23032278452e9dcb82f5f0e5e3b9469b3d42b46778b664426db8cbc3b77",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/action_pane_motions.dart"
+        },
+        {
+          "path": "lib/src/controller.dart",
+          "source_sha256": "ae3d7d3136807bbf7e6575100d586ae2a5d0656e0efa0bf441c9f4c7ebe9f4c8",
+          "review_sha256": "ae3d7d3136807bbf7e6575100d586ae2a5d0656e0efa0bf441c9f4c7ebe9f4c8",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/controller.dart"
+        },
+        {
+          "path": "lib/src/action_pane.dart",
+          "source_sha256": "50f079f31b354fec8483cbdf311e652dddd2126ddad4dbb09bc0dc5d0ff85ce9",
+          "review_sha256": "50f079f31b354fec8483cbdf311e652dddd2126ddad4dbb09bc0dc5d0ff85ce9",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/action_pane.dart"
+        },
+        {
+          "path": "lib/src/slidable.dart",
+          "source_sha256": "a8af445a7722616af15657e2535268be91ec639ecdb09a5b2f19f253a449185c",
+          "review_sha256": "a8af445a7722616af15657e2535268be91ec639ecdb09a5b2f19f253a449185c",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/slidable.dart"
+        },
+        {
+          "path": "lib/src/gesture_detector.dart",
+          "source_sha256": "c380dc90531727afb79ccad31e7efd7fbc2364c50ea3f82b0e5f1e521326a2d1",
+          "review_sha256": "c380dc90531727afb79ccad31e7efd7fbc2364c50ea3f82b0e5f1e521326a2d1",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/gesture_detector.dart"
+        }
+      ],
+      "review": "曝光区外的按钮留在最终位置，前景移开后逐渐露出。"
+    },
+    {
+      "code": "8702",
+      "id": "flutter-slidable.animation.stretch-reveal",
+      "source_commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "added": false,
+      "files": [
+        {
+          "path": "lib/src/action_pane_motions.dart",
+          "source_sha256": "0ee1d23032278452e9dcb82f5f0e5e3b9469b3d42b46778b664426db8cbc3b77",
+          "review_sha256": "0ee1d23032278452e9dcb82f5f0e5e3b9469b3d42b46778b664426db8cbc3b77",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/action_pane_motions.dart"
+        },
+        {
+          "path": "lib/src/controller.dart",
+          "source_sha256": "ae3d7d3136807bbf7e6575100d586ae2a5d0656e0efa0bf441c9f4c7ebe9f4c8",
+          "review_sha256": "ae3d7d3136807bbf7e6575100d586ae2a5d0656e0efa0bf441c9f4c7ebe9f4c8",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/controller.dart"
+        },
+        {
+          "path": "lib/src/action_pane.dart",
+          "source_sha256": "50f079f31b354fec8483cbdf311e652dddd2126ddad4dbb09bc0dc5d0ff85ce9",
+          "review_sha256": "50f079f31b354fec8483cbdf311e652dddd2126ddad4dbb09bc0dc5d0ff85ce9",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/action_pane.dart"
+        },
+        {
+          "path": "lib/src/slidable.dart",
+          "source_sha256": "a8af445a7722616af15657e2535268be91ec639ecdb09a5b2f19f253a449185c",
+          "review_sha256": "a8af445a7722616af15657e2535268be91ec639ecdb09a5b2f19f253a449185c",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/slidable.dart"
+        },
+        {
+          "path": "lib/src/gesture_detector.dart",
+          "source_sha256": "c380dc90531727afb79ccad31e7efd7fbc2364c50ea3f82b0e5f1e521326a2d1",
+          "review_sha256": "c380dc90531727afb79ccad31e7efd7fbc2364c50ea3f82b0e5f1e521326a2d1",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/gesture_detector.dart"
+        }
+      ],
+      "review": "面板主轴长度随可见空间增长，全部按钮一起展宽。"
+    },
+    {
+      "code": "8703",
+      "id": "flutter-slidable.animation.scroll-reveal",
+      "source_commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "added": false,
+      "files": [
+        {
+          "path": "lib/src/action_pane_motions.dart",
+          "source_sha256": "0ee1d23032278452e9dcb82f5f0e5e3b9469b3d42b46778b664426db8cbc3b77",
+          "review_sha256": "0ee1d23032278452e9dcb82f5f0e5e3b9469b3d42b46778b664426db8cbc3b77",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/action_pane_motions.dart"
+        },
+        {
+          "path": "lib/src/controller.dart",
+          "source_sha256": "ae3d7d3136807bbf7e6575100d586ae2a5d0656e0efa0bf441c9f4c7ebe9f4c8",
+          "review_sha256": "ae3d7d3136807bbf7e6575100d586ae2a5d0656e0efa0bf441c9f4c7ebe9f4c8",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/controller.dart"
+        },
+        {
+          "path": "lib/src/action_pane.dart",
+          "source_sha256": "50f079f31b354fec8483cbdf311e652dddd2126ddad4dbb09bc0dc5d0ff85ce9",
+          "review_sha256": "50f079f31b354fec8483cbdf311e652dddd2126ddad4dbb09bc0dc5d0ff85ce9",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/action_pane.dart"
+        },
+        {
+          "path": "lib/src/slidable.dart",
+          "source_sha256": "a8af445a7722616af15657e2535268be91ec639ecdb09a5b2f19f253a449185c",
+          "review_sha256": "a8af445a7722616af15657e2535268be91ec639ecdb09a5b2f19f253a449185c",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/slidable.dart"
+        },
+        {
+          "path": "lib/src/gesture_detector.dart",
+          "source_sha256": "c380dc90531727afb79ccad31e7efd7fbc2364c50ea3f82b0e5f1e521326a2d1",
+          "review_sha256": "c380dc90531727afb79ccad31e7efd7fbc2364c50ea3f82b0e5f1e521326a2d1",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/gesture_detector.dart"
+        }
+      ],
+      "review": "操作组保持最终尺寸，从面板外随前景一起滑入。"
+    },
+    {
+      "code": "8704",
+      "id": "flutter-slidable.animation.drawer-reveal",
+      "source_commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "added": false,
+      "files": [
+        {
+          "path": "lib/src/action_pane_motions.dart",
+          "source_sha256": "0ee1d23032278452e9dcb82f5f0e5e3b9469b3d42b46778b664426db8cbc3b77",
+          "review_sha256": "0ee1d23032278452e9dcb82f5f0e5e3b9469b3d42b46778b664426db8cbc3b77",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/action_pane_motions.dart"
+        },
+        {
+          "path": "lib/src/controller.dart",
+          "source_sha256": "ae3d7d3136807bbf7e6575100d586ae2a5d0656e0efa0bf441c9f4c7ebe9f4c8",
+          "review_sha256": "ae3d7d3136807bbf7e6575100d586ae2a5d0656e0efa0bf441c9f4c7ebe9f4c8",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/controller.dart"
+        },
+        {
+          "path": "lib/src/action_pane.dart",
+          "source_sha256": "50f079f31b354fec8483cbdf311e652dddd2126ddad4dbb09bc0dc5d0ff85ce9",
+          "review_sha256": "50f079f31b354fec8483cbdf311e652dddd2126ddad4dbb09bc0dc5d0ff85ce9",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/action_pane.dart"
+        },
+        {
+          "path": "lib/src/slidable.dart",
+          "source_sha256": "a8af445a7722616af15657e2535268be91ec639ecdb09a5b2f19f253a449185c",
+          "review_sha256": "a8af445a7722616af15657e2535268be91ec639ecdb09a5b2f19f253a449185c",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/slidable.dart"
+        },
+        {
+          "path": "lib/src/gesture_detector.dart",
+          "source_sha256": "c380dc90531727afb79ccad31e7efd7fbc2364c50ea3f82b0e5f1e521326a2d1",
+          "review_sha256": "c380dc90531727afb79ccad31e7efd7fbc2364c50ea3f82b0e5f1e521326a2d1",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/gesture_detector.dart"
+        },
+        {
+          "path": "lib/src/flex_entrance_transition.dart",
+          "source_sha256": "b48bd87e20d1c0782575646570a06d80e54713c419fc9652ad31d2272ebd6866",
+          "review_sha256": "b48bd87e20d1c0782575646570a06d80e54713c419fc9652ad31d2272ebd6866",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/flex_entrance_transition.dart"
+        }
+      ],
+      "review": "多个按钮从同一侧边分别移动到自己的位置，前后项部分覆盖。"
+    }
+  ],
+  "candidates": []
+}

@@ -655,7 +655,10 @@ function play(item){
     stageTheme=(r*299+g*587+b*114)/1000>135?'light':'dark';
     pushStageState(true);
   };
-  frame.onload=()=>setTimeout(()=>pushStageState(false),40);
+  frame.onload=()=>{
+    if(item.project==='flutter-slidable')frame.contentWindow?.postMessage({type:'slidable-mode',code:item.code},'*');
+    setTimeout(()=>pushStageState(false),40);
+  };
 
   const right=el('div','wb-right');
   const tabsBar=el('div','wb-tabs');

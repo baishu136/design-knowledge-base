@@ -8,6 +8,8 @@
 
 **[本轮动画复核与新增演示](shared/comparisons/motion-review-20261214.md)** · [预测返回（2617）](https://baishu136.github.io/design-knowledge-base/previews/#2617) · [阶梯菜单（4620）](https://baishu136.github.io/design-knowledge-base/previews/#4620) · [焦点跳跃（6624）](https://baishu136.github.io/design-knowledge-base/previews/#6624)
 
+**2026-12-28 Flutter 侧滑对照**　[固定（8701）](https://baishu136.github.io/design-knowledge-base/previews/#8701) · [伸展（8702）](https://baishu136.github.io/design-knowledge-base/previews/#8702) · [整组（8703）](https://baishu136.github.io/design-knowledge-base/previews/#8703) · [抽屉（8704）](https://baishu136.github.io/design-knowledge-base/previews/#8704) · [半程比较](shared/comparisons/slide-actions.md)
+
 **2026-12-28 原生移动动效**　[Android 液滴滑条（6701）](https://baishu136.github.io/design-knowledge-base/previews/#6701) · [iOS 分页扩色（7701）](https://baishu136.github.io/design-knowledge-base/previews/#7701) · [图文交替（7703）](https://baishu136.github.io/design-knowledge-base/previews/#7703) · [跨平台迁移](shared/comparisons/native-mobile-motion.md)
 
 **2026-12-28 手势导航**　[吸附翻页（4701）](https://baishu136.github.io/design-knowledge-base/previews/#4701) · [边缘回拉（4702）](https://baishu136.github.io/design-knowledge-base/previews/#4702) · [指针锚定（5701）](https://baishu136.github.io/design-knowledge-base/previews/#5701) · [缩放复位（5702）](https://baishu136.github.io/design-knowledge-base/previews/#5702) · [选型说明](shared/comparisons/gesture-navigation.md)
@@ -24,7 +26,7 @@
 
 动图录自本库独立 Web 演示，经过采样和停帧。原生行为以各项目规格和验证范围为准。[录制记录](previews/recordings.json) · [交互测试](component-validation.json)
 
-[逐个体验组件](https://baishu136.github.io/design-knowledge-base/demos.html) · 75 个组件 / 74 个独立 HTML 文件。下载 ZIP 并解压后，双击 previews/index.html 或 [demos.html](demos.html) 即可离线使用。
+[逐个体验组件](https://baishu136.github.io/design-knowledge-base/demos.html) · 76 个组件 / 75 个独立 HTML 文件。下载 ZIP 并解压后，双击 previews/index.html 或 [demos.html](demos.html) 即可离线使用。
 
 1. Agent先读 [CATALOG.json](CATALOG.json)，按平台、关键词和资源类型筛选。
 2. 按 [AGENTS.md](AGENTS.md) 按需读取项目概述、组件或动画规格。
@@ -50,6 +52,7 @@
 | [panzoom](projects/panzoom/README.md) | [预览](previews/panzoom/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#panzoom) | 4.6.2 / 1c8de6bc5d64 | 1 | 2 | 平移与缩放控制器。将滚轮、双指和按钮输入映射到统一的内容坐标系。 |
 | [fluid-slider-android](projects/fluid-slider-android/README.md) | [预览](previews/fluid-slider-android/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#fluid-slider-android) | 0.3.1 / 20ff3c9bc3e7 | 1 | 2 | 数值标签在未操作时嵌入滑条。按住后浮起，液滴连接跟随手指移动，松开时回落。最低 API 16。 |
 | [paper-onboarding](projects/paper-onboarding/README.md) | [预览](previews/paper-onboarding/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#paper-onboarding) | 6.1.5 / 6d11dda69156 | 1 | 3 | 由分页点发起的引导页换色。背景扩散、分页选中与内容交替分别计时。Podspec 声明 iOS 8.0、tvOS 9.0 起，未验证目标设备兼容性。 |
+| [flutter-slidable](projects/flutter-slidable/README.md) | [预览](previews/flutter-slidable/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#flutter-slidable) | 5.3.0 / 1b4bb7a1f26e | 1 | 4 | 列表项两端的侧滑操作面板。相同滑动量可以驱动固定露出、伸展、整组平移或逐项抽屉。版本取自 master 的 pubspec，不代表应用商店发布状态。 |
 
 分析版本列为设计系统基线。补充动画的实际提交见单项规格和各项目的[动画复核](shared/comparisons/motion-review-20261214.md)。
 

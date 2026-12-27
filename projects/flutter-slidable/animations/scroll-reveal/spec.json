@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0",
+  "id": "flutter-slidable.animation.scroll-reveal",
+  "name": "操作组整体滑入",
+  "project": "flutter-slidable",
+  "category": "gesture",
+  "effect": "操作组保持最终尺寸，从面板外随前景一起滑入。",
+  "applicable": "操作顺序稳定且需要完整按钮宽度",
+  "not_applicable": "希望每个按钮都立即可见",
+  "trigger": "非删除面板拖动或调用控制器打开、关闭",
+  "start_state": {
+    "ratio": 0,
+    "visible": 0
+  },
+  "end_state": {
+    "ratio": "±e",
+    "visible": "eW"
+  },
+  "timing": {
+    "duration_ms": 200,
+    "easing": "Curves.ease",
+    "driver": "仅默认程序开合与松手收尾，拖动无固定时长",
+    "delay_ms": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "extent_ratio": 0.5,
+    "open_divisor": 2,
+    "close_divisor": 2,
+    "motion": "ScrollMotion",
+    "progress": "p=|ratio|/e",
+    "axis": "horizontal by default"
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": [
+    "关闭时前景覆盖操作",
+    "拖动时直接映射 p",
+    "释放后分派手势",
+    "开至 e 或收至 0"
+  ],
+  "synchronization": "Interval(0,e) 把动画值归一化。SlideTransition 从对齐向量插值到零。以右侧面板为例，组偏移 A(1−p)，组内间距不变。分析：保持主内容和操作组之间的运动连续性。",
+  "interruption": "控制器在关闭时保护部分重开路径。示例支持进度重定向，半程暂停仅用于对照。未实现全滑删除。",
+  "gesture": "默认 e=0.5。无速度时，向开在整行 25% 处可打开，向关到相同位置则关闭。有速度时按方向分类。",
+  "accessibility": "未在所查 motion 类中发现单独的减少动态策略。示例提供按钮替代与即时收尾，关闭或半开时禁用操作层输入。",
+  "dependencies": [
+    "Dart",
+    "Flutter widgets",
+    "RenderBox",
+    "material_ui"
+  ],
+  "sources": [
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "symbol": "ScrollMotion",
+      "line": 61,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "0ee1d23032278452e9dcb82f5f0e5e3b9469b3d42b46778b664426db8cbc3b77",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/action_pane_motions.dart#L61"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "symbol": "SlidableController.defaults",
+      "line": 3,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "ae3d7d3136807bbf7e6575100d586ae2a5d0656e0efa0bf441c9f4c7ebe9f4c8",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/controller.dart#L3"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "symbol": "kDefaultExtentRatio",
+      "line": 5,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "ae3d7d3136807bbf7e6575100d586ae2a5d0656e0efa0bf441c9f4c7ebe9f4c8",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/controller.dart#L5"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "symbol": "animateTo",
+      "line": 368,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "ae3d7d3136807bbf7e6575100d586ae2a5d0656e0efa0bf441c9f4c7ebe9f4c8",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/controller.dart#L368"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "symbol": "animateBack",
+      "line": 283,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "ae3d7d3136807bbf7e6575100d586ae2a5d0656e0efa0bf441c9f4c7ebe9f4c8",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/controller.dart#L283"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "symbol": "dispatchEndGesture",
+      "line": 239,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "ae3d7d3136807bbf7e6575100d586ae2a5d0656e0efa0bf441c9f4c7ebe9f4c8",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/controller.dart#L239"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "symbol": "updateThresholds",
+      "line": 130,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "50f079f31b354fec8483cbdf311e652dddd2126ddad4dbb09bc0dc5d0ff85ce9",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/action_pane.dart#L130"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "symbol": "handleEndGestureChanged",
+      "line": 190,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "50f079f31b354fec8483cbdf311e652dddd2126ddad4dbb09bc0dc5d0ff85ce9",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/action_pane.dart#L190"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "symbol": "Slidable.build",
+      "line": 304,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "a8af445a7722616af15657e2535268be91ec639ecdb09a5b2f19f253a449185c",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/slidable.dart#L304"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "symbol": "handleDragEnd",
+      "line": 110,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "c380dc90531727afb79ccad31e7efd7fbc2364c50ea3f82b0e5f1e521326a2d1",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/gesture_detector.dart#L110"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "平移可避免逐帧改变子项宽度。仍需核验裁切和命中位置。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "8703",
+  "display_name": "操作组整体滑入（8703）",
+  "example_paths": [
+    "projects/flutter-slidable/components/action-row/examples/demo.html"
+  ],
+  "related_resources": [
+    "flutter-slidable.component.action-row",
+    "flutter-slidable.example.component-action-row"
+  ],
+  "preview_path": "projects/flutter-slidable/components/action-row/examples/demo.html"
+}

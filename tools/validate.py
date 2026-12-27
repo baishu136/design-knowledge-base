@@ -635,7 +635,14 @@ bind(paper_id,'content-exchange','Source/OnboardingContentView/OnboardingContent
     (r'dyOffsetAnimation: CGFloat = (\d+)','properties.offset_pt'),
     (r'titleCenterConstraint\?\.constant /= (\d+)','properties.title_show_divisor'),
     (r'titleCenterConstraint\?\.constant \*= ([\d.]+)','properties.title_hide_multiplier')])
-for pid in ('uiverse-galaxy','ui-moments','ghost-downloader-3','cyime','token-monitor','sonner','number-flow','auto-animate','embla-carousel','panzoom','fluid-slider-android','paper-onboarding'):
+for variant in ('behind','stretch','scroll','drawer'):
+    bind('flutter-slidable',variant+'-reveal','lib/src/controller.dart',[
+        (r'_defaultMovementDuration = Duration\(milliseconds: (\d+)','timing.duration_ms'),
+        (r'kDefaultExtentRatio = ([\d.]+)','properties.extent_ratio')])
+    bind('flutter-slidable',variant+'-reveal','lib/src/action_pane.dart',[
+        (r'openThreshold = widget.openThreshold \?\? widget.extentRatio / (\d+)','properties.open_divisor'),
+        (r'closeThreshold = widget.closeThreshold \?\? widget.extentRatio / (\d+)','properties.close_divisor')])
+for pid in ('uiverse-galaxy','ui-moments','ghost-downloader-3','cyime','token-monitor','sonner','number-flow','auto-animate','embla-carousel','panzoom','fluid-slider-android','paper-onboarding','flutter-slidable'):
     check(load(ROOT/f'projects/{pid}/references/acquisition.json')['commit']==manifests[pid]['commit'],f'{pid} acquisition differs')
     for f in ROOT.glob(f'projects/{pid}/animations/*/spec.json'):
         check(any(b[:2]==(pid,f.parent.name) for b in bindings),f'Unbound {pid} animation '+f.parent.name)
@@ -763,6 +770,7 @@ for row in preview:
         version=recorder.read_bytes()
         excluded=set()
         for digest,pattern,owners in (
+            ('3d242742839fef21261a9e88095bcfd074528e16df5d7315ef5be3855488a391',rb'(?m)^  870[1-4]:.*\n',{'flutter-slidable'}),
             ('c63df1aeafe96a939bc2e358dd15a93b5e063e3928590cd3f47c56bd4be3f96a',rb'(?m)^  (?:6701|7701):.*\n',{'fluid-slider-android','paper-onboarding'}),
             ('7cbee700f7768d8006a777024d66bffdaed91e00f3171643d15a7aa5797b4320',rb'(?m)^  (?:4701|5701):.*\n',{'embla-carousel','panzoom'}),
             ('690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1',rb'(?m)^  (?:1701|2701|3701):.*\n',{'sonner','number-flow','auto-animate'})):

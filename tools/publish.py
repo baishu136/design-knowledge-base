@@ -8,7 +8,7 @@ def load(p): return json.loads((ROOT/p).read_text(encoding='utf-8'))
 projects={p.name:load(f'projects/{p.name}/manifest.json') for p in (ROOT/'projects').iterdir() if p.is_dir()}
 RELEASE_DATE='2026-12-28'
 REVIEW_20261214=['cherry-studio-app','mihon','cherry-studio','droiddeck','smooth-option-switcher','lilt']
-project_order=[k for k in [*REVIEW_20261214,'uiverse-galaxy','ui-moments','ghost-downloader-3','cyime','token-monitor','sonner','number-flow','auto-animate','embla-carousel','panzoom','fluid-slider-android','paper-onboarding'] if k in projects]
+project_order=[k for k in [*REVIEW_20261214,'uiverse-galaxy','ui-moments','ghost-downloader-3','cyime','token-monitor','sonner','number-flow','auto-animate','embla-carousel','panzoom','fluid-slider-android','paper-onboarding','flutter-slidable'] if k in projects]
 project_order.extend(k for k in projects if k not in project_order)
 demo_entries=publish_demos(projects,project_order,dump)
 demo_count=len({e['path'] for e in demo_entries})
@@ -23,6 +23,8 @@ write('README.md',f'''# 多项目设计知识库
 **[在线体验全部组件和动画]({SITE})** · [按项目看动图](previews/README.md) · [下载 ZIP](https://github.com/baishu136/design-knowledge-base/archive/refs/heads/main.zip) · [离线交互预览](previews/index.html) · [数字代号表](previews/codes.json)
 
 **[本轮动画复核与新增演示](shared/comparisons/motion-review-20261214.md)** · [预测返回（2617）]({ONLINE}2617) · [阶梯菜单（4620）]({ONLINE}4620) · [焦点跳跃（6624）]({ONLINE}6624)
+
+**2026-12-28 Flutter 侧滑对照**　[固定（8701）]({ONLINE}8701) · [伸展（8702）]({ONLINE}8702) · [整组（8703）]({ONLINE}8703) · [抽屉（8704）]({ONLINE}8704) · [半程比较](shared/comparisons/slide-actions.md)
 
 **2026-12-28 原生移动动效**　[Android 液滴滑条（6701）]({ONLINE}6701) · [iOS 分页扩色（7701）]({ONLINE}7701) · [图文交替（7703）]({ONLINE}7703) · [跨平台迁移](shared/comparisons/native-mobile-motion.md)
 
@@ -406,6 +408,7 @@ backlogs={
 'token-monitor':[('P1','高阶可视化与引导流程','二期建档 Dashboard 3D 透视活跃度天际线（activitySkyline3d.js）、WebGL 年度粒子回顾（recap/engine.js）与 Onboarding 首次引导 8 组关键帧'),('P1','跨平台材质与帧率实测','在 macOS 26+ Liquid Glass / macOS 15 Vibrancy 与 Windows 11 高 DPI 下实测 Notch 10px 模糊展开、DockBackdrop 1 帧同步及 numeric-glyph-roll blur 合成层成本'),('P2','补充交互与伴生子工程','继续建档热力图 0.32 径向聚光灯、helpPopover、垂直拖拽排序与 trayComposer；分域评估 native/macos WidgetKit、内置插件与 Ink TUI'),('P2','依赖与许可边界复核','独立核查外部下载 tokscale 与 koffi 许可；严禁将官网 site/ 的 React Bits Side Rays（MIT + Commons Clause v1.0）混入桌面 MIT 资产')],
 }
 backlogs.update({
+'flutter-slidable':[('P1','原生手势仲裁','实测 Flutter 横滑与纵向滚动的竞争、RTL、非等权操作和读屏焦点'),('P2','滑动删除','单独复核 DismissiblePane、异步确认、删除后的高度收缩与回滚')],
 'fluid-slider-android':[('P1','Android 原生核验','实机对照快速松手时多个 Animator 的写入顺序、触摸取消和父级拦截'),('P2','适配','验证小号控件、大字体、无障碍语义与高刷下的临时对象分配')],
 'paper-onboarding':[('P1','UIKit 原生核验','检查触点坐标换算、点击时代理重复调用、快速切换的旧层清理与 reduced motion'),('P2','适配','核对横屏与动态字体，另测 tvOS 焦点导航和遥控器输入')],
 'embla-carousel':[('P1','触屏交叉轴','实机验证纵向页面中的横滑、点击抑制和焦点转场'),('P2','复杂轨道','复核循环重定位、变宽页面和 RTL，正式版发布后核对 API')],
@@ -507,6 +510,10 @@ validate.py执行这些Schema所使用关键词的标准库子集校验（type/r
 ''')
 
 write('CHANGELOG.md','''# 变更记录
+
+## 2026-12-28 — Flutter 侧滑操作
+
+- 收录 flutter_slidable 5.3.0 的 1 个组件、4 组操作面板轨道与 10 条 Token。[半程对照](shared/comparisons/slide-actions.md)提供可核算的布局样例。
 
 ## 2026-12-28 — 原生移动动效
 

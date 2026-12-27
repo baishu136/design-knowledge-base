@@ -1,7 +1,7 @@
 {
   "browser": "156.0.8078.4",
-  "probe_sha256": "5445fe56dca65c8287958de18814c8e1d74de168be96587aad202aa8c79a078c",
-  "gallery_sha256": "36086f9f8e9bfb64255b9e6aab9e6461cb42e6d918a663403219fe1c8adda39e",
+  "probe_sha256": "a3bda285ce3e26408e4532d1a12324064c0099bdb8f4d6431052d7037aa9d5b6",
+  "gallery_sha256": "7d3e3ed836894688ab56f4a69495db624e20d1d3329d154d302c24e6421a8872",
   "components": {
     "cherry-studio-app.component.bottom-sheet": {
       "path": "projects/cherry-studio-app/components/bottom-sheet/examples/demo.html",
@@ -451,6 +451,12 @@
       "path": "projects/paper-onboarding/components/intro-pages/examples/demo.html",
       "sha256": "6bd54880a721ac75df20e4168b7819fb148b86b6c23e22c4fe9ad35c63dc1ca4",
       "scope": "五个并行时长、快速往返后的单层清理、滑动、方向键、减少动态下点击分页",
+      "passed": true
+    },
+    "flutter-slidable.component.action-row": {
+      "path": "projects/flutter-slidable/components/action-row/examples/demo.html",
+      "sha256": "9c19f25767a517a4860c11d8ea0d412710fecc24d1f64776ffe2da079e676342",
+      "scope": "半程核对四种轨道的三项位置与宽度，操作自动关闭、拖动、Escape 与减少动态",
       "passed": true
     }
   },

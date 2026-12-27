@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0",
+  "project": "flutter-slidable",
+  "component_id": "flutter-slidable.component.action-row",
+  "id": "flutter-slidable.example.component-action-row",
+  "name": "侧滑操作行 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+  "upstream_repository": "https://github.com/letsar/flutter_slidable",
+  "upstream_license": "MIT",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "lib/src/controller.dart",
+      "symbol": "SlidableController.defaults",
+      "line": 3,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "ae3d7d3136807bbf7e6575100d586ae2a5d0656e0efa0bf441c9f4c7ebe9f4c8",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/controller.dart#L3"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "symbol": "kDefaultExtentRatio",
+      "line": 5,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "ae3d7d3136807bbf7e6575100d586ae2a5d0656e0efa0bf441c9f4c7ebe9f4c8",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/controller.dart#L5"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "symbol": "animateTo",
+      "line": 368,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "ae3d7d3136807bbf7e6575100d586ae2a5d0656e0efa0bf441c9f4c7ebe9f4c8",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/controller.dart#L368"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "symbol": "animateBack",
+      "line": 283,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "ae3d7d3136807bbf7e6575100d586ae2a5d0656e0efa0bf441c9f4c7ebe9f4c8",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/controller.dart#L283"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "symbol": "dispatchEndGesture",
+      "line": 239,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "ae3d7d3136807bbf7e6575100d586ae2a5d0656e0efa0bf441c9f4c7ebe9f4c8",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/controller.dart#L239"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "symbol": "ActionPane",
+      "line": 35,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "50f079f31b354fec8483cbdf311e652dddd2126ddad4dbb09bc0dc5d0ff85ce9",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/action_pane.dart#L35"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "symbol": "updateThresholds",
+      "line": 130,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "50f079f31b354fec8483cbdf311e652dddd2126ddad4dbb09bc0dc5d0ff85ce9",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/action_pane.dart#L130"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "symbol": "handleEndGestureChanged",
+      "line": 190,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "50f079f31b354fec8483cbdf311e652dddd2126ddad4dbb09bc0dc5d0ff85ce9",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/action_pane.dart#L190"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "symbol": "Slidable.build",
+      "line": 304,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "a8af445a7722616af15657e2535268be91ec639ecdb09a5b2f19f253a449185c",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/slidable.dart#L304"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "symbol": "handleDragEnd",
+      "line": 110,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "c380dc90531727afb79ccad31e7efd7fbc2364c50ea3f82b0e5f1e521326a2d1",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/gesture_detector.dart#L110"
+    },
+    {
+      "path": "lib/src/actions.dart",
+      "symbol": "CustomSlidableAction.defaults",
+      "line": 8,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "0f4f4097bb559397c464d6196e1ff6433230550f8adb59f3f9748d4b5315a575",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/actions.dart#L8"
+    },
+    {
+      "path": "lib/src/actions.dart",
+      "symbol": "effectiveForegroundColor",
+      "line": 95,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "0f4f4097bb559397c464d6196e1ff6433230550f8adb59f3f9748d4b5315a575",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/actions.dart#L95"
+    },
+    {
+      "path": "lib/src/actions.dart",
+      "symbol": "borderRadius",
+      "line": 26,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "0f4f4097bb559397c464d6196e1ff6433230550f8adb59f3f9748d4b5315a575",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/actions.dart#L26"
+    },
+    {
+      "path": "lib/src/actions.dart",
+      "symbol": "SlidableAction.spacing",
+      "line": 156,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "0f4f4097bb559397c464d6196e1ff6433230550f8adb59f3f9748d4b5315a575",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/actions.dart#L156"
+    },
+    {
+      "path": "lib/src/actions.dart",
+      "symbol": "autoClose",
+      "line": 132,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "0f4f4097bb559397c464d6196e1ff6433230550f8adb59f3f9748d4b5315a575",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/actions.dart#L132"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "symbol": "closeOnScroll",
+      "line": 25,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "a8af445a7722616af15657e2535268be91ec639ecdb09a5b2f19f253a449185c",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/slidable.dart#L25"
+    },
+    {
+      "path": "lib/src/actions.dart",
+      "symbol": "label",
+      "line": 233,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "0f4f4097bb559397c464d6196e1ff6433230550f8adb59f3f9748d4b5315a575",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/actions.dart#L233"
+    },
+    {
+      "path": "lib/src/actions.dart",
+      "symbol": "padding",
+      "line": 107,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "0f4f4097bb559397c464d6196e1ff6433230550f8adb59f3f9748d4b5315a575",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/actions.dart#L107"
+    },
+    {
+      "path": "pubspec.yaml",
+      "symbol": "environment",
+      "line": 20,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "4d503b26c59e5e5c0809e203b837521a5ad02b3c0e7be0e888a48001bcf25d43",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/pubspec.yaml#L20"
+    }
+  ],
+  "scope": "向左拖动消息。点半程，再切换四种布局，比较操作按钮的起点、宽度和覆盖关系。",
+  "differences": "独立 HTML，仅比较水平 LTR 右侧非删除面板。固定三个等权操作，采用自选配色。半程暂停、浏览器速度阈值和重定向是示例设计。未模拟 Flutter 手势竞争、滚动通知和真实业务操作。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。半程核对四种轨道的三项位置与宽度，操作自动关闭、拖动、Escape 与减少动态",
+  "runtime_evidence": "component-validation.json"
+}

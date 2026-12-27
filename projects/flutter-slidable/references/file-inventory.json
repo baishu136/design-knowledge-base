@@ -1,0 +1,244 @@
+{
+  "files": [
+    {
+      "path": ".github/workflows/ci.yaml",
+      "sha256": "a2bbedd491000f9cea4b65c0a8e971d23d91f4f26ab90c7011d9134c3372386c"
+    },
+    {
+      "path": "all_lint_rules.yaml",
+      "sha256": "9d0bc89df4b3a32129f85d445a142a99dd29b58f1aa0b803176ce12a73a6984b"
+    },
+    {
+      "path": "analysis_options.yaml",
+      "sha256": "8a8bdf3502b9016ba8c0a785132b47c4be94006fa524bf0e21aeae82b0872c7d"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "8b69c29e0c221752615d109369f11b42294f21042e515281768be07e58d803b7"
+    },
+    {
+      "path": "example/analysis_options.yaml",
+      "sha256": "1bcca5f3a5c9189a4f153dedbbec0f8b32e7d7ff183b2b7a4f57f23e3e419a8a"
+    },
+    {
+      "path": "example/android/app/src/debug/AndroidManifest.xml",
+      "sha256": "bf5226aac642f8e05cd94ebd0882bd7c969cd40c131b23220e9ba29f25232339"
+    },
+    {
+      "path": "example/android/app/src/main/AndroidManifest.xml",
+      "sha256": "e77776591f55a849a85a3abbdc6b1291091193d84d8772f677b0b7e2edd62479"
+    },
+    {
+      "path": "example/android/app/src/main/kotlin/com/letsar/slidable/example/MainActivity.kt",
+      "sha256": "2701a65ad8f28c3296c790786723e96ef44bcd4c6d4930beb217f4363e02f4bf"
+    },
+    {
+      "path": "example/android/app/src/main/res/drawable/launch_background.xml",
+      "sha256": "2df60e2cfbee873ce2858088cf003e6b93498f2f568476da437610467ea1a9d7"
+    },
+    {
+      "path": "example/android/app/src/main/res/drawable-v21/launch_background.xml",
+      "sha256": "dca312ec77de83e43ef70a825c299b51451247286c29167d62f19165750b8793"
+    },
+    {
+      "path": "example/android/app/src/main/res/values/styles.xml",
+      "sha256": "cca15a99b59380a548bf6a890f7ca5380ee509b1f9bbb2f5f9ec3589fa25c2f7"
+    },
+    {
+      "path": "example/android/app/src/main/res/values-night/styles.xml",
+      "sha256": "ea763597dc1a84c8034251caee98d7753e0fbf57340ffc94677427de4b537516"
+    },
+    {
+      "path": "example/android/app/src/profile/AndroidManifest.xml",
+      "sha256": "bf5226aac642f8e05cd94ebd0882bd7c969cd40c131b23220e9ba29f25232339"
+    },
+    {
+      "path": "example/ios/Runner/AppDelegate.swift",
+      "sha256": "d4fab79c70ff626c957c6770bfd8ab960ca2b36420846b312b6475834be2a3c0"
+    },
+    {
+      "path": "example/ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md",
+      "sha256": "853ac958e2416fe2540f6f61165283a3618b71a7ba5f85f65ac41c2158dfcd21"
+    },
+    {
+      "path": "example/lib/common.dart",
+      "sha256": "c31222aead62e7af81d0434810a0f7879205c26e3ac1faa35f94380f2b472203"
+    },
+    {
+      "path": "example/lib/main.dart",
+      "sha256": "bb6a59be68344003418dce7c53698107b67974e129ecf10032960b41aac48af3"
+    },
+    {
+      "path": "example/lib/main_demo.dart",
+      "sha256": "b1efd0e68c416f011e82290eace9138b7daf5ee28f3b509f61bf440040410879"
+    },
+    {
+      "path": "example/lib/main_example.dart",
+      "sha256": "19a6ec1d33fbcfffa2e14ac16419daf4d9f57e83131bf04758dd0b2df13629e1"
+    },
+    {
+      "path": "example/lib/main_issue_251.dart",
+      "sha256": "e4c8dcdfecb3f6c887617b7a4cc96cdff1ab736d0959082e7317bfa8e297e4de"
+    },
+    {
+      "path": "example/lib/main_issue_391.dart",
+      "sha256": "0167f65dba35a2b75aa027e211e99562ac455b4d9026adc6efbb91d10aabbeb1"
+    },
+    {
+      "path": "example/lib/main_issue_538.dart",
+      "sha256": "1a5651020a6bafb60bfdcedf36eb62da8a0bc9c61bd7a78004cfb7ae53b599cd"
+    },
+    {
+      "path": "example/lib/main_on_action_pane_changed.dart",
+      "sha256": "b7c714ba83f9e72bd5f42696d942c6e8feed123e210ee13602d733225c91e3c4"
+    },
+    {
+      "path": "example/lib/main_outside_list.dart",
+      "sha256": "bebb00cc1ba368060c0ce04e6fd63bf9e180acd9fa645f0d1227bb868a8c0f2c"
+    },
+    {
+      "path": "example/pubspec.yaml",
+      "sha256": "2fe888f2dc82eed0b385924c6cb83b7e3c4a362a871941a6975c5ee736a8dd41"
+    },
+    {
+      "path": "example/README.md",
+      "sha256": "9f22f99e5ca6130d119c38aca207b2e474775b4095478b9a6e21837a3d10aad1"
+    },
+    {
+      "path": "example/test/widget_test.dart",
+      "sha256": "304ce0cd292a8dfd352061ace97ea1c0a38a5168c84d5e4cea695315ec6bc5b8"
+    },
+    {
+      "path": "lib/flutter_slidable.dart",
+      "sha256": "8cab0d938be5fa0f69efb881effb648ca2a355f1c252ad1744cfeabcf31d13fa"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "sha256": "50f079f31b354fec8483cbdf311e652dddd2126ddad4dbb09bc0dc5d0ff85ce9"
+    },
+    {
+      "path": "lib/src/action_pane_configuration.dart",
+      "sha256": "4291175e8807eba81838c2fce9cedbc549ccc421afba2d22dcb8d5216f8bf51f"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "sha256": "0ee1d23032278452e9dcb82f5f0e5e3b9469b3d42b46778b664426db8cbc3b77"
+    },
+    {
+      "path": "lib/src/actions.dart",
+      "sha256": "0f4f4097bb559397c464d6196e1ff6433230550f8adb59f3f9748d4b5315a575"
+    },
+    {
+      "path": "lib/src/auto_close_behavior.dart",
+      "sha256": "b6824a2c024392716c0c7b0733fa4e0597ad6c3118a728983f1330d4703ee47b"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "sha256": "ae3d7d3136807bbf7e6575100d586ae2a5d0656e0efa0bf441c9f4c7ebe9f4c8"
+    },
+    {
+      "path": "lib/src/dismissal.dart",
+      "sha256": "38e7e57bc79bf76e1e9c9fcb2a172f23a9374f6599cb81a1df2d1266837aa61d"
+    },
+    {
+      "path": "lib/src/dismissible_pane.dart",
+      "sha256": "d90bb133e4d5247d0838590526459b0e9f674181be367e7cba6a2559c7ce1f35"
+    },
+    {
+      "path": "lib/src/dismissible_pane_motions.dart",
+      "sha256": "c205fa8672ade3755326efcba91c64a30c5c16581b40280e883f412334ae6372"
+    },
+    {
+      "path": "lib/src/flex_entrance_transition.dart",
+      "sha256": "b48bd87e20d1c0782575646570a06d80e54713c419fc9652ad31d2272ebd6866"
+    },
+    {
+      "path": "lib/src/flex_exit_transition.dart",
+      "sha256": "0734e9e881cd776cd5b43963822abb22e9e55db388333cd5a40840a2cdc28e5b"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "sha256": "c380dc90531727afb79ccad31e7efd7fbc2364c50ea3f82b0e5f1e521326a2d1"
+    },
+    {
+      "path": "lib/src/notifications.dart",
+      "sha256": "38b53156ca87c7656a84feb2c07f0fcb1a1e2bd24c66c3789e68f1fd79829ca2"
+    },
+    {
+      "path": "lib/src/notifications_old.dart",
+      "sha256": "38a45bec78e7b63b2cdd5283c7e55db44d8e5e9a8e689245e55860b391a05626"
+    },
+    {
+      "path": "lib/src/scrolling_behavior.dart",
+      "sha256": "fda7d46991eed1b0d315190c9c0f264da5d93a3b706e8aafe888bfa66893dc60"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "sha256": "a8af445a7722616af15657e2535268be91ec639ecdb09a5b2f19f253a449185c"
+    },
+    {
+      "path": "MIGRATION.md",
+      "sha256": "0cb0a66e5eb0643a7c6fceb041c283128762d5e5391a72d5d9704424ab0bffa4"
+    },
+    {
+      "path": "pubspec.yaml",
+      "sha256": "4d503b26c59e5e5c0809e203b837521a5ad02b3c0e7be0e888a48001bcf25d43"
+    },
+    {
+      "path": "README.md",
+      "sha256": "ce95740ac4709ef758fb64ab16f44497b81fa6ee768fb7d64642fc2ae6b30ef3"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "sha256": "05bcbe2b7da0b08507d247df8c8b757776db267e1148af26dca76ec81e3f51bc"
+    },
+    {
+      "path": "test/actions_test.dart",
+      "sha256": "d1e5562ae99774dabe013d045e50f0150f3cd292b5e388e0cd22c3f44c78062c"
+    },
+    {
+      "path": "test/auto_close_behavior_test.dart",
+      "sha256": "a5b397e473296facc9dc12cae22655cde3edca3773332ffca96561687e95ef5a"
+    },
+    {
+      "path": "test/common.dart",
+      "sha256": "85a2e6eada4748cc50c4ac5d12571d346875d13144bb952dc21cfcebb6f68835"
+    },
+    {
+      "path": "test/controller_test.dart",
+      "sha256": "7333062f83d861540062100a375ae0c66d213af1da22738b5319c3179ac7daf9"
+    },
+    {
+      "path": "test/dismissal_test.dart",
+      "sha256": "0e0c726ace1d77500c7ca9089186a6e7084072a667947c20d5b591f561ed10e9"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "sha256": "522c49db3a91a10862018e616e75e3803964463e55f69d1cd1dc0d8be26510f5"
+    },
+    {
+      "path": "test/flex_entrance_transition_test.dart",
+      "sha256": "a84a71ce8284297a277a36c8c05f0641430dd8a5bc34c58972c2a0bd651cd6f3"
+    },
+    {
+      "path": "test/flex_exit_transition_test.dart",
+      "sha256": "b30d5bf0f957b76597bb97cfdb0593fdab2010819533c00564fa3e35e8cd3b2f"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "sha256": "1920fc15920b7038b6f9ed497b5897706dd1e6009760e83a3aeffff1c04396fc"
+    },
+    {
+      "path": "test/old_notifications_test.dart",
+      "sha256": "2bc0ce96e3846113b6f46ebcae85aeed5d527c0448faed1a05649e8ec009458c"
+    },
+    {
+      "path": "test/scrolling_behavior_test.dart",
+      "sha256": "fbb859c86065c4632772085fac764c51a320fe3e5372796c834d758ff8c51621"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "sha256": "937162cc7f40002af2708399ca574b448554c414ddbcc71c926e43e1bb3be4f3"
+    }
+  ]
+}

@@ -1,0 +1,5681 @@
+{
+  "scope": "full snapshot supported text extensions; lexical hits are candidates, not confirmed animations",
+  "patterns": {
+    "timing-spring": "withTiming|withSpring|tween\\(|spring\\(|TweenSpec|animateTo\\(|withDecay",
+    "presence-layout": "AnimatedVisibility|AnimatedContent|Crossfade|animateContentSize|AnimatePresence|motion\\.|layoutId|LayoutAnimation|FadeIn|FadeOut",
+    "gesture-scroll": "Gesture\\.|anchoredDraggable|pointerInput|requestAnimationFrame|scrollTo\\(|useAnimatedScrollHandler|useMotionValue|withFrameNanos",
+    "css-rendering": "@keyframes|transition:|animation:|animate-|RuntimeShader|Shader|Canvas|Skia|BlurView|backdrop-filter|graphicsLayer|ValueAnimator|ObjectAnimator|TransitionManager",
+    "accessibility-motion": "useReducedMotion|ReduceMotion|prefers-reduced-motion|MotionDurationScale|ANIMATOR_DURATION_SCALE",
+    "flutter-motion": "AnimationController|Curves\\.|Tween|Transition|[Dd]rag|[Mm]otion|[Gg]esture|animateTo|animateBack|[Tt]hreshold|markNeedsPaint"
+  },
+  "hits": [
+    {
+      "path": "CHANGELOG.md",
+      "line": 4,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "line": 73,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "line": 100,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "line": 114,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "line": 128,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "line": 132,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "line": 136,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "line": 181,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "line": 189,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "line": 265,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main.dart",
+      "line": 31,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main.dart",
+      "line": 32,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main.dart",
+      "line": 59,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main.dart",
+      "line": 81,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main.dart",
+      "line": 91,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main.dart",
+      "line": 92,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main.dart",
+      "line": 116,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main.dart",
+      "line": 139,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_demo.dart",
+      "line": 57,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_demo.dart",
+      "line": 58,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_demo.dart",
+      "line": 59,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_demo.dart",
+      "line": 66,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_demo.dart",
+      "line": 80,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_demo.dart",
+      "line": 87,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_demo.dart",
+      "line": 99,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_demo.dart",
+      "line": 106,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_demo.dart",
+      "line": 119,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_demo.dart",
+      "line": 160,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_demo.dart",
+      "line": 172,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_demo.dart",
+      "line": 179,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_demo.dart",
+      "line": 191,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_demo.dart",
+      "line": 198,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_demo.dart",
+      "line": 210,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_demo.dart",
+      "line": 217,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_demo.dart",
+      "line": 229,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_demo.dart",
+      "line": 236,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_demo.dart",
+      "line": 292,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_example.dart",
+      "line": 48,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_example.dart",
+      "line": 53,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_example.dart",
+      "line": 67,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_example.dart",
+      "line": 71,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_example.dart",
+      "line": 72,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_example.dart",
+      "line": 73,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_example.dart",
+      "line": 74,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_example.dart",
+      "line": 178,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_example.dart",
+      "line": 181,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_example.dart",
+      "line": 189,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_example.dart",
+      "line": 193,
+      "categories": [
+        "presence-layout",
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_issue_251.dart",
+      "line": 69,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_issue_251.dart",
+      "line": 70,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_issue_251.dart",
+      "line": 72,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_issue_251.dart",
+      "line": 95,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_issue_251.dart",
+      "line": 96,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_issue_251.dart",
+      "line": 97,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_issue_251.dart",
+      "line": 103,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_issue_251.dart",
+      "line": 122,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_issue_251.dart",
+      "line": 147,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_issue_391.dart",
+      "line": 42,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_issue_538.dart",
+      "line": 45,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_issue_538.dart",
+      "line": 57,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_on_action_pane_changed.dart",
+      "line": 50,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_on_action_pane_changed.dart",
+      "line": 62,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_outside_list.dart",
+      "line": 55,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_outside_list.dart",
+      "line": 56,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_outside_list.dart",
+      "line": 57,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_outside_list.dart",
+      "line": 64,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_outside_list.dart",
+      "line": 82,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_outside_list.dart",
+      "line": 89,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_outside_list.dart",
+      "line": 103,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_outside_list.dart",
+      "line": 110,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_outside_list.dart",
+      "line": 126,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_outside_list.dart",
+      "line": 168,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/lib/main_outside_list.dart",
+      "line": 224,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "example/test/widget_test.dart",
+      "line": 5,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/flutter_slidable.dart",
+      "line": 3,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/flutter_slidable.dart",
+      "line": 10,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 40,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 42,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 48,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 50,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 51,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 52,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 56,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 57,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 58,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 67,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 72,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 75,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 78,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 83,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 86,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 91,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 110,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 111,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 112,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 121,
+      "categories": [
+        "gesture-scroll",
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 126,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 130,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 131,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 132,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 142,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 144,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 148,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 153,
+      "categories": [
+        "gesture-scroll",
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 161,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 173,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 174,
+      "categories": [
+        "gesture-scroll",
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 178,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 181,
+      "categories": [
+        "gesture-scroll",
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 190,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 191,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 192,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 193,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 205,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 207,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 218,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "line": 224,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 6,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 9,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 10,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 12,
+      "categories": [
+        "presence-layout",
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 13,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 27,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 29,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 30,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 32,
+      "categories": [
+        "presence-layout",
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 33,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 43,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 54,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 59,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 61,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 62,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 64,
+      "categories": [
+        "presence-layout",
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 65,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 78,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 79,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 81,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 83,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 88,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 89,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 90,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 92,
+      "categories": [
+        "presence-layout",
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 93,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 102,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/action_pane_motions.dart",
+      "line": 104,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/auto_close_behavior.dart",
+      "line": 471,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 4,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 27,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 28,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 31,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 32,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 55,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 56,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 57,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 59,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 60,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 63,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 65,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 66,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 67,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 69,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 73,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 74,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 75,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 76,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 79,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 80,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 81,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 82,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 85,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 86,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 87,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 88,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 90,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 91,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 94,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 97,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 104,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 105,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 106,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 113,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 114,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 158,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 159,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 160,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 165,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 170,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 171,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 173,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 174,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 189,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 190,
+      "categories": [
+        "gesture-scroll",
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 207,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 220,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 237,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 239,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 243,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 247,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 256,
+      "categories": [
+        "gesture-scroll",
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 258,
+      "categories": [
+        "gesture-scroll",
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 260,
+      "categories": [
+        "gesture-scroll",
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 264,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 266,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 283,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 368,
+      "categories": [
+        "timing-spring",
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 384,
+      "categories": [
+        "timing-spring",
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "line": 391,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissal.dart",
+      "line": 29,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissal.dart",
+      "line": 36,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissal.dart",
+      "line": 37,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissal.dart",
+      "line": 95,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissal.dart",
+      "line": 103,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissal.dart",
+      "line": 104,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissal.dart",
+      "line": 111,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissible_pane.dart",
+      "line": 4,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissible_pane.dart",
+      "line": 7,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissible_pane.dart",
+      "line": 12,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissible_pane.dart",
+      "line": 21,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissible_pane.dart",
+      "line": 22,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissible_pane.dart",
+      "line": 25,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissible_pane.dart",
+      "line": 31,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissible_pane.dart",
+      "line": 36,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissible_pane.dart",
+      "line": 37,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissible_pane.dart",
+      "line": 39,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissible_pane.dart",
+      "line": 40,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissible_pane.dart",
+      "line": 45,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissible_pane.dart",
+      "line": 76,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissible_pane.dart",
+      "line": 113,
+      "categories": [
+        "gesture-scroll",
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissible_pane.dart",
+      "line": 118,
+      "categories": [
+        "gesture-scroll",
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissible_pane.dart",
+      "line": 122,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissible_pane.dart",
+      "line": 125,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissible_pane.dart",
+      "line": 126,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissible_pane.dart",
+      "line": 147,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissible_pane_motions.dart",
+      "line": 6,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissible_pane_motions.dart",
+      "line": 8,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissible_pane_motions.dart",
+      "line": 9,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissible_pane_motions.dart",
+      "line": 10,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissible_pane_motions.dart",
+      "line": 19,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/dismissible_pane_motions.dart",
+      "line": 21,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_entrance_transition.dart",
+      "line": 7,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_entrance_transition.dart",
+      "line": 8,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_entrance_transition.dart",
+      "line": 27,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_entrance_transition.dart",
+      "line": 36,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_entrance_transition.dart",
+      "line": 44,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_entrance_transition.dart",
+      "line": 45,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_entrance_transition.dart",
+      "line": 48,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_entrance_transition.dart",
+      "line": 51,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_entrance_transition.dart",
+      "line": 53,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_entrance_transition.dart",
+      "line": 54,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_entrance_transition.dart",
+      "line": 99,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_entrance_transition.dart",
+      "line": 100,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_entrance_transition.dart",
+      "line": 118,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_entrance_transition.dart",
+      "line": 127,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_entrance_transition.dart",
+      "line": 146,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_entrance_transition.dart",
+      "line": 154,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_entrance_transition.dart",
+      "line": 176,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_entrance_transition.dart",
+      "line": 199,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_entrance_transition.dart",
+      "line": 215,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_entrance_transition.dart",
+      "line": 240,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_exit_transition.dart",
+      "line": 7,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_exit_transition.dart",
+      "line": 8,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_exit_transition.dart",
+      "line": 32,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_exit_transition.dart",
+      "line": 42,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_exit_transition.dart",
+      "line": 51,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_exit_transition.dart",
+      "line": 53,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_exit_transition.dart",
+      "line": 55,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_exit_transition.dart",
+      "line": 57,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_exit_transition.dart",
+      "line": 58,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_exit_transition.dart",
+      "line": 114,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_exit_transition.dart",
+      "line": 115,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_exit_transition.dart",
+      "line": 138,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_exit_transition.dart",
+      "line": 146,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_exit_transition.dart",
+      "line": 172,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_exit_transition.dart",
+      "line": 179,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_exit_transition.dart",
+      "line": 194,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_exit_transition.dart",
+      "line": 212,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_exit_transition.dart",
+      "line": 213,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_exit_transition.dart",
+      "line": 226,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/flex_exit_transition.dart",
+      "line": 251,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 1,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 9,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 10,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 16,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 24,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 26,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 27,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 28,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 30,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 31,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 32,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 34,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 38,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 39,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 42,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 43,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 46,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 47,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 57,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 58,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 59,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 60,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 61,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 62,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 63,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 64,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 65,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 68,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 69,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 70,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 71,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 80,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 82,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 83,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 84,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 85,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 86,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 89,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 94,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 97,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 98,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 103,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 105,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 107,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 110,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 115,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 116,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 118,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 120,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 125,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 128,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 132,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 164,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 165,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 166,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 184,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 185,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "line": 186,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "line": 1,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "line": 9,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "line": 14,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "line": 18,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "line": 29,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "line": 60,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "line": 67,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "line": 74,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "line": 84,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "line": 88,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "line": 90,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "line": 91,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "line": 92,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "line": 94,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "line": 95,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "line": 96,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "line": 98,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "line": 102,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "line": 103,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "line": 115,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "line": 267,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "line": 304,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "line": 345,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "line": 349,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "pubspec.yaml",
+      "line": 14,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 12,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 32,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 56,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 58,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 60,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 62,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 64,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 65,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 78,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 108,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 149,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 190,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 219,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 220,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 221,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 222,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 3,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 11,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 12,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 13,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 19,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 20,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 21,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 27,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 28,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 29,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 35,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 36,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 37,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 44,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 45,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 57,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 59,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 69,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 71,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 93,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 106,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 108,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 130,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 138,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 153,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 154,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/action_pane_motions_test.dart",
+      "line": 155,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/actions_test.dart",
+      "line": 15,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/auto_close_behavior_test.dart",
+      "line": 398,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/auto_close_behavior_test.dart",
+      "line": 417,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/controller_test.dart",
+      "line": 95,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 1,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 5,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 28,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 29,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 32,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 34,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 47,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 75,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 77,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 92,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 122,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 124,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 139,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 152,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 169,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 172,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 174,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 189,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 202,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 224,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 226,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 241,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 280,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 282,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 297,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 338,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 340,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/dismissible_pane_test.dart",
+      "line": 360,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/flex_entrance_transition_test.dart",
+      "line": 6,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/flex_entrance_transition_test.dart",
+      "line": 8,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/flex_entrance_transition_test.dart",
+      "line": 15,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/flex_exit_transition_test.dart",
+      "line": 6,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/flex_exit_transition_test.dart",
+      "line": 8,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/flex_exit_transition_test.dart",
+      "line": 15,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 3,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 10,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 17,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 25,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 36,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 39,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 42,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 53,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 64,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 67,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 70,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 81,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 93,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 96,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 99,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 110,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 122,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 125,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 128,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 132,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 150,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 165,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 167,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 174,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 176,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 198,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 210,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 215,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 216,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 217,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 218,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 225,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 228,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 229,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 230,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/gesture_detector_test.dart",
+      "line": 231,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/scrolling_behavior_test.dart",
+      "line": 62,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/scrolling_behavior_test.dart",
+      "line": 102,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/scrolling_behavior_test.dart",
+      "line": 148,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/scrolling_behavior_test.dart",
+      "line": 179,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/scrolling_behavior_test.dart",
+      "line": 193,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 1,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 13,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 21,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 28,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 29,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 39,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 55,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 67,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 84,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 85,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 95,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 127,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 136,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 144,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 151,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 152,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 165,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 174,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 183,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 191,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 198,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 199,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 212,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 221,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 231,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 239,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 246,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 247,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 260,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 269,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 279,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 287,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 294,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 295,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 308,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 316,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 317,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 328,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 337,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 338,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 351,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 356,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 357,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 368,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 377,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 378,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 391,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 399,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 403,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 416,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 417,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 429,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 437,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 441,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 454,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 455,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 467,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 490,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 549,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 578,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 586,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 591,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 592,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 593,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 610,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 612,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 616,
+      "categories": [
+        "gesture-scroll",
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 620,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 623,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 626,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 629,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 649,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 655,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 668,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 673,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 677,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 682,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 687,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 717,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 726,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "test/slidable_test.dart",
+      "line": 740,
+      "categories": [
+        "flutter-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    }
+  ]
+}

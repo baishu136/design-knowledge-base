@@ -1,8 +1,8 @@
 {
   "browser": "156.0.8078.4",
-  "probe_sha256": "78b0dbc51eb29c67876d9c35e226a3d8f9a0fc9c929206d7ac3c2d2aa8f2bfce",
-  "guide_sha256": "ee581e485254518adc7b77e1f83e78595a978a03e528f63bf54cb4a108966479",
-  "index_sha256": "45fa6c2680c94fa29bf3b01a9153814918c336e64e7d53359b1c88841fdb908c",
+  "probe_sha256": "8638f6c5fc525ae51e50b97806766cc71a4ef76b9592069f9d90ceaebbda99db",
+  "guide_sha256": "b591e5714c6d5cb6bf9d4b6ca963c56123423cc08c2fd2f35ff7dd6a77904a4d",
+  "index_sha256": "c1ecc87c79cff298a9c144fdadb5e2038065ec069d81c1e86fb09f14101e6b18",
   "scope": "Project and resource links, code lookup, offline page loading. Dedicated motion cases on desktop and 320px reduced initial layout. Shared component interactions recorded separately.",
   "checks": {
     "cherry-studio-app.component.bottom-sheet": {
@@ -1195,6 +1195,41 @@
       "scope": "二次贝塞尔琴弦欠阻尼余震",
       "passed": true
     },
+    "flutter-slidable.component.action-row": {
+      "code": "8201",
+      "path": "projects/flutter-slidable/components/action-row/examples/demo.html",
+      "sha256": "9c19f25767a517a4860c11d8ea0d412710fecc24d1f64776ffe2da079e676342",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "flutter-slidable.animation.behind-reveal": {
+      "code": "8701",
+      "path": "projects/flutter-slidable/components/action-row/examples/demo.html",
+      "sha256": "9c19f25767a517a4860c11d8ea0d412710fecc24d1f64776ffe2da079e676342",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "flutter-slidable.animation.stretch-reveal": {
+      "code": "8702",
+      "path": "projects/flutter-slidable/components/action-row/examples/demo.html",
+      "sha256": "9c19f25767a517a4860c11d8ea0d412710fecc24d1f64776ffe2da079e676342",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "flutter-slidable.animation.scroll-reveal": {
+      "code": "8703",
+      "path": "projects/flutter-slidable/components/action-row/examples/demo.html",
+      "sha256": "9c19f25767a517a4860c11d8ea0d412710fecc24d1f64776ffe2da079e676342",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "flutter-slidable.animation.drawer-reveal": {
+      "code": "8704",
+      "path": "projects/flutter-slidable/components/action-row/examples/demo.html",
+      "sha256": "9c19f25767a517a4860c11d8ea0d412710fecc24d1f64776ffe2da079e676342",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
     "ghost-downloader-3.component.task-card": {
       "code": "9101",
       "path": "projects/ghost-downloader-3/components/task-card/examples/demo.html",
@@ -1513,11 +1548,17 @@
   },
   "pages_routes": {
     "mode": "Offline Playwright route fixture for GitHub Pages project subpath",
-    "codes": 215,
+    "codes": 220,
     "interactions": [
       "4615",
       "6613",
       "6612"
+    ],
+    "mode_routes": [
+      "8701",
+      "8702",
+      "8703",
+      "8704"
     ]
   }
 }

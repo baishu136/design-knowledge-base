@@ -15,6 +15,7 @@
 - droiddeck：0.7.1 / `f65e7a3d436bee56f32626dc3536708d12e43162`；组件7、动画14、Token记录87、扫描文本源文件2112、候选命中1458。
 - embla-carousel：9.0.0-rc04 / `c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd`；组件1、动画2、Token记录12、扫描文本源文件2730、候选命中3420。
 - fluid-slider-android：0.3.1 / `20ff3c9bc3e78ded1628053b6f1781ebca4e598d`；组件1、动画2、Token记录14、扫描文本源文件30、候选命中142。
+- flutter-slidable：5.3.0 / `1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c`；组件1、动画4、Token记录10、扫描文本源文件60、候选命中565。
 - ghost-downloader-3：4.7.1 / `17b7576163af86ffad8d98210b7c6e95df344d3d`；组件6、动画6、Token记录32、扫描文本源文件759、候选命中226。
 - lilt：v0.2.0 / `3dbdc3fa38260fbc0f96e63da114f181bd12f072`；组件16、动画14、Token记录57、扫描文本源文件126、候选命中1413。
 - mihon：0.21.3 / `4823ba69ca65fa707fb89406f3a4c43c9e0053dd`；组件4、动画10、Token记录79、扫描文本源文件1188、候选命中202。
@@ -46,7 +47,7 @@ Token数量包含主题分项与原始CSS声明，不等于独立语义角色数
 
 ## 示例和验证
 
-当前合计 18 个项目、75 个组件、140 组动画、1368 条 Token。共 165 组示例。[组件总览](demos.html)覆盖 75 个组件、74 个 HTML 文件。[两级预览](previews/README.md)合计 215 个独立代号与 153 份演示文件。各动画的触发和复用入口见项目清单。[预览验证记录](preview-validation.json) · [140 组 Web 动图的来源与哈希](previews/recordings.json)。见[浏览器逐项检查](component-validation.json)。浏览器交互验证不改变原生应用运行状态。以下 [Web 独立示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)通过 Chromium 156 的键盘、快速重开、减少动态和窄屏检查。两份上游参考页也实际运行过。上游验证脚本三次运行两次通过，一次在保留年付断言失败。无障碍版仅验证部分键盘与样式行为，未测读屏。
+当前合计 19 个项目、76 个组件、144 组动画、1378 条 Token。共 166 组示例。[组件总览](demos.html)覆盖 76 个组件、75 个 HTML 文件。[两级预览](previews/README.md)合计 220 个独立代号与 154 份演示文件。各动画的触发和复用入口见项目清单。[预览验证记录](preview-validation.json) · [144 组 Web 动图的来源与哈希](previews/recordings.json)。见[浏览器逐项检查](component-validation.json)。浏览器交互验证不改变原生应用运行状态。以下 [Web 独立示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)通过 Chromium 156 的键盘、快速重开、减少动态和窄屏检查。两份上游参考页也实际运行过。上游验证脚本三次运行两次通过，一次在保留年付断言失败。无障碍版仅验证部分键盘与样式行为，未测读屏。
 
 10组adapted示例：Mihon2、Mobile3、Desktop2、DroidDeck3。Node验证Desktop scroll-controller（移动目标/取消/替换/卸载/DOM消失/一帧边界）、Mobile loader-clock（delta上限、停用复位、周期wrap）与DroidDeck focus-spring（多模拟步长收敛、保留速度、重定向、scale0、dt上限和临界阻尼近似）。这是数值/生命周期模型运行，不是UI运行。
 

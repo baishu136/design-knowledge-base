@@ -1,5 +1,9 @@
 # 变更记录
 
+## 2026-12-28 — Flutter 侧滑操作
+
+- 收录 flutter_slidable 5.3.0 的 1 个组件、4 组操作面板轨道与 10 条 Token。[半程对照](shared/comparisons/slide-actions.md)提供可核算的布局样例。
+
 ## 2026-12-28 — 原生移动动效
 
 - 新增 Fluid Slider 0.3.1 和 Paper Onboarding 6.1.5，2 个组件、5 组动画、29 条 Token。版本按仓库内的库配置记录。

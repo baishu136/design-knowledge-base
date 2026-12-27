@@ -73,6 +73,10 @@
     {
       "id": "paper-onboarding",
       "manifest_path": "projects/paper-onboarding/manifest.json"
+    },
+    {
+      "id": "flutter-slidable",
+      "manifest_path": "projects/flutter-slidable/manifest.json"
     }
   ],
   "resources": [
@@ -10430,6 +10434,957 @@
       ],
       "documents": [
         "projects/fluid-slider-android/references/UPSTREAM-LICENSE.txt"
+      ]
+    },
+    {
+      "id": "flutter-slidable.project",
+      "project": "flutter-slidable",
+      "resource_type": "project",
+      "name": "flutter-slidable",
+      "description": "列表项两端的侧滑操作面板。相同滑动量可以驱动固定露出、伸展、整组平移或逐项抽屉。版本取自 master 的 pubspec，不代表应用商店发布状态。",
+      "keywords": [
+        "flutter",
+        "slidable",
+        "project",
+        "project",
+        "flutter-slidable"
+      ],
+      "platforms": [
+        "Flutter"
+      ],
+      "original_stack": [
+        "Dart",
+        "Flutter widgets",
+        "RenderBox",
+        "material_ui"
+      ],
+      "doc_path": "projects/flutter-slidable/README.md",
+      "spec_path": "projects/flutter-slidable/manifest.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/flutter-slidable/README.md",
+        "projects/flutter-slidable/manifest.json"
+      ]
+    },
+    {
+      "id": "flutter-slidable.animation.behind-reveal",
+      "project": "flutter-slidable",
+      "resource_type": "animation",
+      "name": "固定操作层揭示（8701）",
+      "description": "曝光区外的按钮留在最终位置，前景移开后逐渐露出。",
+      "keywords": [
+        "固定操作层揭示",
+        "gesture",
+        "flutter",
+        "slidable",
+        "animation",
+        "behind",
+        "reveal",
+        "8701"
+      ],
+      "platforms": [
+        "Flutter"
+      ],
+      "original_stack": [
+        "Dart",
+        "Flutter widgets",
+        "RenderBox",
+        "material_ui"
+      ],
+      "doc_path": "projects/flutter-slidable/animations/behind-reveal/README.md",
+      "spec_path": "projects/flutter-slidable/animations/behind-reveal/spec.json",
+      "example_paths": [
+        "projects/flutter-slidable/components/action-row/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "flutter-slidable.component.action-row",
+        "flutter-slidable.example.component-action-row",
+        "flutter-slidable.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/flutter-slidable/animations/behind-reveal/implementation.md",
+        "projects/flutter-slidable/animations/behind-reveal/README.md",
+        "projects/flutter-slidable/animations/behind-reveal/source-reference.md",
+        "projects/flutter-slidable/animations/behind-reveal/spec.json",
+        "previews/flutter-slidable/8701.gif"
+      ],
+      "code": "8701",
+      "preview_path": "projects/flutter-slidable/components/action-row/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#8701",
+      "source_commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "recording_path": "previews/flutter-slidable/8701.gif"
+    },
+    {
+      "id": "flutter-slidable.animation.drawer-reveal",
+      "project": "flutter-slidable",
+      "resource_type": "animation",
+      "name": "逐项抽屉展开（8704）",
+      "description": "多个按钮从同一侧边分别移动到自己的位置，前后项部分覆盖。",
+      "keywords": [
+        "逐项抽屉展开",
+        "gesture",
+        "flutter",
+        "slidable",
+        "animation",
+        "drawer",
+        "reveal",
+        "8704"
+      ],
+      "platforms": [
+        "Flutter"
+      ],
+      "original_stack": [
+        "Dart",
+        "Flutter widgets",
+        "RenderBox",
+        "material_ui"
+      ],
+      "doc_path": "projects/flutter-slidable/animations/drawer-reveal/README.md",
+      "spec_path": "projects/flutter-slidable/animations/drawer-reveal/spec.json",
+      "example_paths": [
+        "projects/flutter-slidable/components/action-row/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "flutter-slidable.component.action-row",
+        "flutter-slidable.example.component-action-row",
+        "flutter-slidable.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/flutter-slidable/animations/drawer-reveal/implementation.md",
+        "projects/flutter-slidable/animations/drawer-reveal/README.md",
+        "projects/flutter-slidable/animations/drawer-reveal/source-reference.md",
+        "projects/flutter-slidable/animations/drawer-reveal/spec.json",
+        "previews/flutter-slidable/8704.gif"
+      ],
+      "code": "8704",
+      "preview_path": "projects/flutter-slidable/components/action-row/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#8704",
+      "source_commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "recording_path": "previews/flutter-slidable/8704.gif"
+    },
+    {
+      "id": "flutter-slidable.animation.scroll-reveal",
+      "project": "flutter-slidable",
+      "resource_type": "animation",
+      "name": "操作组整体滑入（8703）",
+      "description": "操作组保持最终尺寸，从面板外随前景一起滑入。",
+      "keywords": [
+        "操作组整体滑入",
+        "gesture",
+        "flutter",
+        "slidable",
+        "animation",
+        "scroll",
+        "reveal",
+        "8703"
+      ],
+      "platforms": [
+        "Flutter"
+      ],
+      "original_stack": [
+        "Dart",
+        "Flutter widgets",
+        "RenderBox",
+        "material_ui"
+      ],
+      "doc_path": "projects/flutter-slidable/animations/scroll-reveal/README.md",
+      "spec_path": "projects/flutter-slidable/animations/scroll-reveal/spec.json",
+      "example_paths": [
+        "projects/flutter-slidable/components/action-row/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "flutter-slidable.component.action-row",
+        "flutter-slidable.example.component-action-row",
+        "flutter-slidable.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/flutter-slidable/animations/scroll-reveal/implementation.md",
+        "projects/flutter-slidable/animations/scroll-reveal/README.md",
+        "projects/flutter-slidable/animations/scroll-reveal/source-reference.md",
+        "projects/flutter-slidable/animations/scroll-reveal/spec.json",
+        "previews/flutter-slidable/8703.gif"
+      ],
+      "code": "8703",
+      "preview_path": "projects/flutter-slidable/components/action-row/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#8703",
+      "source_commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "recording_path": "previews/flutter-slidable/8703.gif"
+    },
+    {
+      "id": "flutter-slidable.animation.stretch-reveal",
+      "project": "flutter-slidable",
+      "resource_type": "animation",
+      "name": "操作区同步伸展（8702）",
+      "description": "面板主轴长度随可见空间增长，全部按钮一起展宽。",
+      "keywords": [
+        "操作区同步伸展",
+        "gesture",
+        "flutter",
+        "slidable",
+        "animation",
+        "stretch",
+        "reveal",
+        "8702"
+      ],
+      "platforms": [
+        "Flutter"
+      ],
+      "original_stack": [
+        "Dart",
+        "Flutter widgets",
+        "RenderBox",
+        "material_ui"
+      ],
+      "doc_path": "projects/flutter-slidable/animations/stretch-reveal/README.md",
+      "spec_path": "projects/flutter-slidable/animations/stretch-reveal/spec.json",
+      "example_paths": [
+        "projects/flutter-slidable/components/action-row/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "flutter-slidable.component.action-row",
+        "flutter-slidable.example.component-action-row",
+        "flutter-slidable.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/flutter-slidable/animations/stretch-reveal/implementation.md",
+        "projects/flutter-slidable/animations/stretch-reveal/README.md",
+        "projects/flutter-slidable/animations/stretch-reveal/source-reference.md",
+        "projects/flutter-slidable/animations/stretch-reveal/spec.json",
+        "previews/flutter-slidable/8702.gif"
+      ],
+      "code": "8702",
+      "preview_path": "projects/flutter-slidable/components/action-row/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#8702",
+      "source_commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "recording_path": "previews/flutter-slidable/8702.gif"
+    },
+    {
+      "id": "flutter-slidable.component.action-row",
+      "project": "flutter-slidable",
+      "resource_type": "component",
+      "name": "侧滑操作行（8201）",
+      "description": "列表行次级动作",
+      "keywords": [
+        "侧滑操作行",
+        "component",
+        "flutter",
+        "slidable",
+        "component",
+        "action",
+        "row",
+        "8201"
+      ],
+      "platforms": [
+        "Flutter"
+      ],
+      "original_stack": [
+        "Dart",
+        "Flutter widgets",
+        "RenderBox",
+        "material_ui"
+      ],
+      "doc_path": "projects/flutter-slidable/components/action-row/README.md",
+      "spec_path": "projects/flutter-slidable/components/action-row/spec.json",
+      "example_paths": [
+        "projects/flutter-slidable/components/action-row/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "flutter-slidable.animation.behind-reveal",
+        "flutter-slidable.animation.stretch-reveal",
+        "flutter-slidable.animation.scroll-reveal",
+        "flutter-slidable.animation.drawer-reveal",
+        "flutter-slidable.example.component-action-row"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/flutter-slidable/components/action-row/README.md",
+        "projects/flutter-slidable/components/action-row/spec.json"
+      ],
+      "code": "8201",
+      "preview_path": "projects/flutter-slidable/components/action-row/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#8201"
+    },
+    {
+      "id": "flutter-slidable.example.component-action-row",
+      "project": "flutter-slidable",
+      "resource_type": "example",
+      "name": "侧滑操作行 · HTML 演示",
+      "description": "向左拖动消息。点半程，再切换四种布局，比较操作按钮的起点、宽度和覆盖关系。",
+      "keywords": [
+        "侧滑操作行 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "flutter-slidable.component.action-row"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Dart",
+        "Flutter widgets",
+        "RenderBox",
+        "material_ui"
+      ],
+      "doc_path": "projects/flutter-slidable/components/action-row/README.md",
+      "spec_path": "projects/flutter-slidable/components/action-row/examples/example.json",
+      "example_paths": [
+        "projects/flutter-slidable/components/action-row/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "flutter-slidable.component.action-row",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/flutter-slidable/components/action-row/README.md",
+        "projects/flutter-slidable/components/action-row/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。半程核对四种轨道的三项位置与宽度，操作自动关闭、拖动、Escape 与减少动态"
+    },
+    {
+      "id": "flutter-slidable.design-language.colors",
+      "project": "flutter-slidable",
+      "resource_type": "design-language",
+      "name": "colors",
+      "description": "flutter-slidable / design-language / colors",
+      "keywords": [
+        "flutter",
+        "slidable",
+        "design",
+        "language",
+        "colors",
+        "design-language",
+        "colors"
+      ],
+      "platforms": [
+        "Flutter"
+      ],
+      "original_stack": [
+        "Dart",
+        "Flutter widgets",
+        "RenderBox",
+        "material_ui"
+      ],
+      "doc_path": "projects/flutter-slidable/design-language/colors.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/flutter-slidable/design-language/colors.md"
+      ]
+    },
+    {
+      "id": "flutter-slidable.design-language.icons",
+      "project": "flutter-slidable",
+      "resource_type": "design-language",
+      "name": "icons",
+      "description": "flutter-slidable / design-language / icons",
+      "keywords": [
+        "flutter",
+        "slidable",
+        "design",
+        "language",
+        "icons",
+        "design-language",
+        "icons"
+      ],
+      "platforms": [
+        "Flutter"
+      ],
+      "original_stack": [
+        "Dart",
+        "Flutter widgets",
+        "RenderBox",
+        "material_ui"
+      ],
+      "doc_path": "projects/flutter-slidable/design-language/icons.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/flutter-slidable/design-language/icons.md"
+      ]
+    },
+    {
+      "id": "flutter-slidable.design-language.layout",
+      "project": "flutter-slidable",
+      "resource_type": "design-language",
+      "name": "layout",
+      "description": "flutter-slidable / design-language / layout",
+      "keywords": [
+        "flutter",
+        "slidable",
+        "design",
+        "language",
+        "layout",
+        "design-language",
+        "layout"
+      ],
+      "platforms": [
+        "Flutter"
+      ],
+      "original_stack": [
+        "Dart",
+        "Flutter widgets",
+        "RenderBox",
+        "material_ui"
+      ],
+      "doc_path": "projects/flutter-slidable/design-language/layout.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/flutter-slidable/design-language/layout.md"
+      ]
+    },
+    {
+      "id": "flutter-slidable.design-language.materials",
+      "project": "flutter-slidable",
+      "resource_type": "design-language",
+      "name": "materials",
+      "description": "flutter-slidable / design-language / materials",
+      "keywords": [
+        "flutter",
+        "slidable",
+        "design",
+        "language",
+        "materials",
+        "design-language",
+        "materials"
+      ],
+      "platforms": [
+        "Flutter"
+      ],
+      "original_stack": [
+        "Dart",
+        "Flutter widgets",
+        "RenderBox",
+        "material_ui"
+      ],
+      "doc_path": "projects/flutter-slidable/design-language/materials.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/flutter-slidable/design-language/materials.md"
+      ]
+    },
+    {
+      "id": "flutter-slidable.design-language.overview",
+      "project": "flutter-slidable",
+      "resource_type": "design-language",
+      "name": "overview",
+      "description": "flutter-slidable / design-language / overview",
+      "keywords": [
+        "flutter",
+        "slidable",
+        "design",
+        "language",
+        "overview",
+        "design-language",
+        "overview"
+      ],
+      "platforms": [
+        "Flutter"
+      ],
+      "original_stack": [
+        "Dart",
+        "Flutter widgets",
+        "RenderBox",
+        "material_ui"
+      ],
+      "doc_path": "projects/flutter-slidable/design-language/overview.md",
+      "spec_path": "projects/flutter-slidable/design-language/tokens.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/flutter-slidable/design-language/overview.md"
+      ]
+    },
+    {
+      "id": "flutter-slidable.design-language.spacing",
+      "project": "flutter-slidable",
+      "resource_type": "design-language",
+      "name": "spacing",
+      "description": "flutter-slidable / design-language / spacing",
+      "keywords": [
+        "flutter",
+        "slidable",
+        "design",
+        "language",
+        "spacing",
+        "design-language",
+        "spacing"
+      ],
+      "platforms": [
+        "Flutter"
+      ],
+      "original_stack": [
+        "Dart",
+        "Flutter widgets",
+        "RenderBox",
+        "material_ui"
+      ],
+      "doc_path": "projects/flutter-slidable/design-language/spacing.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/flutter-slidable/design-language/spacing.md"
+      ]
+    },
+    {
+      "id": "flutter-slidable.design-language.typography",
+      "project": "flutter-slidable",
+      "resource_type": "design-language",
+      "name": "typography",
+      "description": "flutter-slidable / design-language / typography",
+      "keywords": [
+        "flutter",
+        "slidable",
+        "design",
+        "language",
+        "typography",
+        "design-language",
+        "typography"
+      ],
+      "platforms": [
+        "Flutter"
+      ],
+      "original_stack": [
+        "Dart",
+        "Flutter widgets",
+        "RenderBox",
+        "material_ui"
+      ],
+      "doc_path": "projects/flutter-slidable/design-language/typography.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/flutter-slidable/design-language/typography.md"
+      ]
+    },
+    {
+      "id": "flutter-slidable.architecture.overview",
+      "project": "flutter-slidable",
+      "resource_type": "architecture",
+      "name": "overview",
+      "description": "flutter-slidable / architecture / overview",
+      "keywords": [
+        "flutter",
+        "slidable",
+        "architecture",
+        "overview",
+        "architecture",
+        "overview"
+      ],
+      "platforms": [
+        "Flutter"
+      ],
+      "original_stack": [
+        "Dart",
+        "Flutter widgets",
+        "RenderBox",
+        "material_ui"
+      ],
+      "doc_path": "projects/flutter-slidable/architecture/overview.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/flutter-slidable/architecture/overview.md"
+      ]
+    },
+    {
+      "id": "flutter-slidable.interactions.overview",
+      "project": "flutter-slidable",
+      "resource_type": "interaction",
+      "name": "overview",
+      "description": "flutter-slidable / interactions / overview",
+      "keywords": [
+        "flutter",
+        "slidable",
+        "interactions",
+        "overview",
+        "interaction",
+        "overview"
+      ],
+      "platforms": [
+        "Flutter"
+      ],
+      "original_stack": [
+        "Dart",
+        "Flutter widgets",
+        "RenderBox",
+        "material_ui"
+      ],
+      "doc_path": "projects/flutter-slidable/interactions/overview.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/flutter-slidable/interactions/overview.md"
+      ]
+    },
+    {
+      "id": "flutter-slidable.reference.license-notes",
+      "project": "flutter-slidable",
+      "resource_type": "reference",
+      "name": "LICENSE-NOTES.md",
+      "description": "flutter-slidable LICENSE-NOTES.md",
+      "keywords": [
+        "flutter",
+        "slidable",
+        "reference",
+        "license",
+        "notes",
+        "reference",
+        "LICENSE-NOTES.md"
+      ],
+      "platforms": [
+        "Flutter"
+      ],
+      "original_stack": [
+        "Dart",
+        "Flutter widgets",
+        "RenderBox",
+        "material_ui"
+      ],
+      "doc_path": "projects/flutter-slidable/LICENSE-NOTES.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/flutter-slidable/LICENSE-NOTES.md"
+      ]
+    },
+    {
+      "id": "flutter-slidable.reference.backlog",
+      "project": "flutter-slidable",
+      "resource_type": "reference",
+      "name": "BACKLOG.md",
+      "description": "flutter-slidable BACKLOG.md",
+      "keywords": [
+        "flutter",
+        "slidable",
+        "reference",
+        "backlog",
+        "reference",
+        "BACKLOG.md"
+      ],
+      "platforms": [
+        "Flutter"
+      ],
+      "original_stack": [
+        "Dart",
+        "Flutter widgets",
+        "RenderBox",
+        "material_ui"
+      ],
+      "doc_path": "projects/flutter-slidable/BACKLOG.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/flutter-slidable/BACKLOG.md"
+      ]
+    },
+    {
+      "id": "flutter-slidable.reference.motion-review",
+      "project": "flutter-slidable",
+      "resource_type": "reference",
+      "name": "动画版本复核与演示边界",
+      "description": "flutter-slidable 对照基线与复核提交，含逐项差异和候选路径",
+      "keywords": [
+        "flutter",
+        "slidable",
+        "reference",
+        "motion",
+        "review",
+        "reference",
+        "动画版本复核与演示边界"
+      ],
+      "platforms": [
+        "Flutter"
+      ],
+      "original_stack": [
+        "Dart",
+        "Flutter widgets",
+        "RenderBox",
+        "material_ui"
+      ],
+      "doc_path": "projects/flutter-slidable/references/motion-review.md",
+      "spec_path": "projects/flutter-slidable/references/motion-review.json",
+      "example_paths": [],
+      "related_resource_ids": [
+        "flutter-slidable.animation.behind-reveal",
+        "flutter-slidable.animation.stretch-reveal",
+        "flutter-slidable.animation.scroll-reveal",
+        "flutter-slidable.animation.drawer-reveal"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified",
+        "inferred"
+      ],
+      "documents": [
+        "projects/flutter-slidable/references/motion-review.md"
+      ]
+    },
+    {
+      "id": "flutter-slidable.reference.source-map",
+      "project": "flutter-slidable",
+      "resource_type": "reference",
+      "name": "source-map.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "flutter",
+        "slidable",
+        "reference",
+        "source",
+        "map",
+        "reference",
+        "source-map.json"
+      ],
+      "platforms": [
+        "Flutter"
+      ],
+      "original_stack": [
+        "Dart",
+        "Flutter widgets",
+        "RenderBox",
+        "material_ui"
+      ],
+      "doc_path": "projects/flutter-slidable/references/source-map.json",
+      "spec_path": "projects/flutter-slidable/references/source-map.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/flutter-slidable/references/source-map.json"
+      ]
+    },
+    {
+      "id": "flutter-slidable.reference.animation-discovery",
+      "project": "flutter-slidable",
+      "resource_type": "reference",
+      "name": "animation-discovery.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "flutter",
+        "slidable",
+        "reference",
+        "animation",
+        "discovery",
+        "reference",
+        "animation-discovery.json"
+      ],
+      "platforms": [
+        "Flutter"
+      ],
+      "original_stack": [
+        "Dart",
+        "Flutter widgets",
+        "RenderBox",
+        "material_ui"
+      ],
+      "doc_path": "projects/flutter-slidable/references/animation-discovery.json",
+      "spec_path": "projects/flutter-slidable/references/animation-discovery.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "unverified"
+      ],
+      "documents": [
+        "projects/flutter-slidable/references/animation-discovery.json"
+      ]
+    },
+    {
+      "id": "flutter-slidable.reference.file-inventory",
+      "project": "flutter-slidable",
+      "resource_type": "reference",
+      "name": "file-inventory.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "flutter",
+        "slidable",
+        "reference",
+        "file",
+        "inventory",
+        "reference",
+        "file-inventory.json"
+      ],
+      "platforms": [
+        "Flutter"
+      ],
+      "original_stack": [
+        "Dart",
+        "Flutter widgets",
+        "RenderBox",
+        "material_ui"
+      ],
+      "doc_path": "projects/flutter-slidable/references/file-inventory.json",
+      "spec_path": "projects/flutter-slidable/references/file-inventory.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/flutter-slidable/references/file-inventory.json"
+      ]
+    },
+    {
+      "id": "flutter-slidable.reference.acquisition",
+      "project": "flutter-slidable",
+      "resource_type": "reference",
+      "name": "acquisition.json",
+      "description": "来源获取与许可原文",
+      "keywords": [
+        "flutter",
+        "slidable",
+        "reference",
+        "acquisition",
+        "reference",
+        "acquisition.json"
+      ],
+      "platforms": [
+        "Flutter"
+      ],
+      "original_stack": [
+        "Dart",
+        "Flutter widgets",
+        "RenderBox",
+        "material_ui"
+      ],
+      "doc_path": "projects/flutter-slidable/references/acquisition.json",
+      "spec_path": "projects/flutter-slidable/references/acquisition.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/flutter-slidable/references/acquisition.json"
+      ]
+    },
+    {
+      "id": "flutter-slidable.reference.UPSTREAM-LICENSE",
+      "project": "flutter-slidable",
+      "resource_type": "reference",
+      "name": "UPSTREAM-LICENSE.txt",
+      "description": "来源获取与许可原文",
+      "keywords": [
+        "flutter",
+        "slidable",
+        "reference",
+        "UPSTREAM",
+        "LICENSE",
+        "reference",
+        "UPSTREAM-LICENSE.txt"
+      ],
+      "platforms": [
+        "Flutter"
+      ],
+      "original_stack": [
+        "Dart",
+        "Flutter widgets",
+        "RenderBox",
+        "material_ui"
+      ],
+      "doc_path": "projects/flutter-slidable/references/UPSTREAM-LICENSE.txt",
+      "spec_path": "projects/flutter-slidable/references/UPSTREAM-LICENSE.txt",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/flutter-slidable/references/UPSTREAM-LICENSE.txt"
       ]
     },
     {
@@ -32732,6 +33687,47 @@
       ]
     },
     {
+      "id": "flutter-slidable.reference.previews",
+      "project": "flutter-slidable",
+      "resource_type": "guide",
+      "name": "Flutter Slidable 预览清单",
+      "description": "按代号定位 HTML 演示和规格",
+      "keywords": [
+        "flutter",
+        "slidable",
+        "reference",
+        "previews",
+        "guide",
+        "Flutter Slidable 预览清单"
+      ],
+      "platforms": [
+        "Flutter"
+      ],
+      "original_stack": [
+        "Dart",
+        "Flutter widgets",
+        "RenderBox",
+        "material_ui"
+      ],
+      "doc_path": "previews/flutter-slidable/README.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [
+        "flutter-slidable.component.action-row",
+        "flutter-slidable.animation.behind-reveal",
+        "flutter-slidable.animation.stretch-reveal",
+        "flutter-slidable.animation.scroll-reveal",
+        "flutter-slidable.animation.drawer-reveal"
+      ],
+      "license": "MIT",
+      "verification": [
+        "original-reimplementation"
+      ],
+      "documents": [
+        "previews/flutter-slidable/README.md"
+      ]
+    },
+    {
       "id": "knowledge-base.preview-guide",
       "project": "shared",
       "resource_type": "guide",
@@ -32772,7 +33768,8 @@
         "embla-carousel.reference.previews",
         "panzoom.reference.previews",
         "fluid-slider-android.reference.previews",
-        "paper-onboarding.reference.previews"
+        "paper-onboarding.reference.previews",
+        "flutter-slidable.reference.previews"
       ],
       "license": "analysis; see linked upstream licenses",
       "verification": [
@@ -33002,6 +33999,36 @@
       ],
       "documents": [
         "shared/comparisons/projects.md"
+      ]
+    },
+    {
+      "id": "shared.comparisons.slide-actions",
+      "project": "shared",
+      "resource_type": "shared-pattern",
+      "name": "slide-actions",
+      "description": "跨项目分析；参数仍归原项目",
+      "keywords": [
+        "shared",
+        "comparisons",
+        "slide",
+        "actions",
+        "shared-pattern",
+        "slide-actions"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "original_stack": [],
+      "doc_path": "shared/comparisons/slide-actions.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "analysis; see linked upstream licenses",
+      "verification": [
+        "inferred"
+      ],
+      "documents": [
+        "shared/comparisons/slide-actions.md"
       ]
     },
     {
@@ -33553,7 +34580,8 @@
         "embla-carousel.example.component-snap-rail",
         "panzoom.example.component-zoom-viewport",
         "fluid-slider-android.example.component-fluid-slider",
-        "paper-onboarding.example.component-intro-pages"
+        "paper-onboarding.example.component-intro-pages",
+        "flutter-slidable.example.component-action-row"
       ],
       "license": "analysis; see linked upstream licenses",
       "verification": [

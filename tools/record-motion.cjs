@@ -11,6 +11,10 @@ const selected=process.argv.slice(2);
 const all=selected.length===0;
 const prior=!all&&fs.existsSync(file(manifest))?JSON.parse(fs.readFileSync(file(manifest))).clips:{};
 const timeline={
+  8701:['#behind','#halfRow',700,'#openRow',640,'#closeRow',470],
+  8702:['#stretch','#halfRow',700,'#openRow',640,'#closeRow',470],
+  8703:['#scroll','#halfRow',700,'#openRow',640,'#closeRow',470],
+  8704:['#drawer','#halfRow',700,'#openRow',640,'#closeRow',470],
   6701:['#lift',730,'#lift',620],6702:['#trace',2080],
   7701:['#paperNext',990,'#paperNext',960],7702:['#paperNext',900,'#paperPrev',900],7703:['#paperNext',1050,'#paperNext',950,'#paperReplay',920],
   4701:['#forward',1080,'#back',980],4702:['#pull',1450],

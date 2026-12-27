@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "status": "passed",
   "checks": {
-    "json_files_parsed": 527,
-    "indexed_resources": 757,
+    "json_files_parsed": 540,
+    "indexed_resources": 783,
     "shouzhuo_skill_files": 35,
     "auto-animate_reviewed_animations": 3,
     "auto-animate_text_snapshot_files_checked": 168,
@@ -19,6 +19,8 @@
     "embla-carousel_text_snapshot_files_checked": 2730,
     "fluid-slider-android_reviewed_animations": 2,
     "fluid-slider-android_text_snapshot_files_checked": 30,
+    "flutter-slidable_reviewed_animations": 4,
+    "flutter-slidable_text_snapshot_files_checked": 60,
     "ghost-downloader-3_reviewed_animations": 6,
     "ghost-downloader-3_text_snapshot_files_checked": 759,
     "lilt_reviewed_animations": 14,
@@ -41,9 +43,9 @@
     "ui-moments_text_snapshot_files_checked": 122,
     "uiverse-galaxy_reviewed_animations": 23,
     "uiverse-galaxy_text_snapshot_files_checked": 3803,
-    "source_records_checked": 2013,
-    "unique_cited_source_files": 405,
-    "parameter_evidence_bindings": 456,
+    "source_records_checked": 2040,
+    "unique_cited_source_files": 413,
+    "parameter_evidence_bindings": 472,
     "example_harness": {
       "result": "passed",
       "scope": "scroll controller cancellation, replacement, disposal, missing DOM, moving target and one-frame boundary; loader clock cap, reset, wrap and phase",
@@ -66,25 +68,31 @@
       "example_round_trips": 10
     },
     "numbered_previews": {
-      "projects": 18,
-      "animated_gifs": 140,
+      "projects": 19,
+      "animated_gifs": 144,
       "pages_routes": {
         "mode": "Offline Playwright route fixture for GitHub Pages project subpath",
-        "codes": 215,
+        "codes": 220,
         "interactions": [
           "4615",
           "6613",
           "6612"
+        ],
+        "mode_routes": [
+          "8701",
+          "8702",
+          "8703",
+          "8704"
         ]
       },
-      "codes": 215,
-      "unique_html_files": 153,
+      "codes": 220,
+      "unique_html_files": 154,
       "dedicated_animation_pages": 79,
       "scope": "local index, paths, aliases, SHA-256 and recorded Chromium interaction checks"
     },
     "html_demos": {
-      "components": 75,
-      "unique_files": 74,
+      "components": 76,
+      "unique_files": 75,
       "browser": "156.0.8078.4",
       "evidence": "verified saved scenario and file hashes"
     }
@@ -4643,6 +4651,166 @@
       "pattern": "titleCenterConstraint\\?\\.constant \\*= ([\\d.]+)",
       "spec_pointer": "properties.title_hide_multiplier",
       "value": 1.3
+    },
+    {
+      "project": "flutter-slidable",
+      "animation": "behind-reveal",
+      "source_commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "source_path": "lib/src/controller.dart",
+      "line": 3,
+      "pattern": "_defaultMovementDuration = Duration\\(milliseconds: (\\d+)",
+      "spec_pointer": "timing.duration_ms",
+      "value": 200
+    },
+    {
+      "project": "flutter-slidable",
+      "animation": "behind-reveal",
+      "source_commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "source_path": "lib/src/controller.dart",
+      "line": 5,
+      "pattern": "kDefaultExtentRatio = ([\\d.]+)",
+      "spec_pointer": "properties.extent_ratio",
+      "value": 0.5
+    },
+    {
+      "project": "flutter-slidable",
+      "animation": "behind-reveal",
+      "source_commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "source_path": "lib/src/action_pane.dart",
+      "line": 131,
+      "pattern": "openThreshold = widget.openThreshold \\?\\? widget.extentRatio / (\\d+)",
+      "spec_pointer": "properties.open_divisor",
+      "value": 2
+    },
+    {
+      "project": "flutter-slidable",
+      "animation": "behind-reveal",
+      "source_commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "source_path": "lib/src/action_pane.dart",
+      "line": 132,
+      "pattern": "closeThreshold = widget.closeThreshold \\?\\? widget.extentRatio / (\\d+)",
+      "spec_pointer": "properties.close_divisor",
+      "value": 2
+    },
+    {
+      "project": "flutter-slidable",
+      "animation": "stretch-reveal",
+      "source_commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "source_path": "lib/src/controller.dart",
+      "line": 3,
+      "pattern": "_defaultMovementDuration = Duration\\(milliseconds: (\\d+)",
+      "spec_pointer": "timing.duration_ms",
+      "value": 200
+    },
+    {
+      "project": "flutter-slidable",
+      "animation": "stretch-reveal",
+      "source_commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "source_path": "lib/src/controller.dart",
+      "line": 5,
+      "pattern": "kDefaultExtentRatio = ([\\d.]+)",
+      "spec_pointer": "properties.extent_ratio",
+      "value": 0.5
+    },
+    {
+      "project": "flutter-slidable",
+      "animation": "stretch-reveal",
+      "source_commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "source_path": "lib/src/action_pane.dart",
+      "line": 131,
+      "pattern": "openThreshold = widget.openThreshold \\?\\? widget.extentRatio / (\\d+)",
+      "spec_pointer": "properties.open_divisor",
+      "value": 2
+    },
+    {
+      "project": "flutter-slidable",
+      "animation": "stretch-reveal",
+      "source_commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "source_path": "lib/src/action_pane.dart",
+      "line": 132,
+      "pattern": "closeThreshold = widget.closeThreshold \\?\\? widget.extentRatio / (\\d+)",
+      "spec_pointer": "properties.close_divisor",
+      "value": 2
+    },
+    {
+      "project": "flutter-slidable",
+      "animation": "scroll-reveal",
+      "source_commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "source_path": "lib/src/controller.dart",
+      "line": 3,
+      "pattern": "_defaultMovementDuration = Duration\\(milliseconds: (\\d+)",
+      "spec_pointer": "timing.duration_ms",
+      "value": 200
+    },
+    {
+      "project": "flutter-slidable",
+      "animation": "scroll-reveal",
+      "source_commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "source_path": "lib/src/controller.dart",
+      "line": 5,
+      "pattern": "kDefaultExtentRatio = ([\\d.]+)",
+      "spec_pointer": "properties.extent_ratio",
+      "value": 0.5
+    },
+    {
+      "project": "flutter-slidable",
+      "animation": "scroll-reveal",
+      "source_commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "source_path": "lib/src/action_pane.dart",
+      "line": 131,
+      "pattern": "openThreshold = widget.openThreshold \\?\\? widget.extentRatio / (\\d+)",
+      "spec_pointer": "properties.open_divisor",
+      "value": 2
+    },
+    {
+      "project": "flutter-slidable",
+      "animation": "scroll-reveal",
+      "source_commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "source_path": "lib/src/action_pane.dart",
+      "line": 132,
+      "pattern": "closeThreshold = widget.closeThreshold \\?\\? widget.extentRatio / (\\d+)",
+      "spec_pointer": "properties.close_divisor",
+      "value": 2
+    },
+    {
+      "project": "flutter-slidable",
+      "animation": "drawer-reveal",
+      "source_commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "source_path": "lib/src/controller.dart",
+      "line": 3,
+      "pattern": "_defaultMovementDuration = Duration\\(milliseconds: (\\d+)",
+      "spec_pointer": "timing.duration_ms",
+      "value": 200
+    },
+    {
+      "project": "flutter-slidable",
+      "animation": "drawer-reveal",
+      "source_commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "source_path": "lib/src/controller.dart",
+      "line": 5,
+      "pattern": "kDefaultExtentRatio = ([\\d.]+)",
+      "spec_pointer": "properties.extent_ratio",
+      "value": 0.5
+    },
+    {
+      "project": "flutter-slidable",
+      "animation": "drawer-reveal",
+      "source_commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "source_path": "lib/src/action_pane.dart",
+      "line": 131,
+      "pattern": "openThreshold = widget.openThreshold \\?\\? widget.extentRatio / (\\d+)",
+      "spec_pointer": "properties.open_divisor",
+      "value": 2
+    },
+    {
+      "project": "flutter-slidable",
+      "animation": "drawer-reveal",
+      "source_commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "source_path": "lib/src/action_pane.dart",
+      "line": 132,
+      "pattern": "closeThreshold = widget.closeThreshold \\?\\? widget.extentRatio / (\\d+)",
+      "spec_pointer": "properties.close_divisor",
+      "value": 2
     },
     {
       "project": "mihon",

@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0",
+  "id": "flutter-slidable.component.action-row",
+  "name": "侧滑操作行",
+  "project": "flutter-slidable",
+  "purpose": "列表行次级动作",
+  "structure": "Slidable → Stack → ActionPane 与前景内容 → SlidableAction",
+  "parameters": "默认面板为半行，动作 flex 为 1，图文间距 4，默认动画 200ms。",
+  "states": "关闭、拖动、松手吸附、展开、执行后关闭。可禁用手势。悬停、按压与焦点外观由按钮主题决定，无独立持久选中状态。",
+  "api": "startActionPane、endActionPane、enabled、direction、closeOnScroll、controller。SlidableAction.onPressed 接收上下文。",
+  "behavior": "手势主轴位移除以行长得到有符号比例。根据方向选择面板，按阈值和速度决定开合。示例只展示右侧非删除模式。",
+  "migration": "把开合决策、可见区域和后层动画分开。用相同进度切换四种实现，保证关闭后操作不可聚焦。",
+  "minimal_usage": "Slidable(endActionPane: ActionPane(motion: const DrawerMotion(), children: [SlidableAction(label: \"收藏\", onPressed: (_) {})]), child: row)",
+  "not_applicable": "只有滑动入口的关键操作、与同轴拖拽排序强冲突的条目。",
+  "sources": [
+    {
+      "path": "lib/src/controller.dart",
+      "symbol": "SlidableController.defaults",
+      "line": 3,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "ae3d7d3136807bbf7e6575100d586ae2a5d0656e0efa0bf441c9f4c7ebe9f4c8",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/controller.dart#L3"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "symbol": "kDefaultExtentRatio",
+      "line": 5,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "ae3d7d3136807bbf7e6575100d586ae2a5d0656e0efa0bf441c9f4c7ebe9f4c8",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/controller.dart#L5"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "symbol": "animateTo",
+      "line": 368,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "ae3d7d3136807bbf7e6575100d586ae2a5d0656e0efa0bf441c9f4c7ebe9f4c8",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/controller.dart#L368"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "symbol": "animateBack",
+      "line": 283,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "ae3d7d3136807bbf7e6575100d586ae2a5d0656e0efa0bf441c9f4c7ebe9f4c8",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/controller.dart#L283"
+    },
+    {
+      "path": "lib/src/controller.dart",
+      "symbol": "dispatchEndGesture",
+      "line": 239,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "ae3d7d3136807bbf7e6575100d586ae2a5d0656e0efa0bf441c9f4c7ebe9f4c8",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/controller.dart#L239"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "symbol": "ActionPane",
+      "line": 35,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "50f079f31b354fec8483cbdf311e652dddd2126ddad4dbb09bc0dc5d0ff85ce9",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/action_pane.dart#L35"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "symbol": "updateThresholds",
+      "line": 130,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "50f079f31b354fec8483cbdf311e652dddd2126ddad4dbb09bc0dc5d0ff85ce9",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/action_pane.dart#L130"
+    },
+    {
+      "path": "lib/src/action_pane.dart",
+      "symbol": "handleEndGestureChanged",
+      "line": 190,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "50f079f31b354fec8483cbdf311e652dddd2126ddad4dbb09bc0dc5d0ff85ce9",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/action_pane.dart#L190"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "symbol": "Slidable.build",
+      "line": 304,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "a8af445a7722616af15657e2535268be91ec639ecdb09a5b2f19f253a449185c",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/slidable.dart#L304"
+    },
+    {
+      "path": "lib/src/gesture_detector.dart",
+      "symbol": "handleDragEnd",
+      "line": 110,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "c380dc90531727afb79ccad31e7efd7fbc2364c50ea3f82b0e5f1e521326a2d1",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/gesture_detector.dart#L110"
+    },
+    {
+      "path": "lib/src/actions.dart",
+      "symbol": "CustomSlidableAction.defaults",
+      "line": 8,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "0f4f4097bb559397c464d6196e1ff6433230550f8adb59f3f9748d4b5315a575",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/actions.dart#L8"
+    },
+    {
+      "path": "lib/src/actions.dart",
+      "symbol": "effectiveForegroundColor",
+      "line": 95,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "0f4f4097bb559397c464d6196e1ff6433230550f8adb59f3f9748d4b5315a575",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/actions.dart#L95"
+    },
+    {
+      "path": "lib/src/actions.dart",
+      "symbol": "borderRadius",
+      "line": 26,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "0f4f4097bb559397c464d6196e1ff6433230550f8adb59f3f9748d4b5315a575",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/actions.dart#L26"
+    },
+    {
+      "path": "lib/src/actions.dart",
+      "symbol": "SlidableAction.spacing",
+      "line": 156,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "0f4f4097bb559397c464d6196e1ff6433230550f8adb59f3f9748d4b5315a575",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/actions.dart#L156"
+    },
+    {
+      "path": "lib/src/actions.dart",
+      "symbol": "autoClose",
+      "line": 132,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "0f4f4097bb559397c464d6196e1ff6433230550f8adb59f3f9748d4b5315a575",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/actions.dart#L132"
+    },
+    {
+      "path": "lib/src/slidable.dart",
+      "symbol": "closeOnScroll",
+      "line": 25,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "a8af445a7722616af15657e2535268be91ec639ecdb09a5b2f19f253a449185c",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/slidable.dart#L25"
+    },
+    {
+      "path": "lib/src/actions.dart",
+      "symbol": "label",
+      "line": 233,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "0f4f4097bb559397c464d6196e1ff6433230550f8adb59f3f9748d4b5315a575",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/actions.dart#L233"
+    },
+    {
+      "path": "lib/src/actions.dart",
+      "symbol": "padding",
+      "line": 107,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "0f4f4097bb559397c464d6196e1ff6433230550f8adb59f3f9748d4b5315a575",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/lib/src/actions.dart#L107"
+    },
+    {
+      "path": "pubspec.yaml",
+      "symbol": "environment",
+      "line": 20,
+      "commit": "1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c",
+      "sha256": "4d503b26c59e5e5c0809e203b837521a5ad02b3c0e7be0e888a48001bcf25d43",
+      "url": "https://github.com/letsar/flutter_slidable/blob/1b4bb7a1f26e17b3a5eb3c0fe0f36a066302f70c/pubspec.yaml#L20"
+    }
+  ],
+  "related_resources": [
+    "flutter-slidable.animation.behind-reveal",
+    "flutter-slidable.animation.stretch-reveal",
+    "flutter-slidable.animation.scroll-reveal",
+    "flutter-slidable.animation.drawer-reveal",
+    "flutter-slidable.example.component-action-row"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Dart",
+    "Flutter widgets",
+    "RenderBox",
+    "material_ui"
+  ],
+  "license": "MIT",
+  "code": "8201",
+  "display_name": "侧滑操作行（8201）",
+  "example_paths": [
+    "projects/flutter-slidable/components/action-row/examples/demo.html"
+  ],
+  "preview_path": "projects/flutter-slidable/components/action-row/examples/demo.html"
+}

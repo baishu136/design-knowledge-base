@@ -23,6 +23,27 @@ async function exercise(page,key){
   };
   const focused=s=>el(s).evaluate(n=>document.activeElement===n);
   switch(key){
+    case 'flutter-slidable.component.action-row': {
+      await click('#halfRow');await wait(285);
+      assert.equal(await attr('#mail','data-progress'),'0.5000');
+      for(const [mode,start,size,gap] of [['behind',0,1/3,1/3],['stretch',.5,1/6,1/6],['scroll',.5,1/3,1/3],['drawer',.5,1/3,1/6]]){
+        await click('#'+mode);const pane=await el('#cmds').boundingBox();
+        const boxes=await el('#cmds button').evaluateAll(nodes=>nodes.map(n=>n.getBoundingClientRect().toJSON()));
+        for(let j=0;j<3;j++){
+          assert(Math.abs(boxes[j].width/pane.width-size)<.005,mode+' width');
+          assert(Math.abs((boxes[j].left-pane.x)/pane.width-start-gap*j)<.005,mode+' offset');
+        }
+      }
+      await click('#openRow');await wait(285);
+      await click('#cmds button:last-child');await wait(285);await contains('#status','已模拟归档');
+      assert.equal(await attr('#mail','data-progress'),'0.0000');
+      await move('#front',-125,0);await wait(275);assert.equal(await attr('#front','aria-expanded'),'true');
+      await el('#front').focus();await press('Escape');await wait(275);
+      assert.equal(await attr('#front','aria-expanded'),'false');
+      await page.emulateMedia({reducedMotion:'reduce'});await click('#openRow');
+      assert.equal(await attr('#mail','data-progress'),'1.0000');
+      return '半程核对四种轨道的三项位置与宽度，操作自动关闭、拖动、Escape 与减少动态';
+    }
     case 'fluid-slider-android.component.fluid-slider': {
       assert.equal(await attr('#trackHit','aria-valuenow'),'50');
       await click('#lift');await wait(495);

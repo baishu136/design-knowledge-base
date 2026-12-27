@@ -61,7 +61,19 @@ async function exercise(page,id){
       const top=()=>page.locator('#cursor').evaluate(n=>parseFloat(n.style.top));
       await pause(110);assert(await top() < -12);await pause(360);assert(await top()>0);await act();await has('回到');return '脉冲峰值、负向落地与连续换层';
     }
-    case 'composer-dock':await running('.sample');await act();await has('2 次');return '归位轨道与重播';
+    case 'composer-dock': {
+      // Measure the 220ms motion during replay, before a slow browser round trip can miss it.
+      await has('1 次');
+      await page.evaluate(()=>{
+        document.querySelector('#act').addEventListener('click',()=>{
+          const durations=document.querySelector('.sample').getAnimations().map(a=>a.effect.getTiming().duration);
+          document.querySelector('.sample').dataset.observedDurations=JSON.stringify(durations);
+        },{once:true});
+      });
+      await act();await has('2 次');
+      assert(JSON.parse(await page.getAttribute('.sample','data-observed-durations')).includes(220));
+      return '归位轨道与重播';
+    }
     case 'heatmap-entry':await running('#grid i');assert.equal(await page.locator('#grid i').count(),84);return '方格数量与入场动画';
     case 'selector-shell':assert(await visible('.sample'));
       for(const side of ['top','left','right','bottom']){
@@ -305,10 +317,14 @@ async function exercise(page,id){
       assert.equal(await web.getAttribute('#bar a:nth-last-of-type(2)','href'),'https://github.com/baishu136/design-knowledge-base/blob/main/'+e.doc);
       await fits(web);
     }
+    for(const [i,mode] of ['behind','stretch','scroll','drawer'].entries()){
+      await web.goto(site+'previews/#'+(8701+i));
+      await frame.locator('#mail[data-mode="'+mode+'"]').waitFor();
+    }
     await web.goto(site+'previews/#6613');await frame.locator('#down').click();
     await frame.locator('#status').filter({hasText:'Display'}).waitFor();
     await web.click('#previous');await frame.locator('#chips').waitFor();
-    report.pages_routes={mode:'Offline Playwright route fixture for GitHub Pages project subpath',codes:data.length,interactions:['4615','6613','6612']};
+    report.pages_routes={mode:'Offline Playwright route fixture for GitHub Pages project subpath',codes:data.length,interactions:['4615','6613','6612'],mode_routes:['8701','8702','8703','8704']};
     assert.deepEqual(errors,[]);
     if(process.argv.includes('--record'))fs.writeFileSync(file('preview-validation.json'),JSON.stringify(report,null,2)+'\n');
     console.log('Verified',data.length,'codes,',projects.length,'projects and',new Set(data.map(e=>e.path)).size,'HTML demos.');
