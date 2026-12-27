@@ -2,8 +2,8 @@
 
 状态：passed。
 
-- json_files_parsed：`482`
-- indexed_resources：`662`
+- json_files_parsed：`504`
+- indexed_resources：`709`
 - shouzhuo_skill_files：`35`
 - auto-animate_reviewed_animations：`3`
 - auto-animate_text_snapshot_files_checked：`168`
@@ -15,6 +15,8 @@
 - cyime_text_snapshot_files_checked：`2808`
 - droiddeck_reviewed_animations：`14`
 - droiddeck_text_snapshot_files_checked：`2112`
+- embla-carousel_reviewed_animations：`2`
+- embla-carousel_text_snapshot_files_checked：`2730`
 - ghost-downloader-3_reviewed_animations：`6`
 - ghost-downloader-3_text_snapshot_files_checked：`759`
 - lilt_reviewed_animations：`14`
@@ -23,6 +25,8 @@
 - mihon_text_snapshot_files_checked：`1188`
 - number-flow_reviewed_animations：`2`
 - number-flow_text_snapshot_files_checked：`231`
+- panzoom_reviewed_animations：`2`
+- panzoom_text_snapshot_files_checked：`44`
 - smooth-option-switcher_reviewed_animations：`3`
 - smooth-option-switcher_text_snapshot_files_checked：`15`
 - sonner_reviewed_animations：`2`
@@ -33,15 +37,15 @@
 - ui-moments_text_snapshot_files_checked：`122`
 - uiverse-galaxy_reviewed_animations：`23`
 - uiverse-galaxy_text_snapshot_files_checked：`3803`
-- source_records_checked：`1923`
-- unique_cited_source_files：`375`
-- parameter_evidence_bindings：`409`
+- source_records_checked：`1954`
+- unique_cited_source_files：`390`
+- parameter_evidence_bindings：`430`
 - example_harness：`{"result": "passed", "scope": "scroll controller cancellation, replacement, disposal, missing DOM, moving target and one-frame boundary; loader clock cap, reset, wrap and phase", "visual_runtime": false}`
 - droiddeck_example_harness：`{"result": "passed", "scope": "DroidDeck adapted single-edge spring: convergence at multiple simulated timesteps, velocity retention, latest target, disabled motion, dt cap and scale, critical damping reference", "visual_runtime": false}`
 - skill_behavior：`{"result": "passed", "tests_run": 14, "scope": "read-only discovery, filters, bounded output, provenance, inherited dark tokens, path precedence, portable config, path boundary, Web runtime limits, Lilt sources, numeric aliases, HTML entry paths and reconstruction labels"}`
 - web_recorded_evidence：`{"browser": "156.0.8078.4", "mode": "saved capture, hashes verified; no browser rerun", "known_issue": "rapid switch hit testing", "example_round_trips": 10}`
-- numbered_previews：`{"projects": 14, "animated_gifs": 131, "pages_routes": {"mode": "Offline Playwright route fixture for GitHub Pages project subpath", "codes": 202, "interactions": ["4615", "6613", "6612"]}, "codes": 202, "unique_html_files": 149, "dedicated_animation_pages": 79, "scope": "local index, paths, aliases, SHA-256 and recorded Chromium interaction checks"}`
-- html_demos：`{"components": 71, "unique_files": 70, "browser": "156.0.8078.4", "evidence": "verified saved scenario and file hashes"}`
+- numbered_previews：`{"projects": 16, "animated_gifs": 135, "pages_routes": {"mode": "Offline Playwright route fixture for GitHub Pages project subpath", "codes": 208, "interactions": ["4615", "6613", "6612"]}, "codes": 208, "unique_html_files": 151, "dedicated_animation_pages": 79, "scope": "local index, paths, aliases, SHA-256 and recorded Chromium interaction checks"}`
+- html_demos：`{"components": 73, "unique_files": 72, "browser": "156.0.8078.4", "evidence": "verified saved scenario and file hashes"}`
 
 ## 审计边界
 

@@ -23,6 +23,30 @@ async function exercise(page,key){
   };
   const focused=s=>el(s).evaluate(n=>document.activeElement===n);
   switch(key){
+    case 'embla-carousel.component.snap-rail': {
+      const rest=async()=>el('#rail[data-rest="true"]').waitFor({timeout:3600});
+      assert(await el('#back').isDisabled());
+      await click('#forward');assert.equal(await attr('#rail','data-index'),'1');
+      await rest();
+      await el('#rail').focus();await press('ArrowLeft');await rest();
+      await click('#pull');await wait(170);
+      const offset=()=>el('#belt').evaluate(n=>new DOMMatrix(getComputedStyle(n).transform).m41);
+      assert(await offset()>0,'edge drag must overshoot');await rest();assert.equal(await offset(),0);
+      await move('#rail',-190,0);await rest();assert.equal(await attr('#rail','data-index'),'1');
+      return '方向键、程序吸附、边缘越界与归零、鼠标拖动翻页';
+    }
+    case 'panzoom.component.zoom-viewport': {
+      const pin=async()=>el('#pin').evaluate(n=>{const r=n.getBoundingClientRect();return [r.x+r.width/2,r.y+r.height/2]});
+      const same=async p=>{const q=await pin();assert(Math.hypot(q[0]-p[0],q[1]-p[1])<1,'anchor drift')};
+      const base=await pin();await page.mouse.move(...base);await page.mouse.wheel(0,-100);
+      await contains('#pct','111%').catch(async()=>{await wait(200);await contains('#pct','111%')});
+      await same(base);await click('#focusPoint');await same(base);
+      await move('#windowMap',35,25);const p=await pin();assert(Math.abs(p[0]-base[0]-35)<1);
+      await click('#homeView');await wait(300);await same(base);
+      await click('#plusView');await contains('#pct','135%');
+      await el('#windowMap').focus();await press('0');await contains('#pct','100%');
+      return '真实滚轮缩放、定点误差小于 1 CSS px、平移、按钮步进与键盘复位';
+    }
     case 'sonner.component.toast-stack': {
       const first='#stack article:first-child';
       assert.equal(await el('#stack .fold').count(),2);

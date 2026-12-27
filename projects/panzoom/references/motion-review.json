@@ -1,0 +1,63 @@
+{
+  "project": "panzoom",
+  "version": {
+    "date": "2026-12-28",
+    "branch": "main",
+    "commit": "1c8de6bc5d644419f22319243cb013aa2dda9ef7",
+    "commit_date": "2026-11-02T10:22:42-05:00",
+    "baseline": "1c8de6bc5d644419f22319243cb013aa2dda9ef7",
+    "source_snapshot": null,
+    "verified_blobs": 64,
+    "archive_sha256": null
+  },
+  "method": "按默认分支取浅克隆并运行 git fsck --full，固定 64 个 Git blob。未安装依赖或执行上游项目。",
+  "animations": [
+    {
+      "code": "5701",
+      "id": "panzoom.animation.focal-zoom",
+      "source_commit": "1c8de6bc5d644419f22319243cb013aa2dda9ef7",
+      "added": false,
+      "files": [
+        {
+          "path": "src/panzoom.ts",
+          "source_sha256": "1282adfaf2f27a2f489be89cb475071b01bbcea23256dc50caf0afa4beccccaf",
+          "review_sha256": "1282adfaf2f27a2f489be89cb475071b01bbcea23256dc50caf0afa4beccccaf",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/timmywil/panzoom/blob/1c8de6bc5d644419f22319243cb013aa2dda9ef7/src/panzoom.ts"
+        },
+        {
+          "path": "src/css.ts",
+          "source_sha256": "ba7e631f35bd72e2b23e89dbea1cdc49cd2dd7c38bd9084cdb36f5457092bc0c",
+          "review_sha256": "ba7e631f35bd72e2b23e89dbea1cdc49cd2dd7c38bd9084cdb36f5457092bc0c",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/timmywil/panzoom/blob/1c8de6bc5d644419f22319243cb013aa2dda9ef7/src/css.ts"
+        }
+      ],
+      "review": "放大或缩小，同时修正平移，使指针所指内容尽量保持静止。"
+    },
+    {
+      "code": "5702",
+      "id": "panzoom.animation.step-reset",
+      "source_commit": "1c8de6bc5d644419f22319243cb013aa2dda9ef7",
+      "added": false,
+      "files": [
+        {
+          "path": "src/panzoom.ts",
+          "source_sha256": "1282adfaf2f27a2f489be89cb475071b01bbcea23256dc50caf0afa4beccccaf",
+          "review_sha256": "1282adfaf2f27a2f489be89cb475071b01bbcea23256dc50caf0afa4beccccaf",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/timmywil/panzoom/blob/1c8de6bc5d644419f22319243cb013aa2dda9ef7/src/panzoom.ts"
+        },
+        {
+          "path": "src/css.ts",
+          "source_sha256": "ba7e631f35bd72e2b23e89dbea1cdc49cd2dd7c38bd9084cdb36f5457092bc0c",
+          "review_sha256": "ba7e631f35bd72e2b23e89dbea1cdc49cd2dd7c38bd9084cdb36f5457092bc0c",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/timmywil/panzoom/blob/1c8de6bc5d644419f22319243cb013aa2dda9ef7/src/css.ts"
+        }
+      ],
+      "review": "点击按钮按比例缩放。复位同时回到初始倍率和起始位置。"
+    }
+  ],
+  "candidates": []
+}

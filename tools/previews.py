@@ -16,6 +16,8 @@ if len(set(CODES.values())) != len(CODES) or any(not re.fullmatch(r'[1-9]\d{3}',
 
 # Only reuse a component when the animation can be triggered there.
 SHARED = {
+    'embla-carousel':dict.fromkeys(['snap-seek','edge-return'],'snap-rail'),
+    'panzoom':dict.fromkeys(['focal-zoom','step-reset'],'zoom-viewport'),
     'sonner':dict.fromkeys(['stack-unfold','swipe-dismiss'],'toast-stack'),
     'number-flow':dict.fromkeys(['digit-carry','width-reflow'],'number-display'),
     'auto-animate':dict.fromkeys(['retain-position','delayed-add','pinned-remove'],'animated-list'),
@@ -157,7 +159,7 @@ NATIVE_QT_TABS = {
     'ghost-downloader-3.component.range-trim-slider': 'segmented-progress-easing',
 }
 
-# 按 UI 控件类型全量精确分类（13 类，覆盖全部 154 项，对标 Uiverse.io 左侧控件目录）
+# 按 UI 控件类型全量精确分类（13 类，覆盖全部编号，对标 Uiverse.io 左侧控件目录）
 CONTROL_CATEGORIES = [
     '按键',
     '开关',
@@ -175,6 +177,12 @@ CONTROL_CATEGORIES = [
 ]
 
 CATEGORY_MAP = {
+    'embla-carousel.component.snap-rail':'导航与布局',
+    'embla-carousel.animation.snap-seek':'导航与布局',
+    'embla-carousel.animation.edge-return':'导航与布局',
+    'panzoom.component.zoom-viewport':'导航与布局',
+    'panzoom.animation.focal-zoom':'导航与布局',
+    'panzoom.animation.step-reset':'导航与布局',
     'sonner.component.toast-stack':'提示与通知',
     'sonner.animation.stack-unfold':'提示与通知',
     'sonner.animation.swipe-dismiss':'提示与通知',
@@ -473,6 +481,10 @@ def summarize_timing(spec, kind):
 
 
 HINTS = {
+    'snap-seek':'右移一页或快速向左拖动。观察选中状态和停稳的时间差。',
+    'edge-return':'拖动首尾页越过边界，或点击外拉，观察阻尼和回拉。',
+    'focal-zoom':'将鼠标放在图中圆点上滚动，或点定点放大。观察锚点位置。',
+    'step-reset':'放大后拖动画面，点击复位同时恢复倍率和位置。',
     'stack-unfold':'悬停通知或按展开，观察不同高度逐层展开。',
     'swipe-dismiss':'向右或向下拖动首条通知。反向拖动只产生阻力。',
     'digit-carry':'点进位，再开启连续模式加 100，观察低位整圈滚动。',

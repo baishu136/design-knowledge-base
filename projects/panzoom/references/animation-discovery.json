@@ -1,0 +1,74 @@
+{
+  "scope": "full snapshot supported text extensions; lexical hits are candidates, not confirmed animations",
+  "patterns": {
+    "timing-spring": "withTiming|withSpring|tween\\(|spring\\(|TweenSpec|animateTo\\(|withDecay",
+    "presence-layout": "AnimatedVisibility|AnimatedContent|Crossfade|animateContentSize|AnimatePresence|motion\\.|layoutId|LayoutAnimation|FadeIn|FadeOut",
+    "gesture-scroll": "Gesture\\.|anchoredDraggable|pointerInput|requestAnimationFrame|scrollTo\\(|useAnimatedScrollHandler|useMotionValue|withFrameNanos",
+    "css-rendering": "@keyframes|transition:|animation:|animate-|RuntimeShader|Shader|Canvas|Skia|BlurView|backdrop-filter|graphicsLayer|ValueAnimator|ObjectAnimator|TransitionManager",
+    "accessibility-motion": "useReducedMotion|ReduceMotion|prefers-reduced-motion|MotionDurationScale|ANIMATOR_DURATION_SCALE",
+    "web-motion": "\\.animate\\(|KeyframeEffect|MutationObserver|requestAnimationFrame|transform:|[sS]wipe|[tT]iming|[pP]resence|[sS]pin|[tT]rend|opacity:|getBoundingClientRect"
+  },
+  "hits": [
+    {
+      "path": "demo/demo.css",
+      "line": 24,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "demo/demo.css",
+      "line": 102,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "demo/examples/Rotate.tsx",
+      "line": 52,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/css.ts",
+      "line": 120,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/css.ts",
+      "line": 121,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/panzoom.ts",
+      "line": 155,
+      "categories": [
+        "gesture-scroll",
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    }
+  ]
+}

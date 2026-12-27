@@ -1,7 +1,7 @@
 {
   "browser": "156.0.8078.4",
-  "probe_sha256": "0b9bd5dbd7d1a2844f147425357d2f0df4e734a65af1e30d0a37df8fd91614a0",
-  "gallery_sha256": "221b6e342ea8246ec5857368fb48881a5ac8a94a29b491f18b95a34958d745c7",
+  "probe_sha256": "0bf1b8057759a36c70518a350221edaf8984ea1baf0feace67b3273c44ade690",
+  "gallery_sha256": "cfb0f253983b54f72d002eae8622b310d330571be7ec4d4bef118d5b8d28fe14",
   "components": {
     "cherry-studio-app.component.bottom-sheet": {
       "path": "projects/cherry-studio-app/components/bottom-sheet/examples/demo.html",
@@ -427,6 +427,18 @@
       "path": "projects/auto-animate/components/animated-list/examples/demo.html",
       "sha256": "bc2cf36ad5a6a361b173af28a2280ade29a58482bedb53262ea870ff94718db6",
       "scope": "末行置顶、快速插入移除、离场清理和最少一行保护",
+      "passed": true
+    },
+    "embla-carousel.component.snap-rail": {
+      "path": "projects/embla-carousel/components/snap-rail/examples/demo.html",
+      "sha256": "de71ec9192633a47ebed2a565e13174d47b4d684792e58a05b3cf23647ef3594",
+      "scope": "方向键、程序吸附、边缘越界与归零、鼠标拖动翻页",
+      "passed": true
+    },
+    "panzoom.component.zoom-viewport": {
+      "path": "projects/panzoom/components/zoom-viewport/examples/demo.html",
+      "sha256": "15a3523a2a0d0447f39a613ff13d95dbd4fb5a235cbae9028df840784fd015fd",
+      "scope": "真实滚轮缩放、定点误差小于 1 CSS px、平移、按钮步进与键盘复位",
       "passed": true
     }
   },

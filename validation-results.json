@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "status": "passed",
   "checks": {
-    "json_files_parsed": 482,
-    "indexed_resources": 662,
+    "json_files_parsed": 504,
+    "indexed_resources": 709,
     "shouzhuo_skill_files": 35,
     "auto-animate_reviewed_animations": 3,
     "auto-animate_text_snapshot_files_checked": 168,
@@ -15,6 +15,8 @@
     "cyime_text_snapshot_files_checked": 2808,
     "droiddeck_reviewed_animations": 14,
     "droiddeck_text_snapshot_files_checked": 2112,
+    "embla-carousel_reviewed_animations": 2,
+    "embla-carousel_text_snapshot_files_checked": 2730,
     "ghost-downloader-3_reviewed_animations": 6,
     "ghost-downloader-3_text_snapshot_files_checked": 759,
     "lilt_reviewed_animations": 14,
@@ -23,6 +25,8 @@
     "mihon_text_snapshot_files_checked": 1188,
     "number-flow_reviewed_animations": 2,
     "number-flow_text_snapshot_files_checked": 231,
+    "panzoom_reviewed_animations": 2,
+    "panzoom_text_snapshot_files_checked": 44,
     "smooth-option-switcher_reviewed_animations": 3,
     "smooth-option-switcher_text_snapshot_files_checked": 15,
     "sonner_reviewed_animations": 2,
@@ -33,9 +37,9 @@
     "ui-moments_text_snapshot_files_checked": 122,
     "uiverse-galaxy_reviewed_animations": 23,
     "uiverse-galaxy_text_snapshot_files_checked": 3803,
-    "source_records_checked": 1923,
-    "unique_cited_source_files": 375,
-    "parameter_evidence_bindings": 409,
+    "source_records_checked": 1954,
+    "unique_cited_source_files": 390,
+    "parameter_evidence_bindings": 430,
     "example_harness": {
       "result": "passed",
       "scope": "scroll controller cancellation, replacement, disposal, missing DOM, moving target and one-frame boundary; loader clock cap, reset, wrap and phase",
@@ -58,25 +62,25 @@
       "example_round_trips": 10
     },
     "numbered_previews": {
-      "projects": 14,
-      "animated_gifs": 131,
+      "projects": 16,
+      "animated_gifs": 135,
       "pages_routes": {
         "mode": "Offline Playwright route fixture for GitHub Pages project subpath",
-        "codes": 202,
+        "codes": 208,
         "interactions": [
           "4615",
           "6613",
           "6612"
         ]
       },
-      "codes": 202,
-      "unique_html_files": 149,
+      "codes": 208,
+      "unique_html_files": 151,
       "dedicated_animation_pages": 79,
       "scope": "local index, paths, aliases, SHA-256 and recorded Chromium interaction checks"
     },
     "html_demos": {
-      "components": 71,
-      "unique_files": 70,
+      "components": 73,
+      "unique_files": 72,
       "browser": "156.0.8078.4",
       "evidence": "verified saved scenario and file hashes"
     }
@@ -4165,6 +4169,216 @@
       "pattern": "zIndex: \"(\\d+)\"",
       "spec_pointer": "properties.z_index",
       "value": 100
+    },
+    {
+      "project": "embla-carousel",
+      "animation": "snap-seek",
+      "source_commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "source_path": "packages/embla-carousel/src/components/Options.ts",
+      "line": 60,
+      "pattern": "duration: (\\d+),",
+      "spec_pointer": "properties.divisor",
+      "value": 25
+    },
+    {
+      "project": "embla-carousel",
+      "animation": "snap-seek",
+      "source_commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "source_path": "packages/embla-carousel/src/components/Engine.ts",
+      "line": 166,
+      "pattern": "const friction = ([\\d.]+)",
+      "spec_pointer": "properties.friction",
+      "value": 0.68
+    },
+    {
+      "project": "embla-carousel",
+      "animation": "snap-seek",
+      "source_commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "source_path": "packages/embla-carousel/src/components/Animations.ts",
+      "line": 22,
+      "pattern": "fixedTimeStep = 1000 / (\\d+)",
+      "spec_pointer": "properties.hz",
+      "value": 60
+    },
+    {
+      "project": "embla-carousel",
+      "animation": "snap-seek",
+      "source_commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "source_path": "packages/embla-carousel/src/components/ScrollBody.ts",
+      "line": 60,
+      "pattern": "mathAbs\\(displacement\\) < ([\\d.]+)",
+      "spec_pointer": "properties.epsilon_px",
+      "value": 0.001
+    },
+    {
+      "project": "embla-carousel",
+      "animation": "snap-seek",
+      "source_commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "source_path": "packages/embla-carousel/src/components/DragHandler.ts",
+      "line": 54,
+      "pattern": "snapForceBoost = { mouse: (\\d+)",
+      "spec_pointer": "properties.mouse_boost",
+      "value": 300
+    },
+    {
+      "project": "embla-carousel",
+      "animation": "snap-seek",
+      "source_commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "source_path": "packages/embla-carousel/src/components/DragHandler.ts",
+      "line": 54,
+      "pattern": "snapForceBoost = { mouse: \\d+, touch: (\\d+)",
+      "spec_pointer": "properties.touch_boost",
+      "value": 400
+    },
+    {
+      "project": "embla-carousel",
+      "animation": "edge-return",
+      "source_commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "source_path": "packages/embla-carousel/src/components/ScrollBounds.ts",
+      "line": 21,
+      "pattern": "pullBackThreshold = percentOfView.measure\\((\\d+)",
+      "spec_pointer": "properties.pull_pct",
+      "value": 10
+    },
+    {
+      "project": "embla-carousel",
+      "animation": "edge-return",
+      "source_commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "source_path": "packages/embla-carousel/src/components/ScrollBounds.ts",
+      "line": 22,
+      "pattern": "edgeOffsetTolerance = percentOfView.measure\\((\\d+)",
+      "spec_pointer": "properties.tolerance_pct",
+      "value": 50
+    },
+    {
+      "project": "embla-carousel",
+      "animation": "edge-return",
+      "source_commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "source_path": "packages/embla-carousel/src/components/ScrollBounds.ts",
+      "line": 23,
+      "pattern": "frictionLimit = Limit\\(([\\d.]+)",
+      "spec_pointer": "properties.min_ratio",
+      "value": 0.1
+    },
+    {
+      "project": "embla-carousel",
+      "animation": "edge-return",
+      "source_commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "source_path": "packages/embla-carousel/src/components/ScrollBounds.ts",
+      "line": 23,
+      "pattern": "frictionLimit = Limit\\([\\d.]+, ([\\d.]+)",
+      "spec_pointer": "properties.max_ratio",
+      "value": 0.99
+    },
+    {
+      "project": "embla-carousel",
+      "animation": "edge-return",
+      "source_commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "source_path": "packages/embla-carousel/src/components/DragHandler.ts",
+      "line": 183,
+      "pattern": "useFriction\\((0\\.\\d+)\\)",
+      "spec_pointer": "properties.drag_friction",
+      "value": 0.3
+    },
+    {
+      "project": "embla-carousel",
+      "animation": "edge-return",
+      "source_commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "source_path": "packages/embla-carousel/src/components/DragHandler.ts",
+      "line": 183,
+      "pattern": "useDuration\\((0\\.\\d+)\\)",
+      "spec_pointer": "properties.drag_divisor",
+      "value": 0.75
+    },
+    {
+      "project": "panzoom",
+      "animation": "focal-zoom",
+      "source_commit": "1c8de6bc5d644419f22319243cb013aa2dda9ef7",
+      "source_path": "src/panzoom.ts",
+      "line": 56,
+      "pattern": "step: ([\\d.]+),",
+      "spec_pointer": "properties.step",
+      "value": 0.3
+    },
+    {
+      "project": "panzoom",
+      "animation": "step-reset",
+      "source_commit": "1c8de6bc5d644419f22319243cb013aa2dda9ef7",
+      "source_path": "src/panzoom.ts",
+      "line": 56,
+      "pattern": "step: ([\\d.]+),",
+      "spec_pointer": "properties.step",
+      "value": 0.3
+    },
+    {
+      "project": "panzoom",
+      "animation": "focal-zoom",
+      "source_commit": "1c8de6bc5d644419f22319243cb013aa2dda9ef7",
+      "source_path": "src/panzoom.ts",
+      "line": 417,
+      "pattern": "wheel \\* opts.step\\) / (\\d+)",
+      "spec_pointer": "properties.divisor",
+      "value": 3
+    },
+    {
+      "project": "panzoom",
+      "animation": "focal-zoom",
+      "source_commit": "1c8de6bc5d644419f22319243cb013aa2dda9ef7",
+      "source_path": "src/panzoom.ts",
+      "line": 47,
+      "pattern": "minScale: ([\\d.]+),",
+      "spec_pointer": "properties.min_scale",
+      "value": 0.125
+    },
+    {
+      "project": "panzoom",
+      "animation": "focal-zoom",
+      "source_commit": "1c8de6bc5d644419f22319243cb013aa2dda9ef7",
+      "source_path": "src/panzoom.ts",
+      "line": 46,
+      "pattern": "maxScale: ([\\d.]+),",
+      "spec_pointer": "properties.max_scale",
+      "value": 4
+    },
+    {
+      "project": "panzoom",
+      "animation": "step-reset",
+      "source_commit": "1c8de6bc5d644419f22319243cb013aa2dda9ef7",
+      "source_path": "src/panzoom.ts",
+      "line": 38,
+      "pattern": "duration: (\\d+),",
+      "spec_pointer": "timing.duration_ms",
+      "value": 200
+    },
+    {
+      "project": "panzoom",
+      "animation": "step-reset",
+      "source_commit": "1c8de6bc5d644419f22319243cb013aa2dda9ef7",
+      "source_path": "src/panzoom.ts",
+      "line": 55,
+      "pattern": "startScale: (\\d+),",
+      "spec_pointer": "properties.initial_scale",
+      "value": 1
+    },
+    {
+      "project": "panzoom",
+      "animation": "step-reset",
+      "source_commit": "1c8de6bc5d644419f22319243cb013aa2dda9ef7",
+      "source_path": "src/panzoom.ts",
+      "line": 53,
+      "pattern": "startX: (\\d+),",
+      "spec_pointer": "properties.start_x",
+      "value": 0
+    },
+    {
+      "project": "panzoom",
+      "animation": "step-reset",
+      "source_commit": "1c8de6bc5d644419f22319243cb013aa2dda9ef7",
+      "source_path": "src/panzoom.ts",
+      "line": 54,
+      "pattern": "startY: (\\d+),",
+      "spec_pointer": "properties.start_y",
+      "value": 0
     },
     {
       "project": "mihon",

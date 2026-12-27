@@ -1465,6 +1465,62 @@
       "browser": "156.0.8078.4",
       "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
+    "4701": {
+      "id": "embla-carousel.animation.snap-seek",
+      "code": "4701",
+      "path": "previews/embla-carousel/4701.gif",
+      "demo": "projects/embla-carousel/components/snap-rail/examples/demo.html",
+      "source_sha256": "de71ec9192633a47ebed2a565e13174d47b4d684792e58a05b3cf23647ef3594",
+      "sha256": "26c86b01bf5d23e53635875669178464b59b1642b75ddc6ba7efad70225742cb",
+      "width": 340,
+      "height": 245,
+      "frames": 35,
+      "actions": [
+        "#forward",
+        1080,
+        "#back",
+        980
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 185,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "c63df1aeafe96a939bc2e358dd15a93b5e063e3928590cd3f47c56bd4be3f96a"
+    },
+    "4702": {
+      "id": "embla-carousel.animation.edge-return",
+      "code": "4702",
+      "path": "previews/embla-carousel/4702.gif",
+      "demo": "projects/embla-carousel/components/snap-rail/examples/demo.html",
+      "source_sha256": "de71ec9192633a47ebed2a565e13174d47b4d684792e58a05b3cf23647ef3594",
+      "sha256": "9a8b3e896fe6861f587ac280929d9828588b3eafe4a92d17f62625364a8c1f4a",
+      "width": 340,
+      "height": 245,
+      "frames": 25,
+      "actions": [
+        "#pull",
+        1450
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 185,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "c63df1aeafe96a939bc2e358dd15a93b5e063e3928590cd3f47c56bd4be3f96a"
+    },
     "5611": {
       "id": "smooth-option-switcher.animation.billing-glide",
       "code": "5611",
@@ -1553,6 +1609,68 @@
       },
       "browser": "156.0.8078.4",
       "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
+    },
+    "5701": {
+      "id": "panzoom.animation.focal-zoom",
+      "code": "5701",
+      "path": "previews/panzoom/5701.gif",
+      "demo": "projects/panzoom/components/zoom-viewport/examples/demo.html",
+      "source_sha256": "15a3523a2a0d0447f39a613ff13d95dbd4fb5a235cbae9028df840784fd015fd",
+      "sha256": "47454d7f1fea353c75b8c79eea63cf52a33cea5167d3d4b68c5c8765890d2ddb",
+      "width": 340,
+      "height": 245,
+      "frames": 8,
+      "actions": [
+        "#focusPoint",
+        370,
+        "#focusPoint",
+        450,
+        "#homeView",
+        530
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 185,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "c63df1aeafe96a939bc2e358dd15a93b5e063e3928590cd3f47c56bd4be3f96a"
+    },
+    "5702": {
+      "id": "panzoom.animation.step-reset",
+      "code": "5702",
+      "path": "previews/panzoom/5702.gif",
+      "demo": "projects/panzoom/components/zoom-viewport/examples/demo.html",
+      "source_sha256": "15a3523a2a0d0447f39a613ff13d95dbd4fb5a235cbae9028df840784fd015fd",
+      "sha256": "c35926f202090f4b4cade88898da424fbbee13e24ea346c3dde8d2c0367dff05",
+      "width": 340,
+      "height": 245,
+      "frames": 17,
+      "actions": [
+        "#plusView",
+        460,
+        "#plusView",
+        460,
+        "#homeView",
+        580
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 185,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "c63df1aeafe96a939bc2e358dd15a93b5e063e3928590cd3f47c56bd4be3f96a"
     },
     "6611": {
       "id": "lilt.animation.busy-result",

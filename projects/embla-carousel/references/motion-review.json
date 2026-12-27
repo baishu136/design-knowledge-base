@@ -1,0 +1,133 @@
+{
+  "project": "embla-carousel",
+  "version": {
+    "date": "2026-12-28",
+    "branch": "master",
+    "commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+    "commit_date": "2026-12-25T09:54:40+01:00",
+    "baseline": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+    "source_snapshot": null,
+    "verified_blobs": 3678,
+    "archive_sha256": null
+  },
+  "method": "按默认分支取浅克隆并运行 git fsck --full，固定 3678 个 Git blob。未安装依赖或执行上游项目。",
+  "animations": [
+    {
+      "code": "4701",
+      "id": "embla-carousel.animation.snap-seek",
+      "source_commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "added": false,
+      "files": [
+        {
+          "path": "packages/embla-carousel/src/components/EmblaCarousel.ts",
+          "source_sha256": "901874d71a18315e4653a68f7428eda3f5af063d4bfc83331b49ed45a15f491f",
+          "review_sha256": "901874d71a18315e4653a68f7428eda3f5af063d4bfc83331b49ed45a15f491f",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/EmblaCarousel.ts"
+        },
+        {
+          "path": "packages/embla-carousel/src/components/Options.ts",
+          "source_sha256": "e2754ff9b3bb0aaf670c70c3f760ebc20b34af5a0955c314e175755d3d7bb875",
+          "review_sha256": "e2754ff9b3bb0aaf670c70c3f760ebc20b34af5a0955c314e175755d3d7bb875",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/Options.ts"
+        },
+        {
+          "path": "packages/embla-carousel/src/components/ScrollBody.ts",
+          "source_sha256": "1c666b0714f91724c6dde677a766cc1133b1320ce8e9575e1863e8b6bf246387",
+          "review_sha256": "1c666b0714f91724c6dde677a766cc1133b1320ce8e9575e1863e8b6bf246387",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/ScrollBody.ts"
+        },
+        {
+          "path": "packages/embla-carousel/src/components/Animations.ts",
+          "source_sha256": "4274b910809898068841213e651cedd7ac56973a7eb6912d8b8153322841a498",
+          "review_sha256": "4274b910809898068841213e651cedd7ac56973a7eb6912d8b8153322841a498",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/Animations.ts"
+        },
+        {
+          "path": "packages/embla-carousel/src/components/Engine.ts",
+          "source_sha256": "134fbd7e48634c774462706dedb9124073123d9ea8fa07392d245e3786467513",
+          "review_sha256": "134fbd7e48634c774462706dedb9124073123d9ea8fa07392d245e3786467513",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/Engine.ts"
+        },
+        {
+          "path": "packages/embla-carousel/src/components/ScrollAnimator.ts",
+          "source_sha256": "cbf87e893510be00e8979b72101415b08325b6dec1de859126f7ce8435fb35d2",
+          "review_sha256": "cbf87e893510be00e8979b72101415b08325b6dec1de859126f7ce8435fb35d2",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/ScrollAnimator.ts"
+        },
+        {
+          "path": "packages/embla-carousel/src/components/DragHandler.ts",
+          "source_sha256": "b39d02ed98b284fe1e628f401604416c3fcae56b394a159a3db909b2bb363888",
+          "review_sha256": "b39d02ed98b284fe1e628f401604416c3fcae56b394a159a3db909b2bb363888",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/DragHandler.ts"
+        },
+        {
+          "path": "packages/embla-carousel/src/components/DragTracker.ts",
+          "source_sha256": "ff241a0e04f865b377c636a9ba7605ac909993be23877aaaef19d98a6ccbc683",
+          "review_sha256": "ff241a0e04f865b377c636a9ba7605ac909993be23877aaaef19d98a6ccbc683",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/DragTracker.ts"
+        },
+        {
+          "path": "packages/embla-carousel/src/components/utils.ts",
+          "source_sha256": "4d8b9ca2d1abc6dab578139530dc3f7df93fac7407c0e7cfecf0ec3a5cdf42ee",
+          "review_sha256": "4d8b9ca2d1abc6dab578139530dc3f7df93fac7407c0e7cfecf0ec3a5cdf42ee",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/utils.ts"
+        }
+      ],
+      "review": "整条轨道带速度向新吸附点靠拢，尾段逐渐停稳。"
+    },
+    {
+      "code": "4702",
+      "id": "embla-carousel.animation.edge-return",
+      "source_commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "added": false,
+      "files": [
+        {
+          "path": "packages/embla-carousel/src/components/ScrollBounds.ts",
+          "source_sha256": "366d2e30e30ec159bfba468a84837d2dcbbfa4f350dcd51535c623c778eb4f48",
+          "review_sha256": "366d2e30e30ec159bfba468a84837d2dcbbfa4f350dcd51535c623c778eb4f48",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/ScrollBounds.ts"
+        },
+        {
+          "path": "packages/embla-carousel/src/components/DragHandler.ts",
+          "source_sha256": "b39d02ed98b284fe1e628f401604416c3fcae56b394a159a3db909b2bb363888",
+          "review_sha256": "b39d02ed98b284fe1e628f401604416c3fcae56b394a159a3db909b2bb363888",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/DragHandler.ts"
+        },
+        {
+          "path": "packages/embla-carousel/src/components/ScrollBody.ts",
+          "source_sha256": "1c666b0714f91724c6dde677a766cc1133b1320ce8e9575e1863e8b6bf246387",
+          "review_sha256": "1c666b0714f91724c6dde677a766cc1133b1320ce8e9575e1863e8b6bf246387",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/ScrollBody.ts"
+        },
+        {
+          "path": "packages/embla-carousel/src/components/Engine.ts",
+          "source_sha256": "134fbd7e48634c774462706dedb9124073123d9ea8fa07392d245e3786467513",
+          "review_sha256": "134fbd7e48634c774462706dedb9124073123d9ea8fa07392d245e3786467513",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/Engine.ts"
+        },
+        {
+          "path": "packages/embla-carousel/src/components/ScrollAnimator.ts",
+          "source_sha256": "cbf87e893510be00e8979b72101415b08325b6dec1de859126f7ce8435fb35d2",
+          "review_sha256": "cbf87e893510be00e8979b72101415b08325b6dec1de859126f7ce8435fb35d2",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/ScrollAnimator.ts"
+        }
+      ],
+      "review": "继续外拉时增量被削弱，释放后恢复有效位置。"
+    }
+  ],
+  "candidates": []
+}

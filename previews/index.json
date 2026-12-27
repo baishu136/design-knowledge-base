@@ -1313,6 +1313,29 @@
       "aliases": []
     },
     {
+      "code": "4201",
+      "id": "embla-carousel.component.snap-rail",
+      "project": "embla-carousel",
+      "brand": "Embla Carousel",
+      "type": "component",
+      "name": "吸附式轮播轨道（4201）",
+      "hint": "向左拖动翻页，也可按方向键。首尾向外拉动，松开观察阻尼。",
+      "path": "projects/embla-carousel/components/snap-rail/examples/demo.html",
+      "doc": "projects/embla-carousel/components/snap-rail/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "导航与布局",
+      "summary": "有限页卡、轮播导航",
+      "license": "MIT",
+      "commit": "c543bb7d557d",
+      "gallery": true,
+      "canonical": "4201",
+      "aliases": [
+        "4701",
+        "4702"
+      ]
+    },
+    {
       "code": "4611",
       "id": "droiddeck.animation.button-press",
       "project": "droiddeck",
@@ -1619,6 +1642,54 @@
       "aliases": []
     },
     {
+      "code": "4701",
+      "id": "embla-carousel.animation.snap-seek",
+      "project": "embla-carousel",
+      "brand": "Embla Carousel",
+      "type": "animation",
+      "name": "固定步长吸附翻页（4701）",
+      "hint": "右移一页或快速向左拖动。观察选中状态和停稳的时间差。",
+      "path": "projects/embla-carousel/components/snap-rail/examples/demo.html",
+      "doc": "projects/embla-carousel/animations/snap-seek/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "导航与布局",
+      "gif": "embla-carousel/4701.gif",
+      "summary": "动态物理时长",
+      "license": "MIT",
+      "commit": "c543bb7d557d",
+      "gallery": false,
+      "canonical": "4201",
+      "aliases": [
+        "4201",
+        "4702"
+      ]
+    },
+    {
+      "code": "4702",
+      "id": "embla-carousel.animation.edge-return",
+      "project": "embla-carousel",
+      "brand": "Embla Carousel",
+      "type": "animation",
+      "name": "非循环边缘阻尼回拉（4702）",
+      "hint": "拖动首尾页越过边界，或点击外拉，观察阻尼和回拉。",
+      "path": "projects/embla-carousel/components/snap-rail/examples/demo.html",
+      "doc": "projects/embla-carousel/animations/edge-return/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "导航与布局",
+      "gif": "embla-carousel/4702.gif",
+      "summary": "动态物理时长",
+      "license": "MIT",
+      "commit": "c543bb7d557d",
+      "gallery": false,
+      "canonical": "4201",
+      "aliases": [
+        "4201",
+        "4701"
+      ]
+    },
+    {
       "code": "5101",
       "id": "smooth-option-switcher.component.billing-menu",
       "project": "smooth-option-switcher",
@@ -1666,6 +1737,29 @@
         "5611",
         "5612",
         "5613"
+      ]
+    },
+    {
+      "code": "5201",
+      "id": "panzoom.component.zoom-viewport",
+      "project": "panzoom",
+      "brand": "Panzoom",
+      "type": "component",
+      "name": "焦点缩放视窗（5201）",
+      "hint": "在图内滚轮缩放或拖动平移。定点放大时观察橙色圆心，点击复位还原。",
+      "path": "projects/panzoom/components/zoom-viewport/examples/demo.html",
+      "doc": "projects/panzoom/components/zoom-viewport/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "导航与布局",
+      "summary": "图纸、地图、图片细节查看",
+      "license": "MIT",
+      "commit": "1c8de6bc5d64",
+      "gallery": true,
+      "canonical": "5201",
+      "aliases": [
+        "5701",
+        "5702"
       ]
     },
     {
@@ -1744,6 +1838,54 @@
         "5101",
         "5611",
         "5612"
+      ]
+    },
+    {
+      "code": "5701",
+      "id": "panzoom.animation.focal-zoom",
+      "project": "panzoom",
+      "brand": "Panzoom",
+      "type": "animation",
+      "name": "指针锚定滚轮缩放（5701）",
+      "hint": "将鼠标放在图中圆点上滚动，或点定点放大。观察锚点位置。",
+      "path": "projects/panzoom/components/zoom-viewport/examples/demo.html",
+      "doc": "projects/panzoom/animations/focal-zoom/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "导航与布局",
+      "gif": "panzoom/5701.gif",
+      "summary": "0 ms",
+      "license": "MIT",
+      "commit": "1c8de6bc5d64",
+      "gallery": false,
+      "canonical": "5201",
+      "aliases": [
+        "5201",
+        "5702"
+      ]
+    },
+    {
+      "code": "5702",
+      "id": "panzoom.animation.step-reset",
+      "project": "panzoom",
+      "brand": "Panzoom",
+      "type": "animation",
+      "name": "指数步进与居中复位（5702）",
+      "hint": "放大后拖动画面，点击复位同时恢复倍率和位置。",
+      "path": "projects/panzoom/components/zoom-viewport/examples/demo.html",
+      "doc": "projects/panzoom/animations/step-reset/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "导航与布局",
+      "gif": "panzoom/5702.gif",
+      "summary": "200 ms · ease-in-out",
+      "license": "MIT",
+      "commit": "1c8de6bc5d64",
+      "gallery": false,
+      "canonical": "5201",
+      "aliases": [
+        "5201",
+        "5701"
       ]
     },
     {

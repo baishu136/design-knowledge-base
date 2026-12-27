@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "id": "embla-carousel.animation.edge-return",
+  "name": "非循环边缘阻尼回拉",
+  "project": "embla-carousel",
+  "category": "gesture",
+  "effect": "继续外拉时增量被削弱，释放后恢复有效位置。",
+  "applicable": "有明确终点的图集",
+  "not_applicable": "无限循环或整页返回手势优先的容器",
+  "trigger": "关闭循环并向外拖动首尾页",
+  "start_state": {
+    "position": "目标和当前位置均越过同一侧边缘时的典型情形"
+  },
+  "end_state": {
+    "position": "最近合法边缘"
+  },
+  "timing": {
+    "formula": "随越界距离和速度收敛",
+    "duration_ms": null,
+    "delay_ms": null,
+    "easing": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "pull_pct": 10,
+    "tolerance_pct": 50,
+    "min_ratio": 0.1,
+    "max_ratio": 0.99,
+    "drag_divisor": 0.75,
+    "drag_friction": 0.3
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "position": "目标和当前位置均越过同一侧边缘时的典型情形"
+    },
+    "to": {
+      "position": "最近合法边缘"
+    }
+  },
+  "synchronization": "非循环下先检查当前位置和目标均越界。取边距除以半个视口，限制在 0.1 到 0.99。目标减去目标与当前位置之差乘该比率。分析：越远越难拉动，手势仍能继续。",
+  "interruption": "松手且目标差小于视口 10% 时把目标夹回边界，恢复分母 25 与基础摩擦。新按压重获控制。",
+  "gesture": "移动中分母 0.75、摩擦 0.3。示例的拉动按钮模拟一次外拖输入，实际拖动也可操作。",
+  "accessibility": "未在所查求解路径发现自动减少动态分支。goTo 支持 instant。示例在减少动态时直接定位，并提供方向键与按钮。",
+  "dependencies": [
+    "TypeScript",
+    "DOM",
+    "requestAnimationFrame"
+  ],
+  "sources": [
+    {
+      "path": "packages/embla-carousel/src/components/ScrollBounds.ts",
+      "symbol": "ScrollBounds.const pullBackThreshold",
+      "line": 21,
+      "commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "sha256": "366d2e30e30ec159bfba468a84837d2dcbbfa4f350dcd51535c623c778eb4f48",
+      "url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/ScrollBounds.ts#L21"
+    },
+    {
+      "path": "packages/embla-carousel/src/components/DragHandler.ts",
+      "symbol": "DragHandler.function move(",
+      "line": 161,
+      "commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "sha256": "b39d02ed98b284fe1e628f401604416c3fcae56b394a159a3db909b2bb363888",
+      "url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/DragHandler.ts#L161"
+    },
+    {
+      "path": "packages/embla-carousel/src/components/DragHandler.ts",
+      "symbol": "DragHandler.function up(",
+      "line": 190,
+      "commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "sha256": "b39d02ed98b284fe1e628f401604416c3fcae56b394a159a3db909b2bb363888",
+      "url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/DragHandler.ts#L190"
+    },
+    {
+      "path": "packages/embla-carousel/src/components/ScrollBody.ts",
+      "symbol": "ScrollBody.function seek(",
+      "line": 31,
+      "commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "sha256": "1c666b0714f91724c6dde677a766cc1133b1320ce8e9575e1863e8b6bf246387",
+      "url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/ScrollBody.ts#L31"
+    },
+    {
+      "path": "packages/embla-carousel/src/components/Engine.ts",
+      "symbol": "Engine.const friction =",
+      "line": 166,
+      "commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "sha256": "134fbd7e48634c774462706dedb9124073123d9ea8fa07392d245e3786467513",
+      "url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/Engine.ts#L166"
+    },
+    {
+      "path": "packages/embla-carousel/src/components/ScrollAnimator.ts",
+      "symbol": "ScrollAnimator.function render(",
+      "line": 24,
+      "commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "sha256": "cbf87e893510be00e8979b72101415b08325b6dec1de859126f7ce8435fb35d2",
+      "url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/ScrollAnimator.ts#L24"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "用缓存的边界做标量运算。resize 需更新尺寸，避免在每次 pointermove 反复量布局。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "4702",
+  "display_name": "非循环边缘阻尼回拉（4702）",
+  "example_paths": [
+    "projects/embla-carousel/components/snap-rail/examples/demo.html"
+  ],
+  "related_resources": [
+    "embla-carousel.component.snap-rail",
+    "embla-carousel.example.component-snap-rail"
+  ],
+  "preview_path": "projects/embla-carousel/components/snap-rail/examples/demo.html"
+}

@@ -10,6 +10,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 STUDIES = {}
 BRANDS = {
+    'embla-carousel':'Embla Carousel','panzoom':'Panzoom',
     'sonner':'Sonner','number-flow':'Number Flow','auto-animate':'AutoAnimate',
     'lilt': 'Lilt',
     'cherry-studio-app': 'Cherry Studio Mobile',
@@ -46,6 +47,8 @@ register('cyime', cyime)
 register('token-monitor', token_monitor)
 from .web import install
 install(STUDIES)
+from .gestures import install as install_gestures
+install_gestures(STUDIES)
 
 
 def render(template, data):

@@ -1,8 +1,8 @@
 {
   "browser": "156.0.8078.4",
   "probe_sha256": "78b0dbc51eb29c67876d9c35e226a3d8f9a0fc9c929206d7ac3c2d2aa8f2bfce",
-  "guide_sha256": "201c6bebee1aba5a2b1978224884a9a5044292f4c932925b4bcea57845435198",
-  "index_sha256": "5cfac5c61b736174c761d2831857a34138c93ff15168404a7ab4a79dad540f48",
+  "guide_sha256": "0320efcce9d82b02727e2a0f260458cd5484fc8e3b125f275108adeda00ae85f",
+  "index_sha256": "176f86d287bba8cc47ad66f41ee97aafac65f60abc8da6f06ccf586cc7ded60e",
   "scope": "Project and resource links, code lookup, offline page loading. Dedicated motion cases on desktop and 320px reduced initial layout. Shared component interactions recorded separately.",
   "checks": {
     "cherry-studio-app.component.bottom-sheet": {
@@ -523,6 +523,27 @@
       "scope": "胶囊坍缩与二次贝塞尔拉伸飞点交接",
       "passed": true
     },
+    "embla-carousel.component.snap-rail": {
+      "code": "4201",
+      "path": "projects/embla-carousel/components/snap-rail/examples/demo.html",
+      "sha256": "de71ec9192633a47ebed2a565e13174d47b4d684792e58a05b3cf23647ef3594",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "embla-carousel.animation.snap-seek": {
+      "code": "4701",
+      "path": "projects/embla-carousel/components/snap-rail/examples/demo.html",
+      "sha256": "de71ec9192633a47ebed2a565e13174d47b4d684792e58a05b3cf23647ef3594",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "embla-carousel.animation.edge-return": {
+      "code": "4702",
+      "path": "projects/embla-carousel/components/snap-rail/examples/demo.html",
+      "sha256": "de71ec9192633a47ebed2a565e13174d47b4d684792e58a05b3cf23647ef3594",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
     "smooth-option-switcher.component.billing-menu": {
       "code": "5101",
       "path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
@@ -555,6 +576,27 @@
       "code": "5613",
       "path": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
       "sha256": "43c6a03662ca16dc342d888fddce3df70b87a11860727561ba6787760da2704a",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "panzoom.component.zoom-viewport": {
+      "code": "5201",
+      "path": "projects/panzoom/components/zoom-viewport/examples/demo.html",
+      "sha256": "15a3523a2a0d0447f39a613ff13d95dbd4fb5a235cbae9028df840784fd015fd",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "panzoom.animation.focal-zoom": {
+      "code": "5701",
+      "path": "projects/panzoom/components/zoom-viewport/examples/demo.html",
+      "sha256": "15a3523a2a0d0447f39a613ff13d95dbd4fb5a235cbae9028df840784fd015fd",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "panzoom.animation.step-reset": {
+      "code": "5702",
+      "path": "projects/panzoom/components/zoom-viewport/examples/demo.html",
+      "sha256": "15a3523a2a0d0447f39a613ff13d95dbd4fb5a235cbae9028df840784fd015fd",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
@@ -1422,7 +1464,7 @@
   },
   "pages_routes": {
     "mode": "Offline Playwright route fixture for GitHub Pages project subpath",
-    "codes": 202,
+    "codes": 208,
     "interactions": [
       "4615",
       "6613",

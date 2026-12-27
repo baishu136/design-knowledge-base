@@ -3,24 +3,24 @@ import json, re
 from build import project, animation, component, doc, token, source, dump, text_file
 
 DATE='2026-12-27'
-def create(repo,sha,date,count,title,version,owner,stack,description,paths,branch='main'):
+def create(repo,sha,date,count,title,version,owner,stack,description,paths,branch='main',*,license_file='LICENSE.md',version_file='package.json',analysis_date=DATE):
     pid=repo.split('/')[1]
     root='source-repositories/'+pid
     url='https://github.com/'+repo
     p=project(pid,root,url,sha,version,['Web'],stack,description,paths)
-    license_file='LICENSE' if pid=='auto-animate' else 'LICENSE.md'
-    version_file='packages/number-flow/package.json' if pid=='number-flow' else 'package.json'
+    if pid=='auto-animate':license_file='LICENSE'
+    if pid=='number-flow':version_file='packages/number-flow/package.json'
     assert json.loads(text_file(p['root'],version_file))['version']==version
     assert owner in text_file(p['root'],license_file)
     notes=f'按默认分支取浅克隆并运行 git fsck --full，固定 {count} 个 Git blob。未安装依赖或执行上游项目。'
-    p.update(license='MIT',analysis_date=DATE,license_file=license_file,omit_source_text=True,
+    p.update(license='MIT',analysis_date=analysis_date,license_file=license_file,omit_source_text=True,
         legal=f'{owner}。根目录 {license_file} 采用 MIT。复制或分发原实现的重要部分须保留版权与许可全文。未打包上游依赖、演示媒体和品牌资产。示例为独立 Web 重写。',
         metadata=dict(name=title,branch=branch,version_source=version_file,priority_modules=paths['ui']),
         initial_review=dict(branch=branch,commit=sha,commit_date=date,verified_blobs=count,notes=notes),
         scan_extensions=['.ts','.tsx','.vue','.svelte','.js','.jsx','.mjs','.css','.html','.md','.mdx'],
         extra_patterns={'web-motion':r'\.animate\(|KeyframeEffect|MutationObserver|requestAnimationFrame|transform:|[sS]wipe|[tT]iming|[pP]resence|[sS]pin|[tT]rend|opacity:|getBoundingClientRect'},
         animation_footer='独立 HTML 覆盖本条关键轨道，参数差异见示例说明。')
-    dump('projects/'+pid+'/references/acquisition.json',dict(repository=url,commit=sha,commit_date=date,branch=branch,project=pid,license='MIT',date=DATE,notes=notes))
+    dump('projects/'+pid+'/references/acquisition.json',dict(repository=url,commit=sha,commit_date=date,branch=branch,project=pid,license='MIT',date=analysis_date,notes=notes))
     return p
 
 def describe(p,refs,values,overview,colors,typography,layout,material,icons,architecture,interactions):

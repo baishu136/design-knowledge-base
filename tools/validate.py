@@ -594,7 +594,19 @@ for slug in ['retain-position','delayed-add','pinned-remove']:
     bind('auto-animate',slug,'src/index.ts',[(r'duration: (\d+), easing: "ease-in-out"','timing.duration_ms',1.5 if slug=='delayed-add' else 1)])
 bind('auto-animate','delayed-add','src/index.ts',[(r'duration \* ([\d.]+)','properties.duration_factor'),(r'offset: ([\d.]+)','properties.hold_offset')])
 bind('auto-animate','pinned-remove','src/index.ts',[(r'zIndex: "(\d+)"','properties.z_index')])
-for pid in ('uiverse-galaxy','ui-moments','ghost-downloader-3','cyime','token-monitor','sonner','number-flow','auto-animate'):
+embla='packages/embla-carousel/src/components/'
+bind('embla-carousel','snap-seek',embla+'Options.ts',[(r'duration: (\d+),','properties.divisor')])
+bind('embla-carousel','snap-seek',embla+'Engine.ts',[(r'const friction = ([\d.]+)','properties.friction')])
+bind('embla-carousel','snap-seek',embla+'Animations.ts',[(r'fixedTimeStep = 1000 / (\d+)','properties.hz')])
+bind('embla-carousel','snap-seek',embla+'ScrollBody.ts',[(r'mathAbs\(displacement\) < ([\d.]+)','properties.epsilon_px')])
+bind('embla-carousel','snap-seek',embla+'DragHandler.ts',[(r'snapForceBoost = { mouse: (\d+)','properties.mouse_boost'),(r'snapForceBoost = { mouse: \d+, touch: (\d+)','properties.touch_boost')])
+bind('embla-carousel','edge-return',embla+'ScrollBounds.ts',[(r'pullBackThreshold = percentOfView.measure\((\d+)','properties.pull_pct'),(r'edgeOffsetTolerance = percentOfView.measure\((\d+)','properties.tolerance_pct'),(r'frictionLimit = Limit\(([\d.]+)','properties.min_ratio'),(r'frictionLimit = Limit\([\d.]+, ([\d.]+)','properties.max_ratio')])
+bind('embla-carousel','edge-return',embla+'DragHandler.ts',[(r'useFriction\((0\.\d+)\)','properties.drag_friction'),(r'useDuration\((0\.\d+)\)','properties.drag_divisor')])
+for slug in ['focal-zoom','step-reset']:
+    bind('panzoom',slug,'src/panzoom.ts',[(r'step: ([\d.]+),','properties.step')])
+bind('panzoom','focal-zoom','src/panzoom.ts',[(r'wheel \* opts.step\) / (\d+)','properties.divisor'),(r'minScale: ([\d.]+),','properties.min_scale'),(r'maxScale: ([\d.]+),','properties.max_scale')])
+bind('panzoom','step-reset','src/panzoom.ts',[(r'duration: (\d+),','timing.duration_ms'),(r'startScale: (\d+),','properties.initial_scale'),(r'startX: (\d+),','properties.start_x'),(r'startY: (\d+),','properties.start_y')])
+for pid in ('uiverse-galaxy','ui-moments','ghost-downloader-3','cyime','token-monitor','sonner','number-flow','auto-animate','embla-carousel','panzoom'):
     check(load(ROOT/f'projects/{pid}/references/acquisition.json')['commit']==manifests[pid]['commit'],f'{pid} acquisition differs')
     for f in ROOT.glob(f'projects/{pid}/animations/*/spec.json'):
         check(any(b[:2]==(pid,f.parent.name) for b in bindings),f'Unbound {pid} animation '+f.parent.name)
@@ -717,13 +729,18 @@ for row in preview:
         verify_digest(ROOT/path,clip['source_sha256'])
         verify_digest(ROOT/gif,clip['sha256'])
         recorder=ROOT/'tools/record-motion.cjs'
-        # Preserve existing captures only if removing the three new timeline rows
-        # reconstructs the exact recorder from b8f3b34, byte for byte.
-        if clip['recorder_sha256']=='690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1':
-            previous=re.sub(rb'(?m)^  (?:1701|2701|3701):.*\n',b'',recorder.read_bytes())
-            check(pid not in ('sonner','number-flow','auto-animate') and hashlib.sha256(previous).hexdigest()==clip['recorder_sha256'],'Previous recorder differs '+key)
-        else:
-            verify_digest(recorder,clip['recorder_sha256'])
+        # Reconstruct immutable older recorder versions by removing only later
+        # timeline additions. Any other byte change requires a new capture.
+        version=recorder.read_bytes()
+        excluded=set()
+        for digest,pattern,owners in (
+            ('7cbee700f7768d8006a777024d66bffdaed91e00f3171643d15a7aa5797b4320',rb'(?m)^  (?:4701|5701):.*\n',{'embla-carousel','panzoom'}),
+            ('690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1',rb'(?m)^  (?:1701|2701|3701):.*\n',{'sonner','number-flow','auto-animate'})):
+            if hashlib.sha256(version).hexdigest()==clip['recorder_sha256']:break
+            excluded.update(owners)
+            version=re.sub(pattern,b'',version)
+            check(hashlib.sha256(version).hexdigest()==digest,'Historical recorder differs '+key)
+        check(pid not in excluded and hashlib.sha256(version).hexdigest()==clip['recorder_sha256'],'Recorder differs '+key)
         check(f']({code}.gif)]({url})' in md and f'](../../../../{gif})]({url})' in article,'Missing embedded capture '+key)
         check((ROOT/gif).read_bytes()[:6] in (b'GIF89a',b'GIF87a'),'Bad GIF '+key)
     test=captures['checks'][key]

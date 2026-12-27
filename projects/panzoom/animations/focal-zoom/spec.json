@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0",
+  "id": "panzoom.animation.focal-zoom",
+  "name": "指针锚定滚轮缩放",
+  "project": "panzoom",
+  "category": "gesture",
+  "effect": "放大或缩小，同时修正平移，使指针所指内容尽量保持静止。",
+  "applicable": "精确查看局部细节",
+  "not_applicable": "完全由浏览器原生滚动接管的页面",
+  "trigger": "指针位于视口内并触发绑定的滚轮事件",
+  "start_state": {
+    "scale": "s",
+    "pan": "p"
+  },
+  "end_state": {
+    "scale": "t",
+    "pan": "p + q × (1/t − 1/s)"
+  },
+  "timing": {
+    "duration_ms": 0,
+    "mode": "animate:false，帧提交时间不固定",
+    "delay_ms": null,
+    "easing": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "step": 0.3,
+    "divisor": 3,
+    "min_scale": 0.125,
+    "max_scale": 4,
+    "html_origin": "50% 50%",
+    "svg_origin": "0 0"
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "scale": "s",
+      "pan": "p"
+    },
+    "to": {
+      "scale": "t",
+      "pan": "p + q × (1/t − 1/s)"
+    }
+  },
+  "synchronization": "普通 HTML 且无额外边界时，q 表示相对于变换中心的指针向量。目标倍率 t = clamp(s × exp(±step/3))。要求 q/s − p 前后相等，即得新平移。scale 写在 translate 前。分析：消除连续追踪同一点时的漂移。",
+  "interruption": "每次按当前状态继续计算，滚轮明确禁用过渡。触达上下限时优先约束倍率。启用 contain 后边界可能限制焦点保持。",
+  "gesture": "deltaY 为零时可以 deltaX 补充。原库还支持多指，示例只实现滚轮和单指平移。",
+  "accessibility": "所查路径未发现系统减少动态判断。按钮和 reset 可传 animate:false。示例提供按钮替代、倍率读数和减少动态分支。",
+  "dependencies": [
+    "TypeScript",
+    "DOM",
+    "CSS transforms",
+    "Pointer Events"
+  ],
+  "sources": [
+    {
+      "path": "src/panzoom.ts",
+      "symbol": "zoomWithWheel",
+      "line": 407,
+      "commit": "1c8de6bc5d644419f22319243cb013aa2dda9ef7",
+      "sha256": "1282adfaf2f27a2f489be89cb475071b01bbcea23256dc50caf0afa4beccccaf",
+      "url": "https://github.com/timmywil/panzoom/blob/1c8de6bc5d644419f22319243cb013aa2dda9ef7/src/panzoom.ts#L407"
+    },
+    {
+      "path": "src/panzoom.ts",
+      "symbol": "zoomToPoint",
+      "line": 347,
+      "commit": "1c8de6bc5d644419f22319243cb013aa2dda9ef7",
+      "sha256": "1282adfaf2f27a2f489be89cb475071b01bbcea23256dc50caf0afa4beccccaf",
+      "url": "https://github.com/timmywil/panzoom/blob/1c8de6bc5d644419f22319243cb013aa2dda9ef7/src/panzoom.ts#L347"
+    },
+    {
+      "path": "src/panzoom.ts",
+      "symbol": "zoom",
+      "line": 305,
+      "commit": "1c8de6bc5d644419f22319243cb013aa2dda9ef7",
+      "sha256": "1282adfaf2f27a2f489be89cb475071b01bbcea23256dc50caf0afa4beccccaf",
+      "url": "https://github.com/timmywil/panzoom/blob/1c8de6bc5d644419f22319243cb013aa2dda9ef7/src/panzoom.ts#L305"
+    },
+    {
+      "path": "src/panzoom.ts",
+      "symbol": "origin",
+      "line": 95,
+      "commit": "1c8de6bc5d644419f22319243cb013aa2dda9ef7",
+      "sha256": "1282adfaf2f27a2f489be89cb475071b01bbcea23256dc50caf0afa4beccccaf",
+      "url": "https://github.com/timmywil/panzoom/blob/1c8de6bc5d644419f22319243cb013aa2dda9ef7/src/panzoom.ts#L95"
+    },
+    {
+      "path": "src/panzoom.ts",
+      "symbol": "defaultOptions",
+      "line": 30,
+      "commit": "1c8de6bc5d644419f22319243cb013aa2dda9ef7",
+      "sha256": "1282adfaf2f27a2f489be89cb475071b01bbcea23256dc50caf0afa4beccccaf",
+      "url": "https://github.com/timmywil/panzoom/blob/1c8de6bc5d644419f22319243cb013aa2dda9ef7/src/panzoom.ts#L30"
+    },
+    {
+      "path": "src/css.ts",
+      "symbol": "setTransform",
+      "line": 97,
+      "commit": "1c8de6bc5d644419f22319243cb013aa2dda9ef7",
+      "sha256": "ba7e631f35bd72e2b23e89dbea1cdc49cd2dd7c38bd9084cdb36f5457092bc0c",
+      "url": "https://github.com/timmywil/panzoom/blob/1c8de6bc5d644419f22319243cb013aa2dda9ef7/src/css.ts#L97"
+    },
+    {
+      "path": "src/panzoom.ts",
+      "symbol": "setTransformWithEvent",
+      "line": 149,
+      "commit": "1c8de6bc5d644419f22319243cb013aa2dda9ef7",
+      "sha256": "1282adfaf2f27a2f489be89cb475071b01bbcea23256dc50caf0afa4beccccaf",
+      "url": "https://github.com/timmywil/panzoom/blob/1c8de6bc5d644419f22319243cb013aa2dda9ef7/src/panzoom.ts#L149"
+    },
+    {
+      "path": "src/panzoom.ts",
+      "symbol": "constrainScale",
+      "line": 257,
+      "commit": "1c8de6bc5d644419f22319243cb013aa2dda9ef7",
+      "sha256": "1282adfaf2f27a2f489be89cb475071b01bbcea23256dc50caf0afa4beccccaf",
+      "url": "https://github.com/timmywil/panzoom/blob/1c8de6bc5d644419f22319243cb013aa2dda9ef7/src/panzoom.ts#L257"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "焦点计算读取几何。宿主若在同一轮反复改布局可能强制同步测量。大图放大需评估纹理与清晰度。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "5701",
+  "display_name": "指针锚定滚轮缩放（5701）",
+  "example_paths": [
+    "projects/panzoom/components/zoom-viewport/examples/demo.html"
+  ],
+  "related_resources": [
+    "panzoom.component.zoom-viewport",
+    "panzoom.example.component-zoom-viewport"
+  ],
+  "preview_path": "projects/panzoom/components/zoom-viewport/examples/demo.html"
+}

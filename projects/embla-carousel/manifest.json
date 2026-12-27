@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "id": "embla-carousel",
+  "name": "Embla Carousel",
+  "description": "无预设皮肤的轮播引擎。固定步长模拟与绘制插值分离，提供吸附导航与边缘回拉。分析的是 v9 候选版。",
+  "repository": "https://github.com/davidjerleke/embla-carousel",
+  "branch": "master",
+  "commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+  "version": "9.0.0-rc04",
+  "analysis_date": "2026-12-28",
+  "platforms": [
+    "Web"
+  ],
+  "stack": [
+    "TypeScript",
+    "DOM",
+    "requestAnimationFrame"
+  ],
+  "source_directories": {
+    "ui": [
+      "packages/embla-carousel/src/components/EmblaCarousel.ts",
+      "packages/embla-carousel/src/components/SlideFocus.ts"
+    ],
+    "motion": [
+      "packages/embla-carousel/src/components/"
+    ],
+    "theme": []
+  },
+  "source_snapshot": "source-repositories/embla-carousel",
+  "license": "MIT",
+  "coverage": {
+    "status": "core-system-and-selected-high-value-resources",
+    "scanned_text_files": 2730,
+    "discovery_hits": 3420,
+    "components": 1,
+    "animations": 2,
+    "original_app_runtime": false
+  },
+  "design_features": "无预设皮肤的轮播引擎。固定步长模拟与绘制插值分离，提供吸附导航与边缘回拉。分析的是 v9 候选版。",
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "not_portable": [
+    "业务状态容器、私有模块路径与平台导航不能整体复制",
+    "第三方组件的未追溯默认动效不能当作项目 Token"
+  ],
+  "backlog": "BACKLOG.md",
+  "version_source": "packages/embla-carousel/package.json",
+  "priority_modules": [
+    "packages/embla-carousel/src/components/EmblaCarousel.ts",
+    "packages/embla-carousel/src/components/SlideFocus.ts"
+  ],
+  "motion_review": {
+    "date": "2026-12-28",
+    "branch": "master",
+    "commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+    "commit_date": "2026-12-25T09:54:40+01:00",
+    "baseline": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+    "source_snapshot": null,
+    "verified_blobs": 3678,
+    "archive_sha256": null
+  }
+}

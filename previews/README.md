@@ -1,8 +1,8 @@
 # 预览引导清单
 
-**[打开 Uiverse 风格交互工作台](https://baishu136.github.io/design-knowledge-base/)** · 画廊精选展示 **110** 组唯一高价值交互演示（已合并去重 53 项同源条目，并过滤 39 项简单静态控件；全部 **202** 个永久四位代号仍可通过 `#代号` 或搜索直达）。
+**[打开 Uiverse 风格交互工作台](https://baishu136.github.io/design-knowledge-base/)** · 画廊精选展示 **112** 组唯一高价值交互演示（已合并去重 57 项同源条目，并过滤 39 项简单静态控件；全部 **208** 个永久四位代号仍可通过 `#代号` 或搜索直达）。
 
-[下载仓库 ZIP](https://github.com/baishu136/design-knowledge-base/archive/refs/heads/main.zip) 并解压后，双击 [离线预览](index.html) 即可离线体验全部 110 组精选交互演示；Windows/macOS/Linux 本地还可通过 PyQt6 启动 [Ghost Downloader 3 原生桌面动效程序](../projects/ghost-downloader-3/native-demos/README.md)。
+[下载仓库 ZIP](https://github.com/baishu136/design-knowledge-base/archive/refs/heads/main.zip) 并解压后，双击 [离线预览](index.html) 即可离线体验全部 112 组精选交互演示；Windows/macOS/Linux 本地还可通过 PyQt6 启动 [Ghost Downloader 3 原生桌面动效程序](../projects/ghost-downloader-3/native-demos/README.md)。
 
 已知代号时可在下表找到对应项目，或在 Skill 中执行 `python scripts/kb.py resolve 4615`。另见[代号映射](codes.json)、[完整清单](index.json)和[仓库首页](../README.md)。
 
@@ -22,3 +22,5 @@
 | [Sonner](sonner/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#sonner) | 1201–1201 | 1701–1702 | 3 |
 | [Number Flow](number-flow/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#number-flow) | 2201–2201 | 2701–2702 | 3 |
 | [AutoAnimate](auto-animate/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#auto-animate) | 3201–3201 | 3701–3703 | 4 |
+| [Embla Carousel](embla-carousel/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#embla-carousel) | 4201–4201 | 4701–4702 | 3 |
+| [Panzoom](panzoom/README.md) | [打开](https://baishu136.github.io/design-knowledge-base/previews/#panzoom) | 5201–5201 | 5701–5702 | 3 |

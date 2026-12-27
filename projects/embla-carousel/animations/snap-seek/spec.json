@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0",
+  "id": "embla-carousel.animation.snap-seek",
+  "name": "固定步长吸附翻页",
+  "project": "embla-carousel",
+  "category": "navigation",
+  "effect": "整条轨道带速度向新吸附点靠拢，尾段逐渐停稳。",
+  "applicable": "有限页面导航",
+  "not_applicable": "要求严格固定时间完成的转场",
+  "trigger": "调用 goToNext 或释放有效滑动",
+  "start_state": {
+    "x": "当前轨道位置",
+    "v": "当前速度"
+  },
+  "end_state": {
+    "x": "目标吸附点",
+    "v": "停稳后停止帧循环"
+  },
+  "timing": {
+    "formula": "离散积分，无固定总时长",
+    "duration_ms": null,
+    "delay_ms": null,
+    "easing": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "divisor": 25,
+    "friction": 0.68,
+    "hz": 60,
+    "epsilon_px": 0.001,
+    "mouse_boost": 300,
+    "touch_boost": 400
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "x": "当前轨道位置",
+      "v": "当前速度"
+    },
+    "to": {
+      "x": "目标吸附点",
+      "v": "停稳后停止帧循环"
+    }
+  },
+  "synchronization": "程序翻页每 1/60s 更新 v = (v + (目标−位置)/25) × 0.68，再累加到位置。显示位置在前后两步间插值。目标距显示位置小于 0.001px 且无按压和越界时可停稳。分析：独立步频减少刷新率改变对节奏的影响。",
+  "interruption": "重复导航改写目标。instant 直接重置位置与速度。手势释放时原库按原始力与实际吸附距离的差异调整分母和摩擦。",
+  "gesture": "速度超过 0.1px/ms 且采样未过期才形成甩动。默认吸附模式鼠标乘 300、触摸乘 400，切页力阈值为视口 20% 限制在 50 至 225px。",
+  "accessibility": "未在所查求解路径发现自动减少动态分支。goTo 支持 instant。示例在减少动态时直接定位，并提供方向键与按钮。",
+  "dependencies": [
+    "TypeScript",
+    "DOM",
+    "requestAnimationFrame"
+  ],
+  "sources": [
+    {
+      "path": "packages/embla-carousel/src/components/EmblaCarousel.ts",
+      "symbol": "EmblaCarousel.function goTo(",
+      "line": 188,
+      "commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "sha256": "901874d71a18315e4653a68f7428eda3f5af063d4bfc83331b49ed45a15f491f",
+      "url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/EmblaCarousel.ts#L188"
+    },
+    {
+      "path": "packages/embla-carousel/src/components/Options.ts",
+      "symbol": "Options.export const defaultOptions",
+      "line": 45,
+      "commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "sha256": "e2754ff9b3bb0aaf670c70c3f760ebc20b34af5a0955c314e175755d3d7bb875",
+      "url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/Options.ts#L45"
+    },
+    {
+      "path": "packages/embla-carousel/src/components/ScrollBody.ts",
+      "symbol": "ScrollBody.function seek(",
+      "line": 31,
+      "commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "sha256": "1c666b0714f91724c6dde677a766cc1133b1320ce8e9575e1863e8b6bf246387",
+      "url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/ScrollBody.ts#L31"
+    },
+    {
+      "path": "packages/embla-carousel/src/components/ScrollBody.ts",
+      "symbol": "ScrollBody.function settled(",
+      "line": 58,
+      "commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "sha256": "1c666b0714f91724c6dde677a766cc1133b1320ce8e9575e1863e8b6bf246387",
+      "url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/ScrollBody.ts#L58"
+    },
+    {
+      "path": "packages/embla-carousel/src/components/Animations.ts",
+      "symbol": "Animations.const fixedTimeStep",
+      "line": 22,
+      "commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "sha256": "4274b910809898068841213e651cedd7ac56973a7eb6912d8b8153322841a498",
+      "url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/Animations.ts#L22"
+    },
+    {
+      "path": "packages/embla-carousel/src/components/Engine.ts",
+      "symbol": "Engine.const friction =",
+      "line": 166,
+      "commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "sha256": "134fbd7e48634c774462706dedb9124073123d9ea8fa07392d245e3786467513",
+      "url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/Engine.ts#L166"
+    },
+    {
+      "path": "packages/embla-carousel/src/components/ScrollAnimator.ts",
+      "symbol": "ScrollAnimator.function render(",
+      "line": 24,
+      "commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "sha256": "cbf87e893510be00e8979b72101415b08325b6dec1de859126f7ce8435fb35d2",
+      "url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/ScrollAnimator.ts#L24"
+    },
+    {
+      "path": "packages/embla-carousel/src/components/DragHandler.ts",
+      "symbol": "DragHandler.const goToNextThreshold",
+      "line": 53,
+      "commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "sha256": "b39d02ed98b284fe1e628f401604416c3fcae56b394a159a3db909b2bb363888",
+      "url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/DragHandler.ts#L53"
+    },
+    {
+      "path": "packages/embla-carousel/src/components/DragTracker.ts",
+      "symbol": "DragTracker.const logInterval",
+      "line": 16,
+      "commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "sha256": "ff241a0e04f865b377c636a9ba7605ac909993be23877aaaef19d98a6ccbc683",
+      "url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/DragTracker.ts#L16"
+    },
+    {
+      "path": "packages/embla-carousel/src/components/DragHandler.ts",
+      "symbol": "DragHandler.function up(",
+      "line": 190,
+      "commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "sha256": "b39d02ed98b284fe1e628f401604416c3fcae56b394a159a3db909b2bb363888",
+      "url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/DragHandler.ts#L190"
+    },
+    {
+      "path": "packages/embla-carousel/src/components/utils.ts",
+      "symbol": "utils.function factorAbs",
+      "line": 53,
+      "commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "sha256": "4d8b9ca2d1abc6dab578139530dc3f7df93fac7407c0e7cfecf0ec3a5cdf42ee",
+      "url": "https://github.com/davidjerleke/embla-carousel/blob/c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd/packages/embla-carousel/src/components/utils.ts#L53"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "平移通常不需逐帧重排。大量高分辨率页面可能增加纹理成本。后台恢复时避免补算过多历史步。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "4701",
+  "display_name": "固定步长吸附翻页（4701）",
+  "example_paths": [
+    "projects/embla-carousel/components/snap-rail/examples/demo.html"
+  ],
+  "related_resources": [
+    "embla-carousel.component.snap-rail",
+    "embla-carousel.example.component-snap-rail"
+  ],
+  "preview_path": "projects/embla-carousel/components/snap-rail/examples/demo.html"
+}

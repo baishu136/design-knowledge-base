@@ -1,5 +1,10 @@
 # 变更记录
 
+## 2026-12-28 — 手势导航
+
+- 新增 Embla Carousel 9.0.0-rc04 与 Panzoom 4.6.2，共 2 个组件、4 组动画、22 条参数。保留原有代号。
+- 提供吸附、回拉、滚轮焦点与缩放复位的独立演示和录制。[手势选型](shared/comparisons/gesture-navigation.md)说明坐标、节奏与迁移边界。
+
 ## 2026-12-28 — 三个 Web 动效库
 
 - 收录 Sonner、Number Flow 与 AutoAnimate，新增 3 个组件、7 组动画、30 个 Token，保留此前编号。

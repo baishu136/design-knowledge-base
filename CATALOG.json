@@ -57,6 +57,14 @@
     {
       "id": "auto-animate",
       "manifest_path": "projects/auto-animate/manifest.json"
+    },
+    {
+      "id": "embla-carousel",
+      "manifest_path": "projects/embla-carousel/manifest.json"
+    },
+    {
+      "id": "panzoom",
+      "manifest_path": "projects/panzoom/manifest.json"
     }
   ],
   "resources": [
@@ -8732,6 +8740,827 @@
       ]
     },
     {
+      "id": "embla-carousel.project",
+      "project": "embla-carousel",
+      "resource_type": "project",
+      "name": "embla-carousel",
+      "description": "无预设皮肤的轮播引擎。固定步长模拟与绘制插值分离，提供吸附导航与边缘回拉。分析的是 v9 候选版。",
+      "keywords": [
+        "embla",
+        "carousel",
+        "project",
+        "project",
+        "embla-carousel"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/embla-carousel/README.md",
+      "spec_path": "projects/embla-carousel/manifest.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/embla-carousel/README.md",
+        "projects/embla-carousel/manifest.json"
+      ]
+    },
+    {
+      "id": "embla-carousel.animation.edge-return",
+      "project": "embla-carousel",
+      "resource_type": "animation",
+      "name": "非循环边缘阻尼回拉（4702）",
+      "description": "继续外拉时增量被削弱，释放后恢复有效位置。",
+      "keywords": [
+        "非循环边缘阻尼回拉",
+        "gesture",
+        "embla",
+        "carousel",
+        "animation",
+        "edge",
+        "return",
+        "4702"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/embla-carousel/animations/edge-return/README.md",
+      "spec_path": "projects/embla-carousel/animations/edge-return/spec.json",
+      "example_paths": [
+        "projects/embla-carousel/components/snap-rail/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "embla-carousel.component.snap-rail",
+        "embla-carousel.example.component-snap-rail",
+        "embla-carousel.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/embla-carousel/animations/edge-return/implementation.md",
+        "projects/embla-carousel/animations/edge-return/README.md",
+        "projects/embla-carousel/animations/edge-return/source-reference.md",
+        "projects/embla-carousel/animations/edge-return/spec.json",
+        "previews/embla-carousel/4702.gif"
+      ],
+      "code": "4702",
+      "preview_path": "projects/embla-carousel/components/snap-rail/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#4702",
+      "source_commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "recording_path": "previews/embla-carousel/4702.gif"
+    },
+    {
+      "id": "embla-carousel.animation.snap-seek",
+      "project": "embla-carousel",
+      "resource_type": "animation",
+      "name": "固定步长吸附翻页（4701）",
+      "description": "整条轨道带速度向新吸附点靠拢，尾段逐渐停稳。",
+      "keywords": [
+        "固定步长吸附翻页",
+        "navigation",
+        "embla",
+        "carousel",
+        "animation",
+        "snap",
+        "seek",
+        "4701"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/embla-carousel/animations/snap-seek/README.md",
+      "spec_path": "projects/embla-carousel/animations/snap-seek/spec.json",
+      "example_paths": [
+        "projects/embla-carousel/components/snap-rail/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "embla-carousel.component.snap-rail",
+        "embla-carousel.example.component-snap-rail",
+        "embla-carousel.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/embla-carousel/animations/snap-seek/implementation.md",
+        "projects/embla-carousel/animations/snap-seek/README.md",
+        "projects/embla-carousel/animations/snap-seek/source-reference.md",
+        "projects/embla-carousel/animations/snap-seek/spec.json",
+        "previews/embla-carousel/4701.gif"
+      ],
+      "code": "4701",
+      "preview_path": "projects/embla-carousel/components/snap-rail/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#4701",
+      "source_commit": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "recording_path": "previews/embla-carousel/4701.gif"
+    },
+    {
+      "id": "embla-carousel.component.snap-rail",
+      "project": "embla-carousel",
+      "resource_type": "component",
+      "name": "吸附式轮播轨道（4201）",
+      "description": "有限页卡、轮播导航",
+      "keywords": [
+        "吸附式轮播轨道",
+        "component",
+        "embla",
+        "carousel",
+        "component",
+        "snap",
+        "rail",
+        "4201"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/embla-carousel/components/snap-rail/README.md",
+      "spec_path": "projects/embla-carousel/components/snap-rail/spec.json",
+      "example_paths": [
+        "projects/embla-carousel/components/snap-rail/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "embla-carousel.animation.snap-seek",
+        "embla-carousel.animation.edge-return",
+        "embla-carousel.example.component-snap-rail"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/embla-carousel/components/snap-rail/README.md",
+        "projects/embla-carousel/components/snap-rail/spec.json"
+      ],
+      "code": "4201",
+      "preview_path": "projects/embla-carousel/components/snap-rail/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#4201"
+    },
+    {
+      "id": "embla-carousel.example.component-snap-rail",
+      "project": "embla-carousel",
+      "resource_type": "example",
+      "name": "吸附式轮播轨道 · HTML 演示",
+      "description": "向左拖动翻页，也可按方向键。首尾向外拉动，松开观察阻尼。",
+      "keywords": [
+        "吸附式轮播轨道 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "embla-carousel.component.snap-rail"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/embla-carousel/components/snap-rail/README.md",
+      "spec_path": "projects/embla-carousel/components/snap-rail/examples/example.json",
+      "example_paths": [
+        "projects/embla-carousel/components/snap-rail/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "embla-carousel.component.snap-rail",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/embla-carousel/components/snap-rail/README.md",
+        "projects/embla-carousel/components/snap-rail/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。方向键、程序吸附、边缘越界与归零、鼠标拖动翻页"
+    },
+    {
+      "id": "embla-carousel.design-language.colors",
+      "project": "embla-carousel",
+      "resource_type": "design-language",
+      "name": "colors",
+      "description": "embla-carousel / design-language / colors",
+      "keywords": [
+        "embla",
+        "carousel",
+        "design",
+        "language",
+        "colors",
+        "design-language",
+        "colors"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/embla-carousel/design-language/colors.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/embla-carousel/design-language/colors.md"
+      ]
+    },
+    {
+      "id": "embla-carousel.design-language.icons",
+      "project": "embla-carousel",
+      "resource_type": "design-language",
+      "name": "icons",
+      "description": "embla-carousel / design-language / icons",
+      "keywords": [
+        "embla",
+        "carousel",
+        "design",
+        "language",
+        "icons",
+        "design-language",
+        "icons"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/embla-carousel/design-language/icons.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/embla-carousel/design-language/icons.md"
+      ]
+    },
+    {
+      "id": "embla-carousel.design-language.layout",
+      "project": "embla-carousel",
+      "resource_type": "design-language",
+      "name": "layout",
+      "description": "embla-carousel / design-language / layout",
+      "keywords": [
+        "embla",
+        "carousel",
+        "design",
+        "language",
+        "layout",
+        "design-language",
+        "layout"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/embla-carousel/design-language/layout.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/embla-carousel/design-language/layout.md"
+      ]
+    },
+    {
+      "id": "embla-carousel.design-language.materials",
+      "project": "embla-carousel",
+      "resource_type": "design-language",
+      "name": "materials",
+      "description": "embla-carousel / design-language / materials",
+      "keywords": [
+        "embla",
+        "carousel",
+        "design",
+        "language",
+        "materials",
+        "design-language",
+        "materials"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/embla-carousel/design-language/materials.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/embla-carousel/design-language/materials.md"
+      ]
+    },
+    {
+      "id": "embla-carousel.design-language.overview",
+      "project": "embla-carousel",
+      "resource_type": "design-language",
+      "name": "overview",
+      "description": "embla-carousel / design-language / overview",
+      "keywords": [
+        "embla",
+        "carousel",
+        "design",
+        "language",
+        "overview",
+        "design-language",
+        "overview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/embla-carousel/design-language/overview.md",
+      "spec_path": "projects/embla-carousel/design-language/tokens.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/embla-carousel/design-language/overview.md"
+      ]
+    },
+    {
+      "id": "embla-carousel.design-language.spacing",
+      "project": "embla-carousel",
+      "resource_type": "design-language",
+      "name": "spacing",
+      "description": "embla-carousel / design-language / spacing",
+      "keywords": [
+        "embla",
+        "carousel",
+        "design",
+        "language",
+        "spacing",
+        "design-language",
+        "spacing"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/embla-carousel/design-language/spacing.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/embla-carousel/design-language/spacing.md"
+      ]
+    },
+    {
+      "id": "embla-carousel.design-language.typography",
+      "project": "embla-carousel",
+      "resource_type": "design-language",
+      "name": "typography",
+      "description": "embla-carousel / design-language / typography",
+      "keywords": [
+        "embla",
+        "carousel",
+        "design",
+        "language",
+        "typography",
+        "design-language",
+        "typography"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/embla-carousel/design-language/typography.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/embla-carousel/design-language/typography.md"
+      ]
+    },
+    {
+      "id": "embla-carousel.architecture.overview",
+      "project": "embla-carousel",
+      "resource_type": "architecture",
+      "name": "overview",
+      "description": "embla-carousel / architecture / overview",
+      "keywords": [
+        "embla",
+        "carousel",
+        "architecture",
+        "overview",
+        "architecture",
+        "overview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/embla-carousel/architecture/overview.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/embla-carousel/architecture/overview.md"
+      ]
+    },
+    {
+      "id": "embla-carousel.interactions.overview",
+      "project": "embla-carousel",
+      "resource_type": "interaction",
+      "name": "overview",
+      "description": "embla-carousel / interactions / overview",
+      "keywords": [
+        "embla",
+        "carousel",
+        "interactions",
+        "overview",
+        "interaction",
+        "overview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/embla-carousel/interactions/overview.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/embla-carousel/interactions/overview.md"
+      ]
+    },
+    {
+      "id": "embla-carousel.reference.license-notes",
+      "project": "embla-carousel",
+      "resource_type": "reference",
+      "name": "LICENSE-NOTES.md",
+      "description": "embla-carousel LICENSE-NOTES.md",
+      "keywords": [
+        "embla",
+        "carousel",
+        "reference",
+        "license",
+        "notes",
+        "reference",
+        "LICENSE-NOTES.md"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/embla-carousel/LICENSE-NOTES.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/embla-carousel/LICENSE-NOTES.md"
+      ]
+    },
+    {
+      "id": "embla-carousel.reference.backlog",
+      "project": "embla-carousel",
+      "resource_type": "reference",
+      "name": "BACKLOG.md",
+      "description": "embla-carousel BACKLOG.md",
+      "keywords": [
+        "embla",
+        "carousel",
+        "reference",
+        "backlog",
+        "reference",
+        "BACKLOG.md"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/embla-carousel/BACKLOG.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/embla-carousel/BACKLOG.md"
+      ]
+    },
+    {
+      "id": "embla-carousel.reference.motion-review",
+      "project": "embla-carousel",
+      "resource_type": "reference",
+      "name": "动画版本复核与演示边界",
+      "description": "embla-carousel 对照基线与复核提交，含逐项差异和候选路径",
+      "keywords": [
+        "embla",
+        "carousel",
+        "reference",
+        "motion",
+        "review",
+        "reference",
+        "动画版本复核与演示边界"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/embla-carousel/references/motion-review.md",
+      "spec_path": "projects/embla-carousel/references/motion-review.json",
+      "example_paths": [],
+      "related_resource_ids": [
+        "embla-carousel.animation.snap-seek",
+        "embla-carousel.animation.edge-return"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified",
+        "inferred"
+      ],
+      "documents": [
+        "projects/embla-carousel/references/motion-review.md"
+      ]
+    },
+    {
+      "id": "embla-carousel.reference.source-map",
+      "project": "embla-carousel",
+      "resource_type": "reference",
+      "name": "source-map.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "embla",
+        "carousel",
+        "reference",
+        "source",
+        "map",
+        "reference",
+        "source-map.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/embla-carousel/references/source-map.json",
+      "spec_path": "projects/embla-carousel/references/source-map.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/embla-carousel/references/source-map.json"
+      ]
+    },
+    {
+      "id": "embla-carousel.reference.animation-discovery",
+      "project": "embla-carousel",
+      "resource_type": "reference",
+      "name": "animation-discovery.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "embla",
+        "carousel",
+        "reference",
+        "animation",
+        "discovery",
+        "reference",
+        "animation-discovery.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/embla-carousel/references/animation-discovery.json",
+      "spec_path": "projects/embla-carousel/references/animation-discovery.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "unverified"
+      ],
+      "documents": [
+        "projects/embla-carousel/references/animation-discovery.json"
+      ]
+    },
+    {
+      "id": "embla-carousel.reference.file-inventory",
+      "project": "embla-carousel",
+      "resource_type": "reference",
+      "name": "file-inventory.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "embla",
+        "carousel",
+        "reference",
+        "file",
+        "inventory",
+        "reference",
+        "file-inventory.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/embla-carousel/references/file-inventory.json",
+      "spec_path": "projects/embla-carousel/references/file-inventory.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/embla-carousel/references/file-inventory.json"
+      ]
+    },
+    {
+      "id": "embla-carousel.reference.acquisition",
+      "project": "embla-carousel",
+      "resource_type": "reference",
+      "name": "acquisition.json",
+      "description": "来源获取与许可原文",
+      "keywords": [
+        "embla",
+        "carousel",
+        "reference",
+        "acquisition",
+        "reference",
+        "acquisition.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/embla-carousel/references/acquisition.json",
+      "spec_path": "projects/embla-carousel/references/acquisition.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/embla-carousel/references/acquisition.json"
+      ]
+    },
+    {
+      "id": "embla-carousel.reference.UPSTREAM-LICENSE",
+      "project": "embla-carousel",
+      "resource_type": "reference",
+      "name": "UPSTREAM-LICENSE.txt",
+      "description": "来源获取与许可原文",
+      "keywords": [
+        "embla",
+        "carousel",
+        "reference",
+        "UPSTREAM",
+        "LICENSE",
+        "reference",
+        "UPSTREAM-LICENSE.txt"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/embla-carousel/references/UPSTREAM-LICENSE.txt",
+      "spec_path": "projects/embla-carousel/references/UPSTREAM-LICENSE.txt",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/embla-carousel/references/UPSTREAM-LICENSE.txt"
+      ]
+    },
+    {
       "id": "ghost-downloader-3.project",
       "project": "ghost-downloader-3",
       "resource_type": "project",
@@ -16220,6 +17049,828 @@
       ],
       "documents": [
         "projects/number-flow/references/UPSTREAM-LICENSE.txt"
+      ]
+    },
+    {
+      "id": "panzoom.project",
+      "project": "panzoom",
+      "resource_type": "project",
+      "name": "panzoom",
+      "description": "平移与缩放控制器。将滚轮、双指和按钮输入映射到统一的内容坐标系。",
+      "keywords": [
+        "panzoom",
+        "project",
+        "project",
+        "panzoom"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "CSS transforms",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/panzoom/README.md",
+      "spec_path": "projects/panzoom/manifest.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/panzoom/README.md",
+        "projects/panzoom/manifest.json"
+      ]
+    },
+    {
+      "id": "panzoom.animation.focal-zoom",
+      "project": "panzoom",
+      "resource_type": "animation",
+      "name": "指针锚定滚轮缩放（5701）",
+      "description": "放大或缩小，同时修正平移，使指针所指内容尽量保持静止。",
+      "keywords": [
+        "指针锚定滚轮缩放",
+        "gesture",
+        "panzoom",
+        "animation",
+        "focal",
+        "zoom",
+        "5701"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "CSS transforms",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/panzoom/animations/focal-zoom/README.md",
+      "spec_path": "projects/panzoom/animations/focal-zoom/spec.json",
+      "example_paths": [
+        "projects/panzoom/components/zoom-viewport/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "panzoom.component.zoom-viewport",
+        "panzoom.example.component-zoom-viewport",
+        "panzoom.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/panzoom/animations/focal-zoom/implementation.md",
+        "projects/panzoom/animations/focal-zoom/README.md",
+        "projects/panzoom/animations/focal-zoom/source-reference.md",
+        "projects/panzoom/animations/focal-zoom/spec.json",
+        "previews/panzoom/5701.gif"
+      ],
+      "code": "5701",
+      "preview_path": "projects/panzoom/components/zoom-viewport/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#5701",
+      "source_commit": "1c8de6bc5d644419f22319243cb013aa2dda9ef7",
+      "recording_path": "previews/panzoom/5701.gif"
+    },
+    {
+      "id": "panzoom.animation.step-reset",
+      "project": "panzoom",
+      "resource_type": "animation",
+      "name": "指数步进与居中复位（5702）",
+      "description": "点击按钮按比例缩放。复位同时回到初始倍率和起始位置。",
+      "keywords": [
+        "指数步进与居中复位",
+        "navigation",
+        "panzoom",
+        "animation",
+        "step",
+        "reset",
+        "5702"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "CSS transforms",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/panzoom/animations/step-reset/README.md",
+      "spec_path": "projects/panzoom/animations/step-reset/spec.json",
+      "example_paths": [
+        "projects/panzoom/components/zoom-viewport/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "panzoom.component.zoom-viewport",
+        "panzoom.example.component-zoom-viewport",
+        "panzoom.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/panzoom/animations/step-reset/implementation.md",
+        "projects/panzoom/animations/step-reset/README.md",
+        "projects/panzoom/animations/step-reset/source-reference.md",
+        "projects/panzoom/animations/step-reset/spec.json",
+        "previews/panzoom/5702.gif"
+      ],
+      "code": "5702",
+      "preview_path": "projects/panzoom/components/zoom-viewport/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#5702",
+      "source_commit": "1c8de6bc5d644419f22319243cb013aa2dda9ef7",
+      "recording_path": "previews/panzoom/5702.gif"
+    },
+    {
+      "id": "panzoom.component.zoom-viewport",
+      "project": "panzoom",
+      "resource_type": "component",
+      "name": "焦点缩放视窗（5201）",
+      "description": "图纸、地图、图片细节查看",
+      "keywords": [
+        "焦点缩放视窗",
+        "component",
+        "panzoom",
+        "component",
+        "zoom",
+        "viewport",
+        "5201"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "CSS transforms",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/panzoom/components/zoom-viewport/README.md",
+      "spec_path": "projects/panzoom/components/zoom-viewport/spec.json",
+      "example_paths": [
+        "projects/panzoom/components/zoom-viewport/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "panzoom.animation.focal-zoom",
+        "panzoom.animation.step-reset",
+        "panzoom.example.component-zoom-viewport"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/panzoom/components/zoom-viewport/README.md",
+        "projects/panzoom/components/zoom-viewport/spec.json"
+      ],
+      "code": "5201",
+      "preview_path": "projects/panzoom/components/zoom-viewport/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#5201"
+    },
+    {
+      "id": "panzoom.example.component-zoom-viewport",
+      "project": "panzoom",
+      "resource_type": "example",
+      "name": "焦点缩放视窗 · HTML 演示",
+      "description": "在图内滚轮缩放或拖动平移。定点放大时观察橙色圆心，点击复位还原。",
+      "keywords": [
+        "焦点缩放视窗 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "panzoom.component.zoom-viewport"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "CSS transforms",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/panzoom/components/zoom-viewport/README.md",
+      "spec_path": "projects/panzoom/components/zoom-viewport/examples/example.json",
+      "example_paths": [
+        "projects/panzoom/components/zoom-viewport/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "panzoom.component.zoom-viewport",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/panzoom/components/zoom-viewport/README.md",
+        "projects/panzoom/components/zoom-viewport/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。真实滚轮缩放、定点误差小于 1 CSS px、平移、按钮步进与键盘复位"
+    },
+    {
+      "id": "panzoom.design-language.colors",
+      "project": "panzoom",
+      "resource_type": "design-language",
+      "name": "colors",
+      "description": "panzoom / design-language / colors",
+      "keywords": [
+        "panzoom",
+        "design",
+        "language",
+        "colors",
+        "design-language",
+        "colors"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "CSS transforms",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/panzoom/design-language/colors.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/panzoom/design-language/colors.md"
+      ]
+    },
+    {
+      "id": "panzoom.design-language.icons",
+      "project": "panzoom",
+      "resource_type": "design-language",
+      "name": "icons",
+      "description": "panzoom / design-language / icons",
+      "keywords": [
+        "panzoom",
+        "design",
+        "language",
+        "icons",
+        "design-language",
+        "icons"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "CSS transforms",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/panzoom/design-language/icons.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/panzoom/design-language/icons.md"
+      ]
+    },
+    {
+      "id": "panzoom.design-language.layout",
+      "project": "panzoom",
+      "resource_type": "design-language",
+      "name": "layout",
+      "description": "panzoom / design-language / layout",
+      "keywords": [
+        "panzoom",
+        "design",
+        "language",
+        "layout",
+        "design-language",
+        "layout"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "CSS transforms",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/panzoom/design-language/layout.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/panzoom/design-language/layout.md"
+      ]
+    },
+    {
+      "id": "panzoom.design-language.materials",
+      "project": "panzoom",
+      "resource_type": "design-language",
+      "name": "materials",
+      "description": "panzoom / design-language / materials",
+      "keywords": [
+        "panzoom",
+        "design",
+        "language",
+        "materials",
+        "design-language",
+        "materials"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "CSS transforms",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/panzoom/design-language/materials.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/panzoom/design-language/materials.md"
+      ]
+    },
+    {
+      "id": "panzoom.design-language.overview",
+      "project": "panzoom",
+      "resource_type": "design-language",
+      "name": "overview",
+      "description": "panzoom / design-language / overview",
+      "keywords": [
+        "panzoom",
+        "design",
+        "language",
+        "overview",
+        "design-language",
+        "overview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "CSS transforms",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/panzoom/design-language/overview.md",
+      "spec_path": "projects/panzoom/design-language/tokens.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/panzoom/design-language/overview.md"
+      ]
+    },
+    {
+      "id": "panzoom.design-language.spacing",
+      "project": "panzoom",
+      "resource_type": "design-language",
+      "name": "spacing",
+      "description": "panzoom / design-language / spacing",
+      "keywords": [
+        "panzoom",
+        "design",
+        "language",
+        "spacing",
+        "design-language",
+        "spacing"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "CSS transforms",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/panzoom/design-language/spacing.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/panzoom/design-language/spacing.md"
+      ]
+    },
+    {
+      "id": "panzoom.design-language.typography",
+      "project": "panzoom",
+      "resource_type": "design-language",
+      "name": "typography",
+      "description": "panzoom / design-language / typography",
+      "keywords": [
+        "panzoom",
+        "design",
+        "language",
+        "typography",
+        "design-language",
+        "typography"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "CSS transforms",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/panzoom/design-language/typography.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/panzoom/design-language/typography.md"
+      ]
+    },
+    {
+      "id": "panzoom.architecture.overview",
+      "project": "panzoom",
+      "resource_type": "architecture",
+      "name": "overview",
+      "description": "panzoom / architecture / overview",
+      "keywords": [
+        "panzoom",
+        "architecture",
+        "overview",
+        "architecture",
+        "overview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "CSS transforms",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/panzoom/architecture/overview.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/panzoom/architecture/overview.md"
+      ]
+    },
+    {
+      "id": "panzoom.interactions.overview",
+      "project": "panzoom",
+      "resource_type": "interaction",
+      "name": "overview",
+      "description": "panzoom / interactions / overview",
+      "keywords": [
+        "panzoom",
+        "interactions",
+        "overview",
+        "interaction",
+        "overview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "CSS transforms",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/panzoom/interactions/overview.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/panzoom/interactions/overview.md"
+      ]
+    },
+    {
+      "id": "panzoom.reference.license-notes",
+      "project": "panzoom",
+      "resource_type": "reference",
+      "name": "LICENSE-NOTES.md",
+      "description": "panzoom LICENSE-NOTES.md",
+      "keywords": [
+        "panzoom",
+        "reference",
+        "license",
+        "notes",
+        "reference",
+        "LICENSE-NOTES.md"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "CSS transforms",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/panzoom/LICENSE-NOTES.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/panzoom/LICENSE-NOTES.md"
+      ]
+    },
+    {
+      "id": "panzoom.reference.backlog",
+      "project": "panzoom",
+      "resource_type": "reference",
+      "name": "BACKLOG.md",
+      "description": "panzoom BACKLOG.md",
+      "keywords": [
+        "panzoom",
+        "reference",
+        "backlog",
+        "reference",
+        "BACKLOG.md"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "CSS transforms",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/panzoom/BACKLOG.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/panzoom/BACKLOG.md"
+      ]
+    },
+    {
+      "id": "panzoom.reference.motion-review",
+      "project": "panzoom",
+      "resource_type": "reference",
+      "name": "动画版本复核与演示边界",
+      "description": "panzoom 对照基线与复核提交，含逐项差异和候选路径",
+      "keywords": [
+        "panzoom",
+        "reference",
+        "motion",
+        "review",
+        "reference",
+        "动画版本复核与演示边界"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "CSS transforms",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/panzoom/references/motion-review.md",
+      "spec_path": "projects/panzoom/references/motion-review.json",
+      "example_paths": [],
+      "related_resource_ids": [
+        "panzoom.animation.focal-zoom",
+        "panzoom.animation.step-reset"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified",
+        "inferred"
+      ],
+      "documents": [
+        "projects/panzoom/references/motion-review.md"
+      ]
+    },
+    {
+      "id": "panzoom.reference.source-map",
+      "project": "panzoom",
+      "resource_type": "reference",
+      "name": "source-map.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "panzoom",
+        "reference",
+        "source",
+        "map",
+        "reference",
+        "source-map.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "CSS transforms",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/panzoom/references/source-map.json",
+      "spec_path": "projects/panzoom/references/source-map.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/panzoom/references/source-map.json"
+      ]
+    },
+    {
+      "id": "panzoom.reference.animation-discovery",
+      "project": "panzoom",
+      "resource_type": "reference",
+      "name": "animation-discovery.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "panzoom",
+        "reference",
+        "animation",
+        "discovery",
+        "reference",
+        "animation-discovery.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "CSS transforms",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/panzoom/references/animation-discovery.json",
+      "spec_path": "projects/panzoom/references/animation-discovery.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "unverified"
+      ],
+      "documents": [
+        "projects/panzoom/references/animation-discovery.json"
+      ]
+    },
+    {
+      "id": "panzoom.reference.file-inventory",
+      "project": "panzoom",
+      "resource_type": "reference",
+      "name": "file-inventory.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "panzoom",
+        "reference",
+        "file",
+        "inventory",
+        "reference",
+        "file-inventory.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "CSS transforms",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/panzoom/references/file-inventory.json",
+      "spec_path": "projects/panzoom/references/file-inventory.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/panzoom/references/file-inventory.json"
+      ]
+    },
+    {
+      "id": "panzoom.reference.acquisition",
+      "project": "panzoom",
+      "resource_type": "reference",
+      "name": "acquisition.json",
+      "description": "来源获取与许可原文",
+      "keywords": [
+        "panzoom",
+        "reference",
+        "acquisition",
+        "reference",
+        "acquisition.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "CSS transforms",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/panzoom/references/acquisition.json",
+      "spec_path": "projects/panzoom/references/acquisition.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/panzoom/references/acquisition.json"
+      ]
+    },
+    {
+      "id": "panzoom.reference.UPSTREAM-LICENSE",
+      "project": "panzoom",
+      "resource_type": "reference",
+      "name": "UPSTREAM-LICENSE.txt",
+      "description": "来源获取与许可原文",
+      "keywords": [
+        "panzoom",
+        "reference",
+        "UPSTREAM",
+        "LICENSE",
+        "reference",
+        "UPSTREAM-LICENSE.txt"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "CSS transforms",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/panzoom/references/UPSTREAM-LICENSE.txt",
+      "spec_path": "projects/panzoom/references/UPSTREAM-LICENSE.txt",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/panzoom/references/UPSTREAM-LICENSE.txt"
       ]
     },
     {
@@ -29133,6 +30784,82 @@
       ]
     },
     {
+      "id": "embla-carousel.reference.previews",
+      "project": "embla-carousel",
+      "resource_type": "guide",
+      "name": "Embla Carousel 预览清单",
+      "description": "按代号定位 HTML 演示和规格",
+      "keywords": [
+        "embla",
+        "carousel",
+        "reference",
+        "previews",
+        "guide",
+        "Embla Carousel 预览清单"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "previews/embla-carousel/README.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [
+        "embla-carousel.component.snap-rail",
+        "embla-carousel.animation.snap-seek",
+        "embla-carousel.animation.edge-return"
+      ],
+      "license": "MIT",
+      "verification": [
+        "original-reimplementation"
+      ],
+      "documents": [
+        "previews/embla-carousel/README.md"
+      ]
+    },
+    {
+      "id": "panzoom.reference.previews",
+      "project": "panzoom",
+      "resource_type": "guide",
+      "name": "Panzoom 预览清单",
+      "description": "按代号定位 HTML 演示和规格",
+      "keywords": [
+        "panzoom",
+        "reference",
+        "previews",
+        "guide",
+        "Panzoom 预览清单"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "DOM",
+        "CSS transforms",
+        "Pointer Events"
+      ],
+      "doc_path": "previews/panzoom/README.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [
+        "panzoom.component.zoom-viewport",
+        "panzoom.animation.focal-zoom",
+        "panzoom.animation.step-reset"
+      ],
+      "license": "MIT",
+      "verification": [
+        "original-reimplementation"
+      ],
+      "documents": [
+        "previews/panzoom/README.md"
+      ]
+    },
+    {
       "id": "knowledge-base.preview-guide",
       "project": "shared",
       "resource_type": "guide",
@@ -29169,7 +30896,9 @@
         "token-monitor.reference.previews",
         "sonner.reference.previews",
         "number-flow.reference.previews",
-        "auto-animate.reference.previews"
+        "auto-animate.reference.previews",
+        "embla-carousel.reference.previews",
+        "panzoom.reference.previews"
       ],
       "license": "analysis; see linked upstream licenses",
       "verification": [
@@ -29278,6 +31007,36 @@
       ],
       "documents": [
         "shared/animation-patterns/patterns.md"
+      ]
+    },
+    {
+      "id": "shared.comparisons.gesture-navigation",
+      "project": "shared",
+      "resource_type": "shared-pattern",
+      "name": "gesture-navigation",
+      "description": "跨项目分析；参数仍归原项目",
+      "keywords": [
+        "shared",
+        "comparisons",
+        "gesture",
+        "navigation",
+        "shared-pattern",
+        "gesture-navigation"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "original_stack": [],
+      "doc_path": "shared/comparisons/gesture-navigation.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "analysis; see linked upstream licenses",
+      "verification": [
+        "inferred"
+      ],
+      "documents": [
+        "shared/comparisons/gesture-navigation.md"
       ]
     },
     {
@@ -29885,7 +31644,9 @@
         "token-monitor.example.component-top-layer-overlay-scrollbar",
         "sonner.example.component-toast-stack",
         "number-flow.example.component-number-display",
-        "auto-animate.example.component-animated-list"
+        "auto-animate.example.component-animated-list",
+        "embla-carousel.example.component-snap-rail",
+        "panzoom.example.component-zoom-viewport"
       ],
       "license": "analysis; see linked upstream licenses",
       "verification": [

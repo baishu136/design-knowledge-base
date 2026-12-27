@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "id": "panzoom",
+  "name": "Panzoom",
+  "description": "平移与缩放控制器。将滚轮、双指和按钮输入映射到统一的内容坐标系。",
+  "repository": "https://github.com/timmywil/panzoom",
+  "branch": "main",
+  "commit": "1c8de6bc5d644419f22319243cb013aa2dda9ef7",
+  "version": "4.6.2",
+  "analysis_date": "2026-12-28",
+  "platforms": [
+    "Web"
+  ],
+  "stack": [
+    "TypeScript",
+    "DOM",
+    "CSS transforms",
+    "Pointer Events"
+  ],
+  "source_directories": {
+    "ui": [
+      "src/panzoom.ts"
+    ],
+    "motion": [
+      "src/panzoom.ts",
+      "src/css.ts",
+      "src/pointers.ts"
+    ],
+    "theme": []
+  },
+  "source_snapshot": "source-repositories/panzoom",
+  "license": "MIT",
+  "coverage": {
+    "status": "core-system-and-selected-high-value-resources",
+    "scanned_text_files": 44,
+    "discovery_hits": 6,
+    "components": 1,
+    "animations": 2,
+    "original_app_runtime": false
+  },
+  "design_features": "平移与缩放控制器。将滚轮、双指和按钮输入映射到统一的内容坐标系。",
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "not_portable": [
+    "业务状态容器、私有模块路径与平台导航不能整体复制",
+    "第三方组件的未追溯默认动效不能当作项目 Token"
+  ],
+  "backlog": "BACKLOG.md",
+  "version_source": "package.json",
+  "priority_modules": [
+    "src/panzoom.ts"
+  ],
+  "motion_review": {
+    "date": "2026-12-28",
+    "branch": "main",
+    "commit": "1c8de6bc5d644419f22319243cb013aa2dda9ef7",
+    "commit_date": "2026-11-02T10:22:42-05:00",
+    "baseline": "1c8de6bc5d644419f22319243cb013aa2dda9ef7",
+    "source_snapshot": null,
+    "verified_blobs": 64,
+    "archive_sha256": null
+  }
+}
