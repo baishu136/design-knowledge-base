@@ -16,6 +16,8 @@ if len(set(CODES.values())) != len(CODES) or any(not re.fullmatch(r'[1-9]\d{3}',
 
 # Only reuse a component when the animation can be triggered there.
 SHARED = {
+    'fluid-slider-android':dict.fromkeys(['bubble-lift','metaball-bridge'],'fluid-slider'),
+    'paper-onboarding':dict.fromkeys(['point-flood','page-focus','content-exchange'],'intro-pages'),
     'embla-carousel':dict.fromkeys(['snap-seek','edge-return'],'snap-rail'),
     'panzoom':dict.fromkeys(['focal-zoom','step-reset'],'zoom-viewport'),
     'sonner':dict.fromkeys(['stack-unfold','swipe-dismiss'],'toast-stack'),
@@ -177,6 +179,13 @@ CONTROL_CATEGORIES = [
 ]
 
 CATEGORY_MAP = {
+    'fluid-slider-android.component.fluid-slider':'滑块与旋钮',
+    'fluid-slider-android.animation.bubble-lift':'滑块与旋钮',
+    'fluid-slider-android.animation.metaball-bridge':'滑块与旋钮',
+    'paper-onboarding.component.intro-pages':'导航与布局',
+    'paper-onboarding.animation.point-flood':'导航与布局',
+    'paper-onboarding.animation.page-focus':'导航与布局',
+    'paper-onboarding.animation.content-exchange':'导航与布局',
     'embla-carousel.component.snap-rail':'导航与布局',
     'embla-carousel.animation.snap-seek':'导航与布局',
     'embla-carousel.animation.edge-return':'导航与布局',
@@ -481,6 +490,11 @@ def summarize_timing(spec, kind):
 
 
 HINTS = {
+    'bubble-lift':'按住数值条或点抬起，观察超调。松手或点放下看回落。',
+    'metaball-bridge':'拖动读数或点演示横拖，观察条与圆之间的连接形状。',
+    'point-flood':'点下一页，观察新背景从目标分页点开始扩张。',
+    'page-focus':'连续前进再回退，比较旧点填色、扩径与轨道位移。',
+    'content-exchange':'左右滑动，比较旧图文的短退场和新内容的长入场。',
     'snap-seek':'右移一页或快速向左拖动。观察选中状态和停稳的时间差。',
     'edge-return':'拖动首尾页越过边界，或点击外拉，观察阻尼和回拉。',
     'focal-zoom':'将鼠标放在图中圆点上滚动，或点定点放大。观察锚点位置。',

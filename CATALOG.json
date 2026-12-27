@@ -65,6 +65,14 @@
     {
       "id": "panzoom",
       "manifest_path": "projects/panzoom/manifest.json"
+    },
+    {
+      "id": "fluid-slider-android",
+      "manifest_path": "projects/fluid-slider-android/manifest.json"
+    },
+    {
+      "id": "paper-onboarding",
+      "manifest_path": "projects/paper-onboarding/manifest.json"
     }
   ],
   "resources": [
@@ -9561,6 +9569,870 @@
       ]
     },
     {
+      "id": "fluid-slider-android.project",
+      "project": "fluid-slider-android",
+      "resource_type": "project",
+      "name": "fluid-slider-android",
+      "description": "数值标签在未操作时嵌入滑条。按住后浮起，液滴连接跟随手指移动，松开时回落。最低 API 16。",
+      "keywords": [
+        "fluid",
+        "slider",
+        "android",
+        "project",
+        "project",
+        "fluid-slider-android"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Android View",
+        "Canvas",
+        "ValueAnimator"
+      ],
+      "doc_path": "projects/fluid-slider-android/README.md",
+      "spec_path": "projects/fluid-slider-android/manifest.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fluid-slider-android/README.md",
+        "projects/fluid-slider-android/manifest.json"
+      ]
+    },
+    {
+      "id": "fluid-slider-android.animation.bubble-lift",
+      "project": "fluid-slider-android",
+      "resource_type": "animation",
+      "name": "数值气泡超调与回落（6701）",
+      "description": "按住后读数上冲再停稳，松开或取消后返回底条。",
+      "keywords": [
+        "数值气泡超调与回落",
+        "gesture",
+        "fluid",
+        "slider",
+        "android",
+        "animation",
+        "bubble",
+        "lift",
+        "6701"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Android View",
+        "Canvas",
+        "ValueAnimator"
+      ],
+      "doc_path": "projects/fluid-slider-android/animations/bubble-lift/README.md",
+      "spec_path": "projects/fluid-slider-android/animations/bubble-lift/spec.json",
+      "example_paths": [
+        "projects/fluid-slider-android/components/fluid-slider/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "fluid-slider-android.component.fluid-slider",
+        "fluid-slider-android.example.component-fluid-slider",
+        "fluid-slider-android.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fluid-slider-android/animations/bubble-lift/implementation.md",
+        "projects/fluid-slider-android/animations/bubble-lift/README.md",
+        "projects/fluid-slider-android/animations/bubble-lift/source-reference.md",
+        "projects/fluid-slider-android/animations/bubble-lift/spec.json",
+        "previews/fluid-slider-android/6701.gif"
+      ],
+      "code": "6701",
+      "preview_path": "projects/fluid-slider-android/components/fluid-slider/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#6701",
+      "source_commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "recording_path": "previews/fluid-slider-android/6701.gif"
+    },
+    {
+      "id": "fluid-slider-android.animation.metaball-bridge",
+      "project": "fluid-slider-android",
+      "resource_type": "animation",
+      "name": "双圆液桥随动变形（6702）",
+      "description": "滑条上沿与浮起的读数之间形成连续收窄的连接，横拖时整体跟手。",
+      "keywords": [
+        "双圆液桥随动变形",
+        "geometry",
+        "fluid",
+        "slider",
+        "android",
+        "animation",
+        "metaball",
+        "bridge",
+        "6702"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Android View",
+        "Canvas",
+        "ValueAnimator"
+      ],
+      "doc_path": "projects/fluid-slider-android/animations/metaball-bridge/README.md",
+      "spec_path": "projects/fluid-slider-android/animations/metaball-bridge/spec.json",
+      "example_paths": [
+        "projects/fluid-slider-android/components/fluid-slider/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "fluid-slider-android.component.fluid-slider",
+        "fluid-slider-android.example.component-fluid-slider",
+        "fluid-slider-android.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fluid-slider-android/animations/metaball-bridge/implementation.md",
+        "projects/fluid-slider-android/animations/metaball-bridge/README.md",
+        "projects/fluid-slider-android/animations/metaball-bridge/source-reference.md",
+        "projects/fluid-slider-android/animations/metaball-bridge/spec.json",
+        "previews/fluid-slider-android/6702.gif"
+      ],
+      "code": "6702",
+      "preview_path": "projects/fluid-slider-android/components/fluid-slider/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#6702",
+      "source_commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "recording_path": "previews/fluid-slider-android/6702.gif"
+    },
+    {
+      "id": "fluid-slider-android.component.fluid-slider",
+      "project": "fluid-slider-android",
+      "resource_type": "component",
+      "name": "液滴数值滑条（6201）",
+      "description": "范围明确、需要拖动时读数的连续选择",
+      "keywords": [
+        "液滴数值滑条",
+        "component",
+        "fluid",
+        "slider",
+        "android",
+        "component",
+        "fluid",
+        "slider",
+        "6201"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Android View",
+        "Canvas",
+        "ValueAnimator"
+      ],
+      "doc_path": "projects/fluid-slider-android/components/fluid-slider/README.md",
+      "spec_path": "projects/fluid-slider-android/components/fluid-slider/spec.json",
+      "example_paths": [
+        "projects/fluid-slider-android/components/fluid-slider/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "fluid-slider-android.animation.bubble-lift",
+        "fluid-slider-android.animation.metaball-bridge",
+        "fluid-slider-android.example.component-fluid-slider"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fluid-slider-android/components/fluid-slider/README.md",
+        "projects/fluid-slider-android/components/fluid-slider/spec.json"
+      ],
+      "code": "6201",
+      "preview_path": "projects/fluid-slider-android/components/fluid-slider/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#6201"
+    },
+    {
+      "id": "fluid-slider-android.example.component-fluid-slider",
+      "project": "fluid-slider-android",
+      "resource_type": "example",
+      "name": "液滴数值滑条 · HTML 演示",
+      "description": "按住底条拖动，松开回落。可切换悬浮读数、试播横拖，或用方向键微调。",
+      "keywords": [
+        "液滴数值滑条 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "fluid-slider-android.component.fluid-slider"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Android View",
+        "Canvas",
+        "ValueAnimator"
+      ],
+      "doc_path": "projects/fluid-slider-android/components/fluid-slider/README.md",
+      "spec_path": "projects/fluid-slider-android/components/fluid-slider/examples/example.json",
+      "example_paths": [
+        "projects/fluid-slider-android/components/fluid-slider/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "fluid-slider-android.component.fluid-slider",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/fluid-slider-android/components/fluid-slider/README.md",
+        "projects/fluid-slider-android/components/fluid-slider/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。液桥双曲线、抬升终点、快速反向后归位、拖动、按键边界与减少动态"
+    },
+    {
+      "id": "fluid-slider-android.design-language.colors",
+      "project": "fluid-slider-android",
+      "resource_type": "design-language",
+      "name": "colors",
+      "description": "fluid-slider-android / design-language / colors",
+      "keywords": [
+        "fluid",
+        "slider",
+        "android",
+        "design",
+        "language",
+        "colors",
+        "design-language",
+        "colors"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Android View",
+        "Canvas",
+        "ValueAnimator"
+      ],
+      "doc_path": "projects/fluid-slider-android/design-language/colors.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fluid-slider-android/design-language/colors.md"
+      ]
+    },
+    {
+      "id": "fluid-slider-android.design-language.icons",
+      "project": "fluid-slider-android",
+      "resource_type": "design-language",
+      "name": "icons",
+      "description": "fluid-slider-android / design-language / icons",
+      "keywords": [
+        "fluid",
+        "slider",
+        "android",
+        "design",
+        "language",
+        "icons",
+        "design-language",
+        "icons"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Android View",
+        "Canvas",
+        "ValueAnimator"
+      ],
+      "doc_path": "projects/fluid-slider-android/design-language/icons.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fluid-slider-android/design-language/icons.md"
+      ]
+    },
+    {
+      "id": "fluid-slider-android.design-language.layout",
+      "project": "fluid-slider-android",
+      "resource_type": "design-language",
+      "name": "layout",
+      "description": "fluid-slider-android / design-language / layout",
+      "keywords": [
+        "fluid",
+        "slider",
+        "android",
+        "design",
+        "language",
+        "layout",
+        "design-language",
+        "layout"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Android View",
+        "Canvas",
+        "ValueAnimator"
+      ],
+      "doc_path": "projects/fluid-slider-android/design-language/layout.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fluid-slider-android/design-language/layout.md"
+      ]
+    },
+    {
+      "id": "fluid-slider-android.design-language.materials",
+      "project": "fluid-slider-android",
+      "resource_type": "design-language",
+      "name": "materials",
+      "description": "fluid-slider-android / design-language / materials",
+      "keywords": [
+        "fluid",
+        "slider",
+        "android",
+        "design",
+        "language",
+        "materials",
+        "design-language",
+        "materials"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Android View",
+        "Canvas",
+        "ValueAnimator"
+      ],
+      "doc_path": "projects/fluid-slider-android/design-language/materials.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fluid-slider-android/design-language/materials.md"
+      ]
+    },
+    {
+      "id": "fluid-slider-android.design-language.overview",
+      "project": "fluid-slider-android",
+      "resource_type": "design-language",
+      "name": "overview",
+      "description": "fluid-slider-android / design-language / overview",
+      "keywords": [
+        "fluid",
+        "slider",
+        "android",
+        "design",
+        "language",
+        "overview",
+        "design-language",
+        "overview"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Android View",
+        "Canvas",
+        "ValueAnimator"
+      ],
+      "doc_path": "projects/fluid-slider-android/design-language/overview.md",
+      "spec_path": "projects/fluid-slider-android/design-language/tokens.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fluid-slider-android/design-language/overview.md"
+      ]
+    },
+    {
+      "id": "fluid-slider-android.design-language.spacing",
+      "project": "fluid-slider-android",
+      "resource_type": "design-language",
+      "name": "spacing",
+      "description": "fluid-slider-android / design-language / spacing",
+      "keywords": [
+        "fluid",
+        "slider",
+        "android",
+        "design",
+        "language",
+        "spacing",
+        "design-language",
+        "spacing"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Android View",
+        "Canvas",
+        "ValueAnimator"
+      ],
+      "doc_path": "projects/fluid-slider-android/design-language/spacing.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fluid-slider-android/design-language/spacing.md"
+      ]
+    },
+    {
+      "id": "fluid-slider-android.design-language.typography",
+      "project": "fluid-slider-android",
+      "resource_type": "design-language",
+      "name": "typography",
+      "description": "fluid-slider-android / design-language / typography",
+      "keywords": [
+        "fluid",
+        "slider",
+        "android",
+        "design",
+        "language",
+        "typography",
+        "design-language",
+        "typography"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Android View",
+        "Canvas",
+        "ValueAnimator"
+      ],
+      "doc_path": "projects/fluid-slider-android/design-language/typography.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fluid-slider-android/design-language/typography.md"
+      ]
+    },
+    {
+      "id": "fluid-slider-android.architecture.overview",
+      "project": "fluid-slider-android",
+      "resource_type": "architecture",
+      "name": "overview",
+      "description": "fluid-slider-android / architecture / overview",
+      "keywords": [
+        "fluid",
+        "slider",
+        "android",
+        "architecture",
+        "overview",
+        "architecture",
+        "overview"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Android View",
+        "Canvas",
+        "ValueAnimator"
+      ],
+      "doc_path": "projects/fluid-slider-android/architecture/overview.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fluid-slider-android/architecture/overview.md"
+      ]
+    },
+    {
+      "id": "fluid-slider-android.interactions.overview",
+      "project": "fluid-slider-android",
+      "resource_type": "interaction",
+      "name": "overview",
+      "description": "fluid-slider-android / interactions / overview",
+      "keywords": [
+        "fluid",
+        "slider",
+        "android",
+        "interactions",
+        "overview",
+        "interaction",
+        "overview"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Android View",
+        "Canvas",
+        "ValueAnimator"
+      ],
+      "doc_path": "projects/fluid-slider-android/interactions/overview.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fluid-slider-android/interactions/overview.md"
+      ]
+    },
+    {
+      "id": "fluid-slider-android.reference.license-notes",
+      "project": "fluid-slider-android",
+      "resource_type": "reference",
+      "name": "LICENSE-NOTES.md",
+      "description": "fluid-slider-android LICENSE-NOTES.md",
+      "keywords": [
+        "fluid",
+        "slider",
+        "android",
+        "reference",
+        "license",
+        "notes",
+        "reference",
+        "LICENSE-NOTES.md"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Android View",
+        "Canvas",
+        "ValueAnimator"
+      ],
+      "doc_path": "projects/fluid-slider-android/LICENSE-NOTES.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fluid-slider-android/LICENSE-NOTES.md"
+      ]
+    },
+    {
+      "id": "fluid-slider-android.reference.backlog",
+      "project": "fluid-slider-android",
+      "resource_type": "reference",
+      "name": "BACKLOG.md",
+      "description": "fluid-slider-android BACKLOG.md",
+      "keywords": [
+        "fluid",
+        "slider",
+        "android",
+        "reference",
+        "backlog",
+        "reference",
+        "BACKLOG.md"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Android View",
+        "Canvas",
+        "ValueAnimator"
+      ],
+      "doc_path": "projects/fluid-slider-android/BACKLOG.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fluid-slider-android/BACKLOG.md"
+      ]
+    },
+    {
+      "id": "fluid-slider-android.reference.motion-review",
+      "project": "fluid-slider-android",
+      "resource_type": "reference",
+      "name": "动画版本复核与演示边界",
+      "description": "fluid-slider-android 对照基线与复核提交，含逐项差异和候选路径",
+      "keywords": [
+        "fluid",
+        "slider",
+        "android",
+        "reference",
+        "motion",
+        "review",
+        "reference",
+        "动画版本复核与演示边界"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Android View",
+        "Canvas",
+        "ValueAnimator"
+      ],
+      "doc_path": "projects/fluid-slider-android/references/motion-review.md",
+      "spec_path": "projects/fluid-slider-android/references/motion-review.json",
+      "example_paths": [],
+      "related_resource_ids": [
+        "fluid-slider-android.animation.bubble-lift",
+        "fluid-slider-android.animation.metaball-bridge"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified",
+        "inferred"
+      ],
+      "documents": [
+        "projects/fluid-slider-android/references/motion-review.md"
+      ]
+    },
+    {
+      "id": "fluid-slider-android.reference.source-map",
+      "project": "fluid-slider-android",
+      "resource_type": "reference",
+      "name": "source-map.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "fluid",
+        "slider",
+        "android",
+        "reference",
+        "source",
+        "map",
+        "reference",
+        "source-map.json"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Android View",
+        "Canvas",
+        "ValueAnimator"
+      ],
+      "doc_path": "projects/fluid-slider-android/references/source-map.json",
+      "spec_path": "projects/fluid-slider-android/references/source-map.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fluid-slider-android/references/source-map.json"
+      ]
+    },
+    {
+      "id": "fluid-slider-android.reference.animation-discovery",
+      "project": "fluid-slider-android",
+      "resource_type": "reference",
+      "name": "animation-discovery.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "fluid",
+        "slider",
+        "android",
+        "reference",
+        "animation",
+        "discovery",
+        "reference",
+        "animation-discovery.json"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Android View",
+        "Canvas",
+        "ValueAnimator"
+      ],
+      "doc_path": "projects/fluid-slider-android/references/animation-discovery.json",
+      "spec_path": "projects/fluid-slider-android/references/animation-discovery.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "unverified"
+      ],
+      "documents": [
+        "projects/fluid-slider-android/references/animation-discovery.json"
+      ]
+    },
+    {
+      "id": "fluid-slider-android.reference.file-inventory",
+      "project": "fluid-slider-android",
+      "resource_type": "reference",
+      "name": "file-inventory.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "fluid",
+        "slider",
+        "android",
+        "reference",
+        "file",
+        "inventory",
+        "reference",
+        "file-inventory.json"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Android View",
+        "Canvas",
+        "ValueAnimator"
+      ],
+      "doc_path": "projects/fluid-slider-android/references/file-inventory.json",
+      "spec_path": "projects/fluid-slider-android/references/file-inventory.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fluid-slider-android/references/file-inventory.json"
+      ]
+    },
+    {
+      "id": "fluid-slider-android.reference.acquisition",
+      "project": "fluid-slider-android",
+      "resource_type": "reference",
+      "name": "acquisition.json",
+      "description": "来源获取与许可原文",
+      "keywords": [
+        "fluid",
+        "slider",
+        "android",
+        "reference",
+        "acquisition",
+        "reference",
+        "acquisition.json"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Android View",
+        "Canvas",
+        "ValueAnimator"
+      ],
+      "doc_path": "projects/fluid-slider-android/references/acquisition.json",
+      "spec_path": "projects/fluid-slider-android/references/acquisition.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fluid-slider-android/references/acquisition.json"
+      ]
+    },
+    {
+      "id": "fluid-slider-android.reference.UPSTREAM-LICENSE",
+      "project": "fluid-slider-android",
+      "resource_type": "reference",
+      "name": "UPSTREAM-LICENSE.txt",
+      "description": "来源获取与许可原文",
+      "keywords": [
+        "fluid",
+        "slider",
+        "android",
+        "reference",
+        "UPSTREAM",
+        "LICENSE",
+        "reference",
+        "UPSTREAM-LICENSE.txt"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Android View",
+        "Canvas",
+        "ValueAnimator"
+      ],
+      "doc_path": "projects/fluid-slider-android/references/UPSTREAM-LICENSE.txt",
+      "spec_path": "projects/fluid-slider-android/references/UPSTREAM-LICENSE.txt",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fluid-slider-android/references/UPSTREAM-LICENSE.txt"
+      ]
+    },
+    {
       "id": "ghost-downloader-3.project",
       "project": "ghost-downloader-3",
       "resource_type": "project",
@@ -17871,6 +18743,925 @@
       ],
       "documents": [
         "projects/panzoom/references/UPSTREAM-LICENSE.txt"
+      ]
+    },
+    {
+      "id": "paper-onboarding.project",
+      "project": "paper-onboarding",
+      "resource_type": "project",
+      "name": "paper-onboarding",
+      "description": "由分页点发起的引导页换色。背景扩散、分页选中与内容交替分别计时。Podspec 声明 iOS 8.0、tvOS 9.0 起，未验证目标设备兼容性。",
+      "keywords": [
+        "paper",
+        "onboarding",
+        "project",
+        "project",
+        "paper-onboarding"
+      ],
+      "platforms": [
+        "iOS",
+        "tvOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "Core Animation",
+        "Auto Layout"
+      ],
+      "doc_path": "projects/paper-onboarding/README.md",
+      "spec_path": "projects/paper-onboarding/manifest.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/paper-onboarding/README.md",
+        "projects/paper-onboarding/manifest.json"
+      ]
+    },
+    {
+      "id": "paper-onboarding.animation.content-exchange",
+      "project": "paper-onboarding",
+      "resource_type": "animation",
+      "name": "图文短退长入（7703）",
+      "description": "新图文出现时旧内容迅速淡掉，标题和说明的相对距离也发生变化。",
+      "keywords": [
+        "图文短退长入",
+        "presence",
+        "paper",
+        "onboarding",
+        "animation",
+        "content",
+        "exchange",
+        "7703"
+      ],
+      "platforms": [
+        "iOS",
+        "tvOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "Core Animation",
+        "Auto Layout"
+      ],
+      "doc_path": "projects/paper-onboarding/animations/content-exchange/README.md",
+      "spec_path": "projects/paper-onboarding/animations/content-exchange/spec.json",
+      "example_paths": [
+        "projects/paper-onboarding/components/intro-pages/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "paper-onboarding.component.intro-pages",
+        "paper-onboarding.example.component-intro-pages",
+        "paper-onboarding.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/paper-onboarding/animations/content-exchange/implementation.md",
+        "projects/paper-onboarding/animations/content-exchange/README.md",
+        "projects/paper-onboarding/animations/content-exchange/source-reference.md",
+        "projects/paper-onboarding/animations/content-exchange/spec.json",
+        "previews/paper-onboarding/7703.gif"
+      ],
+      "code": "7703",
+      "preview_path": "projects/paper-onboarding/components/intro-pages/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#7703",
+      "source_commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "recording_path": "previews/paper-onboarding/7703.gif"
+    },
+    {
+      "id": "paper-onboarding.animation.page-focus",
+      "project": "paper-onboarding",
+      "resource_type": "animation",
+      "name": "分页点扩径与轨道平移（7702）",
+      "description": "旧点缩小，新点放大显出图标，分页轨道继续移动。",
+      "keywords": [
+        "分页点扩径与轨道平移",
+        "navigation",
+        "paper",
+        "onboarding",
+        "animation",
+        "page",
+        "focus",
+        "7702"
+      ],
+      "platforms": [
+        "iOS",
+        "tvOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "Core Animation",
+        "Auto Layout"
+      ],
+      "doc_path": "projects/paper-onboarding/animations/page-focus/README.md",
+      "spec_path": "projects/paper-onboarding/animations/page-focus/spec.json",
+      "example_paths": [
+        "projects/paper-onboarding/components/intro-pages/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "paper-onboarding.component.intro-pages",
+        "paper-onboarding.example.component-intro-pages",
+        "paper-onboarding.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/paper-onboarding/animations/page-focus/implementation.md",
+        "projects/paper-onboarding/animations/page-focus/README.md",
+        "projects/paper-onboarding/animations/page-focus/source-reference.md",
+        "projects/paper-onboarding/animations/page-focus/spec.json",
+        "previews/paper-onboarding/7702.gif"
+      ],
+      "code": "7702",
+      "preview_path": "projects/paper-onboarding/components/intro-pages/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#7702",
+      "source_commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "recording_path": "previews/paper-onboarding/7702.gif"
+    },
+    {
+      "id": "paper-onboarding.animation.point-flood",
+      "project": "paper-onboarding",
+      "resource_type": "animation",
+      "name": "目标分页点向外扩色（7701）",
+      "description": "新页面颜色从目标点附近扩展到整个画面。",
+      "keywords": [
+        "目标分页点向外扩色",
+        "transition",
+        "paper",
+        "onboarding",
+        "animation",
+        "point",
+        "flood",
+        "7701"
+      ],
+      "platforms": [
+        "iOS",
+        "tvOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "Core Animation",
+        "Auto Layout"
+      ],
+      "doc_path": "projects/paper-onboarding/animations/point-flood/README.md",
+      "spec_path": "projects/paper-onboarding/animations/point-flood/spec.json",
+      "example_paths": [
+        "projects/paper-onboarding/components/intro-pages/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "paper-onboarding.component.intro-pages",
+        "paper-onboarding.example.component-intro-pages",
+        "paper-onboarding.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/paper-onboarding/animations/point-flood/implementation.md",
+        "projects/paper-onboarding/animations/point-flood/README.md",
+        "projects/paper-onboarding/animations/point-flood/source-reference.md",
+        "projects/paper-onboarding/animations/point-flood/spec.json",
+        "previews/paper-onboarding/7701.gif"
+      ],
+      "code": "7701",
+      "preview_path": "projects/paper-onboarding/components/intro-pages/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#7701",
+      "source_commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "recording_path": "previews/paper-onboarding/7701.gif"
+    },
+    {
+      "id": "paper-onboarding.component.intro-pages",
+      "project": "paper-onboarding",
+      "resource_type": "component",
+      "name": "扩散式引导分页（7201）",
+      "description": "少量引导页、逐项介绍",
+      "keywords": [
+        "扩散式引导分页",
+        "component",
+        "paper",
+        "onboarding",
+        "component",
+        "intro",
+        "pages",
+        "7201"
+      ],
+      "platforms": [
+        "iOS",
+        "tvOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "Core Animation",
+        "Auto Layout"
+      ],
+      "doc_path": "projects/paper-onboarding/components/intro-pages/README.md",
+      "spec_path": "projects/paper-onboarding/components/intro-pages/spec.json",
+      "example_paths": [
+        "projects/paper-onboarding/components/intro-pages/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "paper-onboarding.animation.point-flood",
+        "paper-onboarding.animation.page-focus",
+        "paper-onboarding.animation.content-exchange",
+        "paper-onboarding.example.component-intro-pages"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/paper-onboarding/components/intro-pages/README.md",
+        "projects/paper-onboarding/components/intro-pages/spec.json"
+      ],
+      "code": "7201",
+      "preview_path": "projects/paper-onboarding/components/intro-pages/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#7201"
+    },
+    {
+      "id": "paper-onboarding.example.component-intro-pages",
+      "project": "paper-onboarding",
+      "resource_type": "example",
+      "name": "扩散式引导分页 · HTML 演示",
+      "description": "左右滑动或点分页圆环。先看背景圆心，再看图标放大和新旧文字交替。",
+      "keywords": [
+        "扩散式引导分页 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "paper-onboarding.component.intro-pages"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "Core Animation",
+        "Auto Layout"
+      ],
+      "doc_path": "projects/paper-onboarding/components/intro-pages/README.md",
+      "spec_path": "projects/paper-onboarding/components/intro-pages/examples/example.json",
+      "example_paths": [
+        "projects/paper-onboarding/components/intro-pages/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "paper-onboarding.component.intro-pages",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/paper-onboarding/components/intro-pages/README.md",
+        "projects/paper-onboarding/components/intro-pages/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。五个并行时长、快速往返后的单层清理、滑动、方向键、减少动态下点击分页"
+    },
+    {
+      "id": "paper-onboarding.design-language.colors",
+      "project": "paper-onboarding",
+      "resource_type": "design-language",
+      "name": "colors",
+      "description": "paper-onboarding / design-language / colors",
+      "keywords": [
+        "paper",
+        "onboarding",
+        "design",
+        "language",
+        "colors",
+        "design-language",
+        "colors"
+      ],
+      "platforms": [
+        "iOS",
+        "tvOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "Core Animation",
+        "Auto Layout"
+      ],
+      "doc_path": "projects/paper-onboarding/design-language/colors.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/paper-onboarding/design-language/colors.md"
+      ]
+    },
+    {
+      "id": "paper-onboarding.design-language.icons",
+      "project": "paper-onboarding",
+      "resource_type": "design-language",
+      "name": "icons",
+      "description": "paper-onboarding / design-language / icons",
+      "keywords": [
+        "paper",
+        "onboarding",
+        "design",
+        "language",
+        "icons",
+        "design-language",
+        "icons"
+      ],
+      "platforms": [
+        "iOS",
+        "tvOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "Core Animation",
+        "Auto Layout"
+      ],
+      "doc_path": "projects/paper-onboarding/design-language/icons.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/paper-onboarding/design-language/icons.md"
+      ]
+    },
+    {
+      "id": "paper-onboarding.design-language.layout",
+      "project": "paper-onboarding",
+      "resource_type": "design-language",
+      "name": "layout",
+      "description": "paper-onboarding / design-language / layout",
+      "keywords": [
+        "paper",
+        "onboarding",
+        "design",
+        "language",
+        "layout",
+        "design-language",
+        "layout"
+      ],
+      "platforms": [
+        "iOS",
+        "tvOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "Core Animation",
+        "Auto Layout"
+      ],
+      "doc_path": "projects/paper-onboarding/design-language/layout.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/paper-onboarding/design-language/layout.md"
+      ]
+    },
+    {
+      "id": "paper-onboarding.design-language.materials",
+      "project": "paper-onboarding",
+      "resource_type": "design-language",
+      "name": "materials",
+      "description": "paper-onboarding / design-language / materials",
+      "keywords": [
+        "paper",
+        "onboarding",
+        "design",
+        "language",
+        "materials",
+        "design-language",
+        "materials"
+      ],
+      "platforms": [
+        "iOS",
+        "tvOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "Core Animation",
+        "Auto Layout"
+      ],
+      "doc_path": "projects/paper-onboarding/design-language/materials.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/paper-onboarding/design-language/materials.md"
+      ]
+    },
+    {
+      "id": "paper-onboarding.design-language.overview",
+      "project": "paper-onboarding",
+      "resource_type": "design-language",
+      "name": "overview",
+      "description": "paper-onboarding / design-language / overview",
+      "keywords": [
+        "paper",
+        "onboarding",
+        "design",
+        "language",
+        "overview",
+        "design-language",
+        "overview"
+      ],
+      "platforms": [
+        "iOS",
+        "tvOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "Core Animation",
+        "Auto Layout"
+      ],
+      "doc_path": "projects/paper-onboarding/design-language/overview.md",
+      "spec_path": "projects/paper-onboarding/design-language/tokens.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/paper-onboarding/design-language/overview.md"
+      ]
+    },
+    {
+      "id": "paper-onboarding.design-language.spacing",
+      "project": "paper-onboarding",
+      "resource_type": "design-language",
+      "name": "spacing",
+      "description": "paper-onboarding / design-language / spacing",
+      "keywords": [
+        "paper",
+        "onboarding",
+        "design",
+        "language",
+        "spacing",
+        "design-language",
+        "spacing"
+      ],
+      "platforms": [
+        "iOS",
+        "tvOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "Core Animation",
+        "Auto Layout"
+      ],
+      "doc_path": "projects/paper-onboarding/design-language/spacing.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/paper-onboarding/design-language/spacing.md"
+      ]
+    },
+    {
+      "id": "paper-onboarding.design-language.typography",
+      "project": "paper-onboarding",
+      "resource_type": "design-language",
+      "name": "typography",
+      "description": "paper-onboarding / design-language / typography",
+      "keywords": [
+        "paper",
+        "onboarding",
+        "design",
+        "language",
+        "typography",
+        "design-language",
+        "typography"
+      ],
+      "platforms": [
+        "iOS",
+        "tvOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "Core Animation",
+        "Auto Layout"
+      ],
+      "doc_path": "projects/paper-onboarding/design-language/typography.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/paper-onboarding/design-language/typography.md"
+      ]
+    },
+    {
+      "id": "paper-onboarding.architecture.overview",
+      "project": "paper-onboarding",
+      "resource_type": "architecture",
+      "name": "overview",
+      "description": "paper-onboarding / architecture / overview",
+      "keywords": [
+        "paper",
+        "onboarding",
+        "architecture",
+        "overview",
+        "architecture",
+        "overview"
+      ],
+      "platforms": [
+        "iOS",
+        "tvOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "Core Animation",
+        "Auto Layout"
+      ],
+      "doc_path": "projects/paper-onboarding/architecture/overview.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/paper-onboarding/architecture/overview.md"
+      ]
+    },
+    {
+      "id": "paper-onboarding.interactions.overview",
+      "project": "paper-onboarding",
+      "resource_type": "interaction",
+      "name": "overview",
+      "description": "paper-onboarding / interactions / overview",
+      "keywords": [
+        "paper",
+        "onboarding",
+        "interactions",
+        "overview",
+        "interaction",
+        "overview"
+      ],
+      "platforms": [
+        "iOS",
+        "tvOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "Core Animation",
+        "Auto Layout"
+      ],
+      "doc_path": "projects/paper-onboarding/interactions/overview.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/paper-onboarding/interactions/overview.md"
+      ]
+    },
+    {
+      "id": "paper-onboarding.reference.license-notes",
+      "project": "paper-onboarding",
+      "resource_type": "reference",
+      "name": "LICENSE-NOTES.md",
+      "description": "paper-onboarding LICENSE-NOTES.md",
+      "keywords": [
+        "paper",
+        "onboarding",
+        "reference",
+        "license",
+        "notes",
+        "reference",
+        "LICENSE-NOTES.md"
+      ],
+      "platforms": [
+        "iOS",
+        "tvOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "Core Animation",
+        "Auto Layout"
+      ],
+      "doc_path": "projects/paper-onboarding/LICENSE-NOTES.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/paper-onboarding/LICENSE-NOTES.md"
+      ]
+    },
+    {
+      "id": "paper-onboarding.reference.backlog",
+      "project": "paper-onboarding",
+      "resource_type": "reference",
+      "name": "BACKLOG.md",
+      "description": "paper-onboarding BACKLOG.md",
+      "keywords": [
+        "paper",
+        "onboarding",
+        "reference",
+        "backlog",
+        "reference",
+        "BACKLOG.md"
+      ],
+      "platforms": [
+        "iOS",
+        "tvOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "Core Animation",
+        "Auto Layout"
+      ],
+      "doc_path": "projects/paper-onboarding/BACKLOG.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/paper-onboarding/BACKLOG.md"
+      ]
+    },
+    {
+      "id": "paper-onboarding.reference.motion-review",
+      "project": "paper-onboarding",
+      "resource_type": "reference",
+      "name": "动画版本复核与演示边界",
+      "description": "paper-onboarding 对照基线与复核提交，含逐项差异和候选路径",
+      "keywords": [
+        "paper",
+        "onboarding",
+        "reference",
+        "motion",
+        "review",
+        "reference",
+        "动画版本复核与演示边界"
+      ],
+      "platforms": [
+        "iOS",
+        "tvOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "Core Animation",
+        "Auto Layout"
+      ],
+      "doc_path": "projects/paper-onboarding/references/motion-review.md",
+      "spec_path": "projects/paper-onboarding/references/motion-review.json",
+      "example_paths": [],
+      "related_resource_ids": [
+        "paper-onboarding.animation.point-flood",
+        "paper-onboarding.animation.page-focus",
+        "paper-onboarding.animation.content-exchange"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified",
+        "inferred"
+      ],
+      "documents": [
+        "projects/paper-onboarding/references/motion-review.md"
+      ]
+    },
+    {
+      "id": "paper-onboarding.reference.source-map",
+      "project": "paper-onboarding",
+      "resource_type": "reference",
+      "name": "source-map.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "paper",
+        "onboarding",
+        "reference",
+        "source",
+        "map",
+        "reference",
+        "source-map.json"
+      ],
+      "platforms": [
+        "iOS",
+        "tvOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "Core Animation",
+        "Auto Layout"
+      ],
+      "doc_path": "projects/paper-onboarding/references/source-map.json",
+      "spec_path": "projects/paper-onboarding/references/source-map.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/paper-onboarding/references/source-map.json"
+      ]
+    },
+    {
+      "id": "paper-onboarding.reference.animation-discovery",
+      "project": "paper-onboarding",
+      "resource_type": "reference",
+      "name": "animation-discovery.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "paper",
+        "onboarding",
+        "reference",
+        "animation",
+        "discovery",
+        "reference",
+        "animation-discovery.json"
+      ],
+      "platforms": [
+        "iOS",
+        "tvOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "Core Animation",
+        "Auto Layout"
+      ],
+      "doc_path": "projects/paper-onboarding/references/animation-discovery.json",
+      "spec_path": "projects/paper-onboarding/references/animation-discovery.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "unverified"
+      ],
+      "documents": [
+        "projects/paper-onboarding/references/animation-discovery.json"
+      ]
+    },
+    {
+      "id": "paper-onboarding.reference.file-inventory",
+      "project": "paper-onboarding",
+      "resource_type": "reference",
+      "name": "file-inventory.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "paper",
+        "onboarding",
+        "reference",
+        "file",
+        "inventory",
+        "reference",
+        "file-inventory.json"
+      ],
+      "platforms": [
+        "iOS",
+        "tvOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "Core Animation",
+        "Auto Layout"
+      ],
+      "doc_path": "projects/paper-onboarding/references/file-inventory.json",
+      "spec_path": "projects/paper-onboarding/references/file-inventory.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/paper-onboarding/references/file-inventory.json"
+      ]
+    },
+    {
+      "id": "paper-onboarding.reference.acquisition",
+      "project": "paper-onboarding",
+      "resource_type": "reference",
+      "name": "acquisition.json",
+      "description": "来源获取与许可原文",
+      "keywords": [
+        "paper",
+        "onboarding",
+        "reference",
+        "acquisition",
+        "reference",
+        "acquisition.json"
+      ],
+      "platforms": [
+        "iOS",
+        "tvOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "Core Animation",
+        "Auto Layout"
+      ],
+      "doc_path": "projects/paper-onboarding/references/acquisition.json",
+      "spec_path": "projects/paper-onboarding/references/acquisition.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/paper-onboarding/references/acquisition.json"
+      ]
+    },
+    {
+      "id": "paper-onboarding.reference.UPSTREAM-LICENSE",
+      "project": "paper-onboarding",
+      "resource_type": "reference",
+      "name": "UPSTREAM-LICENSE.txt",
+      "description": "来源获取与许可原文",
+      "keywords": [
+        "paper",
+        "onboarding",
+        "reference",
+        "UPSTREAM",
+        "LICENSE",
+        "reference",
+        "UPSTREAM-LICENSE.txt"
+      ],
+      "platforms": [
+        "iOS",
+        "tvOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "Core Animation",
+        "Auto Layout"
+      ],
+      "doc_path": "projects/paper-onboarding/references/UPSTREAM-LICENSE.txt",
+      "spec_path": "projects/paper-onboarding/references/UPSTREAM-LICENSE.txt",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/paper-onboarding/references/UPSTREAM-LICENSE.txt"
       ]
     },
     {
@@ -30860,6 +32651,87 @@
       ]
     },
     {
+      "id": "fluid-slider-android.reference.previews",
+      "project": "fluid-slider-android",
+      "resource_type": "guide",
+      "name": "Fluid Slider 预览清单",
+      "description": "按代号定位 HTML 演示和规格",
+      "keywords": [
+        "fluid",
+        "slider",
+        "android",
+        "reference",
+        "previews",
+        "guide",
+        "Fluid Slider 预览清单"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "original_stack": [
+        "Kotlin",
+        "Android View",
+        "Canvas",
+        "ValueAnimator"
+      ],
+      "doc_path": "previews/fluid-slider-android/README.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [
+        "fluid-slider-android.component.fluid-slider",
+        "fluid-slider-android.animation.bubble-lift",
+        "fluid-slider-android.animation.metaball-bridge"
+      ],
+      "license": "MIT",
+      "verification": [
+        "original-reimplementation"
+      ],
+      "documents": [
+        "previews/fluid-slider-android/README.md"
+      ]
+    },
+    {
+      "id": "paper-onboarding.reference.previews",
+      "project": "paper-onboarding",
+      "resource_type": "guide",
+      "name": "Paper Onboarding 预览清单",
+      "description": "按代号定位 HTML 演示和规格",
+      "keywords": [
+        "paper",
+        "onboarding",
+        "reference",
+        "previews",
+        "guide",
+        "Paper Onboarding 预览清单"
+      ],
+      "platforms": [
+        "iOS",
+        "tvOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "Core Animation",
+        "Auto Layout"
+      ],
+      "doc_path": "previews/paper-onboarding/README.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [
+        "paper-onboarding.component.intro-pages",
+        "paper-onboarding.animation.point-flood",
+        "paper-onboarding.animation.page-focus",
+        "paper-onboarding.animation.content-exchange"
+      ],
+      "license": "MIT",
+      "verification": [
+        "original-reimplementation"
+      ],
+      "documents": [
+        "previews/paper-onboarding/README.md"
+      ]
+    },
+    {
       "id": "knowledge-base.preview-guide",
       "project": "shared",
       "resource_type": "guide",
@@ -30898,7 +32770,9 @@
         "number-flow.reference.previews",
         "auto-animate.reference.previews",
         "embla-carousel.reference.previews",
-        "panzoom.reference.previews"
+        "panzoom.reference.previews",
+        "fluid-slider-android.reference.previews",
+        "paper-onboarding.reference.previews"
       ],
       "license": "analysis; see linked upstream licenses",
       "verification": [
@@ -31068,6 +32942,37 @@
       ],
       "documents": [
         "shared/comparisons/motion-review-20261214.md"
+      ]
+    },
+    {
+      "id": "shared.comparisons.native-mobile-motion",
+      "project": "shared",
+      "resource_type": "shared-pattern",
+      "name": "native-mobile-motion",
+      "description": "跨项目分析；参数仍归原项目",
+      "keywords": [
+        "shared",
+        "comparisons",
+        "native",
+        "mobile",
+        "motion",
+        "shared-pattern",
+        "native-mobile-motion"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "original_stack": [],
+      "doc_path": "shared/comparisons/native-mobile-motion.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "analysis; see linked upstream licenses",
+      "verification": [
+        "inferred"
+      ],
+      "documents": [
+        "shared/comparisons/native-mobile-motion.md"
       ]
     },
     {
@@ -31646,7 +33551,9 @@
         "number-flow.example.component-number-display",
         "auto-animate.example.component-animated-list",
         "embla-carousel.example.component-snap-rail",
-        "panzoom.example.component-zoom-viewport"
+        "panzoom.example.component-zoom-viewport",
+        "fluid-slider-android.example.component-fluid-slider",
+        "paper-onboarding.example.component-intro-pages"
       ],
       "license": "analysis; see linked upstream licenses",
       "verification": [

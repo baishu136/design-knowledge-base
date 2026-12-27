@@ -1,0 +1,114 @@
+{
+  "project": "paper-onboarding",
+  "version": {
+    "date": "2026-12-28",
+    "branch": "master",
+    "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+    "commit_date": "2021-01-26T13:11:32+03:00",
+    "baseline": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+    "source_snapshot": null,
+    "verified_blobs": 83,
+    "archive_sha256": null
+  },
+  "method": "默认分支 master 浅克隆，git fsck --full 通过，共 83 个 Git blob。仅检查源码与配置，未构建上游。",
+  "animations": [
+    {
+      "code": "7701",
+      "id": "paper-onboarding.animation.point-flood",
+      "source_commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "added": false,
+      "files": [
+        {
+          "path": "Source/PaperOnboarding.swift",
+          "source_sha256": "b143afcca5b2d22d1b6f78d75da4acd24b50bae0cbd27dff5e4f0e5057f31888",
+          "review_sha256": "b143afcca5b2d22d1b6f78d75da4acd24b50bae0cbd27dff5e4f0e5057f31888",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PaperOnboarding.swift"
+        },
+        {
+          "path": "Source/PageView/PageView.swift",
+          "source_sha256": "6336b4fb44608796afa6d2880d5313705dd44c1f4e2806de1a27dccabe0fdd2a",
+          "review_sha256": "6336b4fb44608796afa6d2880d5313705dd44c1f4e2806de1a27dccabe0fdd2a",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PageView/PageView.swift"
+        },
+        {
+          "path": "Source/FillAnimationView/FillAnimationView.swift",
+          "source_sha256": "7bad5685e02ec4b4f46bf9cd2596126b8388b2a243d87c2fb9ddd2f2a77bb985",
+          "review_sha256": "7bad5685e02ec4b4f46bf9cd2596126b8388b2a243d87c2fb9ddd2f2a77bb985",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/FillAnimationView/FillAnimationView.swift"
+        }
+      ],
+      "review": "新页面颜色从目标点附近扩展到整个画面。"
+    },
+    {
+      "code": "7702",
+      "id": "paper-onboarding.animation.page-focus",
+      "source_commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "added": false,
+      "files": [
+        {
+          "path": "Source/PageView/PageView.swift",
+          "source_sha256": "6336b4fb44608796afa6d2880d5313705dd44c1f4e2806de1a27dccabe0fdd2a",
+          "review_sha256": "6336b4fb44608796afa6d2880d5313705dd44c1f4e2806de1a27dccabe0fdd2a",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PageView/PageView.swift"
+        },
+        {
+          "path": "Source/PageView/PageContainerView/PageContainer.swift",
+          "source_sha256": "10c6481c276387503f560c660622240dc2b0683d05ca25a74381cbaa640d6fcf",
+          "review_sha256": "10c6481c276387503f560c660622240dc2b0683d05ca25a74381cbaa640d6fcf",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PageView/PageContainerView/PageContainer.swift"
+        },
+        {
+          "path": "Source/PageView/Item/PageViewItem.swift",
+          "source_sha256": "2f4b2b85cbf771c26c65684c66ac6b621155045f8e0fd22cd963a45010dc5569",
+          "review_sha256": "2f4b2b85cbf771c26c65684c66ac6b621155045f8e0fd22cd963a45010dc5569",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PageView/Item/PageViewItem.swift"
+        },
+        {
+          "path": "Source/PaperOnboardingDataSource.swift",
+          "source_sha256": "627c3d361996e750f68ae83dbad684861ee2835339e245f5ec9e68536277c2bf",
+          "review_sha256": "627c3d361996e750f68ae83dbad684861ee2835339e245f5ec9e68536277c2bf",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PaperOnboardingDataSource.swift"
+        }
+      ],
+      "review": "旧点缩小，新点放大显出图标，分页轨道继续移动。"
+    },
+    {
+      "code": "7703",
+      "id": "paper-onboarding.animation.content-exchange",
+      "source_commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "added": false,
+      "files": [
+        {
+          "path": "Source/PaperOnboarding.swift",
+          "source_sha256": "b143afcca5b2d22d1b6f78d75da4acd24b50bae0cbd27dff5e4f0e5057f31888",
+          "review_sha256": "b143afcca5b2d22d1b6f78d75da4acd24b50bae0cbd27dff5e4f0e5057f31888",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PaperOnboarding.swift"
+        },
+        {
+          "path": "Source/OnboardingContentView/OnboardingContentView.swift",
+          "source_sha256": "d6c688dcdb62b4f396e82d67f05289e57be6c12448fbef6c0061197eda1eb43d",
+          "review_sha256": "d6c688dcdb62b4f396e82d67f05289e57be6c12448fbef6c0061197eda1eb43d",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/OnboardingContentView/OnboardingContentView.swift"
+        },
+        {
+          "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+          "source_sha256": "9a679342085e5a5355de120e73b684280a067a6c28d796023688b332a125008d",
+          "review_sha256": "9a679342085e5a5355de120e73b684280a067a6c28d796023688b332a125008d",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/OnboardingContentView/Item/OnboardingContantViewItem.swift"
+        }
+      ],
+      "review": "新图文出现时旧内容迅速淡掉，标题和说明的相对距离也发生变化。"
+    }
+  ],
+  "candidates": []
+}

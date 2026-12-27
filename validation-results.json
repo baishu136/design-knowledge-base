@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "status": "passed",
   "checks": {
-    "json_files_parsed": 504,
-    "indexed_resources": 709,
+    "json_files_parsed": 527,
+    "indexed_resources": 757,
     "shouzhuo_skill_files": 35,
     "auto-animate_reviewed_animations": 3,
     "auto-animate_text_snapshot_files_checked": 168,
@@ -17,6 +17,8 @@
     "droiddeck_text_snapshot_files_checked": 2112,
     "embla-carousel_reviewed_animations": 2,
     "embla-carousel_text_snapshot_files_checked": 2730,
+    "fluid-slider-android_reviewed_animations": 2,
+    "fluid-slider-android_text_snapshot_files_checked": 30,
     "ghost-downloader-3_reviewed_animations": 6,
     "ghost-downloader-3_text_snapshot_files_checked": 759,
     "lilt_reviewed_animations": 14,
@@ -27,6 +29,8 @@
     "number-flow_text_snapshot_files_checked": 231,
     "panzoom_reviewed_animations": 2,
     "panzoom_text_snapshot_files_checked": 44,
+    "paper-onboarding_reviewed_animations": 3,
+    "paper-onboarding_text_snapshot_files_checked": 26,
     "smooth-option-switcher_reviewed_animations": 3,
     "smooth-option-switcher_text_snapshot_files_checked": 15,
     "sonner_reviewed_animations": 2,
@@ -37,9 +41,9 @@
     "ui-moments_text_snapshot_files_checked": 122,
     "uiverse-galaxy_reviewed_animations": 23,
     "uiverse-galaxy_text_snapshot_files_checked": 3803,
-    "source_records_checked": 1954,
-    "unique_cited_source_files": 390,
-    "parameter_evidence_bindings": 430,
+    "source_records_checked": 2013,
+    "unique_cited_source_files": 405,
+    "parameter_evidence_bindings": 456,
     "example_harness": {
       "result": "passed",
       "scope": "scroll controller cancellation, replacement, disposal, missing DOM, moving target and one-frame boundary; loader clock cap, reset, wrap and phase",
@@ -62,25 +66,25 @@
       "example_round_trips": 10
     },
     "numbered_previews": {
-      "projects": 16,
-      "animated_gifs": 135,
+      "projects": 18,
+      "animated_gifs": 140,
       "pages_routes": {
         "mode": "Offline Playwright route fixture for GitHub Pages project subpath",
-        "codes": 208,
+        "codes": 215,
         "interactions": [
           "4615",
           "6613",
           "6612"
         ]
       },
-      "codes": 208,
-      "unique_html_files": 151,
+      "codes": 215,
+      "unique_html_files": 153,
       "dedicated_animation_pages": 79,
       "scope": "local index, paths, aliases, SHA-256 and recorded Chromium interaction checks"
     },
     "html_demos": {
-      "components": 73,
-      "unique_files": 72,
+      "components": 75,
+      "unique_files": 74,
       "browser": "156.0.8078.4",
       "evidence": "verified saved scenario and file hashes"
     }
@@ -4379,6 +4383,266 @@
       "pattern": "startY: (\\d+),",
       "spec_pointer": "properties.start_y",
       "value": 0
+    },
+    {
+      "project": "fluid-slider-android",
+      "animation": "bubble-lift",
+      "source_commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "source_path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 56,
+      "pattern": "ANIMATION_DURATION = (\\d+)",
+      "spec_pointer": "timing.duration_ms",
+      "value": 400
+    },
+    {
+      "project": "fluid-slider-android",
+      "animation": "bubble-lift",
+      "source_commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "source_path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 62,
+      "pattern": "METABALL_RISE_DISTANCE = ([\\d.]+)f",
+      "spec_pointer": "properties.travel_h",
+      "value": 1.1
+    },
+    {
+      "project": "fluid-slider-android",
+      "animation": "bubble-lift",
+      "source_commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "source_path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 45,
+      "pattern": "BAR_VERTICAL_OFFSET = ([\\d.]+)f",
+      "spec_pointer": "properties.bar_top_h",
+      "value": 1.5
+    },
+    {
+      "project": "fluid-slider-android",
+      "animation": "metaball-bridge",
+      "source_commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "source_path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 52,
+      "pattern": "BOTTOM_CIRCLE_DIAMETER = ([\\d.]+)",
+      "spec_pointer": "properties.lower_diameter_h",
+      "value": 25
+    },
+    {
+      "project": "fluid-slider-android",
+      "animation": "metaball-bridge",
+      "source_commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "source_path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 51,
+      "pattern": "TOP_CIRCLE_DIAMETER = ([\\d.]+)",
+      "spec_pointer": "properties.upper_diameter_h",
+      "value": 1
+    },
+    {
+      "project": "fluid-slider-android",
+      "animation": "metaball-bridge",
+      "source_commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "source_path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 61,
+      "pattern": "METABALL_MAX_DISTANCE = ([\\d.]+)",
+      "spec_pointer": "properties.max_distance_h",
+      "value": 15
+    },
+    {
+      "project": "fluid-slider-android",
+      "animation": "metaball-bridge",
+      "source_commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "source_path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 57,
+      "pattern": "TOP_SPREAD_FACTOR = ([\\d.]+)",
+      "spec_pointer": "properties.top_spread",
+      "value": 0.4
+    },
+    {
+      "project": "fluid-slider-android",
+      "animation": "metaball-bridge",
+      "source_commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "source_path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 58,
+      "pattern": "BOTTOM_START_SPREAD_FACTOR = ([\\d.]+)",
+      "spec_pointer": "properties.bottom_start",
+      "value": 0.25
+    },
+    {
+      "project": "fluid-slider-android",
+      "animation": "metaball-bridge",
+      "source_commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "source_path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 59,
+      "pattern": "BOTTOM_END_SPREAD_FACTOR = ([\\d.]+)",
+      "spec_pointer": "properties.bottom_end",
+      "value": 0.1
+    },
+    {
+      "project": "fluid-slider-android",
+      "animation": "metaball-bridge",
+      "source_commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "source_path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 60,
+      "pattern": "METABALL_HANDLER_FACTOR = ([\\d.]+)",
+      "spec_pointer": "properties.handle",
+      "value": 2.4
+    },
+    {
+      "project": "paper-onboarding",
+      "animation": "point-flood",
+      "source_commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "source_path": "Source/PaperOnboarding.swift",
+      "line": 105,
+      "pattern": "centerPosition: postion, duration: ([\\d.]+)",
+      "spec_pointer": "timing.duration_ms",
+      "value": 500
+    },
+    {
+      "project": "paper-onboarding",
+      "animation": "point-flood",
+      "source_commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "source_path": "Source/FillAnimationView/FillAnimationView.swift",
+      "line": 41,
+      "pattern": "bounds.size.height\\) \\* ([\\d.]+)",
+      "spec_pointer": "properties.radius_factor",
+      "value": 1.5
+    },
+    {
+      "project": "paper-onboarding",
+      "animation": "point-flood",
+      "source_commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "source_path": "Source/FillAnimationView/FillAnimationView.swift",
+      "line": 55,
+      "pattern": "arcCenter: position, radius: (\\d+),",
+      "spec_pointer": "start_state.radius_pt",
+      "value": 1
+    },
+    {
+      "project": "paper-onboarding",
+      "animation": "page-focus",
+      "source_commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "source_path": "Source/PageView/PageView.swift",
+      "line": 16,
+      "pattern": "var duration: Double = ([\\d.]+)",
+      "spec_pointer": "timing.duration_ms.track",
+      "value": 700
+    },
+    {
+      "project": "paper-onboarding",
+      "animation": "page-focus",
+      "source_commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "source_path": "Source/PageView/PageView.swift",
+      "line": 16,
+      "pattern": "var duration: Double = ([\\d.]+)",
+      "spec_pointer": "timing.duration_ms.item",
+      "value": 350
+    },
+    {
+      "project": "paper-onboarding",
+      "animation": "page-focus",
+      "source_commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "source_path": "Source/PageView/PageView.swift",
+      "line": 91,
+      "pattern": "duration: duration \\* ([\\d.]+)",
+      "spec_pointer": "properties.item_factor",
+      "value": 0.5
+    },
+    {
+      "project": "paper-onboarding",
+      "animation": "page-focus",
+      "source_commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "source_path": "Source/PageView/PageView.swift",
+      "line": 17,
+      "pattern": "var space: CGFloat = (\\d+)",
+      "spec_pointer": "properties.gap_pt",
+      "value": 20
+    },
+    {
+      "project": "paper-onboarding",
+      "animation": "page-focus",
+      "source_commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "source_path": "Source/PageView/PageView.swift",
+      "line": 66,
+      "pattern": "pageView.alpha = ([\\d.]+)",
+      "spec_pointer": "properties.alpha",
+      "value": 0.4
+    },
+    {
+      "project": "paper-onboarding",
+      "animation": "page-focus",
+      "source_commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "source_path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 25,
+      "pattern": "lineWidth: CGFloat = (\\d+)",
+      "spec_pointer": "properties.stroke_pt",
+      "value": 3
+    },
+    {
+      "project": "paper-onboarding",
+      "animation": "page-focus",
+      "source_commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "source_path": "Source/PaperOnboardingDataSource.swift",
+      "line": 59,
+      "pattern": "onboardinPageItemRadius\\(\\) -> CGFloat \\{\\s+return (\\d+)",
+      "spec_pointer": "start_state.radius_pt",
+      "value": 8
+    },
+    {
+      "project": "paper-onboarding",
+      "animation": "page-focus",
+      "source_commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "source_path": "Source/PaperOnboardingDataSource.swift",
+      "line": 63,
+      "pattern": "onboardingPageItemSelectedRadius\\(\\) -> CGFloat \\{\\s+return (\\d+)",
+      "spec_pointer": "end_state.radius_pt",
+      "value": 22
+    },
+    {
+      "project": "paper-onboarding",
+      "animation": "content-exchange",
+      "source_commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "source_path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "line": 21,
+      "pattern": "showDuration: Double = ([\\d.]+)",
+      "spec_pointer": "timing.duration_ms.show",
+      "value": 800
+    },
+    {
+      "project": "paper-onboarding",
+      "animation": "content-exchange",
+      "source_commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "source_path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "line": 22,
+      "pattern": "hideDuration: Double = ([\\d.]+)",
+      "spec_pointer": "timing.duration_ms.hide",
+      "value": 200
+    },
+    {
+      "project": "paper-onboarding",
+      "animation": "content-exchange",
+      "source_commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "source_path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "line": 20,
+      "pattern": "dyOffsetAnimation: CGFloat = (\\d+)",
+      "spec_pointer": "properties.offset_pt",
+      "value": 110
+    },
+    {
+      "project": "paper-onboarding",
+      "animation": "content-exchange",
+      "source_commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "source_path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "line": 134,
+      "pattern": "titleCenterConstraint\\?\\.constant /= (\\d+)",
+      "spec_pointer": "properties.title_show_divisor",
+      "value": 2
+    },
+    {
+      "project": "paper-onboarding",
+      "animation": "content-exchange",
+      "source_commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "source_path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "line": 119,
+      "pattern": "titleCenterConstraint\\?\\.constant \\*= ([\\d.]+)",
+      "spec_pointer": "properties.title_hide_multiplier",
+      "value": 1.3
     },
     {
       "project": "mihon",

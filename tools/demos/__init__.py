@@ -10,6 +10,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 STUDIES = {}
 BRANDS = {
+    'fluid-slider-android':'Fluid Slider','paper-onboarding':'Paper Onboarding',
     'embla-carousel':'Embla Carousel','panzoom':'Panzoom',
     'sonner':'Sonner','number-flow':'Number Flow','auto-animate':'AutoAnimate',
     'lilt': 'Lilt',
@@ -49,6 +50,8 @@ from .web import install
 install(STUDIES)
 from .gestures import install as install_gestures
 install_gestures(STUDIES)
+from .native_mobile import install as install_native_mobile
+install_native_mobile(STUDIES)
 
 
 def render(template, data):

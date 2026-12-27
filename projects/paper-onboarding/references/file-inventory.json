@@ -1,0 +1,108 @@
+{
+  "files": [
+    {
+      "path": "docs/docsets/PaperOnboardingDemo.docset/Contents/Info.plist",
+      "sha256": "fcae6d6903748c5205112e6986313241f82b856c739d8d66e97759221a7f217e"
+    },
+    {
+      "path": "Package.swift",
+      "sha256": "df30ca5a8317f53f0c415ca4668a688516634859559f4fc5a2688be8ea7c1fcb"
+    },
+    {
+      "path": "paper-onboarding.podspec",
+      "sha256": "b28d11b976e4d6e27c36ffd6fe33027924822530466dc6226da0bf6642d4a496"
+    },
+    {
+      "path": "PaperOnboardingDemo/Constants/Images.swift",
+      "sha256": "679c38a20d497fc53acd08b672fb33ec1c7e69e1b378b0a747f74b7b29d551c4"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboarding/Info.plist",
+      "sha256": "df4ed1d64c3e7c7fabc26f2a85a58d4e7ec5c6f065df7d2ce5041dc2011ecef7"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboarding/PaperOnboarding.h",
+      "sha256": "4f4b0c55657bb68f9b172ab1589b6720f71411abfa91af76b29043be20622a0e"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/AppDelegate.swift",
+      "sha256": "3c5cfae42f37bab370912c763c16e708bc4923c68376837187f67f040efab6f5"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/Base.lproj/LaunchScreen.storyboard",
+      "sha256": "a32438efa8ee55040224e42045adf1a815799a97be3cf1989849adf15a2c5f6d"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/Base.lproj/Main.storyboard",
+      "sha256": "6eb3daa3a4d6b5f9282e5c3f335fb4ee1d56f2394e4329216e946103cfaa2273"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/Info.plist",
+      "sha256": "b797f5999dc5a9c7be4607089d7607ac0263e7694b0c4644aaa3aa811635c3a3"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/ViewController.swift",
+      "sha256": "06c017f8faa20616b314cbc989762db284d4abcc9b11e9706a2d3cff43feabac"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist",
+      "sha256": "d557c2c32fc6258ec28981fa45dc847b76c9968beb90a2e26d13ef9c4ea45c30"
+    },
+    {
+      "path": "PaperOnboardingDemo/Scripts/misen.swift",
+      "sha256": "8a6344c67369fb7591b95164f890132f582c41c2005bf3e4fd30485f513ba2ee"
+    },
+    {
+      "path": "README.md",
+      "sha256": "ad6f0085f287feecf25287165ce9c050c61d651bc49b3a87dda7b11f7a5e41fb"
+    },
+    {
+      "path": "Source/FillAnimationView/FillAnimationView.swift",
+      "sha256": "7bad5685e02ec4b4f46bf9cd2596126b8388b2a243d87c2fb9ddd2f2a77bb985"
+    },
+    {
+      "path": "Source/GestureControl/GestureControl.swift",
+      "sha256": "cd2e2efd1564d3c0e172d8bd9e2df21b9fef4ed63132f3871f968d8c9928f52b"
+    },
+    {
+      "path": "Source/Helpers/Configuring.swift",
+      "sha256": "ad860711166bea78e1a5b85b770c7ebfbc8e98a44d704c6644e5bc4831e111d8"
+    },
+    {
+      "path": "Source/Helpers/ConstraintsHelper.swift",
+      "sha256": "0c0f898c07942d90fe033d0854329bef1af1d4b33557c8d9286f4ce10c311d23"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "sha256": "9a679342085e5a5355de120e73b684280a067a6c28d796023688b332a125008d"
+    },
+    {
+      "path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "sha256": "d6c688dcdb62b4f396e82d67f05289e57be6c12448fbef6c0061197eda1eb43d"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "sha256": "2f4b2b85cbf771c26c65684c66ac6b621155045f8e0fd22cd963a45010dc5569"
+    },
+    {
+      "path": "Source/PageView/PageContainerView/PageContainer.swift",
+      "sha256": "10c6481c276387503f560c660622240dc2b0683d05ca25a74381cbaa640d6fcf"
+    },
+    {
+      "path": "Source/PageView/PageView.swift",
+      "sha256": "6336b4fb44608796afa6d2880d5313705dd44c1f4e2806de1a27dccabe0fdd2a"
+    },
+    {
+      "path": "Source/PaperOnboarding.swift",
+      "sha256": "b143afcca5b2d22d1b6f78d75da4acd24b50bae0cbd27dff5e4f0e5057f31888"
+    },
+    {
+      "path": "Source/PaperOnboardingDataSource.swift",
+      "sha256": "627c3d361996e750f68ae83dbad684861ee2835339e245f5ec9e68536277c2bf"
+    },
+    {
+      "path": "Source/PaperOnboardingDelegate.swift",
+      "sha256": "4f565fcf1a42b5c4aaac8a1292e9e6937aea2c8c2bc9e46311fdbdcd561f2127"
+    }
+  ]
+}

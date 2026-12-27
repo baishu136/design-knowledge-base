@@ -2231,6 +2231,29 @@
       "aliases": []
     },
     {
+      "code": "6201",
+      "id": "fluid-slider-android.component.fluid-slider",
+      "project": "fluid-slider-android",
+      "brand": "Fluid Slider",
+      "type": "component",
+      "name": "液滴数值滑条（6201）",
+      "hint": "按住底条拖动，松开回落。可切换悬浮读数、试播横拖，或用方向键微调。",
+      "path": "projects/fluid-slider-android/components/fluid-slider/examples/demo.html",
+      "doc": "projects/fluid-slider-android/components/fluid-slider/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "滑块与旋钮",
+      "summary": "范围明确、需要拖动时读数的连续选择",
+      "license": "MIT",
+      "commit": "20ff3c9bc3e7",
+      "gallery": true,
+      "canonical": "6201",
+      "aliases": [
+        "6701",
+        "6702"
+      ]
+    },
+    {
       "code": "6611",
       "id": "lilt.animation.busy-result",
       "project": "lilt",
@@ -2563,6 +2586,54 @@
       "aliases": []
     },
     {
+      "code": "6701",
+      "id": "fluid-slider-android.animation.bubble-lift",
+      "project": "fluid-slider-android",
+      "brand": "Fluid Slider",
+      "type": "animation",
+      "name": "数值气泡超调与回落（6701）",
+      "hint": "按住数值条或点抬起，观察超调。松手或点放下看回落。",
+      "path": "projects/fluid-slider-android/components/fluid-slider/examples/demo.html",
+      "doc": "projects/fluid-slider-android/animations/bubble-lift/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "滑块与旋钮",
+      "gif": "fluid-slider-android/6701.gif",
+      "summary": "400 ms",
+      "license": "MIT",
+      "commit": "20ff3c9bc3e7",
+      "gallery": false,
+      "canonical": "6201",
+      "aliases": [
+        "6201",
+        "6702"
+      ]
+    },
+    {
+      "code": "6702",
+      "id": "fluid-slider-android.animation.metaball-bridge",
+      "project": "fluid-slider-android",
+      "brand": "Fluid Slider",
+      "type": "animation",
+      "name": "双圆液桥随动变形（6702）",
+      "hint": "拖动读数或点演示横拖，观察条与圆之间的连接形状。",
+      "path": "projects/fluid-slider-android/components/fluid-slider/examples/demo.html",
+      "doc": "projects/fluid-slider-android/animations/metaball-bridge/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "滑块与旋钮",
+      "gif": "fluid-slider-android/6702.gif",
+      "summary": "动态物理时长",
+      "license": "MIT",
+      "commit": "20ff3c9bc3e7",
+      "gallery": false,
+      "canonical": "6201",
+      "aliases": [
+        "6201",
+        "6701"
+      ]
+    },
+    {
       "code": "7101",
       "id": "uiverse-galaxy.component.pushable-3d-button",
       "project": "uiverse-galaxy",
@@ -2692,6 +2763,30 @@
       "canonical": "7106",
       "aliases": [
         "7616"
+      ]
+    },
+    {
+      "code": "7201",
+      "id": "paper-onboarding.component.intro-pages",
+      "project": "paper-onboarding",
+      "brand": "Paper Onboarding",
+      "type": "component",
+      "name": "扩散式引导分页（7201）",
+      "hint": "左右滑动或点分页圆环。先看背景圆心，再看图标放大和新旧文字交替。",
+      "path": "projects/paper-onboarding/components/intro-pages/examples/demo.html",
+      "doc": "projects/paper-onboarding/components/intro-pages/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "导航与布局",
+      "summary": "少量引导页、逐项介绍",
+      "license": "MIT",
+      "commit": "6d11dda69156",
+      "gallery": true,
+      "canonical": "7201",
+      "aliases": [
+        "7701",
+        "7702",
+        "7703"
       ]
     },
     {
@@ -3189,6 +3284,81 @@
       "gallery": true,
       "canonical": "7633",
       "aliases": []
+    },
+    {
+      "code": "7701",
+      "id": "paper-onboarding.animation.point-flood",
+      "project": "paper-onboarding",
+      "brand": "Paper Onboarding",
+      "type": "animation",
+      "name": "目标分页点向外扩色（7701）",
+      "hint": "点下一页，观察新背景从目标分页点开始扩张。",
+      "path": "projects/paper-onboarding/components/intro-pages/examples/demo.html",
+      "doc": "projects/paper-onboarding/animations/point-flood/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "导航与布局",
+      "gif": "paper-onboarding/7701.gif",
+      "summary": "500 ms · CAMediaTimingFunction.easeIn",
+      "license": "MIT",
+      "commit": "6d11dda69156",
+      "gallery": false,
+      "canonical": "7201",
+      "aliases": [
+        "7201",
+        "7702",
+        "7703"
+      ]
+    },
+    {
+      "code": "7702",
+      "id": "paper-onboarding.animation.page-focus",
+      "project": "paper-onboarding",
+      "brand": "Paper Onboarding",
+      "type": "animation",
+      "name": "分页点扩径与轨道平移（7702）",
+      "hint": "连续前进再回退，比较旧点填色、扩径与轨道位移。",
+      "path": "projects/paper-onboarding/components/intro-pages/examples/demo.html",
+      "doc": "projects/paper-onboarding/animations/page-focus/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "导航与布局",
+      "gif": "paper-onboarding/7702.gif",
+      "summary": "track:700ms / item:350ms",
+      "license": "MIT",
+      "commit": "6d11dda69156",
+      "gallery": false,
+      "canonical": "7201",
+      "aliases": [
+        "7201",
+        "7701",
+        "7703"
+      ]
+    },
+    {
+      "code": "7703",
+      "id": "paper-onboarding.animation.content-exchange",
+      "project": "paper-onboarding",
+      "brand": "Paper Onboarding",
+      "type": "animation",
+      "name": "图文短退长入（7703）",
+      "hint": "左右滑动，比较旧图文的短退场和新内容的长入场。",
+      "path": "projects/paper-onboarding/components/intro-pages/examples/demo.html",
+      "doc": "projects/paper-onboarding/animations/content-exchange/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "导航与布局",
+      "gif": "paper-onboarding/7703.gif",
+      "summary": "show:800ms / hide:200ms · curveEaseOut",
+      "license": "MIT",
+      "commit": "6d11dda69156",
+      "gallery": false,
+      "canonical": "7201",
+      "aliases": [
+        "7201",
+        "7701",
+        "7702"
+      ]
     },
     {
       "code": "8101",

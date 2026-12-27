@@ -1,0 +1,252 @@
+{
+  "schema_version": "1.0",
+  "project": "paper-onboarding",
+  "component_id": "paper-onboarding.component.intro-pages",
+  "id": "paper-onboarding.example.component-intro-pages",
+  "name": "扩散式引导分页 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+  "upstream_repository": "https://github.com/Ramotion/paper-onboarding",
+  "upstream_license": "MIT",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "Source/PaperOnboarding.swift",
+      "symbol": "PaperOnboarding.currentIndex",
+      "line": 94,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "b143afcca5b2d22d1b6f78d75da4acd24b50bae0cbd27dff5e4f0e5057f31888",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PaperOnboarding.swift#L94"
+    },
+    {
+      "path": "Source/PaperOnboarding.swift",
+      "symbol": "tapAction",
+      "line": 144,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "b143afcca5b2d22d1b6f78d75da4acd24b50bae0cbd27dff5e4f0e5057f31888",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PaperOnboarding.swift#L144"
+    },
+    {
+      "path": "Source/PaperOnboardingDataSource.swift",
+      "symbol": "onboardingPageItemColor",
+      "line": 55,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "627c3d361996e750f68ae83dbad684861ee2835339e245f5ec9e68536277c2bf",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PaperOnboardingDataSource.swift#L55"
+    },
+    {
+      "path": "Source/PaperOnboardingDataSource.swift",
+      "symbol": "onboardinPageItemRadius",
+      "line": 59,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "627c3d361996e750f68ae83dbad684861ee2835339e245f5ec9e68536277c2bf",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PaperOnboardingDataSource.swift#L59"
+    },
+    {
+      "path": "Source/PaperOnboardingDataSource.swift",
+      "symbol": "onboardingPageItemSelectedRadius",
+      "line": 63,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "627c3d361996e750f68ae83dbad684861ee2835339e245f5ec9e68536277c2bf",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PaperOnboardingDataSource.swift#L63"
+    },
+    {
+      "path": "Source/PageView/PageView.swift",
+      "symbol": "PageView.duration",
+      "line": 16,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "6336b4fb44608796afa6d2880d5313705dd44c1f4e2806de1a27dccabe0fdd2a",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PageView/PageView.swift#L16"
+    },
+    {
+      "path": "Source/PageView/PageView.swift",
+      "symbol": "moveContainerTo",
+      "line": 163,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "6336b4fb44608796afa6d2880d5313705dd44c1f4e2806de1a27dccabe0fdd2a",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PageView/PageView.swift#L163"
+    },
+    {
+      "path": "Source/PageView/PageView.swift",
+      "symbol": "PageView.currentIndex",
+      "line": 91,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "6336b4fb44608796afa6d2880d5313705dd44c1f4e2806de1a27dccabe0fdd2a",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PageView/PageView.swift#L91"
+    },
+    {
+      "path": "Source/PageView/PageContainerView/PageContainer.swift",
+      "symbol": "currenteIndex",
+      "line": 40,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "10c6481c276387503f560c660622240dc2b0683d05ca25a74381cbaa640d6fcf",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PageView/PageContainerView/PageContainer.swift#L40"
+    },
+    {
+      "path": "Source/PageView/PageContainerView/PageContainer.swift",
+      "symbol": "animationItem",
+      "line": 57,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "10c6481c276387503f560c660622240dc2b0683d05ca25a74381cbaa640d6fcf",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PageView/PageContainerView/PageContainer.swift#L57"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "symbol": "animationSelected",
+      "line": 44,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "2f4b2b85cbf771c26c65684c66ac6b621155045f8e0fd22cd963a45010dc5569",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PageView/Item/PageViewItem.swift#L44"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "symbol": "PageViewItem.init",
+      "line": 25,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "2f4b2b85cbf771c26c65684c66ac6b621155045f8e0fd22cd963a45010dc5569",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PageView/Item/PageViewItem.swift#L25"
+    },
+    {
+      "path": "Source/PageView/PageView.swift",
+      "symbol": "PageView.alpha",
+      "line": 66,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "6336b4fb44608796afa6d2880d5313705dd44c1f4e2806de1a27dccabe0fdd2a",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PageView/PageView.swift#L66"
+    },
+    {
+      "path": "Source/PaperOnboarding.swift",
+      "symbol": "pageViewBottomConstant",
+      "line": 67,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "b143afcca5b2d22d1b6f78d75da4acd24b50bae0cbd27dff5e4f0e5057f31888",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PaperOnboarding.swift#L67"
+    },
+    {
+      "path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "symbol": "Constants",
+      "line": 20,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "d6c688dcdb62b4f396e82d67f05289e57be6c12448fbef6c0061197eda1eb43d",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/OnboardingContentView/OnboardingContentView.swift#L20"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "symbol": "informationImageWidthConstraint",
+      "line": 178,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "9a679342085e5a5355de120e73b684280a067a6c28d796023688b332a125008d",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/OnboardingContentView/Item/OnboardingContantViewItem.swift#L178"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "symbol": "titleCenterConstraint",
+      "line": 85,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "9a679342085e5a5355de120e73b684280a067a6c28d796023688b332a125008d",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/OnboardingContentView/Item/OnboardingContantViewItem.swift#L85"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/ViewController.swift",
+      "symbol": "titleFont",
+      "line": 127,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "06c017f8faa20616b314cbc989762db284d4abcc9b11e9706a2d3cff43feabac",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/PaperOnboardingDemo/PaperOnboardingDemo/ViewController.swift#L127"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/ViewController.swift",
+      "symbol": "descriptionFont",
+      "line": 128,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "06c017f8faa20616b314cbc989762db284d4abcc9b11e9706a2d3cff43feabac",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/PaperOnboardingDemo/PaperOnboardingDemo/ViewController.swift#L128"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/ViewController.swift",
+      "symbol": "demo.page1",
+      "line": 20,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "06c017f8faa20616b314cbc989762db284d4abcc9b11e9706a2d3cff43feabac",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/PaperOnboardingDemo/PaperOnboardingDemo/ViewController.swift#L20"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/ViewController.swift",
+      "symbol": "demo.page2",
+      "line": 27,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "06c017f8faa20616b314cbc989762db284d4abcc9b11e9706a2d3cff43feabac",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/PaperOnboardingDemo/PaperOnboardingDemo/ViewController.swift#L27"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/ViewController.swift",
+      "symbol": "demo.page3",
+      "line": 34,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "06c017f8faa20616b314cbc989762db284d4abcc9b11e9706a2d3cff43feabac",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/PaperOnboardingDemo/PaperOnboardingDemo/ViewController.swift#L34"
+    },
+    {
+      "path": "Source/GestureControl/GestureControl.swift",
+      "symbol": "swipeLeft",
+      "line": 28,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "cd2e2efd1564d3c0e172d8bd9e2df21b9fef4ed63132f3871f968d8c9928f52b",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/GestureControl/GestureControl.swift#L28"
+    },
+    {
+      "path": "Source/PaperOnboardingDelegate.swift",
+      "symbol": "enableTapsOnPageControl",
+      "line": 57,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "4f565fcf1a42b5c4aaac8a1292e9e6937aea2c8c2bc9e46311fdbdcd561f2127",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PaperOnboardingDelegate.swift#L57"
+    },
+    {
+      "path": "Source/PageView/PageView.swift",
+      "symbol": "PageView.height",
+      "line": 81,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "6336b4fb44608796afa6d2880d5313705dd44c1f4e2806de1a27dccabe0fdd2a",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PageView/PageView.swift#L81"
+    },
+    {
+      "path": "paper-onboarding.podspec",
+      "symbol": "deployment_target",
+      "line": 11,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "b28d11b976e4d6e27c36ffd6fe33027924822530466dc6226da0bf6642d4a496",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/paper-onboarding.podspec#L11"
+    },
+    {
+      "path": "Source/FillAnimationView/FillAnimationView.swift",
+      "symbol": "fillAnimation",
+      "line": 39,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "7bad5685e02ec4b4f46bf9cd2596126b8388b2a243d87c2fb9ddd2f2a77bb985",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/FillAnimationView/FillAnimationView.swift#L39"
+    },
+    {
+      "path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "symbol": "showItemView",
+      "line": 132,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "d6c688dcdb62b4f396e82d67f05289e57be6c12448fbef6c0061197eda1eb43d",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/OnboardingContentView/OnboardingContentView.swift#L132"
+    }
+  ],
+  "scope": "左右滑动或点分页圆环。先看背景圆心，再看图标放大和新旧文字交替。",
+  "differences": "使用 Demo 三组背景色，独立绘制图标与图文。以 420pt 宽为基准缩放，CSS 圆形裁切近似 Core Animation，位移按居中约束推导，未运行 UIKit。浏览器自定滑动阈值和快速切换清理策略，补充减少动态与键盘入口。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。五个并行时长、快速往返后的单层清理、滑动、方向键、减少动态下点击分页",
+  "runtime_evidence": "component-validation.json"
+}

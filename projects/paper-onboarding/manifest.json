@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "id": "paper-onboarding",
+  "name": "Paper Onboarding",
+  "description": "由分页点发起的引导页换色。背景扩散、分页选中与内容交替分别计时。Podspec 声明 iOS 8.0、tvOS 9.0 起，未验证目标设备兼容性。",
+  "repository": "https://github.com/Ramotion/paper-onboarding",
+  "branch": "master",
+  "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+  "version": "6.1.5",
+  "analysis_date": "2026-12-28",
+  "platforms": [
+    "iOS",
+    "tvOS"
+  ],
+  "stack": [
+    "Swift",
+    "UIKit",
+    "Core Animation",
+    "Auto Layout"
+  ],
+  "source_directories": {
+    "ui": [
+      "Source/PaperOnboarding.swift",
+      "Source/PageView",
+      "Source/OnboardingContentView"
+    ],
+    "motion": [
+      "Source/FillAnimationView",
+      "Source/PageView",
+      "Source/OnboardingContentView"
+    ],
+    "theme": [
+      "Source/PaperOnboardingDataSource.swift",
+      "PaperOnboardingDemo/PaperOnboardingDemo/ViewController.swift"
+    ]
+  },
+  "source_snapshot": "source-repositories/paper-onboarding",
+  "license": "MIT",
+  "coverage": {
+    "status": "core-system-and-selected-high-value-resources",
+    "scanned_text_files": 26,
+    "discovery_hits": 210,
+    "components": 1,
+    "animations": 3,
+    "original_app_runtime": false
+  },
+  "design_features": "由分页点发起的引导页换色。背景扩散、分页选中与内容交替分别计时。Podspec 声明 iOS 8.0、tvOS 9.0 起，未验证目标设备兼容性。",
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "not_portable": [
+    "业务状态容器、私有模块路径与平台导航不能整体复制",
+    "第三方组件的未追溯默认动效不能当作项目 Token"
+  ],
+  "backlog": "BACKLOG.md",
+  "version_source": "paper-onboarding.podspec",
+  "priority_modules": [
+    "Source/PaperOnboarding.swift",
+    "Source/PageView",
+    "Source/OnboardingContentView"
+  ],
+  "motion_review": {
+    "date": "2026-12-28",
+    "branch": "master",
+    "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+    "commit_date": "2021-01-26T13:11:32+03:00",
+    "baseline": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+    "source_snapshot": null,
+    "verified_blobs": 83,
+    "archive_sha256": null
+  }
+}

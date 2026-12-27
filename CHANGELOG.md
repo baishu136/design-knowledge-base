@@ -1,5 +1,10 @@
 # 变更记录
 
+## 2026-12-28 — 原生移动动效
+
+- 新增 Fluid Slider 0.3.1 和 Paper Onboarding 6.1.5，2 个组件、5 组动画、29 条 Token。版本按仓库内的库配置记录。
+- 新增可直接拖动的液滴滑条和三轨并行引导页。[跨平台迁移](shared/comparisons/native-mobile-motion.md)记录手势、几何与平台差异。录制素材来自本库浏览器重写。
+
 ## 2026-12-28 — 手势导航
 
 - 新增 Embla Carousel 9.0.0-rc04 与 Panzoom 4.6.2，共 2 个组件、4 组动画、22 条参数。保留原有代号。

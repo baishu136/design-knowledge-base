@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "id": "fluid-slider-android",
+  "name": "Fluid Slider",
+  "description": "数值标签在未操作时嵌入滑条。按住后浮起，液滴连接跟随手指移动，松开时回落。最低 API 16。",
+  "repository": "https://github.com/Ramotion/fluid-slider-android",
+  "branch": "master",
+  "commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+  "version": "0.3.1",
+  "analysis_date": "2026-12-28",
+  "platforms": [
+    "Android"
+  ],
+  "stack": [
+    "Kotlin",
+    "Android View",
+    "Canvas",
+    "ValueAnimator"
+  ],
+  "source_directories": {
+    "ui": [
+      "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt"
+    ],
+    "motion": [
+      "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt"
+    ],
+    "theme": [
+      "fluid-slider/src/main/res/values/attrs.xml",
+      "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt"
+    ]
+  },
+  "source_snapshot": "source-repositories/fluid-slider-android",
+  "license": "MIT",
+  "coverage": {
+    "status": "core-system-and-selected-high-value-resources",
+    "scanned_text_files": 30,
+    "discovery_hits": 142,
+    "components": 1,
+    "animations": 2,
+    "original_app_runtime": false
+  },
+  "design_features": "数值标签在未操作时嵌入滑条。按住后浮起，液滴连接跟随手指移动，松开时回落。最低 API 16。",
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "not_portable": [
+    "业务状态容器、私有模块路径与平台导航不能整体复制",
+    "第三方组件的未追溯默认动效不能当作项目 Token"
+  ],
+  "backlog": "BACKLOG.md",
+  "version_source": "fluid-slider/build.gradle",
+  "priority_modules": [
+    "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt"
+  ],
+  "motion_review": {
+    "date": "2026-12-28",
+    "branch": "master",
+    "commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+    "commit_date": "2020-04-07T09:58:06+03:00",
+    "baseline": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+    "source_snapshot": null,
+    "verified_blobs": 65,
+    "archive_sha256": null
+  }
+}

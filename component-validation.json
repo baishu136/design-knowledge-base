@@ -1,7 +1,7 @@
 {
   "browser": "156.0.8078.4",
-  "probe_sha256": "0bf1b8057759a36c70518a350221edaf8984ea1baf0feace67b3273c44ade690",
-  "gallery_sha256": "cfb0f253983b54f72d002eae8622b310d330571be7ec4d4bef118d5b8d28fe14",
+  "probe_sha256": "5445fe56dca65c8287958de18814c8e1d74de168be96587aad202aa8c79a078c",
+  "gallery_sha256": "36086f9f8e9bfb64255b9e6aab9e6461cb42e6d918a663403219fe1c8adda39e",
   "components": {
     "cherry-studio-app.component.bottom-sheet": {
       "path": "projects/cherry-studio-app/components/bottom-sheet/examples/demo.html",
@@ -439,6 +439,18 @@
       "path": "projects/panzoom/components/zoom-viewport/examples/demo.html",
       "sha256": "15a3523a2a0d0447f39a613ff13d95dbd4fb5a235cbae9028df840784fd015fd",
       "scope": "真实滚轮缩放、定点误差小于 1 CSS px、平移、按钮步进与键盘复位",
+      "passed": true
+    },
+    "fluid-slider-android.component.fluid-slider": {
+      "path": "projects/fluid-slider-android/components/fluid-slider/examples/demo.html",
+      "sha256": "615d69971c1ab9e0cebef59c94e32008c23570c52fd1005405625a2c16e5865e",
+      "scope": "液桥双曲线、抬升终点、快速反向后归位、拖动、按键边界与减少动态",
+      "passed": true
+    },
+    "paper-onboarding.component.intro-pages": {
+      "path": "projects/paper-onboarding/components/intro-pages/examples/demo.html",
+      "sha256": "6bd54880a721ac75df20e4168b7819fb148b86b6c23e22c4fe9ad35c63dc1ca4",
+      "scope": "五个并行时长、快速往返后的单层清理、滑动、方向键、减少动态下点击分页",
       "passed": true
     }
   },

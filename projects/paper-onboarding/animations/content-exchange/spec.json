@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "id": "paper-onboarding.animation.content-exchange",
+  "name": "图文短退长入",
+  "project": "paper-onboarding",
+  "category": "presence",
+  "effect": "新图文出现时旧内容迅速淡掉，标题和说明的相对距离也发生变化。",
+  "applicable": "简短插图说明",
+  "not_applicable": "要求精确还原滚动位置的长内容",
+  "trigger": "创建目标内容项",
+  "start_state": {
+    "in_alpha": 0,
+    "out_alpha": 1
+  },
+  "end_state": {
+    "in_alpha": 1,
+    "out_removed": true
+  },
+  "timing": {
+    "duration_ms": {
+      "show": 800,
+      "hide": 200
+    },
+    "delay_ms": 0,
+    "easing": "curveEaseOut",
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "offset_pt": 110,
+    "title_show_divisor": 2,
+    "title_hide_multiplier": 1.3
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": [
+    "起点同时挂载新旧项",
+    "200ms 清退旧视图",
+    "800ms 新项完成"
+  ],
+  "synchronization": "入场先把说明底约束设为 110、标题间距减半并布局，再动画到 0 与原间距。退场把说明底约束减 110、标题间距乘 1.3 并淡出。110pt 是约束量，不能直接当作整组的屏幕位移。分析：减少两段正文同时可见的时间。",
+  "interruption": "每次新建 item，旧项在完成回调移除。快速翻页需关注多代内容重叠。独立示例只保留当前项与最近一条退场项。",
+  "gesture": null,
+  "accessibility": "未见完整的系统减少动态分支。animated:false 仍会走背景动画，内容和点的部分实现忽略此标志。示例禁用全部过渡，并补充键盘与读数。",
+  "dependencies": [
+    "Swift",
+    "UIKit",
+    "Core Animation",
+    "Auto Layout"
+  ],
+  "sources": [
+    {
+      "path": "Source/PaperOnboarding.swift",
+      "symbol": "PaperOnboarding.currentIndex",
+      "line": 94,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "b143afcca5b2d22d1b6f78d75da4acd24b50bae0cbd27dff5e4f0e5057f31888",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PaperOnboarding.swift#L94"
+    },
+    {
+      "path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "symbol": "currentItem",
+      "line": 44,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "d6c688dcdb62b4f396e82d67f05289e57be6c12448fbef6c0061197eda1eb43d",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/OnboardingContentView/OnboardingContentView.swift#L44"
+    },
+    {
+      "path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "symbol": "Constants",
+      "line": 20,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "d6c688dcdb62b4f396e82d67f05289e57be6c12448fbef6c0061197eda1eb43d",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/OnboardingContentView/OnboardingContentView.swift#L20"
+    },
+    {
+      "path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "symbol": "showItemView",
+      "line": 132,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "d6c688dcdb62b4f396e82d67f05289e57be6c12448fbef6c0061197eda1eb43d",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/OnboardingContentView/OnboardingContentView.swift#L132"
+    },
+    {
+      "path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "symbol": "hideItemView",
+      "line": 113,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "d6c688dcdb62b4f396e82d67f05289e57be6c12448fbef6c0061197eda1eb43d",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/OnboardingContentView/OnboardingContentView.swift#L113"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "symbol": "titleCenterConstraint",
+      "line": 85,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "9a679342085e5a5355de120e73b684280a067a6c28d796023688b332a125008d",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/OnboardingContentView/Item/OnboardingContantViewItem.swift#L85"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "symbol": "informationImageWidthConstraint",
+      "line": 178,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "9a679342085e5a5355de120e73b684280a067a6c28d796023688b332a125008d",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/OnboardingContentView/Item/OnboardingContantViewItem.swift#L178"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "每次构造新视图并 layoutIfNeeded，图片解码和布局可能抢占主线程。提前准备相邻页，动态字号变化后重新量尺寸。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "7703",
+  "display_name": "图文短退长入（7703）",
+  "example_paths": [
+    "projects/paper-onboarding/components/intro-pages/examples/demo.html"
+  ],
+  "related_resources": [
+    "paper-onboarding.component.intro-pages",
+    "paper-onboarding.example.component-intro-pages"
+  ],
+  "preview_path": "projects/paper-onboarding/components/intro-pages/examples/demo.html"
+}

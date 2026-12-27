@@ -288,6 +288,8 @@ from author_web import build_web
 build_web()
 from author_gestures import build_gestures
 build_gestures()
+from author_native_mobile import build_native_mobile
+build_native_mobile()
 from author_review import enrich
 enrich(PROJECTS)
 manifests=[finish_project(p) for p in PROJECTS.values()]

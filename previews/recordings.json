@@ -2096,6 +2096,62 @@
       "browser": "156.0.8078.4",
       "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
+    "6701": {
+      "id": "fluid-slider-android.animation.bubble-lift",
+      "code": "6701",
+      "path": "previews/fluid-slider-android/6701.gif",
+      "demo": "projects/fluid-slider-android/components/fluid-slider/examples/demo.html",
+      "source_sha256": "615d69971c1ab9e0cebef59c94e32008c23570c52fd1005405625a2c16e5865e",
+      "sha256": "90e38fcb44378092a4c3c7f407a131b81c7af5491c6b5c012208b93ca59f85f4",
+      "width": 340,
+      "height": 245,
+      "frames": 19,
+      "actions": [
+        "#lift",
+        730,
+        "#lift",
+        620
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 185,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "3d242742839fef21261a9e88095bcfd074528e16df5d7315ef5be3855488a391"
+    },
+    "6702": {
+      "id": "fluid-slider-android.animation.metaball-bridge",
+      "code": "6702",
+      "path": "previews/fluid-slider-android/6702.gif",
+      "demo": "projects/fluid-slider-android/components/fluid-slider/examples/demo.html",
+      "source_sha256": "615d69971c1ab9e0cebef59c94e32008c23570c52fd1005405625a2c16e5865e",
+      "sha256": "b82e4a8c7da38254327d87888f6d95b8d7f6f55107fae20907dfca333495877e",
+      "width": 340,
+      "height": 245,
+      "frames": 22,
+      "actions": [
+        "#trace",
+        2080
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 185,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "3d242742839fef21261a9e88095bcfd074528e16df5d7315ef5be3855488a391"
+    },
     "7611": {
       "id": "uiverse-galaxy.animation.pushable-depth-press",
       "code": "7611",
@@ -2739,6 +2795,95 @@
       },
       "browser": "156.0.8078.4",
       "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
+    },
+    "7701": {
+      "id": "paper-onboarding.animation.point-flood",
+      "code": "7701",
+      "path": "previews/paper-onboarding/7701.gif",
+      "demo": "projects/paper-onboarding/components/intro-pages/examples/demo.html",
+      "source_sha256": "6bd54880a721ac75df20e4168b7819fb148b86b6c23e22c4fe9ad35c63dc1ca4",
+      "sha256": "89fba3ecc7a47f3a8f186d9adf30774adfbc53ab91e647f473de25da46831eaa",
+      "width": 340,
+      "height": 245,
+      "frames": 29,
+      "actions": [
+        "#paperNext",
+        990,
+        "#paperNext",
+        960
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 185,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "3d242742839fef21261a9e88095bcfd074528e16df5d7315ef5be3855488a391"
+    },
+    "7702": {
+      "id": "paper-onboarding.animation.page-focus",
+      "code": "7702",
+      "path": "previews/paper-onboarding/7702.gif",
+      "demo": "projects/paper-onboarding/components/intro-pages/examples/demo.html",
+      "source_sha256": "6bd54880a721ac75df20e4168b7819fb148b86b6c23e22c4fe9ad35c63dc1ca4",
+      "sha256": "252162ff1ebaebb9869c463f8cc7b9a7090aeb9e3c8504e74ad7e962fcf52f5b",
+      "width": 340,
+      "height": 245,
+      "frames": 29,
+      "actions": [
+        "#paperNext",
+        900,
+        "#paperPrev",
+        900
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 185,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "3d242742839fef21261a9e88095bcfd074528e16df5d7315ef5be3855488a391"
+    },
+    "7703": {
+      "id": "paper-onboarding.animation.content-exchange",
+      "code": "7703",
+      "path": "previews/paper-onboarding/7703.gif",
+      "demo": "projects/paper-onboarding/components/intro-pages/examples/demo.html",
+      "source_sha256": "6bd54880a721ac75df20e4168b7819fb148b86b6c23e22c4fe9ad35c63dc1ca4",
+      "sha256": "a05bf804e00bbd59a65dbe61cae7aafff01df4327cb9975da6c7a42cbe258ded",
+      "width": 340,
+      "height": 245,
+      "frames": 43,
+      "actions": [
+        "#paperNext",
+        1050,
+        "#paperNext",
+        950,
+        "#paperReplay",
+        920
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 185,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "3d242742839fef21261a9e88095bcfd074528e16df5d7315ef5be3855488a391"
     },
     "8611": {
       "id": "ui-moments.animation.ink-bleed-switch",

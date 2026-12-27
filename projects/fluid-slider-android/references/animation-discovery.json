@@ -1,0 +1,1439 @@
+{
+  "scope": "full snapshot supported text extensions; lexical hits are candidates, not confirmed animations",
+  "patterns": {
+    "timing-spring": "withTiming|withSpring|tween\\(|spring\\(|TweenSpec|animateTo\\(|withDecay",
+    "presence-layout": "AnimatedVisibility|AnimatedContent|Crossfade|animateContentSize|AnimatePresence|motion\\.|layoutId|LayoutAnimation|FadeIn|FadeOut",
+    "gesture-scroll": "Gesture\\.|anchoredDraggable|pointerInput|requestAnimationFrame|scrollTo\\(|useAnimatedScrollHandler|useMotionValue|withFrameNanos",
+    "css-rendering": "@keyframes|transition:|animation:|animate-|RuntimeShader|Shader|Canvas|Skia|BlurView|backdrop-filter|graphicsLayer|ValueAnimator|ObjectAnimator|TransitionManager",
+    "accessibility-motion": "useReducedMotion|ReduceMotion|prefers-reduced-motion|MotionDurationScale|ANIMATOR_DURATION_SCALE",
+    "native-motion": "CABasicAnimation|CATransaction|UIView.animate|duration|[Gg]esture|[Tt]ouch|ValueAnimator|Interpolator|[Mm]etaball|[Cc]ircle|[Tt]ransition|[Cc]onstraint|[Cc]anvas"
+  },
+  "hits": [
+    {
+      "path": "fluid-slider/build.gradle",
+      "line": 6,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/build.gradle",
+      "line": 48,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/AndroidManifest.xml",
+      "line": 1,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 1,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 3,
+      "categories": [
+        "css-rendering",
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 14,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 15,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 16,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 82,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 83,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 84,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 87,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 88,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 96,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 97,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 98,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 101,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 108,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 113,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 141,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 190,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 227,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 238,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 247,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 259,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 272,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 303,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 323,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 324,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 325,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 328,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 329,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 348,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 362,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 379,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 380,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 381,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 383,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 386,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 389,
+      "categories": [
+        "css-rendering",
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 390,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 393,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 395,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 396,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 398,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 399,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 400,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 402,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 405,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 408,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 416,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 421,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 422,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 424,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 426,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 427,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 434,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 435,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 443,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 444,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 448,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 473,
+      "categories": [
+        "css-rendering",
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 476,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 477,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 479,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 480,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 486,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 487,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 493,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 498,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 502,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 510,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 511,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 524,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 525,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 526,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 527,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 534,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 556,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 563,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 565,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 569,
+      "categories": [
+        "css-rendering",
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 581,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 586,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 588,
+      "categories": [
+        "css-rendering",
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 591,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 595,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 596,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 601,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 602,
+      "categories": [
+        "css-rendering",
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 605,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "line": 609,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider/src/main/res/values/attrs.xml",
+      "line": 11,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple/build.gradle",
+      "line": 9,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple/build.gradle",
+      "line": 36,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/AndroidManifest.xml",
+      "line": 3,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/kotlin/com/ramotion/fluidslider/example/simple/MainActivity.kt",
+      "line": 1,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/kotlin/com/ramotion/fluidslider/example/simple/MainActivity.kt",
+      "line": 7,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/res/layout/activity_main.xml",
+      "line": 2,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/res/layout/activity_main.xml",
+      "line": 8,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/res/layout/activity_main.xml",
+      "line": 10,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/res/layout/activity_main.xml",
+      "line": 17,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/res/layout/activity_main.xml",
+      "line": 18,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/res/layout/activity_main.xml",
+      "line": 19,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/res/layout/activity_main.xml",
+      "line": 20,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/res/layout/activity_main.xml",
+      "line": 22,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/res/layout/activity_main.xml",
+      "line": 35,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/res/layout/activity_main.xml",
+      "line": 36,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/res/layout/activity_main.xml",
+      "line": 37,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/res/layout/activity_main.xml",
+      "line": 38,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/res/layout/activity_main.xml",
+      "line": 39,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/res/layout/activity_main.xml",
+      "line": 41,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/build.gradle",
+      "line": 8,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/build.gradle",
+      "line": 36,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/src/main/AndroidManifest.xml",
+      "line": 3,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/src/main/java/com/ramotion/fluidslider/example/simple/java/MainActivity.java",
+      "line": 1,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/src/main/java/com/ramotion/fluidslider/example/simple/java/MainActivity.java",
+      "line": 7,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/src/main/res/layout/activity_main.xml",
+      "line": 2,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/src/main/res/layout/activity_main.xml",
+      "line": 9,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/src/main/res/layout/activity_main.xml",
+      "line": 16,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/src/main/res/layout/activity_main.xml",
+      "line": 17,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/src/main/res/layout/activity_main.xml",
+      "line": 18,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/src/main/res/layout/activity_main.xml",
+      "line": 19,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/src/main/res/layout/activity_main.xml",
+      "line": 21,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/src/main/res/layout/activity_main.xml",
+      "line": 34,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/src/main/res/layout/activity_main.xml",
+      "line": 35,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/src/main/res/layout/activity_main.xml",
+      "line": 36,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/src/main/res/layout/activity_main.xml",
+      "line": 37,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/src/main/res/layout/activity_main.xml",
+      "line": 38,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/src/main/res/layout/activity_main.xml",
+      "line": 40,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 1,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 15,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 41,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 45,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 50,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 70,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 115,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 121,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 144,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 149,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 150,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 152,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    }
+  ]
+}

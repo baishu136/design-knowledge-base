@@ -1,0 +1,2113 @@
+{
+  "scope": "full snapshot supported text extensions; lexical hits are candidates, not confirmed animations",
+  "patterns": {
+    "timing-spring": "withTiming|withSpring|tween\\(|spring\\(|TweenSpec|animateTo\\(|withDecay",
+    "presence-layout": "AnimatedVisibility|AnimatedContent|Crossfade|animateContentSize|AnimatePresence|motion\\.|layoutId|LayoutAnimation|FadeIn|FadeOut",
+    "gesture-scroll": "Gesture\\.|anchoredDraggable|pointerInput|requestAnimationFrame|scrollTo\\(|useAnimatedScrollHandler|useMotionValue|withFrameNanos",
+    "css-rendering": "@keyframes|transition:|animation:|animate-|RuntimeShader|Shader|Canvas|Skia|BlurView|backdrop-filter|graphicsLayer|ValueAnimator|ObjectAnimator|TransitionManager",
+    "accessibility-motion": "useReducedMotion|ReduceMotion|prefers-reduced-motion|MotionDurationScale|ANIMATOR_DURATION_SCALE",
+    "native-motion": "CABasicAnimation|CATransaction|UIView.animate|duration|[Gg]esture|[Tt]ouch|ValueAnimator|Interpolator|[Mm]etaball|[Cc]ircle|[Tt]ransition|[Cc]onstraint|[Cc]anvas"
+  },
+  "hits": [
+    {
+      "path": "Package.swift",
+      "line": 5,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "paper-onboarding.podspec",
+      "line": 10,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/Base.lproj/LaunchScreen.storyboard",
+      "line": 2,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/Base.lproj/LaunchScreen.storyboard",
+      "line": 4,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/Base.lproj/LaunchScreen.storyboard",
+      "line": 24,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/Base.lproj/Main.storyboard",
+      "line": 2,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/Base.lproj/Main.storyboard",
+      "line": 8,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/Base.lproj/Main.storyboard",
+      "line": 9,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/Base.lproj/Main.storyboard",
+      "line": 25,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/Base.lproj/Main.storyboard",
+      "line": 27,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/Base.lproj/Main.storyboard",
+      "line": 28,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/Base.lproj/Main.storyboard",
+      "line": 29,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/Base.lproj/Main.storyboard",
+      "line": 34,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/Base.lproj/Main.storyboard",
+      "line": 39,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/Base.lproj/Main.storyboard",
+      "line": 40,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/Base.lproj/Main.storyboard",
+      "line": 41,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/Base.lproj/Main.storyboard",
+      "line": 42,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/Base.lproj/Main.storyboard",
+      "line": 43,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/Base.lproj/Main.storyboard",
+      "line": 51,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/ViewController.swift",
+      "line": 52,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/ViewController.swift",
+      "line": 55,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/ViewController.swift",
+      "line": 56,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/ViewController.swift",
+      "line": 57,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/ViewController.swift",
+      "line": 64,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/ViewController.swift",
+      "line": 88,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "PaperOnboardingDemo/PaperOnboardingDemo/ViewController.swift",
+      "line": 89,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 1,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 16,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 22,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 78,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 81,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 83,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 90,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 163,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 171,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/FillAnimationView/FillAnimationView.swift",
+      "line": 15,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/FillAnimationView/FillAnimationView.swift",
+      "line": 26,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/FillAnimationView/FillAnimationView.swift",
+      "line": 31,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/FillAnimationView/FillAnimationView.swift",
+      "line": 32,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/FillAnimationView/FillAnimationView.swift",
+      "line": 39,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/FillAnimationView/FillAnimationView.swift",
+      "line": 42,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/FillAnimationView/FillAnimationView.swift",
+      "line": 44,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/FillAnimationView/FillAnimationView.swift",
+      "line": 45,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/FillAnimationView/FillAnimationView.swift",
+      "line": 46,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/FillAnimationView/FillAnimationView.swift",
+      "line": 54,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/FillAnimationView/FillAnimationView.swift",
+      "line": 71,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/FillAnimationView/FillAnimationView.swift",
+      "line": 73,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/FillAnimationView/FillAnimationView.swift",
+      "line": 74,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/FillAnimationView/FillAnimationView.swift",
+      "line": 88,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/FillAnimationView/FillAnimationView.swift",
+      "line": 91,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/FillAnimationView/FillAnimationView.swift",
+      "line": 92,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/GestureControl/GestureControl.swift",
+      "line": 2,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/GestureControl/GestureControl.swift",
+      "line": 11,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/GestureControl/GestureControl.swift",
+      "line": 12,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/GestureControl/GestureControl.swift",
+      "line": 15,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/GestureControl/GestureControl.swift",
+      "line": 17,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/GestureControl/GestureControl.swift",
+      "line": 19,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/GestureControl/GestureControl.swift",
+      "line": 20,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/GestureControl/GestureControl.swift",
+      "line": 22,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/GestureControl/GestureControl.swift",
+      "line": 27,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/GestureControl/GestureControl.swift",
+      "line": 29,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/GestureControl/GestureControl.swift",
+      "line": 31,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/GestureControl/GestureControl.swift",
+      "line": 33,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/GestureControl/GestureControl.swift",
+      "line": 35,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/GestureControl/GestureControl.swift",
+      "line": 39,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/GestureControl/GestureControl.swift",
+      "line": 40,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/GestureControl/GestureControl.swift",
+      "line": 55,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/GestureControl/GestureControl.swift",
+      "line": 57,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/GestureControl/GestureControl.swift",
+      "line": 58,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/Helpers/ConstraintsHelper.swift",
+      "line": 2,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/Helpers/ConstraintsHelper.swift",
+      "line": 11,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/Helpers/ConstraintsHelper.swift",
+      "line": 12,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/Helpers/ConstraintsHelper.swift",
+      "line": 13,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/Helpers/ConstraintsHelper.swift",
+      "line": 16,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/Helpers/ConstraintsHelper.swift",
+      "line": 27,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/Helpers/ConstraintsHelper.swift",
+      "line": 28,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/Helpers/ConstraintsHelper.swift",
+      "line": 32,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/Helpers/ConstraintsHelper.swift",
+      "line": 39,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/Helpers/ConstraintsHelper.swift",
+      "line": 40,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/Helpers/ConstraintsHelper.swift",
+      "line": 41,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/Helpers/ConstraintsHelper.swift",
+      "line": 45,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/Helpers/ConstraintsHelper.swift",
+      "line": 46,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/Helpers/ConstraintsHelper.swift",
+      "line": 49,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/Helpers/ConstraintsHelper.swift",
+      "line": 56,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/Helpers/ConstraintsHelper.swift",
+      "line": 57,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/Helpers/ConstraintsHelper.swift",
+      "line": 58,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/Helpers/ConstraintsHelper.swift",
+      "line": 62,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/Helpers/ConstraintsHelper.swift",
+      "line": 63,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/Helpers/ConstraintsHelper.swift",
+      "line": 67,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/Helpers/ConstraintsHelper.swift",
+      "line": 74,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/Helpers/ConstraintsHelper.swift",
+      "line": 75,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/Helpers/ConstraintsHelper.swift",
+      "line": 76,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "line": 13,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "line": 14,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "line": 15,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "line": 16,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "line": 17,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "line": 40,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "line": 45,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "line": 53,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "line": 60,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "line": 81,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "line": 82,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "line": 88,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "line": 107,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "line": 116,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "line": 117,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "line": 136,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "line": 144,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "line": 153,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "line": 161,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "line": 170,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "line": 176,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "line": 177,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "line": 182,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "line": 183,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/Item/OnboardingContantViewItem.swift",
+      "line": 188,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "line": 47,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "line": 49,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "line": 62,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "line": 66,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "line": 67,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "line": 113,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "line": 118,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "line": 119,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "line": 121,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "line": 132,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "line": 133,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "line": 134,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "line": 138,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "line": 139,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/OnboardingContentView/OnboardingContentView.swift",
+      "line": 141,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 13,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 14,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 22,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 28,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 29,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 44,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 46,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 48,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 49,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 51,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 53,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 54,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 70,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 74,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 75,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 76,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 77,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 78,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 80,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 81,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 87,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 96,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 110,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 115,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 116,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 128,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 130,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 131,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 139,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 140,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 141,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 150,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "line": 151,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageContainerView/PageContainer.swift",
+      "line": 40,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageContainerView/PageContainer.swift",
+      "line": 44,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageContainerView/PageContainer.swift",
+      "line": 47,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageContainerView/PageContainer.swift",
+      "line": 57,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageContainerView/PageContainer.swift",
+      "line": 59,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageContainerView/PageContainer.swift",
+      "line": 65,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageContainerView/PageContainer.swift",
+      "line": 69,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageContainerView/PageContainer.swift",
+      "line": 83,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageContainerView/PageContainer.swift",
+      "line": 89,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageContainerView/PageContainer.swift",
+      "line": 99,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageContainerView/PageContainer.swift",
+      "line": 107,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageContainerView/PageContainer.swift",
+      "line": 108,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageContainerView/PageContainer.swift",
+      "line": 112,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageContainerView/PageContainer.swift",
+      "line": 122,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageContainerView/PageContainer.swift",
+      "line": 130,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageView.swift",
+      "line": 16,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageView.swift",
+      "line": 27,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageView.swift",
+      "line": 65,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageView.swift",
+      "line": 69,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageView.swift",
+      "line": 71,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageView.swift",
+      "line": 91,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageView.swift",
+      "line": 92,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageView.swift",
+      "line": 130,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageView.swift",
+      "line": 134,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageView.swift",
+      "line": 135,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageView.swift",
+      "line": 163,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PageView/PageView.swift",
+      "line": 173,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PaperOnboarding.swift",
+      "line": 64,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PaperOnboarding.swift",
+      "line": 98,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PaperOnboarding.swift",
+      "line": 100,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PaperOnboarding.swift",
+      "line": 105,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PaperOnboarding.swift",
+      "line": 109,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PaperOnboarding.swift",
+      "line": 131,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PaperOnboarding.swift",
+      "line": 138,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PaperOnboarding.swift",
+      "line": 140,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PaperOnboarding.swift",
+      "line": 141,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PaperOnboarding.swift",
+      "line": 144,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PaperOnboarding.swift",
+      "line": 150,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PaperOnboarding.swift",
+      "line": 151,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PaperOnboarding.swift",
+      "line": 204,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PaperOnboarding.swift",
+      "line": 206,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PaperOnboarding.swift",
+      "line": 208,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PaperOnboarding.swift",
+      "line": 210,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PaperOnboarding.swift",
+      "line": 212,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Source/PaperOnboardingDelegate.swift",
+      "line": 25,
+      "categories": [
+        "native-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    }
+  ]
+}

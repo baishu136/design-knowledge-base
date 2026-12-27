@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "id": "fluid-slider-android.component.fluid-slider",
+  "name": "液滴数值滑条",
+  "project": "fluid-slider-android",
+  "purpose": "范围明确、需要拖动时读数的连续选择",
+  "structure": "FluidSlider → 底条与端点 → 路径及同色外圆 → 内圆与数字",
+  "parameters": "H 默认 56dp，可选 40dp。有效范围 0 至 1，默认 0.5。内圆直径比条高少 10dp。",
+  "states": "默认嵌入，按下抬升，移动更新读数，释放或取消回落。未见独立悬停、禁用、焦点和选中绘制分支。示例额外支持方向键。",
+  "api": "position、duration、bubbleText、startText、endText 和颜色。beginTrackingListener、positionListener、endTrackingListener。",
+  "behavior": "使用相对位移避免抓住滑块边缘后跳值。上下运动改变纵坐标，水平输入同时改变四个矩形的中心横坐标。",
+  "migration": "把位置和抬升量分开保存。重新按下时取消旧时钟，从当前高度开始。区分结束跟踪和确认操作。",
+  "minimal_usage": "在已有 Android Context 中创建 val slider = FluidSlider(context, FluidSlider.Size.NORMAL)，设置 slider.position = 0.35f，并由宿主加入布局。",
+  "not_applicable": "精确财务输入、不可撤销提交、无上方空间或宽度不超过条高的容器。",
+  "sources": [
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "symbol": "FluidSlider.Size",
+      "line": 31,
+      "commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "sha256": "6d1c0e39c857b9634900c5b3503a35276c9ed279535fb767c999958bbcb286f8",
+      "url": "https://github.com/Ramotion/fluid-slider-android/blob/20ff3c9bc3e78ded1628053b6f1781ebca4e598d/fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt#L31"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "symbol": "FluidSlider.defaults",
+      "line": 69,
+      "commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "sha256": "6d1c0e39c857b9634900c5b3503a35276c9ed279535fb767c999958bbcb286f8",
+      "url": "https://github.com/Ramotion/fluid-slider-android/blob/20ff3c9bc3e78ded1628053b6f1781ebca4e598d/fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt#L69"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "symbol": "FluidSlider.duration",
+      "line": 56,
+      "commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "sha256": "6d1c0e39c857b9634900c5b3503a35276c9ed279535fb767c999958bbcb286f8",
+      "url": "https://github.com/Ramotion/fluid-slider-android/blob/20ff3c9bc3e78ded1628053b6f1781ebca4e598d/fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt#L56"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "symbol": "FluidSlider.init",
+      "line": 320,
+      "commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "sha256": "6d1c0e39c857b9634900c5b3503a35276c9ed279535fb767c999958bbcb286f8",
+      "url": "https://github.com/Ramotion/fluid-slider-android/blob/20ff3c9bc3e78ded1628053b6f1781ebca4e598d/fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt#L320"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "symbol": "FluidSlider.onSizeChanged",
+      "line": 374,
+      "commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "sha256": "6d1c0e39c857b9634900c5b3503a35276c9ed279535fb767c999958bbcb286f8",
+      "url": "https://github.com/Ramotion/fluid-slider-android/blob/20ff3c9bc3e78ded1628053b6f1781ebca4e598d/fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt#L374"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "symbol": "FluidSlider.position",
+      "line": 177,
+      "commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "sha256": "6d1c0e39c857b9634900c5b3503a35276c9ed279535fb767c999958bbcb286f8",
+      "url": "https://github.com/Ramotion/fluid-slider-android/blob/20ff3c9bc3e78ded1628053b6f1781ebca4e598d/fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt#L177"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "symbol": "FluidSlider.onDraw",
+      "line": 389,
+      "commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "sha256": "6d1c0e39c857b9634900c5b3503a35276c9ed279535fb767c999958bbcb286f8",
+      "url": "https://github.com/Ramotion/fluid-slider-android/blob/20ff3c9bc3e78ded1628053b6f1781ebca4e598d/fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt#L389"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "symbol": "FluidSlider.onTouchEvent",
+      "line": 416,
+      "commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "sha256": "6d1c0e39c857b9634900c5b3503a35276c9ed279535fb767c999958bbcb286f8",
+      "url": "https://github.com/Ramotion/fluid-slider-android/blob/20ff3c9bc3e78ded1628053b6f1781ebca4e598d/fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt#L416"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "symbol": "FluidSlider.drawMetaball",
+      "line": 473,
+      "commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "sha256": "6d1c0e39c857b9634900c5b3503a35276c9ed279535fb767c999958bbcb286f8",
+      "url": "https://github.com/Ramotion/fluid-slider-android/blob/20ff3c9bc3e78ded1628053b6f1781ebca4e598d/fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt#L473"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "symbol": "FluidSlider.showLabel",
+      "line": 584,
+      "commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "sha256": "6d1c0e39c857b9634900c5b3503a35276c9ed279535fb767c999958bbcb286f8",
+      "url": "https://github.com/Ramotion/fluid-slider-android/blob/20ff3c9bc3e78ded1628053b6f1781ebca4e598d/fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt#L584"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "symbol": "FluidSlider.hideLabel",
+      "line": 600,
+      "commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "sha256": "6d1c0e39c857b9634900c5b3503a35276c9ed279535fb767c999958bbcb286f8",
+      "url": "https://github.com/Ramotion/fluid-slider-android/blob/20ff3c9bc3e78ded1628053b6f1781ebca4e598d/fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt#L600"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "symbol": "FluidSlider.geometry",
+      "line": 62,
+      "commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "sha256": "6d1c0e39c857b9634900c5b3503a35276c9ed279535fb767c999958bbcb286f8",
+      "url": "https://github.com/Ramotion/fluid-slider-android/blob/20ff3c9bc3e78ded1628053b6f1781ebca4e598d/fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt#L62"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "symbol": "FluidSlider.spread",
+      "line": 57,
+      "commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "sha256": "6d1c0e39c857b9634900c5b3503a35276c9ed279535fb767c999958bbcb286f8",
+      "url": "https://github.com/Ramotion/fluid-slider-android/blob/20ff3c9bc3e78ded1628053b6f1781ebca4e598d/fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt#L57"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "symbol": "FluidSlider.text",
+      "line": 64,
+      "commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "sha256": "6d1c0e39c857b9634900c5b3503a35276c9ed279535fb767c999958bbcb286f8",
+      "url": "https://github.com/Ramotion/fluid-slider-android/blob/20ff3c9bc3e78ded1628053b6f1781ebca4e598d/fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt#L64"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "symbol": "FluidSlider.density",
+      "line": 302,
+      "commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "sha256": "6d1c0e39c857b9634900c5b3503a35276c9ed279535fb767c999958bbcb286f8",
+      "url": "https://github.com/Ramotion/fluid-slider-android/blob/20ff3c9bc3e78ded1628053b6f1781ebca4e598d/fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt#L302"
+    },
+    {
+      "path": "fluid-slider/src/main/res/values/attrs.xml",
+      "symbol": "FluidSlider",
+      "line": 3,
+      "commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "sha256": "722b7bafcb8872b9b59f8b7ee651865fa4c0777678894a865d01f4e8bf38515e",
+      "url": "https://github.com/Ramotion/fluid-slider-android/blob/20ff3c9bc3e78ded1628053b6f1781ebca4e598d/fluid-slider/src/main/res/values/attrs.xml#L3"
+    },
+    {
+      "path": "fluid-slider/build.gradle",
+      "symbol": "minSdkVersion",
+      "line": 12,
+      "commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "sha256": "29573006c975ed06122b74529f8f3bdfcd9f7ca1f22cd8cd8413e9449da54a4d",
+      "url": "https://github.com/Ramotion/fluid-slider-android/blob/20ff3c9bc3e78ded1628053b6f1781ebca4e598d/fluid-slider/build.gradle#L12"
+    }
+  ],
+  "related_resources": [
+    "fluid-slider-android.animation.bubble-lift",
+    "fluid-slider-android.animation.metaball-bridge",
+    "fluid-slider-android.example.component-fluid-slider"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Kotlin",
+    "Android View",
+    "Canvas",
+    "ValueAnimator"
+  ],
+  "license": "MIT",
+  "code": "6201",
+  "display_name": "液滴数值滑条（6201）",
+  "example_paths": [
+    "projects/fluid-slider-android/components/fluid-slider/examples/demo.html"
+  ],
+  "preview_path": "projects/fluid-slider-android/components/fluid-slider/examples/demo.html"
+}

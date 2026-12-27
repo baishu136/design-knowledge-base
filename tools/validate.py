@@ -606,7 +606,36 @@ for slug in ['focal-zoom','step-reset']:
     bind('panzoom',slug,'src/panzoom.ts',[(r'step: ([\d.]+),','properties.step')])
 bind('panzoom','focal-zoom','src/panzoom.ts',[(r'wheel \* opts.step\) / (\d+)','properties.divisor'),(r'minScale: ([\d.]+),','properties.min_scale'),(r'maxScale: ([\d.]+),','properties.max_scale')])
 bind('panzoom','step-reset','src/panzoom.ts',[(r'duration: (\d+),','timing.duration_ms'),(r'startScale: (\d+),','properties.initial_scale'),(r'startX: (\d+),','properties.start_x'),(r'startY: (\d+),','properties.start_y')])
-for pid in ('uiverse-galaxy','ui-moments','ghost-downloader-3','cyime','token-monitor','sonner','number-flow','auto-animate','embla-carousel','panzoom'):
+fluid_kt='fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt'
+bind('fluid-slider-android','bubble-lift',fluid_kt,[
+    (r'ANIMATION_DURATION = (\d+)','timing.duration_ms'),(r'METABALL_RISE_DISTANCE = ([\d.]+)f','properties.travel_h'),
+    (r'BAR_VERTICAL_OFFSET = ([\d.]+)f','properties.bar_top_h')])
+bind('fluid-slider-android','metaball-bridge',fluid_kt,[
+    (name+r' = ([\d.]+)','properties.'+field) for name,field in [
+    ('BOTTOM_CIRCLE_DIAMETER','lower_diameter_h'),('TOP_CIRCLE_DIAMETER','upper_diameter_h'),
+    ('METABALL_MAX_DISTANCE','max_distance_h'),('TOP_SPREAD_FACTOR','top_spread'),
+    ('BOTTOM_START_SPREAD_FACTOR','bottom_start'),('BOTTOM_END_SPREAD_FACTOR','bottom_end'),
+    ('METABALL_HANDLER_FACTOR','handle')]])
+paper_id='paper-onboarding'
+bind(paper_id,'point-flood','Source/PaperOnboarding.swift',[(r'centerPosition: postion, duration: ([\d.]+)','timing.duration_ms',1000)])
+bind(paper_id,'point-flood','Source/FillAnimationView/FillAnimationView.swift',[
+    (r'bounds.size.height\) \* ([\d.]+)','properties.radius_factor'),(r'arcCenter: position, radius: (\d+),','start_state.radius_pt')])
+bind(paper_id,'page-focus','Source/PageView/PageView.swift',[
+    (r'var duration: Double = ([\d.]+)','timing.duration_ms.track',1000),
+    (r'var duration: Double = ([\d.]+)','timing.duration_ms.item',500),
+    (r'duration: duration \* ([\d.]+)','properties.item_factor'),
+    (r'var space: CGFloat = (\d+)','properties.gap_pt'),(r'pageView.alpha = ([\d.]+)','properties.alpha')])
+bind(paper_id,'page-focus','Source/PageView/Item/PageViewItem.swift',[(r'lineWidth: CGFloat = (\d+)','properties.stroke_pt')])
+bind(paper_id,'page-focus','Source/PaperOnboardingDataSource.swift',[
+    (r'onboardinPageItemRadius\(\) -> CGFloat \{\s+return (\d+)','start_state.radius_pt'),
+    (r'onboardingPageItemSelectedRadius\(\) -> CGFloat \{\s+return (\d+)','end_state.radius_pt')])
+bind(paper_id,'content-exchange','Source/OnboardingContentView/OnboardingContentView.swift',[
+    (r'showDuration: Double = ([\d.]+)','timing.duration_ms.show',1000),
+    (r'hideDuration: Double = ([\d.]+)','timing.duration_ms.hide',1000),
+    (r'dyOffsetAnimation: CGFloat = (\d+)','properties.offset_pt'),
+    (r'titleCenterConstraint\?\.constant /= (\d+)','properties.title_show_divisor'),
+    (r'titleCenterConstraint\?\.constant \*= ([\d.]+)','properties.title_hide_multiplier')])
+for pid in ('uiverse-galaxy','ui-moments','ghost-downloader-3','cyime','token-monitor','sonner','number-flow','auto-animate','embla-carousel','panzoom','fluid-slider-android','paper-onboarding'):
     check(load(ROOT/f'projects/{pid}/references/acquisition.json')['commit']==manifests[pid]['commit'],f'{pid} acquisition differs')
     for f in ROOT.glob(f'projects/{pid}/animations/*/spec.json'):
         check(any(b[:2]==(pid,f.parent.name) for b in bindings),f'Unbound {pid} animation '+f.parent.name)
@@ -734,6 +763,7 @@ for row in preview:
         version=recorder.read_bytes()
         excluded=set()
         for digest,pattern,owners in (
+            ('c63df1aeafe96a939bc2e358dd15a93b5e063e3928590cd3f47c56bd4be3f96a',rb'(?m)^  (?:6701|7701):.*\n',{'fluid-slider-android','paper-onboarding'}),
             ('7cbee700f7768d8006a777024d66bffdaed91e00f3171643d15a7aa5797b4320',rb'(?m)^  (?:4701|5701):.*\n',{'embla-carousel','panzoom'}),
             ('690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1',rb'(?m)^  (?:1701|2701|3701):.*\n',{'sonner','number-flow','auto-animate'})):
             if hashlib.sha256(version).hexdigest()==clip['recorder_sha256']:break

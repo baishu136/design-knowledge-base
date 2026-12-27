@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0",
+  "id": "paper-onboarding.animation.page-focus",
+  "name": "分页点扩径与轨道平移",
+  "project": "paper-onboarding",
+  "category": "navigation",
+  "effect": "旧点缩小，新点放大显出图标，分页轨道继续移动。",
+  "applicable": "少量离散步骤",
+  "not_applicable": "数十个紧密排列的步骤",
+  "trigger": "有效索引变化",
+  "start_state": {
+    "radius_pt": 8,
+    "icon_alpha": 0
+  },
+  "end_state": {
+    "radius_pt": 22,
+    "icon_alpha": 1
+  },
+  "timing": {
+    "duration_ms": {
+      "track": 700,
+      "item": 350
+    },
+    "delay_ms": 0,
+    "easing": {
+      "size": "curveEaseOut",
+      "color": "easeInEaseOut",
+      "track": null,
+      "path": null
+    },
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "stroke_pt": 3,
+    "gap_pt": 20,
+    "item_factor": 0.5,
+    "alpha": 0.4
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": [
+    "0ms 同时启动",
+    "350ms 点尺寸与图标轨结束",
+    "700ms 容器位移结束"
+  ],
+  "synchronization": "变化圆的直径约束从 16 到 44pt，描边路径半径减去线宽的一半。图标 alpha、圆形路径、填色并行。按 n 页、选中半径 R、间隔 g 和索引 i，容器中心偏移为 ((n+1)R+(n−1)g)/2 − R − (R+g)i。分析：先完成选中反馈，再让运动停稳。",
+  "interruption": "索引不变会跳过点切换。前进时仅旧点填色，后退清空旧点，跳页不保证所有之前的点都已填充。路径用 forwards 且未自动移除。",
+  "gesture": null,
+  "accessibility": "未见完整的系统减少动态分支。animated:false 仍会走背景动画，内容和点的部分实现忽略此标志。示例禁用全部过渡，并补充键盘与读数。",
+  "dependencies": [
+    "Swift",
+    "UIKit",
+    "Core Animation",
+    "Auto Layout"
+  ],
+  "sources": [
+    {
+      "path": "Source/PageView/PageView.swift",
+      "symbol": "PageView.duration",
+      "line": 16,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "6336b4fb44608796afa6d2880d5313705dd44c1f4e2806de1a27dccabe0fdd2a",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PageView/PageView.swift#L16"
+    },
+    {
+      "path": "Source/PageView/PageView.swift",
+      "symbol": "PageView.currentIndex",
+      "line": 91,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "6336b4fb44608796afa6d2880d5313705dd44c1f4e2806de1a27dccabe0fdd2a",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PageView/PageView.swift#L91"
+    },
+    {
+      "path": "Source/PageView/PageView.swift",
+      "symbol": "moveContainerTo",
+      "line": 163,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "6336b4fb44608796afa6d2880d5313705dd44c1f4e2806de1a27dccabe0fdd2a",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PageView/PageView.swift#L163"
+    },
+    {
+      "path": "Source/PageView/PageContainerView/PageContainer.swift",
+      "symbol": "currenteIndex",
+      "line": 40,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "10c6481c276387503f560c660622240dc2b0683d05ca25a74381cbaa640d6fcf",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PageView/PageContainerView/PageContainer.swift#L40"
+    },
+    {
+      "path": "Source/PageView/PageContainerView/PageContainer.swift",
+      "symbol": "animationItem",
+      "line": 57,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "10c6481c276387503f560c660622240dc2b0683d05ca25a74381cbaa640d6fcf",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PageView/PageContainerView/PageContainer.swift#L57"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "symbol": "animationSelected",
+      "line": 44,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "2f4b2b85cbf771c26c65684c66ac6b621155045f8e0fd22cd963a45010dc5569",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PageView/Item/PageViewItem.swift#L44"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "symbol": "circleBackgroundAnimation",
+      "line": 139,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "2f4b2b85cbf771c26c65684c66ac6b621155045f8e0fd22cd963a45010dc5569",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PageView/Item/PageViewItem.swift#L139"
+    },
+    {
+      "path": "Source/PageView/Item/PageViewItem.swift",
+      "symbol": "PageViewItem.init",
+      "line": 25,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "2f4b2b85cbf771c26c65684c66ac6b621155045f8e0fd22cd963a45010dc5569",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PageView/Item/PageViewItem.swift#L25"
+    },
+    {
+      "path": "Source/PaperOnboardingDataSource.swift",
+      "symbol": "onboardinPageItemRadius",
+      "line": 59,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "627c3d361996e750f68ae83dbad684861ee2835339e245f5ec9e68536277c2bf",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PaperOnboardingDataSource.swift#L59"
+    },
+    {
+      "path": "Source/PaperOnboardingDataSource.swift",
+      "symbol": "onboardingPageItemSelectedRadius",
+      "line": 63,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "627c3d361996e750f68ae83dbad684861ee2835339e245f5ec9e68536277c2bf",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PaperOnboardingDataSource.swift#L63"
+    },
+    {
+      "path": "Source/PageView/PageView.swift",
+      "symbol": "PageView.alpha",
+      "line": 66,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "6336b4fb44608796afa6d2880d5313705dd44c1f4e2806de1a27dccabe0fdd2a",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PageView/PageView.swift#L66"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "直径与中心约束触发布局，审查快速往返时形状层动画累积。大量页宜改为可见窗口。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "7702",
+  "display_name": "分页点扩径与轨道平移（7702）",
+  "example_paths": [
+    "projects/paper-onboarding/components/intro-pages/examples/demo.html"
+  ],
+  "related_resources": [
+    "paper-onboarding.component.intro-pages",
+    "paper-onboarding.example.component-intro-pages"
+  ],
+  "preview_path": "projects/paper-onboarding/components/intro-pages/examples/demo.html"
+}

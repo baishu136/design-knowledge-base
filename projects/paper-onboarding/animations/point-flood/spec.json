@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0",
+  "id": "paper-onboarding.animation.point-flood",
+  "name": "目标分页点向外扩色",
+  "project": "paper-onboarding",
+  "category": "transition",
+  "effect": "新页面颜色从目标点附近扩展到整个画面。",
+  "applicable": "目标位置明确的整页主题变化",
+  "not_applicable": "视图外目标、低对比闪变或大面积半透明媒体",
+  "trigger": "有效索引且能换算目标图标坐标",
+  "start_state": {
+    "radius_pt": 1
+  },
+  "end_state": {
+    "radius": "max(W,H) × 1.5",
+    "layer": "移除临时圆"
+  },
+  "timing": {
+    "duration_ms": 500,
+    "easing": "CAMediaTimingFunction.easeIn",
+    "delay_ms": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "radius_factor": 1.5,
+    "shape": "CAShapeLayer.path",
+    "rasterize": true
+  },
+  "transform_origin": "移动前目标图标的坐标换算结果",
+  "keyframes_or_sequence": [
+    "换算目标 imageView 的点",
+    "创建半径 1pt 的圆",
+    "与分页和内容轨道同时启动",
+    "结束后提交纯色并移除图层"
+  ],
+  "synchronization": "positionItemIndex 在轨道移动前调用 imageView.convert(imageView.center, to: onView)。以该点为圆心，CABasicAnimation 插值 path。分析：用长边 1.5 倍覆盖视图内部任意点到远角的理论上限，视图外的点不适用。",
+  "interruption": "animationDidStop 没有检查 finished 标志。连续触发会创建并行临时层。示例用代次阻止旧完成回调覆写最终底色。",
+  "gesture": "识别方向后一次性推进，点击取目标索引。",
+  "accessibility": "未见完整的系统减少动态分支。animated:false 仍会走背景动画，内容和点的部分实现忽略此标志。示例禁用全部过渡，并补充键盘与读数。",
+  "dependencies": [
+    "Swift",
+    "UIKit",
+    "Core Animation",
+    "Auto Layout"
+  ],
+  "sources": [
+    {
+      "path": "Source/PaperOnboarding.swift",
+      "symbol": "PaperOnboarding.currentIndex",
+      "line": 94,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "b143afcca5b2d22d1b6f78d75da4acd24b50bae0cbd27dff5e4f0e5057f31888",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PaperOnboarding.swift#L94"
+    },
+    {
+      "path": "Source/PageView/PageView.swift",
+      "symbol": "positionItemIndex",
+      "line": 96,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "6336b4fb44608796afa6d2880d5313705dd44c1f4e2806de1a27dccabe0fdd2a",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/PageView/PageView.swift#L96"
+    },
+    {
+      "path": "Source/FillAnimationView/FillAnimationView.swift",
+      "symbol": "fillAnimation",
+      "line": 39,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "7bad5685e02ec4b4f46bf9cd2596126b8388b2a243d87c2fb9ddd2f2a77bb985",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/FillAnimationView/FillAnimationView.swift#L39"
+    },
+    {
+      "path": "Source/FillAnimationView/FillAnimationView.swift",
+      "symbol": "createCircleLayer",
+      "line": 54,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "7bad5685e02ec4b4f46bf9cd2596126b8388b2a243d87c2fb9ddd2f2a77bb985",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/FillAnimationView/FillAnimationView.swift#L54"
+    },
+    {
+      "path": "Source/FillAnimationView/FillAnimationView.swift",
+      "symbol": "animationToRadius",
+      "line": 71,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "7bad5685e02ec4b4f46bf9cd2596126b8388b2a243d87c2fb9ddd2f2a77bb985",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/FillAnimationView/FillAnimationView.swift#L71"
+    },
+    {
+      "path": "Source/FillAnimationView/FillAnimationView.swift",
+      "symbol": "animationDidStop",
+      "line": 86,
+      "commit": "6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca",
+      "sha256": "7bad5685e02ec4b4f46bf9cd2596126b8388b2a243d87c2fb9ddd2f2a77bb985",
+      "url": "https://github.com/Ramotion/paper-onboarding/blob/6d11dda69156f90aa4df10692b8c5d8b6b7bf1ca/Source/FillAnimationView/FillAnimationView.swift#L86"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "路径插值与大面积覆盖可能增加离屏渲染，shouldRasterize 需测缓存失效率。结束后立即清除临时层。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "7701",
+  "display_name": "目标分页点向外扩色（7701）",
+  "example_paths": [
+    "projects/paper-onboarding/components/intro-pages/examples/demo.html"
+  ],
+  "related_resources": [
+    "paper-onboarding.component.intro-pages",
+    "paper-onboarding.example.component-intro-pages"
+  ],
+  "preview_path": "projects/paper-onboarding/components/intro-pages/examples/demo.html"
+}

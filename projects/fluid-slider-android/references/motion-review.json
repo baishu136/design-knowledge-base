@@ -1,0 +1,49 @@
+{
+  "project": "fluid-slider-android",
+  "version": {
+    "date": "2026-12-28",
+    "branch": "master",
+    "commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+    "commit_date": "2020-04-07T09:58:06+03:00",
+    "baseline": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+    "source_snapshot": null,
+    "verified_blobs": 65,
+    "archive_sha256": null
+  },
+  "method": "默认分支 master 浅克隆，git fsck --full 通过，共 65 个 Git blob。仅检查源码与配置，未构建上游。",
+  "animations": [
+    {
+      "code": "6701",
+      "id": "fluid-slider-android.animation.bubble-lift",
+      "source_commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "added": false,
+      "files": [
+        {
+          "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+          "source_sha256": "6d1c0e39c857b9634900c5b3503a35276c9ed279535fb767c999958bbcb286f8",
+          "review_sha256": "6d1c0e39c857b9634900c5b3503a35276c9ed279535fb767c999958bbcb286f8",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Ramotion/fluid-slider-android/blob/20ff3c9bc3e78ded1628053b6f1781ebca4e598d/fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt"
+        }
+      ],
+      "review": "按住后读数上冲再停稳，松开或取消后返回底条。"
+    },
+    {
+      "code": "6702",
+      "id": "fluid-slider-android.animation.metaball-bridge",
+      "source_commit": "20ff3c9bc3e78ded1628053b6f1781ebca4e598d",
+      "added": false,
+      "files": [
+        {
+          "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+          "source_sha256": "6d1c0e39c857b9634900c5b3503a35276c9ed279535fb767c999958bbcb286f8",
+          "review_sha256": "6d1c0e39c857b9634900c5b3503a35276c9ed279535fb767c999958bbcb286f8",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/Ramotion/fluid-slider-android/blob/20ff3c9bc3e78ded1628053b6f1781ebca4e598d/fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt"
+        }
+      ],
+      "review": "滑条上沿与浮起的读数之间形成连续收窄的连接，横拖时整体跟手。"
+    }
+  ],
+  "candidates": []
+}

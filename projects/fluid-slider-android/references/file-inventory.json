@@ -1,0 +1,124 @@
+{
+  "files": [
+    {
+      "path": "build.gradle",
+      "sha256": "8bbc80bf65d9fff843810b7c21033c5f05bf962103bc27e48aaff899ba317401"
+    },
+    {
+      "path": "fluid-slider/build.gradle",
+      "sha256": "29573006c975ed06122b74529f8f3bdfcd9f7ca1f22cd8cd8413e9449da54a4d"
+    },
+    {
+      "path": "fluid-slider/src/main/AndroidManifest.xml",
+      "sha256": "a255dde194f31d642882c443842091140fa1d583f2aef9dde2970f24aae40eeb"
+    },
+    {
+      "path": "fluid-slider/src/main/kotlin/com/ramotion/fluidslider/FluidSlider.kt",
+      "sha256": "6d1c0e39c857b9634900c5b3503a35276c9ed279535fb767c999958bbcb286f8"
+    },
+    {
+      "path": "fluid-slider/src/main/res/values/attrs.xml",
+      "sha256": "722b7bafcb8872b9b59f8b7ee651865fa4c0777678894a865d01f4e8bf38515e"
+    },
+    {
+      "path": "fluid-slider/src/main/res/values/strings.xml",
+      "sha256": "8f2c87a5ef4b8960fe2f888fc10caa447316aae5081b79c754ee7e0416cc8c08"
+    },
+    {
+      "path": "fluid-slider-example-simple/build.gradle",
+      "sha256": "5d4ab97f5fb9d6defef8c73890615a06f649efe065015ba072be0e60172c6f92"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/AndroidManifest.xml",
+      "sha256": "0f076db7a525e182b2441f3eaae516d4e4e05f537c039d78d19827a39548a336"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/kotlin/com/ramotion/fluidslider/example/simple/MainActivity.kt",
+      "sha256": "b05dc3598bf9c6dd62a861033116e1fc800c7cea7e3fedf94b28f07a6e4c4a4c"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/res/drawable/ic_launcher_background.xml",
+      "sha256": "61acabdec7880108a9850fdc6cea1a6fc974114bae875bdcadc70078bf4e615f"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/res/drawable-v24/ic_launcher_foreground.xml",
+      "sha256": "fe3c9a470d9dfc34dfefa1cbbaf67f16174cdd3d242a1d4f6bd09483ea38c29b"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/res/layout/activity_main.xml",
+      "sha256": "3977321cd8b95463ee3e73ba77687c47e5207991483ef00179d7ce21329a941e"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "sha256": "9f2e5983459ac3824abb0884f3cd1df8b1d576f142f0df5e498cae9ea04d4e18"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+      "sha256": "9f2e5983459ac3824abb0884f3cd1df8b1d576f142f0df5e498cae9ea04d4e18"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/res/values/colors.xml",
+      "sha256": "8ee443fd1ba67ebe900dc4a0d15a5aba7d575b00afd72418954df7eab10e9eb1"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/res/values/strings.xml",
+      "sha256": "63f9433edf5c01c855a856ab44ae9e61048b4240e7401b61333029f7d79692da"
+    },
+    {
+      "path": "fluid-slider-example-simple/src/main/res/values/styles.xml",
+      "sha256": "059a8a81a12648aa3a19780c3cea2a989b31674b6098b2a18d9d1abb6bae1b96"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/build.gradle",
+      "sha256": "dd6e472b6029e9565224ed518632946c0a60bad3a2c60c99149a00364b2a194e"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/src/main/AndroidManifest.xml",
+      "sha256": "994632e6c2ec99cc5cc94dcb107898d06e6efca3b3aaef4fe33cf587f693ddde"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/src/main/java/com/ramotion/fluidslider/example/simple/java/MainActivity.java",
+      "sha256": "9af9348b053ef10f9673f436a1aae6ecd53254518987678a3d3b825f51953f24"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/src/main/res/drawable/ic_launcher_background.xml",
+      "sha256": "61acabdec7880108a9850fdc6cea1a6fc974114bae875bdcadc70078bf4e615f"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/src/main/res/drawable-v24/ic_launcher_foreground.xml",
+      "sha256": "fe3c9a470d9dfc34dfefa1cbbaf67f16174cdd3d242a1d4f6bd09483ea38c29b"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/src/main/res/layout/activity_main.xml",
+      "sha256": "b293d5919a5ce84da89d38d3ff80e60f489f29eef367c40b2549288490bffcb0"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "sha256": "9f2e5983459ac3824abb0884f3cd1df8b1d576f142f0df5e498cae9ea04d4e18"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+      "sha256": "9f2e5983459ac3824abb0884f3cd1df8b1d576f142f0df5e498cae9ea04d4e18"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/src/main/res/values/colors.xml",
+      "sha256": "8ee443fd1ba67ebe900dc4a0d15a5aba7d575b00afd72418954df7eab10e9eb1"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/src/main/res/values/strings.xml",
+      "sha256": "07281adaa8bf6797412f968aca90ed1a7dc4576c337d2ee8b4ecbcfa4069d913"
+    },
+    {
+      "path": "fluid-slider-example-simple-java/src/main/res/values/styles.xml",
+      "sha256": "059a8a81a12648aa3a19780c3cea2a989b31674b6098b2a18d9d1abb6bae1b96"
+    },
+    {
+      "path": "README.md",
+      "sha256": "d737366297d190e2af739934724c8773acb8245fe1ca9dcc3a73812abbc2a143"
+    },
+    {
+      "path": "settings.gradle",
+      "sha256": "2a2d33449239c862047b67a630b57ef8fe1a73bc51b38c7b9cc0bef38380248d"
+    }
+  ]
+}

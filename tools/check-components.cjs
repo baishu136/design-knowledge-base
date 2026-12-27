@@ -23,6 +23,36 @@ async function exercise(page,key){
   };
   const focused=s=>el(s).evaluate(n=>document.activeElement===n);
   switch(key){
+    case 'fluid-slider-android.component.fluid-slider': {
+      assert.equal(await attr('#trackHit','aria-valuenow'),'50');
+      await click('#lift');await wait(495);
+      assert.equal(await attr('#trackHit','data-height'),'61.600');
+      assert.equal(await el('#bridge').evaluate(n=>n.getAttribute('d').split('C').length),3);
+      await click('#lift');await wait(75);await click('#lift');await wait(65);await click('#lift');await wait(500);
+      assert.equal(await attr('#trackHit','data-height'),'0.000');
+      await move('#trackHit',99,0);
+      assert(Number(await attr('#trackHit','aria-valuenow'))>80);
+      await wait(470);assert.equal(await attr('#lift','aria-pressed'),'false');
+      await el('#trackHit').focus();await press('Home');await press('ArrowRight');
+      assert.equal(await attr('#trackHit','aria-valuenow'),'1');
+      await page.emulateMedia({reducedMotion:'reduce'});await click('#centerDrop');await click('#lift');
+      assert.equal(await attr('#trackHit','data-height'),'61.600');
+      return '液桥双曲线、抬升终点、快速反向后归位、拖动、按键边界与减少动态';
+    }
+    case 'paper-onboarding.component.intro-pages': {
+      await click('#paperNext');await contains('#status','探索');
+      const times=await page.evaluate(()=>document.getAnimations().map(a=>a.effect.getTiming().duration));
+      for(const t of [200,350,500,700,800])assert(times.includes(t),'missing timeline '+t+' in '+times);
+      await click('#paperNext');await click('#paperPrev');await wait(920);
+      assert.equal(await attr('#paper','data-index'),'1');assert.equal(await el('#stories .story').count(),1);
+      assert(await el('#flood').isHidden());assert.equal(await attr('#pager .point:nth-child(2)','aria-current'),'step');
+      await move('#paper',-96,1);await wait(860);assert(await el('#paperNext').isDisabled());
+      await el('#paper').focus();await press('ArrowLeft');await wait(850);
+      await page.emulateMedia({reducedMotion:'reduce'});await click('#pager .point:first-child');
+      assert.equal(await attr('#paper','data-index'),'0');assert.equal(await el('#stories .story').count(),1);
+      assert(await el('#flood').isHidden());
+      return '五个并行时长、快速往返后的单层清理、滑动、方向键、减少动态下点击分页';
+    }
     case 'embla-carousel.component.snap-rail': {
       const rest=async()=>el('#rail[data-rest="true"]').waitFor({timeout:3600});
       assert(await el('#back').isDisabled());

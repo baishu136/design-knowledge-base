@@ -1,8 +1,8 @@
 {
   "browser": "156.0.8078.4",
   "probe_sha256": "78b0dbc51eb29c67876d9c35e226a3d8f9a0fc9c929206d7ac3c2d2aa8f2bfce",
-  "guide_sha256": "0320efcce9d82b02727e2a0f260458cd5484fc8e3b125f275108adeda00ae85f",
-  "index_sha256": "176f86d287bba8cc47ad66f41ee97aafac65f60abc8da6f06ccf586cc7ded60e",
+  "guide_sha256": "ee581e485254518adc7b77e1f83e78595a978a03e528f63bf54cb4a108966479",
+  "index_sha256": "45fa6c2680c94fa29bf3b01a9153814918c336e64e7d53359b1c88841fdb908c",
   "scope": "Project and resource links, code lookup, offline page loading. Dedicated motion cases on desktop and 320px reduced initial layout. Shared component interactions recorded separately.",
   "checks": {
     "cherry-studio-app.component.bottom-sheet": {
@@ -810,6 +810,27 @@
       "scope": "脉冲峰值、负向落地与连续换层",
       "passed": true
     },
+    "fluid-slider-android.component.fluid-slider": {
+      "code": "6201",
+      "path": "projects/fluid-slider-android/components/fluid-slider/examples/demo.html",
+      "sha256": "615d69971c1ab9e0cebef59c94e32008c23570c52fd1005405625a2c16e5865e",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "fluid-slider-android.animation.bubble-lift": {
+      "code": "6701",
+      "path": "projects/fluid-slider-android/components/fluid-slider/examples/demo.html",
+      "sha256": "615d69971c1ab9e0cebef59c94e32008c23570c52fd1005405625a2c16e5865e",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "fluid-slider-android.animation.metaball-bridge": {
+      "code": "6702",
+      "path": "projects/fluid-slider-android/components/fluid-slider/examples/demo.html",
+      "sha256": "615d69971c1ab9e0cebef59c94e32008c23570c52fd1005405625a2c16e5865e",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
     "uiverse-galaxy.component.pushable-3d-button": {
       "code": "7101",
       "path": "projects/uiverse-galaxy/components/pushable-3d-button/examples/demo.html",
@@ -1011,6 +1032,34 @@
       "path": "projects/uiverse-galaxy/animations/golden-pass-one-div/preview/demo.html",
       "sha256": "60dbcd1a4a5dcae843752e2c894853169a4b2c5b9dba4b753120c21533ffa8d4",
       "scope": "纯 CSS 金属通行证 3D 双面翻转",
+      "passed": true
+    },
+    "paper-onboarding.component.intro-pages": {
+      "code": "7201",
+      "path": "projects/paper-onboarding/components/intro-pages/examples/demo.html",
+      "sha256": "6bd54880a721ac75df20e4168b7819fb148b86b6c23e22c4fe9ad35c63dc1ca4",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "paper-onboarding.animation.point-flood": {
+      "code": "7701",
+      "path": "projects/paper-onboarding/components/intro-pages/examples/demo.html",
+      "sha256": "6bd54880a721ac75df20e4168b7819fb148b86b6c23e22c4fe9ad35c63dc1ca4",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "paper-onboarding.animation.page-focus": {
+      "code": "7702",
+      "path": "projects/paper-onboarding/components/intro-pages/examples/demo.html",
+      "sha256": "6bd54880a721ac75df20e4168b7819fb148b86b6c23e22c4fe9ad35c63dc1ca4",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "paper-onboarding.animation.content-exchange": {
+      "code": "7703",
+      "path": "projects/paper-onboarding/components/intro-pages/examples/demo.html",
+      "sha256": "6bd54880a721ac75df20e4168b7819fb148b86b6c23e22c4fe9ad35c63dc1ca4",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "ui-moments.component.ink-switch": {
@@ -1464,7 +1513,7 @@
   },
   "pages_routes": {
     "mode": "Offline Playwright route fixture for GitHub Pages project subpath",
-    "codes": 208,
+    "codes": 215,
     "interactions": [
       "4615",
       "6613",
