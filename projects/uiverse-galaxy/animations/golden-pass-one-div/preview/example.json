@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "uiverse-galaxy",
+  "animation_id": "uiverse-galaxy.animation.golden-pass-one-div",
+  "id": "uiverse-galaxy.example.motion-golden-pass-one-div",
+  "name": "单容器纯 CSS 金属通行证 3D 翻转（7633）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "upstream_license": "MIT",
+  "scope": "悬停或点击体验纯 CSS 多层金属渐变构成的 3D 双面通行证 180° Y 轴翻转，零图片零 SVG。",
+  "differences": "独立 Web 重写。独立重写自 Cards/Galahhad_breezy-insect-49.html（作者 Galahhad，MIT）；文案改为通用“GOLDEN PASS”，并补齐键盘聚焦翻转。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 纯 CSS 金属通行证 3D 双面翻转",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "Cards/Galahhad_breezy-insect-49.html",
+      "symbol": "one-div",
+      "line": 12,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "220dcb84a2f1b01dad7492e24f48d241cca88fbe7c10e18a44d3f60fb523efac",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/Galahhad_breezy-insect-49.html#L12"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

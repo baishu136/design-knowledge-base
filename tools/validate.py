@@ -514,6 +514,34 @@ for pid,slug,path,rows in [
         (r'stdDeviation="(7)"','properties.blur_std_dev'),
         (r'r="(64)"','properties.radius_px'),
         (r'stroke-dashoffset: (-403)px','properties.dashoffset_end_px')]),
+    ('uiverse-galaxy','spring-blend-tabs','Radio-buttons/Admin12121_cold-bobcat-20.html',[
+        (r'mix-blend-mode: (difference);',None)]),
+    ('uiverse-galaxy','paper-plane-send','Buttons/marcelodolza_fat-zebra-11.html',[
+        (r'animation: takeOff (0\.8)s','timing.duration_ms.takeoff',1000)]),
+    ('uiverse-galaxy','galaxy-starfield-button','Buttons/elijahgummer_breezy-liger-35.html',[
+        (r'animation: (4)s shootingStar','timing.duration_ms.meteor_primary',1000)]),
+    ('uiverse-galaxy','split-3d-flip-button','Buttons/nima-mollazadeh_jolly-cow-72.html',[
+        (r'transform-origin: 50% 50% (-25)px;','properties.origin_z_px')]),
+    ('uiverse-galaxy','reduced-motion-trail-switch','Toggle-switches/Type-Delta_smart-fox-47.html',[
+        (r'(ballTrace_toggleMotionOff9371B)',None)]),
+    ('uiverse-galaxy','plus-minus-3d-switch','Toggle-switches/Nawsome_dry-treefrog-99.html',[
+        (r'perspective: (240)px;','properties.perspective_px')]),
+    ('uiverse-galaxy','morph-download-pill','Toggle-switches/Na3ar-17_evil-dragon-24.html',[
+        (r'animation: installed 0\.4s ease (3\.5)s forwards;','timing.duration_ms.expand_delay',1000)]),
+    ('uiverse-galaxy','conic-border-input','Inputs/Akshdeep74644_dry-mouse-37.html',[
+        (r'@property (--angle)',None)]),
+    ('uiverse-galaxy','goo-emitter-loader','loaders/Nawsome_terrible-dog-7.html',[
+        (r'stdDeviation="(10)"','properties.blur_std_dev')]),
+    ('uiverse-galaxy','isometric-cube-slide','loaders/Nawsome_cold-liger-90.html',[
+        (r'--duration: (800)ms;','timing.duration_ms')]),
+    ('uiverse-galaxy','flip-book-loader','loaders/Nawsome_curly-goose-54.html',[
+        (r'perspective: (600)px;','properties.perspective_px')]),
+    ('uiverse-galaxy','neon-star-mask-loader','loaders/VashonG_sour-bat-79.html',[
+        (r'stroke-dashoffset: (496);','end_state.dashoffset')]),
+    ('uiverse-galaxy','command-glow-search','Inputs/marcelodolza_grumpy-eel-20.html',[
+        (r'(--ease-elastic):',None)]),
+    ('uiverse-galaxy','golden-pass-one-div','Cards/Galahhad_breezy-insect-49.html',[
+        (r'backface-visibility: (hidden);',None)]),
     ('ui-moments','tide-progress','gallery/originals/index.html',[
         (r'id="(tide-progress)"',None)]),
     ('ui-moments','leaf-tabs','gallery/originals/index.html',[

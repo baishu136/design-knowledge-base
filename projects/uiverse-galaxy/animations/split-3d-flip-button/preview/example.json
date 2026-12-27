@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "uiverse-galaxy",
+  "animation_id": "uiverse-galaxy.animation.split-3d-flip-button",
+  "id": "uiverse-galaxy.example.motion-split-3d-flip-button",
+  "name": "双色分裂错峰 3D 翻轴按钮（7623）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "upstream_license": "MIT",
+  "scope": "悬停或点击体验按钮左右两半分别绕 X 轴错峰 100 ms 翻转 90° 的紫黄撞色机械翻牌效果。",
+  "differences": "独立 Web 重写。独立重写自 Buttons/nima-mollazadeh_jolly-cow-72.html（作者 nima-mollazadeh，MIT）；升级为现代 clip-path 与 keyboard/button 语义。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 双色错峰 100 ms 3D 翻轴往返",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "Buttons/nima-mollazadeh_jolly-cow-72.html",
+      "symbol": "b_3d",
+      "line": 67,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "55c7dc39d92393628c3ba9b00e4f20e9f1068d33edb9b9db220a29a87f5bd15f",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/nima-mollazadeh_jolly-cow-72.html#L67"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

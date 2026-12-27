@@ -155,6 +155,230 @@
         }
       ],
       "review": "同心双差速圆弧（10 s / 3 s）挂载真实 SVG 高斯模糊 + 透明阈值矩阵滤镜，产生液态拉丝与融断环动效。"
+    },
+    {
+      "code": "7620",
+      "id": "uiverse-galaxy.animation.spring-blend-tabs",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "added": false,
+      "files": [
+        {
+          "path": "Radio-buttons/Admin12121_cold-bobcat-20.html",
+          "source_sha256": "7b296fd66dfcd903ab2635e7525f2096b3c52b919a7236d32ceb721dfedb3625",
+          "review_sha256": "7b296fd66dfcd903ab2635e7525f2096b3c52b919a7236d32ceb721dfedb3625",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Radio-buttons/Admin12121_cold-bobcat-20.html"
+        }
+      ],
+      "review": "点击切换时白色滑块沿全仓唯一 CSS linear() 弹簧过冲曲线滑移，并通过 mix-blend-mode: difference 实现零双份 DOM 反色文字穿透。"
+    },
+    {
+      "code": "7621",
+      "id": "uiverse-galaxy.animation.paper-plane-send",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "added": false,
+      "files": [
+        {
+          "path": "Buttons/marcelodolza_fat-zebra-11.html",
+          "source_sha256": "e094bd97f9114a1f1352df6389d64c4c2b4ff0547d24065fad397e8924446568",
+          "review_sha256": "e094bd97f9114a1f1352df6389d64c4c2b4ff0547d24065fad397e8924446568",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/marcelodolza_fat-zebra-11.html"
+        }
+      ],
+      "review": "悬停旋转锥形光边与逐字波浪，激活后纸飞机加速拉起并拖出凝结尾迹，同时按钮文字下坠消散、勾号弹出切换「已发送」。"
+    },
+    {
+      "code": "7622",
+      "id": "uiverse-galaxy.animation.galaxy-starfield-button",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "added": false,
+      "files": [
+        {
+          "path": "Buttons/elijahgummer_breezy-liger-35.html",
+          "source_sha256": "9832fd4c3a4f644425ab8bb6f0648af82d8db95b1f46c58e4cd0f1eae822460b",
+          "review_sha256": "9832fd4c3a4f644425ab8bb6f0648af82d8db95b1f46c58e4cd0f1eae822460b",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/elijahgummer_breezy-liger-35.html"
+        }
+      ],
+      "review": "悬停/聚焦/锁定激活后呈现径向暖辉、26 颗闪烁星体阴影与双流星斜向划过；按压瞬时切换紫蓝星云色相。"
+    },
+    {
+      "code": "7623",
+      "id": "uiverse-galaxy.animation.split-3d-flip-button",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "added": false,
+      "files": [
+        {
+          "path": "Buttons/nima-mollazadeh_jolly-cow-72.html",
+          "source_sha256": "55c7dc39d92393628c3ba9b00e4f20e9f1068d33edb9b9db220a29a87f5bd15f",
+          "review_sha256": "55c7dc39d92393628c3ba9b00e4f20e9f1068d33edb9b9db220a29a87f5bd15f",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/nima-mollazadeh_jolly-cow-72.html"
+        }
+      ],
+      "review": "悬停或点击时左右两半幅分别绕内部 Z=-25px 轴心向相反方向翻转 90°，右半幅滞后 100 ms 形成紫黄机械翻牌韵律。"
+    },
+    {
+      "code": "7624",
+      "id": "uiverse-galaxy.animation.reduced-motion-trail-switch",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "added": false,
+      "files": [
+        {
+          "path": "Toggle-switches/Type-Delta_smart-fox-47.html",
+          "source_sha256": "b66d7a2a8170b0c04ef3e54aea9d7bc9b09146cd26298cd8494564615e57106e",
+          "review_sha256": "b66d7a2a8170b0c04ef3e54aea9d7bc9b09146cd26298cd8494564615e57106e",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/Type-Delta_smart-fox-47.html"
+        }
+      ],
+      "review": "开启态呈现 5 枚阶梯出现频闪残影轨迹球，关闭态小球聚拢微颤并升起 SVG <mask> 斜线截断运动图标。"
+    },
+    {
+      "code": "7625",
+      "id": "uiverse-galaxy.animation.plus-minus-3d-switch",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "added": false,
+      "files": [
+        {
+          "path": "Toggle-switches/Nawsome_dry-treefrog-99.html",
+          "source_sha256": "473b0025b42dc470f7d7dc5965370017bce28af99ff5fd91201255e7ce061762",
+          "review_sha256": "473b0025b42dc470f7d7dc5965370017bce28af99ff5fd91201255e7ce061762",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/Nawsome_dry-treefrog-99.html"
+        }
+      ],
+      "review": "点击圆形开关时 clip-path 十字与一字在透视下绕 Y 轴 90° 交替翻面，并同步径向反转圆底明暗。"
+    },
+    {
+      "code": "7626",
+      "id": "uiverse-galaxy.animation.morph-download-pill",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "added": false,
+      "files": [
+        {
+          "path": "Toggle-switches/Na3ar-17_evil-dragon-24.html",
+          "source_sha256": "ab0e8241f572dd7dd6ad8b4402560b1b054e1854e78b05fd87c9b7fe7bb9d7ea",
+          "review_sha256": "ab0e8241f572dd7dd6ad8b4402560b1b054e1854e78b05fd87c9b7fe7bb9d7ea",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/Na3ar-17_evil-dragon-24.html"
+        }
+      ],
+      "review": "激活 :has(:checked) 后胶囊收缩为圆环，释放轨道旋点并同步底部充能填充，结束后重新展开为绿框「已就绪」。"
+    },
+    {
+      "code": "7627",
+      "id": "uiverse-galaxy.animation.conic-border-input",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "added": false,
+      "files": [
+        {
+          "path": "Inputs/Akshdeep74644_dry-mouse-37.html",
+          "source_sha256": "6a427941bd772a8413f7a057405ce8245bdb5bc4bb60ef9b1b54f2de38bd5dd8",
+          "review_sha256": "6a427941bd772a8413f7a057405ce8245bdb5bc4bb60ef9b1b54f2de38bd5dd8",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/Akshdeep74644_dry-mouse-37.html"
+        }
+      ],
+      "review": "聚焦或激活后利用全仓仅 2 份的 CSS @property --angle 声明驱动 conic-gradient 底边彩虹光带连续旋转。"
+    },
+    {
+      "code": "7628",
+      "id": "uiverse-galaxy.animation.goo-emitter-loader",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "added": false,
+      "files": [
+        {
+          "path": "loaders/Nawsome_terrible-dog-7.html",
+          "source_sha256": "0c460b5f203384e832bc9bd218877e9c852fdff85ff3b4bf482804d265356422",
+          "review_sha256": "0c460b5f203384e832bc9bd218877e9c852fdff85ff3b4bf482804d265356422",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/Nawsome_terrible-dog-7.html"
+        }
+      ],
+      "review": "5 路错峰圆球沿水平轴穿过中心核，经真实 SVG feGaussianBlur + alpha 矩阵（18 -7）形成连续液态拉丝与吞吐膨大。"
+    },
+    {
+      "code": "7629",
+      "id": "uiverse-galaxy.animation.isometric-cube-slide",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "added": false,
+      "files": [
+        {
+          "path": "loaders/Nawsome_cold-liger-90.html",
+          "source_sha256": "35f4265d1b07790652762db91e8a01feaebf84c8b1f342bf6e0869488268ba1d",
+          "review_sha256": "35f4265d1b07790652762db91e8a01feaebf84c8b1f342bf6e0869488268ba1d",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/Nawsome_cold-liger-90.html"
+        }
+      ],
+      "review": "在 rotateX(60deg) rotateZ(45deg) 等轴测坐标系下，4 组三面立柱方块沿网格通道以 800 ms 接力滑移永不相撞。"
+    },
+    {
+      "code": "7630",
+      "id": "uiverse-galaxy.animation.flip-book-loader",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "added": false,
+      "files": [
+        {
+          "path": "loaders/Nawsome_curly-goose-54.html",
+          "source_sha256": "bb02d08fb6a2bd0ca44216273ddb203a61085338108ad7c88812981521bbe999",
+          "review_sha256": "bb02d08fb6a2bd0ca44216273ddb203a61085338108ad7c88812981521bbe999",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/Nawsome_curly-goose-54.html"
+        }
+      ],
+      "review": "在 perspective: 600px 的渐变书封之上，4 页文档围绕右侧装订脊错峰绕 Y 轴翻折，营造轻盈阅读等待隐喻。"
+    },
+    {
+      "code": "7631",
+      "id": "uiverse-galaxy.animation.neon-star-mask-loader",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "added": false,
+      "files": [
+        {
+          "path": "loaders/VashonG_sour-bat-79.html",
+          "source_sha256": "9658f407e30902730d4818107d6122ad17e8b2fbc6d297ab897962f89b6fcca1",
+          "review_sha256": "9658f407e30902730d4818107d6122ad17e8b2fbc6d297ab897962f89b6fcca1",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/VashonG_sour-bat-79.html"
+        }
+      ],
+      "review": "4 层同心八角星轨挂载 SVG 高斯发光滤镜与垂直渐变 <mask>，蓝紫双层 stroke-dasharray 正反向错峰追光。"
+    },
+    {
+      "code": "7632",
+      "id": "uiverse-galaxy.animation.command-glow-search",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "added": false,
+      "files": [
+        {
+          "path": "Inputs/marcelodolza_grumpy-eel-20.html",
+          "source_sha256": "ca009523727c6bde0a82096edb1ac481fb88f0ee9c2ec622a09483087acc9ddc",
+          "review_sha256": "ca009523727c6bde0a82096edb1ac481fb88f0ee9c2ec622a09483087acc9ddc",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/marcelodolza_grumpy-eel-20.html"
+        }
+      ],
+      "review": "全仓自动化评分最高（79 分）作品：融合双侧锥形旋转发光描边、斜向反光掠过、结果面板展开与弹性熔岩灯分类滑块。"
+    },
+    {
+      "code": "7633",
+      "id": "uiverse-galaxy.animation.golden-pass-one-div",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "added": false,
+      "files": [
+        {
+          "path": "Cards/Galahhad_breezy-insect-49.html",
+          "source_sha256": "220dcb84a2f1b01dad7492e24f48d241cca88fbe7c10e18a44d3f60fb523efac",
+          "review_sha256": "220dcb84a2f1b01dad7492e24f48d241cca88fbe7c10e18a44d3f60fb523efac",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/Galahhad_breezy-insect-49.html"
+        }
+      ],
+      "review": "仅靠单个元素双伪元素（::before / ::after）叠加多层金属光泽径向与线性渐变及齿孔遮罩，实现 3D 双面通行证 180° 翻转。"
     }
   ],
   "candidates": []

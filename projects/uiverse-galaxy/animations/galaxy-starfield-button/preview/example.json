@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "uiverse-galaxy",
+  "animation_id": "uiverse-galaxy.animation.galaxy-starfield-button",
+  "id": "uiverse-galaxy.example.motion-galaxy-starfield-button",
+  "name": ":has() 星海闪烁与流星按键（7622）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "upstream_license": "MIT",
+  "scope": "悬停、聚焦或点击星系按键，触发 :has() 联动辉光、双层 26 颗闪烁星点、划过流星与按压紫移抖动。",
+  "differences": "独立 Web 重写。独立重写自 Buttons/elijahgummer_breezy-liger-35.html（作者 elijahgummer，MIT）；作用域隔离并补充可锁定观察态按钮。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 星海闪烁双流星展开与复位",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "Buttons/elijahgummer_breezy-liger-35.html",
+      "symbol": "shootingStar",
+      "line": 29,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "9832fd4c3a4f644425ab8bb6f0648af82d8db95b1f46c58e4cd0f1eae822460b",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/elijahgummer_breezy-liger-35.html#L29"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "uiverse-galaxy",
+  "animation_id": "uiverse-galaxy.animation.reduced-motion-trail-switch",
+  "id": "uiverse-galaxy.example.motion-reduced-motion-trail-switch",
+  "name": "减动频闪轨迹球开关（7624）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "upstream_license": "MIT",
+  "scope": "点击开关切换动效模式，观察开启时的 5 枚频闪残影轨迹球与关闭时的 SVG <mask> 斜线截断收敛动画。",
+  "differences": "独立 Web 重写。独立重写自 Toggle-switches/Type-Delta_smart-fox-47.html（作者 Type-Delta，MIT）；采用原生 checkbox 可访问标签与暗色对比。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 频闪轨迹球与遮罩斜线开关切换",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "Toggle-switches/Type-Delta_smart-fox-47.html",
+      "symbol": "ballTrace",
+      "line": 123,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "b66d7a2a8170b0c04ef3e54aea9d7bc9b09146cd26298cd8494564615e57106e",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/Type-Delta_smart-fox-47.html#L123"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "id": "uiverse-galaxy.animation.spring-blend-tabs",
+  "name": "linear() 弹簧反色滑动选项卡",
+  "project": "uiverse-galaxy",
+  "category": "state",
+  "effect": "点击切换时白色滑块沿全仓唯一 CSS linear() 弹簧过冲曲线滑移，并通过 mix-blend-mode: difference 实现零双份 DOM 反色文字穿透。",
+  "applicable": "Admin12121 原作；独立重写保留键盘 :focus-visible 焦点框与减动瞬时切换。",
+  "not_applicable": "未经作用域隔离直接粘贴进宿主全局样式表或并发数十实例。",
+  "trigger": "点击标签或方向键切换单选选项。",
+  "start_state": {
+    "active_index": 0
+  },
+  "end_state": {
+    "active_index": "target"
+  },
+  "timing": {
+    "duration_ms": 250,
+    "easing": {
+      "name": "css-linear-spring"
+    },
+    "delay_ms": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "blend_mode": "difference"
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "active_index": 0
+    },
+    "to": {
+      "active_index": "target"
+    }
+  },
+  "synchronization": "父容器使用 :has(:checked:nth-of-type(N)) 与 :has(.input:nth-of-type(N)) 纯 CSS 推导 --active 与 --count，驱动 translate 与差异混合反色。",
+  "interruption": "CSS 状态/播放控制可即时中断并重定向。",
+  "gesture": null,
+  "accessibility": "独立重写补齐键盘聚焦环、语义标签与 prefers-reduced-motion 降级。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Tailwind CSS (subset)",
+    "Inline SVG"
+  ],
+  "sources": [
+    {
+      "path": "Radio-buttons/Admin12121_cold-bobcat-20.html",
+      "symbol": "tabs::after",
+      "line": 144,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "7b296fd66dfcd903ab2635e7525f2096b3c52b919a7236d32ceb721dfedb3625",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Radio-buttons/Admin12121_cold-bobcat-20.html#L144"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "优先合成层 transform/opacity；SVG 滤镜建议小画幅单实例使用。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "7620",
+  "display_name": "linear() 弹簧反色滑动选项卡（7620）",
+  "example_paths": [
+    "projects/uiverse-galaxy/animations/spring-blend-tabs/preview/demo.html"
+  ],
+  "related_resources": [
+    "uiverse-galaxy.example.motion-spring-blend-tabs"
+  ],
+  "preview_path": "projects/uiverse-galaxy/animations/spring-blend-tabs/preview/demo.html"
+}

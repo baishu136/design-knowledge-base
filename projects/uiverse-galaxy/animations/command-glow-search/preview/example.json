@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "uiverse-galaxy",
+  "animation_id": "uiverse-galaxy.animation.command-glow-search",
+  "id": "uiverse-galaxy.example.motion-command-glow-search",
+  "name": "零 JS 发光玻璃指令搜索面板（7632）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "upstream_license": "MIT",
+  "scope": "聚焦输入框或点击展开结果面板，体验全仓最高分（79 分）作品的锥光描边、斜向反光掠过与熔岩灯切换栏。",
+  "differences": "独立 Web 重写。浓缩独立重写自 Inputs/marcelodolza_grumpy-eel-20.html（作者 marcelodolza，MIT）；移除品牌示例词并补齐可展开状态控制与暗色高对比。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 发光玻璃指令面板收起与展开",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "Inputs/marcelodolza_grumpy-eel-20.html",
+      "symbol": "container",
+      "line": 131,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "ca009523727c6bde0a82096edb1ac481fb88f0ee9c2ec622a09483087acc9ddc",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/marcelodolza_grumpy-eel-20.html#L131"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

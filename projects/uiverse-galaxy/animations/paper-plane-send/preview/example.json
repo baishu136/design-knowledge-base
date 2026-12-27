@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "uiverse-galaxy",
+  "animation_id": "uiverse-galaxy.animation.paper-plane-send",
+  "id": "uiverse-galaxy.example.motion-paper-plane-send",
+  "name": "纸飞机起飞与已发送变形按钮（7621）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "upstream_license": "MIT",
+  "scope": "悬停观察旋转锥形光边与逐字波浪，点击触发纸飞机加速起飞、凝结尾迹并变形为已发送确认态。",
+  "differences": "独立 Web 重写。独立重写自 Buttons/marcelodolza_fat-zebra-11.html（作者 marcelodolza，MIT）；用可切换状态类取代原 :focus 临时触发，确保键盘与触控体验一致。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 纸飞机起飞变形为已发送态与复位",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "Buttons/marcelodolza_fat-zebra-11.html",
+      "symbol": "takeOff",
+      "line": 271,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "e094bd97f9114a1f1352df6389d64c4c2b4ff0547d24065fad397e8924446568",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/marcelodolza_fat-zebra-11.html#L271"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

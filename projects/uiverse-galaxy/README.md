@@ -33,6 +33,20 @@
 - [双色块对角追逐四象限加载器（7617）](animations/dual-block-chase-loader/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#7617) · [HTML 演示](animations/dual-block-chase-loader/preview/demo.html)
 - [虹彩 3D 水晶四棱锥（7618）](animations/crystal-pyramid-3d/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#7618) · [HTML 演示](animations/crystal-pyramid-3d/preview/demo.html)
 - [Gooey 液态融球加载环（7619）](animations/gooey-liquid-ring/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#7619) · [HTML 演示](animations/gooey-liquid-ring/preview/demo.html)
+- [linear() 弹簧反色滑动选项卡（7620）](animations/spring-blend-tabs/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#7620) · [HTML 演示](animations/spring-blend-tabs/preview/demo.html)
+- [纸飞机起飞与已发送变形按钮（7621）](animations/paper-plane-send/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#7621) · [HTML 演示](animations/paper-plane-send/preview/demo.html)
+- [:has() 星海闪烁与流星按键（7622）](animations/galaxy-starfield-button/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#7622) · [HTML 演示](animations/galaxy-starfield-button/preview/demo.html)
+- [双色分裂错峰 3D 翻轴按钮（7623）](animations/split-3d-flip-button/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#7623) · [HTML 演示](animations/split-3d-flip-button/preview/demo.html)
+- [减动频闪轨迹球开关（7624）](animations/reduced-motion-trail-switch/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#7624) · [HTML 演示](animations/reduced-motion-trail-switch/preview/demo.html)
+- [加减号 3D 翻面圆形开关（7625）](animations/plus-minus-3d-switch/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#7625) · [HTML 演示](animations/plus-minus-3d-switch/preview/demo.html)
+- [下载→环形进度→就绪变形胶囊（7626）](animations/morph-download-pill/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#7626) · [HTML 演示](animations/morph-download-pill/preview/demo.html)
+- [@property 旋转锥形流光边框输入框（7627）](animations/conic-border-input/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#7627) · [HTML 演示](animations/conic-border-input/preview/demo.html)
+- [SVG #goo 五路融球汇流加载器（7628）](animations/goo-emitter-loader/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#7628) · [HTML 演示](animations/goo-emitter-loader/preview/demo.html)
+- [等轴测 3D 四方块循环滑移魔方（7629）](animations/isometric-cube-slide/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#7629) · [HTML 演示](animations/isometric-cube-slide/preview/demo.html)
+- [3D 透视自动翻页书本加载器（7630）](animations/flip-book-loader/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#7630) · [HTML 演示](animations/flip-book-loader/preview/demo.html)
+- [四层霓虹星芒渐变遮罩追光加载器（7631）](animations/neon-star-mask-loader/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#7631) · [HTML 演示](animations/neon-star-mask-loader/preview/demo.html)
+- [零 JS 发光玻璃指令搜索面板（7632）](animations/command-glow-search/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#7632) · [HTML 演示](animations/command-glow-search/preview/demo.html)
+- [单容器纯 CSS 金属通行证 3D 翻转（7633）](animations/golden-pass-one-div/README.md) · [在线操作](https://baishu136.github.io/design-knowledge-base/previews/#7633) · [HTML 演示](animations/golden-pass-one-div/preview/demo.html)
 
 ## 完成边界
 

@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "id": "uiverse-galaxy.animation.paper-plane-send",
+  "name": "纸飞机起飞与已发送变形按钮",
+  "project": "uiverse-galaxy",
+  "category": "feedback",
+  "effect": "悬停旋转锥形光边与逐字波浪，激活后纸飞机加速拉起并拖出凝结尾迹，同时按钮文字下坠消散、勾号弹出切换「已发送」。",
+  "applicable": "marcelodolza 原作；独立重写改用可切换状态类取代原 :focus 临时触发以兼容触控与键盘。",
+  "not_applicable": "未经作用域隔离直接粘贴进宿主全局样式表或并发数十实例。",
+  "trigger": "悬停观察预态，点击触发发送与复位。",
+  "start_state": {
+    "state": "default"
+  },
+  "end_state": {
+    "state": "sent"
+  },
+  "timing": {
+    "duration_ms": {
+      "takeoff": 800,
+      "hover_ring": 2000
+    },
+    "easing": {
+      "takeoff": "linear"
+    },
+    "delay_ms": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "plane_angle_deg": 45
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "state": "default"
+    },
+    "to": {
+      "state": "sent"
+    }
+  },
+  "synchronization": "多轨 CSS @keyframes 联动 conic-gradient 边框光环、图标起飞、尾迹宽度伸展与延迟文字切入。",
+  "interruption": "CSS 状态/播放控制可即时中断并重定向。",
+  "gesture": null,
+  "accessibility": "独立重写补齐键盘聚焦环、语义标签与 prefers-reduced-motion 降级。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Tailwind CSS (subset)",
+    "Inline SVG"
+  ],
+  "sources": [
+    {
+      "path": "Buttons/marcelodolza_fat-zebra-11.html",
+      "symbol": "takeOff",
+      "line": 271,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "e094bd97f9114a1f1352df6389d64c4c2b4ff0547d24065fad397e8924446568",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/marcelodolza_fat-zebra-11.html#L271"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "优先合成层 transform/opacity；SVG 滤镜建议小画幅单实例使用。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "7621",
+  "display_name": "纸飞机起飞与已发送变形按钮（7621）",
+  "example_paths": [
+    "projects/uiverse-galaxy/animations/paper-plane-send/preview/demo.html"
+  ],
+  "related_resources": [
+    "uiverse-galaxy.example.motion-paper-plane-send"
+  ],
+  "preview_path": "projects/uiverse-galaxy/animations/paper-plane-send/preview/demo.html"
+}

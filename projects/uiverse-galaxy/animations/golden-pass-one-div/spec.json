@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "id": "uiverse-galaxy.animation.golden-pass-one-div",
+  "name": "单容器纯 CSS 金属通行证 3D 翻转",
+  "project": "uiverse-galaxy",
+  "category": "transition",
+  "effect": "仅靠单个元素双伪元素（::before / ::after）叠加多层金属光泽径向与线性渐变及齿孔遮罩，实现 3D 双面通行证 180° 翻转。",
+  "applicable": "Galahhad 原作；文案中性化为 GOLDEN PASS 并补齐键盘按钮语义。",
+  "not_applicable": "未经作用域隔离直接粘贴进宿主全局样式表或并发数十实例。",
+  "trigger": "悬停或点击翻转通行证查看背面。",
+  "start_state": {
+    "rotateY_deg": 0
+  },
+  "end_state": {
+    "rotateY_deg": 180
+  },
+  "timing": {
+    "duration_ms": 800,
+    "delay_ms": null,
+    "easing": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "backface": "hidden"
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "rotateY_deg": 0
+    },
+    "to": {
+      "rotateY_deg": 180
+    }
+  },
+  "synchronization": "零图片零 SVG：双伪元素均设 backface-visibility: hidden 与镜像 180° 初始角，悬停/点击同步交叉翻转。",
+  "interruption": "CSS 状态/播放控制可即时中断并重定向。",
+  "gesture": null,
+  "accessibility": "独立重写补齐键盘聚焦环、语义标签与 prefers-reduced-motion 降级。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Tailwind CSS (subset)",
+    "Inline SVG"
+  ],
+  "sources": [
+    {
+      "path": "Cards/Galahhad_breezy-insect-49.html",
+      "symbol": "one-div",
+      "line": 12,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "220dcb84a2f1b01dad7492e24f48d241cca88fbe7c10e18a44d3f60fb523efac",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/Galahhad_breezy-insect-49.html#L12"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "优先合成层 transform/opacity；SVG 滤镜建议小画幅单实例使用。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "7633",
+  "display_name": "单容器纯 CSS 金属通行证 3D 翻转（7633）",
+  "example_paths": [
+    "projects/uiverse-galaxy/animations/golden-pass-one-div/preview/demo.html"
+  ],
+  "related_resources": [
+    "uiverse-galaxy.example.motion-golden-pass-one-div"
+  ],
+  "preview_path": "projects/uiverse-galaxy/animations/golden-pass-one-div/preview/demo.html"
+}

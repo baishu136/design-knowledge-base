@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0",
+  "id": "uiverse-galaxy.animation.goo-emitter-loader",
+  "name": "SVG #goo 五路融球汇流加载器",
+  "project": "uiverse-galaxy",
+  "category": "loading",
+  "effect": "5 路错峰圆球沿水平轴穿过中心核，经真实 SVG feGaussianBlur + alpha 矩阵（18 -7）形成连续液态拉丝与吞吐膨大。",
+  "applicable": "Nawsome 原作；独立重写改用暗色霓虹渐变并增加实时 stdDeviation 滑杆。",
+  "not_applicable": "未经作用域隔离直接粘贴进宿主全局样式表或并发数十实例。",
+  "trigger": "挂载即循环；可暂停或拖动滑杆调节高斯粘滞半径。",
+  "start_state": {
+    "scale_center": 0
+  },
+  "end_state": {
+    "scale_center": 1.8
+  },
+  "timing": {
+    "duration_ms": 3400,
+    "repeat": "infinite",
+    "delay_ms": null,
+    "easing": null,
+    "spring": null
+  },
+  "properties": {
+    "blur_std_dev": 10,
+    "emitters": 5
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "scale_center": 0
+    },
+    "to": {
+      "scale_center": 1.8
+    }
+  },
+  "synchronization": "高斯模糊叠合矩阵高斜率 alpha 阈值化重塑等值面边缘，五枚子球每 0.2 s 错峰出发与中心脉冲共振。",
+  "interruption": "CSS 状态/播放控制可即时中断并重定向。",
+  "gesture": null,
+  "accessibility": "独立重写补齐键盘聚焦环、语义标签与 prefers-reduced-motion 降级。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Tailwind CSS (subset)",
+    "Inline SVG"
+  ],
+  "sources": [
+    {
+      "path": "loaders/Nawsome_terrible-dog-7.html",
+      "symbol": "filter#goo",
+      "line": 13,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "0c460b5f203384e832bc9bd218877e9c852fdff85ff3b4bf482804d265356422",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/Nawsome_terrible-dog-7.html#L13"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "优先合成层 transform/opacity；SVG 滤镜建议小画幅单实例使用。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "7628",
+  "display_name": "SVG #goo 五路融球汇流加载器（7628）",
+  "example_paths": [
+    "projects/uiverse-galaxy/animations/goo-emitter-loader/preview/demo.html"
+  ],
+  "related_resources": [
+    "uiverse-galaxy.example.motion-goo-emitter-loader"
+  ],
+  "preview_path": "projects/uiverse-galaxy/animations/goo-emitter-loader/preview/demo.html"
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "uiverse-galaxy",
+  "animation_id": "uiverse-galaxy.animation.plus-minus-3d-switch",
+  "id": "uiverse-galaxy.example.motion-plus-minus-3d-switch",
+  "name": "加减号 3D 翻面圆形开关（7625）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "upstream_license": "MIT",
+  "scope": "点击圆形开关观察 clip-path 十字与一字在 240px 透视下绕 Y 轴 90° 翻转换面，并同步径向反转底色。",
+  "differences": "独立 Web 重写。独立重写自 Toggle-switches/Nawsome_dry-treefrog-99.html（作者 Nawsome，MIT）；放大尺寸并补充可见焦点与状态播报。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 加减号 3D Y 轴翻面开关切换",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "Toggle-switches/Nawsome_dry-treefrog-99.html",
+      "symbol": "checked-icon",
+      "line": 69,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "473b0025b42dc470f7d7dc5965370017bce28af99ff5fd91201255e7ce061762",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/Nawsome_dry-treefrog-99.html#L69"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

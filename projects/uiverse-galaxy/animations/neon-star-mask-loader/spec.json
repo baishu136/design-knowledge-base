@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "id": "uiverse-galaxy.animation.neon-star-mask-loader",
+  "name": "四层霓虹星芒渐变遮罩追光加载器",
+  "project": "uiverse-galaxy",
+  "category": "loading",
+  "effect": "4 层同心八角星轨挂载 SVG 高斯发光滤镜与垂直渐变 <mask>，蓝紫双层 stroke-dasharray 正反向错峰追光。",
+  "applicable": "VashonG 原作；独立重写保留精确周长比例与发光遮罩层次。",
+  "not_applicable": "未经作用域隔离直接粘贴进宿主全局样式表或并发数十实例。",
+  "trigger": "挂载即循环；支持暂停查看当前交错光弧。",
+  "start_state": {
+    "dashoffset": 0
+  },
+  "end_state": {
+    "dashoffset": 496
+  },
+  "timing": {
+    "duration_ms": 2000,
+    "easing": {
+      "name": "linear"
+    },
+    "repeat": "infinite",
+    "delay_ms": null,
+    "spring": null
+  },
+  "properties": {
+    "layers": 4
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "dashoffset": 0
+    },
+    "to": {
+      "dashoffset": 496
+    }
+  },
+  "synchronization": "每层多边形周长递增（124/248/372/496），奇数层正向、偶数层反向且半周期偏移，双色层靠渐变 mask 柔顺过渡。",
+  "interruption": "CSS 状态/播放控制可即时中断并重定向。",
+  "gesture": null,
+  "accessibility": "独立重写补齐键盘聚焦环、语义标签与 prefers-reduced-motion 降级。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Tailwind CSS (subset)",
+    "Inline SVG"
+  ],
+  "sources": [
+    {
+      "path": "loaders/VashonG_sour-bat-79.html",
+      "symbol": "star__stroke",
+      "line": 141,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "9658f407e30902730d4818107d6122ad17e8b2fbc6d297ab897962f89b6fcca1",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/VashonG_sour-bat-79.html#L141"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "优先合成层 transform/opacity；SVG 滤镜建议小画幅单实例使用。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "7631",
+  "display_name": "四层霓虹星芒渐变遮罩追光加载器（7631）",
+  "example_paths": [
+    "projects/uiverse-galaxy/animations/neon-star-mask-loader/preview/demo.html"
+  ],
+  "related_resources": [
+    "uiverse-galaxy.example.motion-neon-star-mask-loader"
+  ],
+  "preview_path": "projects/uiverse-galaxy/animations/neon-star-mask-loader/preview/demo.html"
+}

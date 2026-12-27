@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "id": "uiverse-galaxy.animation.split-3d-flip-button",
+  "name": "双色分裂错峰 3D 翻轴按钮",
+  "project": "uiverse-galaxy",
+  "category": "transition",
+  "effect": "悬停或点击时左右两半幅分别绕内部 Z=-25px 轴心向相反方向翻转 90°，右半幅滞后 100 ms 形成紫黄机械翻牌韵律。",
+  "applicable": "nima-mollazadeh 原作；独立重写改用现代 clip-path 与原生按钮语义。",
+  "not_applicable": "未经作用域隔离直接粘贴进宿主全局样式表或并发数十实例。",
+  "trigger": "悬停或点击按钮触发正反翻牌。",
+  "start_state": {
+    "rotateX_deg": 0
+  },
+  "end_state": {
+    "rotateX_deg": "±90"
+  },
+  "timing": {
+    "duration_ms": {
+      "half": 200,
+      "stagger": 100
+    },
+    "delay_ms": null,
+    "easing": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "origin_z_px": -25
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "rotateX_deg": 0
+    },
+    "to": {
+      "rotateX_deg": "±90"
+    }
+  },
+  "synchronization": "4 个同位面片按左右半幅裁剪，以 transform-origin: 50% 50% -25px 构成等距棱柱并错峰 rotateX。",
+  "interruption": "CSS 状态/播放控制可即时中断并重定向。",
+  "gesture": null,
+  "accessibility": "独立重写补齐键盘聚焦环、语义标签与 prefers-reduced-motion 降级。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Tailwind CSS (subset)",
+    "Inline SVG"
+  ],
+  "sources": [
+    {
+      "path": "Buttons/nima-mollazadeh_jolly-cow-72.html",
+      "symbol": "b_3d",
+      "line": 67,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "55c7dc39d92393628c3ba9b00e4f20e9f1068d33edb9b9db220a29a87f5bd15f",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/nima-mollazadeh_jolly-cow-72.html#L67"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "优先合成层 transform/opacity；SVG 滤镜建议小画幅单实例使用。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "7623",
+  "display_name": "双色分裂错峰 3D 翻轴按钮（7623）",
+  "example_paths": [
+    "projects/uiverse-galaxy/animations/split-3d-flip-button/preview/demo.html"
+  ],
+  "related_resources": [
+    "uiverse-galaxy.example.motion-split-3d-flip-button"
+  ],
+  "preview_path": "projects/uiverse-galaxy/animations/split-3d-flip-button/preview/demo.html"
+}

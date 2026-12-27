@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "id": "uiverse-galaxy.animation.command-glow-search",
+  "name": "零 JS 发光玻璃指令搜索面板",
+  "project": "uiverse-galaxy",
+  "category": "focus",
+  "effect": "全仓自动化评分最高（79 分）作品：融合双侧锥形旋转发光描边、斜向反光掠过、结果面板展开与弹性熔岩灯分类滑块。",
+  "applicable": "marcelodolza 原作；浓缩独立重写移除冗余占位与品牌词并保持暗色高对比。",
+  "not_applicable": "未经作用域隔离直接粘贴进宿主全局样式表或并发数十实例。",
+  "trigger": "聚焦输入框、点击展开按钮或切换标签页。",
+  "start_state": {
+    "expanded": false
+  },
+  "end_state": {
+    "expanded": true
+  },
+  "timing": {
+    "duration_ms": 500,
+    "delay_ms": null,
+    "easing": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "repo_score": 79
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "expanded": false
+    },
+    "to": {
+      "expanded": true
+    }
+  },
+  "synchronization": "旋转锥形渐变边框、skew 斜光扫描层、max-height 展开面板与带过冲贝塞尔的选项卡滑块四轨协同。",
+  "interruption": "CSS 状态/播放控制可即时中断并重定向。",
+  "gesture": null,
+  "accessibility": "独立重写补齐键盘聚焦环、语义标签与 prefers-reduced-motion 降级。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Tailwind CSS (subset)",
+    "Inline SVG"
+  ],
+  "sources": [
+    {
+      "path": "Inputs/marcelodolza_grumpy-eel-20.html",
+      "symbol": "container",
+      "line": 131,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "ca009523727c6bde0a82096edb1ac481fb88f0ee9c2ec622a09483087acc9ddc",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/marcelodolza_grumpy-eel-20.html#L131"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "优先合成层 transform/opacity；SVG 滤镜建议小画幅单实例使用。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "7632",
+  "display_name": "零 JS 发光玻璃指令搜索面板（7632）",
+  "example_paths": [
+    "projects/uiverse-galaxy/animations/command-glow-search/preview/demo.html"
+  ],
+  "related_resources": [
+    "uiverse-galaxy.example.motion-command-glow-search"
+  ],
+  "preview_path": "projects/uiverse-galaxy/animations/command-glow-search/preview/demo.html"
+}

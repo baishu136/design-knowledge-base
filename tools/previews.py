@@ -87,7 +87,7 @@ CARD_SIZES = {
     '4101': 'tall', '4105': 'tall', '9101': 'tall', '9103': 'tall',
     '9105': 'tall', '9501': 'tall', '9503': 'tall', '9602': 'tall',
     '9606': 'tall', '3103': 'tall', '4623': 'tall', '2615': 'tall',
-    '2617': 'tall',
+    '2617': 'tall', '7632': 'tall',
     '9918': 'wide', '9919': 'wide', '9922': 'wide', '4621': 'wide', '4622': 'wide',
     '9818': 'wide',
 }
@@ -376,6 +376,21 @@ CATEGORY_MAP = {
     'token-monitor.animation.recap-invite-particle-gather': '文本与视觉',
     'token-monitor.animation.quota-reset-and-ghost-drain': '加载与进度',
     'token-monitor.animation.pointer-drag-reorder-engine': '列表与滚动',
+    # 2026-12-27 Uiverse Galaxy 全仓深挖精选（14 项稀缺纯 CSS/SVG 作品: 7620-7633）
+    'uiverse-galaxy.animation.spring-blend-tabs': '复选与单选',
+    'uiverse-galaxy.animation.paper-plane-send': '按键',
+    'uiverse-galaxy.animation.galaxy-starfield-button': '按键',
+    'uiverse-galaxy.animation.split-3d-flip-button': '按键',
+    'uiverse-galaxy.animation.reduced-motion-trail-switch': '开关',
+    'uiverse-galaxy.animation.plus-minus-3d-switch': '开关',
+    'uiverse-galaxy.animation.morph-download-pill': '加载与进度',
+    'uiverse-galaxy.animation.conic-border-input': '输入框与键盘',
+    'uiverse-galaxy.animation.goo-emitter-loader': '加载与进度',
+    'uiverse-galaxy.animation.isometric-cube-slide': '加载与进度',
+    'uiverse-galaxy.animation.flip-book-loader': '加载与进度',
+    'uiverse-galaxy.animation.neon-star-mask-loader': '加载与进度',
+    'uiverse-galaxy.animation.command-glow-search': '输入框与键盘',
+    'uiverse-galaxy.animation.golden-pass-one-div': '卡片',
 }
 
 if set(CATEGORY_MAP) != set(CODES):

@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "id": "uiverse-galaxy.animation.galaxy-starfield-button",
+  "name": ":has() 星海闪烁与流星按键",
+  "project": "uiverse-galaxy",
+  "category": "feedback",
+  "effect": "悬停/聚焦/锁定激活后呈现径向暖辉、26 颗闪烁星体阴影与双流星斜向划过；按压瞬时切换紫蓝星云色相。",
+  "applicable": "elijahgummer 原作；独立重写提供可锁定演示态与暗色高对比度。",
+  "not_applicable": "未经作用域隔离直接粘贴进宿主全局样式表或并发数十实例。",
+  "trigger": "悬停、聚焦或点击锁定展开星空态。",
+  "start_state": {
+    "active": 0
+  },
+  "end_state": {
+    "active": 1
+  },
+  "timing": {
+    "duration_ms": {
+      "meteor_primary": 4000,
+      "meteor_secondary": 7000
+    },
+    "delay_ms": null,
+    "easing": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "star_layers": 2
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "active": 0
+    },
+    "to": {
+      "active": 1
+    }
+  },
+  "synchronization": "使用 :has() 驱动容器 --active 变量，两层 box-shadow 星点矩阵结合 rotate:-45deg 流星扫掠实现零图片深空氛围。",
+  "interruption": "CSS 状态/播放控制可即时中断并重定向。",
+  "gesture": null,
+  "accessibility": "独立重写补齐键盘聚焦环、语义标签与 prefers-reduced-motion 降级。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Tailwind CSS (subset)",
+    "Inline SVG"
+  ],
+  "sources": [
+    {
+      "path": "Buttons/elijahgummer_breezy-liger-35.html",
+      "symbol": "shootingStar",
+      "line": 29,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "9832fd4c3a4f644425ab8bb6f0648af82d8db95b1f46c58e4cd0f1eae822460b",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/elijahgummer_breezy-liger-35.html#L29"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "优先合成层 transform/opacity；SVG 滤镜建议小画幅单实例使用。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "7622",
+  "display_name": ":has() 星海闪烁与流星按键（7622）",
+  "example_paths": [
+    "projects/uiverse-galaxy/animations/galaxy-starfield-button/preview/demo.html"
+  ],
+  "related_resources": [
+    "uiverse-galaxy.example.motion-galaxy-starfield-button"
+  ],
+  "preview_path": "projects/uiverse-galaxy/animations/galaxy-starfield-button/preview/demo.html"
+}

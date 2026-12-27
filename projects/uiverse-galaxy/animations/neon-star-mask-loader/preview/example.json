@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "uiverse-galaxy",
+  "animation_id": "uiverse-galaxy.animation.neon-star-mask-loader",
+  "id": "uiverse-galaxy.example.motion-neon-star-mask-loader",
+  "name": "四层霓虹星芒渐变遮罩追光加载器（7631）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "upstream_license": "MIT",
+  "scope": "观察 4 层同心八角星轨以 SVG 高斯辉光滤镜 + 垂直渐变 <mask> 叠加蓝紫双色正反向追光描边。",
+  "differences": "独立 Web 重写。独立重写自 loaders/VashonG_sour-bat-79.html（作者 VashonG，MIT）；补齐暂停与倍速兼容。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 四层霓虹星芒遮罩追光暂停恢复",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "loaders/VashonG_sour-bat-79.html",
+      "symbol": "star__stroke",
+      "line": 141,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "9658f407e30902730d4818107d6122ad17e8b2fbc6d297ab897962f89b6fcca1",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/VashonG_sour-bat-79.html#L141"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

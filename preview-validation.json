@@ -1,8 +1,8 @@
 {
   "browser": "156.0.8078.4",
-  "probe_sha256": "5e28c1fdcf2d34973bf91ad8b6b3775e302c66528020f106c2e14999dc85b2dc",
-  "guide_sha256": "b648d7183a4286569b3d51570e2a147cd29cd524e3f0fcd5d3033930609e7e73",
-  "index_sha256": "ca08e7fe9c74945e243e1635223d676f08c469b2a9984f370581b8947d241b76",
+  "probe_sha256": "78b0dbc51eb29c67876d9c35e226a3d8f9a0fc9c929206d7ac3c2d2aa8f2bfce",
+  "guide_sha256": "277c677f3cd59fadedb8e3b0ff40fe0f3b0daa3283eac8553763a8587c3ff0a2",
+  "index_sha256": "a030ca9c069da92a95e2fe0eca251b65ead1e191abc2b8b105bfcea29d858328",
   "scope": "Project and resource links, code lookup, offline page loading. Dedicated motion cases on desktop and 320px reduced initial layout. Shared component interactions recorded separately.",
   "checks": {
     "cherry-studio-app.component.bottom-sheet": {
@@ -803,6 +803,104 @@
       "scope": "真挂载 SVG Gooey 融球环暂停恢复",
       "passed": true
     },
+    "uiverse-galaxy.animation.spring-blend-tabs": {
+      "code": "7620",
+      "path": "projects/uiverse-galaxy/animations/spring-blend-tabs/preview/demo.html",
+      "sha256": "6e8b9b1f702a532330b1664855ad14f6cd365a6cff94f85fd80682c9bf38ba50",
+      "scope": "linear() 弹簧与 difference 反色滑块切换",
+      "passed": true
+    },
+    "uiverse-galaxy.animation.paper-plane-send": {
+      "code": "7621",
+      "path": "projects/uiverse-galaxy/animations/paper-plane-send/preview/demo.html",
+      "sha256": "dbbfd417728ac86716537dcde5448b14ad49718c400c9a22871fe48d0e53fbf7",
+      "scope": "纸飞机起飞变形为已发送态与复位",
+      "passed": true
+    },
+    "uiverse-galaxy.animation.galaxy-starfield-button": {
+      "code": "7622",
+      "path": "projects/uiverse-galaxy/animations/galaxy-starfield-button/preview/demo.html",
+      "sha256": "1c47cdcf04b7c19cc84b73fdf5a20c3528d9b218dbbbd3092105f51152b9e480",
+      "scope": "星海闪烁双流星展开与复位",
+      "passed": true
+    },
+    "uiverse-galaxy.animation.split-3d-flip-button": {
+      "code": "7623",
+      "path": "projects/uiverse-galaxy/animations/split-3d-flip-button/preview/demo.html",
+      "sha256": "0bcdae47c5b26456c5cfe9d8bde1b643a9e9c1ac2bff8d40fb52eb5bb381cb7f",
+      "scope": "双色错峰 100 ms 3D 翻轴往返",
+      "passed": true
+    },
+    "uiverse-galaxy.animation.reduced-motion-trail-switch": {
+      "code": "7624",
+      "path": "projects/uiverse-galaxy/animations/reduced-motion-trail-switch/preview/demo.html",
+      "sha256": "830eb190e98d996746f4ef16db768875916cdfd9b7561494ee885e9373aaf287",
+      "scope": "频闪轨迹球与遮罩斜线开关切换",
+      "passed": true
+    },
+    "uiverse-galaxy.animation.plus-minus-3d-switch": {
+      "code": "7625",
+      "path": "projects/uiverse-galaxy/animations/plus-minus-3d-switch/preview/demo.html",
+      "sha256": "9bf9e84f6c9a496d3ad90826ea1b25b45935d469367bbf47b0c3630cb8d4d52e",
+      "scope": "加减号 3D Y 轴翻面开关切换",
+      "passed": true
+    },
+    "uiverse-galaxy.animation.morph-download-pill": {
+      "code": "7626",
+      "path": "projects/uiverse-galaxy/animations/morph-download-pill/preview/demo.html",
+      "sha256": "5a58fc5bd6321849381f3e708dc658df3c552d465363f25639e3791581e957e1",
+      "scope": "下载收缩充能变形胶囊触发与重置",
+      "passed": true
+    },
+    "uiverse-galaxy.animation.conic-border-input": {
+      "code": "7627",
+      "path": "projects/uiverse-galaxy/animations/conic-border-input/preview/demo.html",
+      "sha256": "656ec897e0d9bebce78e3dd317af1a80ad2cb6b8c31227d657d74d07608be1d4",
+      "scope": "@property 旋转锥形流光边框开关",
+      "passed": true
+    },
+    "uiverse-galaxy.animation.goo-emitter-loader": {
+      "code": "7628",
+      "path": "projects/uiverse-galaxy/animations/goo-emitter-loader/preview/demo.html",
+      "sha256": "8d577132b09f87b2969e6bdcee889d84e1f0b2aea3f7952e60110547ac0ed861",
+      "scope": "SVG Goo 五路融球暂停与恢复",
+      "passed": true
+    },
+    "uiverse-galaxy.animation.isometric-cube-slide": {
+      "code": "7629",
+      "path": "projects/uiverse-galaxy/animations/isometric-cube-slide/preview/demo.html",
+      "sha256": "04decaf85c38041f5bf6ffcda78a5f99d778f51168c0e043c17feffef444b887",
+      "scope": "等轴测四方块滑移暂停恢复",
+      "passed": true
+    },
+    "uiverse-galaxy.animation.flip-book-loader": {
+      "code": "7630",
+      "path": "projects/uiverse-galaxy/animations/flip-book-loader/preview/demo.html",
+      "sha256": "ff4e3d7c7fcb0f6130a2416f44f9c8dc5d3100184149f8b4fab0886ea542a124",
+      "scope": "3D 翻页书本加载器暂停恢复",
+      "passed": true
+    },
+    "uiverse-galaxy.animation.neon-star-mask-loader": {
+      "code": "7631",
+      "path": "projects/uiverse-galaxy/animations/neon-star-mask-loader/preview/demo.html",
+      "sha256": "04fccd776c9ccb8192de3c03c9594c17b6fe0185c84a00bc907df97221fa686f",
+      "scope": "四层霓虹星芒遮罩追光暂停恢复",
+      "passed": true
+    },
+    "uiverse-galaxy.animation.command-glow-search": {
+      "code": "7632",
+      "path": "projects/uiverse-galaxy/animations/command-glow-search/preview/demo.html",
+      "sha256": "6c5f0f2c5cc5eb6ed574fd69654a343630724803feed7498b3a874dea6312e2d",
+      "scope": "发光玻璃指令面板收起与展开",
+      "passed": true
+    },
+    "uiverse-galaxy.animation.golden-pass-one-div": {
+      "code": "7633",
+      "path": "projects/uiverse-galaxy/animations/golden-pass-one-div/preview/demo.html",
+      "sha256": "60dbcd1a4a5dcae843752e2c894853169a4b2c5b9dba4b753120c21533ffa8d4",
+      "scope": "纯 CSS 金属通行证 3D 双面翻转",
+      "passed": true
+    },
     "ui-moments.component.ink-switch": {
       "code": "8101",
       "path": "projects/ui-moments/components/ink-switch/examples/demo.html",
@@ -1254,7 +1352,7 @@
   },
   "pages_routes": {
     "mode": "Offline Playwright route fixture for GitHub Pages project subpath",
-    "codes": 178,
+    "codes": 192,
     "interactions": [
       "4615",
       "6613",

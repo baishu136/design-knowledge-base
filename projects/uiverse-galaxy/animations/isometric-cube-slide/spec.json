@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "id": "uiverse-galaxy.animation.isometric-cube-slide",
+  "name": "等轴测 3D 四方块循环滑移魔方",
+  "project": "uiverse-galaxy",
+  "category": "loading",
+  "effect": "在 rotateX(60deg) rotateZ(45deg) 等轴测坐标系下，4 组三面立柱方块沿网格通道以 800 ms 接力滑移永不相撞。",
+  "applicable": "Nawsome 原作；独立重写补齐 role=\"status\" 与周期滑杆。",
+  "not_applicable": "未经作用域隔离直接粘贴进宿主全局样式表或并发数十实例。",
+  "trigger": "挂载即循环；支持暂停与周期调节。",
+  "start_state": {
+    "phase": 0
+  },
+  "end_state": {
+    "phase": 1
+  },
+  "timing": {
+    "duration_ms": 800,
+    "easing": {
+      "name": "linear"
+    },
+    "repeat": "infinite",
+    "delay_ms": null,
+    "spring": null
+  },
+  "properties": {
+    "iso_rx_deg": 60,
+    "iso_rz_deg": 45
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "phase": 0
+    },
+    "to": {
+      "phase": 1
+    }
+  },
+  "synchronization": "每块方块由 4 个旋转面片构成（顶/右/前/底影），4 组独立 translate 关键帧编排无缝接力路径。",
+  "interruption": "CSS 状态/播放控制可即时中断并重定向。",
+  "gesture": null,
+  "accessibility": "独立重写补齐键盘聚焦环、语义标签与 prefers-reduced-motion 降级。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Tailwind CSS (subset)",
+    "Inline SVG"
+  ],
+  "sources": [
+    {
+      "path": "loaders/Nawsome_cold-liger-90.html",
+      "symbol": "boxes",
+      "line": 31,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "35f4265d1b07790652762db91e8a01feaebf84c8b1f342bf6e0869488268ba1d",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/Nawsome_cold-liger-90.html#L31"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "优先合成层 transform/opacity；SVG 滤镜建议小画幅单实例使用。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "7629",
+  "display_name": "等轴测 3D 四方块循环滑移魔方（7629）",
+  "example_paths": [
+    "projects/uiverse-galaxy/animations/isometric-cube-slide/preview/demo.html"
+  ],
+  "related_resources": [
+    "uiverse-galaxy.example.motion-isometric-cube-slide"
+  ],
+  "preview_path": "projects/uiverse-galaxy/animations/isometric-cube-slide/preview/demo.html"
+}

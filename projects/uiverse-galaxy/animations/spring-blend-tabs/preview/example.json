@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "uiverse-galaxy",
+  "animation_id": "uiverse-galaxy.animation.spring-blend-tabs",
+  "id": "uiverse-galaxy.example.motion-spring-blend-tabs",
+  "name": "linear() 弹簧反色滑动选项卡（7620）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "upstream_license": "MIT",
+  "scope": "点击切换或按方向键移动选项，体验全仓唯一 CSS linear() 弹簧曲线、:has() 动态计数与 mix-blend-mode: difference 反色滑块穿透。",
+  "differences": "独立 Web 重写。独立重写自 Radio-buttons/Admin12121_cold-bobcat-20.html（作者 Admin12121，MIT）；补齐可见焦点环、暗色工作室对比度与减动瞬时切换。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · linear() 弹簧与 difference 反色滑块切换",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "Radio-buttons/Admin12121_cold-bobcat-20.html",
+      "symbol": "tabs::after",
+      "line": 144,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "7b296fd66dfcd903ab2635e7525f2096b3c52b919a7236d32ceb721dfedb3625",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Radio-buttons/Admin12121_cold-bobcat-20.html#L144"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

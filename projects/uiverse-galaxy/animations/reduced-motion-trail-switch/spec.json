@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "id": "uiverse-galaxy.animation.reduced-motion-trail-switch",
+  "name": "减动频闪轨迹球开关",
+  "project": "uiverse-galaxy",
+  "category": "state",
+  "effect": "开启态呈现 5 枚阶梯出现频闪残影轨迹球，关闭态小球聚拢微颤并升起 SVG <mask> 斜线截断运动图标。",
+  "applicable": "Type-Delta 原作；全仓最具无障碍表达创意的开关动效。",
+  "not_applicable": "未经作用域隔离直接粘贴进宿主全局样式表或并发数十实例。",
+  "trigger": "点击复选开关切换完整动态 / 减少动态隐喻。",
+  "start_state": {
+    "reduced": false
+  },
+  "end_state": {
+    "reduced": true
+  },
+  "timing": {
+    "duration_ms": {
+      "off_sequence": 900,
+      "line_cut": 320
+    },
+    "delay_ms": null,
+    "easing": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "trail_balls": 5
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "reduced": false
+    },
+    "to": {
+      "reduced": true
+    }
+  },
+  "synchronization": "SVG <mask> 擦除斜线下方轨迹，配合 steps(2, end) 与每球独立 --_appearOffset 变量精准编排频闪出现。",
+  "interruption": "CSS 状态/播放控制可即时中断并重定向。",
+  "gesture": null,
+  "accessibility": "独立重写补齐键盘聚焦环、语义标签与 prefers-reduced-motion 降级。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Tailwind CSS (subset)",
+    "Inline SVG"
+  ],
+  "sources": [
+    {
+      "path": "Toggle-switches/Type-Delta_smart-fox-47.html",
+      "symbol": "ballTrace",
+      "line": 123,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "b66d7a2a8170b0c04ef3e54aea9d7bc9b09146cd26298cd8494564615e57106e",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/Type-Delta_smart-fox-47.html#L123"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "优先合成层 transform/opacity；SVG 滤镜建议小画幅单实例使用。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "7624",
+  "display_name": "减动频闪轨迹球开关（7624）",
+  "example_paths": [
+    "projects/uiverse-galaxy/animations/reduced-motion-trail-switch/preview/demo.html"
+  ],
+  "related_resources": [
+    "uiverse-galaxy.example.motion-reduced-motion-trail-switch"
+  ],
+  "preview_path": "projects/uiverse-galaxy/animations/reduced-motion-trail-switch/preview/demo.html"
+}

@@ -139,6 +139,20 @@ async function exercise(page,id){
     case 'flight-dot-hop':await pause(520);assert((await page.textContent('#fh-target')).includes('已接收'));return '胶囊坍缩与二次贝塞尔拉伸飞点交接';
     case 'crystal-pyramid-3d':await has('已暂停');await act();await has('继续 4 s');return '4 片虹彩水晶四棱锥暂停恢复';
     case 'gooey-liquid-ring':await has('已暂停');await act();await has('继续液态融球');return '真挂载 SVG Gooey 融球环暂停恢复';
+    case 'spring-blend-tabs':await has('CSS');await act();await has('SVG');return 'linear() 弹簧与 difference 反色滑块切换';
+    case 'paper-plane-send':await has('已发送态');await act();await has('发送就绪态');return '纸飞机起飞变形为已发送态与复位';
+    case 'galaxy-starfield-button':await has('星空态已点亮');await act();await has('静默态');return '星海闪烁双流星展开与复位';
+    case 'split-3d-flip-button':await has('已翻牌');await act();await has('已复位');return '双色错峰 100 ms 3D 翻轴往返';
+    case 'reduced-motion-trail-switch':await has('减少动态');await act();await has('完整动态');return '频闪轨迹球与遮罩斜线开关切换';
+    case 'plus-minus-3d-switch':await has('减号');await act();await has('加号');return '加减号 3D Y 轴翻面开关切换';
+    case 'morph-download-pill':await has('状态机启动');await act();await has('已重置');return '下载收缩充能变形胶囊触发与重置';
+    case 'conic-border-input':await has('@property');await act();await has('已复位');return '@property 旋转锥形流光边框开关';
+    case 'goo-emitter-loader':await has('已暂停');await act();await has('继续 5 路');return 'SVG Goo 五路融球暂停与恢复';
+    case 'isometric-cube-slide':await has('已暂停');await act();await has('继续等轴测');return '等轴测四方块滑移暂停恢复';
+    case 'flip-book-loader':await has('已暂停');await act();await has('继续 3D 翻页');return '3D 翻页书本加载器暂停恢复';
+    case 'neon-star-mask-loader':await has('已暂停');await act();await has('继续四层');return '四层霓虹星芒遮罩追光暂停恢复';
+    case 'command-glow-search':await has('已收起');await act();await has('已展开');return '发光玻璃指令面板收起与展开';
+    case 'golden-pass-one-div':await has('背面');await act();await has('正面');return '纯 CSS 金属通行证 3D 双面翻转';
     case 'tide-progress':await has('注水脉冲');return '潮汐液面晃动与反相裁剪数字';
     case 'leaf-tabs':await has('translateZ(14px)');return '3D 翻页选项卡与柱图错峰重排';
     case 'pull-cord':await has('已点亮');await act();await has('已熄灭');return '阻尼弹簧拉绳开关灯切换';
@@ -183,6 +197,7 @@ async function exercise(page,id){
     // Verify ZERO GIF images on the gallery and direct live interaction inside gallery cards
     assert.equal(await page.locator('img').count(),0,'Gallery should render live interactive cards without GIFs');
     const switchCardFrame=page.locator('.el-card:has([data-code="8101"]) iframe.card-live.ready');
+    await page.locator('.el-card:has([data-code="8101"])').scrollIntoViewIfNeeded();
     await switchCardFrame.waitFor({state:'visible'});
     const switchInner=page.frameLocator('.el-card:has([data-code="8101"]) iframe.card-live.ready');
     await switchInner.locator('#sw').click();

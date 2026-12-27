@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "uiverse-galaxy",
+  "animation_id": "uiverse-galaxy.animation.flip-book-loader",
+  "id": "uiverse-galaxy.example.motion-flip-book-loader",
+  "name": "3D 透视自动翻页书本加载器（7630）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "upstream_license": "MIT",
+  "scope": "暂停/调速观察 perspective: 600px 透视下 4 页文档在渐变封面间按 3 s 相位接力翻页。",
+  "differences": "独立 Web 重写。独立重写自 loaders/Nawsome_curly-goose-54.html（作者 Nawsome，MIT）；简化为纯 CSS 纸页线条并补减动降级。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 3D 翻页书本加载器暂停恢复",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "loaders/Nawsome_curly-goose-54.html",
+      "symbol": "loader",
+      "line": 76,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "bb02d08fb6a2bd0ca44216273ddb203a61085338108ad7c88812981521bbe999",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/Nawsome_curly-goose-54.html#L76"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

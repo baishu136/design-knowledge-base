@@ -17,3 +17,17 @@
 | [双色块对角追逐四象限加载器（7617）](../animations/dual-block-chase-loader/README.md) | `adbd2adde0a2` | 相同 | 保留 2.4 s 双色块对角追逐周期与 cubic-bezier(0,0,0.24,1.21) 过冲，补齐暂停与 reduced-motion 静态显示。 |
 | [虹彩 3D 水晶四棱锥（7618）](../animations/crystal-pyramid-3d/README.md) | `adbd2adde0a2` | 相同 | 4 片 clip-path 等腰三角面以 rotateX/Z 折出中空四棱锥，4 s 连续 Y 轴自旋并投射底部柔光模糊阴影。 |
 | [Gooey 液态融球加载环（7619）](../animations/gooey-liquid-ring/README.md) | `adbd2adde0a2` | 相同 | 同心双差速圆弧（10 s / 3 s）挂载真实 SVG 高斯模糊 + 透明阈值矩阵滤镜，产生液态拉丝与融断环动效。 |
+| [linear() 弹簧反色滑动选项卡（7620）](../animations/spring-blend-tabs/README.md) | `adbd2adde0a2` | 相同 | 点击切换时白色滑块沿全仓唯一 CSS linear() 弹簧过冲曲线滑移，并通过 mix-blend-mode: difference 实现零双份 DOM 反色文字穿透。 |
+| [纸飞机起飞与已发送变形按钮（7621）](../animations/paper-plane-send/README.md) | `adbd2adde0a2` | 相同 | 悬停旋转锥形光边与逐字波浪，激活后纸飞机加速拉起并拖出凝结尾迹，同时按钮文字下坠消散、勾号弹出切换「已发送」。 |
+| [:has() 星海闪烁与流星按键（7622）](../animations/galaxy-starfield-button/README.md) | `adbd2adde0a2` | 相同 | 悬停/聚焦/锁定激活后呈现径向暖辉、26 颗闪烁星体阴影与双流星斜向划过；按压瞬时切换紫蓝星云色相。 |
+| [双色分裂错峰 3D 翻轴按钮（7623）](../animations/split-3d-flip-button/README.md) | `adbd2adde0a2` | 相同 | 悬停或点击时左右两半幅分别绕内部 Z=-25px 轴心向相反方向翻转 90°，右半幅滞后 100 ms 形成紫黄机械翻牌韵律。 |
+| [减动频闪轨迹球开关（7624）](../animations/reduced-motion-trail-switch/README.md) | `adbd2adde0a2` | 相同 | 开启态呈现 5 枚阶梯出现频闪残影轨迹球，关闭态小球聚拢微颤并升起 SVG <mask> 斜线截断运动图标。 |
+| [加减号 3D 翻面圆形开关（7625）](../animations/plus-minus-3d-switch/README.md) | `adbd2adde0a2` | 相同 | 点击圆形开关时 clip-path 十字与一字在透视下绕 Y 轴 90° 交替翻面，并同步径向反转圆底明暗。 |
+| [下载→环形进度→就绪变形胶囊（7626）](../animations/morph-download-pill/README.md) | `adbd2adde0a2` | 相同 | 激活 :has(:checked) 后胶囊收缩为圆环，释放轨道旋点并同步底部充能填充，结束后重新展开为绿框「已就绪」。 |
+| [@property 旋转锥形流光边框输入框（7627）](../animations/conic-border-input/README.md) | `adbd2adde0a2` | 相同 | 聚焦或激活后利用全仓仅 2 份的 CSS @property --angle 声明驱动 conic-gradient 底边彩虹光带连续旋转。 |
+| [SVG #goo 五路融球汇流加载器（7628）](../animations/goo-emitter-loader/README.md) | `adbd2adde0a2` | 相同 | 5 路错峰圆球沿水平轴穿过中心核，经真实 SVG feGaussianBlur + alpha 矩阵（18 -7）形成连续液态拉丝与吞吐膨大。 |
+| [等轴测 3D 四方块循环滑移魔方（7629）](../animations/isometric-cube-slide/README.md) | `adbd2adde0a2` | 相同 | 在 rotateX(60deg) rotateZ(45deg) 等轴测坐标系下，4 组三面立柱方块沿网格通道以 800 ms 接力滑移永不相撞。 |
+| [3D 透视自动翻页书本加载器（7630）](../animations/flip-book-loader/README.md) | `adbd2adde0a2` | 相同 | 在 perspective: 600px 的渐变书封之上，4 页文档围绕右侧装订脊错峰绕 Y 轴翻折，营造轻盈阅读等待隐喻。 |
+| [四层霓虹星芒渐变遮罩追光加载器（7631）](../animations/neon-star-mask-loader/README.md) | `adbd2adde0a2` | 相同 | 4 层同心八角星轨挂载 SVG 高斯发光滤镜与垂直渐变 <mask>，蓝紫双层 stroke-dasharray 正反向错峰追光。 |
+| [零 JS 发光玻璃指令搜索面板（7632）](../animations/command-glow-search/README.md) | `adbd2adde0a2` | 相同 | 全仓自动化评分最高（79 分）作品：融合双侧锥形旋转发光描边、斜向反光掠过、结果面板展开与弹性熔岩灯分类滑块。 |
+| [单容器纯 CSS 金属通行证 3D 翻转（7633）](../animations/golden-pass-one-div/README.md) | `adbd2adde0a2` | 相同 | 仅靠单个元素双伪元素（::before / ::after）叠加多层金属光泽径向与线性渐变及齿孔遮罩，实现 3D 双面通行证 180° 翻转。 |

@@ -7,7 +7,7 @@
       "path": "previews/cherry-studio-app/1611.gif",
       "demo": "projects/cherry-studio-app/animations/effort-slider/preview/demo.html",
       "source_sha256": "4df54a6a8d287bb2c4d1d2620c47c6711f957124fa9ff003e8ae94d2aef6cef7",
-      "sha256": "8b106030ce8976fbb124a40cb17fe992814d0fbf59a488281dd089b7e78c46e0",
+      "sha256": "d5b0262c21d8a7740d8b02bb6bd3e9a5043bf4643c5bc0b9af1e23d6d7990187",
       "width": 340,
       "height": 245,
       "frames": 11,
@@ -28,7 +28,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "1612": {
       "id": "cherry-studio-app.animation.foil-loader",
@@ -36,10 +36,10 @@
       "path": "previews/cherry-studio-app/1612.gif",
       "demo": "projects/cherry-studio-app/animations/foil-loader/preview/demo.html",
       "source_sha256": "8bab6fecadac908305345a1bf97ed9c187b04bf1264bdfc8657498f0a871cb3c",
-      "sha256": "2cddb3ca153e56d5ed0ea602c9fb9abf0d42b6039afefa5da800bc16a42f0ad0",
+      "sha256": "881322e651913fc996898be70d1b2ea561ad528343c2875c0a7f460bf2c802a7",
       "width": 340,
       "height": 245,
-      "frames": 15,
+      "frames": 27,
       "actions": [
         2400
       ],
@@ -54,7 +54,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "1613": {
       "id": "cherry-studio-app.animation.image-zoom",
@@ -62,10 +62,10 @@
       "path": "previews/cherry-studio-app/1613.gif",
       "demo": "projects/cherry-studio-app/animations/image-zoom/preview/demo.html",
       "source_sha256": "080a8b293054ca0b121a1b643137eaef792ae8daa851206d6141cc9be6b65f29",
-      "sha256": "40568e60b0092800ec2538d92d37f8ad1cbe26715ebaebe5fa5117bf905e775f",
+      "sha256": "1b0ab3671e72ea767e87bdf0fe262b3e27c1d5791b11942b0983ea9aa56c2bbf",
       "width": 340,
       "height": 245,
-      "frames": 13,
+      "frames": 14,
       "actions": [
         "#act",
         560,
@@ -83,7 +83,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "1614": {
       "id": "cherry-studio-app.animation.menu-panel",
@@ -91,10 +91,10 @@
       "path": "previews/cherry-studio-app/1614.gif",
       "demo": "projects/cherry-studio-app/components/menu/examples/demo.html",
       "source_sha256": "21f77f181ff32415c80f8a8a67bc51681672d19d1e720db2f8321969adf47b12",
-      "sha256": "1056424a0c0e4974a48f1685097b92c2153e400942e00dbdf0d7e02f4663fdf3",
+      "sha256": "85a2f8072eee478340b4e3f5d8b08db2fccfcaed46e324bda939547f62ce7342",
       "width": 340,
       "height": 290,
-      "frames": 6,
+      "frames": 10,
       "actions": [
         "#anchor",
         650,
@@ -112,7 +112,7 @@
         "height": 410
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "1615": {
       "id": "cherry-studio-app.animation.native-bottom-sheet",
@@ -120,10 +120,10 @@
       "path": "previews/cherry-studio-app/1615.gif",
       "demo": "projects/cherry-studio-app/components/bottom-sheet/examples/demo.html",
       "source_sha256": "e57c1edffbc628c83c8c87cc3b5adc73bb6a6b0455c091327f4d5dfbf48266dc",
-      "sha256": "de41ceee24167134c4eb966575aed31eb0f3974f44d46bd19723bea719c10809",
+      "sha256": "5fd90254d97ffba5cdae36b10af4cb66e0bd8f04bd4f88fd1a197c13d60d5def",
       "width": 340,
       "height": 360,
-      "frames": 14,
+      "frames": 15,
       "actions": [
         "#open",
         480,
@@ -143,7 +143,7 @@
         "height": 530
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "1616": {
       "id": "cherry-studio-app.animation.rotating-text",
@@ -151,10 +151,10 @@
       "path": "previews/cherry-studio-app/1616.gif",
       "demo": "projects/cherry-studio-app/animations/rotating-text/preview/demo.html",
       "source_sha256": "7a174ef9d804962dc5bc32dedd84734cbf52361e9fe1bf3a5202fedcded85417",
-      "sha256": "20b923c48e6909204bc0602bae55545e5adac8adf3f0eb5b969044ed1a75e3b2",
+      "sha256": "d9527c9d414294e30a86ee800bd895d7104ed1af897be7dcb625f6dd2fa1b977",
       "width": 340,
       "height": 245,
-      "frames": 14,
+      "frames": 15,
       "actions": [
         "#act",
         600,
@@ -172,7 +172,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "1617": {
       "id": "cherry-studio-app.animation.icon-swap",
@@ -180,10 +180,10 @@
       "path": "previews/cherry-studio-app/1617.gif",
       "demo": "projects/cherry-studio-app/animations/icon-swap/preview/demo.html",
       "source_sha256": "0922383405224275c43250abffd0d6dfb04a804d9510de1f4fffcb5c35bc56bc",
-      "sha256": "1a20b2cbeefac3c5ea7848b73469b61e11c8fc14c506c97becce33bab36dbac0",
+      "sha256": "1154e372af4e07c1355a4fe768b798f058a0a30950d15f4d033296560d44cad2",
       "width": 340,
       "height": 245,
-      "frames": 26,
+      "frames": 27,
       "actions": [
         "#act",
         710,
@@ -201,7 +201,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "1618": {
       "id": "cherry-studio-app.animation.avatar-quota",
@@ -209,10 +209,10 @@
       "path": "previews/cherry-studio-app/1618.gif",
       "demo": "projects/cherry-studio-app/animations/avatar-quota/preview/demo.html",
       "source_sha256": "0c035b8f9de7e1439f73dd3c88b618e2f607ab51ec235dc0f8bf7950edca50b7",
-      "sha256": "4e7dabae79d5accc3c74394c8a36e72a0dd157f3956c22ff4b7d11d6882f22dc",
+      "sha256": "94116998f465509942f6252a49ded1248fc5912f0cfb922ee3848ed928476328",
       "width": 340,
       "height": 245,
-      "frames": 27,
+      "frames": 18,
       "actions": [
         "#act",
         1470,
@@ -230,7 +230,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "1619": {
       "id": "cherry-studio-app.animation.bottom-tab-loupe-shader",
@@ -238,10 +238,10 @@
       "path": "previews/cherry-studio-app/1619.gif",
       "demo": "projects/cherry-studio-app/animations/bottom-tab-loupe-shader/preview/demo.html",
       "source_sha256": "1342312459ef0126bfe958c9bdbd9d116680700fe6190cbd7bd21e9bc7263325",
-      "sha256": "358e1bb84c36df6b539ec8dcf5d08ec567b577bf219e649c7a512da42734865d",
+      "sha256": "e806883ab98676ee66ac206bb37d54322e96dfc910690eedb03e35779e8ed3bf",
       "width": 340,
       "height": 245,
-      "frames": 32,
+      "frames": 30,
       "actions": [
         "#act",
         460,
@@ -261,7 +261,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "1620": {
       "id": "cherry-studio-app.animation.dot-matrix-loaders",
@@ -269,10 +269,10 @@
       "path": "previews/cherry-studio-app/1620.gif",
       "demo": "projects/cherry-studio-app/animations/dot-matrix-loaders/preview/demo.html",
       "source_sha256": "6e7770afe518255e24f9f83bb882f891f79579c119f545a9f009577e4058b3ce",
-      "sha256": "ff844280b654e9fac5517c642440aaca492ae4eabc5200c209b49f0e6f2f6d27",
+      "sha256": "b77494784d9e583a60e8c29ea7cb4e8d3979ed0489454b20e01596b49295d495",
       "width": 340,
       "height": 245,
-      "frames": 19,
+      "frames": 25,
       "actions": [
         1700
       ],
@@ -287,7 +287,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "2611": {
       "id": "mihon.animation.adaptive-sheet",
@@ -295,7 +295,7 @@
       "path": "previews/mihon/2611.gif",
       "demo": "projects/mihon/components/adaptive-sheet/examples/demo.html",
       "source_sha256": "aa317f237b8bce4b289fb32c2dfd25f6e4d6ee81742f2ad96dad4cc1a0e80689",
-      "sha256": "c904dfbbc1620338a224b2cf72da122d9d2fb5e2666918fe05ad08a4436fd31c",
+      "sha256": "cdc0e9a26b8726c1ef48647e647baf1d41f4120f5c2673b9086b5d1f7b91216d",
       "width": 340,
       "height": 360,
       "frames": 19,
@@ -316,7 +316,7 @@
         "height": 530
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "2612": {
       "id": "mihon.animation.button-elevation",
@@ -324,10 +324,10 @@
       "path": "previews/mihon/2612.gif",
       "demo": "projects/mihon/animations/button-elevation/preview/demo.html",
       "source_sha256": "22b36e286a7e205b93d25edc02536e5e8ef7622dca155a9aa76f8620096086bb",
-      "sha256": "6ede7cd7146221dc967bab52d6d96fa9f0da051f53cb2277b1495a62b124b603",
+      "sha256": "e2bf0a7de3842c5b65973d5b5686fbd182136bd37b80c9ae8d1785ee4d626a38",
       "width": 340,
       "height": 245,
-      "frames": 4,
+      "frames": 6,
       "actions": [
         "#act",
         550,
@@ -345,7 +345,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "2613": {
       "id": "mihon.animation.combined-progress",
@@ -353,10 +353,10 @@
       "path": "previews/mihon/2613.gif",
       "demo": "projects/mihon/components/combined-progress/examples/demo.html",
       "source_sha256": "c9624378ef3f30a38204feaaa69bb2ebe6434dff05e759625efefa21eb4034b1",
-      "sha256": "e650b4f9f16e47f34650cd89a91e6b512060ce9e24ffff90a60ab4bfb18458ba",
+      "sha256": "a2d7ce1ec6d21edb76ec1a07cf2b089f1338f2e7ea72d560c5aa4b68adeeef42",
       "width": 340,
       "height": 245,
-      "frames": 22,
+      "frames": 19,
       "actions": [
         2000
       ],
@@ -371,7 +371,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "2614": {
       "id": "mihon.animation.fast-scroller",
@@ -379,10 +379,10 @@
       "path": "previews/mihon/2614.gif",
       "demo": "projects/mihon/animations/fast-scroller/preview/demo.html",
       "source_sha256": "97421adee8871b9600bcd6df12ba1a04fb7fd9282cb36c34c99be95848d888ae",
-      "sha256": "1697bbfcc077adc838c8811acc90a1f3a410c663a26ec518976f66944763072f",
+      "sha256": "3555de7bff54857f1f8c5da20a4252ec471675d4566f27b7f9656baad0920dbd",
       "width": 340,
       "height": 245,
-      "frames": 3,
+      "frames": 5,
       "actions": [
         "#act",
         440,
@@ -400,7 +400,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "2615": {
       "id": "mihon.animation.reader-bars",
@@ -408,10 +408,10 @@
       "path": "previews/mihon/2615.gif",
       "demo": "projects/mihon/animations/reader-bars/preview/demo.html",
       "source_sha256": "2918673ace1603e66c0e002adc5a7b019e394b5ff6df1fbaf91f4426120221b4",
-      "sha256": "421155d57876e0e65f4d8a5dc89386843fe7121f4a314cb84117be86f143ae05",
+      "sha256": "7510c366042807a3936e9c09e732d804b291a9e6869412d6882358a030c17a15",
       "width": 340,
       "height": 245,
-      "frames": 8,
+      "frames": 10,
       "actions": [
         "#act",
         650,
@@ -429,7 +429,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "2616": {
       "id": "mihon.animation.shared-axis-navigation",
@@ -437,7 +437,7 @@
       "path": "previews/mihon/2616.gif",
       "demo": "projects/mihon/animations/shared-axis-navigation/preview/demo.html",
       "source_sha256": "2d12280722c113ace25763aad1f6ab03c78124de1dd542879b2d3ef4a8df1ddd",
-      "sha256": "a011a741b8f1496ab2d573a020836545baf70d2fb5d8b2ac798616f1a646b7ac",
+      "sha256": "79e8f5d0d7b224b994def3d19e2c9225585ea6fdea604246aade8c82c4881a2d",
       "width": 340,
       "height": 245,
       "frames": 14,
@@ -458,7 +458,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "2617": {
       "id": "mihon.animation.predictive-back",
@@ -466,7 +466,7 @@
       "path": "previews/mihon/2617.gif",
       "demo": "projects/mihon/animations/predictive-back/preview/demo.html",
       "source_sha256": "f1bde8caedb1a2aa9105b331022626237f4cbb59367f8aa176a5e23f5848f401",
-      "sha256": "c9bcfbb0918bf6d5b50a3fcf1c53e76d53cc3793f0d871203c6be0966c446164",
+      "sha256": "2dba9db5da204a9a349a94f4dc5f4fef984676e0660193524bba877dd04ec639",
       "width": 340,
       "height": 245,
       "frames": 26,
@@ -487,7 +487,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "2618": {
       "id": "mihon.animation.notes-reflow",
@@ -495,10 +495,10 @@
       "path": "previews/mihon/2618.gif",
       "demo": "projects/mihon/animations/notes-reflow/preview/demo.html",
       "source_sha256": "de25999ee881aa9f3bbf0223eb82f7d613a8b8f8562664ddc1428ac83bcfae82",
-      "sha256": "8b69efbe1123c2e89b0207d7310b82bf9326041f83020764433e86e9d2cb6748",
+      "sha256": "b6060c4a9586c8d0a143dde574f777c0fc02396557287fb24d665a78ab7eea61",
       "width": 340,
       "height": 245,
-      "frames": 18,
+      "frames": 23,
       "actions": [
         "#act",
         825,
@@ -516,7 +516,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "2619": {
       "id": "mihon.animation.chapter-download-wavy",
@@ -524,7 +524,7 @@
       "path": "previews/mihon/2619.gif",
       "demo": "projects/mihon/animations/chapter-download-wavy/preview/demo.html",
       "source_sha256": "aacc788bf7520769f34506a6f435c644ee063ea115ea00d636758fadfa05fa9f",
-      "sha256": "6b1333b8a467b52f76db72d58e084d882c23cf9c8da09c2a05a9168c62d06afa",
+      "sha256": "9c1109895002e6f2eb91099330f76f69ce1d22b01025f1c12f54c796efd1184c",
       "width": 340,
       "height": 245,
       "frames": 4,
@@ -547,7 +547,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "2620": {
       "id": "mihon.animation.nav-avd-morph",
@@ -555,10 +555,10 @@
       "path": "previews/mihon/2620.gif",
       "demo": "projects/mihon/animations/nav-avd-morph/preview/demo.html",
       "source_sha256": "bc70ed89709b603154f887f18ca8d26a8ec93f223607b3480041d157576c15b3",
-      "sha256": "2bff6e00f8e8274ae7345a790d9128ebec48307eaae3254c7f5e502e048a0961",
+      "sha256": "1de62b5b05d86f9647a0d410b3fd761646a79e71db83c1e4e5e4150b750a5a45",
       "width": 340,
       "height": 245,
-      "frames": 15,
+      "frames": 26,
       "actions": [
         "#act",
         720,
@@ -576,7 +576,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "3611": {
       "id": "cherry-studio.animation.composer-dock",
@@ -584,7 +584,7 @@
       "path": "previews/cherry-studio/3611.gif",
       "demo": "projects/cherry-studio/animations/composer-dock/preview/demo.html",
       "source_sha256": "2fe99e8d90ede7bbecb12bd610e2b675bc0336f6b248a56b8ce8a28ad6dcf4da",
-      "sha256": "ded67e721cae6bf06df949370f112ccb4f045b8db814660b296c64f7c8a415e9",
+      "sha256": "dbc42eb01f3bebe675f389afca1d700aa44285f7b9a75c0667db11644ef325fc",
       "width": 340,
       "height": 245,
       "frames": 7,
@@ -603,7 +603,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "3612": {
       "id": "cherry-studio.animation.dialog",
@@ -611,7 +611,7 @@
       "path": "previews/cherry-studio/3612.gif",
       "demo": "projects/cherry-studio/components/dialog/examples/demo.html",
       "source_sha256": "04109e2eaf7172bdc7ba532c49b9968a33c069390753a713fac3cfd271533d6f",
-      "sha256": "2b0cd8bdd9f9d96a00d8399f516d0ba3f66c965f1c7f4fd06d47e8b0315dd8c1",
+      "sha256": "c1a59cd8a9f2c391dcd497c7e419e2223774fb819b38f175f311444c60f98573",
       "width": 340,
       "height": 245,
       "frames": 12,
@@ -632,7 +632,7 @@
         "height": 360
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "3613": {
       "id": "cherry-studio.animation.heatmap-entry",
@@ -640,10 +640,10 @@
       "path": "previews/cherry-studio/3613.gif",
       "demo": "projects/cherry-studio/animations/heatmap-entry/preview/demo.html",
       "source_sha256": "599ed795eafc11b29855d6b5ff8a26be963ddb6a4ef154c852b5335025ce36dd",
-      "sha256": "1f8198541f20434b676a2503f3f15a15ed632c740a7d5c59ae8ae25782966540",
+      "sha256": "32c95df5dab24fc46bc17d4fc8437b6758267ce0bed9a3090adde5f715422742",
       "width": 340,
       "height": 249,
-      "frames": 12,
+      "frames": 13,
       "actions": [
         "#act",
         610
@@ -659,7 +659,7 @@
         "height": 351
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "3614": {
       "id": "cherry-studio.animation.resource-pane",
@@ -667,10 +667,10 @@
       "path": "previews/cherry-studio/3614.gif",
       "demo": "projects/cherry-studio/components/resource-pane/examples/demo.html",
       "source_sha256": "ab9f91f8c651fbd2d26cf826cfc9d9af097156e664bb1d9767360a7f86de9362",
-      "sha256": "f2e92289acfc194edeeb5c4f0d9bb2b464413c5ae5041f45cd68b611c5f52c91",
+      "sha256": "010eae5aaa501050243eb433ef1b1ee573238d190314da5b5ac2b74491d787bf",
       "width": 340,
       "height": 196,
-      "frames": 5,
+      "frames": 13,
       "actions": [
         "#toggle",
         630,
@@ -688,7 +688,7 @@
         "height": 368
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "3615": {
       "id": "cherry-studio.animation.selector-shell",
@@ -696,10 +696,10 @@
       "path": "previews/cherry-studio/3615.gif",
       "demo": "projects/cherry-studio/animations/selector-shell/preview/demo.html",
       "source_sha256": "2704a41cdec01d95a61410b9ee92de18dbd706d0d63ce1b076387dfb81ecab50",
-      "sha256": "1511842acfe84b75ec2e633d23003710b0a03c77aa3809467e3bccd54d4fd7ea",
+      "sha256": "8f130e5569146a297fbafdb36e77423b384463450f9070ceee6ed74935bc4ee1",
       "width": 340,
       "height": 245,
-      "frames": 10,
+      "frames": 9,
       "actions": [
         "#act",
         620,
@@ -717,7 +717,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "3616": {
       "id": "cherry-studio.animation.smooth-scroll",
@@ -725,10 +725,10 @@
       "path": "previews/cherry-studio/3616.gif",
       "demo": "projects/cherry-studio/animations/smooth-scroll/preview/demo.html",
       "source_sha256": "2d24d35b7bc48156c33c0fbb7db1bf63079a929f852aa66d24250a96d978e5b3",
-      "sha256": "f1c01d028cc19b0ae4ef12a55d96ddcf9056cd21a37ab13b6eebf0dfe7c1d66a",
+      "sha256": "647b4476a7929bb7835e77c464f51211dac2093711b85a52f94e66e4d0b37637",
       "width": 340,
       "height": 245,
-      "frames": 8,
+      "frames": 9,
       "actions": [
         "#act",
         1050,
@@ -746,7 +746,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "3617": {
       "id": "cherry-studio.animation.text-shimmer",
@@ -754,10 +754,10 @@
       "path": "previews/cherry-studio/3617.gif",
       "demo": "projects/cherry-studio/animations/text-shimmer/preview/demo.html",
       "source_sha256": "50cf61fc65a2f55d11f70eeffeabb7b19afe6f8991a0258bcc6aeb8f1ec49600",
-      "sha256": "e0f4af1145cc73bc73cce75f4eb5d6f2a88dcb96e56a9cb5d4c04ed252355569",
+      "sha256": "0c9d455541c25c4c8233f8d20bd5c99e6f6586a1017f629802fcbe65bb02f486",
       "width": 340,
       "height": 245,
-      "frames": 25,
+      "frames": 32,
       "actions": [
         3000
       ],
@@ -772,7 +772,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "3618": {
       "id": "cherry-studio.animation.search-reveal",
@@ -780,10 +780,10 @@
       "path": "previews/cherry-studio/3618.gif",
       "demo": "projects/cherry-studio/animations/search-reveal/preview/demo.html",
       "source_sha256": "32ad7d3eb0acda1f31359259ae385f2d79b468869c964cfbde09f0a592685b4a",
-      "sha256": "db87ce05048ea797fe1aad997c1a4e7670796986bb44257833de009eacef8ee7",
+      "sha256": "daa1ab25fa6429e68f19c32e8d42bcca290fa6c08ee24d44c3bc2177fadb4cee",
       "width": 340,
       "height": 245,
-      "frames": 16,
+      "frames": 17,
       "actions": [
         "#act",
         685,
@@ -801,7 +801,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "3619": {
       "id": "cherry-studio.animation.browser-cursor-spring",
@@ -809,10 +809,10 @@
       "path": "previews/cherry-studio/3619.gif",
       "demo": "projects/cherry-studio/animations/browser-cursor-spring/preview/demo.html",
       "source_sha256": "9f9076b5bf82f23ae5935e142f692a264e6da923a563eb10dad4ce59012540a3",
-      "sha256": "8ea95292e18d9594e8fc0f4015c408045a268c7693791f8341ae7d32df4dcb5b",
+      "sha256": "8ad54234015fc2e65e39099082923dce879669c68e1d84a9f8a367ef25c139e6",
       "width": 340,
       "height": 245,
-      "frames": 5,
+      "frames": 18,
       "actions": [
         "#act",
         620,
@@ -830,7 +830,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "3620": {
       "id": "cherry-studio.animation.painting-skeleton-reveal",
@@ -838,10 +838,10 @@
       "path": "previews/cherry-studio/3620.gif",
       "demo": "projects/cherry-studio/animations/painting-skeleton-reveal/preview/demo.html",
       "source_sha256": "fb674ebe6ba0437bf098e1d89f9f85dd04f15d1922fe815a2067df06b6c5256d",
-      "sha256": "b802625831ab3eb0558d13c4e7856788a6b91a6784d027bf3c9e05519bed4854",
+      "sha256": "58c47ad934fcce4771a8f9769e05661e539610e6b634c8b7e0bf6eaf694cd43d",
       "width": 340,
       "height": 245,
-      "frames": 18,
+      "frames": 21,
       "actions": [
         "#act",
         1900
@@ -857,7 +857,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "4611": {
       "id": "droiddeck.animation.button-press",
@@ -865,10 +865,10 @@
       "path": "previews/droiddeck/4611.gif",
       "demo": "projects/droiddeck/components/primary-button/examples/demo.html",
       "source_sha256": "360cba7dc15bb63b634474345101cc91556acc9815b2981a93d9ecda1ba998aa",
-      "sha256": "c38de215ddb1652ff24876e23b57017c085bbf3e086a726de83cc85b52fa674f",
+      "sha256": "cefdbb74255ba02043979bdc3b82a51e4c83131d478c06b098bd582b37251da3",
       "width": 340,
       "height": 245,
-      "frames": 6,
+      "frames": 10,
       "actions": [
         "down:#play",
         400,
@@ -886,7 +886,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "4612": {
       "id": "droiddeck.animation.chip-glide",
@@ -894,10 +894,10 @@
       "path": "previews/droiddeck/4612.gif",
       "demo": "projects/droiddeck/animations/chip-glide/preview/demo.html",
       "source_sha256": "42b5b99c7f1964631551ef9a7b94c39f9634315fda1092eeb9216e6daea08604",
-      "sha256": "1f4b1a19769b46d1906ec4d5d66dec8d704eee8d5346326cc5942cbd0577fc74",
+      "sha256": "3dbcdfca5cb05cb4dd9cf8a8fe311d416f8e16f7132222b0255e57e940019d6b",
       "width": 340,
       "height": 245,
-      "frames": 24,
+      "frames": 25,
       "actions": [
         "#act",
         650,
@@ -917,7 +917,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "4613": {
       "id": "droiddeck.animation.focus-glide",
@@ -925,10 +925,10 @@
       "path": "previews/droiddeck/4613.gif",
       "demo": "projects/droiddeck/components/focus-host/examples/demo.html",
       "source_sha256": "014e0eb366f8dc05b0b3668eda5db51bdad5771d69c486df03b51fbb2dc53f6d",
-      "sha256": "8b609f21504859ad110aa5c51dc0b6c53c9ae76cc06287d293f763d4bf944162",
+      "sha256": "697052962385e686838c1a1d659d9906e9d6b379962ab15b01bf143dac2060b7",
       "width": 340,
       "height": 245,
-      "frames": 12,
+      "frames": 20,
       "actions": [
         "focus:#grid button:nth-child(2)",
         590,
@@ -948,7 +948,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "4614": {
       "id": "droiddeck.animation.inner-gamer",
@@ -956,10 +956,10 @@
       "path": "previews/droiddeck/4614.gif",
       "demo": "projects/droiddeck/animations/inner-gamer/preview/demo.html",
       "source_sha256": "e246a37b112b71a1f4b55ed469d1cd2defcfc537b2b0ae2378cf394cf01aa7ba",
-      "sha256": "e4c03f4af92dfdbe7e5823da94d7ef725cfbc9e73e6e7b1cbae01503f05d66d5",
+      "sha256": "00bb6e577e78a08e9d36659aa59c82cc386a0c095c18cf2fa978c22663f6e74d",
       "width": 340,
       "height": 245,
-      "frames": 32,
+      "frames": 31,
       "actions": [
         3150
       ],
@@ -974,7 +974,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "4615": {
       "id": "droiddeck.animation.launch-flood",
@@ -982,10 +982,10 @@
       "path": "previews/droiddeck/4615.gif",
       "demo": "projects/droiddeck/animations/launch-flood/preview/demo.html",
       "source_sha256": "4f32c4b5a6ba23b7a2c31fa4acc297c0c17b5c808c48a87525204bf5d1b8abb8",
-      "sha256": "6bd5b99d36efbd0a3b6a588967185e3c94806db456a8790996a332ea42f0c26b",
+      "sha256": "da43036e297bf117a6ddb71fa7c69db2c75129c60dc1f3e6dc957f02da16ad33",
       "width": 340,
       "height": 245,
-      "frames": 3,
+      "frames": 8,
       "actions": [
         "#act",
         720
@@ -1001,7 +1001,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "4616": {
       "id": "droiddeck.animation.lift-sheet",
@@ -1009,10 +1009,10 @@
       "path": "previews/droiddeck/4616.gif",
       "demo": "projects/droiddeck/components/lift-hero/examples/demo.html",
       "source_sha256": "b89e9ed51fe9dc8321232160e69e95329a96dd6a7beae59d69d0922b55dd89b0",
-      "sha256": "5763e3446c30e476bcbbea575100795eb76adfa93486d657668848043367ec8c",
+      "sha256": "57288838e39bd6d1950cd56e454fe0bf2f69ca7a2c436352eb6dbe29819649a4",
       "width": 340,
       "height": 300,
-      "frames": 23,
+      "frames": 24,
       "actions": [
         "#handle",
         1160,
@@ -1030,7 +1030,7 @@
         "height": 400
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "4617": {
       "id": "droiddeck.animation.logo-throbber",
@@ -1038,10 +1038,10 @@
       "path": "previews/droiddeck/4617.gif",
       "demo": "projects/droiddeck/animations/logo-throbber/preview/demo.html",
       "source_sha256": "3590dc56f69e9b8ad1ba4216714f30d2eaf6dc642e9f63f7797913df2d5d9a8d",
-      "sha256": "4b8f47a9d9433a6196db74b1e7f99f0edfce1ae08fc24313484ea0088d41edc2",
+      "sha256": "c4535ee4f9706dab9928016f875ab79068e35e3c260afd7e73e753dfd48d8879",
       "width": 340,
       "height": 245,
-      "frames": 17,
+      "frames": 18,
       "actions": [
         1900
       ],
@@ -1056,7 +1056,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "4618": {
       "id": "droiddeck.animation.page-flood",
@@ -1064,10 +1064,10 @@
       "path": "previews/droiddeck/4618.gif",
       "demo": "projects/droiddeck/components/card-detail-host/examples/demo.html",
       "source_sha256": "d49f87e2b3735bce266d8cbe4a0662d24c5d0d9aba5bcb32093a98bbf96182a9",
-      "sha256": "267072f11770f3f18b91cf90faf66016fe20e812b57968a0c931931d7a82fd52",
+      "sha256": "cfa8b094d6b20af89cc1f8e0dd04bcffd3f4da2875b21988dc4417c0029f5a52",
       "width": 340,
       "height": 245,
-      "frames": 22,
+      "frames": 13,
       "actions": [
         "#tiles button:first-child",
         980,
@@ -1085,7 +1085,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "4619": {
       "id": "droiddeck.animation.session-activity",
@@ -1093,10 +1093,10 @@
       "path": "previews/droiddeck/4619.gif",
       "demo": "projects/droiddeck/animations/session-activity/preview/demo.html",
       "source_sha256": "8e2f59627b3ef4b8f27c81d91b13a313a5af6215329d2eec3d40925a1cf2a16e",
-      "sha256": "c6bd722afeedb9cac5bfccc505d1613f37cbc967a7f90c9c2d6b9553cfd8ea58",
+      "sha256": "b63f4e5de7ef380109c5af3410cb0a3e86b365b7a593ac041cde464df01f7cd5",
       "width": 340,
       "height": 245,
-      "frames": 16,
+      "frames": 11,
       "actions": [
         "#act",
         820,
@@ -1114,7 +1114,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "4620": {
       "id": "droiddeck.animation.step-out",
@@ -1122,10 +1122,10 @@
       "path": "previews/droiddeck/4620.gif",
       "demo": "projects/droiddeck/animations/step-out/preview/demo.html",
       "source_sha256": "8650a9a3704a6255db43a015d3261fb6d26323fc5ea3b666b9ecb7f85bd61db6",
-      "sha256": "3418b4b6afd05ba1074e937b286942385a4a1abe5ff27f50107551819bc78982",
+      "sha256": "9f7d0822d1d9c6f73feb4c80724bd8b161a62f123d7e17c7a935ab97cd1d13b8",
       "width": 340,
       "height": 245,
-      "frames": 11,
+      "frames": 14,
       "actions": [
         "#act",
         1150,
@@ -1143,7 +1143,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "4621": {
       "id": "droiddeck.animation.frost-freeze-thaw",
@@ -1151,10 +1151,10 @@
       "path": "previews/droiddeck/4621.gif",
       "demo": "projects/droiddeck/animations/frost-freeze-thaw/preview/demo.html",
       "source_sha256": "157686650a1a12de87ce2749a844bb534f6a31ea0cca7c5ce97b9028325534d3",
-      "sha256": "dc1fbe1571e22d17296f87eb67b678ee5d0694d9c228218f3a84eea581cddb1b",
+      "sha256": "582b7d05fdd97aad10f3f79a28582661517bccdc4407b53b5251169a951d5b5b",
       "width": 340,
       "height": 245,
-      "frames": 28,
+      "frames": 27,
       "actions": [
         "#act",
         980,
@@ -1172,7 +1172,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "4622": {
       "id": "droiddeck.animation.empty-library-coin-ripple",
@@ -1180,10 +1180,10 @@
       "path": "previews/droiddeck/4622.gif",
       "demo": "projects/droiddeck/animations/empty-library-coin-ripple/preview/demo.html",
       "source_sha256": "9bef8210a7ba9460fb609f5a899ee19931664541d1a8a702b1a81e31b68305d3",
-      "sha256": "50f966b280f815a5cb4cc444de7c1d0767756ef135edb069913125eeae46bf24",
+      "sha256": "01b5e2fb424a845dd3698b35d25cc8930d07e2a002dec5b71e1ba004579888ed",
       "width": 340,
       "height": 245,
-      "frames": 15,
+      "frames": 24,
       "actions": [
         "#act",
         1150,
@@ -1201,7 +1201,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "4623": {
       "id": "droiddeck.animation.drop-sheet",
@@ -1209,10 +1209,10 @@
       "path": "previews/droiddeck/4623.gif",
       "demo": "projects/droiddeck/animations/drop-sheet/preview/demo.html",
       "source_sha256": "3b3e3f467101d72e303436a0f4fb37597c8dfe5550939c2d22a4034580f8b5d9",
-      "sha256": "0f972702eb236052a19962a6f65f39736acbd0eaa2d816aabb37fa92466195c0",
+      "sha256": "7df1dce6efcd973dc703d27481e5d7da619962bd9164238f8dd9734ca1f60efc",
       "width": 340,
       "height": 245,
-      "frames": 22,
+      "frames": 21,
       "actions": [
         "#act",
         760,
@@ -1230,7 +1230,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "4624": {
       "id": "droiddeck.animation.flight-dot-hop",
@@ -1238,10 +1238,10 @@
       "path": "previews/droiddeck/4624.gif",
       "demo": "projects/droiddeck/animations/flight-dot-hop/preview/demo.html",
       "source_sha256": "dd4f39ab318bba02bb9a9b48a47f1bce176fea765d12c3ce15ac5919ddb50e41",
-      "sha256": "712cca05973339507afe31a615815dae499d51a2d980219864778d3d3763722c",
+      "sha256": "160633d18aa60795d8e8016bd5fc198b23a30cc923bc8c3dd6929f3791db5a6a",
       "width": 340,
       "height": 245,
-      "frames": 18,
+      "frames": 24,
       "actions": [
         "#act",
         620,
@@ -1259,7 +1259,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "5611": {
       "id": "smooth-option-switcher.animation.billing-glide",
@@ -1267,10 +1267,10 @@
       "path": "previews/smooth-option-switcher/5611.gif",
       "demo": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
       "source_sha256": "43c6a03662ca16dc342d888fddce3df70b87a11860727561ba6787760da2704a",
-      "sha256": "e036d781f62ed15e2b22b11f76b459b56669e15286c18fdff922516afebffed8",
+      "sha256": "0e27d6ecbab6f2b7b4988ac1d7763d11652a6b4c6a54e7632bce42e2b83ffbae",
       "width": 340,
       "height": 65,
-      "frames": 16,
+      "frames": 13,
       "actions": [
         ".period label:last-child",
         650,
@@ -1288,7 +1288,7 @@
         "height": 82
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "5612": {
       "id": "smooth-option-switcher.animation.primary-glide",
@@ -1296,7 +1296,7 @@
       "path": "previews/smooth-option-switcher/5612.gif",
       "demo": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
       "source_sha256": "43c6a03662ca16dc342d888fddce3df70b87a11860727561ba6787760da2704a",
-      "sha256": "c53e53afacdfe9118d248e240ea61cc04d7d53668cfbc6739771756743281d75",
+      "sha256": "610dc55bfb6f119a74dc7d01c4b7403e11e0097e92ecae8a93b1f67fa957ed88",
       "width": 340,
       "height": 65,
       "frames": 25,
@@ -1317,7 +1317,7 @@
         "height": 82
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "5613": {
       "id": "smooth-option-switcher.animation.submenu-expand",
@@ -1325,10 +1325,10 @@
       "path": "previews/smooth-option-switcher/5613.gif",
       "demo": "projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html",
       "source_sha256": "43c6a03662ca16dc342d888fddce3df70b87a11860727561ba6787760da2704a",
-      "sha256": "b7c94eba6c26033afcd7533a3923e961cb7d09c1ef81c7b36c15a2fd9ebb683c",
+      "sha256": "86cccfc15156969a00317cbfb93aea2139547d03df8723a48e54dd32feeb07bb",
       "width": 340,
       "height": 65,
-      "frames": 18,
+      "frames": 15,
       "actions": [
         ".plus",
         650,
@@ -1348,7 +1348,7 @@
         "height": 82
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "6611": {
       "id": "lilt.animation.busy-result",
@@ -1356,10 +1356,10 @@
       "path": "previews/lilt/6611.gif",
       "demo": "projects/lilt/components/button/examples/demo.html",
       "source_sha256": "6ebd2d10a8b9659f7a920d42774f53ca959733ef14b5b790bd501a2abc0fe129",
-      "sha256": "67b283c6bfb9ddd3510ab380871b3a84ac9e4a35520188ecadc68112fc55a376",
+      "sha256": "09a64a5788a876500dd7302a6aa90a269060d1a4a7939d94ae99471038497690",
       "width": 340,
       "height": 201,
-      "frames": 27,
+      "frames": 28,
       "actions": [
         "#hold",
         "#fail",
@@ -1379,7 +1379,7 @@
         "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "6612": {
       "id": "lilt.animation.chip-fill",
@@ -1387,10 +1387,10 @@
       "path": "previews/lilt/6612.gif",
       "demo": "projects/lilt/components/choice/examples/demo.html",
       "source_sha256": "1d6caa1cd2f9766012a14ed971c647bb3bd1162db8ca5d4c84e9c7b23e560a4f",
-      "sha256": "bc007d2105cbad35e39113a8d5a2dc4532b423d59fb37da6c0a1afb69113a9d4",
+      "sha256": "f6a9633e0a4bbfcf27eecc9b19b06160be58a410f680a471db616f210c48dee6",
       "width": 340,
       "height": 201,
-      "frames": 23,
+      "frames": 9,
       "actions": [
         "#chips button:nth-child(2)",
         520,
@@ -1410,7 +1410,7 @@
         "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "6613": {
       "id": "lilt.animation.cursor-glide",
@@ -1418,10 +1418,10 @@
       "path": "previews/lilt/6613.gif",
       "demo": "projects/lilt/components/list/examples/demo.html",
       "source_sha256": "5bbfa87abc6fdfd0587080f93247b9ee6e82cc4755c47f43bb30f4838b0fa765",
-      "sha256": "1bc7910317c854c49df5976f688bea7b4eb1ef3b6acd83d232ac9e5a59f2679c",
+      "sha256": "7bd767809d9082b4c769e02acb5ea2fb9a8b35c8934762102daed56ca2792353",
       "width": 340,
       "height": 201,
-      "frames": 33,
+      "frames": 32,
       "actions": [
         "#down",
         380,
@@ -1443,7 +1443,7 @@
         "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "6614": {
       "id": "lilt.animation.cursor-press",
@@ -1451,10 +1451,10 @@
       "path": "previews/lilt/6614.gif",
       "demo": "projects/lilt/components/button/examples/demo.html",
       "source_sha256": "6ebd2d10a8b9659f7a920d42774f53ca959733ef14b5b790bd501a2abc0fe129",
-      "sha256": "3730263038e8f6575e3f901b8481cb8664346b17f0b9890dc2a6db304c017110",
+      "sha256": "cc5becdba5537262501260c0085dcb305931fe8b0d027a2e5533b6f63aaf1af6",
       "width": 340,
       "height": 201,
-      "frames": 13,
+      "frames": 16,
       "actions": [
         "#hold",
         "down:#save",
@@ -1474,7 +1474,7 @@
         "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "6615": {
       "id": "lilt.animation.dialog-drop",
@@ -1482,10 +1482,10 @@
       "path": "previews/lilt/6615.gif",
       "demo": "projects/lilt/components/dialog/examples/demo.html",
       "source_sha256": "71a8369db09405018525f8b85663de255690a84c27b8572098e4cc78aa1bc877",
-      "sha256": "480502b2040c25df8483febdf45c265dd91100ddea35028d9d99f0e286aed6fe",
+      "sha256": "f78bd6d1bba6dd9d304174cf28bbbb0fa84ccc9849f0fdc4cca59167956dcafa",
       "width": 340,
       "height": 201,
-      "frames": 17,
+      "frames": 19,
       "actions": [
         "#open",
         740,
@@ -1503,7 +1503,7 @@
         "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "6616": {
       "id": "lilt.animation.drag-fling",
@@ -1511,10 +1511,10 @@
       "path": "previews/lilt/6616.gif",
       "demo": "projects/lilt/components/scroll/examples/demo.html",
       "source_sha256": "02d275c6bf5c142967af5bafb6ee00eb117897b612546d20f4bc614e5aae331c",
-      "sha256": "94c29389388bc4af5131cbd6fa0698fc15eaa4be7bde916ce844f82a8150f68a",
+      "sha256": "9d12a6faf0f646d88d6a25b324b196d7944b085dca80340abc0910b56ede1e62",
       "width": 340,
       "height": 201,
-      "frames": 23,
+      "frames": 28,
       "actions": [
         "drag",
         680,
@@ -1532,7 +1532,7 @@
         "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "6617": {
       "id": "lilt.animation.drawer-slide",
@@ -1540,10 +1540,10 @@
       "path": "previews/lilt/6617.gif",
       "demo": "projects/lilt/components/drawer/examples/demo.html",
       "source_sha256": "db1d02344f79217674afc780d0fe3e70e4ebc798ca9075d6e1297ad9ebb4bd94",
-      "sha256": "4547869df1e11187755d13fd7b60435234364eff8b80be8df74b9ed64f69cbdd",
+      "sha256": "dcc94207b18bb392cbf4cba6ad67271af622189d54d8ee734ad6434f5f1ee59a",
       "width": 340,
       "height": 201,
-      "frames": 17,
+      "frames": 20,
       "actions": [
         "#open",
         750,
@@ -1561,7 +1561,7 @@
         "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "6618": {
       "id": "lilt.animation.hold-confirm",
@@ -1569,10 +1569,10 @@
       "path": "previews/lilt/6618.gif",
       "demo": "projects/lilt/components/button/examples/demo.html",
       "source_sha256": "6ebd2d10a8b9659f7a920d42774f53ca959733ef14b5b790bd501a2abc0fe129",
-      "sha256": "b9080e7f09daeb1cbd99441e3cc79b5417cddefa0537be03750df117b0ad02e8",
+      "sha256": "f23c5d5f66d65fedd6e6cccb755fc37c1838689d22f5ce4fc1efb8f103e62fc2",
       "width": 340,
       "height": 201,
-      "frames": 10,
+      "frames": 15,
       "actions": [
         "down:#save",
         850,
@@ -1590,7 +1590,7 @@
         "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "6619": {
       "id": "lilt.animation.mark-fill",
@@ -1598,10 +1598,10 @@
       "path": "previews/lilt/6619.gif",
       "demo": "projects/lilt/components/checkbox/examples/demo.html",
       "source_sha256": "3b16db0b9dda0820496d65191aa0c3ec3188650db90828267c0fa795387082f1",
-      "sha256": "8d63a114fe29ff6242746759e0de6e84255fc8a36b2a51bb63c9297f1fba7978",
+      "sha256": "fb71a6200817e93295ed2bcdfe0784bae211cdcf75c3b8602b79460952f11b76",
       "width": 340,
       "height": 201,
-      "frames": 9,
+      "frames": 6,
       "actions": [
         "#marks button",
         630,
@@ -1619,7 +1619,7 @@
         "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "6620": {
       "id": "lilt.animation.marquee",
@@ -1627,10 +1627,10 @@
       "path": "previews/lilt/6620.gif",
       "demo": "projects/lilt/components/label/examples/demo.html",
       "source_sha256": "7ff1c6020d93f7301047468eda58613f7b3269537d55c456807c21d336bdd2c9",
-      "sha256": "d2ce755be07034b1847732f3134108efa24e6b74b0c21bae218e31d6e2dc9ec8",
+      "sha256": "01e4ad83c45bcf4daa48138dde6b610ec54361fce19efff3a9a7297a9dd73c98",
       "width": 340,
       "height": 201,
-      "frames": 9,
+      "frames": 14,
       "actions": [
         "#read",
         5200
@@ -1646,7 +1646,7 @@
         "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "6621": {
       "id": "lilt.animation.page-stack",
@@ -1654,10 +1654,10 @@
       "path": "previews/lilt/6621.gif",
       "demo": "projects/lilt/components/list/examples/demo.html",
       "source_sha256": "5bbfa87abc6fdfd0587080f93247b9ee6e82cc4755c47f43bb30f4838b0fa765",
-      "sha256": "4f549254d5d4cd2b976b7a461c481ec96545edf057c8cd5e5f1fb485a0c015e8",
+      "sha256": "47f3f01fb1f88cd78d68b6a1e680ad068d4899074be54f02d53691e43f835945",
       "width": 340,
       "height": 201,
-      "frames": 30,
+      "frames": 35,
       "actions": [
         "#enter",
         680,
@@ -1677,7 +1677,7 @@
         "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "6622": {
       "id": "lilt.animation.scroll-wave",
@@ -1685,10 +1685,10 @@
       "path": "previews/lilt/6622.gif",
       "demo": "projects/lilt/components/list/examples/demo.html",
       "source_sha256": "5bbfa87abc6fdfd0587080f93247b9ee6e82cc4755c47f43bb30f4838b0fa765",
-      "sha256": "0129f6fe8cc6efbc05930e146bde1cc95701b39f08333e75a5fdbe18bdf34b52",
+      "sha256": "abb537db3b4821640b8606229b5f71c2089de6afb1e5922c20ef724ffa1e2ddb",
       "width": 340,
       "height": 201,
-      "frames": 33,
+      "frames": 32,
       "actions": [
         "#down",
         140,
@@ -1714,7 +1714,7 @@
         "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "6623": {
       "id": "lilt.animation.toast-slide",
@@ -1722,10 +1722,10 @@
       "path": "previews/lilt/6623.gif",
       "demo": "projects/lilt/components/toast/examples/demo.html",
       "source_sha256": "3266a6eaa4d95bbe8ca6c2b53ea931e0892e7e5ed9add5c5a825becba4412174",
-      "sha256": "173753b2831dc825b673ab3d0e478072fe70f6e23fb1713af351dabf0172354c",
+      "sha256": "0b8b8179119c63f6f4a3ec7749c2d679a16b2d1f9f84a12f79f27ed44eb7cc9d",
       "width": 340,
       "height": 201,
-      "frames": 14,
+      "frames": 19,
       "actions": [
         "#choices button:first-child",
         760,
@@ -1743,7 +1743,7 @@
         "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "6624": {
       "id": "lilt.animation.cursor-leap",
@@ -1751,10 +1751,10 @@
       "path": "previews/lilt/6624.gif",
       "demo": "projects/lilt/animations/cursor-leap/preview/demo.html",
       "source_sha256": "36749df02a6d30e30d40ab3ef2d6e681e8cc31747d72b65dba58b11abc1b25e1",
-      "sha256": "5a5ca37d77558834c54e8d6732035d3b4628a2b78b09c376959ed3680b6b8341",
+      "sha256": "2b9b1941cdcf0a67372cd75fa25ad1a0c842240ee19fbae9b6662b53567df5e2",
       "width": 340,
       "height": 201,
-      "frames": 24,
+      "frames": 26,
       "actions": [
         "#act",
         1000,
@@ -1772,7 +1772,7 @@
         "height": 269
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "7611": {
       "id": "uiverse-galaxy.animation.pushable-depth-press",
@@ -1780,7 +1780,7 @@
       "path": "previews/uiverse-galaxy/7611.gif",
       "demo": "projects/uiverse-galaxy/components/pushable-3d-button/examples/demo.html",
       "source_sha256": "dbd49dbedbb5f3c4df341f9aafad66ea03f427086bfd8702272130f55d9b41c0",
-      "sha256": "1fce30709423e409e9f21fc69ff3d9cff969852056b2c176b870591c97daed81",
+      "sha256": "9c8c44801ff25af44452a03f432f9755819ed0501dbd932da8859c7a2a5e9b5b",
       "width": 340,
       "height": 245,
       "frames": 15,
@@ -1799,7 +1799,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "7612": {
       "id": "uiverse-galaxy.animation.bubble-toggle-overshoot",
@@ -1807,10 +1807,10 @@
       "path": "previews/uiverse-galaxy/7612.gif",
       "demo": "projects/uiverse-galaxy/components/bubble-icon-toggle/examples/demo.html",
       "source_sha256": "a350c00ec3d6be581eea2102648170db0670ef9b6c7c42c5f13a23736cfbac0d",
-      "sha256": "3d7bc5c6eab49941d1aaa404682ddb746263797186a1208db450fa63cd3d8a0b",
+      "sha256": "c8e16fb94f24025ba1e9088f82d3fa7dae55eb4ad0ef13271b883f3c6e30f663",
       "width": 340,
       "height": 245,
-      "frames": 12,
+      "frames": 13,
       "actions": [
         "#flip",
         450,
@@ -1828,7 +1828,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "7613": {
       "id": "uiverse-galaxy.animation.wave-label-underline-reveal",
@@ -1836,10 +1836,10 @@
       "path": "previews/uiverse-galaxy/7613.gif",
       "demo": "projects/uiverse-galaxy/components/wave-label-input/examples/demo.html",
       "source_sha256": "22db4a21dea397d4c3ae35b6a9af7ba4e14a76602e081541649b9c93991ebb0a",
-      "sha256": "c7b37ba76b9279f386601119e390bbf8b7d1f96ff3e1cde675ef8619404603c9",
+      "sha256": "eb2a5ed775224d338653003230728af452d9e00c2f7d8f1107c862c3f15a1a9d",
       "width": 340,
       "height": 245,
-      "frames": 11,
+      "frames": 13,
       "actions": [
         "#fill",
         550,
@@ -1857,7 +1857,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "7614": {
       "id": "uiverse-galaxy.animation.card-3d-y-flip",
@@ -1865,10 +1865,10 @@
       "path": "previews/uiverse-galaxy/7614.gif",
       "demo": "projects/uiverse-galaxy/components/flip-3d-card/examples/demo.html",
       "source_sha256": "f284acc08519f35e82c0eaac8da35a8c95b64a915f8ab20a7a22b521e205fffc",
-      "sha256": "314340e4483c72c17eab384ab3491a708944a9259ad284ccca57bc847da9956f",
+      "sha256": "a4eafe4e4689e13727a6d2e720c567105f0ccf4b46414dc49c99b1acab2cc5c3",
       "width": 340,
       "height": 245,
-      "frames": 27,
+      "frames": 28,
       "actions": [
         "#toggle",
         950,
@@ -1886,7 +1886,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "7615": {
       "id": "uiverse-galaxy.animation.checkbox-stroke-ripple",
@@ -1894,10 +1894,10 @@
       "path": "previews/uiverse-galaxy/7615.gif",
       "demo": "projects/uiverse-galaxy/components/svg-ripple-checkbox/examples/demo.html",
       "source_sha256": "165641639beb9742deabe2b31b414f789acbad65d335730c60e43b1e9562332a",
-      "sha256": "2d0b7eb2f9e62458f82f69b97b668bb59bc243e70ca4d8a2256f184ef49424a1",
+      "sha256": "3e0f065290a85572cb1b8a9120c974213cb4568feca2b98b2688a306b3098279",
       "width": 340,
       "height": 245,
-      "frames": 22,
+      "frames": 23,
       "actions": [
         "#toggle",
         1000,
@@ -1915,7 +1915,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "7616": {
       "id": "uiverse-galaxy.animation.tooltip-elastic-popup",
@@ -1923,10 +1923,10 @@
       "path": "previews/uiverse-galaxy/7616.gif",
       "demo": "projects/uiverse-galaxy/components/elastic-popup-tooltip/examples/demo.html",
       "source_sha256": "9d2d653bcbe862039ed852e3d834136fb2374c059b2ad1731cc65c2dc4b74069",
-      "sha256": "d0eb43d3f5eb0c9073ba67aba74f4c646f68f274f4fffab19713370080facd35",
+      "sha256": "2581b0bc64c82e2a21bd6d7ab25e687f82a16f2235ac1cc7e3a706fa574262e8",
       "width": 340,
       "height": 245,
-      "frames": 14,
+      "frames": 13,
       "actions": [
         "#pin",
         550,
@@ -1944,7 +1944,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "7617": {
       "id": "uiverse-galaxy.animation.dual-block-chase-loader",
@@ -1952,10 +1952,10 @@
       "path": "previews/uiverse-galaxy/7617.gif",
       "demo": "projects/uiverse-galaxy/animations/dual-block-chase-loader/preview/demo.html",
       "source_sha256": "adfb00e058375474bedc4ad1757ffcc0e4c3f51b4c2376f9c6d70048e76323b1",
-      "sha256": "77a5a2825f8945b1359dcdfab270e49ff9875c150105f782eb460bdb6c198615",
+      "sha256": "cba28e79eea9602d2b53121a303ef07d0602d2d95452158cacc2eaa6d2078949",
       "width": 340,
       "height": 245,
-      "frames": 16,
+      "frames": 15,
       "actions": [
         2400
       ],
@@ -1970,7 +1970,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "7618": {
       "id": "uiverse-galaxy.animation.crystal-pyramid-3d",
@@ -1978,7 +1978,7 @@
       "path": "previews/uiverse-galaxy/7618.gif",
       "demo": "projects/uiverse-galaxy/animations/crystal-pyramid-3d/preview/demo.html",
       "source_sha256": "191ec2071137da19764b119aa31fab174734cd5d02533bb3f78f375534578049",
-      "sha256": "0985c9bd851ec57c53151e2abce71fc58de80c0bfd1534d7dc6c5cbf33e0c3fd",
+      "sha256": "b637c4d68e9c830f0b3d0703ae432100a67498c220d01d097dc6468464e303c3",
       "width": 340,
       "height": 245,
       "frames": 22,
@@ -1996,7 +1996,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "7619": {
       "id": "uiverse-galaxy.animation.gooey-liquid-ring",
@@ -2004,7 +2004,265 @@
       "path": "previews/uiverse-galaxy/7619.gif",
       "demo": "projects/uiverse-galaxy/animations/gooey-liquid-ring/preview/demo.html",
       "source_sha256": "cc50cb4040fe391f0c269e50a45406add4ad177c15b03f7ee9f61a54c28385df",
-      "sha256": "edf525c27686265ecfe12ca17b461660e6e4619085892d660c6ad591fa314886",
+      "sha256": "ac78619d55e751b3396530a0007ab38fdc6e35c0274d17e1767132ee442b2e8a",
+      "width": 340,
+      "height": 245,
+      "frames": 14,
+      "actions": [
+        2200
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 195,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
+    },
+    "7620": {
+      "id": "uiverse-galaxy.animation.spring-blend-tabs",
+      "code": "7620",
+      "path": "previews/uiverse-galaxy/7620.gif",
+      "demo": "projects/uiverse-galaxy/animations/spring-blend-tabs/preview/demo.html",
+      "source_sha256": "6e8b9b1f702a532330b1664855ad14f6cd365a6cff94f85fd80682c9bf38ba50",
+      "sha256": "dfda8da0429f274388de69195ca0e403f92247262079c5245423118ce0f2ddb1",
+      "width": 340,
+      "height": 245,
+      "frames": 25,
+      "actions": [
+        "#act",
+        460,
+        "#act",
+        460,
+        "#act",
+        460
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 195,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
+    },
+    "7621": {
+      "id": "uiverse-galaxy.animation.paper-plane-send",
+      "code": "7621",
+      "path": "previews/uiverse-galaxy/7621.gif",
+      "demo": "projects/uiverse-galaxy/animations/paper-plane-send/preview/demo.html",
+      "source_sha256": "dbbfd417728ac86716537dcde5448b14ad49718c400c9a22871fe48d0e53fbf7",
+      "sha256": "4dda4908d26456197f13384eb850a3d239c6ef40547061517aa2419cbf177d64",
+      "width": 340,
+      "height": 245,
+      "frames": 16,
+      "actions": [
+        "#act",
+        980,
+        "#act",
+        420
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 195,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
+    },
+    "7622": {
+      "id": "uiverse-galaxy.animation.galaxy-starfield-button",
+      "code": "7622",
+      "path": "previews/uiverse-galaxy/7622.gif",
+      "demo": "projects/uiverse-galaxy/animations/galaxy-starfield-button/preview/demo.html",
+      "source_sha256": "1c47cdcf04b7c19cc84b73fdf5a20c3528d9b218dbbbd3092105f51152b9e480",
+      "sha256": "ae49a7b94a42c994aa7b137d9caffad751f73de1ef5864d3f8710ae392b60676",
+      "width": 340,
+      "height": 245,
+      "frames": 28,
+      "actions": [
+        "#act",
+        1400,
+        "#act",
+        360
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 195,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
+    },
+    "7623": {
+      "id": "uiverse-galaxy.animation.split-3d-flip-button",
+      "code": "7623",
+      "path": "previews/uiverse-galaxy/7623.gif",
+      "demo": "projects/uiverse-galaxy/animations/split-3d-flip-button/preview/demo.html",
+      "source_sha256": "0bcdae47c5b26456c5cfe9d8bde1b643a9e9c1ac2bff8d40fb52eb5bb381cb7f",
+      "sha256": "5ff0452cc8c39e2b5e2bc16312fc3b3ae98aadff369aadcf3bcd4ed58b008741",
+      "width": 340,
+      "height": 245,
+      "frames": 18,
+      "actions": [
+        "#act",
+        480,
+        "#act",
+        480
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 195,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
+    },
+    "7624": {
+      "id": "uiverse-galaxy.animation.reduced-motion-trail-switch",
+      "code": "7624",
+      "path": "previews/uiverse-galaxy/7624.gif",
+      "demo": "projects/uiverse-galaxy/animations/reduced-motion-trail-switch/preview/demo.html",
+      "source_sha256": "830eb190e98d996746f4ef16db768875916cdfd9b7561494ee885e9373aaf287",
+      "sha256": "a5c2e103028a6cb120c5f072013dc592264c9991c8c3b437e921e385f3dafd62",
+      "width": 340,
+      "height": 245,
+      "frames": 29,
+      "actions": [
+        "#act",
+        820,
+        "#act",
+        720
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 195,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
+    },
+    "7625": {
+      "id": "uiverse-galaxy.animation.plus-minus-3d-switch",
+      "code": "7625",
+      "path": "previews/uiverse-galaxy/7625.gif",
+      "demo": "projects/uiverse-galaxy/animations/plus-minus-3d-switch/preview/demo.html",
+      "source_sha256": "9bf9e84f6c9a496d3ad90826ea1b25b45935d469367bbf47b0c3630cb8d4d52e",
+      "sha256": "97cd1b5350b1c5e8021a7a55ca58ed92b838c23de76585422eb3f621de8643f1",
+      "width": 340,
+      "height": 245,
+      "frames": 25,
+      "actions": [
+        "#act",
+        580,
+        "#act",
+        580
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 195,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
+    },
+    "7626": {
+      "id": "uiverse-galaxy.animation.morph-download-pill",
+      "code": "7626",
+      "path": "previews/uiverse-galaxy/7626.gif",
+      "demo": "projects/uiverse-galaxy/animations/morph-download-pill/preview/demo.html",
+      "source_sha256": "5a58fc5bd6321849381f3e708dc658df3c552d465363f25639e3791581e957e1",
+      "sha256": "cd10ac37f4d1637383b656deb635ceb0b0deb07a9b20801d21454cb69c39fedd",
+      "width": 340,
+      "height": 245,
+      "frames": 24,
+      "actions": [
+        "#act",
+        2600
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 195,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
+    },
+    "7627": {
+      "id": "uiverse-galaxy.animation.conic-border-input",
+      "code": "7627",
+      "path": "previews/uiverse-galaxy/7627.gif",
+      "demo": "projects/uiverse-galaxy/animations/conic-border-input/preview/demo.html",
+      "source_sha256": "656ec897e0d9bebce78e3dd317af1a80ad2cb6b8c31227d657d74d07608be1d4",
+      "sha256": "525e0e79bcedfb5cf000e6695ee975fde055f1a054b673457aa0f017808346f4",
+      "width": 340,
+      "height": 245,
+      "frames": 31,
+      "actions": [
+        "#act",
+        1400,
+        "#act",
+        340
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 195,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
+    },
+    "7628": {
+      "id": "uiverse-galaxy.animation.goo-emitter-loader",
+      "code": "7628",
+      "path": "previews/uiverse-galaxy/7628.gif",
+      "demo": "projects/uiverse-galaxy/animations/goo-emitter-loader/preview/demo.html",
+      "source_sha256": "8d577132b09f87b2969e6bdcee889d84e1f0b2aea3f7952e60110547ac0ed861",
+      "sha256": "45fc88708c1612dd5287f0551fc3f710a434fae8c1d66e19c54151f23773b4f1",
       "width": 340,
       "height": 245,
       "frames": 13,
@@ -2022,7 +2280,143 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
+    },
+    "7629": {
+      "id": "uiverse-galaxy.animation.isometric-cube-slide",
+      "code": "7629",
+      "path": "previews/uiverse-galaxy/7629.gif",
+      "demo": "projects/uiverse-galaxy/animations/isometric-cube-slide/preview/demo.html",
+      "source_sha256": "04decaf85c38041f5bf6ffcda78a5f99d778f51168c0e043c17feffef444b887",
+      "sha256": "5784bbb046e58b4a76a499d90ff76f5ed031b634aba1db2caf06ddf79c0c683b",
+      "width": 340,
+      "height": 245,
+      "frames": 26,
+      "actions": [
+        1600
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 195,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
+    },
+    "7630": {
+      "id": "uiverse-galaxy.animation.flip-book-loader",
+      "code": "7630",
+      "path": "previews/uiverse-galaxy/7630.gif",
+      "demo": "projects/uiverse-galaxy/animations/flip-book-loader/preview/demo.html",
+      "source_sha256": "ff4e3d7c7fcb0f6130a2416f44f9c8dc5d3100184149f8b4fab0886ea542a124",
+      "sha256": "0cdee59385b0f3ec1e2e779cad5d45e98f029004f600cba7abad418eb7f86d71",
+      "width": 340,
+      "height": 245,
+      "frames": 10,
+      "actions": [
+        2200
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 185,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
+    },
+    "7631": {
+      "id": "uiverse-galaxy.animation.neon-star-mask-loader",
+      "code": "7631",
+      "path": "previews/uiverse-galaxy/7631.gif",
+      "demo": "projects/uiverse-galaxy/animations/neon-star-mask-loader/preview/demo.html",
+      "source_sha256": "04fccd776c9ccb8192de3c03c9594c17b6fe0185c84a00bc907df97221fa686f",
+      "sha256": "2090bc5d24ea4040ac3c62fa840dd59871d1a767a50d353f106a5dfc13952e66",
+      "width": 340,
+      "height": 245,
+      "frames": 21,
+      "actions": [
+        2000
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 195,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
+    },
+    "7632": {
+      "id": "uiverse-galaxy.animation.command-glow-search",
+      "code": "7632",
+      "path": "previews/uiverse-galaxy/7632.gif",
+      "demo": "projects/uiverse-galaxy/animations/command-glow-search/preview/demo.html",
+      "source_sha256": "6c5f0f2c5cc5eb6ed574fd69654a343630724803feed7498b3a874dea6312e2d",
+      "sha256": "e2db807531019f973ae8e1138d884250ada0ae12c4875da2be2aa4d4e49105a0",
+      "width": 340,
+      "height": 245,
+      "frames": 10,
+      "actions": [
+        "#act",
+        460,
+        "#act",
+        460
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 195,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
+    },
+    "7633": {
+      "id": "uiverse-galaxy.animation.golden-pass-one-div",
+      "code": "7633",
+      "path": "previews/uiverse-galaxy/7633.gif",
+      "demo": "projects/uiverse-galaxy/animations/golden-pass-one-div/preview/demo.html",
+      "source_sha256": "60dbcd1a4a5dcae843752e2c894853169a4b2c5b9dba4b753120c21533ffa8d4",
+      "sha256": "79fb7b47383546d105ceddb5fe8b17262c09cee4bb9ec8a46147ab0aae3fb0aa",
+      "width": 340,
+      "height": 245,
+      "frames": 27,
+      "actions": [
+        "#act",
+        860,
+        "#act",
+        860
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 195,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "8611": {
       "id": "ui-moments.animation.ink-bleed-switch",
@@ -2030,10 +2424,10 @@
       "path": "previews/ui-moments/8611.gif",
       "demo": "projects/ui-moments/components/ink-switch/examples/demo.html",
       "source_sha256": "e3d2ab7cc48110db1b040a75655386a5210911dad92dd6277c89be160a93dce3",
-      "sha256": "462db25655386db94f21c788645e3e6f4cfdd228061c358fa7e17752591a4e48",
+      "sha256": "c2a611fde1f19f3ed0393e433d7978a4580e57e282c005836bd2bbf61a10ded6",
       "width": 340,
       "height": 245,
-      "frames": 29,
+      "frames": 15,
       "actions": [
         "#flip",
         720,
@@ -2051,7 +2445,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "8612": {
       "id": "ui-moments.animation.detent-spring-dial",
@@ -2059,10 +2453,10 @@
       "path": "previews/ui-moments/8612.gif",
       "demo": "projects/ui-moments/components/detent-dial/examples/demo.html",
       "source_sha256": "730ea858e7cc412b36ce34ea714480810aabe3d3087cfcbafc986384646ea7cd",
-      "sha256": "d96d509f5a22bddd69277e0cd35a59176ad5807c93ffe621128bcc93528d5780",
+      "sha256": "7f3ee090b96f5b163dd6a1c0b1693f1ad8f884249a1c0c9d6c8c6c2c6a54c3fa",
       "width": 340,
       "height": 245,
-      "frames": 29,
+      "frames": 30,
       "actions": [
         "#max",
         580,
@@ -2082,7 +2476,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "8613": {
       "id": "ui-moments.animation.hold-tremble-confirm",
@@ -2090,10 +2484,10 @@
       "path": "previews/ui-moments/8613.gif",
       "demo": "projects/ui-moments/components/hold-confirm/examples/demo.html",
       "source_sha256": "ca904c43ec32b75706564378d304259fb92990acaab09d46254da554ef06e8ba",
-      "sha256": "f39fa0e0026d65d0475c07a4d772e92075c2313031d748ffdb468e2ff668ac41",
+      "sha256": "7c6c1c9c3a7a8565d04c1d7865615641e6c9aa9ec4b2661ef4ceef96c7105455",
       "width": 340,
       "height": 245,
-      "frames": 37,
+      "frames": 19,
       "actions": [
         "down:#hold",
         1200,
@@ -2113,7 +2507,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "8614": {
       "id": "ui-moments.animation.odometer-digit-roll",
@@ -2121,10 +2515,10 @@
       "path": "previews/ui-moments/8614.gif",
       "demo": "projects/ui-moments/components/odometer-stepper/examples/demo.html",
       "source_sha256": "372db50727ee7f3cb777ef1ab4e582e9cea3a1df1fd25e4cf09eda1cbdcb18c6",
-      "sha256": "69a607ae025c2e6a2d4c45e726dfa0bda735a76bf2456d57f8e3fd29339416de",
+      "sha256": "6b4173fbeb17c52bf4bed5cba59926930f45f3bd2c324b02aa922475af753188",
       "width": 340,
       "height": 245,
-      "frames": 22,
+      "frames": 24,
       "actions": [
         "#to9",
         160,
@@ -2148,7 +2542,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "8615": {
       "id": "ui-moments.animation.jelly-directional-stretch",
@@ -2156,10 +2550,10 @@
       "path": "previews/ui-moments/8615.gif",
       "demo": "projects/ui-moments/animations/jelly-directional-stretch/preview/demo.html",
       "source_sha256": "15939e1d605f51d9f6bdd09a89e8833618eac9f5a5d245f878c93dad4bb63c35",
-      "sha256": "0d965046b0190f352b6d11ca642393b40f2c59944408bd438d32e5bfc6619096",
+      "sha256": "dc69abdc3aad0e10540804cf6758effd7810fd69fb477d91145804d904eac6e3",
       "width": 340,
       "height": 245,
-      "frames": 21,
+      "frames": 18,
       "actions": [
         "#act",
         540,
@@ -2177,7 +2571,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "8616": {
       "id": "ui-moments.animation.swipe-velocity-confirm",
@@ -2185,10 +2579,10 @@
       "path": "previews/ui-moments/8616.gif",
       "demo": "projects/ui-moments/animations/swipe-velocity-confirm/preview/demo.html",
       "source_sha256": "801f9336c3afef31ae9639572818aec80974275f4eefd780da77624e23a7bb41",
-      "sha256": "982375ad691e358f5a9b6c90b9536d51178964b27d833d1c792f2664a8bef612",
+      "sha256": "340692df307edc59a866d1228721897939917ffc77aed72036e8f019a853aa25",
       "width": 340,
       "height": 245,
-      "frames": 11,
+      "frames": 12,
       "actions": [
         "#act",
         950
@@ -2204,7 +2598,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "8617": {
       "id": "ui-moments.animation.like-burst-feedback",
@@ -2212,10 +2606,10 @@
       "path": "previews/ui-moments/8617.gif",
       "demo": "projects/ui-moments/animations/like-burst-feedback/preview/demo.html",
       "source_sha256": "0810363cc592103a8b350ec767cdf2bdc639609a102a4cb52fbb67f58509f4f8",
-      "sha256": "66ba697ca9149eaf6959cfa7709f2f3d1b6df3a6566abcf5c73f630c4c35d012",
+      "sha256": "7ad0339d93844cf9cfb5aca4c079995569d4d8b5dfabac94d595a56c17efb896",
       "width": 340,
       "height": 245,
-      "frames": 22,
+      "frames": 20,
       "actions": [
         "#act",
         750,
@@ -2233,7 +2627,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "8618": {
       "id": "ui-moments.animation.paper-fold-loader",
@@ -2241,10 +2635,10 @@
       "path": "previews/ui-moments/8618.gif",
       "demo": "projects/ui-moments/animations/paper-fold-loader/preview/demo.html",
       "source_sha256": "6e11418d84284f740e1d67dcce72e85b0fe4eeb17b240a434cfe02161a015074",
-      "sha256": "be432a087250300375bbba16377a72860015d9b7349309533f7c9f12f77183e0",
+      "sha256": "558c6bc25067adade7543477e31ff0deec53bc5ec8dd48f5de0ea6734df70c8f",
       "width": 340,
       "height": 245,
-      "frames": 22,
+      "frames": 16,
       "actions": [
         2400
       ],
@@ -2259,7 +2653,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "8619": {
       "id": "ui-moments.animation.tide-progress",
@@ -2267,10 +2661,10 @@
       "path": "previews/ui-moments/8619.gif",
       "demo": "projects/ui-moments/animations/tide-progress/preview/demo.html",
       "source_sha256": "0959330d569a4bc093fc8b1a1bcf42408841254fc20387041d69f70bcbb00d32",
-      "sha256": "ac347e5c05195757f2a535e4079c81f574e6b1ce54049540c879c9139d008257",
+      "sha256": "0b61cedc88082956f8163a992429ea35677052117bb67ec3085faf218c21579e",
       "width": 340,
       "height": 245,
-      "frames": 32,
+      "frames": 31,
       "actions": [
         "#act",
         750,
@@ -2288,7 +2682,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "8620": {
       "id": "ui-moments.animation.leaf-tabs",
@@ -2296,10 +2690,10 @@
       "path": "previews/ui-moments/8620.gif",
       "demo": "projects/ui-moments/animations/leaf-tabs/preview/demo.html",
       "source_sha256": "0621a683ccbce661fbc680232127d7953d927974c4387ba8aff01d33c7a31789",
-      "sha256": "0a5ba941531c98281b04c11aabffc4d5764f981dbd07b59b1f0a6d58412c5c23",
+      "sha256": "6ffe2d46a87caa21c23182526b3e33ead37d25b90d4401b62533a749767fbad6",
       "width": 340,
       "height": 245,
-      "frames": 23,
+      "frames": 16,
       "actions": [
         "#act",
         620,
@@ -2317,7 +2711,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "8621": {
       "id": "ui-moments.animation.pull-cord",
@@ -2325,10 +2719,10 @@
       "path": "previews/ui-moments/8621.gif",
       "demo": "projects/ui-moments/animations/pull-cord/preview/demo.html",
       "source_sha256": "b44538a1946441229eee17d680692c0c8df294632071077c0b314d4ce63e7aeb",
-      "sha256": "339486033621e7ba9fef0b6388a85e9766a348515661f18c9dcb98cdda4af462",
+      "sha256": "544ae66a0b66117445e0a569fb6b3983320b702e590d6edac504a87dc22a1812",
       "width": 340,
       "height": 245,
-      "frames": 12,
+      "frames": 11,
       "actions": [
         "#act",
         720,
@@ -2346,7 +2740,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "8622": {
       "id": "ui-moments.animation.merge-drops",
@@ -2354,10 +2748,10 @@
       "path": "previews/ui-moments/8622.gif",
       "demo": "projects/ui-moments/animations/merge-drops/preview/demo.html",
       "source_sha256": "6aa10eac6ecf8656175b6ed7171d019ae6f6800097793b1629aec703a2c47c6f",
-      "sha256": "c22e867aad76e99d1bcba600fff21cf7f60e6dc6debe7ed846d72b75dd3e4c3f",
+      "sha256": "6a4bafcffc522057e81d5d73d82c960d602c28354f5d9dfcef564424c00a6940",
       "width": 340,
       "height": 245,
-      "frames": 8,
+      "frames": 9,
       "actions": [
         "#act",
         680,
@@ -2375,7 +2769,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "8623": {
       "id": "ui-moments.animation.elastic-string",
@@ -2383,10 +2777,10 @@
       "path": "previews/ui-moments/8623.gif",
       "demo": "projects/ui-moments/animations/elastic-string/preview/demo.html",
       "source_sha256": "79baa6d8a1ba0c1831d850c5f35ce4412e6a98b4c2072c7b018f1e4bc89cc7dc",
-      "sha256": "77d3f5e9da5ebee0d8b66cbccaf67aea7fc97c1abab607d689cb9c074e2c4ecb",
+      "sha256": "948a2cb2f95ef12efeb84b0ee5421e30d6cb92e5b212622cc8f579adab3aee1b",
       "width": 340,
       "height": 245,
-      "frames": 11,
+      "frames": 6,
       "actions": [
         "#act",
         920
@@ -2402,7 +2796,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9311": {
       "id": "ghost-downloader-3.animation.popup-slide-stack",
@@ -2410,10 +2804,10 @@
       "path": "previews/ghost-downloader-3/9311.gif",
       "demo": "projects/ghost-downloader-3/components/acrylic-popup-stack/examples/demo.html",
       "source_sha256": "ed5698d4940c4c00f289368bf2b4338aa0abe451c615fb223489fdb23a443cde",
-      "sha256": "155bafb45cc31caae22729279a7dc7bca435437e27eb03292a13a165a5ecb296",
+      "sha256": "7034abf69fa5ee7566ea6187ca62b09d9b502b0878dd83b879f2e76d46605050",
       "width": 340,
       "height": 234,
-      "frames": 11,
+      "frames": 5,
       "actions": [
         "#add-note",
         520,
@@ -2431,7 +2825,7 @@
         "height": 330
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9312": {
       "id": "ghost-downloader-3.animation.segmented-progress-easing",
@@ -2439,10 +2833,10 @@
       "path": "previews/ghost-downloader-3/9312.gif",
       "demo": "projects/ghost-downloader-3/components/segmented-progress-bar/examples/demo.html",
       "source_sha256": "15d1d9594fea7fa0e8add5402e41de3dc8495a975f3fc97ff0971bc384d5c53e",
-      "sha256": "54cff9c392d46f697b0c9e641d24bc6b94e56dbd6df485a2ea809a5d3e031071",
+      "sha256": "2af04b4470db33d0bf084f0147786bd31084865bdb92d2690d10cd252d1daa05",
       "width": 340,
       "height": 245,
-      "frames": 9,
+      "frames": 18,
       "actions": [
         "#step",
         420,
@@ -2462,7 +2856,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9313": {
       "id": "ghost-downloader-3.animation.install-button-spinner",
@@ -2470,10 +2864,10 @@
       "path": "previews/ghost-downloader-3/9313.gif",
       "demo": "projects/ghost-downloader-3/animations/install-button-spinner/preview/demo.html",
       "source_sha256": "84a25db0da21788b608325f749295e97287ceb2dd91f204e757d17e80e362a5b",
-      "sha256": "8f1490a5c07e43890b448e3b90d70a1af0e504369f3d95ec0b6c160a79facbdf",
+      "sha256": "d2242e1b2e98f75b88d3f125d047aff511e7c54e940c4e0ab0d5239d01a76822",
       "width": 340,
       "height": 245,
-      "frames": 25,
+      "frames": 9,
       "actions": [
         "#act",
         1300,
@@ -2493,7 +2887,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9314": {
       "id": "ghost-downloader-3.animation.setting-group-collapse",
@@ -2501,10 +2895,10 @@
       "path": "previews/ghost-downloader-3/9314.gif",
       "demo": "projects/ghost-downloader-3/components/collapsible-setting-group-nav/examples/demo.html",
       "source_sha256": "d4e35b79c4f77b5d9b5effdec1f34bc9e80e7a42ea98baa3522f30c43b766e6d",
-      "sha256": "ac30dd833c7790a9d91b9104dbc0588e9b3e87c26fb00db5d1af980057304618",
+      "sha256": "7b49a618a2e2249d9ca078bf121fba3999fbe7ca6749d8fe9479386b5441f51c",
       "width": 340,
       "height": 179,
-      "frames": 8,
+      "frames": 12,
       "actions": [
         ".sg-card:first-child .sg-title",
         380,
@@ -2522,7 +2916,7 @@
         "height": 252
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9315": {
       "id": "ghost-downloader-3.animation.editable-label-underline",
@@ -2530,7 +2924,7 @@
       "path": "previews/ghost-downloader-3/9315.gif",
       "demo": "projects/ghost-downloader-3/animations/editable-label-underline/preview/demo.html",
       "source_sha256": "c09e6a0a439af5a8c99d0779acf735cf826aad20dd9ef87432a42415dd85bb32",
-      "sha256": "c3f7423e0bb42df4311bd04519670274016f2c9db2cb3ffeda6fe8a0c9b729fe",
+      "sha256": "4b970cc194ffd5c54ea1039ffb0d2bf2febd32cd2496a2fa423bc1a739d80768",
       "width": 340,
       "height": 245,
       "frames": 9,
@@ -2551,7 +2945,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9316": {
       "id": "ghost-downloader-3.animation.progress-toast-fill",
@@ -2559,7 +2953,7 @@
       "path": "previews/ghost-downloader-3/9316.gif",
       "demo": "projects/ghost-downloader-3/animations/progress-toast-fill/preview/demo.html",
       "source_sha256": "734f3af02dd987bd371e3a88936d4c6b17c3562fe3fed3ab2048e7f82e553e32",
-      "sha256": "4fc3357cfc09c132f469ae88a0c338a6f5e4b75d4f7f0a777988c0253a383fa4",
+      "sha256": "3ec22b9f58c151919759e4b3ec24b6131a5d41a174a779ed1a526a7c5e19b4b8",
       "width": 340,
       "height": 245,
       "frames": 14,
@@ -2582,7 +2976,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9811": {
       "id": "cyime.animation.keycap-hermite-press-glow",
@@ -2590,10 +2984,10 @@
       "path": "previews/cyime/9811.gif",
       "demo": "projects/cyime/animations/keycap-hermite-press-glow/preview/demo.html",
       "source_sha256": "61671823070a1dbb13be7f4fc29b356ed7b182a1d209010ab9bbed6c3ddfae42",
-      "sha256": "bdffc9737df7cbc1d12dccc372d297c5117e16692dd5f546a7290dbb92fedcb6",
+      "sha256": "9b22febc0bd6d5159adc78554daceb2d40d110780dde2610e7769d754dfe2692",
       "width": 340,
       "height": 245,
-      "frames": 20,
+      "frames": 23,
       "actions": [
         "#act",
         560,
@@ -2611,7 +3005,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9812": {
       "id": "cyime.animation.key-gap-light-network-pulse",
@@ -2619,10 +3013,10 @@
       "path": "previews/cyime/9812.gif",
       "demo": "projects/cyime/animations/key-gap-light-network-pulse/preview/demo.html",
       "source_sha256": "1ece2d53e250bb4359cd1727bb38ec3b286f1ed1842f1c3e45785c8b94952ec4",
-      "sha256": "53d28a7a31cbb709a0335448bf8faaf17123188905d467f7a52a518f28333641",
+      "sha256": "0f9ea5ddaa905ff76cd94d97056e30b385a3edbc953f756f1112df3e7ebde2ea",
       "width": 340,
       "height": 245,
-      "frames": 8,
+      "frames": 19,
       "actions": [
         "#act",
         340,
@@ -2642,7 +3036,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9813": {
       "id": "cyime.animation.choice-bubble-spring-reveal-and-highlight",
@@ -2650,10 +3044,10 @@
       "path": "previews/cyime/9813.gif",
       "demo": "projects/cyime/components/key-choice-bubble-overlay/examples/demo.html",
       "source_sha256": "a866031bfb4f3a6a04bfcae1ade54fea954727a275b9e6a93538e54610617dd4",
-      "sha256": "6c1748a8969884d413a513fffaecafbfbd60022f9e4977d84fe61c9f5654909d",
+      "sha256": "439f33f0f90842dd10ea26d70f414bab2338ccee71ba34fba8c95a539eb443a3",
       "width": 340,
       "height": 245,
-      "frames": 27,
+      "frames": 22,
       "actions": [
         "#open-long",
         340,
@@ -2675,7 +3069,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9814": {
       "id": "cyime.animation.split-keyboard-join-spring",
@@ -2683,7 +3077,7 @@
       "path": "previews/cyime/9814.gif",
       "demo": "projects/cyime/animations/split-keyboard-join-spring/preview/demo.html",
       "source_sha256": "b9beb3ca09225107f70d877df93b5865fd69bd622e88ae4079fa8565e8930ca1",
-      "sha256": "005c5ab082607e9c3e2c1c9210df41b9ca2df5983979e3ab804b30f7e701c390",
+      "sha256": "919b3fcb7f932e065f115462340bd1977125d280aec38d55d3956905d9308f38",
       "width": 340,
       "height": 245,
       "frames": 10,
@@ -2704,7 +3098,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9815": {
       "id": "cyime.animation.floating-lock-sweep-and-nudge",
@@ -2712,10 +3106,10 @@
       "path": "previews/cyime/9815.gif",
       "demo": "projects/cyime/components/tri-state-floating-keyboard-container/examples/demo.html",
       "source_sha256": "794ed84659450e3737e340af64842b8a9a096d642423c1ef6bbfe421a2aa1d52",
-      "sha256": "5ca06aca695f2850a436f0ea7ddcc449e68a979bb54254caad36eeb6c9c90568",
+      "sha256": "b6f7132031aa7dfd4efd8528613b0f74a86cb01f0c52db7aa268e34f6bbe051b",
       "width": 340,
       "height": 203,
-      "frames": 15,
+      "frames": 24,
       "actions": [
         "#toggle-lock",
         1050,
@@ -2733,7 +3127,7 @@
         "height": 286
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9816": {
       "id": "cyime.animation.space-voice-lock-and-bottom-lift-charge",
@@ -2741,10 +3135,10 @@
       "path": "previews/cyime/9816.gif",
       "demo": "projects/cyime/animations/space-voice-lock-and-bottom-lift-charge/preview/demo.html",
       "source_sha256": "fb026ed11d9bd43a4ee804560fe21d6a3be5ff44de3158d924d838411ee30eb5",
-      "sha256": "30a7fca9c23de5210c4bc6224826e849a883ad69850aa6f1cc4c291cab196a6b",
+      "sha256": "519d9b727bcaca69d8a5863e7f8c372465149bfdb87f22d0514186baf7cfe6fe",
       "width": 340,
       "height": 245,
-      "frames": 40,
+      "frames": 18,
       "actions": [
         "#act",
         420,
@@ -2764,7 +3158,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9817": {
       "id": "cyime.animation.candidate-rubberband-and-panel-curtain",
@@ -2772,7 +3166,7 @@
       "path": "previews/cyime/9817.gif",
       "demo": "projects/cyime/components/adaptive-candidate-bar/examples/demo.html",
       "source_sha256": "15d2563c22c1c758d829d382466fd14109787777c7a44ccd61b2ff479d2ebda0",
-      "sha256": "89661470de6f97c4d661b3692c17a30a23e7c65a3b09ac3ed94453443d304c88",
+      "sha256": "e1b525ed11d4166676125839ad6202a59eea3b3b673d531e4be6f6b5fcd52acf",
       "width": 340,
       "height": 245,
       "frames": 19,
@@ -2793,7 +3187,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9818": {
       "id": "cyime.animation.keyboard-background-motion",
@@ -2801,10 +3195,10 @@
       "path": "previews/cyime/9818.gif",
       "demo": "projects/cyime/animations/keyboard-background-motion/preview/demo.html",
       "source_sha256": "0b8dd998bebdd1824d50ad632452b24be441b58175769503e496e36d51210234",
-      "sha256": "494aab6420181e034f30bf4795bb8c8bc12e9ee55967c8f43541b38a71c09fa1",
+      "sha256": "90edcffa221e0217c694f7a62b24b6f6c88b92d82e481bef8eca63be3c65be5f",
       "width": 340,
       "height": 245,
-      "frames": 11,
+      "frames": 20,
       "actions": [
         2000
       ],
@@ -2819,7 +3213,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9819": {
       "id": "cyime.animation.sound-ribbon-spectrum",
@@ -2827,7 +3221,7 @@
       "path": "previews/cyime/9819.gif",
       "demo": "projects/cyime/animations/sound-ribbon-spectrum/preview/demo.html",
       "source_sha256": "0e32e9a6d1cadc7b6acdbbb5a94037037e5cf5ad4e1ada0d189c0f198b92fff8",
-      "sha256": "b3ed62b6f19b2220219a6cad09e65d066d5dffc35317b565c39d54422f07c417",
+      "sha256": "3fcec632c59b7e32d57c64296b8990c67841d2ba05342798ae4362b2f1975469",
       "width": 340,
       "height": 245,
       "frames": 40,
@@ -2850,7 +3244,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9911": {
       "id": "token-monitor.animation.numeric-glyph-roll",
@@ -2858,10 +3252,10 @@
       "path": "previews/token-monitor/9911.gif",
       "demo": "projects/token-monitor/animations/numeric-glyph-roll/preview/demo.html",
       "source_sha256": "7707cc6c6fa86fe324e96381987ac4b641b6d940f3e2340a311f454b52be4d49",
-      "sha256": "36764bcf2267161163b077aebbaac0c26fe1c05390f2f6d7bcfb4150d0019740",
+      "sha256": "984b6f7e9567974d2f3ea942dd2c4d24ac614b17b19cb358623d72c0ab938806",
       "width": 340,
       "height": 245,
-      "frames": 18,
+      "frames": 23,
       "actions": [
         "#act",
         760,
@@ -2879,7 +3273,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9912": {
       "id": "token-monitor.animation.notch-spring-morph",
@@ -2887,10 +3281,10 @@
       "path": "previews/token-monitor/9912.gif",
       "demo": "projects/token-monitor/components/macos-notch-panel/examples/demo.html",
       "source_sha256": "3ab1bcb52a8828075ba86b788b114294cbc8cbbfedae45dabc9c2740a30361e6",
-      "sha256": "67eabee837e5de4f6591582b0c33dc00d808a0c98c911335f2b2b17bbb2bca74",
+      "sha256": "a51075e6a3623800090cd5d10ed9a3c385de4889e9f794bf021271af82fe8beb",
       "width": 340,
       "height": 200,
-      "frames": 19,
+      "frames": 24,
       "actions": [
         "#btn-peek",
         380,
@@ -2912,7 +3306,7 @@
         "height": 282
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9913": {
       "id": "token-monitor.animation.edge-dock-card-spring",
@@ -2920,10 +3314,10 @@
       "path": "previews/token-monitor/9913.gif",
       "demo": "projects/token-monitor/components/edge-dock-rail-and-card/examples/demo.html",
       "source_sha256": "405c0eb4ff1c1e2d0087dd20befc83b5fd3b9072da8186a5c89601cffc6cc6a7",
-      "sha256": "e99f76a2ab0bd7e1340bd8e884e0e337f49d97309603631ccfd9c33966b7165e",
+      "sha256": "59f2747b633518575c20d5a22c357e0dd3d57cb45410dd0d33e985f75bd85cfd",
       "width": 340,
       "height": 215,
-      "frames": 32,
+      "frames": 29,
       "actions": [
         "#next-cell",
         640,
@@ -2943,7 +3337,7 @@
         "height": 304
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9914": {
       "id": "token-monitor.animation.breakdown-flip-reorder",
@@ -2951,10 +3345,10 @@
       "path": "previews/token-monitor/9914.gif",
       "demo": "projects/token-monitor/animations/breakdown-flip-reorder/preview/demo.html",
       "source_sha256": "80ea02b30f78dc69f976e47dae5e1ffa7b28791e05126965d17edc51859206d4",
-      "sha256": "063ac30d484c23ab61380053232327e773a32b7bcd11e33335f1ecd5e278e6ce",
+      "sha256": "aed872cbd3f776d046fdb77691b33dd3cb45ab67a140b63c42d6b3ac3853f622",
       "width": 340,
       "height": 245,
-      "frames": 16,
+      "frames": 20,
       "actions": [
         "#act",
         540,
@@ -2972,7 +3366,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9915": {
       "id": "token-monitor.animation.topology-waveguide-pulse",
@@ -2980,10 +3374,10 @@
       "path": "previews/token-monitor/9915.gif",
       "demo": "projects/token-monitor/animations/topology-waveguide-pulse/preview/demo.html",
       "source_sha256": "62f7bccc5cad646afa6b36ac1a0ba5e89ac6a0ee5e1451656ba80f77b6fd4c36",
-      "sha256": "58185c4b3a229e01daeadf4164fb002d2bdf368063146ff40c59beab1760b807",
+      "sha256": "3701df6a51143758b73b0abf6052aa638da8e85cf0df14535d7ea917d5051751",
       "width": 340,
       "height": 245,
-      "frames": 14,
+      "frames": 11,
       "actions": [
         2900
       ],
@@ -2998,7 +3392,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9916": {
       "id": "token-monitor.animation.live-rate-sparkline-morph",
@@ -3006,10 +3400,10 @@
       "path": "previews/token-monitor/9916.gif",
       "demo": "projects/token-monitor/components/live-token-rate-card/examples/demo.html",
       "source_sha256": "07af6637a8800dd9ae6cabac34834bf05350f13eaca80cedfbd3d99095ef8292",
-      "sha256": "61d411153b00f9b01705b4ed25baded7872bea8a6383b907d03fd341b073e2f2",
+      "sha256": "5cc31292510faca7aefe5cb8a6d2b21fea5e1d9cf50940be3348adc4526ce874",
       "width": 340,
       "height": 245,
-      "frames": 25,
+      "frames": 27,
       "actions": [
         "#sample-btn",
         640,
@@ -3029,7 +3423,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9917": {
       "id": "token-monitor.animation.hover-overflow-marquee",
@@ -3037,10 +3431,10 @@
       "path": "previews/token-monitor/9917.gif",
       "demo": "projects/token-monitor/animations/hover-overflow-marquee/preview/demo.html",
       "source_sha256": "370ad2b1988263341a6bd7f2338867dc7ca8ed2edb435450af46790de2614546",
-      "sha256": "c65952de74a75fbfdfc673213a2f03a553f60855597574db30ea6cccae3d4b81",
+      "sha256": "1675113fa54594d8338eca7c408745daf8206aa4fc3c5b7440cd37f96f824430",
       "width": 340,
       "height": 245,
-      "frames": 19,
+      "frames": 7,
       "actions": [
         "#act",
         1300,
@@ -3058,7 +3452,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9918": {
       "id": "token-monitor.animation.recap-particle-theatre",
@@ -3066,10 +3460,10 @@
       "path": "previews/token-monitor/9918.gif",
       "demo": "projects/token-monitor/animations/recap-particle-theatre/preview/demo.html",
       "source_sha256": "0257afcb801fd2cff5ee938704d031408762cbf15599e059740cb90b630d5a14",
-      "sha256": "1ef2d61ccc24bcf65e1151e310df875cfd010b023cf8833ecac440ba093ed226",
+      "sha256": "56d816b59f3c4558f62a27707b8b9298a035a9e221d6889f1534c76a78fbd980",
       "width": 340,
       "height": 245,
-      "frames": 35,
+      "frames": 32,
       "actions": [
         "#act",
         1100,
@@ -3087,7 +3481,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9919": {
       "id": "token-monitor.animation.activity-skyline-3d",
@@ -3095,10 +3489,10 @@
       "path": "previews/token-monitor/9919.gif",
       "demo": "projects/token-monitor/animations/activity-skyline-3d/preview/demo.html",
       "source_sha256": "5aa29267c4a7c52109edcb2f3e5f8715617427c1001b04e8771d51b47717cdf5",
-      "sha256": "ee749bfc439a638cb91a2b369dba3105ce85f9f6bc80a857947d44a399ff911c",
+      "sha256": "25988f1c2a4473320f1f79fd5907c3f203ef8bd02f11411f6a3ba1a23f669f24",
       "width": 340,
       "height": 245,
-      "frames": 15,
+      "frames": 14,
       "actions": [
         "#act",
         650,
@@ -3116,7 +3510,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9920": {
       "id": "token-monitor.animation.recap-invite-particle-gather",
@@ -3124,10 +3518,10 @@
       "path": "previews/token-monitor/9920.gif",
       "demo": "projects/token-monitor/animations/recap-invite-particle-gather/preview/demo.html",
       "source_sha256": "ee599cd3a0bff872a11f3e0fedd4e4008b2fd7777a5258e91759d510a0590651",
-      "sha256": "ad6810d99b43946f52b4fe1e666b72348dfcffe14f715fa490bfab358287460c",
+      "sha256": "fe3f8dbcddcae089608470de6e70bea41d36776f5be74b2342098f8bb6972cb4",
       "width": 340,
       "height": 245,
-      "frames": 16,
+      "frames": 8,
       "actions": [
         "#act",
         1400
@@ -3143,7 +3537,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9921": {
       "id": "token-monitor.animation.quota-reset-and-ghost-drain",
@@ -3151,10 +3545,10 @@
       "path": "previews/token-monitor/9921.gif",
       "demo": "projects/token-monitor/animations/quota-reset-and-ghost-drain/preview/demo.html",
       "source_sha256": "e3d4ed021818a34b98599d1e8bbe0104bbbf5cfd379e6174510b212609bf7b3c",
-      "sha256": "a8f39b6a12cee47951e8441e23ce85124896e2e5be41d3abee0a76ce0e1d2fb8",
+      "sha256": "e569375d2eb4b8fdcdfd017b869dc777f689d59623ae12fb0cdb89a67c447f7b",
       "width": 340,
       "height": 245,
-      "frames": 32,
+      "frames": 34,
       "actions": [
         "#qr-drain",
         420,
@@ -3172,7 +3566,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
     "9922": {
       "id": "token-monitor.animation.pointer-drag-reorder-engine",
@@ -3180,7 +3574,7 @@
       "path": "previews/token-monitor/9922.gif",
       "demo": "projects/token-monitor/animations/pointer-drag-reorder-engine/preview/demo.html",
       "source_sha256": "fcbe0c55c073f2a81721231446928f643537f1b39a7194ec5614dc7bbb33b322",
-      "sha256": "86c9527074d167d221fbef3d5d8e69be2935db027d948861a501750d52847db4",
+      "sha256": "1e945605d684ab32614941a6cc8315955c616bf6856b42cdf345d7bf3ff2e783",
       "width": 340,
       "height": 245,
       "frames": 3,
@@ -3201,7 +3595,7 @@
         "height": 346
       },
       "browser": "156.0.8078.4",
-      "recorder_sha256": "18d835b8770074d0d521f70b29b6b0cad2c0e616c4f02079a33cbe9ec928e5da"
+      "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     }
   }
 }

@@ -637,6 +637,14 @@ for pid,p in projects.items():
         add(pid+'.reference.browser-checks',pid,'reference','浏览器验证与快速切换误命中','无头 Chromium 的中间帧、层叠点击、键盘及减少动态实验',report,probe,
             ['tools/check-switcher.cjs'],[pid+'.animation.submenu-expand',pid+'.example.nested-selector'],[report,probe],['runtime-verified'])
         resources[-1]['runtime_scope']=p['runtime_scope']
+    if pid=='uiverse-galaxy' and (ROOT/base/'references/deep-mine-20261227.md').is_file():
+        dm_doc=base+'/references/deep-mine-20261227.md'
+        add(pid+'.reference.deep-mine-20261227',pid,'reference','Uiverse Galaxy 全仓深挖报告（2026-12-27）',
+            '3,802 份纯 HTML/CSS 作品量化普查、稀缺特性直方图、IP/外链审计与 14 组顶级新增演示清单',
+            dm_doc,None,None,
+            [pid+'.animation.'+s for s in ('spring-blend-tabs','paper-plane-send','galaxy-starfield-button','split-3d-flip-button','reduced-motion-trail-switch','plus-minus-3d-switch','morph-download-pill','conic-border-input','goo-emitter-loader','isometric-cube-slide','flip-book-loader','neon-star-mask-loader','command-glow-search','golden-pass-one-div')],
+            [dm_doc],['source-verified'],
+            ['uiverse-galaxy','deep-mine','linear()','@property','SVG filter',':has()','mix-blend-mode'])
     if pid=='ghost-downloader-3' and (ROOT/base/'native-demos/qt_motion_studio.py').is_file():
         nd_doc=base+'/native-demos/README.md'
         nd_py=base+'/native-demos/qt_motion_studio.py'

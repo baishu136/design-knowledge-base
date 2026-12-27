@@ -2,8 +2,8 @@
   "date": "2026-12-26",
   "status": "passed",
   "checks": {
-    "json_files_parsed": 420,
-    "indexed_resources": 562,
+    "json_files_parsed": 448,
+    "indexed_resources": 591,
     "shouzhuo_skill_files": 35,
     "cherry-studio_reviewed_animations": 10,
     "cherry-studio_text_snapshot_files_checked": 9949,
@@ -25,11 +25,11 @@
     "token-monitor_text_snapshot_files_checked": 1987,
     "ui-moments_reviewed_animations": 13,
     "ui-moments_text_snapshot_files_checked": 122,
-    "uiverse-galaxy_reviewed_animations": 9,
+    "uiverse-galaxy_reviewed_animations": 23,
     "uiverse-galaxy_text_snapshot_files_checked": 3803,
-    "source_records_checked": 1873,
-    "unique_cited_source_files": 354,
-    "parameter_evidence_bindings": 378,
+    "source_records_checked": 1887,
+    "unique_cited_source_files": 368,
+    "parameter_evidence_bindings": 392,
     "example_harness": {
       "result": "passed",
       "scope": "scroll controller cancellation, replacement, disposal, missing DOM, moving target and one-frame boundary; loader clock cap, reset, wrap and phase",
@@ -53,19 +53,19 @@
     },
     "numbered_previews": {
       "projects": 11,
-      "animated_gifs": 110,
+      "animated_gifs": 124,
       "pages_routes": {
         "mode": "Offline Playwright route fixture for GitHub Pages project subpath",
-        "codes": 178,
+        "codes": 192,
         "interactions": [
           "4615",
           "6613",
           "6612"
         ]
       },
-      "codes": 178,
-      "unique_html_files": 132,
-      "dedicated_animation_pages": 65,
+      "codes": 192,
+      "unique_html_files": 146,
+      "dedicated_animation_pages": 79,
       "scope": "local index, paths, aliases, SHA-256 and recorded Chromium interaction checks"
     },
     "html_demos": {
@@ -3589,6 +3589,146 @@
       "pattern": "stroke-dashoffset: (-403)px",
       "spec_pointer": "properties.dashoffset_end_px",
       "value": -403
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "spring-blend-tabs",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Radio-buttons/Admin12121_cold-bobcat-20.html",
+      "line": 144,
+      "pattern": "mix-blend-mode: (difference);",
+      "spec_pointer": null,
+      "value": "difference"
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "paper-plane-send",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Buttons/marcelodolza_fat-zebra-11.html",
+      "line": 271,
+      "pattern": "animation: takeOff (0\\.8)s",
+      "spec_pointer": "timing.duration_ms.takeoff",
+      "value": 800
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "galaxy-starfield-button",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Buttons/elijahgummer_breezy-liger-35.html",
+      "line": 29,
+      "pattern": "animation: (4)s shootingStar",
+      "spec_pointer": "timing.duration_ms.meteor_primary",
+      "value": 4000
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "split-3d-flip-button",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Buttons/nima-mollazadeh_jolly-cow-72.html",
+      "line": 67,
+      "pattern": "transform-origin: 50% 50% (-25)px;",
+      "spec_pointer": "properties.origin_z_px",
+      "value": -25
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "reduced-motion-trail-switch",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Toggle-switches/Type-Delta_smart-fox-47.html",
+      "line": 123,
+      "pattern": "(ballTrace_toggleMotionOff9371B)",
+      "spec_pointer": null,
+      "value": "ballTrace_toggleMotionOff9371B"
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "plus-minus-3d-switch",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Toggle-switches/Nawsome_dry-treefrog-99.html",
+      "line": 17,
+      "pattern": "perspective: (240)px;",
+      "spec_pointer": "properties.perspective_px",
+      "value": 240
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "morph-download-pill",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Toggle-switches/Na3ar-17_evil-dragon-24.html",
+      "line": 139,
+      "pattern": "animation: installed 0\\.4s ease (3\\.5)s forwards;",
+      "spec_pointer": "timing.duration_ms.expand_delay",
+      "value": 3500
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "conic-border-input",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Inputs/Akshdeep74644_dry-mouse-37.html",
+      "line": 45,
+      "pattern": "@property (--angle)",
+      "spec_pointer": null,
+      "value": "--angle"
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "goo-emitter-loader",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "loaders/Nawsome_terrible-dog-7.html",
+      "line": 13,
+      "pattern": "stdDeviation=\"(10)\"",
+      "spec_pointer": "properties.blur_std_dev",
+      "value": 10
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "isometric-cube-slide",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "loaders/Nawsome_cold-liger-90.html",
+      "line": 31,
+      "pattern": "--duration: (800)ms;",
+      "spec_pointer": "timing.duration_ms",
+      "value": 800
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "flip-book-loader",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "loaders/Nawsome_curly-goose-54.html",
+      "line": 76,
+      "pattern": "perspective: (600)px;",
+      "spec_pointer": "properties.perspective_px",
+      "value": 600
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "neon-star-mask-loader",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "loaders/VashonG_sour-bat-79.html",
+      "line": 141,
+      "pattern": "stroke-dashoffset: (496);",
+      "spec_pointer": "end_state.dashoffset",
+      "value": 496
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "command-glow-search",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Inputs/marcelodolza_grumpy-eel-20.html",
+      "line": 131,
+      "pattern": "(--ease-elastic):",
+      "spec_pointer": null,
+      "value": "--ease-elastic"
+    },
+    {
+      "project": "uiverse-galaxy",
+      "animation": "golden-pass-one-div",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_path": "Cards/Galahhad_breezy-insect-49.html",
+      "line": 98,
+      "pattern": "backface-visibility: (hidden);",
+      "spec_pointer": null,
+      "value": "hidden"
     },
     {
       "project": "ui-moments",

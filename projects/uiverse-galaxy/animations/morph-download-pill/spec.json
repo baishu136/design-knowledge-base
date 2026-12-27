@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "id": "uiverse-galaxy.animation.morph-download-pill",
+  "name": "下载→环形进度→就绪变形胶囊",
+  "project": "uiverse-galaxy",
+  "category": "progress",
+  "effect": "激活 :has(:checked) 后胶囊收缩为圆环，释放轨道旋点并同步底部充能填充，结束后重新展开为绿框「已就绪」。",
+  "applicable": "Na3ar-17 原作；独立重写压缩等待周期至 2.2 s 以便预览交互。",
+  "not_applicable": "未经作用域隔离直接粘贴进宿主全局样式表或并发数十实例。",
+  "trigger": "点击胶囊启动完整多段下载状态机或重置。",
+  "start_state": {
+    "state": "idle"
+  },
+  "end_state": {
+    "state": "ready"
+  },
+  "timing": {
+    "duration_ms": {
+      "progress": 3000,
+      "expand_delay": 3500
+    },
+    "delay_ms": null,
+    "easing": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "state_machine": ":has(:checked)"
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "state": "idle"
+    },
+    "to": {
+      "state": "ready"
+    }
+  },
+  "synchronization": "零 JS 串联宽度收缩、脉冲圈、圆周旋点、高度注水与延迟展开五条关键帧时间轴。",
+  "interruption": "CSS 状态/播放控制可即时中断并重定向。",
+  "gesture": null,
+  "accessibility": "独立重写补齐键盘聚焦环、语义标签与 prefers-reduced-motion 降级。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Tailwind CSS (subset)",
+    "Inline SVG"
+  ],
+  "sources": [
+    {
+      "path": "Toggle-switches/Na3ar-17_evil-dragon-24.html",
+      "symbol": "installed",
+      "line": 139,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "ab0e8241f572dd7dd6ad8b4402560b1b054e1854e78b05fd87c9b7fe7bb9d7ea",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/Na3ar-17_evil-dragon-24.html#L139"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "优先合成层 transform/opacity；SVG 滤镜建议小画幅单实例使用。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "7626",
+  "display_name": "下载→环形进度→就绪变形胶囊（7626）",
+  "example_paths": [
+    "projects/uiverse-galaxy/animations/morph-download-pill/preview/demo.html"
+  ],
+  "related_resources": [
+    "uiverse-galaxy.example.motion-morph-download-pill"
+  ],
+  "preview_path": "projects/uiverse-galaxy/animations/morph-download-pill/preview/demo.html"
+}

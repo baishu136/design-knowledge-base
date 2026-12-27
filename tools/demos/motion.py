@@ -504,6 +504,7 @@ from .review import register
 register(demo,PHONE,M,DESK,DECK)
 from . import motion_new
 motion_new.register(demo)
-from . import motion_expand_a, motion_expand_b
+from . import motion_expand_a, motion_expand_b, motion_uiverse_deep
 motion_expand_a.register(demo)
 motion_expand_b.register(demo)
+motion_uiverse_deep.register(demo)

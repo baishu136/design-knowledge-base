@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "id": "uiverse-galaxy.animation.flip-book-loader",
+  "name": "3D 透视自动翻页书本加载器",
+  "project": "uiverse-galaxy",
+  "category": "loading",
+  "effect": "在 perspective: 600px 的渐变书封之上，4 页文档围绕右侧装订脊错峰绕 Y 轴翻折，营造轻盈阅读等待隐喻。",
+  "applicable": "Nawsome 原作；独立重写精简重复 SVG 为纯 CSS 文本线条并补减动静止帧。",
+  "not_applicable": "未经作用域隔离直接粘贴进宿主全局样式表或并发数十实例。",
+  "trigger": "挂载即循环；支持暂停与翻页速度调节。",
+  "start_state": {
+    "rotateY_deg": 180
+  },
+  "end_state": {
+    "rotateY_deg": 0
+  },
+  "timing": {
+    "duration_ms": 3000,
+    "repeat": "infinite",
+    "delay_ms": null,
+    "easing": null,
+    "spring": null
+  },
+  "properties": {
+    "perspective_px": 600
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "rotateY_deg": 180
+    },
+    "to": {
+      "rotateY_deg": 0
+    }
+  },
+  "synchronization": "左右静态底页托底，中层动态页以 transform-origin: 100% 50% 按负相位错峰旋转淡入淡出。",
+  "interruption": "CSS 状态/播放控制可即时中断并重定向。",
+  "gesture": null,
+  "accessibility": "独立重写补齐键盘聚焦环、语义标签与 prefers-reduced-motion 降级。",
+  "dependencies": [
+    "HTML",
+    "CSS",
+    "Tailwind CSS (subset)",
+    "Inline SVG"
+  ],
+  "sources": [
+    {
+      "path": "loaders/Nawsome_curly-goose-54.html",
+      "symbol": "loader",
+      "line": 76,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "bb02d08fb6a2bd0ca44216273ddb203a61085338108ad7c88812981521bbe999",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/Nawsome_curly-goose-54.html#L76"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "优先合成层 transform/opacity；SVG 滤镜建议小画幅单实例使用。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "7630",
+  "display_name": "3D 透视自动翻页书本加载器（7630）",
+  "example_paths": [
+    "projects/uiverse-galaxy/animations/flip-book-loader/preview/demo.html"
+  ],
+  "related_resources": [
+    "uiverse-galaxy.example.motion-flip-book-loader"
+  ],
+  "preview_path": "projects/uiverse-galaxy/animations/flip-book-loader/preview/demo.html"
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "uiverse-galaxy",
+  "animation_id": "uiverse-galaxy.animation.morph-download-pill",
+  "id": "uiverse-galaxy.example.motion-morph-download-pill",
+  "name": "下载→环形进度→就绪变形胶囊（7626）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "upstream_license": "MIT",
+  "scope": "点击触发纯 CSS 多段状态机：胶囊收缩为圆环 → 360° 轨道旋点与底部充能 → 绿框展开「已就绪」。",
+  "differences": "独立 Web 重写。独立重写自 Toggle-switches/Na3ar-17_evil-dragon-24.html（作者 Na3ar-17，MIT）；用可访问按钮与语义状态类支持随时重置重播。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 下载收缩充能变形胶囊触发与重置",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "Toggle-switches/Na3ar-17_evil-dragon-24.html",
+      "symbol": "installed",
+      "line": 139,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "ab0e8241f572dd7dd6ad8b4402560b1b054e1854e78b05fd87c9b7fe7bb9d7ea",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/Na3ar-17_evil-dragon-24.html#L139"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

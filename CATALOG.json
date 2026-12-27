@@ -19774,6 +19774,110 @@
       "recording_path": "previews/uiverse-galaxy/7615.gif"
     },
     {
+      "id": "uiverse-galaxy.animation.command-glow-search",
+      "project": "uiverse-galaxy",
+      "resource_type": "animation",
+      "name": "零 JS 发光玻璃指令搜索面板（7632）",
+      "description": "全仓自动化评分最高（79 分）作品：融合双侧锥形旋转发光描边、斜向反光掠过、结果面板展开与弹性熔岩灯分类滑块。",
+      "keywords": [
+        "零 JS 发光玻璃指令搜索面板",
+        "focus",
+        "uiverse",
+        "galaxy",
+        "animation",
+        "command",
+        "glow",
+        "search",
+        "7632"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/command-glow-search/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/command-glow-search/spec.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/command-glow-search/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.example.motion-command-glow-search",
+        "uiverse-galaxy.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/command-glow-search/implementation.md",
+        "projects/uiverse-galaxy/animations/command-glow-search/README.md",
+        "projects/uiverse-galaxy/animations/command-glow-search/source-reference.md",
+        "projects/uiverse-galaxy/animations/command-glow-search/spec.json",
+        "previews/uiverse-galaxy/7632.gif"
+      ],
+      "code": "7632",
+      "preview_path": "projects/uiverse-galaxy/animations/command-glow-search/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#7632",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "recording_path": "previews/uiverse-galaxy/7632.gif"
+    },
+    {
+      "id": "uiverse-galaxy.animation.conic-border-input",
+      "project": "uiverse-galaxy",
+      "resource_type": "animation",
+      "name": "@property 旋转锥形流光边框输入框（7627）",
+      "description": "聚焦或激活后利用全仓仅 2 份的 CSS @property --angle 声明驱动 conic-gradient 底边彩虹光带连续旋转。",
+      "keywords": [
+        "@property 旋转锥形流光边框输入框",
+        "focus",
+        "uiverse",
+        "galaxy",
+        "animation",
+        "conic",
+        "border",
+        "input",
+        "7627"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/conic-border-input/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/conic-border-input/spec.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/conic-border-input/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.example.motion-conic-border-input",
+        "uiverse-galaxy.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/conic-border-input/implementation.md",
+        "projects/uiverse-galaxy/animations/conic-border-input/README.md",
+        "projects/uiverse-galaxy/animations/conic-border-input/source-reference.md",
+        "projects/uiverse-galaxy/animations/conic-border-input/spec.json",
+        "previews/uiverse-galaxy/7627.gif"
+      ],
+      "code": "7627",
+      "preview_path": "projects/uiverse-galaxy/animations/conic-border-input/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#7627",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "recording_path": "previews/uiverse-galaxy/7627.gif"
+    },
+    {
       "id": "uiverse-galaxy.animation.crystal-pyramid-3d",
       "project": "uiverse-galaxy",
       "resource_type": "animation",
@@ -19879,6 +19983,215 @@
       "recording_path": "previews/uiverse-galaxy/7617.gif"
     },
     {
+      "id": "uiverse-galaxy.animation.flip-book-loader",
+      "project": "uiverse-galaxy",
+      "resource_type": "animation",
+      "name": "3D 透视自动翻页书本加载器（7630）",
+      "description": "在 perspective: 600px 的渐变书封之上，4 页文档围绕右侧装订脊错峰绕 Y 轴翻折，营造轻盈阅读等待隐喻。",
+      "keywords": [
+        "3D 透视自动翻页书本加载器",
+        "loading",
+        "uiverse",
+        "galaxy",
+        "animation",
+        "flip",
+        "book",
+        "loader",
+        "7630"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/flip-book-loader/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/flip-book-loader/spec.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/flip-book-loader/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.example.motion-flip-book-loader",
+        "uiverse-galaxy.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/flip-book-loader/implementation.md",
+        "projects/uiverse-galaxy/animations/flip-book-loader/README.md",
+        "projects/uiverse-galaxy/animations/flip-book-loader/source-reference.md",
+        "projects/uiverse-galaxy/animations/flip-book-loader/spec.json",
+        "previews/uiverse-galaxy/7630.gif"
+      ],
+      "code": "7630",
+      "preview_path": "projects/uiverse-galaxy/animations/flip-book-loader/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#7630",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "recording_path": "previews/uiverse-galaxy/7630.gif"
+    },
+    {
+      "id": "uiverse-galaxy.animation.galaxy-starfield-button",
+      "project": "uiverse-galaxy",
+      "resource_type": "animation",
+      "name": ":has() 星海闪烁与流星按键（7622）",
+      "description": "悬停/聚焦/锁定激活后呈现径向暖辉、26 颗闪烁星体阴影与双流星斜向划过；按压瞬时切换紫蓝星云色相。",
+      "keywords": [
+        ":has() 星海闪烁与流星按键",
+        "feedback",
+        "uiverse",
+        "galaxy",
+        "animation",
+        "galaxy",
+        "starfield",
+        "button",
+        "7622"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/galaxy-starfield-button/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/galaxy-starfield-button/spec.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/galaxy-starfield-button/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.example.motion-galaxy-starfield-button",
+        "uiverse-galaxy.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/galaxy-starfield-button/implementation.md",
+        "projects/uiverse-galaxy/animations/galaxy-starfield-button/README.md",
+        "projects/uiverse-galaxy/animations/galaxy-starfield-button/source-reference.md",
+        "projects/uiverse-galaxy/animations/galaxy-starfield-button/spec.json",
+        "previews/uiverse-galaxy/7622.gif"
+      ],
+      "code": "7622",
+      "preview_path": "projects/uiverse-galaxy/animations/galaxy-starfield-button/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#7622",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "recording_path": "previews/uiverse-galaxy/7622.gif"
+    },
+    {
+      "id": "uiverse-galaxy.animation.golden-pass-one-div",
+      "project": "uiverse-galaxy",
+      "resource_type": "animation",
+      "name": "单容器纯 CSS 金属通行证 3D 翻转（7633）",
+      "description": "仅靠单个元素双伪元素（::before / ::after）叠加多层金属光泽径向与线性渐变及齿孔遮罩，实现 3D 双面通行证 180° 翻转。",
+      "keywords": [
+        "单容器纯 CSS 金属通行证 3D 翻转",
+        "transition",
+        "uiverse",
+        "galaxy",
+        "animation",
+        "golden",
+        "pass",
+        "one",
+        "div",
+        "7633"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/golden-pass-one-div/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/golden-pass-one-div/spec.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/golden-pass-one-div/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.example.motion-golden-pass-one-div",
+        "uiverse-galaxy.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/golden-pass-one-div/implementation.md",
+        "projects/uiverse-galaxy/animations/golden-pass-one-div/README.md",
+        "projects/uiverse-galaxy/animations/golden-pass-one-div/source-reference.md",
+        "projects/uiverse-galaxy/animations/golden-pass-one-div/spec.json",
+        "previews/uiverse-galaxy/7633.gif"
+      ],
+      "code": "7633",
+      "preview_path": "projects/uiverse-galaxy/animations/golden-pass-one-div/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#7633",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "recording_path": "previews/uiverse-galaxy/7633.gif"
+    },
+    {
+      "id": "uiverse-galaxy.animation.goo-emitter-loader",
+      "project": "uiverse-galaxy",
+      "resource_type": "animation",
+      "name": "SVG #goo 五路融球汇流加载器（7628）",
+      "description": "5 路错峰圆球沿水平轴穿过中心核，经真实 SVG feGaussianBlur + alpha 矩阵（18 -7）形成连续液态拉丝与吞吐膨大。",
+      "keywords": [
+        "SVG #goo 五路融球汇流加载器",
+        "loading",
+        "uiverse",
+        "galaxy",
+        "animation",
+        "goo",
+        "emitter",
+        "loader",
+        "7628"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/goo-emitter-loader/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/goo-emitter-loader/spec.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/goo-emitter-loader/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.example.motion-goo-emitter-loader",
+        "uiverse-galaxy.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/goo-emitter-loader/implementation.md",
+        "projects/uiverse-galaxy/animations/goo-emitter-loader/README.md",
+        "projects/uiverse-galaxy/animations/goo-emitter-loader/source-reference.md",
+        "projects/uiverse-galaxy/animations/goo-emitter-loader/spec.json",
+        "previews/uiverse-galaxy/7628.gif"
+      ],
+      "code": "7628",
+      "preview_path": "projects/uiverse-galaxy/animations/goo-emitter-loader/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#7628",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "recording_path": "previews/uiverse-galaxy/7628.gif"
+    },
+    {
       "id": "uiverse-galaxy.animation.gooey-liquid-ring",
       "project": "uiverse-galaxy",
       "resource_type": "animation",
@@ -19929,6 +20242,268 @@
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#7619",
       "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
       "recording_path": "previews/uiverse-galaxy/7619.gif"
+    },
+    {
+      "id": "uiverse-galaxy.animation.isometric-cube-slide",
+      "project": "uiverse-galaxy",
+      "resource_type": "animation",
+      "name": "等轴测 3D 四方块循环滑移魔方（7629）",
+      "description": "在 rotateX(60deg) rotateZ(45deg) 等轴测坐标系下，4 组三面立柱方块沿网格通道以 800 ms 接力滑移永不相撞。",
+      "keywords": [
+        "等轴测 3D 四方块循环滑移魔方",
+        "loading",
+        "uiverse",
+        "galaxy",
+        "animation",
+        "isometric",
+        "cube",
+        "slide",
+        "7629"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/isometric-cube-slide/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/isometric-cube-slide/spec.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/isometric-cube-slide/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.example.motion-isometric-cube-slide",
+        "uiverse-galaxy.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/isometric-cube-slide/implementation.md",
+        "projects/uiverse-galaxy/animations/isometric-cube-slide/README.md",
+        "projects/uiverse-galaxy/animations/isometric-cube-slide/source-reference.md",
+        "projects/uiverse-galaxy/animations/isometric-cube-slide/spec.json",
+        "previews/uiverse-galaxy/7629.gif"
+      ],
+      "code": "7629",
+      "preview_path": "projects/uiverse-galaxy/animations/isometric-cube-slide/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#7629",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "recording_path": "previews/uiverse-galaxy/7629.gif"
+    },
+    {
+      "id": "uiverse-galaxy.animation.morph-download-pill",
+      "project": "uiverse-galaxy",
+      "resource_type": "animation",
+      "name": "下载→环形进度→就绪变形胶囊（7626）",
+      "description": "激活 :has(:checked) 后胶囊收缩为圆环，释放轨道旋点并同步底部充能填充，结束后重新展开为绿框「已就绪」。",
+      "keywords": [
+        "下载→环形进度→就绪变形胶囊",
+        "progress",
+        "uiverse",
+        "galaxy",
+        "animation",
+        "morph",
+        "download",
+        "pill",
+        "7626"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/morph-download-pill/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/morph-download-pill/spec.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/morph-download-pill/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.example.motion-morph-download-pill",
+        "uiverse-galaxy.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/morph-download-pill/implementation.md",
+        "projects/uiverse-galaxy/animations/morph-download-pill/README.md",
+        "projects/uiverse-galaxy/animations/morph-download-pill/source-reference.md",
+        "projects/uiverse-galaxy/animations/morph-download-pill/spec.json",
+        "previews/uiverse-galaxy/7626.gif"
+      ],
+      "code": "7626",
+      "preview_path": "projects/uiverse-galaxy/animations/morph-download-pill/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#7626",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "recording_path": "previews/uiverse-galaxy/7626.gif"
+    },
+    {
+      "id": "uiverse-galaxy.animation.neon-star-mask-loader",
+      "project": "uiverse-galaxy",
+      "resource_type": "animation",
+      "name": "四层霓虹星芒渐变遮罩追光加载器（7631）",
+      "description": "4 层同心八角星轨挂载 SVG 高斯发光滤镜与垂直渐变 <mask>，蓝紫双层 stroke-dasharray 正反向错峰追光。",
+      "keywords": [
+        "四层霓虹星芒渐变遮罩追光加载器",
+        "loading",
+        "uiverse",
+        "galaxy",
+        "animation",
+        "neon",
+        "star",
+        "mask",
+        "loader",
+        "7631"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/neon-star-mask-loader/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/neon-star-mask-loader/spec.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/neon-star-mask-loader/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.example.motion-neon-star-mask-loader",
+        "uiverse-galaxy.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/neon-star-mask-loader/implementation.md",
+        "projects/uiverse-galaxy/animations/neon-star-mask-loader/README.md",
+        "projects/uiverse-galaxy/animations/neon-star-mask-loader/source-reference.md",
+        "projects/uiverse-galaxy/animations/neon-star-mask-loader/spec.json",
+        "previews/uiverse-galaxy/7631.gif"
+      ],
+      "code": "7631",
+      "preview_path": "projects/uiverse-galaxy/animations/neon-star-mask-loader/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#7631",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "recording_path": "previews/uiverse-galaxy/7631.gif"
+    },
+    {
+      "id": "uiverse-galaxy.animation.paper-plane-send",
+      "project": "uiverse-galaxy",
+      "resource_type": "animation",
+      "name": "纸飞机起飞与已发送变形按钮（7621）",
+      "description": "悬停旋转锥形光边与逐字波浪，激活后纸飞机加速拉起并拖出凝结尾迹，同时按钮文字下坠消散、勾号弹出切换「已发送」。",
+      "keywords": [
+        "纸飞机起飞与已发送变形按钮",
+        "feedback",
+        "uiverse",
+        "galaxy",
+        "animation",
+        "paper",
+        "plane",
+        "send",
+        "7621"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/paper-plane-send/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/paper-plane-send/spec.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/paper-plane-send/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.example.motion-paper-plane-send",
+        "uiverse-galaxy.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/paper-plane-send/implementation.md",
+        "projects/uiverse-galaxy/animations/paper-plane-send/README.md",
+        "projects/uiverse-galaxy/animations/paper-plane-send/source-reference.md",
+        "projects/uiverse-galaxy/animations/paper-plane-send/spec.json",
+        "previews/uiverse-galaxy/7621.gif"
+      ],
+      "code": "7621",
+      "preview_path": "projects/uiverse-galaxy/animations/paper-plane-send/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#7621",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "recording_path": "previews/uiverse-galaxy/7621.gif"
+    },
+    {
+      "id": "uiverse-galaxy.animation.plus-minus-3d-switch",
+      "project": "uiverse-galaxy",
+      "resource_type": "animation",
+      "name": "加减号 3D 翻面圆形开关（7625）",
+      "description": "点击圆形开关时 clip-path 十字与一字在透视下绕 Y 轴 90° 交替翻面，并同步径向反转圆底明暗。",
+      "keywords": [
+        "加减号 3D 翻面圆形开关",
+        "state",
+        "uiverse",
+        "galaxy",
+        "animation",
+        "plus",
+        "minus",
+        "3d",
+        "switch",
+        "7625"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/plus-minus-3d-switch/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/plus-minus-3d-switch/spec.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/plus-minus-3d-switch/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.example.motion-plus-minus-3d-switch",
+        "uiverse-galaxy.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/plus-minus-3d-switch/implementation.md",
+        "projects/uiverse-galaxy/animations/plus-minus-3d-switch/README.md",
+        "projects/uiverse-galaxy/animations/plus-minus-3d-switch/source-reference.md",
+        "projects/uiverse-galaxy/animations/plus-minus-3d-switch/spec.json",
+        "previews/uiverse-galaxy/7625.gif"
+      ],
+      "code": "7625",
+      "preview_path": "projects/uiverse-galaxy/animations/plus-minus-3d-switch/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#7625",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "recording_path": "previews/uiverse-galaxy/7625.gif"
     },
     {
       "id": "uiverse-galaxy.animation.pushable-depth-press",
@@ -19982,6 +20557,164 @@
       "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#7611",
       "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
       "recording_path": "previews/uiverse-galaxy/7611.gif"
+    },
+    {
+      "id": "uiverse-galaxy.animation.reduced-motion-trail-switch",
+      "project": "uiverse-galaxy",
+      "resource_type": "animation",
+      "name": "减动频闪轨迹球开关（7624）",
+      "description": "开启态呈现 5 枚阶梯出现频闪残影轨迹球，关闭态小球聚拢微颤并升起 SVG <mask> 斜线截断运动图标。",
+      "keywords": [
+        "减动频闪轨迹球开关",
+        "state",
+        "uiverse",
+        "galaxy",
+        "animation",
+        "reduced",
+        "motion",
+        "trail",
+        "switch",
+        "7624"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/reduced-motion-trail-switch/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/reduced-motion-trail-switch/spec.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/reduced-motion-trail-switch/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.example.motion-reduced-motion-trail-switch",
+        "uiverse-galaxy.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/reduced-motion-trail-switch/implementation.md",
+        "projects/uiverse-galaxy/animations/reduced-motion-trail-switch/README.md",
+        "projects/uiverse-galaxy/animations/reduced-motion-trail-switch/source-reference.md",
+        "projects/uiverse-galaxy/animations/reduced-motion-trail-switch/spec.json",
+        "previews/uiverse-galaxy/7624.gif"
+      ],
+      "code": "7624",
+      "preview_path": "projects/uiverse-galaxy/animations/reduced-motion-trail-switch/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#7624",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "recording_path": "previews/uiverse-galaxy/7624.gif"
+    },
+    {
+      "id": "uiverse-galaxy.animation.split-3d-flip-button",
+      "project": "uiverse-galaxy",
+      "resource_type": "animation",
+      "name": "双色分裂错峰 3D 翻轴按钮（7623）",
+      "description": "悬停或点击时左右两半幅分别绕内部 Z=-25px 轴心向相反方向翻转 90°，右半幅滞后 100 ms 形成紫黄机械翻牌韵律。",
+      "keywords": [
+        "双色分裂错峰 3D 翻轴按钮",
+        "transition",
+        "uiverse",
+        "galaxy",
+        "animation",
+        "split",
+        "3d",
+        "flip",
+        "button",
+        "7623"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/split-3d-flip-button/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/split-3d-flip-button/spec.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/split-3d-flip-button/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.example.motion-split-3d-flip-button",
+        "uiverse-galaxy.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/split-3d-flip-button/implementation.md",
+        "projects/uiverse-galaxy/animations/split-3d-flip-button/README.md",
+        "projects/uiverse-galaxy/animations/split-3d-flip-button/source-reference.md",
+        "projects/uiverse-galaxy/animations/split-3d-flip-button/spec.json",
+        "previews/uiverse-galaxy/7623.gif"
+      ],
+      "code": "7623",
+      "preview_path": "projects/uiverse-galaxy/animations/split-3d-flip-button/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#7623",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "recording_path": "previews/uiverse-galaxy/7623.gif"
+    },
+    {
+      "id": "uiverse-galaxy.animation.spring-blend-tabs",
+      "project": "uiverse-galaxy",
+      "resource_type": "animation",
+      "name": "linear() 弹簧反色滑动选项卡（7620）",
+      "description": "点击切换时白色滑块沿全仓唯一 CSS linear() 弹簧过冲曲线滑移，并通过 mix-blend-mode: difference 实现零双份 DOM 反色文字穿透。",
+      "keywords": [
+        "linear() 弹簧反色滑动选项卡",
+        "state",
+        "uiverse",
+        "galaxy",
+        "animation",
+        "spring",
+        "blend",
+        "tabs",
+        "7620"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/spring-blend-tabs/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/spring-blend-tabs/spec.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/spring-blend-tabs/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.example.motion-spring-blend-tabs",
+        "uiverse-galaxy.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/spring-blend-tabs/implementation.md",
+        "projects/uiverse-galaxy/animations/spring-blend-tabs/README.md",
+        "projects/uiverse-galaxy/animations/spring-blend-tabs/source-reference.md",
+        "projects/uiverse-galaxy/animations/spring-blend-tabs/spec.json",
+        "previews/uiverse-galaxy/7620.gif"
+      ],
+      "code": "7620",
+      "preview_path": "projects/uiverse-galaxy/animations/spring-blend-tabs/preview/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#7620",
+      "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "recording_path": "previews/uiverse-galaxy/7620.gif"
     },
     {
       "id": "uiverse-galaxy.animation.tooltip-elastic-popup",
@@ -21071,7 +21804,21 @@
         "uiverse-galaxy.animation.tooltip-elastic-popup",
         "uiverse-galaxy.animation.dual-block-chase-loader",
         "uiverse-galaxy.animation.crystal-pyramid-3d",
-        "uiverse-galaxy.animation.gooey-liquid-ring"
+        "uiverse-galaxy.animation.gooey-liquid-ring",
+        "uiverse-galaxy.animation.spring-blend-tabs",
+        "uiverse-galaxy.animation.paper-plane-send",
+        "uiverse-galaxy.animation.galaxy-starfield-button",
+        "uiverse-galaxy.animation.split-3d-flip-button",
+        "uiverse-galaxy.animation.reduced-motion-trail-switch",
+        "uiverse-galaxy.animation.plus-minus-3d-switch",
+        "uiverse-galaxy.animation.morph-download-pill",
+        "uiverse-galaxy.animation.conic-border-input",
+        "uiverse-galaxy.animation.goo-emitter-loader",
+        "uiverse-galaxy.animation.isometric-cube-slide",
+        "uiverse-galaxy.animation.flip-book-loader",
+        "uiverse-galaxy.animation.neon-star-mask-loader",
+        "uiverse-galaxy.animation.command-glow-search",
+        "uiverse-galaxy.animation.golden-pass-one-div"
       ],
       "license": "MIT",
       "verification": [
@@ -21188,6 +21935,57 @@
       ],
       "documents": [
         "projects/uiverse-galaxy/references/file-inventory.json"
+      ]
+    },
+    {
+      "id": "uiverse-galaxy.reference.deep-mine-20261227",
+      "project": "uiverse-galaxy",
+      "resource_type": "reference",
+      "name": "Uiverse Galaxy 全仓深挖报告（2026-12-27）",
+      "description": "3,802 份纯 HTML/CSS 作品量化普查、稀缺特性直方图、IP/外链审计与 14 组顶级新增演示清单",
+      "keywords": [
+        "uiverse-galaxy",
+        "deep-mine",
+        "linear()",
+        "@property",
+        "SVG filter",
+        ":has()",
+        "mix-blend-mode"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/references/deep-mine-20261227.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [
+        "uiverse-galaxy.animation.spring-blend-tabs",
+        "uiverse-galaxy.animation.paper-plane-send",
+        "uiverse-galaxy.animation.galaxy-starfield-button",
+        "uiverse-galaxy.animation.split-3d-flip-button",
+        "uiverse-galaxy.animation.reduced-motion-trail-switch",
+        "uiverse-galaxy.animation.plus-minus-3d-switch",
+        "uiverse-galaxy.animation.morph-download-pill",
+        "uiverse-galaxy.animation.conic-border-input",
+        "uiverse-galaxy.animation.goo-emitter-loader",
+        "uiverse-galaxy.animation.isometric-cube-slide",
+        "uiverse-galaxy.animation.flip-book-loader",
+        "uiverse-galaxy.animation.neon-star-mask-loader",
+        "uiverse-galaxy.animation.command-glow-search",
+        "uiverse-galaxy.animation.golden-pass-one-div"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/references/deep-mine-20261227.md"
       ]
     },
     {
@@ -24237,6 +25035,98 @@
       "runtime_scope": "Chromium 156.0.8078.4 · 潮汐液面晃动与反相裁剪数字"
     },
     {
+      "id": "uiverse-galaxy.example.motion-command-glow-search",
+      "project": "uiverse-galaxy",
+      "resource_type": "example",
+      "name": "零 JS 发光玻璃指令搜索面板（7632） · HTML",
+      "description": "聚焦输入框或点击展开结果面板，体验全仓最高分（79 分）作品的锥光描边、斜向反光掠过与熔岩灯切换栏。",
+      "keywords": [
+        "uiverse",
+        "galaxy",
+        "example",
+        "motion",
+        "command",
+        "glow",
+        "search",
+        "example",
+        "零 JS 发光玻璃指令搜索面板（7632） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/command-glow-search/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/command-glow-search/preview/example.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/command-glow-search/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.animation.command-glow-search"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/command-glow-search/README.md",
+        "projects/uiverse-galaxy/animations/command-glow-search/preview/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 发光玻璃指令面板收起与展开"
+    },
+    {
+      "id": "uiverse-galaxy.example.motion-conic-border-input",
+      "project": "uiverse-galaxy",
+      "resource_type": "example",
+      "name": "@property 旋转锥形流光边框输入框（7627） · HTML",
+      "description": "聚焦输入框或点击激活，观察全仓仅 2 份的 CSS @property --angle 类型化旋转锥形彩虹底边流光与标签下沉动画。",
+      "keywords": [
+        "uiverse",
+        "galaxy",
+        "example",
+        "motion",
+        "conic",
+        "border",
+        "input",
+        "example",
+        "@property 旋转锥形流光边框输入框（7627） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/conic-border-input/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/conic-border-input/preview/example.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/conic-border-input/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.animation.conic-border-input"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/conic-border-input/README.md",
+        "projects/uiverse-galaxy/animations/conic-border-input/preview/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · @property 旋转锥形流光边框开关"
+    },
+    {
       "id": "uiverse-galaxy.example.motion-crystal-pyramid-3d",
       "project": "uiverse-galaxy",
       "resource_type": "example",
@@ -24330,6 +25220,191 @@
       "runtime_scope": "Chromium 156.0.8078.4 · 暂停保持与恢复 2.4 s 对角追逐"
     },
     {
+      "id": "uiverse-galaxy.example.motion-flip-book-loader",
+      "project": "uiverse-galaxy",
+      "resource_type": "example",
+      "name": "3D 透视自动翻页书本加载器（7630） · HTML",
+      "description": "暂停/调速观察 perspective: 600px 透视下 4 页文档在渐变封面间按 3 s 相位接力翻页。",
+      "keywords": [
+        "uiverse",
+        "galaxy",
+        "example",
+        "motion",
+        "flip",
+        "book",
+        "loader",
+        "example",
+        "3D 透视自动翻页书本加载器（7630） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/flip-book-loader/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/flip-book-loader/preview/example.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/flip-book-loader/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.animation.flip-book-loader"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/flip-book-loader/README.md",
+        "projects/uiverse-galaxy/animations/flip-book-loader/preview/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 3D 翻页书本加载器暂停恢复"
+    },
+    {
+      "id": "uiverse-galaxy.example.motion-galaxy-starfield-button",
+      "project": "uiverse-galaxy",
+      "resource_type": "example",
+      "name": ":has() 星海闪烁与流星按键（7622） · HTML",
+      "description": "悬停、聚焦或点击星系按键，触发 :has() 联动辉光、双层 26 颗闪烁星点、划过流星与按压紫移抖动。",
+      "keywords": [
+        "uiverse",
+        "galaxy",
+        "example",
+        "motion",
+        "galaxy",
+        "starfield",
+        "button",
+        "example",
+        ":has() 星海闪烁与流星按键（7622） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/galaxy-starfield-button/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/galaxy-starfield-button/preview/example.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/galaxy-starfield-button/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.animation.galaxy-starfield-button"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/galaxy-starfield-button/README.md",
+        "projects/uiverse-galaxy/animations/galaxy-starfield-button/preview/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 星海闪烁双流星展开与复位"
+    },
+    {
+      "id": "uiverse-galaxy.example.motion-golden-pass-one-div",
+      "project": "uiverse-galaxy",
+      "resource_type": "example",
+      "name": "单容器纯 CSS 金属通行证 3D 翻转（7633） · HTML",
+      "description": "悬停或点击体验纯 CSS 多层金属渐变构成的 3D 双面通行证 180° Y 轴翻转，零图片零 SVG。",
+      "keywords": [
+        "uiverse",
+        "galaxy",
+        "example",
+        "motion",
+        "golden",
+        "pass",
+        "one",
+        "div",
+        "example",
+        "单容器纯 CSS 金属通行证 3D 翻转（7633） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/golden-pass-one-div/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/golden-pass-one-div/preview/example.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/golden-pass-one-div/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.animation.golden-pass-one-div"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/golden-pass-one-div/README.md",
+        "projects/uiverse-galaxy/animations/golden-pass-one-div/preview/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 纯 CSS 金属通行证 3D 双面翻转"
+    },
+    {
+      "id": "uiverse-galaxy.example.motion-goo-emitter-loader",
+      "project": "uiverse-galaxy",
+      "resource_type": "example",
+      "name": "SVG #goo 五路融球汇流加载器（7628） · HTML",
+      "description": "暂停或调节模糊半径，观察真挂载 SVG #goo 高斯模糊 + 透明阈值矩阵（18 -7）下 5 路融球穿心汇流。",
+      "keywords": [
+        "uiverse",
+        "galaxy",
+        "example",
+        "motion",
+        "goo",
+        "emitter",
+        "loader",
+        "example",
+        "SVG #goo 五路融球汇流加载器（7628） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/goo-emitter-loader/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/goo-emitter-loader/preview/example.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/goo-emitter-loader/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.animation.goo-emitter-loader"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/goo-emitter-loader/README.md",
+        "projects/uiverse-galaxy/animations/goo-emitter-loader/preview/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · SVG Goo 五路融球暂停与恢复"
+    },
+    {
       "id": "uiverse-galaxy.example.motion-gooey-liquid-ring",
       "project": "uiverse-galaxy",
       "resource_type": "example",
@@ -24374,6 +25449,378 @@
       ],
       "upstream_license": "MIT",
       "runtime_scope": "Chromium 156.0.8078.4 · 真挂载 SVG Gooey 融球环暂停恢复"
+    },
+    {
+      "id": "uiverse-galaxy.example.motion-isometric-cube-slide",
+      "project": "uiverse-galaxy",
+      "resource_type": "example",
+      "name": "等轴测 3D 四方块循环滑移魔方（7629） · HTML",
+      "description": "暂停/调速观察 rotateX(60deg) rotateZ(45deg) 等轴测视角下 4 组 3D 方块以 800 ms 接力循环滑移。",
+      "keywords": [
+        "uiverse",
+        "galaxy",
+        "example",
+        "motion",
+        "isometric",
+        "cube",
+        "slide",
+        "example",
+        "等轴测 3D 四方块循环滑移魔方（7629） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/isometric-cube-slide/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/isometric-cube-slide/preview/example.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/isometric-cube-slide/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.animation.isometric-cube-slide"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/isometric-cube-slide/README.md",
+        "projects/uiverse-galaxy/animations/isometric-cube-slide/preview/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 等轴测四方块滑移暂停恢复"
+    },
+    {
+      "id": "uiverse-galaxy.example.motion-morph-download-pill",
+      "project": "uiverse-galaxy",
+      "resource_type": "example",
+      "name": "下载→环形进度→就绪变形胶囊（7626） · HTML",
+      "description": "点击触发纯 CSS 多段状态机：胶囊收缩为圆环 → 360° 轨道旋点与底部充能 → 绿框展开「已就绪」。",
+      "keywords": [
+        "uiverse",
+        "galaxy",
+        "example",
+        "motion",
+        "morph",
+        "download",
+        "pill",
+        "example",
+        "下载→环形进度→就绪变形胶囊（7626） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/morph-download-pill/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/morph-download-pill/preview/example.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/morph-download-pill/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.animation.morph-download-pill"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/morph-download-pill/README.md",
+        "projects/uiverse-galaxy/animations/morph-download-pill/preview/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 下载收缩充能变形胶囊触发与重置"
+    },
+    {
+      "id": "uiverse-galaxy.example.motion-neon-star-mask-loader",
+      "project": "uiverse-galaxy",
+      "resource_type": "example",
+      "name": "四层霓虹星芒渐变遮罩追光加载器（7631） · HTML",
+      "description": "观察 4 层同心八角星轨以 SVG 高斯辉光滤镜 + 垂直渐变 <mask> 叠加蓝紫双色正反向追光描边。",
+      "keywords": [
+        "uiverse",
+        "galaxy",
+        "example",
+        "motion",
+        "neon",
+        "star",
+        "mask",
+        "loader",
+        "example",
+        "四层霓虹星芒渐变遮罩追光加载器（7631） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/neon-star-mask-loader/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/neon-star-mask-loader/preview/example.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/neon-star-mask-loader/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.animation.neon-star-mask-loader"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/neon-star-mask-loader/README.md",
+        "projects/uiverse-galaxy/animations/neon-star-mask-loader/preview/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 四层霓虹星芒遮罩追光暂停恢复"
+    },
+    {
+      "id": "uiverse-galaxy.example.motion-paper-plane-send",
+      "project": "uiverse-galaxy",
+      "resource_type": "example",
+      "name": "纸飞机起飞与已发送变形按钮（7621） · HTML",
+      "description": "悬停观察旋转锥形光边与逐字波浪，点击触发纸飞机加速起飞、凝结尾迹并变形为已发送确认态。",
+      "keywords": [
+        "uiverse",
+        "galaxy",
+        "example",
+        "motion",
+        "paper",
+        "plane",
+        "send",
+        "example",
+        "纸飞机起飞与已发送变形按钮（7621） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/paper-plane-send/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/paper-plane-send/preview/example.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/paper-plane-send/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.animation.paper-plane-send"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/paper-plane-send/README.md",
+        "projects/uiverse-galaxy/animations/paper-plane-send/preview/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 纸飞机起飞变形为已发送态与复位"
+    },
+    {
+      "id": "uiverse-galaxy.example.motion-plus-minus-3d-switch",
+      "project": "uiverse-galaxy",
+      "resource_type": "example",
+      "name": "加减号 3D 翻面圆形开关（7625） · HTML",
+      "description": "点击圆形开关观察 clip-path 十字与一字在 240px 透视下绕 Y 轴 90° 翻转换面，并同步径向反转底色。",
+      "keywords": [
+        "uiverse",
+        "galaxy",
+        "example",
+        "motion",
+        "plus",
+        "minus",
+        "3d",
+        "switch",
+        "example",
+        "加减号 3D 翻面圆形开关（7625） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/plus-minus-3d-switch/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/plus-minus-3d-switch/preview/example.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/plus-minus-3d-switch/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.animation.plus-minus-3d-switch"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/plus-minus-3d-switch/README.md",
+        "projects/uiverse-galaxy/animations/plus-minus-3d-switch/preview/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 加减号 3D Y 轴翻面开关切换"
+    },
+    {
+      "id": "uiverse-galaxy.example.motion-reduced-motion-trail-switch",
+      "project": "uiverse-galaxy",
+      "resource_type": "example",
+      "name": "减动频闪轨迹球开关（7624） · HTML",
+      "description": "点击开关切换动效模式，观察开启时的 5 枚频闪残影轨迹球与关闭时的 SVG <mask> 斜线截断收敛动画。",
+      "keywords": [
+        "uiverse",
+        "galaxy",
+        "example",
+        "motion",
+        "reduced",
+        "motion",
+        "trail",
+        "switch",
+        "example",
+        "减动频闪轨迹球开关（7624） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/reduced-motion-trail-switch/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/reduced-motion-trail-switch/preview/example.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/reduced-motion-trail-switch/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.animation.reduced-motion-trail-switch"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/reduced-motion-trail-switch/README.md",
+        "projects/uiverse-galaxy/animations/reduced-motion-trail-switch/preview/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 频闪轨迹球与遮罩斜线开关切换"
+    },
+    {
+      "id": "uiverse-galaxy.example.motion-split-3d-flip-button",
+      "project": "uiverse-galaxy",
+      "resource_type": "example",
+      "name": "双色分裂错峰 3D 翻轴按钮（7623） · HTML",
+      "description": "悬停或点击体验按钮左右两半分别绕 X 轴错峰 100 ms 翻转 90° 的紫黄撞色机械翻牌效果。",
+      "keywords": [
+        "uiverse",
+        "galaxy",
+        "example",
+        "motion",
+        "split",
+        "3d",
+        "flip",
+        "button",
+        "example",
+        "双色分裂错峰 3D 翻轴按钮（7623） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/split-3d-flip-button/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/split-3d-flip-button/preview/example.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/split-3d-flip-button/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.animation.split-3d-flip-button"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/split-3d-flip-button/README.md",
+        "projects/uiverse-galaxy/animations/split-3d-flip-button/preview/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 双色错峰 100 ms 3D 翻轴往返"
+    },
+    {
+      "id": "uiverse-galaxy.example.motion-spring-blend-tabs",
+      "project": "uiverse-galaxy",
+      "resource_type": "example",
+      "name": "linear() 弹簧反色滑动选项卡（7620） · HTML",
+      "description": "点击切换或按方向键移动选项，体验全仓唯一 CSS linear() 弹簧曲线、:has() 动态计数与 mix-blend-mode: difference 反色滑块穿透。",
+      "keywords": [
+        "uiverse",
+        "galaxy",
+        "example",
+        "motion",
+        "spring",
+        "blend",
+        "tabs",
+        "example",
+        "linear() 弹簧反色滑动选项卡（7620） · HTML"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "HTML",
+        "CSS",
+        "Tailwind CSS (subset)",
+        "Inline SVG"
+      ],
+      "doc_path": "projects/uiverse-galaxy/animations/spring-blend-tabs/README.md",
+      "spec_path": "projects/uiverse-galaxy/animations/spring-blend-tabs/preview/example.json",
+      "example_paths": [
+        "projects/uiverse-galaxy/animations/spring-blend-tabs/preview/demo.html"
+      ],
+      "related_resource_ids": [
+        "uiverse-galaxy.animation.spring-blend-tabs"
+      ],
+      "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/uiverse-galaxy/animations/spring-blend-tabs/README.md",
+        "projects/uiverse-galaxy/animations/spring-blend-tabs/preview/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · linear() 弹簧与 difference 反色滑块切换"
     },
     {
       "id": "cherry-studio-app.reference.previews",
@@ -24747,7 +26194,21 @@
         "uiverse-galaxy.animation.tooltip-elastic-popup",
         "uiverse-galaxy.animation.dual-block-chase-loader",
         "uiverse-galaxy.animation.crystal-pyramid-3d",
-        "uiverse-galaxy.animation.gooey-liquid-ring"
+        "uiverse-galaxy.animation.gooey-liquid-ring",
+        "uiverse-galaxy.animation.spring-blend-tabs",
+        "uiverse-galaxy.animation.paper-plane-send",
+        "uiverse-galaxy.animation.galaxy-starfield-button",
+        "uiverse-galaxy.animation.split-3d-flip-button",
+        "uiverse-galaxy.animation.reduced-motion-trail-switch",
+        "uiverse-galaxy.animation.plus-minus-3d-switch",
+        "uiverse-galaxy.animation.morph-download-pill",
+        "uiverse-galaxy.animation.conic-border-input",
+        "uiverse-galaxy.animation.goo-emitter-loader",
+        "uiverse-galaxy.animation.isometric-cube-slide",
+        "uiverse-galaxy.animation.flip-book-loader",
+        "uiverse-galaxy.animation.neon-star-mask-loader",
+        "uiverse-galaxy.animation.command-glow-search",
+        "uiverse-galaxy.animation.golden-pass-one-div"
       ],
       "license": "MIT",
       "verification": [

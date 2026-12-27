@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "uiverse-galaxy",
+  "animation_id": "uiverse-galaxy.animation.conic-border-input",
+  "id": "uiverse-galaxy.example.motion-conic-border-input",
+  "name": "@property 旋转锥形流光边框输入框（7627）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "upstream_license": "MIT",
+  "scope": "聚焦输入框或点击激活，观察全仓仅 2 份的 CSS @property --angle 类型化旋转锥形彩虹底边流光与标签下沉动画。",
+  "differences": "独立 Web 重写。独立重写自 Inputs/Akshdeep74644_dry-mouse-37.html（作者 Akshdeep74644，MIT）；补充暗色高对比度与键盘可见焦点。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · @property 旋转锥形流光边框开关",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "Inputs/Akshdeep74644_dry-mouse-37.html",
+      "symbol": "@property",
+      "line": 45,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "6a427941bd772a8413f7a057405ce8245bdb5bc4bb60ef9b1b54f2de38bd5dd8",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/Akshdeep74644_dry-mouse-37.html#L45"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}

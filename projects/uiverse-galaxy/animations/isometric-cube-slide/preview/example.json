@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": "uiverse-galaxy",
+  "animation_id": "uiverse-galaxy.animation.isometric-cube-slide",
+  "id": "uiverse-galaxy.example.motion-isometric-cube-slide",
+  "name": "等轴测 3D 四方块循环滑移魔方（7629）",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "license": "Independent Web study. See project LICENSE-NOTES.md for upstream terms.",
+  "upstream_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "upstream_license": "MIT",
+  "scope": "暂停/调速观察 rotateX(60deg) rotateZ(45deg) 等轴测视角下 4 组 3D 方块以 800 ms 接力循环滑移。",
+  "differences": "独立 Web 重写。独立重写自 loaders/Nawsome_cold-liger-90.html（作者 Nawsome，MIT）；补齐 role=\"status\" 与周期滑杆。 仅演示指定轨道，数据、图形和辅助操作均为本地示意。",
+  "requirements": "本地打开 demo.html，使用现代浏览器。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "runtime_scope": "Chromium 156.0.8078.4 · 等轴测四方块滑移暂停恢复",
+  "visual_runtime_verified": true,
+  "sources": [
+    {
+      "path": "loaders/Nawsome_cold-liger-90.html",
+      "symbol": "boxes",
+      "line": 31,
+      "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "sha256": "35f4265d1b07790652762db91e8a01feaebf84c8b1f342bf6e0869488268ba1d",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/Nawsome_cold-liger-90.html#L31"
+    }
+  ],
+  "runtime_evidence": "preview-validation.json"
+}
