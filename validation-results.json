@@ -1,10 +1,12 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "status": "passed",
   "checks": {
-    "json_files_parsed": 448,
-    "indexed_resources": 591,
+    "json_files_parsed": 482,
+    "indexed_resources": 662,
     "shouzhuo_skill_files": 35,
+    "auto-animate_reviewed_animations": 3,
+    "auto-animate_text_snapshot_files_checked": 168,
     "cherry-studio_reviewed_animations": 10,
     "cherry-studio_text_snapshot_files_checked": 9949,
     "cherry-studio-app_reviewed_animations": 10,
@@ -19,17 +21,21 @@
     "lilt_text_snapshot_files_checked": 126,
     "mihon_reviewed_animations": 10,
     "mihon_text_snapshot_files_checked": 1188,
+    "number-flow_reviewed_animations": 2,
+    "number-flow_text_snapshot_files_checked": 231,
     "smooth-option-switcher_reviewed_animations": 3,
     "smooth-option-switcher_text_snapshot_files_checked": 15,
+    "sonner_reviewed_animations": 2,
+    "sonner_text_snapshot_files_checked": 18,
     "token-monitor_reviewed_animations": 12,
     "token-monitor_text_snapshot_files_checked": 1987,
     "ui-moments_reviewed_animations": 13,
     "ui-moments_text_snapshot_files_checked": 122,
     "uiverse-galaxy_reviewed_animations": 23,
     "uiverse-galaxy_text_snapshot_files_checked": 3803,
-    "source_records_checked": 1887,
-    "unique_cited_source_files": 368,
-    "parameter_evidence_bindings": 392,
+    "source_records_checked": 1923,
+    "unique_cited_source_files": 375,
+    "parameter_evidence_bindings": 409,
     "example_harness": {
       "result": "passed",
       "scope": "scroll controller cancellation, replacement, disposal, missing DOM, moving target and one-frame boundary; loader clock cap, reset, wrap and phase",
@@ -52,25 +58,25 @@
       "example_round_trips": 10
     },
     "numbered_previews": {
-      "projects": 11,
-      "animated_gifs": 124,
+      "projects": 14,
+      "animated_gifs": 131,
       "pages_routes": {
         "mode": "Offline Playwright route fixture for GitHub Pages project subpath",
-        "codes": 192,
+        "codes": 202,
         "interactions": [
           "4615",
           "6613",
           "6612"
         ]
       },
-      "codes": 192,
-      "unique_html_files": 146,
+      "codes": 202,
+      "unique_html_files": 149,
       "dedicated_animation_pages": 79,
       "scope": "local index, paths, aliases, SHA-256 and recorded Chromium interaction checks"
     },
     "html_demos": {
-      "components": 68,
-      "unique_files": 67,
+      "components": 71,
+      "unique_files": 70,
       "browser": "156.0.8078.4",
       "evidence": "verified saved scenario and file hashes"
     }
@@ -3989,6 +3995,176 @@
       "pattern": "DEFAULT_DRAG_THRESHOLD = (4)",
       "spec_pointer": "properties.drag_threshold_px",
       "value": 4
+    },
+    {
+      "project": "sonner",
+      "animation": "stack-unfold",
+      "source_commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "source_path": "src/index.tsx",
+      "line": 37,
+      "pattern": "const GAP = (\\d+)",
+      "spec_pointer": "properties.gap_px",
+      "value": 14
+    },
+    {
+      "project": "sonner",
+      "animation": "stack-unfold",
+      "source_commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "source_path": "src/index.tsx",
+      "line": 22,
+      "pattern": "VISIBLE_TOASTS_AMOUNT = (\\d+)",
+      "spec_pointer": "properties.visible",
+      "value": 3
+    },
+    {
+      "project": "sonner",
+      "animation": "stack-unfold",
+      "source_commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "source_path": "src/styles.css",
+      "line": 89,
+      "pattern": "transition: transform (\\d+)ms, opacity",
+      "spec_pointer": "timing.duration_ms",
+      "value": 400
+    },
+    {
+      "project": "sonner",
+      "animation": "swipe-dismiss",
+      "source_commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "source_path": "src/index.tsx",
+      "line": 40,
+      "pattern": "SWIPE_THRESHOLD = (\\d+)",
+      "spec_pointer": "properties.distance_px",
+      "value": 45
+    },
+    {
+      "project": "sonner",
+      "animation": "swipe-dismiss",
+      "source_commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "source_path": "src/index.tsx",
+      "line": 345,
+      "pattern": "velocity > ([\\d.]+)",
+      "spec_pointer": "properties.velocity_px_ms",
+      "value": 0.11
+    },
+    {
+      "project": "sonner",
+      "animation": "swipe-dismiss",
+      "source_commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "source_path": "src/index.tsx",
+      "line": 43,
+      "pattern": "TIME_BEFORE_UNMOUNT = (\\d+)",
+      "spec_pointer": "properties.unmount_ms",
+      "value": 200
+    },
+    {
+      "project": "sonner",
+      "animation": "swipe-dismiss",
+      "source_commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "source_path": "src/styles.css",
+      "line": 361,
+      "pattern": "animation-duration: (\\d+)ms;",
+      "spec_pointer": "timing.duration_ms",
+      "value": 200
+    },
+    {
+      "project": "number-flow",
+      "animation": "digit-carry",
+      "source_commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+      "source_path": "packages/number-flow/src/lite.ts",
+      "line": 71,
+      "pattern": "duration: (\\d+),",
+      "spec_pointer": "timing.duration_ms",
+      "value": 900
+    },
+    {
+      "project": "number-flow",
+      "animation": "digit-carry",
+      "source_commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+      "source_path": "packages/number-flow/src/lite.ts",
+      "line": 645,
+      "pattern": "max \\?\\? (\\d+)",
+      "spec_pointer": "properties.max_digit",
+      "value": 9
+    },
+    {
+      "project": "number-flow",
+      "animation": "width-reflow",
+      "source_commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+      "source_path": "packages/number-flow/src/lite.ts",
+      "line": 71,
+      "pattern": "duration: (\\d+),",
+      "spec_pointer": "timing.duration_ms.transform",
+      "value": 900
+    },
+    {
+      "project": "number-flow",
+      "animation": "width-reflow",
+      "source_commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+      "source_path": "packages/number-flow/src/lite.ts",
+      "line": 76,
+      "pattern": "opacityTiming: { duration: (\\d+)",
+      "spec_pointer": "timing.duration_ms.opacity",
+      "value": 450
+    },
+    {
+      "project": "auto-animate",
+      "animation": "retain-position",
+      "source_commit": "cdaef5660220f562770f84fec6733a13b97438e8",
+      "source_path": "src/index.ts",
+      "line": 569,
+      "pattern": "duration: (\\d+), easing: \"ease-in-out\"",
+      "spec_pointer": "timing.duration_ms",
+      "value": 250
+    },
+    {
+      "project": "auto-animate",
+      "animation": "delayed-add",
+      "source_commit": "cdaef5660220f562770f84fec6733a13b97438e8",
+      "source_path": "src/index.ts",
+      "line": 569,
+      "pattern": "duration: (\\d+), easing: \"ease-in-out\"",
+      "spec_pointer": "timing.duration_ms",
+      "value": 375
+    },
+    {
+      "project": "auto-animate",
+      "animation": "pinned-remove",
+      "source_commit": "cdaef5660220f562770f84fec6733a13b97438e8",
+      "source_path": "src/index.ts",
+      "line": 569,
+      "pattern": "duration: (\\d+), easing: \"ease-in-out\"",
+      "spec_pointer": "timing.duration_ms",
+      "value": 250
+    },
+    {
+      "project": "auto-animate",
+      "animation": "delayed-add",
+      "source_commit": "cdaef5660220f562770f84fec6733a13b97438e8",
+      "source_path": "src/index.ts",
+      "line": 742,
+      "pattern": "duration \\* ([\\d.]+)",
+      "spec_pointer": "properties.duration_factor",
+      "value": 1.5
+    },
+    {
+      "project": "auto-animate",
+      "animation": "delayed-add",
+      "source_commit": "cdaef5660220f562770f84fec6733a13b97438e8",
+      "source_path": "src/index.ts",
+      "line": 738,
+      "pattern": "offset: ([\\d.]+)",
+      "spec_pointer": "properties.hold_offset",
+      "value": 0.5
+    },
+    {
+      "project": "auto-animate",
+      "animation": "pinned-remove",
+      "source_commit": "cdaef5660220f562770f84fec6733a13b97438e8",
+      "source_path": "src/index.ts",
+      "line": 947,
+      "pattern": "zIndex: \"(\\d+)\"",
+      "spec_pointer": "properties.z_index",
+      "value": 100
     },
     {
       "project": "mihon",

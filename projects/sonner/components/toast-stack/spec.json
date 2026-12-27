@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "id": "sonner.component.toast-stack",
+  "name": "可展开通知栈",
+  "project": "sonner",
+  "purpose": "多条非阻塞反馈",
+  "structure": "Toaster → 列表 → Toast → 内容与操作",
+  "parameters": "默认三层、356px、间隔 14px，4000ms 普通寿命。",
+  "states": "前景可操作，后层收起时隐藏内容。悬停或聚焦展开，按下锁轴。不可关闭时禁用滑走，无选中态。",
+  "api": "position、visibleToasts、gap、duration、swipeDirections。关闭回调 onDismiss，超时 onAutoClose。",
+  "behavior": "按真实内容高度堆叠，删除前冻结偏移，退出后移除。",
+  "migration": "按稳定 ID 保存高度和剩余时间。示例固定三条、无限时长、右下方向，提供键盘替代。",
+  "minimal_usage": "放置 <Toaster position=\"bottom-right\" /> 后调用 toast(\"已保存\")。",
+  "not_applicable": "强制确认、不可丢失的错误详情。",
+  "sources": [
+    {
+      "path": "src/index.tsx",
+      "symbol": "Toaster",
+      "line": 605,
+      "commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "sha256": "a8dc4437e0e41d6e99396e03ad3d6aebb469bb3429ec3962b4b19369b51b67c2",
+      "url": "https://github.com/emilkowalski/sonner/blob/0d32cb4cdab9bba16d373bd2b73450c1ae4a321b/src/index.tsx#L605"
+    },
+    {
+      "path": "src/index.tsx",
+      "symbol": "Toast",
+      "line": 64,
+      "commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "sha256": "a8dc4437e0e41d6e99396e03ad3d6aebb469bb3429ec3962b4b19369b51b67c2",
+      "url": "https://github.com/emilkowalski/sonner/blob/0d32cb4cdab9bba16d373bd2b73450c1ae4a321b/src/index.tsx#L64"
+    },
+    {
+      "path": "src/index.tsx",
+      "symbol": "Toaster defaults",
+      "line": 22,
+      "commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "sha256": "a8dc4437e0e41d6e99396e03ad3d6aebb469bb3429ec3962b4b19369b51b67c2",
+      "url": "https://github.com/emilkowalski/sonner/blob/0d32cb4cdab9bba16d373bd2b73450c1ae4a321b/src/index.tsx#L22"
+    },
+    {
+      "path": "src/index.tsx",
+      "symbol": "Toast.offset",
+      "line": 148,
+      "commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "sha256": "a8dc4437e0e41d6e99396e03ad3d6aebb469bb3429ec3962b4b19369b51b67c2",
+      "url": "https://github.com/emilkowalski/sonner/blob/0d32cb4cdab9bba16d373bd2b73450c1ae4a321b/src/index.tsx#L148"
+    },
+    {
+      "path": "src/styles.css",
+      "symbol": "styled toast",
+      "line": 96,
+      "commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "sha256": "e74ed5263b750b5d144aecf7287ca4b976b27ae88b098f7a1b0b82c24be79bf3",
+      "url": "https://github.com/emilkowalski/sonner/blob/0d32cb4cdab9bba16d373bd2b73450c1ae4a321b/src/styles.css#L96"
+    },
+    {
+      "path": "src/styles.css",
+      "symbol": "collapsed transform",
+      "line": 298,
+      "commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "sha256": "e74ed5263b750b5d144aecf7287ca4b976b27ae88b098f7a1b0b82c24be79bf3",
+      "url": "https://github.com/emilkowalski/sonner/blob/0d32cb4cdab9bba16d373bd2b73450c1ae4a321b/src/styles.css#L298"
+    },
+    {
+      "path": "src/styles.css",
+      "symbol": "light",
+      "line": 468,
+      "commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "sha256": "e74ed5263b750b5d144aecf7287ca4b976b27ae88b098f7a1b0b82c24be79bf3",
+      "url": "https://github.com/emilkowalski/sonner/blob/0d32cb4cdab9bba16d373bd2b73450c1ae4a321b/src/styles.css#L468"
+    },
+    {
+      "path": "src/styles.css",
+      "symbol": "dark",
+      "line": 490,
+      "commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "sha256": "e74ed5263b750b5d144aecf7287ca4b976b27ae88b098f7a1b0b82c24be79bf3",
+      "url": "https://github.com/emilkowalski/sonner/blob/0d32cb4cdab9bba16d373bd2b73450c1ae4a321b/src/styles.css#L490"
+    },
+    {
+      "path": "src/styles.css",
+      "symbol": "reduced",
+      "line": 708,
+      "commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "sha256": "e74ed5263b750b5d144aecf7287ca4b976b27ae88b098f7a1b0b82c24be79bf3",
+      "url": "https://github.com/emilkowalski/sonner/blob/0d32cb4cdab9bba16d373bd2b73450c1ae4a321b/src/styles.css#L708"
+    },
+    {
+      "path": "src/styles.css",
+      "symbol": "mobile",
+      "line": 430,
+      "commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "sha256": "e74ed5263b750b5d144aecf7287ca4b976b27ae88b098f7a1b0b82c24be79bf3",
+      "url": "https://github.com/emilkowalski/sonner/blob/0d32cb4cdab9bba16d373bd2b73450c1ae4a321b/src/styles.css#L430"
+    },
+    {
+      "path": "src/styles.css",
+      "symbol": "icon",
+      "line": 150,
+      "commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "sha256": "e74ed5263b750b5d144aecf7287ca4b976b27ae88b098f7a1b0b82c24be79bf3",
+      "url": "https://github.com/emilkowalski/sonner/blob/0d32cb4cdab9bba16d373bd2b73450c1ae4a321b/src/styles.css#L150"
+    },
+    {
+      "path": "src/index.tsx",
+      "symbol": "hotkey",
+      "line": 610,
+      "commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "sha256": "a8dc4437e0e41d6e99396e03ad3d6aebb469bb3429ec3962b4b19369b51b67c2",
+      "url": "https://github.com/emilkowalski/sonner/blob/0d32cb4cdab9bba16d373bd2b73450c1ae4a321b/src/index.tsx#L610"
+    },
+    {
+      "path": "src/index.tsx",
+      "symbol": "Toast.onPointerUp",
+      "line": 336,
+      "commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "sha256": "a8dc4437e0e41d6e99396e03ad3d6aebb469bb3429ec3962b4b19369b51b67c2",
+      "url": "https://github.com/emilkowalski/sonner/blob/0d32cb4cdab9bba16d373bd2b73450c1ae4a321b/src/index.tsx#L336"
+    },
+    {
+      "path": "src/index.tsx",
+      "symbol": "Toast.onPointerMove",
+      "line": 381,
+      "commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "sha256": "a8dc4437e0e41d6e99396e03ad3d6aebb469bb3429ec3962b4b19369b51b67c2",
+      "url": "https://github.com/emilkowalski/sonner/blob/0d32cb4cdab9bba16d373bd2b73450c1ae4a321b/src/index.tsx#L381"
+    }
+  ],
+  "related_resources": [
+    "sonner.animation.stack-unfold",
+    "sonner.animation.swipe-dismiss",
+    "sonner.example.component-toast-stack"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "React",
+    "TypeScript",
+    "CSS",
+    "Pointer Events"
+  ],
+  "license": "MIT",
+  "code": "1201",
+  "display_name": "可展开通知栈（1201）",
+  "example_paths": [
+    "projects/sonner/components/toast-stack/examples/demo.html"
+  ],
+  "preview_path": "projects/sonner/components/toast-stack/examples/demo.html"
+}

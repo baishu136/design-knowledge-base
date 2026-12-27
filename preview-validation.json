@@ -1,8 +1,8 @@
 {
   "browser": "156.0.8078.4",
   "probe_sha256": "78b0dbc51eb29c67876d9c35e226a3d8f9a0fc9c929206d7ac3c2d2aa8f2bfce",
-  "guide_sha256": "277c677f3cd59fadedb8e3b0ff40fe0f3b0daa3283eac8553763a8587c3ff0a2",
-  "index_sha256": "a030ca9c069da92a95e2fe0eca251b65ead1e191abc2b8b105bfcea29d858328",
+  "guide_sha256": "201c6bebee1aba5a2b1978224884a9a5044292f4c932925b4bcea57845435198",
+  "index_sha256": "5cfac5c61b736174c761d2831857a34138c93ff15168404a7ab4a79dad540f48",
   "scope": "Project and resource links, code lookup, offline page loading. Dedicated motion cases on desktop and 320px reduced initial layout. Shared component interactions recorded separately.",
   "checks": {
     "cherry-studio-app.component.bottom-sheet": {
@@ -110,6 +110,27 @@
       "scope": "5×5 点阵模式切换与暂停",
       "passed": true
     },
+    "sonner.component.toast-stack": {
+      "code": "1201",
+      "path": "projects/sonner/components/toast-stack/examples/demo.html",
+      "sha256": "e3c08c308c44be9aa01aa58abd83ddc52da25467660d69a41ffc4d5d6edcd18d",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "sonner.animation.stack-unfold": {
+      "code": "1701",
+      "path": "projects/sonner/components/toast-stack/examples/demo.html",
+      "sha256": "e3c08c308c44be9aa01aa58abd83ddc52da25467660d69a41ffc4d5d6edcd18d",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "sonner.animation.swipe-dismiss": {
+      "code": "1702",
+      "path": "projects/sonner/components/toast-stack/examples/demo.html",
+      "sha256": "e3c08c308c44be9aa01aa58abd83ddc52da25467660d69a41ffc4d5d6edcd18d",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
     "mihon.component.adaptive-sheet": {
       "code": "2101",
       "path": "projects/mihon/components/adaptive-sheet/examples/demo.html",
@@ -208,6 +229,27 @@
       "scope": "折叠箭头 ±45°、三圆点 67 ms 错峰与旋转图标",
       "passed": true
     },
+    "number-flow.component.number-display": {
+      "code": "2201",
+      "path": "projects/number-flow/components/number-display/examples/demo.html",
+      "sha256": "e7306c12cead21ba569f7dbbfc7ec9370d3624b4b792527940f95f3707db1c98",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "number-flow.animation.digit-carry": {
+      "code": "2701",
+      "path": "projects/number-flow/components/number-display/examples/demo.html",
+      "sha256": "e7306c12cead21ba569f7dbbfc7ec9370d3624b4b792527940f95f3707db1c98",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "number-flow.animation.width-reflow": {
+      "code": "2702",
+      "path": "projects/number-flow/components/number-display/examples/demo.html",
+      "sha256": "e7306c12cead21ba569f7dbbfc7ec9370d3624b4b792527940f95f3707db1c98",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
     "cherry-studio.component.button": {
       "code": "3101",
       "path": "projects/cherry-studio/components/button/examples/demo.html",
@@ -304,6 +346,34 @@
       "path": "projects/cherry-studio/animations/painting-skeleton-reveal/preview/demo.html",
       "sha256": "fb674ebe6ba0437bf098e1d89f9f85dd04f15d1922fe815a2067df06b6c5256d",
       "scope": "256 格采样色块溶解显现实拍图",
+      "passed": true
+    },
+    "auto-animate.component.animated-list": {
+      "code": "3201",
+      "path": "projects/auto-animate/components/animated-list/examples/demo.html",
+      "sha256": "bc2cf36ad5a6a361b173af28a2280ade29a58482bedb53262ea870ff94718db6",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "auto-animate.animation.retain-position": {
+      "code": "3701",
+      "path": "projects/auto-animate/components/animated-list/examples/demo.html",
+      "sha256": "bc2cf36ad5a6a361b173af28a2280ade29a58482bedb53262ea870ff94718db6",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "auto-animate.animation.delayed-add": {
+      "code": "3702",
+      "path": "projects/auto-animate/components/animated-list/examples/demo.html",
+      "sha256": "bc2cf36ad5a6a361b173af28a2280ade29a58482bedb53262ea870ff94718db6",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "auto-animate.animation.pinned-remove": {
+      "code": "3703",
+      "path": "projects/auto-animate/components/animated-list/examples/demo.html",
+      "sha256": "bc2cf36ad5a6a361b173af28a2280ade29a58482bedb53262ea870ff94718db6",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
     "droiddeck.component.card-detail-host": {
@@ -1352,7 +1422,7 @@
   },
   "pages_routes": {
     "mode": "Offline Playwright route fixture for GitHub Pages project subpath",
-    "codes": 192,
+    "codes": 202,
     "interactions": [
       "4615",
       "6613",

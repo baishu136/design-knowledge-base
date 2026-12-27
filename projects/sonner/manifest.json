@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "id": "sonner",
+  "name": "Sonner",
+  "description": "React 通知库，前景卡片保留完整消息，后排露出层数。悬停展开后可以逐条处理。",
+  "repository": "https://github.com/emilkowalski/sonner",
+  "branch": "main",
+  "commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+  "version": "2.0.8",
+  "analysis_date": "2026-12-27",
+  "platforms": [
+    "Web"
+  ],
+  "stack": [
+    "React",
+    "TypeScript",
+    "CSS",
+    "Pointer Events"
+  ],
+  "source_directories": {
+    "ui": [
+      "src/index.tsx"
+    ],
+    "motion": [
+      "src/index.tsx",
+      "src/styles.css"
+    ],
+    "theme": [
+      "src/styles.css"
+    ]
+  },
+  "source_snapshot": "source-repositories/sonner",
+  "license": "MIT",
+  "coverage": {
+    "status": "core-system-and-selected-high-value-resources",
+    "scanned_text_files": 18,
+    "discovery_hits": 175,
+    "components": 1,
+    "animations": 2,
+    "original_app_runtime": false
+  },
+  "design_features": "React 通知库，前景卡片保留完整消息，后排露出层数。悬停展开后可以逐条处理。",
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "not_portable": [
+    "业务状态容器、私有模块路径与平台导航不能整体复制",
+    "第三方组件的未追溯默认动效不能当作项目 Token"
+  ],
+  "backlog": "BACKLOG.md",
+  "version_source": "package.json",
+  "priority_modules": [
+    "src/index.tsx"
+  ],
+  "motion_review": {
+    "date": "2026-12-27",
+    "branch": "main",
+    "commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+    "commit_date": "2026-12-21T15:51:35+01:00",
+    "baseline": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+    "source_snapshot": null,
+    "verified_blobs": 33,
+    "archive_sha256": null
+  }
+}

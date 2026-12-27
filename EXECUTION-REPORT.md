@@ -8,6 +8,7 @@
 
 ## 分析快照与数量
 
+- auto-animate：0.11.0 / `cdaef5660220f562770f84fec6733a13b97438e8`；组件1、动画3、Token记录10、扫描文本源文件168、候选命中140。
 - cherry-studio：2.2.2 / `c3263227592ad14313da2b4153bf88502c466454`；组件4、动画10、Token记录572、扫描文本源文件9949、候选命中1130。
 - cherry-studio-app：0.5.5 / `e6d157d2ea604ef65d38ca14e88ba92de706ad8a`；组件5、动画10、Token记录278、扫描文本源文件3703、候选命中534。
 - cyime：1.16.13 / `d989f28c0360387ee625e99d62989c4d8768835c`；组件6、动画9、Token记录32、扫描文本源文件2808、候选命中1633。
@@ -15,7 +16,9 @@
 - ghost-downloader-3：4.7.1 / `17b7576163af86ffad8d98210b7c6e95df344d3d`；组件6、动画6、Token记录32、扫描文本源文件759、候选命中226。
 - lilt：v0.2.0 / `3dbdc3fa38260fbc0f96e63da114f181bd12f072`；组件16、动画14、Token记录57、扫描文本源文件126、候选命中1413。
 - mihon：0.21.3 / `4823ba69ca65fa707fb89406f3a4c43c9e0053dd`；组件4、动画10、Token记录79、扫描文本源文件1188、候选命中202。
+- number-flow：0.6.2 / `41c1be83b2180b28a4e56c42a8fea37f4cdaad63`；组件1、动画2、Token记录8、扫描文本源文件231、候选命中281。
 - smooth-option-switcher：1.0.0 / `190a9fca0dcaed44767b723cfc2edb179d6dfdc8`；组件2、动画3、Token记录54、扫描文本源文件15、候选命中79。
+- sonner：2.0.8 / `0d32cb4cdab9bba16d373bd2b73450c1ae4a321b`；组件1、动画2、Token记录12、扫描文本源文件18、候选命中175。
 - token-monitor：0.114.0 / `3b2f86ce0143827fde93683bbb5ed8d81727efe7`；组件6、动画12、Token记录32、扫描文本源文件1987、候选命中1727。
 - ui-moments：0.1.0 / `a82d4693aa965034e676f0abf3bd4fcbdac8243c`；组件6、动画13、Token记录36、扫描文本源文件122、候选命中369。
 - uiverse-galaxy：archive-adbd2adde0a2 / `adbd2adde0a299a3956ea288fb444ec01891ca41`；组件6、动画23、Token记录28、扫描文本源文件3803、候选命中14086。
@@ -39,7 +42,7 @@ Token数量包含主题分项与原始CSS声明，不等于独立语义角色数
 
 ## 示例和验证
 
-当前合计 11 个项目、68 个组件、124 组动画、1287 条 Token。共 158 组示例。[组件总览](demos.html)覆盖 68 个组件、67 个 HTML 文件。[两级预览](previews/README.md)合计 192 个独立代号与 146 份演示文件。各动画的触发和复用入口见项目清单。[预览验证记录](preview-validation.json) · [124 组 Web 动图的来源与哈希](previews/recordings.json)。见[浏览器逐项检查](component-validation.json)。浏览器交互验证不改变原生应用运行状态。以下 [Web 独立示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)通过 Chromium 156 的键盘、快速重开、减少动态和窄屏检查。两份上游参考页也实际运行过。上游验证脚本三次运行两次通过，一次在保留年付断言失败。无障碍版仅验证部分键盘与样式行为，未测读屏。
+当前合计 14 个项目、71 个组件、131 组动画、1317 条 Token。共 161 组示例。[组件总览](demos.html)覆盖 71 个组件、70 个 HTML 文件。[两级预览](previews/README.md)合计 202 个独立代号与 149 份演示文件。各动画的触发和复用入口见项目清单。[预览验证记录](preview-validation.json) · [131 组 Web 动图的来源与哈希](previews/recordings.json)。见[浏览器逐项检查](component-validation.json)。浏览器交互验证不改变原生应用运行状态。以下 [Web 独立示例](projects/smooth-option-switcher/animations/primary-glide/examples/README.md)通过 Chromium 156 的键盘、快速重开、减少动态和窄屏检查。两份上游参考页也实际运行过。上游验证脚本三次运行两次通过，一次在保留年付断言失败。无障碍版仅验证部分键盘与样式行为，未测读屏。
 
 10组adapted示例：Mihon2、Mobile3、Desktop2、DroidDeck3。Node验证Desktop scroll-controller（移动目标/取消/替换/卸载/DOM消失/一帧边界）、Mobile loader-clock（delta上限、停用复位、周期wrap）与DroidDeck focus-spring（多模拟步长收敛、保留速度、重定向、scale0、dt上限和临界阻尼近似）。这是数值/生命周期模型运行，不是UI运行。
 

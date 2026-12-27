@@ -23,6 +23,40 @@ async function exercise(page,key){
   };
   const focused=s=>el(s).evaluate(n=>document.activeElement===n);
   switch(key){
+    case 'sonner.component.toast-stack': {
+      const first='#stack article:first-child';
+      assert.equal(await el('#stack .fold').count(),2);
+      await click('#expand');assert.equal(await attr('#expand','aria-expanded'),'true');
+      await press('Escape');assert.equal(await attr('#expand','aria-expanded'),'false');
+      await move(first,-70,0);await wait(425);assert.equal(await el('#stack article').count(),3);
+      await move(first,80,0);await wait(330);assert.equal(await el('#stack article').count(),2);
+      await click('#swipe');await click('#restore');await wait(550);
+      assert.equal(await el('#stack article').count(),3);
+      return '展开、Escape 收起、反向阻尼、右滑删除与中断还原';
+    }
+    case 'number-flow.component.number-display': {
+      await click('#carry');await contains('#status','1,000');
+      assert.equal(await attr('#digits b[data-key="0"]','data-travel'),'1');
+      assert.equal(await el('#digits b').count(),5);
+      await click('#continuous');await click('#jump');await contains('#status','1,100');
+      for(const i of [0,1])assert.equal(await attr('#digits b[data-key="'+i+'"]','data-travel'),'10');
+      await wait(980);await click('#carry');assert.equal(await el('#digits b').count(),3);
+      return '跨千位插入、连续模式低两位整圈、回退移除分组';
+    }
+    case 'auto-animate.component.animated-list': {
+      await click('#sort');await contains('#items .entry:first-child','Nimbus');
+      await click('#add');await contains('#items .entry:first-child','Dusk');
+      const alpha=await page.evaluate(()=>{
+        document.querySelector('#add').click();
+        document.querySelector('#remove').click();
+        return Number(getComputedStyle(document.querySelector('#items [inert]')).opacity);
+      });
+      assert.equal(alpha,0,'a removed, still invisible row must not flash');
+      await click('#remove');await wait(340);assert.equal(await el('#items .entry').count(),3);
+      assert.equal(await el('#items [inert]').count(),0);
+      await click('#remove');await click('#remove');assert(await el('#remove').isDisabled());
+      return '末行置顶、快速插入移除、离场清理和最少一行保护';
+    }
     case 'lilt.component.button':
       await el('#save').focus();await page.keyboard.down('Space');await wait(120);
       await page.keyboard.up('Space');await contains('#status','已取消');

@@ -364,7 +364,8 @@ def enrich(projects):
         assert info['base']==p['commit'] and p['repo'].removesuffix('.git').lower().endswith(info['repo'].lower())
         snapshot=info.get('snapshot')
         root=REVIEW/snapshot if snapshot else p['root']
-        assert text_file(root,'LICENSE')==text_file(p['root'],'LICENSE')
+        license_file=p.get('license_file','LICENSE')
+        assert text_file(root,license_file)==text_file(p['root'],license_file)
         review_date=p.get('analysis_date',DATE) if initial else DATE
         version=dict(date=review_date,branch=info['branch'],commit=info['commit'],commit_date=info['commit_date'],
                      baseline=p['commit'],source_snapshot=root.relative_to(WORK).as_posix() if snapshot else None,

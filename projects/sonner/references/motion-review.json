@@ -1,0 +1,63 @@
+{
+  "project": "sonner",
+  "version": {
+    "date": "2026-12-27",
+    "branch": "main",
+    "commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+    "commit_date": "2026-12-21T15:51:35+01:00",
+    "baseline": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+    "source_snapshot": null,
+    "verified_blobs": 33,
+    "archive_sha256": null
+  },
+  "method": "按默认分支取浅克隆并运行 git fsck --full，固定 33 个 Git blob。未安装依赖或执行上游项目。",
+  "animations": [
+    {
+      "code": "1701",
+      "id": "sonner.animation.stack-unfold",
+      "source_commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "added": false,
+      "files": [
+        {
+          "path": "src/index.tsx",
+          "source_sha256": "a8dc4437e0e41d6e99396e03ad3d6aebb469bb3429ec3962b4b19369b51b67c2",
+          "review_sha256": "a8dc4437e0e41d6e99396e03ad3d6aebb469bb3429ec3962b4b19369b51b67c2",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/emilkowalski/sonner/blob/0d32cb4cdab9bba16d373bd2b73450c1ae4a321b/src/index.tsx"
+        },
+        {
+          "path": "src/styles.css",
+          "source_sha256": "e74ed5263b750b5d144aecf7287ca4b976b27ae88b098f7a1b0b82c24be79bf3",
+          "review_sha256": "e74ed5263b750b5d144aecf7287ca4b976b27ae88b098f7a1b0b82c24be79bf3",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/emilkowalski/sonner/blob/0d32cb4cdab9bba16d373bd2b73450c1ae4a321b/src/styles.css"
+        }
+      ],
+      "review": "露边卡片逐层拉开并显出内容。"
+    },
+    {
+      "code": "1702",
+      "id": "sonner.animation.swipe-dismiss",
+      "source_commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "added": false,
+      "files": [
+        {
+          "path": "src/index.tsx",
+          "source_sha256": "a8dc4437e0e41d6e99396e03ad3d6aebb469bb3429ec3962b4b19369b51b67c2",
+          "review_sha256": "a8dc4437e0e41d6e99396e03ad3d6aebb469bb3429ec3962b4b19369b51b67c2",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/emilkowalski/sonner/blob/0d32cb4cdab9bba16d373bd2b73450c1ae4a321b/src/index.tsx"
+        },
+        {
+          "path": "src/styles.css",
+          "source_sha256": "e74ed5263b750b5d144aecf7287ca4b976b27ae88b098f7a1b0b82c24be79bf3",
+          "review_sha256": "e74ed5263b750b5d144aecf7287ca4b976b27ae88b098f7a1b0b82c24be79bf3",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/emilkowalski/sonner/blob/0d32cb4cdab9bba16d373bd2b73450c1ae4a321b/src/styles.css"
+        }
+      ],
+      "review": "正向跟手，逆向阻尼，释放时快速滑出或回位。"
+    }
+  ],
+  "candidates": []
+}

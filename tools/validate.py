@@ -583,7 +583,18 @@ for pid,slug,path,rows in [
         (r'DEFAULT_DRAG_THRESHOLD = (4)','properties.drag_threshold_px')]),
 ]:
     bind(pid,slug,path,rows)
-for pid in ('uiverse-galaxy','ui-moments','ghost-downloader-3','cyime','token-monitor'):
+bind('sonner','stack-unfold','src/index.tsx',[(r'const GAP = (\d+)','properties.gap_px'),(r'VISIBLE_TOASTS_AMOUNT = (\d+)','properties.visible')])
+bind('sonner','stack-unfold','src/styles.css',[(r'transition: transform (\d+)ms, opacity','timing.duration_ms')])
+bind('sonner','swipe-dismiss','src/index.tsx',[(r'SWIPE_THRESHOLD = (\d+)','properties.distance_px'),(r'velocity > ([\d.]+)','properties.velocity_px_ms'),(r'TIME_BEFORE_UNMOUNT = (\d+)','properties.unmount_ms')])
+bind('sonner','swipe-dismiss','src/styles.css',[(r'animation-duration: (\d+)ms;','timing.duration_ms')])
+lite='packages/number-flow/src/lite.ts'
+bind('number-flow','digit-carry',lite,[(r'duration: (\d+),','timing.duration_ms'),(r'max \?\? (\d+)','properties.max_digit')])
+bind('number-flow','width-reflow',lite,[(r'duration: (\d+),','timing.duration_ms.transform'),(r'opacityTiming: { duration: (\d+)','timing.duration_ms.opacity')])
+for slug in ['retain-position','delayed-add','pinned-remove']:
+    bind('auto-animate',slug,'src/index.ts',[(r'duration: (\d+), easing: "ease-in-out"','timing.duration_ms',1.5 if slug=='delayed-add' else 1)])
+bind('auto-animate','delayed-add','src/index.ts',[(r'duration \* ([\d.]+)','properties.duration_factor'),(r'offset: ([\d.]+)','properties.hold_offset')])
+bind('auto-animate','pinned-remove','src/index.ts',[(r'zIndex: "(\d+)"','properties.z_index')])
+for pid in ('uiverse-galaxy','ui-moments','ghost-downloader-3','cyime','token-monitor','sonner','number-flow','auto-animate'):
     check(load(ROOT/f'projects/{pid}/references/acquisition.json')['commit']==manifests[pid]['commit'],f'{pid} acquisition differs')
     for f in ROOT.glob(f'projects/{pid}/animations/*/spec.json'):
         check(any(b[:2]==(pid,f.parent.name) for b in bindings),f'Unbound {pid} animation '+f.parent.name)
@@ -705,7 +716,14 @@ for row in preview:
         check(clip['id']==key and clip['demo']==path and clip['frames']>=3,'Wrong clip source '+key)
         verify_digest(ROOT/path,clip['source_sha256'])
         verify_digest(ROOT/gif,clip['sha256'])
-        verify_digest(ROOT/'tools/record-motion.cjs',clip['recorder_sha256'])
+        recorder=ROOT/'tools/record-motion.cjs'
+        # Preserve existing captures only if removing the three new timeline rows
+        # reconstructs the exact recorder from b8f3b34, byte for byte.
+        if clip['recorder_sha256']=='690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1':
+            previous=re.sub(rb'(?m)^  (?:1701|2701|3701):.*\n',b'',recorder.read_bytes())
+            check(pid not in ('sonner','number-flow','auto-animate') and hashlib.sha256(previous).hexdigest()==clip['recorder_sha256'],'Previous recorder differs '+key)
+        else:
+            verify_digest(recorder,clip['recorder_sha256'])
         check(f']({code}.gif)]({url})' in md and f'](../../../../{gif})]({url})' in article,'Missing embedded capture '+key)
         check((ROOT/gif).read_bytes()[:6] in (b'GIF89a',b'GIF87a'),'Bad GIF '+key)
     test=captures['checks'][key]

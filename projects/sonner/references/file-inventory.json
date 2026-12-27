@@ -1,0 +1,76 @@
+{
+  "files": [
+    {
+      "path": ".prettierrc.js",
+      "sha256": "d1d19f04adb5afb5e9af123a8e94ac7e0a8659e34c743dd94312eb8446896969"
+    },
+    {
+      "path": "LICENSE.md",
+      "sha256": "ba57686d411b6e8c6e88fb0260967b8528c51f0f4d64156014f0bbb18224cd0f"
+    },
+    {
+      "path": "playwright.config.ts",
+      "sha256": "f1c71009af343a46751c625de518cf54f320300f87fe1b3645dc14eb6daac1ba"
+    },
+    {
+      "path": "README.md",
+      "sha256": "54985b06dd440432f53c481765d2a3240453f1187fbda6c3078f7b3685f7cdeb"
+    },
+    {
+      "path": "src/assets.tsx",
+      "sha256": "24b3cf99e2f2e1ed904196d9e6731a80470d5c7eb90f02d6be373e58306b1d78"
+    },
+    {
+      "path": "src/hooks.tsx",
+      "sha256": "d75ae3e8de68f63193e3946b79de4deb96aeaf2030d5885c8f0f8d0a4622b625"
+    },
+    {
+      "path": "src/index.tsx",
+      "sha256": "a8dc4437e0e41d6e99396e03ad3d6aebb469bb3429ec3962b4b19369b51b67c2"
+    },
+    {
+      "path": "src/state.ts",
+      "sha256": "5c1f87b8f534c9c231268da2288f3c61c415f6d012fe35178edb610507cdccf6"
+    },
+    {
+      "path": "src/styles.css",
+      "sha256": "e74ed5263b750b5d144aecf7287ca4b976b27ae88b098f7a1b0b82c24be79bf3"
+    },
+    {
+      "path": "src/types.ts",
+      "sha256": "1800c4cbc3cdbf1367a9b193d060ff1382ce931485856a3ce186c734123f28d0"
+    },
+    {
+      "path": "test/next.config.js",
+      "sha256": "cde1bd67256012a19a74a7946c2534536fcc42a051ed56de5e54e1bda19c0fa1"
+    },
+    {
+      "path": "test/README.md",
+      "sha256": "68abac0781170ef2cb1a9ad065a98785c49c5bfd5680b88d1340fc4260f28f5f"
+    },
+    {
+      "path": "test/src/app/action.tsx",
+      "sha256": "8bc656cf43ef01f25ffe257798e52f407a6c1445b13f8264868359760f73a8f7"
+    },
+    {
+      "path": "test/src/app/layout.tsx",
+      "sha256": "e332951d5d8dea0e50f86fa853abcd7537cd5942371140db8f7356b9777fa95f"
+    },
+    {
+      "path": "test/src/app/page.tsx",
+      "sha256": "28734430f1036ad084bec1fc42d9cd68e2209d904ffe64884d07d9f39cc7da79"
+    },
+    {
+      "path": "test/src/app/updates/page.tsx",
+      "sha256": "22a6a11798a51d516c266d374c1d657532659b778783f0050916c0d07344d2bf"
+    },
+    {
+      "path": "test/tests/basic.spec.ts",
+      "sha256": "3d3a86486fdfecbabf6823a2afd902d52b3980fc8196348ef0d42a5d07a82916"
+    },
+    {
+      "path": "test/tests/updates.spec.ts",
+      "sha256": "ba159d964cae8e049402e896e388378c902f91f78fc03995040025b755f73e0e"
+    }
+  ]
+}

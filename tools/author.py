@@ -284,6 +284,8 @@ from author_token_monitor import build_project as build_token_monitor
 build_token_monitor()
 from author_expand import expand_base_projects
 expand_base_projects(PROJECTS)
+from author_web import build_web
+build_web()
 from author_review import enrich
 enrich(PROJECTS)
 manifests=[finish_project(p) for p in PROJECTS.values()]

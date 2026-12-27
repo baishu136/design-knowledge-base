@@ -16,6 +16,9 @@ if len(set(CODES.values())) != len(CODES) or any(not re.fullmatch(r'[1-9]\d{3}',
 
 # Only reuse a component when the animation can be triggered there.
 SHARED = {
+    'sonner':dict.fromkeys(['stack-unfold','swipe-dismiss'],'toast-stack'),
+    'number-flow':dict.fromkeys(['digit-carry','width-reflow'],'number-display'),
+    'auto-animate':dict.fromkeys(['retain-position','delayed-add','pinned-remove'],'animated-list'),
     'cherry-studio-app': {'native-bottom-sheet':'bottom-sheet','menu-panel':'menu'},
     'cherry-studio': {'dialog':'dialog','resource-pane':'resource-pane'},
     'mihon': {'adaptive-sheet':'adaptive-sheet','combined-progress':'combined-progress'},
@@ -172,6 +175,16 @@ CONTROL_CATEGORIES = [
 ]
 
 CATEGORY_MAP = {
+    'sonner.component.toast-stack':'提示与通知',
+    'sonner.animation.stack-unfold':'提示与通知',
+    'sonner.animation.swipe-dismiss':'提示与通知',
+    'number-flow.component.number-display':'文本与视觉',
+    'number-flow.animation.digit-carry':'文本与视觉',
+    'number-flow.animation.width-reflow':'文本与视觉',
+    'auto-animate.component.animated-list':'列表与滚动',
+    'auto-animate.animation.retain-position':'列表与滚动',
+    'auto-animate.animation.delayed-add':'列表与滚动',
+    'auto-animate.animation.pinned-remove':'列表与滚动',
     # 1. 按键 (Buttons)
     'cherry-studio-app.component.button': '按键',
     'cherry-studio.component.button': '按键',
@@ -460,6 +473,13 @@ def summarize_timing(spec, kind):
 
 
 HINTS = {
+    'stack-unfold':'悬停通知或按展开，观察不同高度逐层展开。',
+    'swipe-dismiss':'向右或向下拖动首条通知。反向拖动只产生阻力。',
+    'digit-carry':'点进位，再开启连续模式加 100，观察低位整圈滚动。',
+    'width-reflow':'跨过 999 与 1,000，观察千位符与数字区的宽度。',
+    'retain-position':'点击任意行置顶，观察其他行如何让位。',
+    'delayed-add':'点击插入，留意新行显现与旧行让位的先后。',
+    'pinned-remove':'删除一行，观察离场副本和相邻行的移动。',
     'cursor-glide':'按 ↑ ↓ 快速反向，观察反色框的两条边。',
     'cursor-press':'按住 Save 再松开，观察焦点框被压缩。',
     'hold-confirm':'按住 700 ms 或提前松开，比较提交和取消。',

@@ -6,9 +6,9 @@ import json, re
 
 def load(p): return json.loads((ROOT/p).read_text(encoding='utf-8'))
 projects={p.name:load(f'projects/{p.name}/manifest.json') for p in (ROOT/'projects').iterdir() if p.is_dir()}
-RELEASE_DATE='2026-12-26'
+RELEASE_DATE='2026-12-28'
 REVIEW_20261214=['cherry-studio-app','mihon','cherry-studio','droiddeck','smooth-option-switcher','lilt']
-project_order=[k for k in [*REVIEW_20261214,'uiverse-galaxy','ui-moments','ghost-downloader-3','cyime','token-monitor'] if k in projects]
+project_order=[k for k in [*REVIEW_20261214,'uiverse-galaxy','ui-moments','ghost-downloader-3','cyime','token-monitor','sonner','number-flow','auto-animate'] if k in projects]
 project_order.extend(k for k in projects if k not in project_order)
 demo_entries=publish_demos(projects,project_order,dump)
 demo_count=len({e['path'] for e in demo_entries})
@@ -23,6 +23,8 @@ write('README.md',f'''# 多项目设计知识库
 **[在线体验全部组件和动画]({SITE})** · [按项目看动图](previews/README.md) · [下载 ZIP](https://github.com/baishu136/design-knowledge-base/archive/refs/heads/main.zip) · [离线交互预览](previews/index.html) · [数字代号表](previews/codes.json)
 
 **[本轮动画复核与新增演示](shared/comparisons/motion-review-20261214.md)** · [预测返回（2617）]({ONLINE}2617) · [阶梯菜单（4620）]({ONLINE}4620) · [焦点跳跃（6624）]({ONLINE}6624)
+
+**2026-12-28 新增三个 Web 动效库**　[通知展开（1701）]({ONLINE}1701) · [进位滚动（2701）]({ONLINE}2701) · [插入让位（3702）]({ONLINE}3702) · [如何选用](shared/comparisons/web-motion-libraries.md)
 
 **2026-12-26 新增五个项目**：[Uiverse Galaxy 3D 推按（7611）]({ONLINE}7611) · [UI Moments 果冻定向拉伸（8615）]({ONLINE}8615) · [Ghost Downloader 3 亚克力通知栈（9311）]({ONLINE}9311) · [CyIME 键帽 Hermite 压弹微光（9811）]({ONLINE}9811) · [Token Monitor 物理数字滚轮（9911）]({ONLINE}9911)
 
@@ -399,6 +401,11 @@ backlogs={
 'cyime':[('P1','Android 真机与多厂商验证','在 Android 9–15（含 API <33 降级与三星 SemBlurInfo）实测三态键盘切换、AGSL 液态玻璃帧率与多指快速连击不丢字'),('P1','无障碍与隐私核对','实测实时字幕浮窗、语音锁存与 TalkBack / 减少动态（ANIMATOR_DURATION_SCALE=0）下的行为与回退'),('P2','更多视觉与输入模块','继续建档动态背景自适应帧距、蜂窝六边形键盘、实体键盘悬浮候选条与 Visual Lab 主题编辑器'),('P2','商标与模型边界','任何衍生构建严格替换 Xime/CyIME 商标、包名与非商用 CC-BY-NC 模型资产')],
 'token-monitor':[('P1','高阶可视化与引导流程','二期建档 Dashboard 3D 透视活跃度天际线（activitySkyline3d.js）、WebGL 年度粒子回顾（recap/engine.js）与 Onboarding 首次引导 8 组关键帧'),('P1','跨平台材质与帧率实测','在 macOS 26+ Liquid Glass / macOS 15 Vibrancy 与 Windows 11 高 DPI 下实测 Notch 10px 模糊展开、DockBackdrop 1 帧同步及 numeric-glyph-roll blur 合成层成本'),('P2','补充交互与伴生子工程','继续建档热力图 0.32 径向聚光灯、helpPopover、垂直拖拽排序与 trayComposer；分域评估 native/macos WidgetKit、内置插件与 Ink TUI'),('P2','依赖与许可边界复核','独立核查外部下载 tokscale 与 koffi 许可；严禁将官网 site/ 的 React Bits Side Rays（MIT + Commons Clause v1.0）混入桌面 MIT 资产')],
 }
+backlogs.update({
+'sonner':[('P1','多位置队列','对照上游验证跨位置更新、自动关闭暂停与焦点恢复'),('P2','触屏','实机核实滚动仲裁和对角滑动')],
+'number-flow':[('P1','格式化','验证负号、RTL 货币和分数位，比较连续更新的中断行为'),('P2','性能','评估多列并发、字体替换和低端设备合成成本')],
+'auto-animate':[('P1','布局变化','补测嵌套滚动、跨父级移动和 ResizeObserver 引起的尺寸变化'),('P2','清理','实测高频删除后的观察器、绝对定位节点和焦点清理')]
+})
 for pid,items in backlogs.items():
     data=load(f'projects/{pid}/references/animation-discovery.json')
     total=len(data['hits']); production=sum(not h['test_or_fixture'] for h in data['hits'])
@@ -492,6 +499,12 @@ validate.py执行这些Schema所使用关键词的标准库子集校验（type/r
 ''')
 
 write('CHANGELOG.md','''# 变更记录
+
+## 2026-12-28 — 三个 Web 动效库
+
+- 收录 Sonner、Number Flow 与 AutoAnimate，新增 3 个组件、7 组动画、30 个 Token，保留此前编号。
+- 通过三个独立 HTML 研究通知栈、数字位移与列表增删重排。动图录自独立示例，上游运行效果待实测。
+- 新增[选型与迁移对照](shared/comparisons/web-motion-libraries.md)，列出与已有桌面通知、数字滚轮和 FLIP 排序的差异。
 
 ## 2026-12-26 — v0.11 Uiverse 暗黑工作室重做与多引擎交互升维
 

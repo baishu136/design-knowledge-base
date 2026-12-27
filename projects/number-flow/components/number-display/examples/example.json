@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "project": "number-flow",
+  "component_id": "number-flow.component.number-display",
+  "id": "number-flow.example.component-number-display",
+  "name": "分位数字读数 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+  "upstream_repository": "https://github.com/barvian/number-flow",
+  "upstream_license": "MIT",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "packages/number-flow/src/index.ts",
+      "symbol": "NumberFlow",
+      "line": 34,
+      "commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+      "sha256": "155c8c58a0a53b0523d67bffd92257890f9f40e186f0ad0eadbdbcd741a58715",
+      "url": "https://github.com/barvian/number-flow/blob/41c1be83b2180b28a4e56c42a8fea37f4cdaad63/packages/number-flow/src/index.ts#L34"
+    },
+    {
+      "path": "packages/number-flow/src/lite.ts",
+      "symbol": "NumberFlowLite.defaultProps",
+      "line": 70,
+      "commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+      "sha256": "600bf50d8dc8f3172631b60315a732cd52259ace6f7dfcba3afd62d69e22d3a8",
+      "url": "https://github.com/barvian/number-flow/blob/41c1be83b2180b28a4e56c42a8fea37f4cdaad63/packages/number-flow/src/lite.ts#L70"
+    },
+    {
+      "path": "packages/number-flow/src/lite.ts",
+      "symbol": "computedAnimated",
+      "line": 186,
+      "commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+      "sha256": "600bf50d8dc8f3172631b60315a732cd52259ace6f7dfcba3afd62d69e22d3a8",
+      "url": "https://github.com/barvian/number-flow/blob/41c1be83b2180b28a4e56c42a8fea37f4cdaad63/packages/number-flow/src/lite.ts#L186"
+    },
+    {
+      "path": "packages/number-flow/src/lite.ts",
+      "symbol": "Digit",
+      "line": 634,
+      "commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+      "sha256": "600bf50d8dc8f3172631b60315a732cd52259ace6f7dfcba3afd62d69e22d3a8",
+      "url": "https://github.com/barvian/number-flow/blob/41c1be83b2180b28a4e56c42a8fea37f4cdaad63/packages/number-flow/src/lite.ts#L634"
+    },
+    {
+      "path": "packages/number-flow/src/lite.ts",
+      "symbol": "Digit.getDelta",
+      "line": 731,
+      "commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+      "sha256": "600bf50d8dc8f3172631b60315a732cd52259ace6f7dfcba3afd62d69e22d3a8",
+      "url": "https://github.com/barvian/number-flow/blob/41c1be83b2180b28a4e56c42a8fea37f4cdaad63/packages/number-flow/src/lite.ts#L731"
+    },
+    {
+      "path": "packages/number-flow/src/lite.ts",
+      "symbol": "Num.didUpdate",
+      "line": 335,
+      "commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+      "sha256": "600bf50d8dc8f3172631b60315a732cd52259ace6f7dfcba3afd62d69e22d3a8",
+      "url": "https://github.com/barvian/number-flow/blob/41c1be83b2180b28a4e56c42a8fea37f4cdaad63/packages/number-flow/src/lite.ts#L335"
+    },
+    {
+      "path": "packages/number-flow/src/lite.ts",
+      "symbol": "AnimatePresence",
+      "line": 550,
+      "commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+      "sha256": "600bf50d8dc8f3172631b60315a732cd52259ace6f7dfcba3afd62d69e22d3a8",
+      "url": "https://github.com/barvian/number-flow/blob/41c1be83b2180b28a4e56c42a8fea37f4cdaad63/packages/number-flow/src/lite.ts#L550"
+    },
+    {
+      "path": "packages/number-flow/src/plugins/continuous.ts",
+      "symbol": "getDelta",
+      "line": 31,
+      "commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+      "sha256": "246451e7c441a7007b4efa2fce58260d6fcdf07a52f2894f2d3cad82e7d84129",
+      "url": "https://github.com/barvian/number-flow/blob/41c1be83b2180b28a4e56c42a8fea37f4cdaad63/packages/number-flow/src/plugins/continuous.ts#L31"
+    },
+    {
+      "path": "packages/number-flow/src/styles.ts",
+      "symbol": "halfMaskHeight",
+      "line": 72,
+      "commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+      "sha256": "4563a1ca74ad91cd33a714b42ddad3dbd5875bb8fc40d8b3bdaf57b547cba5cd",
+      "url": "https://github.com/barvian/number-flow/blob/41c1be83b2180b28a4e56c42a8fea37f4cdaad63/packages/number-flow/src/styles.ts#L72"
+    },
+    {
+      "path": "packages/number-flow/src/styles.ts",
+      "symbol": "--scale-x",
+      "line": 100,
+      "commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+      "sha256": "4563a1ca74ad91cd33a714b42ddad3dbd5875bb8fc40d8b3bdaf57b547cba5cd",
+      "url": "https://github.com/barvian/number-flow/blob/41c1be83b2180b28a4e56c42a8fea37f4cdaad63/packages/number-flow/src/styles.ts#L100"
+    }
+  ],
+  "scope": "从 999 跨到 1,000，开启连续后加 100，观察相同的低位是否也转了一圈。",
+  "differences": "独立 DOM 列模拟，仅支持非负整数。使用上游 MIT 曲线参数。按位测量替代内外反向缩放，快速重触发从上个目标重建，不含 SSR、货币格式和插件生命周期。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。跨千位插入、连续模式低两位整圈、回退移除分组",
+  "runtime_evidence": "component-validation.json"
+}

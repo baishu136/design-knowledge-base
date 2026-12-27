@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0",
+  "id": "sonner.animation.swipe-dismiss",
+  "name": "方向约束与速度滑走",
+  "project": "sonner",
+  "category": "gesture",
+  "effect": "正向跟手，逆向阻尼，释放时快速滑出或回位。",
+  "applicable": "可撤销的弱提示",
+  "not_applicable": "滑动直接删除业务数据",
+  "trigger": "松手且方向合法，距离 ≥45px 或平均速度 >0.11px/ms",
+  "start_state": {
+    "offset": "松手位移",
+    "alpha": 1
+  },
+  "end_state": {
+    "offset": "沿允许方向再走自身一个宽或高",
+    "alpha": 0
+  },
+  "timing": {
+    "duration_ms": 200,
+    "easing": "ease-out",
+    "delay_ms": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "distance_px": 45,
+    "velocity_px_ms": 0.11,
+    "lock_px": 1,
+    "resistance_divisor": 20,
+    "unmount_ms": 200
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "offset": "松手位移",
+      "alpha": 1
+    },
+    "to": {
+      "offset": "沿允许方向再走自身一个宽或高",
+      "alpha": 0
+    }
+  },
+  "synchronization": "任一轴超过 1px 后按较大分量锁轴。禁用方向的位移 d/(1.5+|d|/20)。计算 |实际位移|/按下至释放毫秒，方向检查优先。成功后关键帧从已有位移开始，透明度同步归零。",
+  "interruption": "未达标时清空位移和锁轴，恢复普通过渡。退出成功触发删除与 onDismiss，延迟卸载。",
+  "gesture": "文本被选中时停止拖动。示例取消指针会复位。",
+  "accessibility": "CSS 在 prefers-reduced-motion 下关闭过渡及动画，保留键盘操作。",
+  "dependencies": [
+    "React",
+    "TypeScript",
+    "CSS",
+    "Pointer Events"
+  ],
+  "sources": [
+    {
+      "path": "src/index.tsx",
+      "symbol": "Toast.onPointerUp",
+      "line": 336,
+      "commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "sha256": "a8dc4437e0e41d6e99396e03ad3d6aebb469bb3429ec3962b4b19369b51b67c2",
+      "url": "https://github.com/emilkowalski/sonner/blob/0d32cb4cdab9bba16d373bd2b73450c1ae4a321b/src/index.tsx#L336"
+    },
+    {
+      "path": "src/index.tsx",
+      "symbol": "Toast.onPointerMove",
+      "line": 381,
+      "commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "sha256": "a8dc4437e0e41d6e99396e03ad3d6aebb469bb3429ec3962b4b19369b51b67c2",
+      "url": "https://github.com/emilkowalski/sonner/blob/0d32cb4cdab9bba16d373bd2b73450c1ae4a321b/src/index.tsx#L381"
+    },
+    {
+      "path": "src/styles.css",
+      "symbol": "swipe-out-right",
+      "line": 394,
+      "commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "sha256": "e74ed5263b750b5d144aecf7287ca4b976b27ae88b098f7a1b0b82c24be79bf3",
+      "url": "https://github.com/emilkowalski/sonner/blob/0d32cb4cdab9bba16d373bd2b73450c1ae4a321b/src/styles.css#L394"
+    },
+    {
+      "path": "src/index.tsx",
+      "symbol": "Toaster defaults",
+      "line": 22,
+      "commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "sha256": "a8dc4437e0e41d6e99396e03ad3d6aebb469bb3429ec3962b4b19369b51b67c2",
+      "url": "https://github.com/emilkowalski/sonner/blob/0d32cb4cdab9bba16d373bd2b73450c1ae4a321b/src/index.tsx#L22"
+    },
+    {
+      "path": "src/styles.css",
+      "symbol": "reduced",
+      "line": 708,
+      "commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "sha256": "e74ed5263b750b5d144aecf7287ca4b976b27ae88b098f7a1b0b82c24be79bf3",
+      "url": "https://github.com/emilkowalski/sonner/blob/0d32cb4cdab9bba16d373bd2b73450c1ae4a321b/src/styles.css#L708"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "拖动期关闭 transition，更新 CSS 变量。避免在每个 move 读取全列表几何。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "1702",
+  "display_name": "方向约束与速度滑走（1702）",
+  "example_paths": [
+    "projects/sonner/components/toast-stack/examples/demo.html"
+  ],
+  "related_resources": [
+    "sonner.component.toast-stack",
+    "sonner.example.component-toast-stack"
+  ],
+  "preview_path": "projects/sonner/components/toast-stack/examples/demo.html"
+}

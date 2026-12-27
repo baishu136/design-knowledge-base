@@ -289,6 +289,64 @@
       "browser": "156.0.8078.4",
       "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
+    "1701": {
+      "id": "sonner.animation.stack-unfold",
+      "code": "1701",
+      "path": "previews/sonner/1701.gif",
+      "demo": "projects/sonner/components/toast-stack/examples/demo.html",
+      "source_sha256": "e3c08c308c44be9aa01aa58abd83ddc52da25467660d69a41ffc4d5d6edcd18d",
+      "sha256": "835f126f2d76f19bf236f27fedf3815a096003d488b98a543eebf39866e9d01a",
+      "width": 340,
+      "height": 245,
+      "frames": 17,
+      "actions": [
+        "#expand",
+        840,
+        "#expand",
+        630
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 185,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "7cbee700f7768d8006a777024d66bffdaed91e00f3171643d15a7aa5797b4320"
+    },
+    "1702": {
+      "id": "sonner.animation.swipe-dismiss",
+      "code": "1702",
+      "path": "previews/sonner/1702.gif",
+      "demo": "projects/sonner/components/toast-stack/examples/demo.html",
+      "source_sha256": "e3c08c308c44be9aa01aa58abd83ddc52da25467660d69a41ffc4d5d6edcd18d",
+      "sha256": "2d1fd60c0836a935fb4330015563c1adf790651f501e0ed739f559c54dfbe233",
+      "width": 340,
+      "height": 245,
+      "frames": 25,
+      "actions": [
+        "#swipe",
+        990,
+        "#restore",
+        540
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 185,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "7cbee700f7768d8006a777024d66bffdaed91e00f3171643d15a7aa5797b4320"
+    },
     "2611": {
       "id": "mihon.animation.adaptive-sheet",
       "code": "2611",
@@ -578,6 +636,65 @@
       "browser": "156.0.8078.4",
       "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
     },
+    "2701": {
+      "id": "number-flow.animation.digit-carry",
+      "code": "2701",
+      "path": "previews/number-flow/2701.gif",
+      "demo": "projects/number-flow/components/number-display/examples/demo.html",
+      "source_sha256": "e7306c12cead21ba569f7dbbfc7ec9370d3624b4b792527940f95f3707db1c98",
+      "sha256": "1ed7e03d7870e828998aa0dcfd6cab83ea2bc57ea55a31dd0a6d7c6ccc19d22a",
+      "width": 340,
+      "height": 245,
+      "frames": 33,
+      "actions": [
+        "#carry",
+        1080,
+        "#continuous",
+        "#jump",
+        1170
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 185,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "7cbee700f7768d8006a777024d66bffdaed91e00f3171643d15a7aa5797b4320"
+    },
+    "2702": {
+      "id": "number-flow.animation.width-reflow",
+      "code": "2702",
+      "path": "previews/number-flow/2702.gif",
+      "demo": "projects/number-flow/components/number-display/examples/demo.html",
+      "source_sha256": "e7306c12cead21ba569f7dbbfc7ec9370d3624b4b792527940f95f3707db1c98",
+      "sha256": "110abaf63e80f30820b1cbf5e7e4b7d25f806cf5156619d689de5c28abaf3687",
+      "width": 340,
+      "height": 245,
+      "frames": 32,
+      "actions": [
+        "#carry",
+        1150,
+        "#carry",
+        1120
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 185,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "7cbee700f7768d8006a777024d66bffdaed91e00f3171643d15a7aa5797b4320"
+    },
     "3611": {
       "id": "cherry-studio.animation.composer-dock",
       "code": "3611",
@@ -858,6 +975,93 @@
       },
       "browser": "156.0.8078.4",
       "recorder_sha256": "690ff4502a747988722ac65b6209035f559fa68fe7402ae6e6bc44bcc18d4be1"
+    },
+    "3701": {
+      "id": "auto-animate.animation.retain-position",
+      "code": "3701",
+      "path": "previews/auto-animate/3701.gif",
+      "demo": "projects/auto-animate/components/animated-list/examples/demo.html",
+      "source_sha256": "bc2cf36ad5a6a361b173af28a2280ade29a58482bedb53262ea870ff94718db6",
+      "sha256": "f82425b7d421d61c4ebca8d6f5902ffe846403e3d29f6a8a62b3808201fd86bd",
+      "width": 340,
+      "height": 245,
+      "frames": 13,
+      "actions": [
+        "#sort",
+        600,
+        "#sort",
+        520
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 185,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "7cbee700f7768d8006a777024d66bffdaed91e00f3171643d15a7aa5797b4320"
+    },
+    "3702": {
+      "id": "auto-animate.animation.delayed-add",
+      "code": "3702",
+      "path": "previews/auto-animate/3702.gif",
+      "demo": "projects/auto-animate/components/animated-list/examples/demo.html",
+      "source_sha256": "bc2cf36ad5a6a361b173af28a2280ade29a58482bedb53262ea870ff94718db6",
+      "sha256": "7996fbd6f2005776dc8816301361aea72f104488a1d1c40ea4e61aa8c11b0fc0",
+      "width": 340,
+      "height": 245,
+      "frames": 19,
+      "actions": [
+        "#add",
+        780,
+        "#add",
+        590
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 185,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "7cbee700f7768d8006a777024d66bffdaed91e00f3171643d15a7aa5797b4320"
+    },
+    "3703": {
+      "id": "auto-animate.animation.pinned-remove",
+      "code": "3703",
+      "path": "previews/auto-animate/3703.gif",
+      "demo": "projects/auto-animate/components/animated-list/examples/demo.html",
+      "source_sha256": "bc2cf36ad5a6a361b173af28a2280ade29a58482bedb53262ea870ff94718db6",
+      "sha256": "086122b767a75d727afa7024e52a2c51159715077783b602e7816adbfc5dfc0a",
+      "width": 340,
+      "height": 245,
+      "frames": 14,
+      "actions": [
+        "#remove",
+        530,
+        "#remove",
+        550
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 185,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "7cbee700f7768d8006a777024d66bffdaed91e00f3171643d15a7aa5797b4320"
     },
     "4611": {
       "id": "droiddeck.animation.button-press",

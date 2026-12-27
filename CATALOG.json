@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_on": "2026-12-26",
+  "generated_on": "2026-12-28",
   "projects": [
     {
       "id": "cherry-studio-app",
@@ -45,9 +45,918 @@
     {
       "id": "token-monitor",
       "manifest_path": "projects/token-monitor/manifest.json"
+    },
+    {
+      "id": "sonner",
+      "manifest_path": "projects/sonner/manifest.json"
+    },
+    {
+      "id": "number-flow",
+      "manifest_path": "projects/number-flow/manifest.json"
+    },
+    {
+      "id": "auto-animate",
+      "manifest_path": "projects/auto-animate/manifest.json"
     }
   ],
   "resources": [
+    {
+      "id": "auto-animate.project",
+      "project": "auto-animate",
+      "resource_type": "project",
+      "name": "auto-animate",
+      "description": "监听父容器及直接子项的布局变化，自动选择移位、新增与删除轨道。适合动态表单和短列表。",
+      "keywords": [
+        "auto",
+        "animate",
+        "project",
+        "project",
+        "auto-animate"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "MutationObserver",
+        "ResizeObserver",
+        "Web Animations API"
+      ],
+      "doc_path": "projects/auto-animate/README.md",
+      "spec_path": "projects/auto-animate/manifest.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/auto-animate/README.md",
+        "projects/auto-animate/manifest.json"
+      ]
+    },
+    {
+      "id": "auto-animate.animation.delayed-add",
+      "project": "auto-animate",
+      "resource_type": "animation",
+      "name": "先让位再显现（3702）",
+      "description": "新行先占位，旧行让开后才浮现。",
+      "keywords": [
+        "先让位再显现",
+        "presence",
+        "auto",
+        "animate",
+        "animation",
+        "delayed",
+        "add",
+        "3702"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "MutationObserver",
+        "ResizeObserver",
+        "Web Animations API"
+      ],
+      "doc_path": "projects/auto-animate/animations/delayed-add/README.md",
+      "spec_path": "projects/auto-animate/animations/delayed-add/spec.json",
+      "example_paths": [
+        "projects/auto-animate/components/animated-list/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "auto-animate.component.animated-list",
+        "auto-animate.example.component-animated-list",
+        "auto-animate.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/auto-animate/animations/delayed-add/implementation.md",
+        "projects/auto-animate/animations/delayed-add/README.md",
+        "projects/auto-animate/animations/delayed-add/source-reference.md",
+        "projects/auto-animate/animations/delayed-add/spec.json",
+        "previews/auto-animate/3702.gif"
+      ],
+      "code": "3702",
+      "preview_path": "projects/auto-animate/components/animated-list/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#3702",
+      "source_commit": "cdaef5660220f562770f84fec6733a13b97438e8",
+      "recording_path": "previews/auto-animate/3702.gif"
+    },
+    {
+      "id": "auto-animate.animation.pinned-remove",
+      "project": "auto-animate",
+      "resource_type": "animation",
+      "name": "原位退出与邻项补位（3703）",
+      "description": "旧内容固定在原位置逐渐消失，后排同时上移。",
+      "keywords": [
+        "原位退出与邻项补位",
+        "presence",
+        "auto",
+        "animate",
+        "animation",
+        "pinned",
+        "remove",
+        "3703"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "MutationObserver",
+        "ResizeObserver",
+        "Web Animations API"
+      ],
+      "doc_path": "projects/auto-animate/animations/pinned-remove/README.md",
+      "spec_path": "projects/auto-animate/animations/pinned-remove/spec.json",
+      "example_paths": [
+        "projects/auto-animate/components/animated-list/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "auto-animate.component.animated-list",
+        "auto-animate.example.component-animated-list",
+        "auto-animate.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/auto-animate/animations/pinned-remove/implementation.md",
+        "projects/auto-animate/animations/pinned-remove/README.md",
+        "projects/auto-animate/animations/pinned-remove/source-reference.md",
+        "projects/auto-animate/animations/pinned-remove/spec.json",
+        "previews/auto-animate/3703.gif"
+      ],
+      "code": "3703",
+      "preview_path": "projects/auto-animate/components/animated-list/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#3703",
+      "source_commit": "cdaef5660220f562770f84fec6733a13b97438e8",
+      "recording_path": "previews/auto-animate/3703.gif"
+    },
+    {
+      "id": "auto-animate.animation.retain-position",
+      "project": "auto-animate",
+      "resource_type": "animation",
+      "name": "重排位移与锚边修正（3701）",
+      "description": "先提交新顺序，再让留存项从旧位置补到新位置。",
+      "keywords": [
+        "重排位移与锚边修正",
+        "layout",
+        "auto",
+        "animate",
+        "animation",
+        "retain",
+        "position",
+        "3701"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "MutationObserver",
+        "ResizeObserver",
+        "Web Animations API"
+      ],
+      "doc_path": "projects/auto-animate/animations/retain-position/README.md",
+      "spec_path": "projects/auto-animate/animations/retain-position/spec.json",
+      "example_paths": [
+        "projects/auto-animate/components/animated-list/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "auto-animate.component.animated-list",
+        "auto-animate.example.component-animated-list",
+        "auto-animate.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/auto-animate/animations/retain-position/implementation.md",
+        "projects/auto-animate/animations/retain-position/README.md",
+        "projects/auto-animate/animations/retain-position/source-reference.md",
+        "projects/auto-animate/animations/retain-position/spec.json",
+        "previews/auto-animate/3701.gif"
+      ],
+      "code": "3701",
+      "preview_path": "projects/auto-animate/components/animated-list/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#3701",
+      "source_commit": "cdaef5660220f562770f84fec6733a13b97438e8",
+      "recording_path": "previews/auto-animate/3701.gif"
+    },
+    {
+      "id": "auto-animate.component.animated-list",
+      "project": "auto-animate",
+      "resource_type": "component",
+      "name": "自动让位列表容器（3201）",
+      "description": "过滤、排序、插入和删除",
+      "keywords": [
+        "自动让位列表容器",
+        "component",
+        "auto",
+        "animate",
+        "component",
+        "animated",
+        "list",
+        "3201"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "MutationObserver",
+        "ResizeObserver",
+        "Web Animations API"
+      ],
+      "doc_path": "projects/auto-animate/components/animated-list/README.md",
+      "spec_path": "projects/auto-animate/components/animated-list/spec.json",
+      "example_paths": [
+        "projects/auto-animate/components/animated-list/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "auto-animate.animation.retain-position",
+        "auto-animate.animation.delayed-add",
+        "auto-animate.animation.pinned-remove",
+        "auto-animate.example.component-animated-list"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/auto-animate/components/animated-list/README.md",
+        "projects/auto-animate/components/animated-list/spec.json"
+      ],
+      "code": "3201",
+      "preview_path": "projects/auto-animate/components/animated-list/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#3201"
+    },
+    {
+      "id": "auto-animate.example.component-animated-list",
+      "project": "auto-animate",
+      "resource_type": "example",
+      "name": "自动让位列表 · HTML 演示",
+      "description": "可置顶、插入或移除一行。观察删掉的行与让位的行如何交错。",
+      "keywords": [
+        "自动让位列表 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "auto-animate.component.animated-list"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "MutationObserver",
+        "ResizeObserver",
+        "Web Animations API"
+      ],
+      "doc_path": "projects/auto-animate/components/animated-list/README.md",
+      "spec_path": "projects/auto-animate/components/animated-list/examples/example.json",
+      "example_paths": [
+        "projects/auto-animate/components/animated-list/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "auto-animate.component.animated-list",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/auto-animate/components/animated-list/README.md",
+        "projects/auto-animate/components/animated-list/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。末行置顶、快速插入移除、离场清理和最少一行保护"
+    },
+    {
+      "id": "auto-animate.design-language.colors",
+      "project": "auto-animate",
+      "resource_type": "design-language",
+      "name": "colors",
+      "description": "auto-animate / design-language / colors",
+      "keywords": [
+        "auto",
+        "animate",
+        "design",
+        "language",
+        "colors",
+        "design-language",
+        "colors"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "MutationObserver",
+        "ResizeObserver",
+        "Web Animations API"
+      ],
+      "doc_path": "projects/auto-animate/design-language/colors.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/auto-animate/design-language/colors.md"
+      ]
+    },
+    {
+      "id": "auto-animate.design-language.icons",
+      "project": "auto-animate",
+      "resource_type": "design-language",
+      "name": "icons",
+      "description": "auto-animate / design-language / icons",
+      "keywords": [
+        "auto",
+        "animate",
+        "design",
+        "language",
+        "icons",
+        "design-language",
+        "icons"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "MutationObserver",
+        "ResizeObserver",
+        "Web Animations API"
+      ],
+      "doc_path": "projects/auto-animate/design-language/icons.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/auto-animate/design-language/icons.md"
+      ]
+    },
+    {
+      "id": "auto-animate.design-language.layout",
+      "project": "auto-animate",
+      "resource_type": "design-language",
+      "name": "layout",
+      "description": "auto-animate / design-language / layout",
+      "keywords": [
+        "auto",
+        "animate",
+        "design",
+        "language",
+        "layout",
+        "design-language",
+        "layout"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "MutationObserver",
+        "ResizeObserver",
+        "Web Animations API"
+      ],
+      "doc_path": "projects/auto-animate/design-language/layout.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/auto-animate/design-language/layout.md"
+      ]
+    },
+    {
+      "id": "auto-animate.design-language.materials",
+      "project": "auto-animate",
+      "resource_type": "design-language",
+      "name": "materials",
+      "description": "auto-animate / design-language / materials",
+      "keywords": [
+        "auto",
+        "animate",
+        "design",
+        "language",
+        "materials",
+        "design-language",
+        "materials"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "MutationObserver",
+        "ResizeObserver",
+        "Web Animations API"
+      ],
+      "doc_path": "projects/auto-animate/design-language/materials.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/auto-animate/design-language/materials.md"
+      ]
+    },
+    {
+      "id": "auto-animate.design-language.overview",
+      "project": "auto-animate",
+      "resource_type": "design-language",
+      "name": "overview",
+      "description": "auto-animate / design-language / overview",
+      "keywords": [
+        "auto",
+        "animate",
+        "design",
+        "language",
+        "overview",
+        "design-language",
+        "overview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "MutationObserver",
+        "ResizeObserver",
+        "Web Animations API"
+      ],
+      "doc_path": "projects/auto-animate/design-language/overview.md",
+      "spec_path": "projects/auto-animate/design-language/tokens.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/auto-animate/design-language/overview.md"
+      ]
+    },
+    {
+      "id": "auto-animate.design-language.spacing",
+      "project": "auto-animate",
+      "resource_type": "design-language",
+      "name": "spacing",
+      "description": "auto-animate / design-language / spacing",
+      "keywords": [
+        "auto",
+        "animate",
+        "design",
+        "language",
+        "spacing",
+        "design-language",
+        "spacing"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "MutationObserver",
+        "ResizeObserver",
+        "Web Animations API"
+      ],
+      "doc_path": "projects/auto-animate/design-language/spacing.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/auto-animate/design-language/spacing.md"
+      ]
+    },
+    {
+      "id": "auto-animate.design-language.typography",
+      "project": "auto-animate",
+      "resource_type": "design-language",
+      "name": "typography",
+      "description": "auto-animate / design-language / typography",
+      "keywords": [
+        "auto",
+        "animate",
+        "design",
+        "language",
+        "typography",
+        "design-language",
+        "typography"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "MutationObserver",
+        "ResizeObserver",
+        "Web Animations API"
+      ],
+      "doc_path": "projects/auto-animate/design-language/typography.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/auto-animate/design-language/typography.md"
+      ]
+    },
+    {
+      "id": "auto-animate.architecture.overview",
+      "project": "auto-animate",
+      "resource_type": "architecture",
+      "name": "overview",
+      "description": "auto-animate / architecture / overview",
+      "keywords": [
+        "auto",
+        "animate",
+        "architecture",
+        "overview",
+        "architecture",
+        "overview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "MutationObserver",
+        "ResizeObserver",
+        "Web Animations API"
+      ],
+      "doc_path": "projects/auto-animate/architecture/overview.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/auto-animate/architecture/overview.md"
+      ]
+    },
+    {
+      "id": "auto-animate.interactions.overview",
+      "project": "auto-animate",
+      "resource_type": "interaction",
+      "name": "overview",
+      "description": "auto-animate / interactions / overview",
+      "keywords": [
+        "auto",
+        "animate",
+        "interactions",
+        "overview",
+        "interaction",
+        "overview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "MutationObserver",
+        "ResizeObserver",
+        "Web Animations API"
+      ],
+      "doc_path": "projects/auto-animate/interactions/overview.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/auto-animate/interactions/overview.md"
+      ]
+    },
+    {
+      "id": "auto-animate.reference.license-notes",
+      "project": "auto-animate",
+      "resource_type": "reference",
+      "name": "LICENSE-NOTES.md",
+      "description": "auto-animate LICENSE-NOTES.md",
+      "keywords": [
+        "auto",
+        "animate",
+        "reference",
+        "license",
+        "notes",
+        "reference",
+        "LICENSE-NOTES.md"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "MutationObserver",
+        "ResizeObserver",
+        "Web Animations API"
+      ],
+      "doc_path": "projects/auto-animate/LICENSE-NOTES.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/auto-animate/LICENSE-NOTES.md"
+      ]
+    },
+    {
+      "id": "auto-animate.reference.backlog",
+      "project": "auto-animate",
+      "resource_type": "reference",
+      "name": "BACKLOG.md",
+      "description": "auto-animate BACKLOG.md",
+      "keywords": [
+        "auto",
+        "animate",
+        "reference",
+        "backlog",
+        "reference",
+        "BACKLOG.md"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "MutationObserver",
+        "ResizeObserver",
+        "Web Animations API"
+      ],
+      "doc_path": "projects/auto-animate/BACKLOG.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/auto-animate/BACKLOG.md"
+      ]
+    },
+    {
+      "id": "auto-animate.reference.motion-review",
+      "project": "auto-animate",
+      "resource_type": "reference",
+      "name": "动画版本复核与演示边界",
+      "description": "auto-animate 对照基线与复核提交，含逐项差异和候选路径",
+      "keywords": [
+        "auto",
+        "animate",
+        "reference",
+        "motion",
+        "review",
+        "reference",
+        "动画版本复核与演示边界"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "MutationObserver",
+        "ResizeObserver",
+        "Web Animations API"
+      ],
+      "doc_path": "projects/auto-animate/references/motion-review.md",
+      "spec_path": "projects/auto-animate/references/motion-review.json",
+      "example_paths": [],
+      "related_resource_ids": [
+        "auto-animate.animation.retain-position",
+        "auto-animate.animation.delayed-add",
+        "auto-animate.animation.pinned-remove"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified",
+        "inferred"
+      ],
+      "documents": [
+        "projects/auto-animate/references/motion-review.md"
+      ]
+    },
+    {
+      "id": "auto-animate.reference.source-map",
+      "project": "auto-animate",
+      "resource_type": "reference",
+      "name": "source-map.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "auto",
+        "animate",
+        "reference",
+        "source",
+        "map",
+        "reference",
+        "source-map.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "MutationObserver",
+        "ResizeObserver",
+        "Web Animations API"
+      ],
+      "doc_path": "projects/auto-animate/references/source-map.json",
+      "spec_path": "projects/auto-animate/references/source-map.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/auto-animate/references/source-map.json"
+      ]
+    },
+    {
+      "id": "auto-animate.reference.animation-discovery",
+      "project": "auto-animate",
+      "resource_type": "reference",
+      "name": "animation-discovery.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "auto",
+        "animate",
+        "reference",
+        "animation",
+        "discovery",
+        "reference",
+        "animation-discovery.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "MutationObserver",
+        "ResizeObserver",
+        "Web Animations API"
+      ],
+      "doc_path": "projects/auto-animate/references/animation-discovery.json",
+      "spec_path": "projects/auto-animate/references/animation-discovery.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "unverified"
+      ],
+      "documents": [
+        "projects/auto-animate/references/animation-discovery.json"
+      ]
+    },
+    {
+      "id": "auto-animate.reference.file-inventory",
+      "project": "auto-animate",
+      "resource_type": "reference",
+      "name": "file-inventory.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "auto",
+        "animate",
+        "reference",
+        "file",
+        "inventory",
+        "reference",
+        "file-inventory.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "MutationObserver",
+        "ResizeObserver",
+        "Web Animations API"
+      ],
+      "doc_path": "projects/auto-animate/references/file-inventory.json",
+      "spec_path": "projects/auto-animate/references/file-inventory.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/auto-animate/references/file-inventory.json"
+      ]
+    },
+    {
+      "id": "auto-animate.reference.acquisition",
+      "project": "auto-animate",
+      "resource_type": "reference",
+      "name": "acquisition.json",
+      "description": "来源获取与许可原文",
+      "keywords": [
+        "auto",
+        "animate",
+        "reference",
+        "acquisition",
+        "reference",
+        "acquisition.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "MutationObserver",
+        "ResizeObserver",
+        "Web Animations API"
+      ],
+      "doc_path": "projects/auto-animate/references/acquisition.json",
+      "spec_path": "projects/auto-animate/references/acquisition.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/auto-animate/references/acquisition.json"
+      ]
+    },
+    {
+      "id": "auto-animate.reference.UPSTREAM-LICENSE",
+      "project": "auto-animate",
+      "resource_type": "reference",
+      "name": "UPSTREAM-LICENSE.txt",
+      "description": "来源获取与许可原文",
+      "keywords": [
+        "auto",
+        "animate",
+        "reference",
+        "UPSTREAM",
+        "LICENSE",
+        "reference",
+        "UPSTREAM-LICENSE.txt"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "MutationObserver",
+        "ResizeObserver",
+        "Web Animations API"
+      ],
+      "doc_path": "projects/auto-animate/references/UPSTREAM-LICENSE.txt",
+      "spec_path": "projects/auto-animate/references/UPSTREAM-LICENSE.txt",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/auto-animate/references/UPSTREAM-LICENSE.txt"
+      ]
+    },
     {
       "id": "cherry-studio.project",
       "project": "cherry-studio",
@@ -14471,6 +15380,849 @@
       ]
     },
     {
+      "id": "number-flow.project",
+      "project": "number-flow",
+      "resource_type": "project",
+      "name": "number-flow",
+      "description": "分位滚动的数字显示组件，分别处理字形、符号和宽度。适合价格与统计读数。",
+      "keywords": [
+        "number",
+        "flow",
+        "project",
+        "project",
+        "number-flow"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "Web Components",
+        "Web Animations API",
+        "Intl.NumberFormat"
+      ],
+      "doc_path": "projects/number-flow/README.md",
+      "spec_path": "projects/number-flow/manifest.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/number-flow/README.md",
+        "projects/number-flow/manifest.json"
+      ]
+    },
+    {
+      "id": "number-flow.animation.digit-carry",
+      "project": "number-flow",
+      "resource_type": "animation",
+      "name": "趋势进位与低位整圈滚动（2701）",
+      "description": "个位从 9 到 0 可只前进一格。启用连续插件时，变化位以下未变的数字也能转一圈。",
+      "keywords": [
+        "趋势进位与低位整圈滚动",
+        "numeric",
+        "number",
+        "flow",
+        "animation",
+        "digit",
+        "carry",
+        "2701"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "Web Components",
+        "Web Animations API",
+        "Intl.NumberFormat"
+      ],
+      "doc_path": "projects/number-flow/animations/digit-carry/README.md",
+      "spec_path": "projects/number-flow/animations/digit-carry/spec.json",
+      "example_paths": [
+        "projects/number-flow/components/number-display/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "number-flow.component.number-display",
+        "number-flow.example.component-number-display",
+        "number-flow.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/number-flow/animations/digit-carry/implementation.md",
+        "projects/number-flow/animations/digit-carry/README.md",
+        "projects/number-flow/animations/digit-carry/source-reference.md",
+        "projects/number-flow/animations/digit-carry/spec.json",
+        "previews/number-flow/2701.gif"
+      ],
+      "code": "2701",
+      "preview_path": "projects/number-flow/components/number-display/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#2701",
+      "source_commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+      "recording_path": "previews/number-flow/2701.gif"
+    },
+    {
+      "id": "number-flow.animation.width-reflow",
+      "project": "number-flow",
+      "resource_type": "animation",
+      "name": "跨千位的宽度补偿与符号交接（2702）",
+      "description": "数值区横向扩展，已有字形保持比例，新增分隔符淡入。",
+      "keywords": [
+        "跨千位的宽度补偿与符号交接",
+        "layout",
+        "number",
+        "flow",
+        "animation",
+        "width",
+        "reflow",
+        "2702"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "Web Components",
+        "Web Animations API",
+        "Intl.NumberFormat"
+      ],
+      "doc_path": "projects/number-flow/animations/width-reflow/README.md",
+      "spec_path": "projects/number-flow/animations/width-reflow/spec.json",
+      "example_paths": [
+        "projects/number-flow/components/number-display/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "number-flow.component.number-display",
+        "number-flow.example.component-number-display",
+        "number-flow.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/number-flow/animations/width-reflow/implementation.md",
+        "projects/number-flow/animations/width-reflow/README.md",
+        "projects/number-flow/animations/width-reflow/source-reference.md",
+        "projects/number-flow/animations/width-reflow/spec.json",
+        "previews/number-flow/2702.gif"
+      ],
+      "code": "2702",
+      "preview_path": "projects/number-flow/components/number-display/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#2702",
+      "source_commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+      "recording_path": "previews/number-flow/2702.gif"
+    },
+    {
+      "id": "number-flow.component.number-display",
+      "project": "number-flow",
+      "resource_type": "component",
+      "name": "分位数字读数（2201）",
+      "description": "金额、余额、累计量",
+      "keywords": [
+        "分位数字读数",
+        "component",
+        "number",
+        "flow",
+        "component",
+        "number",
+        "display",
+        "2201"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "Web Components",
+        "Web Animations API",
+        "Intl.NumberFormat"
+      ],
+      "doc_path": "projects/number-flow/components/number-display/README.md",
+      "spec_path": "projects/number-flow/components/number-display/spec.json",
+      "example_paths": [
+        "projects/number-flow/components/number-display/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "number-flow.animation.digit-carry",
+        "number-flow.animation.width-reflow",
+        "number-flow.example.component-number-display"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/number-flow/components/number-display/README.md",
+        "projects/number-flow/components/number-display/spec.json"
+      ],
+      "code": "2201",
+      "preview_path": "projects/number-flow/components/number-display/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#2201"
+    },
+    {
+      "id": "number-flow.example.component-number-display",
+      "project": "number-flow",
+      "resource_type": "example",
+      "name": "分位数字读数 · HTML 演示",
+      "description": "从 999 跨到 1,000，开启连续后加 100，观察相同的低位是否也转了一圈。",
+      "keywords": [
+        "分位数字读数 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "number-flow.component.number-display"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "Web Components",
+        "Web Animations API",
+        "Intl.NumberFormat"
+      ],
+      "doc_path": "projects/number-flow/components/number-display/README.md",
+      "spec_path": "projects/number-flow/components/number-display/examples/example.json",
+      "example_paths": [
+        "projects/number-flow/components/number-display/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "number-flow.component.number-display",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/number-flow/components/number-display/README.md",
+        "projects/number-flow/components/number-display/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。跨千位插入、连续模式低两位整圈、回退移除分组"
+    },
+    {
+      "id": "number-flow.design-language.colors",
+      "project": "number-flow",
+      "resource_type": "design-language",
+      "name": "colors",
+      "description": "number-flow / design-language / colors",
+      "keywords": [
+        "number",
+        "flow",
+        "design",
+        "language",
+        "colors",
+        "design-language",
+        "colors"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "Web Components",
+        "Web Animations API",
+        "Intl.NumberFormat"
+      ],
+      "doc_path": "projects/number-flow/design-language/colors.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/number-flow/design-language/colors.md"
+      ]
+    },
+    {
+      "id": "number-flow.design-language.icons",
+      "project": "number-flow",
+      "resource_type": "design-language",
+      "name": "icons",
+      "description": "number-flow / design-language / icons",
+      "keywords": [
+        "number",
+        "flow",
+        "design",
+        "language",
+        "icons",
+        "design-language",
+        "icons"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "Web Components",
+        "Web Animations API",
+        "Intl.NumberFormat"
+      ],
+      "doc_path": "projects/number-flow/design-language/icons.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/number-flow/design-language/icons.md"
+      ]
+    },
+    {
+      "id": "number-flow.design-language.layout",
+      "project": "number-flow",
+      "resource_type": "design-language",
+      "name": "layout",
+      "description": "number-flow / design-language / layout",
+      "keywords": [
+        "number",
+        "flow",
+        "design",
+        "language",
+        "layout",
+        "design-language",
+        "layout"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "Web Components",
+        "Web Animations API",
+        "Intl.NumberFormat"
+      ],
+      "doc_path": "projects/number-flow/design-language/layout.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/number-flow/design-language/layout.md"
+      ]
+    },
+    {
+      "id": "number-flow.design-language.materials",
+      "project": "number-flow",
+      "resource_type": "design-language",
+      "name": "materials",
+      "description": "number-flow / design-language / materials",
+      "keywords": [
+        "number",
+        "flow",
+        "design",
+        "language",
+        "materials",
+        "design-language",
+        "materials"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "Web Components",
+        "Web Animations API",
+        "Intl.NumberFormat"
+      ],
+      "doc_path": "projects/number-flow/design-language/materials.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/number-flow/design-language/materials.md"
+      ]
+    },
+    {
+      "id": "number-flow.design-language.overview",
+      "project": "number-flow",
+      "resource_type": "design-language",
+      "name": "overview",
+      "description": "number-flow / design-language / overview",
+      "keywords": [
+        "number",
+        "flow",
+        "design",
+        "language",
+        "overview",
+        "design-language",
+        "overview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "Web Components",
+        "Web Animations API",
+        "Intl.NumberFormat"
+      ],
+      "doc_path": "projects/number-flow/design-language/overview.md",
+      "spec_path": "projects/number-flow/design-language/tokens.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/number-flow/design-language/overview.md"
+      ]
+    },
+    {
+      "id": "number-flow.design-language.spacing",
+      "project": "number-flow",
+      "resource_type": "design-language",
+      "name": "spacing",
+      "description": "number-flow / design-language / spacing",
+      "keywords": [
+        "number",
+        "flow",
+        "design",
+        "language",
+        "spacing",
+        "design-language",
+        "spacing"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "Web Components",
+        "Web Animations API",
+        "Intl.NumberFormat"
+      ],
+      "doc_path": "projects/number-flow/design-language/spacing.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/number-flow/design-language/spacing.md"
+      ]
+    },
+    {
+      "id": "number-flow.design-language.typography",
+      "project": "number-flow",
+      "resource_type": "design-language",
+      "name": "typography",
+      "description": "number-flow / design-language / typography",
+      "keywords": [
+        "number",
+        "flow",
+        "design",
+        "language",
+        "typography",
+        "design-language",
+        "typography"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "Web Components",
+        "Web Animations API",
+        "Intl.NumberFormat"
+      ],
+      "doc_path": "projects/number-flow/design-language/typography.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/number-flow/design-language/typography.md"
+      ]
+    },
+    {
+      "id": "number-flow.architecture.overview",
+      "project": "number-flow",
+      "resource_type": "architecture",
+      "name": "overview",
+      "description": "number-flow / architecture / overview",
+      "keywords": [
+        "number",
+        "flow",
+        "architecture",
+        "overview",
+        "architecture",
+        "overview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "Web Components",
+        "Web Animations API",
+        "Intl.NumberFormat"
+      ],
+      "doc_path": "projects/number-flow/architecture/overview.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/number-flow/architecture/overview.md"
+      ]
+    },
+    {
+      "id": "number-flow.interactions.overview",
+      "project": "number-flow",
+      "resource_type": "interaction",
+      "name": "overview",
+      "description": "number-flow / interactions / overview",
+      "keywords": [
+        "number",
+        "flow",
+        "interactions",
+        "overview",
+        "interaction",
+        "overview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "Web Components",
+        "Web Animations API",
+        "Intl.NumberFormat"
+      ],
+      "doc_path": "projects/number-flow/interactions/overview.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/number-flow/interactions/overview.md"
+      ]
+    },
+    {
+      "id": "number-flow.reference.license-notes",
+      "project": "number-flow",
+      "resource_type": "reference",
+      "name": "LICENSE-NOTES.md",
+      "description": "number-flow LICENSE-NOTES.md",
+      "keywords": [
+        "number",
+        "flow",
+        "reference",
+        "license",
+        "notes",
+        "reference",
+        "LICENSE-NOTES.md"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "Web Components",
+        "Web Animations API",
+        "Intl.NumberFormat"
+      ],
+      "doc_path": "projects/number-flow/LICENSE-NOTES.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/number-flow/LICENSE-NOTES.md"
+      ]
+    },
+    {
+      "id": "number-flow.reference.backlog",
+      "project": "number-flow",
+      "resource_type": "reference",
+      "name": "BACKLOG.md",
+      "description": "number-flow BACKLOG.md",
+      "keywords": [
+        "number",
+        "flow",
+        "reference",
+        "backlog",
+        "reference",
+        "BACKLOG.md"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "Web Components",
+        "Web Animations API",
+        "Intl.NumberFormat"
+      ],
+      "doc_path": "projects/number-flow/BACKLOG.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/number-flow/BACKLOG.md"
+      ]
+    },
+    {
+      "id": "number-flow.reference.motion-review",
+      "project": "number-flow",
+      "resource_type": "reference",
+      "name": "动画版本复核与演示边界",
+      "description": "number-flow 对照基线与复核提交，含逐项差异和候选路径",
+      "keywords": [
+        "number",
+        "flow",
+        "reference",
+        "motion",
+        "review",
+        "reference",
+        "动画版本复核与演示边界"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "Web Components",
+        "Web Animations API",
+        "Intl.NumberFormat"
+      ],
+      "doc_path": "projects/number-flow/references/motion-review.md",
+      "spec_path": "projects/number-flow/references/motion-review.json",
+      "example_paths": [],
+      "related_resource_ids": [
+        "number-flow.animation.digit-carry",
+        "number-flow.animation.width-reflow"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified",
+        "inferred"
+      ],
+      "documents": [
+        "projects/number-flow/references/motion-review.md"
+      ]
+    },
+    {
+      "id": "number-flow.reference.source-map",
+      "project": "number-flow",
+      "resource_type": "reference",
+      "name": "source-map.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "number",
+        "flow",
+        "reference",
+        "source",
+        "map",
+        "reference",
+        "source-map.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "Web Components",
+        "Web Animations API",
+        "Intl.NumberFormat"
+      ],
+      "doc_path": "projects/number-flow/references/source-map.json",
+      "spec_path": "projects/number-flow/references/source-map.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/number-flow/references/source-map.json"
+      ]
+    },
+    {
+      "id": "number-flow.reference.animation-discovery",
+      "project": "number-flow",
+      "resource_type": "reference",
+      "name": "animation-discovery.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "number",
+        "flow",
+        "reference",
+        "animation",
+        "discovery",
+        "reference",
+        "animation-discovery.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "Web Components",
+        "Web Animations API",
+        "Intl.NumberFormat"
+      ],
+      "doc_path": "projects/number-flow/references/animation-discovery.json",
+      "spec_path": "projects/number-flow/references/animation-discovery.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "unverified"
+      ],
+      "documents": [
+        "projects/number-flow/references/animation-discovery.json"
+      ]
+    },
+    {
+      "id": "number-flow.reference.file-inventory",
+      "project": "number-flow",
+      "resource_type": "reference",
+      "name": "file-inventory.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "number",
+        "flow",
+        "reference",
+        "file",
+        "inventory",
+        "reference",
+        "file-inventory.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "Web Components",
+        "Web Animations API",
+        "Intl.NumberFormat"
+      ],
+      "doc_path": "projects/number-flow/references/file-inventory.json",
+      "spec_path": "projects/number-flow/references/file-inventory.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/number-flow/references/file-inventory.json"
+      ]
+    },
+    {
+      "id": "number-flow.reference.acquisition",
+      "project": "number-flow",
+      "resource_type": "reference",
+      "name": "acquisition.json",
+      "description": "来源获取与许可原文",
+      "keywords": [
+        "number",
+        "flow",
+        "reference",
+        "acquisition",
+        "reference",
+        "acquisition.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "Web Components",
+        "Web Animations API",
+        "Intl.NumberFormat"
+      ],
+      "doc_path": "projects/number-flow/references/acquisition.json",
+      "spec_path": "projects/number-flow/references/acquisition.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/number-flow/references/acquisition.json"
+      ]
+    },
+    {
+      "id": "number-flow.reference.UPSTREAM-LICENSE",
+      "project": "number-flow",
+      "resource_type": "reference",
+      "name": "UPSTREAM-LICENSE.txt",
+      "description": "来源获取与许可原文",
+      "keywords": [
+        "number",
+        "flow",
+        "reference",
+        "UPSTREAM",
+        "LICENSE",
+        "reference",
+        "UPSTREAM-LICENSE.txt"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "Web Components",
+        "Web Animations API",
+        "Intl.NumberFormat"
+      ],
+      "doc_path": "projects/number-flow/references/UPSTREAM-LICENSE.txt",
+      "spec_path": "projects/number-flow/references/UPSTREAM-LICENSE.txt",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/number-flow/references/UPSTREAM-LICENSE.txt"
+      ]
+    },
+    {
       "id": "smooth-option-switcher.project",
       "project": "smooth-option-switcher",
       "resource_type": "project",
@@ -15569,6 +17321,828 @@
       ],
       "documents": [
         "projects/smooth-option-switcher/references/UPSTREAM-LICENSE.txt"
+      ]
+    },
+    {
+      "id": "sonner.project",
+      "project": "sonner",
+      "resource_type": "project",
+      "name": "sonner",
+      "description": "React 通知库，前景卡片保留完整消息，后排露出层数。悬停展开后可以逐条处理。",
+      "keywords": [
+        "sonner",
+        "project",
+        "project",
+        "sonner"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/sonner/README.md",
+      "spec_path": "projects/sonner/manifest.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/sonner/README.md",
+        "projects/sonner/manifest.json"
+      ]
+    },
+    {
+      "id": "sonner.animation.stack-unfold",
+      "project": "sonner",
+      "resource_type": "animation",
+      "name": "异高通知堆叠展开（1701）",
+      "description": "露边卡片逐层拉开并显出内容。",
+      "keywords": [
+        "异高通知堆叠展开",
+        "layout",
+        "sonner",
+        "animation",
+        "stack",
+        "unfold",
+        "1701"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/sonner/animations/stack-unfold/README.md",
+      "spec_path": "projects/sonner/animations/stack-unfold/spec.json",
+      "example_paths": [
+        "projects/sonner/components/toast-stack/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "sonner.component.toast-stack",
+        "sonner.example.component-toast-stack",
+        "sonner.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/sonner/animations/stack-unfold/implementation.md",
+        "projects/sonner/animations/stack-unfold/README.md",
+        "projects/sonner/animations/stack-unfold/source-reference.md",
+        "projects/sonner/animations/stack-unfold/spec.json",
+        "previews/sonner/1701.gif"
+      ],
+      "code": "1701",
+      "preview_path": "projects/sonner/components/toast-stack/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#1701",
+      "source_commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "recording_path": "previews/sonner/1701.gif"
+    },
+    {
+      "id": "sonner.animation.swipe-dismiss",
+      "project": "sonner",
+      "resource_type": "animation",
+      "name": "方向约束与速度滑走（1702）",
+      "description": "正向跟手，逆向阻尼，释放时快速滑出或回位。",
+      "keywords": [
+        "方向约束与速度滑走",
+        "gesture",
+        "sonner",
+        "animation",
+        "swipe",
+        "dismiss",
+        "1702"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/sonner/animations/swipe-dismiss/README.md",
+      "spec_path": "projects/sonner/animations/swipe-dismiss/spec.json",
+      "example_paths": [
+        "projects/sonner/components/toast-stack/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "sonner.component.toast-stack",
+        "sonner.example.component-toast-stack",
+        "sonner.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/sonner/animations/swipe-dismiss/implementation.md",
+        "projects/sonner/animations/swipe-dismiss/README.md",
+        "projects/sonner/animations/swipe-dismiss/source-reference.md",
+        "projects/sonner/animations/swipe-dismiss/spec.json",
+        "previews/sonner/1702.gif"
+      ],
+      "code": "1702",
+      "preview_path": "projects/sonner/components/toast-stack/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#1702",
+      "source_commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "recording_path": "previews/sonner/1702.gif"
+    },
+    {
+      "id": "sonner.component.toast-stack",
+      "project": "sonner",
+      "resource_type": "component",
+      "name": "可展开通知栈（1201）",
+      "description": "多条非阻塞反馈",
+      "keywords": [
+        "可展开通知栈",
+        "component",
+        "sonner",
+        "component",
+        "toast",
+        "stack",
+        "1201"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/sonner/components/toast-stack/README.md",
+      "spec_path": "projects/sonner/components/toast-stack/spec.json",
+      "example_paths": [
+        "projects/sonner/components/toast-stack/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "sonner.animation.stack-unfold",
+        "sonner.animation.swipe-dismiss",
+        "sonner.example.component-toast-stack"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/sonner/components/toast-stack/README.md",
+        "projects/sonner/components/toast-stack/spec.json"
+      ],
+      "code": "1201",
+      "preview_path": "projects/sonner/components/toast-stack/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#1201"
+    },
+    {
+      "id": "sonner.example.component-toast-stack",
+      "project": "sonner",
+      "resource_type": "example",
+      "name": "可展开通知栈 · HTML 演示",
+      "description": "悬停或点展开，向右或下方滑走第一条。也可用按钮模拟快速滑动。",
+      "keywords": [
+        "可展开通知栈 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "sonner.component.toast-stack"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/sonner/components/toast-stack/README.md",
+      "spec_path": "projects/sonner/components/toast-stack/examples/example.json",
+      "example_paths": [
+        "projects/sonner/components/toast-stack/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "sonner.component.toast-stack",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/sonner/components/toast-stack/README.md",
+        "projects/sonner/components/toast-stack/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。展开、Escape 收起、反向阻尼、右滑删除与中断还原"
+    },
+    {
+      "id": "sonner.design-language.colors",
+      "project": "sonner",
+      "resource_type": "design-language",
+      "name": "colors",
+      "description": "sonner / design-language / colors",
+      "keywords": [
+        "sonner",
+        "design",
+        "language",
+        "colors",
+        "design-language",
+        "colors"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/sonner/design-language/colors.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/sonner/design-language/colors.md"
+      ]
+    },
+    {
+      "id": "sonner.design-language.icons",
+      "project": "sonner",
+      "resource_type": "design-language",
+      "name": "icons",
+      "description": "sonner / design-language / icons",
+      "keywords": [
+        "sonner",
+        "design",
+        "language",
+        "icons",
+        "design-language",
+        "icons"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/sonner/design-language/icons.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/sonner/design-language/icons.md"
+      ]
+    },
+    {
+      "id": "sonner.design-language.layout",
+      "project": "sonner",
+      "resource_type": "design-language",
+      "name": "layout",
+      "description": "sonner / design-language / layout",
+      "keywords": [
+        "sonner",
+        "design",
+        "language",
+        "layout",
+        "design-language",
+        "layout"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/sonner/design-language/layout.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/sonner/design-language/layout.md"
+      ]
+    },
+    {
+      "id": "sonner.design-language.materials",
+      "project": "sonner",
+      "resource_type": "design-language",
+      "name": "materials",
+      "description": "sonner / design-language / materials",
+      "keywords": [
+        "sonner",
+        "design",
+        "language",
+        "materials",
+        "design-language",
+        "materials"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/sonner/design-language/materials.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/sonner/design-language/materials.md"
+      ]
+    },
+    {
+      "id": "sonner.design-language.overview",
+      "project": "sonner",
+      "resource_type": "design-language",
+      "name": "overview",
+      "description": "sonner / design-language / overview",
+      "keywords": [
+        "sonner",
+        "design",
+        "language",
+        "overview",
+        "design-language",
+        "overview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/sonner/design-language/overview.md",
+      "spec_path": "projects/sonner/design-language/tokens.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/sonner/design-language/overview.md"
+      ]
+    },
+    {
+      "id": "sonner.design-language.spacing",
+      "project": "sonner",
+      "resource_type": "design-language",
+      "name": "spacing",
+      "description": "sonner / design-language / spacing",
+      "keywords": [
+        "sonner",
+        "design",
+        "language",
+        "spacing",
+        "design-language",
+        "spacing"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/sonner/design-language/spacing.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/sonner/design-language/spacing.md"
+      ]
+    },
+    {
+      "id": "sonner.design-language.typography",
+      "project": "sonner",
+      "resource_type": "design-language",
+      "name": "typography",
+      "description": "sonner / design-language / typography",
+      "keywords": [
+        "sonner",
+        "design",
+        "language",
+        "typography",
+        "design-language",
+        "typography"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/sonner/design-language/typography.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/sonner/design-language/typography.md"
+      ]
+    },
+    {
+      "id": "sonner.architecture.overview",
+      "project": "sonner",
+      "resource_type": "architecture",
+      "name": "overview",
+      "description": "sonner / architecture / overview",
+      "keywords": [
+        "sonner",
+        "architecture",
+        "overview",
+        "architecture",
+        "overview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/sonner/architecture/overview.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/sonner/architecture/overview.md"
+      ]
+    },
+    {
+      "id": "sonner.interactions.overview",
+      "project": "sonner",
+      "resource_type": "interaction",
+      "name": "overview",
+      "description": "sonner / interactions / overview",
+      "keywords": [
+        "sonner",
+        "interactions",
+        "overview",
+        "interaction",
+        "overview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/sonner/interactions/overview.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/sonner/interactions/overview.md"
+      ]
+    },
+    {
+      "id": "sonner.reference.license-notes",
+      "project": "sonner",
+      "resource_type": "reference",
+      "name": "LICENSE-NOTES.md",
+      "description": "sonner LICENSE-NOTES.md",
+      "keywords": [
+        "sonner",
+        "reference",
+        "license",
+        "notes",
+        "reference",
+        "LICENSE-NOTES.md"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/sonner/LICENSE-NOTES.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/sonner/LICENSE-NOTES.md"
+      ]
+    },
+    {
+      "id": "sonner.reference.backlog",
+      "project": "sonner",
+      "resource_type": "reference",
+      "name": "BACKLOG.md",
+      "description": "sonner BACKLOG.md",
+      "keywords": [
+        "sonner",
+        "reference",
+        "backlog",
+        "reference",
+        "BACKLOG.md"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/sonner/BACKLOG.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/sonner/BACKLOG.md"
+      ]
+    },
+    {
+      "id": "sonner.reference.motion-review",
+      "project": "sonner",
+      "resource_type": "reference",
+      "name": "动画版本复核与演示边界",
+      "description": "sonner 对照基线与复核提交，含逐项差异和候选路径",
+      "keywords": [
+        "sonner",
+        "reference",
+        "motion",
+        "review",
+        "reference",
+        "动画版本复核与演示边界"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/sonner/references/motion-review.md",
+      "spec_path": "projects/sonner/references/motion-review.json",
+      "example_paths": [],
+      "related_resource_ids": [
+        "sonner.animation.stack-unfold",
+        "sonner.animation.swipe-dismiss"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified",
+        "inferred"
+      ],
+      "documents": [
+        "projects/sonner/references/motion-review.md"
+      ]
+    },
+    {
+      "id": "sonner.reference.source-map",
+      "project": "sonner",
+      "resource_type": "reference",
+      "name": "source-map.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "sonner",
+        "reference",
+        "source",
+        "map",
+        "reference",
+        "source-map.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/sonner/references/source-map.json",
+      "spec_path": "projects/sonner/references/source-map.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/sonner/references/source-map.json"
+      ]
+    },
+    {
+      "id": "sonner.reference.animation-discovery",
+      "project": "sonner",
+      "resource_type": "reference",
+      "name": "animation-discovery.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "sonner",
+        "reference",
+        "animation",
+        "discovery",
+        "reference",
+        "animation-discovery.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/sonner/references/animation-discovery.json",
+      "spec_path": "projects/sonner/references/animation-discovery.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "unverified"
+      ],
+      "documents": [
+        "projects/sonner/references/animation-discovery.json"
+      ]
+    },
+    {
+      "id": "sonner.reference.file-inventory",
+      "project": "sonner",
+      "resource_type": "reference",
+      "name": "file-inventory.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "sonner",
+        "reference",
+        "file",
+        "inventory",
+        "reference",
+        "file-inventory.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/sonner/references/file-inventory.json",
+      "spec_path": "projects/sonner/references/file-inventory.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/sonner/references/file-inventory.json"
+      ]
+    },
+    {
+      "id": "sonner.reference.acquisition",
+      "project": "sonner",
+      "resource_type": "reference",
+      "name": "acquisition.json",
+      "description": "来源获取与许可原文",
+      "keywords": [
+        "sonner",
+        "reference",
+        "acquisition",
+        "reference",
+        "acquisition.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/sonner/references/acquisition.json",
+      "spec_path": "projects/sonner/references/acquisition.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/sonner/references/acquisition.json"
+      ]
+    },
+    {
+      "id": "sonner.reference.UPSTREAM-LICENSE",
+      "project": "sonner",
+      "resource_type": "reference",
+      "name": "UPSTREAM-LICENSE.txt",
+      "description": "来源获取与许可原文",
+      "keywords": [
+        "sonner",
+        "reference",
+        "UPSTREAM",
+        "LICENSE",
+        "reference",
+        "UPSTREAM-LICENSE.txt"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Pointer Events"
+      ],
+      "doc_path": "projects/sonner/references/UPSTREAM-LICENSE.txt",
+      "spec_path": "projects/sonner/references/UPSTREAM-LICENSE.txt",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/sonner/references/UPSTREAM-LICENSE.txt"
       ]
     },
     {
@@ -26442,6 +29016,123 @@
       ]
     },
     {
+      "id": "sonner.reference.previews",
+      "project": "sonner",
+      "resource_type": "guide",
+      "name": "Sonner 预览清单",
+      "description": "按代号定位 HTML 演示和规格",
+      "keywords": [
+        "sonner",
+        "reference",
+        "previews",
+        "guide",
+        "Sonner 预览清单"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Pointer Events"
+      ],
+      "doc_path": "previews/sonner/README.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [
+        "sonner.component.toast-stack",
+        "sonner.animation.stack-unfold",
+        "sonner.animation.swipe-dismiss"
+      ],
+      "license": "MIT",
+      "verification": [
+        "original-reimplementation"
+      ],
+      "documents": [
+        "previews/sonner/README.md"
+      ]
+    },
+    {
+      "id": "number-flow.reference.previews",
+      "project": "number-flow",
+      "resource_type": "guide",
+      "name": "Number Flow 预览清单",
+      "description": "按代号定位 HTML 演示和规格",
+      "keywords": [
+        "number",
+        "flow",
+        "reference",
+        "previews",
+        "guide",
+        "Number Flow 预览清单"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "Web Components",
+        "Web Animations API",
+        "Intl.NumberFormat"
+      ],
+      "doc_path": "previews/number-flow/README.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [
+        "number-flow.component.number-display",
+        "number-flow.animation.digit-carry",
+        "number-flow.animation.width-reflow"
+      ],
+      "license": "MIT",
+      "verification": [
+        "original-reimplementation"
+      ],
+      "documents": [
+        "previews/number-flow/README.md"
+      ]
+    },
+    {
+      "id": "auto-animate.reference.previews",
+      "project": "auto-animate",
+      "resource_type": "guide",
+      "name": "AutoAnimate 预览清单",
+      "description": "按代号定位 HTML 演示和规格",
+      "keywords": [
+        "auto",
+        "animate",
+        "reference",
+        "previews",
+        "guide",
+        "AutoAnimate 预览清单"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "MutationObserver",
+        "ResizeObserver",
+        "Web Animations API"
+      ],
+      "doc_path": "previews/auto-animate/README.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [
+        "auto-animate.component.animated-list",
+        "auto-animate.animation.retain-position",
+        "auto-animate.animation.delayed-add",
+        "auto-animate.animation.pinned-remove"
+      ],
+      "license": "MIT",
+      "verification": [
+        "original-reimplementation"
+      ],
+      "documents": [
+        "previews/auto-animate/README.md"
+      ]
+    },
+    {
       "id": "knowledge-base.preview-guide",
       "project": "shared",
       "resource_type": "guide",
@@ -26475,7 +29166,10 @@
         "ui-moments.reference.previews",
         "ghost-downloader-3.reference.previews",
         "cyime.reference.previews",
-        "token-monitor.reference.previews"
+        "token-monitor.reference.previews",
+        "sonner.reference.previews",
+        "number-flow.reference.previews",
+        "auto-animate.reference.previews"
       ],
       "license": "analysis; see linked upstream licenses",
       "verification": [
@@ -26644,6 +29338,37 @@
       ],
       "documents": [
         "shared/comparisons/projects.md"
+      ]
+    },
+    {
+      "id": "shared.comparisons.web-motion-libraries",
+      "project": "shared",
+      "resource_type": "shared-pattern",
+      "name": "web-motion-libraries",
+      "description": "跨项目分析；参数仍归原项目",
+      "keywords": [
+        "shared",
+        "comparisons",
+        "web",
+        "motion",
+        "libraries",
+        "shared-pattern",
+        "web-motion-libraries"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "original_stack": [],
+      "doc_path": "shared/comparisons/web-motion-libraries.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "analysis; see linked upstream licenses",
+      "verification": [
+        "inferred"
+      ],
+      "documents": [
+        "shared/comparisons/web-motion-libraries.md"
       ]
     },
     {
@@ -27157,7 +29882,10 @@
         "token-monitor.example.component-live-token-rate-card",
         "token-monitor.example.component-macos-notch-panel",
         "token-monitor.example.component-scoped-svg-content-blur",
-        "token-monitor.example.component-top-layer-overlay-scrollbar"
+        "token-monitor.example.component-top-layer-overlay-scrollbar",
+        "sonner.example.component-toast-stack",
+        "number-flow.example.component-number-display",
+        "auto-animate.example.component-animated-list"
       ],
       "license": "analysis; see linked upstream licenses",
       "verification": [

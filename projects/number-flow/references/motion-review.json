@@ -1,0 +1,63 @@
+{
+  "project": "number-flow",
+  "version": {
+    "date": "2026-12-27",
+    "branch": "main",
+    "commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+    "commit_date": "2026-12-26T07:53:28-08:00",
+    "baseline": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+    "source_snapshot": null,
+    "verified_blobs": 418,
+    "archive_sha256": null
+  },
+  "method": "按默认分支取浅克隆并运行 git fsck --full，固定 418 个 Git blob。未安装依赖或执行上游项目。",
+  "animations": [
+    {
+      "code": "2701",
+      "id": "number-flow.animation.digit-carry",
+      "source_commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+      "added": false,
+      "files": [
+        {
+          "path": "packages/number-flow/src/lite.ts",
+          "source_sha256": "600bf50d8dc8f3172631b60315a732cd52259ace6f7dfcba3afd62d69e22d3a8",
+          "review_sha256": "600bf50d8dc8f3172631b60315a732cd52259ace6f7dfcba3afd62d69e22d3a8",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/barvian/number-flow/blob/41c1be83b2180b28a4e56c42a8fea37f4cdaad63/packages/number-flow/src/lite.ts"
+        },
+        {
+          "path": "packages/number-flow/src/plugins/continuous.ts",
+          "source_sha256": "246451e7c441a7007b4efa2fce58260d6fcdf07a52f2894f2d3cad82e7d84129",
+          "review_sha256": "246451e7c441a7007b4efa2fce58260d6fcdf07a52f2894f2d3cad82e7d84129",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/barvian/number-flow/blob/41c1be83b2180b28a4e56c42a8fea37f4cdaad63/packages/number-flow/src/plugins/continuous.ts"
+        }
+      ],
+      "review": "个位从 9 到 0 可只前进一格。启用连续插件时，变化位以下未变的数字也能转一圈。"
+    },
+    {
+      "code": "2702",
+      "id": "number-flow.animation.width-reflow",
+      "source_commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+      "added": false,
+      "files": [
+        {
+          "path": "packages/number-flow/src/lite.ts",
+          "source_sha256": "600bf50d8dc8f3172631b60315a732cd52259ace6f7dfcba3afd62d69e22d3a8",
+          "review_sha256": "600bf50d8dc8f3172631b60315a732cd52259ace6f7dfcba3afd62d69e22d3a8",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/barvian/number-flow/blob/41c1be83b2180b28a4e56c42a8fea37f4cdaad63/packages/number-flow/src/lite.ts"
+        },
+        {
+          "path": "packages/number-flow/src/styles.ts",
+          "source_sha256": "4563a1ca74ad91cd33a714b42ddad3dbd5875bb8fc40d8b3bdaf57b547cba5cd",
+          "review_sha256": "4563a1ca74ad91cd33a714b42ddad3dbd5875bb8fc40d8b3bdaf57b547cba5cd",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/barvian/number-flow/blob/41c1be83b2180b28a4e56c42a8fea37f4cdaad63/packages/number-flow/src/styles.ts"
+        }
+      ],
+      "review": "数值区横向扩展，已有字形保持比例，新增分隔符淡入。"
+    }
+  ],
+  "candidates": []
+}

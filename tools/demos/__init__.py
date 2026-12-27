@@ -10,6 +10,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 STUDIES = {}
 BRANDS = {
+    'sonner':'Sonner','number-flow':'Number Flow','auto-animate':'AutoAnimate',
     'lilt': 'Lilt',
     'cherry-studio-app': 'Cherry Studio Mobile',
     'mihon': 'Mihon',
@@ -43,6 +44,8 @@ register('ui-moments', moments)
 register('ghost-downloader-3', ghost)
 register('cyime', cyime)
 register('token-monitor', token_monitor)
+from .web import install
+install(STUDIES)
 
 
 def render(template, data):

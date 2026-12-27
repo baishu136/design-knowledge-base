@@ -8,6 +8,8 @@
 
 **[本轮动画复核与新增演示](shared/comparisons/motion-review-20261214.md)** · [预测返回（2617）](https://baishu136.github.io/design-knowledge-base/previews/#2617) · [阶梯菜单（4620）](https://baishu136.github.io/design-knowledge-base/previews/#4620) · [焦点跳跃（6624）](https://baishu136.github.io/design-knowledge-base/previews/#6624)
 
+**2026-12-28 新增三个 Web 动效库**　[通知展开（1701）](https://baishu136.github.io/design-knowledge-base/previews/#1701) · [进位滚动（2701）](https://baishu136.github.io/design-knowledge-base/previews/#2701) · [插入让位（3702）](https://baishu136.github.io/design-knowledge-base/previews/#3702) · [如何选用](shared/comparisons/web-motion-libraries.md)
+
 **2026-12-26 新增五个项目**：[Uiverse Galaxy 3D 推按（7611）](https://baishu136.github.io/design-knowledge-base/previews/#7611) · [UI Moments 果冻定向拉伸（8615）](https://baishu136.github.io/design-knowledge-base/previews/#8615) · [Ghost Downloader 3 亚克力通知栈（9311）](https://baishu136.github.io/design-knowledge-base/previews/#9311) · [CyIME 键帽 Hermite 压弹微光（9811）](https://baishu136.github.io/design-knowledge-base/previews/#9811) · [Token Monitor 物理数字滚轮（9911）](https://baishu136.github.io/design-knowledge-base/previews/#9911)
 
 点击下方动图即可在线操作。项目表中的“预览”在 GitHub 内展示动图与操作说明，“在线”进入项目交互目录。可按四位代号搜索，例如 [4615](https://baishu136.github.io/design-knowledge-base/previews/#4615)。
@@ -18,7 +20,7 @@
 
 动图录自本库独立 Web 演示，经过采样和停帧。原生行为以各项目规格和验证范围为准。[录制记录](previews/recordings.json) · [交互测试](component-validation.json)
 
-[逐个体验组件](https://baishu136.github.io/design-knowledge-base/demos.html) · 68 个组件 / 67 个独立 HTML 文件。下载 ZIP 并解压后，双击 previews/index.html 或 [demos.html](demos.html) 即可离线使用。
+[逐个体验组件](https://baishu136.github.io/design-knowledge-base/demos.html) · 71 个组件 / 70 个独立 HTML 文件。下载 ZIP 并解压后，双击 previews/index.html 或 [demos.html](demos.html) 即可离线使用。
 
 1. Agent先读 [CATALOG.json](CATALOG.json)，按平台、关键词和资源类型筛选。
 2. 按 [AGENTS.md](AGENTS.md) 按需读取项目概述、组件或动画规格。
@@ -37,6 +39,9 @@
 | [ghost-downloader-3](projects/ghost-downloader-3/README.md) | [预览](previews/ghost-downloader-3/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#ghost-downloader-3) | 4.7.1 / 17b7576163af | 6 | 6 | 面向多协议高速下载的跨平台 Fluent Design 桌面工作台 |
 | [cyime](projects/cyime/README.md) | [预览](previews/cyime/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#cyime) | 1.16.13 / d989f28c0360 | 6 | 9 | 基于 Rime 引擎的 Android 多形态离线中文输入法 |
 | [token-monitor](projects/token-monitor/README.md) | [预览](previews/token-monitor/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#token-monitor) | 0.114.0 / 3b2f86ce0143 | 6 | 12 | 本地优先多形态 AI Token 与成本监控桌面应用 |
+| [sonner](projects/sonner/README.md) | [预览](previews/sonner/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#sonner) | 2.0.8 / 0d32cb4cdab9 | 1 | 2 | React 通知库，前景卡片保留完整消息，后排露出层数。悬停展开后可以逐条处理。 |
+| [number-flow](projects/number-flow/README.md) | [预览](previews/number-flow/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#number-flow) | 0.6.2 / 41c1be83b218 | 1 | 2 | 分位滚动的数字显示组件，分别处理字形、符号和宽度。适合价格与统计读数。 |
+| [auto-animate](projects/auto-animate/README.md) | [预览](previews/auto-animate/README.md) · [在线](https://baishu136.github.io/design-knowledge-base/previews/#auto-animate) | 0.11.0 / cdaef5660220 | 1 | 3 | 监听父容器及直接子项的布局变化，自动选择移位、新增与删除轨道。适合动态表单和短列表。 |
 
 分析版本列为设计系统基线。补充动画的实际提交见单项规格和各项目的[动画复核](shared/comparisons/motion-review-20261214.md)。
 

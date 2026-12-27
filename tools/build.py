@@ -115,7 +115,7 @@ def scan(p):
 def finish_project(p):
     base=f"projects/{p['id']}"
     p.setdefault('license','Apache-2.0' if p['id']=='mihon' else 'AGPL-3.0')
-    license_text=text_file(p['root'],'LICENSE')
+    license_text=text_file(p['root'],p.get('license_file','LICENSE'))
     write(base+'/references/UPSTREAM-LICENSE.txt',license_text)
     files,hits=scan(p)
     scope=p.get('runtime_scope')
@@ -160,7 +160,7 @@ def finish_project(p):
     links='\n'.join(f"- [{s['display_name']}](animations/{slug}/README.md) · [在线操作]({ONLINE}{s['code']}) · [HTML 演示]({Path(s['preview_path']).relative_to(base).as_posix()})" for slug,s,_ in p['animations'])
     comps='\n'.join(f"- [{s['display_name']}](components/{slug}/README.md) · [在线操作]({ONLINE}{s['code']}) · [HTML 演示]({Path(s['example_paths'][0]).relative_to(base).as_posix()})" for slug,s in p['components'])
     boundary=p.get('boundary','核心资料可检索；原项目未构建、未运行、未录屏。完整候选清单在 references/animation-discovery.json；业务页面、依赖默认值和设备行为仍需后续深化。不要将“源码确认”理解为“运行效果确认”。')
-    write(base+'/README.md',f"# {p['id']}\n\n{p['overview']}\n\n分析版本：{p['version']} / main / `{p['commit']}`。{files} 个文本源文件参与全仓候选扫描；{hits} 条词法命中不等于 {hits} 个动画。\n\n## 阅读导航\n\n[在线体验]({ONLINE}{p['id']}) · [本项目预览清单](../../previews/{p['id']}/README.md) · [全部项目](../../previews/README.md)\n\n1. [设计语言](design-language/overview.md) → [Token](design-language/tokens.json) → [布局](design-language/layout.md)\n2. 按需选组件或动画，然后读取同目录 spec.json。\n3. [架构](architecture/overview.md) · [交互](interactions/overview.md) · [许可证](LICENSE-NOTES.md)\n4. [版本复核与还原边界](references/motion-review.md) · [覆盖范围与待办](BACKLOG.md) · [来源索引](references/source-map.json)\n\n## 组件\n\n{comps}\n\n## 动画\n\n{links}\n\n## 完成边界\n\n{boundary}")
+    write(base+'/README.md',f"# {p['id']}\n\n{p['overview']}\n\n分析版本：{p['version']} / {manifest['branch']} / `{p['commit']}`。{files} 个文本源文件参与全仓候选扫描；{hits} 条词法命中不等于 {hits} 个动画。\n\n## 阅读导航\n\n[在线体验]({ONLINE}{p['id']}) · [本项目预览清单](../../previews/{p['id']}/README.md) · [全部项目](../../previews/README.md)\n\n1. [设计语言](design-language/overview.md) → [Token](design-language/tokens.json) → [布局](design-language/layout.md)\n2. 按需选组件或动画，然后读取同目录 spec.json。\n3. [架构](architecture/overview.md) · [交互](interactions/overview.md) · [许可证](LICENSE-NOTES.md)\n4. [版本复核与还原边界](references/motion-review.md) · [覆盖范围与待办](BACKLOG.md) · [来源索引](references/source-map.json)\n\n## 组件\n\n{comps}\n\n## 动画\n\n{links}\n\n## 完成边界\n\n{boundary}")
     if 'legal' in p:
         legal=p['legal']
     elif p['id']=='mihon':

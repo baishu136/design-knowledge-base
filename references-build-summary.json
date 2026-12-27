@@ -904,5 +904,200 @@
       "verified_blobs": 2439,
       "archive_sha256": "3a1be49996edaa9fcc241ab320ce51d70adfbd6a36b9230dddaa21e5993923c2"
     }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "sonner",
+    "name": "Sonner",
+    "description": "React 通知库，前景卡片保留完整消息，后排露出层数。悬停展开后可以逐条处理。",
+    "repository": "https://github.com/emilkowalski/sonner",
+    "branch": "main",
+    "commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+    "version": "2.0.8",
+    "analysis_date": "2026-12-27",
+    "platforms": [
+      "Web"
+    ],
+    "stack": [
+      "React",
+      "TypeScript",
+      "CSS",
+      "Pointer Events"
+    ],
+    "source_directories": {
+      "ui": [
+        "src/index.tsx"
+      ],
+      "motion": [
+        "src/index.tsx",
+        "src/styles.css"
+      ],
+      "theme": [
+        "src/styles.css"
+      ]
+    },
+    "source_snapshot": "source-repositories/sonner",
+    "license": "MIT",
+    "coverage": {
+      "status": "core-system-and-selected-high-value-resources",
+      "scanned_text_files": 18,
+      "discovery_hits": 175,
+      "components": 1,
+      "animations": 2,
+      "original_app_runtime": false
+    },
+    "design_features": "React 通知库，前景卡片保留完整消息，后排露出层数。悬停展开后可以逐条处理。",
+    "verification": [
+      "source-verified"
+    ],
+    "runtime_verified": false,
+    "not_portable": [
+      "业务状态容器、私有模块路径与平台导航不能整体复制",
+      "第三方组件的未追溯默认动效不能当作项目 Token"
+    ],
+    "backlog": "BACKLOG.md",
+    "version_source": "package.json",
+    "priority_modules": [
+      "src/index.tsx"
+    ],
+    "motion_review": {
+      "date": "2026-12-27",
+      "branch": "main",
+      "commit": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "commit_date": "2026-12-21T15:51:35+01:00",
+      "baseline": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "source_snapshot": null,
+      "verified_blobs": 33,
+      "archive_sha256": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "number-flow",
+    "name": "Number Flow",
+    "description": "分位滚动的数字显示组件，分别处理字形、符号和宽度。适合价格与统计读数。",
+    "repository": "https://github.com/barvian/number-flow",
+    "branch": "main",
+    "commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+    "version": "0.6.2",
+    "analysis_date": "2026-12-27",
+    "platforms": [
+      "Web"
+    ],
+    "stack": [
+      "TypeScript",
+      "Web Components",
+      "Web Animations API",
+      "Intl.NumberFormat"
+    ],
+    "source_directories": {
+      "ui": [
+        "packages/number-flow/src/"
+      ],
+      "motion": [
+        "packages/number-flow/src/lite.ts",
+        "packages/number-flow/src/plugins/"
+      ],
+      "theme": [
+        "packages/number-flow/src/styles.ts"
+      ]
+    },
+    "source_snapshot": "source-repositories/number-flow",
+    "license": "MIT",
+    "coverage": {
+      "status": "core-system-and-selected-high-value-resources",
+      "scanned_text_files": 231,
+      "discovery_hits": 281,
+      "components": 1,
+      "animations": 2,
+      "original_app_runtime": false
+    },
+    "design_features": "分位滚动的数字显示组件，分别处理字形、符号和宽度。适合价格与统计读数。",
+    "verification": [
+      "source-verified"
+    ],
+    "runtime_verified": false,
+    "not_portable": [
+      "业务状态容器、私有模块路径与平台导航不能整体复制",
+      "第三方组件的未追溯默认动效不能当作项目 Token"
+    ],
+    "backlog": "BACKLOG.md",
+    "version_source": "packages/number-flow/package.json",
+    "priority_modules": [
+      "packages/number-flow/src/"
+    ],
+    "motion_review": {
+      "date": "2026-12-27",
+      "branch": "main",
+      "commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+      "commit_date": "2026-12-26T07:53:28-08:00",
+      "baseline": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+      "source_snapshot": null,
+      "verified_blobs": 418,
+      "archive_sha256": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "auto-animate",
+    "name": "AutoAnimate",
+    "description": "监听父容器及直接子项的布局变化，自动选择移位、新增与删除轨道。适合动态表单和短列表。",
+    "repository": "https://github.com/formkit/auto-animate",
+    "branch": "master",
+    "commit": "cdaef5660220f562770f84fec6733a13b97438e8",
+    "version": "0.11.0",
+    "analysis_date": "2026-12-27",
+    "platforms": [
+      "Web"
+    ],
+    "stack": [
+      "TypeScript",
+      "MutationObserver",
+      "ResizeObserver",
+      "Web Animations API"
+    ],
+    "source_directories": {
+      "ui": [
+        "src/index.ts"
+      ],
+      "motion": [
+        "src/index.ts"
+      ],
+      "theme": []
+    },
+    "source_snapshot": "source-repositories/auto-animate",
+    "license": "MIT",
+    "coverage": {
+      "status": "core-system-and-selected-high-value-resources",
+      "scanned_text_files": 168,
+      "discovery_hits": 140,
+      "components": 1,
+      "animations": 3,
+      "original_app_runtime": false
+    },
+    "design_features": "监听父容器及直接子项的布局变化，自动选择移位、新增与删除轨道。适合动态表单和短列表。",
+    "verification": [
+      "source-verified"
+    ],
+    "runtime_verified": false,
+    "not_portable": [
+      "业务状态容器、私有模块路径与平台导航不能整体复制",
+      "第三方组件的未追溯默认动效不能当作项目 Token"
+    ],
+    "backlog": "BACKLOG.md",
+    "version_source": "package.json",
+    "priority_modules": [
+      "src/index.ts"
+    ],
+    "motion_review": {
+      "date": "2026-12-27",
+      "branch": "master",
+      "commit": "cdaef5660220f562770f84fec6733a13b97438e8",
+      "commit_date": "2026-11-24T01:07:22-05:00",
+      "baseline": "cdaef5660220f562770f84fec6733a13b97438e8",
+      "source_snapshot": null,
+      "verified_blobs": 240,
+      "archive_sha256": null
+    }
   }
 ]

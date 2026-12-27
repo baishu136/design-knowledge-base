@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "id": "number-flow",
+  "name": "Number Flow",
+  "description": "分位滚动的数字显示组件，分别处理字形、符号和宽度。适合价格与统计读数。",
+  "repository": "https://github.com/barvian/number-flow",
+  "branch": "main",
+  "commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+  "version": "0.6.2",
+  "analysis_date": "2026-12-27",
+  "platforms": [
+    "Web"
+  ],
+  "stack": [
+    "TypeScript",
+    "Web Components",
+    "Web Animations API",
+    "Intl.NumberFormat"
+  ],
+  "source_directories": {
+    "ui": [
+      "packages/number-flow/src/"
+    ],
+    "motion": [
+      "packages/number-flow/src/lite.ts",
+      "packages/number-flow/src/plugins/"
+    ],
+    "theme": [
+      "packages/number-flow/src/styles.ts"
+    ]
+  },
+  "source_snapshot": "source-repositories/number-flow",
+  "license": "MIT",
+  "coverage": {
+    "status": "core-system-and-selected-high-value-resources",
+    "scanned_text_files": 231,
+    "discovery_hits": 281,
+    "components": 1,
+    "animations": 2,
+    "original_app_runtime": false
+  },
+  "design_features": "分位滚动的数字显示组件，分别处理字形、符号和宽度。适合价格与统计读数。",
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "not_portable": [
+    "业务状态容器、私有模块路径与平台导航不能整体复制",
+    "第三方组件的未追溯默认动效不能当作项目 Token"
+  ],
+  "backlog": "BACKLOG.md",
+  "version_source": "packages/number-flow/package.json",
+  "priority_modules": [
+    "packages/number-flow/src/"
+  ],
+  "motion_review": {
+    "date": "2026-12-27",
+    "branch": "main",
+    "commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+    "commit_date": "2026-12-26T07:53:28-08:00",
+    "baseline": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+    "source_snapshot": null,
+    "verified_blobs": 418,
+    "archive_sha256": null
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "id": "auto-animate",
+  "name": "AutoAnimate",
+  "description": "监听父容器及直接子项的布局变化，自动选择移位、新增与删除轨道。适合动态表单和短列表。",
+  "repository": "https://github.com/formkit/auto-animate",
+  "branch": "master",
+  "commit": "cdaef5660220f562770f84fec6733a13b97438e8",
+  "version": "0.11.0",
+  "analysis_date": "2026-12-27",
+  "platforms": [
+    "Web"
+  ],
+  "stack": [
+    "TypeScript",
+    "MutationObserver",
+    "ResizeObserver",
+    "Web Animations API"
+  ],
+  "source_directories": {
+    "ui": [
+      "src/index.ts"
+    ],
+    "motion": [
+      "src/index.ts"
+    ],
+    "theme": []
+  },
+  "source_snapshot": "source-repositories/auto-animate",
+  "license": "MIT",
+  "coverage": {
+    "status": "core-system-and-selected-high-value-resources",
+    "scanned_text_files": 168,
+    "discovery_hits": 140,
+    "components": 1,
+    "animations": 3,
+    "original_app_runtime": false
+  },
+  "design_features": "监听父容器及直接子项的布局变化，自动选择移位、新增与删除轨道。适合动态表单和短列表。",
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "not_portable": [
+    "业务状态容器、私有模块路径与平台导航不能整体复制",
+    "第三方组件的未追溯默认动效不能当作项目 Token"
+  ],
+  "backlog": "BACKLOG.md",
+  "version_source": "package.json",
+  "priority_modules": [
+    "src/index.ts"
+  ],
+  "motion_review": {
+    "date": "2026-12-27",
+    "branch": "master",
+    "commit": "cdaef5660220f562770f84fec6733a13b97438e8",
+    "commit_date": "2026-11-24T01:07:22-05:00",
+    "baseline": "cdaef5660220f562770f84fec6733a13b97438e8",
+    "source_snapshot": null,
+    "verified_blobs": 240,
+    "archive_sha256": null
+  }
+}

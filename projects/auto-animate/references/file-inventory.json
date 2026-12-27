@@ -1,0 +1,676 @@
+{
+  "files": [
+    {
+      "path": ".dmux-hooks/AGENTS.md",
+      "sha256": "6c647ea253dd0107ac491625613ccbd74fb880342c8a8cb149e5313740a7a588"
+    },
+    {
+      "path": ".dmux-hooks/CLAUDE.md",
+      "sha256": "6c647ea253dd0107ac491625613ccbd74fb880342c8a8cb149e5313740a7a588"
+    },
+    {
+      "path": ".dmux-hooks/README.md",
+      "sha256": "e7ec2860e5b0d10f3a125917ca714daf52487e78ea568d10aea504e49768c272"
+    },
+    {
+      "path": "build/build-nuxt.ts",
+      "sha256": "3b0e20ede5d91f31154b4df1cbda9d8aac7e1e7646314803d9a8563f20dac4a7"
+    },
+    {
+      "path": "build/build.mjs",
+      "sha256": "7b15dd4e224aa11504ccaddda66d6da2a3a9f1cfd8708f2cf2433d8d1e8e1c28"
+    },
+    {
+      "path": "build/bundle.ts",
+      "sha256": "3a6077db34007819578c429cfb1a1fb1e5a58e5f3222c181ca0bfed503b1c39c"
+    },
+    {
+      "path": "build/nuxt-playground/app.vue",
+      "sha256": "6fc4baf85d623ebd415ce7ca949519bd5b66ebd0c78758d7694b3d88c969ec23"
+    },
+    {
+      "path": "build/nuxt-playground/nuxt.config.ts",
+      "sha256": "ae7701397ab8d27f11866dbf694f309de935052f0e4743b73ea4d60b48df01db"
+    },
+    {
+      "path": "docs/assets/fonts.css",
+      "sha256": "16895408523f52e7e20bbe0de297f8640b176f4419a6dadb30b0b7e9ff95a4d8"
+    },
+    {
+      "path": "docs/assets/main.css",
+      "sha256": "3b2c220788ba1ae4e96410a981e2bdb8f3555828063a866e42274862c047503a"
+    },
+    {
+      "path": "docs/assets/prism.css",
+      "sha256": "0ef83d8026fba9ec613d7b9013640cac08d82864c5dd45fd2d1cc71e22ddd7a0"
+    },
+    {
+      "path": "docs/assets/prism.js",
+      "sha256": "e0ed3187bfe81ef51f0b7c3922d9fcec63c2f65fd1cdd295bdde7baeade064fb"
+    },
+    {
+      "path": "docs/assets/variables.css",
+      "sha256": "0f8ef5d9457d22a03f5d3082c0d569431d9ae7df9769f26f7ea8023dcfc5ee65"
+    },
+    {
+      "path": "docs/index.html",
+      "sha256": "a3858fb488a33e8a0bb7ccbc96e11251cb8ca83e0a6fb78a21ab135f39c744fb"
+    },
+    {
+      "path": "docs/src/App.vue",
+      "sha256": "e7d9b729286af282f7f03e597ddf5c2e8456f08e66bf1020774ee89b5a883112"
+    },
+    {
+      "path": "docs/src/components/AsideTip.vue",
+      "sha256": "c83f2e968569ff5d45d8ec946601c1909ebc7a2e4739aeefb5aea2ff441bc045"
+    },
+    {
+      "path": "docs/src/components/CodeExample.vue",
+      "sha256": "0fe1e84443f3d34c3e2f862d30e1cd0223e9024992c497ac7bffe5fe72404e91"
+    },
+    {
+      "path": "docs/src/components/ColorModeToggle.vue",
+      "sha256": "dc8ff8209baa8165e39ae21342e4e3d81986d0186f97b88920dcd6db4fc4279a"
+    },
+    {
+      "path": "docs/src/components/FormKitLogo.vue",
+      "sha256": "d97d5bc0b13cf8badec15e3535ba0774f1f9bab48b30f70cc2e1c576cae2faef"
+    },
+    {
+      "path": "docs/src/components/GitHubLogo.vue",
+      "sha256": "fc4d8db4b56f96fac2d7323062123586ad0158f58eefbff779b0fcab5a9e8389"
+    },
+    {
+      "path": "docs/src/components/HeroTitle.vue",
+      "sha256": "2f150500cb4c01669da82e11512a2b4d6cd1a043aa2a7cda7847dc3e4e36b077"
+    },
+    {
+      "path": "docs/src/components/IconAngular.vue",
+      "sha256": "ddcbbc7ca6d3ea226aa63b7a824099063236f22a025fb09a5cfbeef46366b0ef"
+    },
+    {
+      "path": "docs/src/components/IconArrow.vue",
+      "sha256": "bc36844af74db81f9b5e5a6f0eef088e94b2a3f3527cd3036d7cf71e8f5c5a04"
+    },
+    {
+      "path": "docs/src/components/IconBun.vue",
+      "sha256": "2d66201455aaadf7d94e972431047212cfdfc8f4004ed9b00a0fc63e367a7e4a"
+    },
+    {
+      "path": "docs/src/components/IconDiscord.vue",
+      "sha256": "8f5ff9d0cc48a75056a5e53d6418df2953524502c024fe93bd60ce41a9fa55c4"
+    },
+    {
+      "path": "docs/src/components/IconDown.vue",
+      "sha256": "cd74bf0ddfa3edee173879e41028a78349d630057aa021715f5a34ee74565f11"
+    },
+    {
+      "path": "docs/src/components/IconHTML.vue",
+      "sha256": "951f7581295b2bc445374785f7046a1577ffdfbeb0eb596ba095777ef860e624"
+    },
+    {
+      "path": "docs/src/components/IconJavaScript.vue",
+      "sha256": "4dc744466493315f7ed9fea70a1c5634878838a773fcdddc094b3dfc0986caa1"
+    },
+    {
+      "path": "docs/src/components/IconLightbulb.vue",
+      "sha256": "e59b7c4cc31abf46c233ce2c5d4b5674d698c2d06e996a91bbaa9d0890800373"
+    },
+    {
+      "path": "docs/src/components/IconMarko.vue",
+      "sha256": "63ef6c4777e747e1d1f806addb5d409065f07b788f1652d42d9fcc59e60ffe7b"
+    },
+    {
+      "path": "docs/src/components/IconMoon.vue",
+      "sha256": "9f3d1ff7e24337b58753222a6748473375ad5b748f924e68f3f4fc613a87f219"
+    },
+    {
+      "path": "docs/src/components/IconNPM.vue",
+      "sha256": "60339da15f82a21ee7e58c75d9b9ead47c69082ba1fcbcd21126d38dd7001581"
+    },
+    {
+      "path": "docs/src/components/IconNuxt.vue",
+      "sha256": "3f4bb66d1c54866c626ab4dec2c5e5c2d9c6b0a9688d088d8f516989ceebc168"
+    },
+    {
+      "path": "docs/src/components/IconOutbound.vue",
+      "sha256": "c45040f44fce0a70eca70e7c2de8d8260aebc954685d454ac48ffcca3bb08967"
+    },
+    {
+      "path": "docs/src/components/IconPNPM.vue",
+      "sha256": "b5820d7a8335209266fc40fc0a3e81df0d69d668f2ddcad4cfa318c1edb120b6"
+    },
+    {
+      "path": "docs/src/components/IconPreact.vue",
+      "sha256": "243dba88df9dd2cedf07c838672593a6a54ed03044a98d98952bc96d18722c93"
+    },
+    {
+      "path": "docs/src/components/IconQwik.vue",
+      "sha256": "fea64bfb5a2a05bcc37106ee856c618b13fb1a82b21c8c9203573421e750aeae"
+    },
+    {
+      "path": "docs/src/components/IconReact.vue",
+      "sha256": "958d97491d69ae73e6d30e26e1692b9675aad116cca39cfa8e20182c1ae16db4"
+    },
+    {
+      "path": "docs/src/components/IconRemove.vue",
+      "sha256": "051c1df70e18537d0d2e12a727b66508d83504970b2221991cd99b27e24196b6"
+    },
+    {
+      "path": "docs/src/components/IconSolid.vue",
+      "sha256": "0fe7a826e5bdb776e6b5762d0ea3ef40caad050d3be35c8fd73a23bece3dab4f"
+    },
+    {
+      "path": "docs/src/components/IconSun.vue",
+      "sha256": "647a873cd54e4a426ea6ef20cbfd3d50d47c50a58cc7848ac7b8ed47dbda46c3"
+    },
+    {
+      "path": "docs/src/components/IconSvelte.vue",
+      "sha256": "d8283a9c4439ae20fdf91e968253a8fef9500a82e9269b65b618c38f943a505e"
+    },
+    {
+      "path": "docs/src/components/IconTwitter.vue",
+      "sha256": "8b45dca6f236db00a52321b5562cf5f229d9d3f8aee6c79561dee87e88c87f4a"
+    },
+    {
+      "path": "docs/src/components/IconVue.vue",
+      "sha256": "190f42f67d61d196dde9770b43326b97988924d66e8bd4b3cbf1f52fed54ea9e"
+    },
+    {
+      "path": "docs/src/components/IconYarn.vue",
+      "sha256": "117f5d15e6193f061e6e47c10cb176a80af0664472b8d461d567192142023a2f"
+    },
+    {
+      "path": "docs/src/components/KickstartPromo.vue",
+      "sha256": "113d7266f0ea67465645d4545dd5d4db3a3b54dbc6485098e970444f195485c1"
+    },
+    {
+      "path": "docs/src/components/Navigation.vue",
+      "sha256": "1e286233784b944ec050fafa19e5aed45241ff616e8bffd1c76afb9ca8e16559"
+    },
+    {
+      "path": "docs/src/components/PoliteAd.vue",
+      "sha256": "b21764b3cf6bbd3fc83085bc91b9d59edc3795f2ffa1343334b6e7a4697ed151"
+    },
+    {
+      "path": "docs/src/components/ReducedMotionWarning.vue",
+      "sha256": "fb47b8f97f33d184071bb3f02429581875318333f59fc274b2f785162db898a1"
+    },
+    {
+      "path": "docs/src/components/TempoPromo.vue",
+      "sha256": "94ff4038d15d15f43e48c60c6995c2c5768f73f8abf339433d5a6def69e654e2"
+    },
+    {
+      "path": "docs/src/components/TheFooter.vue",
+      "sha256": "981584a092c6fab083cfea5e2ae902efdab2a04c71a30f74cb5847b18179b402"
+    },
+    {
+      "path": "docs/src/components/TheHeader.vue",
+      "sha256": "a805680433ac6a45ad6ed88ddf9bf6071b72b1e1b05c8832c53759883893a947"
+    },
+    {
+      "path": "docs/src/components/TheLogo.vue",
+      "sha256": "8a2fa4a779a89460ff0a4a538d87d4e797e8d6dc3ad1235c66190159e10633e6"
+    },
+    {
+      "path": "docs/src/examples/accordion/ActualAccordion.vue",
+      "sha256": "1e2f54bb5f55260b2e28f58e0f13c212e99b7a1199e37e1761f091fcf3f2049d"
+    },
+    {
+      "path": "docs/src/examples/angular/ActualAngularApp.vue",
+      "sha256": "fd5629700d7cf9f380d5ea2893fc2e0c1dfc52cc33b04b5cde1ad9885c74080b"
+    },
+    {
+      "path": "docs/src/examples/angular/index.ts",
+      "sha256": "cb4792459e9c610276c96f8f08a347ecb336088f53d90a92a8bfa7ca23edca85"
+    },
+    {
+      "path": "docs/src/examples/basic/basic.ts",
+      "sha256": "97eb77e93f77a20e6bab67e02d1e6ef288efcc386d1a85c8daebe54657a90b18"
+    },
+    {
+      "path": "docs/src/examples/basic/index.ts",
+      "sha256": "84d4edc76a76c4e1224666e6549e174e8cb849abb224573e1cc6434bda9c3e6a"
+    },
+    {
+      "path": "docs/src/examples/boxes/ActualBoxes.vue",
+      "sha256": "eee25036bdef3401f014a75b52467310a6c4e0e313cc0e2202a749a6de7cf747"
+    },
+    {
+      "path": "docs/src/examples/cards/ActualCards.vue",
+      "sha256": "8d2646a378cd95016f92971a93d8755f1ce1892efb848191a692b541758fc74b"
+    },
+    {
+      "path": "docs/src/examples/config/index.ts",
+      "sha256": "c718ddc7f66fb5ac2d1ab8d497571224a4b02d1d66a631fa1af471f7aedee3d8"
+    },
+    {
+      "path": "docs/src/examples/disable/ActualDisable.vue",
+      "sha256": "74a751cb1d152884f4156b0b66d34ed293791e0000832d9134380c2914a8b57c"
+    },
+    {
+      "path": "docs/src/examples/disable/disable.html",
+      "sha256": "a7046ba3cefeb0a4be065ffc3d33842bf2cd4de286c773c014c96d699fc2a0c2"
+    },
+    {
+      "path": "docs/src/examples/disable/disable.jsx",
+      "sha256": "5f1a6667db0728a314f0f46813e423883ef52edffc2dc0ef174c00cd8ef46a0d"
+    },
+    {
+      "path": "docs/src/examples/disable/disable.vue",
+      "sha256": "812940029587ebac1b758d571e5b55071f16f5e6d47873c8f4bf6225db6bc21a"
+    },
+    {
+      "path": "docs/src/examples/disable/index.ts",
+      "sha256": "ce6abc4487cc797b0b044d5bb03afeb744e7a72ebcd92edc8a85f30edcc52485"
+    },
+    {
+      "path": "docs/src/examples/dropdown/ActualDropdown.vue",
+      "sha256": "daa7077ca2fbe28b18cc808e49113e35ed093ed7a748c56cfb5d77c0d40c0352"
+    },
+    {
+      "path": "docs/src/examples/dropdown/dropdown-solid.tsx",
+      "sha256": "eecee477c870919b2a1ce779cd41e64ce3aad079dc06b911b67f97cc94344d5c"
+    },
+    {
+      "path": "docs/src/examples/dropdown/dropdown.html",
+      "sha256": "cd4f5d3c6de48029f304c3a22b5698830ce6ba7ff915c71eac07d39450c34305"
+    },
+    {
+      "path": "docs/src/examples/dropdown/dropdown.jsx",
+      "sha256": "dff49220de906a46ffddac4cb244b3056b85b321f08e4a4e2f4da934a0f73ae8"
+    },
+    {
+      "path": "docs/src/examples/dropdown/dropdown.vue",
+      "sha256": "6103c66bf0af2dc7d64257ed45ab04962034e998c3af22630c02df16725102d8"
+    },
+    {
+      "path": "docs/src/examples/dropdown/index.ts",
+      "sha256": "ea0af892e01e3029b806d71f48da8b5352a3622a299862aaa811ef0e869158fe"
+    },
+    {
+      "path": "docs/src/examples/first-demo/ActualDemo.vue",
+      "sha256": "7f15c2683d07e413406a5321fcc52cf0b14ab6ab53efc60399134830ec95dee2"
+    },
+    {
+      "path": "docs/src/examples/first-demo/Arrow.vue",
+      "sha256": "5956aadc50cb7a1f5c764fe4f8da86c7978654832216fd3293de25a165cfc219"
+    },
+    {
+      "path": "docs/src/examples/first-demo/Close.vue",
+      "sha256": "364e227f2328dc18aa9727962dd1a6a9bcbe4b0c1bc10cd3a082013e4d1fb125"
+    },
+    {
+      "path": "docs/src/examples/first-demo/FrameworkList.vue",
+      "sha256": "33876741ce70eaa393cd48e050cfb490c29d5c8cb9d6c087e4e2ea95f1dd3668"
+    },
+    {
+      "path": "docs/src/examples/formkit/ActualFormKit.vue",
+      "sha256": "8358f528afb54d76a63deacb9b16b8c3d24e653716b1947a20cc937edf0c3734"
+    },
+    {
+      "path": "docs/src/examples/installation/index.ts",
+      "sha256": "91220fdd2911feda73afeb64501acc3b61c6c68002c597d82f3b7b52dd3b00f2"
+    },
+    {
+      "path": "docs/src/examples/intro/index.ts",
+      "sha256": "d72de7ed97544f5ac0ec1d32bf2738cca8a129749a6cb2da622c321a41ba437c"
+    },
+    {
+      "path": "docs/src/examples/intro/intro-preact.jsx",
+      "sha256": "1580a7c308c9864c954fddfe9c8136a9e960fe07d7eba947d997e2a69d25c162"
+    },
+    {
+      "path": "docs/src/examples/intro/intro-solid.jsx",
+      "sha256": "92b5782c3eca97313838db0816335465ef4387ee1419da7d4c77437a3d46f52e"
+    },
+    {
+      "path": "docs/src/examples/intro/intro.html",
+      "sha256": "36d3b5a6450d79416e20003159ef058f5d6349248028de1f64a33d7cdf3daacf"
+    },
+    {
+      "path": "docs/src/examples/intro/intro.jsx",
+      "sha256": "7bfa301a927b3e10dc268bbfac3c99433ca5f69caa0567adcb0e2909fea121a9"
+    },
+    {
+      "path": "docs/src/examples/intro/intro.svelte",
+      "sha256": "833b6c0197c1c541108dd9a027a609e687991d9d36fce4ba85f99fd512bb9f69"
+    },
+    {
+      "path": "docs/src/examples/intro/intro.vue",
+      "sha256": "002be14fb24127cd2a642ccbc4c6b52f615473abe6a0b73b37cf069bc1616b50"
+    },
+    {
+      "path": "docs/src/examples/list/ActualList.vue",
+      "sha256": "1d3e951355188bfe9a5ede8701c85e7af1ffdd10f0504f49d88d009a0e87b78f"
+    },
+    {
+      "path": "docs/src/examples/marko/ActualMarkoApp.vue",
+      "sha256": "d6b86b53a1c80a63dabfa37f4352aca8df9fbbef7b3cde7fffcff39e4d0a1489"
+    },
+    {
+      "path": "docs/src/examples/marko/index.ts",
+      "sha256": "5db5dce4b2eb3fb0290b0acdb43e8f4897933102c609fb8c057874410344c0c6"
+    },
+    {
+      "path": "docs/src/examples/plugin/ActualPlugin.vue",
+      "sha256": "61072e653f28e0cd38bb001c7b824f88c6650046aaddef95f77ffbd2ebef2fee"
+    },
+    {
+      "path": "docs/src/examples/plugin/index.ts",
+      "sha256": "2de6d146deeef0dccf00742fc256faed567d9a181d82ebb264ffed832cd303fa"
+    },
+    {
+      "path": "docs/src/examples/preact/ActualPreactApp.vue",
+      "sha256": "852a6c003c736c586861f97037c88a27309b46afbaae32c7057c617bec146e0e"
+    },
+    {
+      "path": "docs/src/examples/preact/index.ts",
+      "sha256": "055d02deecb4ffa948f0d80d8396ae2169048a7b7a4c84ae7594182b2576abd6"
+    },
+    {
+      "path": "docs/src/examples/qwik/index.ts",
+      "sha256": "07c6c99a885a593930b599f6104c2be0187661c3b5ad3190dc79854ca78eefc9"
+    },
+    {
+      "path": "docs/src/examples/react/ActualReactApp.vue",
+      "sha256": "bdee12f278e107abb73235beee3f54dcbd76f85a1db14cd3a214ba2c7cf4b040"
+    },
+    {
+      "path": "docs/src/examples/react/index.ts",
+      "sha256": "a33a2296a3244c1c89ce686e95b99822df13cc9f5ffc7f9a5df1230f3a299e8b"
+    },
+    {
+      "path": "docs/src/examples/solid/ActualSolidApp.vue",
+      "sha256": "e46ccbfd8103da823a2e08d711afcdd8f0065331050eb179df2fbee41b524f8c"
+    },
+    {
+      "path": "docs/src/examples/solid/index.ts",
+      "sha256": "d62e239e48ba8961e656928f470420cdff492505f46084d04b97afe47f414348"
+    },
+    {
+      "path": "docs/src/examples/svelte/ActualSvelteApp.vue",
+      "sha256": "5dc73f7cffc5942117905a763d5f87404953872d852ce1153b47decfae3774fd"
+    },
+    {
+      "path": "docs/src/examples/svelte/index.ts",
+      "sha256": "69ca429340f6e2ff4c05b0d2d401566f92df971e28e4f77b6dae55c996b92d32"
+    },
+    {
+      "path": "docs/src/examples/vue/ActualVueApp.vue",
+      "sha256": "0207944e4b2808edd318792274ef03dca8db8d42156bda58276724d36ef2d23c"
+    },
+    {
+      "path": "docs/src/examples/vue/ActualVueAppHook.vue",
+      "sha256": "6abea44be89fca6d4314e55312ce44182a7775c65df4bc6b49f3e055b010e8e6"
+    },
+    {
+      "path": "docs/src/examples/vue/index.ts",
+      "sha256": "6daa0721665590039210e260511a96f50d5075223767fb8c889d20b5a41f9311"
+    },
+    {
+      "path": "docs/src/global.d.ts",
+      "sha256": "312fa8613a939dfb140939c3d0f8344644ad0927ef0996f38dac8e21ba1b78d3"
+    },
+    {
+      "path": "docs/src/main.ts",
+      "sha256": "f1131364444481b85f5245f52f02ced2c6ffd0aaf8676d9726c0c18d6b6582c7"
+    },
+    {
+      "path": "docs/src/pages/PageBottomJumpTest.vue",
+      "sha256": "81f2a8e79ceb2b7e3852e8a158905a2fd14ca587461932a7657d823e67bc88c0"
+    },
+    {
+      "path": "docs/src/pages/PageHome.vue",
+      "sha256": "fd64ef629f20ba593492c2aa805e2780469ff0d1cbcd137263561c26c3ca32ca"
+    },
+    {
+      "path": "docs/src/pages/PageList.vue",
+      "sha256": "68d416d594ad95467008ae3222fced8e93f2e973d05146a46b75b95cb6044fcb"
+    },
+    {
+      "path": "docs/src/pages/PageMemoryTest.vue",
+      "sha256": "d3e1cbe55159e606fee936e4bd8becd83c43477eeb9da60d773912187e068d77"
+    },
+    {
+      "path": "docs/src/pages/PageTestKeepAlive.vue",
+      "sha256": "667e389ebf3d5719bbf0f27d55c5994feb4b5882287c60e41938074a28c90a10"
+    },
+    {
+      "path": "docs/src/pages/PageTests.vue",
+      "sha256": "bc59b369c90fac494ed4a06151c9c0e28e19e25c72e5c3aec65ab0b6a9342493"
+    },
+    {
+      "path": "docs/src/pages/test-components/CompOne.vue",
+      "sha256": "8502e8ecd97ca4be65dfd6ce7bcca1c4be9beb729428c730ab5ddab40c4d4931"
+    },
+    {
+      "path": "docs/src/pages/test-components/CompTwo.vue",
+      "sha256": "849a1433f0a95aaed0720896b9f39298f4f92b715024b9e907660796c36fa91a"
+    },
+    {
+      "path": "docs/src/sections/SectionExamples.vue",
+      "sha256": "b2dea3d4c2ebb226222736923601f9105d5b6c0c85d9e4f94c814c97bd979d0e"
+    },
+    {
+      "path": "docs/src/sections/SectionInstallation.vue",
+      "sha256": "6a2d38c4572ce5582708d7c8f7741fd9d358bbec0ae2aa7fe2c45457f8778faa"
+    },
+    {
+      "path": "docs/src/sections/SectionPlugins.vue",
+      "sha256": "77f7499f41c0e5ed4c685cc08c85cce1d39f5f29cc7a6f7703b9e1f03d288798"
+    },
+    {
+      "path": "docs/src/sections/SectionUsage.vue",
+      "sha256": "0bd058ed8f83ddeea027a101937087b7177d3ca222c11bd121621433ea97873c"
+    },
+    {
+      "path": "docs/src/sections/SectionWhy.vue",
+      "sha256": "9745a3734e2bf2c8dadbd3ec30b52abdec93db6749a35dc1cb969394ac8481bf"
+    },
+    {
+      "path": "docs/src/utils/prism-marko.ts",
+      "sha256": "e38e34b32b16420425176e5bf49fde6d843f12cb51b9fee952c83ebdaf7f7cbc"
+    },
+    {
+      "path": "docs/vite.config.ts",
+      "sha256": "1f214e30c775d278cc47287d4ed397535cbb42dbe5b0e726787cd30dc9638df7"
+    },
+    {
+      "path": "docs/vite.config.ts.js",
+      "sha256": "e37f94ecb410b09c57d282ac25b43c7ad3e582ac8fbc8a0c1e405b5c6f59e447"
+    },
+    {
+      "path": "playwright.config.ts",
+      "sha256": "4addececfc1a37c8f5a830ceefbb40f6541e17e5e401c893a6c5f94b0cdaee19"
+    },
+    {
+      "path": "README.md",
+      "sha256": "355a839defe18176398acccf9f9872e0bae85244ef301447c57921add5db8bc8"
+    },
+    {
+      "path": "rollup.config.js",
+      "sha256": "cd3a53be4fc80fe76117e7a5c76765b5f9ce8b6ef7b53bdb9e1d7f12f1b7fb41"
+    },
+    {
+      "path": "src/angular/index.ts",
+      "sha256": "33f380bd088892766108e784c03af3f40d248474c9bc0e85ff6320c667d8c8d1"
+    },
+    {
+      "path": "src/debug-utils.ts",
+      "sha256": "76079e1acc9557bbc7b10fa7db2268bd81aba0bb13b816497fafec14c47b1a63"
+    },
+    {
+      "path": "src/index.ts",
+      "sha256": "49a9610df20b51ba7dcd6a7134b7d049b008ad3567d4fa641ea1db16b932b89e"
+    },
+    {
+      "path": "src/nuxt/module.ts",
+      "sha256": "7d5fbaf7f4fba70237c3d5252a173b8d3618db4a80d64afe3573ea2ae0598824"
+    },
+    {
+      "path": "src/nuxt/runtime/plugin.ts",
+      "sha256": "cf228e62b793256db666b8a998edfe399af6781c7f4b00acb01716595d1f9585"
+    },
+    {
+      "path": "src/preact/index.ts",
+      "sha256": "6b67fe627a219f6c2a18433988264ff29ae540413a624b3982f3a5812728cfa7"
+    },
+    {
+      "path": "src/qwik/index.ts",
+      "sha256": "7add9ffe5f024a61e7a0099eacbe1ce2b3e3158313be85f609ab3e1246759a3d"
+    },
+    {
+      "path": "src/react/index.ts",
+      "sha256": "023afc736e6ac3cb0fb83410c7c9f5a7bb4d9793ee1397f05fdd838af4fb195d"
+    },
+    {
+      "path": "src/solid/index.ts",
+      "sha256": "5871211f3120927ccc5aa396724bdcef38fbe644883d88cbf99f7efae4656d2b"
+    },
+    {
+      "path": "src/svelte/index.ts",
+      "sha256": "652625ebb757242a8795262dd5458dc870f779a082dd349f172fbdc324241b41"
+    },
+    {
+      "path": "src/vue/index.ts",
+      "sha256": "4f0d1c47e59184ee120f821c75c1da08bfd2d512659336334f918caf4dcefe7e"
+    },
+    {
+      "path": "tests/e2e/animations-option.spec.ts",
+      "sha256": "d95939e35c80f98644a45be27e8fcf6b0b22a00643e3e06f868c637d5025acd4"
+    },
+    {
+      "path": "tests/e2e/animations.spec.ts",
+      "sha256": "3c0fdbe5fa1a93b553e6f6cdfde62ed15d49310e49acad8cfd60a9420b5ef54a"
+    },
+    {
+      "path": "tests/e2e/bottom-jump-fix.spec.ts",
+      "sha256": "93e2afa9f2fccd40e83bbf72d1ddea1bc8c2d2b74cfda5ae5f8f622b953918c7"
+    },
+    {
+      "path": "tests/e2e/disable.spec.ts",
+      "sha256": "ecc094c9eeeb2cb1e0dfcd8ac0b4e3c1bac898905ea450f526de11caec53bca5"
+    },
+    {
+      "path": "tests/e2e/exports.spec.ts",
+      "sha256": "93c4830e79c4147560858f4540c7ace67db42f1417626ce4c100be67720a26de"
+    },
+    {
+      "path": "tests/e2e/framework-animations.spec.ts",
+      "sha256": "7ef878756e61d1d954c341cde7466b1e0d4ccc74fca43240036e2c2ee23d44d9"
+    },
+    {
+      "path": "tests/e2e/frameworks.spec.ts",
+      "sha256": "8ae951cd158e4b7a66a5a3a8fb01a80af884aaf1bd75c0209a8ad10adb7ba9c9"
+    },
+    {
+      "path": "tests/e2e/memory.spec.ts",
+      "sha256": "57ccfb0aad14e2190eaf108d81384e9dd3c756d95c38ef9454a8b21f8cf16a67"
+    },
+    {
+      "path": "tests/e2e/moved-parent.spec.ts",
+      "sha256": "a38fb1ca79bbc0fd1412f3aa551ed31d454b855e5d0710715a539a5a655b266b"
+    },
+    {
+      "path": "tests/e2e/offscreen.spec.ts",
+      "sha256": "052c7661a7b35c528ff96465bfa18d08073e0f8c0d853e26776a9fc2931bc1f8"
+    },
+    {
+      "path": "tests/e2e/removal-position.spec.ts",
+      "sha256": "60b6aaa8e2ab6802e4bbe2b73f57abd3385bd1989cabced89b72d028966beac3"
+    },
+    {
+      "path": "tests/e2e/stagger.spec.ts",
+      "sha256": "b71ce810bff3cef544102e6e544f4a0b1424c87d7a253bd0ba74f185cb8153d5"
+    },
+    {
+      "path": "tests/e2e/svelte-attachment.spec.ts",
+      "sha256": "a9427c73fa122921388e2bfda5d26f7635603d67e95352fb2a0b9d7d649c64be"
+    },
+    {
+      "path": "tests/e2e/svg-types.spec.ts",
+      "sha256": "8a2c759ad2a2845deffe3ead767fa2cf80eed0bf2f3883fde5ad4169f0b6ce2f"
+    },
+    {
+      "path": "tests/e2e/table-row-layout.spec.ts",
+      "sha256": "3dab7b448f59a93f6a948e162005b38b20c4b02d5267a5f7ccbfea485aaf877f"
+    },
+    {
+      "path": "tests/e2e/utils.ts",
+      "sha256": "300e429fdf1efb7cbd9bcee82ad30931ad60217261a4fb181a5816f9c8f82807"
+    },
+    {
+      "path": "tests/e2e/visual-animation-video.spec.ts",
+      "sha256": "f8d4ba1bec5c24e1493090d6f95993cb9d009805c5ce742adeddfdbef1c6c7a9"
+    },
+    {
+      "path": "tests/e2e/visual-animation.spec.ts",
+      "sha256": "2951bfa43887670f3df1a38b4d28274b842a11544c0f70b0272238ab91d39f72"
+    },
+    {
+      "path": "tests/e2e/visual-video.util.ts",
+      "sha256": "db0c54426d0a99ec8224a5cd0dca1751b45b8599e2f93977dae12dddc60d4bd3"
+    },
+    {
+      "path": "tests/e2e/vue-plugin.spec.ts",
+      "sha256": "ddf5fa200ec0519bcfee5150857d920772212054964fe1b319770e08436258ac"
+    },
+    {
+      "path": "tests/e2e/vue-vif.spec.ts",
+      "sha256": "f89a22499566bba4bb2fa6ca72ab97c23a4b53b040512e4cbf673c867a43979a"
+    },
+    {
+      "path": "tests/fixtures/moved-parent.html",
+      "sha256": "c490d6ac451ca56c3593cc7561b8b75216b551638b6e1ab219a65937d80de732"
+    },
+    {
+      "path": "tests/fixtures/removal.html",
+      "sha256": "ded69f1b40c2fa93e1fa81da054ea01c7bed065358770bad81a5d258a67f547a"
+    },
+    {
+      "path": "tests/marko/index.html",
+      "sha256": "78d9c188a3cde78b81fe0a5b9fff98888dbf822cebbd35d4e97bb64899aaa3c0"
+    },
+    {
+      "path": "tests/marko/main.ts",
+      "sha256": "b5bfeebc7197373fd309c448d8519e7881895511833b560f6e741cac1f792e37"
+    },
+    {
+      "path": "tests/marko/marko-animations.spec.ts",
+      "sha256": "69c34db3e6f7d8d9f5112dd026905f0fbe5f5c29c9d4ddaac2d34bbe0e76df0d"
+    },
+    {
+      "path": "tests/marko/marko-edge-cases.spec.ts",
+      "sha256": "ab428e313e0173ed1d357780f4d4f1e9ead3e1c04902ba98a855f6a35876d170"
+    },
+    {
+      "path": "tests/marko/playwright.config.ts",
+      "sha256": "a4f0d73d98b8175d967d33176265aaea8f2d41b090333a0f98450e88d74620c4"
+    },
+    {
+      "path": "tests/marko/vite.config.ts",
+      "sha256": "577d11748c5fe296cfe6b3e6abda99f989fbec04c9e3873751afc2a0cb87da6a"
+    },
+    {
+      "path": "tests/marko-ssr/marko-ssr.spec.ts",
+      "sha256": "8d5c66e3022df32686b67c9c2cd73bf912fd3d110159c945ec3ec6b70b6c8ac1"
+    },
+    {
+      "path": "tests/marko-ssr/playwright.config.ts",
+      "sha256": "3daceddb9f3d878b2ea9a7cdfb8fe2c22d9e9f9c9e950f8a04d9019880e33ab8"
+    },
+    {
+      "path": "tests/marko-ssr/server.mjs",
+      "sha256": "ee2d8bbf13b4b63de4998cb09cf23f9464337159810554fbd2a3788f87b9762f"
+    },
+    {
+      "path": "tests/marko-ssr/src/index.js",
+      "sha256": "45809470bd22bd7167421b1f1692025c35697cbcb1bd46f0bc777dda19a06e66"
+    },
+    {
+      "path": "tests/types/svg-element.ts",
+      "sha256": "3b1b8565aafd75323c7e224b9037e7e546639cbc45e10ad95843e9923041523f"
+    }
+  ]
+}

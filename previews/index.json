@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "entries": [
     {
       "code": "1101",
@@ -106,6 +106,29 @@
       "gallery": false,
       "canonical": "1105",
       "aliases": []
+    },
+    {
+      "code": "1201",
+      "id": "sonner.component.toast-stack",
+      "project": "sonner",
+      "brand": "Sonner",
+      "type": "component",
+      "name": "可展开通知栈（1201）",
+      "hint": "悬停或点展开，向右或下方滑走第一条。也可用按钮模拟快速滑动。",
+      "path": "projects/sonner/components/toast-stack/examples/demo.html",
+      "doc": "projects/sonner/components/toast-stack/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "提示与通知",
+      "summary": "多条非阻塞反馈",
+      "license": "MIT",
+      "commit": "0d32cb4cdab9",
+      "gallery": true,
+      "canonical": "1201",
+      "aliases": [
+        "1701",
+        "1702"
+      ]
     },
     {
       "code": "1611",
@@ -322,6 +345,54 @@
       "aliases": []
     },
     {
+      "code": "1701",
+      "id": "sonner.animation.stack-unfold",
+      "project": "sonner",
+      "brand": "Sonner",
+      "type": "animation",
+      "name": "异高通知堆叠展开（1701）",
+      "hint": "悬停通知或按展开，观察不同高度逐层展开。",
+      "path": "projects/sonner/components/toast-stack/examples/demo.html",
+      "doc": "projects/sonner/animations/stack-unfold/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "提示与通知",
+      "gif": "sonner/1701.gif",
+      "summary": "400 ms · CSS ease（未覆写的 transition timing）",
+      "license": "MIT",
+      "commit": "0d32cb4cdab9",
+      "gallery": false,
+      "canonical": "1201",
+      "aliases": [
+        "1201",
+        "1702"
+      ]
+    },
+    {
+      "code": "1702",
+      "id": "sonner.animation.swipe-dismiss",
+      "project": "sonner",
+      "brand": "Sonner",
+      "type": "animation",
+      "name": "方向约束与速度滑走（1702）",
+      "hint": "向右或向下拖动首条通知。反向拖动只产生阻力。",
+      "path": "projects/sonner/components/toast-stack/examples/demo.html",
+      "doc": "projects/sonner/animations/swipe-dismiss/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "提示与通知",
+      "gif": "sonner/1702.gif",
+      "summary": "200 ms · ease-out",
+      "license": "MIT",
+      "commit": "0d32cb4cdab9",
+      "gallery": false,
+      "canonical": "1201",
+      "aliases": [
+        "1201",
+        "1701"
+      ]
+    },
+    {
       "code": "2101",
       "id": "mihon.component.adaptive-sheet",
       "project": "mihon",
@@ -404,6 +475,29 @@
       "gallery": false,
       "canonical": "2104",
       "aliases": []
+    },
+    {
+      "code": "2201",
+      "id": "number-flow.component.number-display",
+      "project": "number-flow",
+      "brand": "Number Flow",
+      "type": "component",
+      "name": "分位数字读数（2201）",
+      "hint": "从 999 跨到 1,000，开启连续后加 100，观察相同的低位是否也转了一圈。",
+      "path": "projects/number-flow/components/number-display/examples/demo.html",
+      "doc": "projects/number-flow/components/number-display/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "文本与视觉",
+      "summary": "金额、余额、累计量",
+      "license": "MIT",
+      "commit": "41c1be83b218",
+      "gallery": true,
+      "canonical": "2201",
+      "aliases": [
+        "2701",
+        "2702"
+      ]
     },
     {
       "code": "2611",
@@ -622,6 +716,54 @@
       "aliases": []
     },
     {
+      "code": "2701",
+      "id": "number-flow.animation.digit-carry",
+      "project": "number-flow",
+      "brand": "Number Flow",
+      "type": "animation",
+      "name": "趋势进位与低位整圈滚动（2701）",
+      "hint": "点进位，再开启连续模式加 100，观察低位整圈滚动。",
+      "path": "projects/number-flow/components/number-display/examples/demo.html",
+      "doc": "projects/number-flow/animations/digit-carry/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "文本与视觉",
+      "gif": "number-flow/2701.gif",
+      "summary": "900 ms · linear(0,.005,.019,.039,.066,.096,.129,.16",
+      "license": "MIT",
+      "commit": "41c1be83b218",
+      "gallery": false,
+      "canonical": "2201",
+      "aliases": [
+        "2201",
+        "2702"
+      ]
+    },
+    {
+      "code": "2702",
+      "id": "number-flow.animation.width-reflow",
+      "project": "number-flow",
+      "brand": "Number Flow",
+      "type": "animation",
+      "name": "跨千位的宽度补偿与符号交接（2702）",
+      "hint": "跨过 999 与 1,000，观察千位符与数字区的宽度。",
+      "path": "projects/number-flow/components/number-display/examples/demo.html",
+      "doc": "projects/number-flow/animations/width-reflow/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "文本与视觉",
+      "gif": "number-flow/2702.gif",
+      "summary": "transform:900ms / opacity:450ms",
+      "license": "MIT",
+      "commit": "41c1be83b218",
+      "gallery": false,
+      "canonical": "2201",
+      "aliases": [
+        "2201",
+        "2701"
+      ]
+    },
+    {
       "code": "3101",
       "id": "cherry-studio.component.button",
       "project": "cherry-studio",
@@ -705,6 +847,30 @@
       "gallery": false,
       "canonical": "3104",
       "aliases": []
+    },
+    {
+      "code": "3201",
+      "id": "auto-animate.component.animated-list",
+      "project": "auto-animate",
+      "brand": "AutoAnimate",
+      "type": "component",
+      "name": "自动让位列表容器（3201）",
+      "hint": "可置顶、插入或移除一行。观察删掉的行与让位的行如何交错。",
+      "path": "projects/auto-animate/components/animated-list/examples/demo.html",
+      "doc": "projects/auto-animate/components/animated-list/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "列表与滚动",
+      "summary": "过滤、排序、插入和删除",
+      "license": "MIT",
+      "commit": "cdaef5660220",
+      "gallery": true,
+      "canonical": "3201",
+      "aliases": [
+        "3701",
+        "3702",
+        "3703"
+      ]
     },
     {
       "code": "3611",
@@ -920,6 +1086,81 @@
       "gallery": true,
       "canonical": "3620",
       "aliases": []
+    },
+    {
+      "code": "3701",
+      "id": "auto-animate.animation.retain-position",
+      "project": "auto-animate",
+      "brand": "AutoAnimate",
+      "type": "animation",
+      "name": "重排位移与锚边修正（3701）",
+      "hint": "点击任意行置顶，观察其他行如何让位。",
+      "path": "projects/auto-animate/components/animated-list/examples/demo.html",
+      "doc": "projects/auto-animate/animations/retain-position/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "列表与滚动",
+      "gif": "auto-animate/3701.gif",
+      "summary": "250 ms · ease-in-out",
+      "license": "MIT",
+      "commit": "cdaef5660220",
+      "gallery": false,
+      "canonical": "3201",
+      "aliases": [
+        "3201",
+        "3702",
+        "3703"
+      ]
+    },
+    {
+      "code": "3702",
+      "id": "auto-animate.animation.delayed-add",
+      "project": "auto-animate",
+      "brand": "AutoAnimate",
+      "type": "animation",
+      "name": "先让位再显现（3702）",
+      "hint": "点击插入，留意新行显现与旧行让位的先后。",
+      "path": "projects/auto-animate/components/animated-list/examples/demo.html",
+      "doc": "projects/auto-animate/animations/delayed-add/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "列表与滚动",
+      "gif": "auto-animate/3702.gif",
+      "summary": "375 ms · ease-in",
+      "license": "MIT",
+      "commit": "cdaef5660220",
+      "gallery": false,
+      "canonical": "3201",
+      "aliases": [
+        "3201",
+        "3701",
+        "3703"
+      ]
+    },
+    {
+      "code": "3703",
+      "id": "auto-animate.animation.pinned-remove",
+      "project": "auto-animate",
+      "brand": "AutoAnimate",
+      "type": "animation",
+      "name": "原位退出与邻项补位（3703）",
+      "hint": "删除一行，观察离场副本和相邻行的移动。",
+      "path": "projects/auto-animate/components/animated-list/examples/demo.html",
+      "doc": "projects/auto-animate/animations/pinned-remove/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "列表与滚动",
+      "gif": "auto-animate/3703.gif",
+      "summary": "250 ms · ease-out",
+      "license": "MIT",
+      "commit": "cdaef5660220",
+      "gallery": false,
+      "canonical": "3201",
+      "aliases": [
+        "3201",
+        "3701",
+        "3702"
+      ]
     },
     {
       "code": "4101",

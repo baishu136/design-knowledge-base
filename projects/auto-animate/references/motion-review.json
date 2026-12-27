@@ -1,0 +1,65 @@
+{
+  "project": "auto-animate",
+  "version": {
+    "date": "2026-12-27",
+    "branch": "master",
+    "commit": "cdaef5660220f562770f84fec6733a13b97438e8",
+    "commit_date": "2026-11-24T01:07:22-05:00",
+    "baseline": "cdaef5660220f562770f84fec6733a13b97438e8",
+    "source_snapshot": null,
+    "verified_blobs": 240,
+    "archive_sha256": null
+  },
+  "method": "按默认分支取浅克隆并运行 git fsck --full，固定 240 个 Git blob。未安装依赖或执行上游项目。",
+  "animations": [
+    {
+      "code": "3701",
+      "id": "auto-animate.animation.retain-position",
+      "source_commit": "cdaef5660220f562770f84fec6733a13b97438e8",
+      "added": false,
+      "files": [
+        {
+          "path": "src/index.ts",
+          "source_sha256": "49a9610df20b51ba7dcd6a7134b7d049b008ad3567d4fa641ea1db16b932b89e",
+          "review_sha256": "49a9610df20b51ba7dcd6a7134b7d049b008ad3567d4fa641ea1db16b932b89e",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/formkit/auto-animate/blob/cdaef5660220f562770f84fec6733a13b97438e8/src/index.ts"
+        }
+      ],
+      "review": "先提交新顺序，再让留存项从旧位置补到新位置。"
+    },
+    {
+      "code": "3702",
+      "id": "auto-animate.animation.delayed-add",
+      "source_commit": "cdaef5660220f562770f84fec6733a13b97438e8",
+      "added": false,
+      "files": [
+        {
+          "path": "src/index.ts",
+          "source_sha256": "49a9610df20b51ba7dcd6a7134b7d049b008ad3567d4fa641ea1db16b932b89e",
+          "review_sha256": "49a9610df20b51ba7dcd6a7134b7d049b008ad3567d4fa641ea1db16b932b89e",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/formkit/auto-animate/blob/cdaef5660220f562770f84fec6733a13b97438e8/src/index.ts"
+        }
+      ],
+      "review": "新行先占位，旧行让开后才浮现。"
+    },
+    {
+      "code": "3703",
+      "id": "auto-animate.animation.pinned-remove",
+      "source_commit": "cdaef5660220f562770f84fec6733a13b97438e8",
+      "added": false,
+      "files": [
+        {
+          "path": "src/index.ts",
+          "source_sha256": "49a9610df20b51ba7dcd6a7134b7d049b008ad3567d4fa641ea1db16b932b89e",
+          "review_sha256": "49a9610df20b51ba7dcd6a7134b7d049b008ad3567d4fa641ea1db16b932b89e",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/formkit/auto-animate/blob/cdaef5660220f562770f84fec6733a13b97438e8/src/index.ts"
+        }
+      ],
+      "review": "旧内容固定在原位置逐渐消失，后排同时上移。"
+    }
+  ],
+  "candidates": []
+}

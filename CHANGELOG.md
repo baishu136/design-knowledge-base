@@ -1,5 +1,11 @@
 # 变更记录
 
+## 2026-12-28 — 三个 Web 动效库
+
+- 收录 Sonner、Number Flow 与 AutoAnimate，新增 3 个组件、7 组动画、30 个 Token，保留此前编号。
+- 通过三个独立 HTML 研究通知栈、数字位移与列表增删重排。动图录自独立示例，上游运行效果待实测。
+- 新增[选型与迁移对照](shared/comparisons/web-motion-libraries.md)，列出与已有桌面通知、数字滚轮和 FLIP 排序的差异。
+
 ## 2026-12-26 — v0.11 Uiverse 暗黑工作室重做与多引擎交互升维
 
 - **预览门户与组件画廊全面重做（深度对标 Uiverse.io `/elements`）**：

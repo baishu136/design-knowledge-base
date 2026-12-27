@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0",
+  "id": "number-flow.animation.digit-carry",
+  "name": "趋势进位与低位整圈滚动",
+  "project": "number-flow",
+  "category": "numeric",
+  "effect": "个位从 9 到 0 可只前进一格。启用连续插件时，变化位以下未变的数字也能转一圈。",
+  "applicable": "计数器、区间变化",
+  "not_applicable": "把整圈误解为真实逐整数遍历",
+  "trigger": "更新数值且动画可用",
+  "start_state": {
+    "delta": "−本位有向差"
+  },
+  "end_state": {
+    "delta": 0
+  },
+  "timing": {
+    "duration_ms": 900,
+    "easing": "linear(0,.005,.019,.039,.066,.096,.129,.165,.202,.24,.278,.316,.354,.39,.426,.461,.494,.526,.557,.586,.614,.64,.665,.689,.711,.731,.751,.769,.786,.802,.817,.831,.844,.856,.867,.877,.887,.896,.904,.912,.919,.925,.931,.937,.942,.947,.951,.955,.959,.962,.965,.968,.971,.973,.976,.978,.98,.981,.983,.984,.986,.987,.988,.989,.99,.991,.992,.992,.993,.994,.994,.995,.995,.996,.996,.9963,.9967,.9969,.9972,.9975,.9977,.9979,.9981,.9982,.9984,.9985,.9987,.9988,.9989,1)",
+    "override": "spinTiming ?? transformTiming",
+    "delay_ms": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "max_digit": 9,
+    "continuous": "可选插件",
+    "delta": "由符号与位权决定"
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": {
+    "domain": "per-track normalized progress",
+    "from": {
+      "delta": "−本位有向差"
+    },
+    "to": {
+      "delta": 0
+    }
+  },
+  "synchronization": "默认趋势为总差的符号。本位差与趋势相反时按方向加减一圈，圈长为 max+1。连续插件先找最高变化位，低位同值则覆盖为圈长乘趋势。分析：位权一致时可避免逆向跳字。移植时用整数行高表达增量，按列裁切。",
+  "interruption": "原实现用 accumulate 叠加自定义变量，动画结束移除 is-spinning。示例重建轨道，不保留快速改值时的亚像素进度。",
+  "gesture": null,
+  "accessibility": "默认 respectMotionPreference 开启。动画能力、可见性、文档状态任一不满足时走静态路径。",
+  "dependencies": [
+    "TypeScript",
+    "Web Components",
+    "Web Animations API",
+    "Intl.NumberFormat"
+  ],
+  "sources": [
+    {
+      "path": "packages/number-flow/src/lite.ts",
+      "symbol": "Digit",
+      "line": 634,
+      "commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+      "sha256": "600bf50d8dc8f3172631b60315a732cd52259ace6f7dfcba3afd62d69e22d3a8",
+      "url": "https://github.com/barvian/number-flow/blob/41c1be83b2180b28a4e56c42a8fea37f4cdaad63/packages/number-flow/src/lite.ts#L634"
+    },
+    {
+      "path": "packages/number-flow/src/lite.ts",
+      "symbol": "Digit.getDelta",
+      "line": 731,
+      "commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+      "sha256": "600bf50d8dc8f3172631b60315a732cd52259ace6f7dfcba3afd62d69e22d3a8",
+      "url": "https://github.com/barvian/number-flow/blob/41c1be83b2180b28a4e56c42a8fea37f4cdaad63/packages/number-flow/src/lite.ts#L731"
+    },
+    {
+      "path": "packages/number-flow/src/plugins/continuous.ts",
+      "symbol": "getDelta",
+      "line": 31,
+      "commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+      "sha256": "246451e7c441a7007b4efa2fce58260d6fcdf07a52f2894f2d3cad82e7d84129",
+      "url": "https://github.com/barvian/number-flow/blob/41c1be83b2180b28a4e56c42a8fea37f4cdaad63/packages/number-flow/src/plugins/continuous.ts#L31"
+    },
+    {
+      "path": "packages/number-flow/src/lite.ts",
+      "symbol": "NumberFlowLite.defaultProps",
+      "line": 70,
+      "commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+      "sha256": "600bf50d8dc8f3172631b60315a732cd52259ace6f7dfcba3afd62d69e22d3a8",
+      "url": "https://github.com/barvian/number-flow/blob/41c1be83b2180b28a4e56c42a8fea37f4cdaad63/packages/number-flow/src/lite.ts#L70"
+    },
+    {
+      "path": "packages/number-flow/src/lite.ts",
+      "symbol": "computedAnimated",
+      "line": 186,
+      "commit": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+      "sha256": "600bf50d8dc8f3172631b60315a732cd52259ace6f7dfcba3afd62d69e22d3a8",
+      "url": "https://github.com/barvian/number-flow/blob/41c1be83b2180b28a4e56c42a8fea37f4cdaad63/packages/number-flow/src/lite.ts#L186"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "每位含多个候选字形，成本随位数和显示数量增加。合并同帧更新，避免在滚动帧重新格式化。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "2701",
+  "display_name": "趋势进位与低位整圈滚动（2701）",
+  "example_paths": [
+    "projects/number-flow/components/number-display/examples/demo.html"
+  ],
+  "related_resources": [
+    "number-flow.component.number-display",
+    "number-flow.example.component-number-display"
+  ],
+  "preview_path": "projects/number-flow/components/number-display/examples/demo.html"
+}
