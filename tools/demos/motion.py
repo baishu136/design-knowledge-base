@@ -123,8 +123,9 @@ demo(PHONE,'foil-loader','暂停高光或切换深浅底色，比较 WebGL2 GLSL
     '升级为 WebGL2 GLSL ES 3.00 实时片元着色器重建光场（精确还原 normalize(1.0, 0.55)、5/30/260 高斯衰减、0.12 相位淡入与 0.985 闪点，无 GPU 时自动无缝回退 Canvas 2D），未运行原 Skia 引擎。暂停用于检查当前帧，减少动态时不绘制光层。',
     '<div id="foil" role="progressbar" aria-label="生成图像"><canvas width="416" height="416"></canvas><span id="foil-eng" class="foil-eng">WebGL2 GLSL</span></div>','暂停',"""
 #foil{position:relative;width:min(248px,88%);aspect-ratio:1;border-radius:22px;overflow:hidden;background:#ededed;border:1px solid #ffffff26;box-shadow:0 20px 44px #0005}
+html.is-card #foil{width:100%;height:100%;aspect-ratio:auto;border-radius:0;border:0;box-shadow:none}
 #foil.dark{background:#18191e;border-color:#ffffff1f}
-#foil canvas{display:block;width:100%;height:100%}
+#foil canvas{display:block;width:100%;height:100%;object-fit:cover}
 .foil-eng{position:absolute;right:10px;bottom:10px;padding:3px 8px;border-radius:999px;background:#090b10b8;color:#7dd3fc;border:1px solid #38bdf844;font:600 10.5px/1.2 Consolas,monospace;pointer-events:none}
 """,PAUSE+"""
 const canvas=$('#foil canvas'),N=416;
@@ -235,6 +236,7 @@ act.addEventListener('click',restart);motion.addEventListener('change',restart);
 demo(PHONE,'image-zoom','双击指定位置放大或复位。双指捏合调整倍率，放大后可拖动。','基线未指定时长，浏览器选用 240 ms。松开双指后按最终倍率限制平移，避免越界。演示使用本地高清实拍山景图（assets/demo-images/mountain-sunset.jpg），未模拟分页手势竞争及解码。',
     '<div id="picture" role="img" aria-label="落日雪山摄影"><img src="../../../../../assets/demo-images/mountain-sunset.jpg" alt="落日雪山" draggable="false"></div>','切换缩放',"""
 #picture{touch-action:none;user-select:none;width:min(100%,360px);aspect-ratio:1.5;overflow:hidden;border-radius:18px;cursor:zoom-in;border:1px solid #ffffff1c;background:#111318}
+html.is-card #picture{width:100%;height:100%;aspect-ratio:auto;border-radius:0;border:0}
 #picture img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .24s;user-select:none;-webkit-user-drag:none}""","""
 const box=$('#picture'),photo=box.firstElementChild,points=new Map();
 let scale=1,x=0,y=0,anchor,base,distance;

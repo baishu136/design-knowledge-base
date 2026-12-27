@@ -312,6 +312,7 @@ def register(add):
         """
         .lg-stage{display:grid;place-items:center;padding:14px;background:#14161c}
         .lg-deck{position:relative;width:min(100%,420px);aspect-ratio:2/1;border-radius:18px;overflow:hidden;display:grid;place-items:center;border:1px solid #ffffff22;box-shadow:0 20px 50px #0006}
+        html.is-card .lg-deck{width:100%;height:100%;max-width:none;aspect-ratio:auto;border-radius:0;border:0;box-shadow:none}
         #lg-gl{position:absolute;inset:0;width:100%;height:100%;display:block}
         .lg-keys{position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,82px);gap:14px;margin-bottom:18px}
         @media(max-width:400px){.lg-keys{grid-template-columns:repeat(3,68px);gap:10px}}

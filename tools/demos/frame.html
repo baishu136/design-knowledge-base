@@ -128,18 +128,26 @@ html.is-embed.has-custom-bg .stage{background:transparent!important}
 html.is-embed main>.tools{margin-top:12px}
 html.is-embed #status{margin-top:10px;padding:4px 10px;border-radius:999px;background:rgba(15,16,22,.82);color:#e5e7eb}
 
-/* 预览画廊卡片内直接交互模式：移除悬浮状态提示胶囊，释放完整交互空间 */
-html.is-card,html.is-card body{height:100%;overflow:hidden;background:transparent}
-html.is-card body{display:grid;place-items:center}
+/* 预览画廊卡片内直接交互模式：贴边填满舞台体积、工具条停靠底部、隐藏悬浮提示胶囊 */
+html.is-card,html.is-card body{height:100%;width:100%;overflow:hidden;background:transparent;margin:0}
+html.is-card body{display:block}
 html.is-card main{
-  width:clamp(420px,100%,680px);max-width:none;min-height:0;margin:0;padding:8px 10px;
-  align-items:center;justify-content:center;transform-origin:center center;
+  width:100%;height:100%;max-width:none;min-height:0;margin:0;padding:0;
+  display:flex;flex-direction:column;align-items:stretch;justify-content:center;
 }
 html.is-card main>header,html.is-card main>details{display:none!important}
 html.is-card .stage{
-  width:100%;min-height:0;padding:10px;border:0;border-radius:12px;background:transparent;
+  width:100%;flex:1 1 auto;min-height:0;padding:12px 14px;border:0;border-radius:0;background:transparent;
+  display:grid;place-items:center;overflow:hidden;
 }
-html.is-card main>.tools{margin-top:6px;gap:5px;flex-wrap:wrap}
+html.is-card .stage:has(> .rp-wrap, > .sk-wrap, > .fr-wrap, > .el-wall, > .km-wrap, > #foil, > #picture, > .lg-deck, > #ig-cv){
+  padding:0;
+}
+html.is-card .stage>*{transform-origin:center center}
+html.is-card main>.tools{
+  flex:none;width:100%;margin:0;padding:7px 10px;gap:6px;flex-wrap:wrap;justify-content:center;
+  background:rgba(12,13,18,.9);border-top:1px solid rgba(255,255,255,.07);backdrop-filter:blur(8px);
+}
 html.is-card main>.tools label:has(input[type=checkbox]){display:none}
 html.is-card main>.tools:not(:has(button,select,input[type=range],input[type=search],input[type=text])){display:none}
 html.is-card main>.tools button,html.is-card main>.tools select{min-height:26px;padding:3px 9px;font-size:11.5px;border-radius:7px}
@@ -193,15 +201,25 @@ const all=selector=>Array.from(document.querySelectorAll(selector));
 const say=text=>{const out=$('#status');out.textContent=text};
 if(__isCard){
   let __lastScale='';
+  const BLEED_SEL='.rp-wrap,.sk-wrap,.fr-wrap,.el-wall,.km-wrap,#foil,#picture,.lg-deck,#ig-cv';
   const fitCard=()=>{
-    const m=document.querySelector('main');if(!m)return;
-    const vw=Math.max(180,innerWidth-8),vh=Math.max(150,innerHeight-8);
-    const mw=Math.max(m.scrollWidth,m.offsetWidth,1),mh=Math.max(m.scrollHeight,m.offsetHeight,1);
-    const k=Math.min(1,vw/mw,vh/mh);
-    const next=k<0.992?'scale('+k.toFixed(4)+')':'none';
-    if(next!==__lastScale){__lastScale=next;m.style.transform=next}
+    const st=document.querySelector('.stage');if(!st)return;
+    const child=st.firstElementChild;if(!child)return;
+    if(child.matches(BLEED_SEL)||st.querySelector('.sel-card,.sel-pop')){
+      if(__lastScale!=='none'){__lastScale='none';child.style.transform='none'}
+      return;
+    }
+    const cs=getComputedStyle(st);
+    const padX=(parseFloat(cs.paddingLeft)||0)+(parseFloat(cs.paddingRight)||0);
+    const padY=(parseFloat(cs.paddingTop)||0)+(parseFloat(cs.paddingBottom)||0);
+    const sw=Math.max(120,st.clientWidth-padX-12),sh=Math.max(100,st.clientHeight-padY-12);
+    const cw=Math.max(child.offsetWidth,child.scrollWidth,1),ch=Math.max(child.offsetHeight,child.scrollHeight,1);
+    const raw=Math.min(sw/cw,sh/ch);
+    const k=raw<0.99?Math.max(0.52,raw):Math.min(1.42,raw*0.92);
+    const next=Math.abs(k-1)>0.03?'scale('+k.toFixed(4)+')':'none';
+    if(next!==__lastScale){__lastScale=next;child.style.transform=next}
   };
-  fitCard();
+  requestAnimationFrame(fitCard);
   addEventListener('resize',fitCard);
   addEventListener('load',fitCard);
   if(typeof ResizeObserver!=='undefined')new ResizeObserver(()=>requestAnimationFrame(fitCard)).observe(document.documentElement);

@@ -17,7 +17,12 @@
       "cat": "弹窗与面板",
       "summary": "统一移动面板壳",
       "license": "AGPL-3.0",
-      "commit": "e6d157d2ea60"
+      "commit": "e6d157d2ea60",
+      "gallery": true,
+      "canonical": "1101",
+      "aliases": [
+        "1615"
+      ]
     },
     {
       "code": "1102",
@@ -34,7 +39,10 @@
       "cat": "按键",
       "summary": "动作按钮与文字/图标动作",
       "license": "AGPL-3.0",
-      "commit": "e6d157d2ea60"
+      "commit": "e6d157d2ea60",
+      "gallery": false,
+      "canonical": "1102",
+      "aliases": []
     },
     {
       "code": "1103",
@@ -52,7 +60,12 @@
       "card_size": "tall",
       "summary": "锚定操作、分组菜单及勾选项",
       "license": "AGPL-3.0",
-      "commit": "e6d157d2ea60"
+      "commit": "e6d157d2ea60",
+      "gallery": true,
+      "canonical": "1103",
+      "aliases": [
+        "1614"
+      ]
     },
     {
       "code": "1104",
@@ -67,10 +80,12 @@
       "engine": "web-native",
       "stage": "dark",
       "cat": "导航与布局",
-      "card_size": "tall",
       "summary": "手机抽屉、宽窗常驻列与折叠屏布局",
       "license": "AGPL-3.0",
-      "commit": "e6d157d2ea60"
+      "commit": "e6d157d2ea60",
+      "gallery": false,
+      "canonical": "1104",
+      "aliases": []
     },
     {
       "code": "1105",
@@ -87,7 +102,10 @@
       "cat": "开关",
       "summary": "布尔偏好控制",
       "license": "AGPL-3.0",
-      "commit": "e6d157d2ea60"
+      "commit": "e6d157d2ea60",
+      "gallery": false,
+      "canonical": "1105",
+      "aliases": []
     },
     {
       "code": "1611",
@@ -105,7 +123,10 @@
       "gif": "cherry-studio-app/1611.gif",
       "summary": "200 ms · Easing.out(Easing.cubic)",
       "license": "AGPL-3.0",
-      "commit": "e6d157d2ea60"
+      "commit": "e6d157d2ea60",
+      "gallery": false,
+      "canonical": "1611",
+      "aliases": []
     },
     {
       "code": "1612",
@@ -123,7 +144,10 @@
       "gif": "cherry-studio-app/1612.gif",
       "summary": "2400 ms",
       "license": "AGPL-3.0",
-      "commit": "e6d157d2ea60"
+      "commit": "e6d157d2ea60",
+      "gallery": true,
+      "canonical": "1612",
+      "aliases": []
     },
     {
       "code": "1613",
@@ -138,11 +162,13 @@
       "engine": "web-native",
       "stage": "dark",
       "cat": "文本与视觉",
-      "card_size": "tall",
       "gif": "cherry-studio-app/1613.gif",
       "summary": "动态物理时长",
       "license": "AGPL-3.0",
-      "commit": "e6d157d2ea60"
+      "commit": "e6d157d2ea60",
+      "gallery": true,
+      "canonical": "1613",
+      "aliases": []
     },
     {
       "code": "1614",
@@ -157,11 +183,15 @@
       "engine": "web-native",
       "stage": "dark",
       "cat": "下拉与菜单",
-      "card_size": "tall",
       "gif": "cherry-studio-app/1614.gif",
       "summary": "open:350ms / close:250ms",
       "license": "AGPL-3.0",
-      "commit": "e6d157d2ea60"
+      "commit": "e6d157d2ea60",
+      "gallery": false,
+      "canonical": "1103",
+      "aliases": [
+        "1103"
+      ]
     },
     {
       "code": "1615",
@@ -179,7 +209,12 @@
       "gif": "cherry-studio-app/1615.gif",
       "summary": "动态物理时长",
       "license": "AGPL-3.0",
-      "commit": "e6d157d2ea60"
+      "commit": "e6d157d2ea60",
+      "gallery": false,
+      "canonical": "1101",
+      "aliases": [
+        "1101"
+      ]
     },
     {
       "code": "1616",
@@ -197,7 +232,10 @@
       "gif": "cherry-studio-app/1616.gif",
       "summary": "enter_fade:200ms / exit_fade:120ms · Spring(damping=31.5, mass=1, stiffness=248)",
       "license": "AGPL-3.0",
-      "commit": "e6d157d2ea60"
+      "commit": "e6d157d2ea60",
+      "gallery": false,
+      "canonical": "1616",
+      "aliases": []
     },
     {
       "code": "1617",
@@ -215,7 +253,10 @@
       "gif": "cherry-studio-app/1617.gif",
       "summary": "动态物理时长 · Spring(stiffness=320, damping=24, mass=0.85)",
       "license": "AGPL-3.0",
-      "commit": "905e795884ae"
+      "commit": "905e795884ae",
+      "gallery": false,
+      "canonical": "1617",
+      "aliases": []
     },
     {
       "code": "1618",
@@ -233,7 +274,10 @@
       "gif": "cherry-studio-app/1618.gif",
       "summary": "morph:350ms / glint:700ms",
       "license": "AGPL-3.0",
-      "commit": "905e795884ae"
+      "commit": "905e795884ae",
+      "gallery": true,
+      "canonical": "1618",
+      "aliases": []
     },
     {
       "code": "1619",
@@ -251,7 +295,10 @@
       "gif": "cherry-studio-app/1619.gif",
       "summary": "动态物理时长",
       "license": "AGPL-3.0",
-      "commit": "905e795884ae"
+      "commit": "905e795884ae",
+      "gallery": true,
+      "canonical": "1619",
+      "aliases": []
     },
     {
       "code": "1620",
@@ -269,7 +316,10 @@
       "gif": "cherry-studio-app/1620.gif",
       "summary": "square19:1700ms / square20:1600ms / prism:1400ms",
       "license": "AGPL-3.0",
-      "commit": "905e795884ae"
+      "commit": "905e795884ae",
+      "gallery": true,
+      "canonical": "1620",
+      "aliases": []
     },
     {
       "code": "2101",
@@ -286,7 +336,12 @@
       "cat": "弹窗与面板",
       "summary": "手机底部面板/平板居中面板",
       "license": "Apache-2.0",
-      "commit": "4823ba69ca65"
+      "commit": "4823ba69ca65",
+      "gallery": true,
+      "canonical": "2101",
+      "aliases": [
+        "2611"
+      ]
     },
     {
       "code": "2102",
@@ -303,7 +358,10 @@
       "cat": "卡片",
       "summary": "设置/说明组的渐进披露",
       "license": "Apache-2.0",
-      "commit": "4823ba69ca65"
+      "commit": "4823ba69ca65",
+      "gallery": false,
+      "canonical": "2102",
+      "aliases": []
     },
     {
       "code": "2103",
@@ -320,7 +378,12 @@
       "cat": "加载与进度",
       "summary": "下载等任务进度反馈",
       "license": "Apache-2.0",
-      "commit": "4823ba69ca65"
+      "commit": "4823ba69ca65",
+      "gallery": true,
+      "canonical": "2103",
+      "aliases": [
+        "2613"
+      ]
     },
     {
       "code": "2104",
@@ -337,7 +400,10 @@
       "cat": "导航与布局",
       "summary": "大屏主从信息并列",
       "license": "Apache-2.0",
-      "commit": "4823ba69ca65"
+      "commit": "4823ba69ca65",
+      "gallery": false,
+      "canonical": "2104",
+      "aliases": []
     },
     {
       "code": "2611",
@@ -355,7 +421,12 @@
       "gif": "mihon/2611.gif",
       "summary": "350 ms · tween default",
       "license": "Apache-2.0",
-      "commit": "4823ba69ca65"
+      "commit": "4823ba69ca65",
+      "gallery": false,
+      "canonical": "2101",
+      "aliases": [
+        "2101"
+      ]
     },
     {
       "code": "2612",
@@ -373,7 +444,10 @@
       "gif": "mihon/2612.gif",
       "summary": "incoming:120ms / press_or_focus_outgoing:150ms / hover_outgoing:120ms",
       "license": "Apache-2.0",
-      "commit": "4823ba69ca65"
+      "commit": "4823ba69ca65",
+      "gallery": false,
+      "canonical": "2612",
+      "aliases": []
     },
     {
       "code": "2613",
@@ -391,7 +465,12 @@
       "gif": "mihon/2613.gif",
       "summary": "rotation:2000ms",
       "license": "Apache-2.0",
-      "commit": "4823ba69ca65"
+      "commit": "4823ba69ca65",
+      "gallery": false,
+      "canonical": "2103",
+      "aliases": [
+        "2103"
+      ]
     },
     {
       "code": "2614",
@@ -409,7 +488,10 @@
       "gif": "mihon/2614.gif",
       "summary": "动态物理时长 · tween default",
       "license": "Apache-2.0",
-      "commit": "4823ba69ca65"
+      "commit": "4823ba69ca65",
+      "gallery": true,
+      "canonical": "2614",
+      "aliases": []
     },
     {
       "code": "2615",
@@ -428,7 +510,10 @@
       "gif": "mihon/2615.gif",
       "summary": "slide:200ms / fade:150ms · tween default",
       "license": "Apache-2.0",
-      "commit": "4823ba69ca65"
+      "commit": "4823ba69ca65",
+      "gallery": true,
+      "canonical": "2615",
+      "aliases": []
     },
     {
       "code": "2616",
@@ -446,7 +531,10 @@
       "gif": "mihon/2616.gif",
       "summary": "动态物理时长",
       "license": "Apache-2.0",
-      "commit": "4823ba69ca65"
+      "commit": "4823ba69ca65",
+      "gallery": true,
+      "canonical": "2616",
+      "aliases": []
     },
     {
       "code": "2617",
@@ -465,7 +553,10 @@
       "gif": "mihon/2617.gif",
       "summary": "commit:250ms / scrim:233ms / cancel_base:1000ms",
       "license": "Apache-2.0",
-      "commit": "2cf5477dd036"
+      "commit": "2cf5477dd036",
+      "gallery": true,
+      "canonical": "2617",
+      "aliases": []
     },
     {
       "code": "2618",
@@ -483,7 +574,10 @@
       "gif": "mihon/2618.gif",
       "summary": "fade:500ms",
       "license": "Apache-2.0",
-      "commit": "2cf5477dd036"
+      "commit": "2cf5477dd036",
+      "gallery": false,
+      "canonical": "2618",
+      "aliases": []
     },
     {
       "code": "2619",
@@ -501,7 +595,10 @@
       "gif": "mihon/2619.gif",
       "summary": "动态物理时长",
       "license": "Apache-2.0",
-      "commit": "2cf5477dd036"
+      "commit": "2cf5477dd036",
+      "gallery": true,
+      "canonical": "2619",
+      "aliases": []
     },
     {
       "code": "2620",
@@ -519,7 +616,10 @@
       "gif": "mihon/2620.gif",
       "summary": "caret:300ms / dot_hop:83ms",
       "license": "Apache-2.0",
-      "commit": "2cf5477dd036"
+      "commit": "2cf5477dd036",
+      "gallery": true,
+      "canonical": "2620",
+      "aliases": []
     },
     {
       "code": "3101",
@@ -536,7 +636,10 @@
       "cat": "按键",
       "summary": "桌面工具栏和表单动作",
       "license": "AGPL-3.0",
-      "commit": "c3263227592a"
+      "commit": "c3263227592a",
+      "gallery": false,
+      "canonical": "3101",
+      "aliases": []
     },
     {
       "code": "3102",
@@ -553,7 +656,12 @@
       "cat": "弹窗与面板",
       "summary": "模态窗口与嵌套交互层",
       "license": "AGPL-3.0",
-      "commit": "c3263227592a"
+      "commit": "c3263227592a",
+      "gallery": true,
+      "canonical": "3102",
+      "aliases": [
+        "3612"
+      ]
     },
     {
       "code": "3103",
@@ -571,7 +679,12 @@
       "card_size": "tall",
       "summary": "聊天资源/会话列表栏",
       "license": "AGPL-3.0",
-      "commit": "c3263227592a"
+      "commit": "c3263227592a",
+      "gallery": true,
+      "canonical": "3103",
+      "aliases": [
+        "3614"
+      ]
     },
     {
       "code": "3104",
@@ -588,7 +701,10 @@
       "cat": "导航与布局",
       "summary": "导航栏hidden/icon/full三态",
       "license": "AGPL-3.0",
-      "commit": "c3263227592a"
+      "commit": "c3263227592a",
+      "gallery": false,
+      "canonical": "3104",
+      "aliases": []
     },
     {
       "code": "3611",
@@ -606,7 +722,10 @@
       "gif": "cherry-studio/3611.gif",
       "summary": "220 ms",
       "license": "AGPL-3.0",
-      "commit": "c3263227592a"
+      "commit": "c3263227592a",
+      "gallery": false,
+      "canonical": "3611",
+      "aliases": []
     },
     {
       "code": "3612",
@@ -624,7 +743,12 @@
       "gif": "cherry-studio/3612.gif",
       "summary": "overlay_open:220ms / content_open:260ms / close:200ms",
       "license": "AGPL-3.0",
-      "commit": "c3263227592a"
+      "commit": "c3263227592a",
+      "gallery": false,
+      "canonical": "3102",
+      "aliases": [
+        "3102"
+      ]
     },
     {
       "code": "3613",
@@ -642,7 +766,10 @@
       "gif": "cherry-studio/3613.gif",
       "summary": "520 ms",
       "license": "AGPL-3.0",
-      "commit": "c3263227592a"
+      "commit": "c3263227592a",
+      "gallery": true,
+      "canonical": "3613",
+      "aliases": []
     },
     {
       "code": "3614",
@@ -657,11 +784,15 @@
       "engine": "web-native",
       "stage": "dark",
       "cat": "导航与布局",
-      "card_size": "tall",
       "gif": "cherry-studio/3614.gif",
       "summary": "300 ms · Motion easeInOut",
       "license": "AGPL-3.0",
-      "commit": "c3263227592a"
+      "commit": "c3263227592a",
+      "gallery": false,
+      "canonical": "3103",
+      "aliases": [
+        "3103"
+      ]
     },
     {
       "code": "3615",
@@ -680,7 +811,10 @@
       "gif": "cherry-studio/3615.gif",
       "summary": "open:150ms / close:120ms",
       "license": "AGPL-3.0",
-      "commit": "c3263227592a"
+      "commit": "c3263227592a",
+      "gallery": true,
+      "canonical": "3615",
+      "aliases": []
     },
     {
       "code": "3616",
@@ -698,7 +832,10 @@
       "gif": "cherry-studio/3616.gif",
       "summary": "动态物理时长",
       "license": "AGPL-3.0",
-      "commit": "c3263227592a"
+      "commit": "c3263227592a",
+      "gallery": false,
+      "canonical": "3616",
+      "aliases": []
     },
     {
       "code": "3617",
@@ -716,7 +853,10 @@
       "gif": "cherry-studio/3617.gif",
       "summary": "3000 ms · linear",
       "license": "AGPL-3.0",
-      "commit": "c3263227592a"
+      "commit": "c3263227592a",
+      "gallery": false,
+      "canonical": "3617",
+      "aliases": []
     },
     {
       "code": "3618",
@@ -734,7 +874,10 @@
       "gif": "cherry-studio/3618.gif",
       "summary": "width:300ms / input:300ms / button:100ms · Motion easeInOut，控制点未在组件中配置",
       "license": "AGPL-3.0",
-      "commit": "1fa4611dbb5a"
+      "commit": "1fa4611dbb5a",
+      "gallery": false,
+      "canonical": "3618",
+      "aliases": []
     },
     {
       "code": "3619",
@@ -752,7 +895,10 @@
       "gif": "cherry-studio/3619.gif",
       "summary": "动态物理时长 · Spring(response_s=0.13, damping_fraction=0.85)",
       "license": "AGPL-3.0",
-      "commit": "1fa4611dbb5a"
+      "commit": "1fa4611dbb5a",
+      "gallery": true,
+      "canonical": "3619",
+      "aliases": []
     },
     {
       "code": "3620",
@@ -770,7 +916,10 @@
       "gif": "cherry-studio/3620.gif",
       "summary": "blink:2000ms / fade:600ms",
       "license": "AGPL-3.0",
-      "commit": "1fa4611dbb5a"
+      "commit": "1fa4611dbb5a",
+      "gallery": true,
+      "canonical": "3620",
+      "aliases": []
     },
     {
       "code": "4101",
@@ -788,7 +937,12 @@
       "card_size": "tall",
       "summary": "从游戏grid进入详情且保留返回画面",
       "license": "GPL-3.0",
-      "commit": "f65e7a3d436b"
+      "commit": "f65e7a3d436b",
+      "gallery": true,
+      "canonical": "4101",
+      "aliases": [
+        "4618"
+      ]
     },
     {
       "code": "4102",
@@ -805,7 +959,10 @@
       "cat": "文本与视觉",
       "summary": "自定义渐变和True Black强调色",
       "license": "GPL-3.0",
-      "commit": "f65e7a3d436b"
+      "commit": "f65e7a3d436b",
+      "gallery": false,
+      "canonical": "4102",
+      "aliases": []
     },
     {
       "code": "4103",
@@ -822,7 +979,12 @@
       "cat": "导航与布局",
       "summary": "整窗口手柄/键盘焦点提示",
       "license": "GPL-3.0",
-      "commit": "f65e7a3d436b"
+      "commit": "f65e7a3d436b",
+      "gallery": true,
+      "canonical": "4103",
+      "aliases": [
+        "4613"
+      ]
     },
     {
       "code": "4104",
@@ -839,7 +1001,10 @@
       "cat": "导航与布局",
       "summary": "底部/侧边导航与用户界面缩放",
       "license": "GPL-3.0",
-      "commit": "f65e7a3d436b"
+      "commit": "f65e7a3d436b",
+      "gallery": false,
+      "canonical": "4104",
+      "aliases": []
     },
     {
       "code": "4105",
@@ -857,7 +1022,12 @@
       "card_size": "tall",
       "summary": "Hero页面的设置/启动复合层",
       "license": "GPL-3.0",
-      "commit": "f65e7a3d436b"
+      "commit": "f65e7a3d436b",
+      "gallery": true,
+      "canonical": "4105",
+      "aliases": [
+        "4616"
+      ]
     },
     {
       "code": "4106",
@@ -874,7 +1044,12 @@
       "cat": "按键",
       "summary": "手柄/触摸共用的启动主动作",
       "license": "GPL-3.0",
-      "commit": "f65e7a3d436b"
+      "commit": "f65e7a3d436b",
+      "gallery": true,
+      "canonical": "4106",
+      "aliases": [
+        "4611"
+      ]
     },
     {
       "code": "4107",
@@ -891,7 +1066,10 @@
       "cat": "导航与布局",
       "summary": "手柄LB/RB与触摸横向tab",
       "license": "GPL-3.0",
-      "commit": "f65e7a3d436b"
+      "commit": "f65e7a3d436b",
+      "gallery": false,
+      "canonical": "4107",
+      "aliases": []
     },
     {
       "code": "4611",
@@ -909,7 +1087,12 @@
       "gif": "droiddeck/4611.gif",
       "summary": "shadow:300ms · Spring(dampingRatio=0.5, stiffness=Spring.StiffnessMedium (依赖常量未展开))",
       "license": "GPL-3.0",
-      "commit": "f65e7a3d436b"
+      "commit": "f65e7a3d436b",
+      "gallery": false,
+      "canonical": "4106",
+      "aliases": [
+        "4106"
+      ]
     },
     {
       "code": "4612",
@@ -927,7 +1110,10 @@
       "gif": "droiddeck/4612.gif",
       "summary": "show:160ms / hide:120ms · Spring(lead, trail)",
       "license": "GPL-3.0",
-      "commit": "f65e7a3d436b"
+      "commit": "f65e7a3d436b",
+      "gallery": true,
+      "canonical": "4612",
+      "aliases": []
     },
     {
       "code": "4613",
@@ -945,7 +1131,12 @@
       "gif": "droiddeck/4613.gif",
       "summary": "动态物理时长 · Spring(lead, trail)",
       "license": "GPL-3.0",
-      "commit": "f65e7a3d436b"
+      "commit": "f65e7a3d436b",
+      "gallery": false,
+      "canonical": "4103",
+      "aliases": [
+        "4103"
+      ]
     },
     {
       "code": "4614",
@@ -963,7 +1154,10 @@
       "gif": "droiddeck/4614.gif",
       "summary": "动态物理时长 · LinearEasing",
       "license": "GPL-3.0",
-      "commit": "f65e7a3d436b"
+      "commit": "f65e7a3d436b",
+      "gallery": true,
+      "canonical": "4614",
+      "aliases": []
     },
     {
       "code": "4615",
@@ -981,7 +1175,10 @@
       "gif": "droiddeck/4615.gif",
       "summary": "动态物理时长 · Spring(dampingRatio=0.48, stiffness=lerp(110,190,travel/far))",
       "license": "GPL-3.0",
-      "commit": "f65e7a3d436b"
+      "commit": "f65e7a3d436b",
+      "gallery": true,
+      "canonical": "4615",
+      "aliases": []
     },
     {
       "code": "4616",
@@ -996,11 +1193,15 @@
       "engine": "web-native",
       "stage": "dark",
       "cat": "弹窗与面板",
-      "card_size": "tall",
       "gif": "droiddeck/4616.gif",
       "summary": "sink_open:260ms / piece_open:220ms / piece_exit:90ms · Spring(lift_open, lift_exit)",
       "license": "GPL-3.0",
-      "commit": "f65e7a3d436b"
+      "commit": "f65e7a3d436b",
+      "gallery": false,
+      "canonical": "4105",
+      "aliases": [
+        "4105"
+      ]
     },
     {
       "code": "4617",
@@ -1018,7 +1219,10 @@
       "gif": "droiddeck/4617.gif",
       "summary": "1900 ms",
       "license": "GPL-3.0",
-      "commit": "f65e7a3d436b"
+      "commit": "f65e7a3d436b",
+      "gallery": true,
+      "canonical": "4617",
+      "aliases": []
     },
     {
       "code": "4618",
@@ -1033,11 +1237,15 @@
       "engine": "web-native",
       "stage": "dark",
       "cat": "卡片",
-      "card_size": "tall",
       "gif": "droiddeck/4618.gif",
       "summary": "target_content_in:240ms / target_tile_out:220ms / ordinary_content_in:320ms · Spring(ordinary_enter_ratio=0.5, ordinary_enter_stiffness=lerp(150,260,lead))",
       "license": "GPL-3.0",
-      "commit": "f65e7a3d436b"
+      "commit": "f65e7a3d436b",
+      "gallery": false,
+      "canonical": "4101",
+      "aliases": [
+        "4101"
+      ]
     },
     {
       "code": "4619",
@@ -1055,7 +1263,10 @@
       "gif": "droiddeck/4619.gif",
       "summary": "enter:380ms / exit:320ms",
       "license": "GPL-3.0",
-      "commit": "f65e7a3d436b"
+      "commit": "f65e7a3d436b",
+      "gallery": true,
+      "canonical": "4619",
+      "aliases": []
     },
     {
       "code": "4620",
@@ -1074,7 +1285,10 @@
       "gif": "droiddeck/4620.gif",
       "summary": "dim:260ms / tint:200ms / item:220ms · Spring(damping_ratio=0.8, stiffness=380)",
       "license": "GPL-3.0",
-      "commit": "bbb058a675f9"
+      "commit": "bbb058a675f9",
+      "gallery": true,
+      "canonical": "4620",
+      "aliases": []
     },
     {
       "code": "4621",
@@ -1093,7 +1307,10 @@
       "gif": "droiddeck/4621.gif",
       "summary": "动态物理时长",
       "license": "GPL-3.0",
-      "commit": "bbb058a675f9"
+      "commit": "bbb058a675f9",
+      "gallery": true,
+      "canonical": "4621",
+      "aliases": []
     },
     {
       "code": "4622",
@@ -1112,7 +1329,10 @@
       "gif": "droiddeck/4622.gif",
       "summary": "ripple:1250ms / impact:2200ms / drift:75000ms",
       "license": "GPL-3.0",
-      "commit": "bbb058a675f9"
+      "commit": "bbb058a675f9",
+      "gallery": true,
+      "canonical": "4622",
+      "aliases": []
     },
     {
       "code": "4623",
@@ -1131,7 +1351,10 @@
       "gif": "droiddeck/4623.gif",
       "summary": "动态物理时长",
       "license": "GPL-3.0",
-      "commit": "bbb058a675f9"
+      "commit": "bbb058a675f9",
+      "gallery": true,
+      "canonical": "4623",
+      "aliases": []
     },
     {
       "code": "4624",
@@ -1149,7 +1372,10 @@
       "gif": "droiddeck/4624.gif",
       "summary": "collapse:150ms / flight:300ms",
       "license": "GPL-3.0",
-      "commit": "bbb058a675f9"
+      "commit": "bbb058a675f9",
+      "gallery": true,
+      "canonical": "4624",
+      "aliases": []
     },
     {
       "code": "5101",
@@ -1166,7 +1392,15 @@
       "cat": "下拉与菜单",
       "summary": "依附于 Premium 的月付和年付选择，收起时保留当前值并作为预览。",
       "license": "MIT (upstream original contributions only; video excerpts excluded)",
-      "commit": "190a9fca0dca"
+      "commit": "190a9fca0dca",
+      "gallery": false,
+      "canonical": "5102",
+      "aliases": [
+        "5102",
+        "5611",
+        "5612",
+        "5613"
+      ]
     },
     {
       "code": "5102",
@@ -1183,7 +1417,15 @@
       "cat": "下拉与菜单",
       "summary": "二选一方案，只有付费档需要周期。包含一个常驻的计费子组件。",
       "license": "MIT (upstream original contributions only; video excerpts excluded)",
-      "commit": "190a9fca0dca"
+      "commit": "190a9fca0dca",
+      "gallery": true,
+      "canonical": "5102",
+      "aliases": [
+        "5101",
+        "5611",
+        "5612",
+        "5613"
+      ]
     },
     {
       "code": "5611",
@@ -1201,7 +1443,15 @@
       "gif": "smooth-option-switcher/5611.gif",
       "summary": "left:500ms / selected_text:500ms / unselected_text:500ms · cubic-bezier",
       "license": "MIT (upstream original contributions only; video excerpts excluded)",
-      "commit": "190a9fca0dca"
+      "commit": "190a9fca0dca",
+      "gallery": false,
+      "canonical": "5102",
+      "aliases": [
+        "5102",
+        "5101",
+        "5612",
+        "5613"
+      ]
     },
     {
       "code": "5612",
@@ -1219,7 +1469,15 @@
       "gif": "smooth-option-switcher/5612.gif",
       "summary": "slider:500ms / free_text:100ms · cubic-bezier",
       "license": "MIT (upstream original contributions only; video excerpts excluded)",
-      "commit": "190a9fca0dca"
+      "commit": "190a9fca0dca",
+      "gallery": false,
+      "canonical": "5102",
+      "aliases": [
+        "5102",
+        "5101",
+        "5611",
+        "5613"
+      ]
     },
     {
       "code": "5613",
@@ -1237,7 +1495,15 @@
       "gif": "smooth-option-switcher/5613.gif",
       "summary": "title:300ms / menu:500ms / dot:500ms · cubic-bezier",
       "license": "MIT (upstream original contributions only; video excerpts excluded)",
-      "commit": "190a9fca0dca"
+      "commit": "190a9fca0dca",
+      "gallery": false,
+      "canonical": "5102",
+      "aliases": [
+        "5102",
+        "5101",
+        "5611",
+        "5612"
+      ]
     },
     {
       "code": "6101",
@@ -1254,7 +1520,14 @@
       "cat": "按键",
       "summary": "需要确认的设备命令或异步保存。",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": true,
+      "canonical": "6101",
+      "aliases": [
+        "6611",
+        "6614",
+        "6618"
+      ]
     },
     {
       "code": "6102",
@@ -1271,7 +1544,12 @@
       "cat": "复选与单选",
       "summary": "一个独立开关。",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": false,
+      "canonical": "6102",
+      "aliases": [
+        "6619"
+      ]
     },
     {
       "code": "6103",
@@ -1288,7 +1566,10 @@
       "cat": "复选与单选",
       "summary": "在短标签下标出持久状态。",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": false,
+      "canonical": "6103",
+      "aliases": []
     },
     {
       "code": "6104",
@@ -1305,7 +1586,12 @@
       "cat": "复选与单选",
       "summary": "紧凑单行模式选择。",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": false,
+      "canonical": "6104",
+      "aliases": [
+        "6612"
+      ]
     },
     {
       "code": "6105",
@@ -1322,7 +1608,12 @@
       "cat": "弹窗与面板",
       "summary": "少量互斥动作与短提示。",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": true,
+      "canonical": "6105",
+      "aliases": [
+        "6615"
+      ]
     },
     {
       "code": "6106",
@@ -1339,7 +1630,12 @@
       "cat": "弹窗与面板",
       "summary": "以屏边承载次级任务。",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": true,
+      "canonical": "6106",
+      "aliases": [
+        "6617"
+      ]
     },
     {
       "code": "6107",
@@ -1356,7 +1652,10 @@
       "cat": "输入框与键盘",
       "summary": "接收字符设备或屏上输入法的短文本。",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": false,
+      "canonical": "6107",
+      "aliases": []
     },
     {
       "code": "6108",
@@ -1373,7 +1672,10 @@
       "cat": "输入框与键盘",
       "summary": "没有外接键盘时输入英文或符号。",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": false,
+      "canonical": "6108",
+      "aliases": []
     },
     {
       "code": "6109",
@@ -1390,7 +1692,12 @@
       "cat": "文本与视觉",
       "summary": "在狭窄区域内保留一行完整名称。",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": false,
+      "canonical": "6109",
+      "aliases": [
+        "6620"
+      ]
     },
     {
       "code": "6110",
@@ -1407,7 +1714,14 @@
       "cat": "列表与滚动",
       "summary": "用方向键浏览长于视口的菜单。",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": true,
+      "canonical": "6110",
+      "aliases": [
+        "6613",
+        "6621",
+        "6622"
+      ]
     },
     {
       "code": "6111",
@@ -1424,7 +1738,10 @@
       "cat": "列表与滚动",
       "summary": "标题与一个尾值共同触发操作。",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": false,
+      "canonical": "6111",
+      "aliases": []
     },
     {
       "code": "6112",
@@ -1441,7 +1758,10 @@
       "cat": "复选与单选",
       "summary": "多行中选一个持久值。",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": false,
+      "canonical": "6112",
+      "aliases": []
     },
     {
       "code": "6113",
@@ -1458,7 +1778,12 @@
       "cat": "列表与滚动",
       "summary": "单轴或双轴浏览超出视口的内容。",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": true,
+      "canonical": "6113",
+      "aliases": [
+        "6616"
+      ]
     },
     {
       "code": "6114",
@@ -1475,7 +1800,10 @@
       "cat": "下拉与菜单",
       "summary": "主页面只显示当前值，进入二级界面单选。",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": false,
+      "canonical": "6114",
+      "aliases": []
     },
     {
       "code": "6115",
@@ -1492,7 +1820,12 @@
       "cat": "提示与通知",
       "summary": "短暂反馈保存或切换结果。",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": false,
+      "canonical": "6115",
+      "aliases": [
+        "6623"
+      ]
     },
     {
       "code": "6116",
@@ -1509,7 +1842,10 @@
       "cat": "开关",
       "summary": "同一行组合多个独立选项。",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": false,
+      "canonical": "6116",
+      "aliases": []
     },
     {
       "code": "6611",
@@ -1527,7 +1863,14 @@
       "gif": "lilt/6611.gif",
       "summary": "动态物理时长 · Spring(Snappy, Bouncy)",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": false,
+      "canonical": "6101",
+      "aliases": [
+        "6101",
+        "6614",
+        "6618"
+      ]
     },
     {
       "code": "6612",
@@ -1545,7 +1888,12 @@
       "gif": "lilt/6612.gif",
       "summary": "动态物理时长 · Spring(ChipSpring)",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": false,
+      "canonical": "6104",
+      "aliases": [
+        "6104"
+      ]
     },
     {
       "code": "6613",
@@ -1563,7 +1911,14 @@
       "gif": "lilt/6613.gif",
       "summary": "动态物理时长",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": false,
+      "canonical": "6110",
+      "aliases": [
+        "6110",
+        "6621",
+        "6622"
+      ]
     },
     {
       "code": "6614",
@@ -1581,7 +1936,14 @@
       "gif": "lilt/6614.gif",
       "summary": "动态物理时长 · Spring(Interactive, CursorRelease)",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": false,
+      "canonical": "6101",
+      "aliases": [
+        "6101",
+        "6611",
+        "6618"
+      ]
     },
     {
       "code": "6615",
@@ -1599,7 +1961,12 @@
       "gif": "lilt/6615.gif",
       "summary": "动态物理时长 · Spring(Default)",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": false,
+      "canonical": "6105",
+      "aliases": [
+        "6105"
+      ]
     },
     {
       "code": "6616",
@@ -1617,7 +1984,12 @@
       "gif": "lilt/6616.gif",
       "summary": "动态物理时长 · Spring(Default, Snappy) · 跟手 Jump，释放走 wave",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": false,
+      "canonical": "6113",
+      "aliases": [
+        "6113"
+      ]
     },
     {
       "code": "6617",
@@ -1635,7 +2007,12 @@
       "gif": "lilt/6617.gif",
       "summary": "动态物理时长 · Spring(Smooth)",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": false,
+      "canonical": "6106",
+      "aliases": [
+        "6106"
+      ]
     },
     {
       "code": "6618",
@@ -1653,7 +2030,14 @@
       "gif": "lilt/6618.gif",
       "summary": "动态物理时长 · Spring(Snappy) · 蓄力逐帧线性累加，回退 Snappy",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": false,
+      "canonical": "6101",
+      "aliases": [
+        "6101",
+        "6611",
+        "6614"
+      ]
     },
     {
       "code": "6619",
@@ -1671,7 +2055,12 @@
       "gif": "lilt/6619.gif",
       "summary": "动态物理时长 · Spring(Bouncy)",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": false,
+      "canonical": "6102",
+      "aliases": [
+        "6102"
+      ]
     },
     {
       "code": "6620",
@@ -1689,7 +2078,12 @@
       "gif": "lilt/6620.gif",
       "summary": "动态物理时长 · Spring(Default) · 前进线性，返回 Default",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": false,
+      "canonical": "6109",
+      "aliases": [
+        "6109"
+      ]
     },
     {
       "code": "6621",
@@ -1707,7 +2101,14 @@
       "gif": "lilt/6621.gif",
       "summary": "动态物理时长 · Spring(Smooth, CursorLeap)",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": false,
+      "canonical": "6110",
+      "aliases": [
+        "6110",
+        "6613",
+        "6622"
+      ]
     },
     {
       "code": "6622",
@@ -1725,7 +2126,14 @@
       "gif": "lilt/6622.gif",
       "summary": "动态物理时长 · Spring(Default, Snappy) · 按距离拉长 Response，同帧启动",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": false,
+      "canonical": "6110",
+      "aliases": [
+        "6110",
+        "6613",
+        "6621"
+      ]
     },
     {
       "code": "6623",
@@ -1743,7 +2151,12 @@
       "gif": "lilt/6623.gif",
       "summary": "动态物理时长 · Spring(Smooth)",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": false,
+      "canonical": "6115",
+      "aliases": [
+        "6115"
+      ]
     },
     {
       "code": "6624",
@@ -1761,7 +2174,10 @@
       "gif": "lilt/6624.gif",
       "summary": "动态物理时长 · Spring(CursorLeap)",
       "license": "MIT",
-      "commit": "3dbdc3fa3826"
+      "commit": "3dbdc3fa3826",
+      "gallery": true,
+      "canonical": "6624",
+      "aliases": []
     },
     {
       "code": "7101",
@@ -1778,7 +2194,12 @@
       "cat": "按键",
       "summary": "需要强烈物理按压反馈的主操作触发按钮（来源 Buttons/cssbuttons-io_evil-monkey-41.html，作者 cssbu",
       "license": "MIT",
-      "commit": "adbd2adde0a2"
+      "commit": "adbd2adde0a2",
+      "gallery": true,
+      "canonical": "7101",
+      "aliases": [
+        "7611"
+      ]
     },
     {
       "code": "7102",
@@ -1795,7 +2216,12 @@
       "cat": "开关",
       "summary": "以颜色、滑块位移、拖尾短线和内部叉号/对勾双图标互换表达二态偏好（来源 Toggle-switches/Galahhad_modern-quai",
       "license": "MIT",
-      "commit": "adbd2adde0a2"
+      "commit": "adbd2adde0a2",
+      "gallery": false,
+      "canonical": "7102",
+      "aliases": [
+        "7612"
+      ]
     },
     {
       "code": "7103",
@@ -1812,7 +2238,12 @@
       "cat": "输入框与键盘",
       "summary": "聚焦或有值时通过逐字波浪上浮标签与中心展开下划线强化输入引导（来源 Inputs/AbanoubMagdy1_afraid-yak-99.htm",
       "license": "MIT",
-      "commit": "adbd2adde0a2"
+      "commit": "adbd2adde0a2",
+      "gallery": false,
+      "canonical": "7103",
+      "aliases": [
+        "7613"
+      ]
     },
     {
       "code": "7104",
@@ -1829,7 +2260,12 @@
       "cat": "卡片",
       "summary": "在有限面积内承载正面摘要与背面详情双层内容（来源 Cards/joe-watson-sbf_little-goat-24.html，作者 joe",
       "license": "MIT",
-      "commit": "adbd2adde0a2"
+      "commit": "adbd2adde0a2",
+      "gallery": true,
+      "canonical": "7104",
+      "aliases": [
+        "7614"
+      ]
     },
     {
       "code": "7105",
@@ -1846,7 +2282,12 @@
       "cat": "复选与单选",
       "summary": "保留键盘可访问性并提供精致 SVG 描边与扩散波纹的多选框（来源 Checkboxes/Shoh2008_perfect-mouse-3.htm",
       "license": "MIT",
-      "commit": "adbd2adde0a2"
+      "commit": "adbd2adde0a2",
+      "gallery": false,
+      "canonical": "7105",
+      "aliases": [
+        "7615"
+      ]
     },
     {
       "code": "7106",
@@ -1863,7 +2304,12 @@
       "cat": "提示与通知",
       "summary": "为按钮或术语标签提供回拉过冲弹性跃出的简短提示气泡（来源 Tooltips/elijahgummer_slimy-bobcat-84.html，",
       "license": "MIT",
-      "commit": "adbd2adde0a2"
+      "commit": "adbd2adde0a2",
+      "gallery": false,
+      "canonical": "7106",
+      "aliases": [
+        "7616"
+      ]
     },
     {
       "code": "7611",
@@ -1881,7 +2327,12 @@
       "gif": "uiverse-galaxy/7611.gif",
       "summary": "release:600ms / hover:250ms / press:34ms",
       "license": "MIT",
-      "commit": "adbd2adde0a2"
+      "commit": "adbd2adde0a2",
+      "gallery": false,
+      "canonical": "7101",
+      "aliases": [
+        "7101"
+      ]
     },
     {
       "code": "7612",
@@ -1899,7 +2350,12 @@
       "gif": "uiverse-galaxy/7612.gif",
       "summary": "switch:200ms / circle:200ms / icon:200ms",
       "license": "MIT",
-      "commit": "adbd2adde0a2"
+      "commit": "adbd2adde0a2",
+      "gallery": false,
+      "canonical": "7102",
+      "aliases": [
+        "7102"
+      ]
     },
     {
       "code": "7613",
@@ -1917,7 +2373,12 @@
       "gif": "uiverse-galaxy/7613.gif",
       "summary": "char:200ms / bar:200ms · ease",
       "license": "MIT",
-      "commit": "adbd2adde0a2"
+      "commit": "adbd2adde0a2",
+      "gallery": false,
+      "canonical": "7103",
+      "aliases": [
+        "7103"
+      ]
     },
     {
       "code": "7614",
@@ -1935,7 +2396,12 @@
       "gif": "uiverse-galaxy/7614.gif",
       "summary": "800 ms · css-default-ease",
       "license": "MIT",
-      "commit": "adbd2adde0a2"
+      "commit": "adbd2adde0a2",
+      "gallery": false,
+      "canonical": "7104",
+      "aliases": [
+        "7104"
+      ]
     },
     {
       "code": "7615",
@@ -1953,7 +2419,12 @@
       "gif": "uiverse-galaxy/7615.gif",
       "summary": "stroke_check:400ms / stroke_uncheck:200ms / ripple:1500ms",
       "license": "MIT",
-      "commit": "adbd2adde0a2"
+      "commit": "adbd2adde0a2",
+      "gallery": false,
+      "canonical": "7105",
+      "aliases": [
+        "7105"
+      ]
     },
     {
       "code": "7616",
@@ -1971,7 +2442,12 @@
       "gif": "uiverse-galaxy/7616.gif",
       "summary": "300 ms · cubic-bezier",
       "license": "MIT",
-      "commit": "adbd2adde0a2"
+      "commit": "adbd2adde0a2",
+      "gallery": false,
+      "canonical": "7106",
+      "aliases": [
+        "7106"
+      ]
     },
     {
       "code": "7617",
@@ -1989,7 +2465,10 @@
       "gif": "uiverse-galaxy/7617.gif",
       "summary": "2400 ms · cubic-bezier",
       "license": "MIT",
-      "commit": "adbd2adde0a2"
+      "commit": "adbd2adde0a2",
+      "gallery": true,
+      "canonical": "7617",
+      "aliases": []
     },
     {
       "code": "7618",
@@ -2007,7 +2486,10 @@
       "gif": "uiverse-galaxy/7618.gif",
       "summary": "4000 ms · linear",
       "license": "MIT",
-      "commit": "adbd2adde0a2"
+      "commit": "adbd2adde0a2",
+      "gallery": true,
+      "canonical": "7618",
+      "aliases": []
     },
     {
       "code": "7619",
@@ -2025,7 +2507,10 @@
       "gif": "uiverse-galaxy/7619.gif",
       "summary": "outer:10000ms / inner:3000ms · linear",
       "license": "MIT",
-      "commit": "adbd2adde0a2"
+      "commit": "adbd2adde0a2",
+      "gallery": true,
+      "canonical": "7619",
+      "aliases": []
     },
     {
       "code": "8101",
@@ -2042,7 +2527,12 @@
       "cat": "开关",
       "summary": "强调触感与因果反馈的二元功能开关，支持单文件离线导出。",
       "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
-      "commit": "a82d4693aa96"
+      "commit": "a82d4693aa96",
+      "gallery": true,
+      "canonical": "8101",
+      "aliases": [
+        "8611"
+      ]
     },
     {
       "code": "8102",
@@ -2059,7 +2549,12 @@
       "cat": "滑块与旋钮",
       "summary": "0–10 离散档位旋转滑块，结合档位吸力、越界橡皮筋与解析阻尼弹簧落位。",
       "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
-      "commit": "a82d4693aa96"
+      "commit": "a82d4693aa96",
+      "gallery": true,
+      "canonical": "8102",
+      "aliases": [
+        "8612"
+      ]
     },
     {
       "code": "8103",
@@ -2076,7 +2571,12 @@
       "cat": "按键",
       "summary": "删除等破坏性操作的防误触按住确认按钮，结合短按礼貌提示、后半微颤预警与收缩对勾。",
       "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
-      "commit": "a82d4693aa96"
+      "commit": "a82d4693aa96",
+      "gallery": true,
+      "canonical": "8103",
+      "aliases": [
+        "8613"
+      ]
     },
     {
       "code": "8104",
@@ -2093,7 +2593,12 @@
       "cat": "滑块与旋钮",
       "summary": "0–99 机械里程表风格数字步进器，跨位方向一致且支持长按渐进加速与触边轻晃。",
       "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
-      "commit": "a82d4693aa96"
+      "commit": "a82d4693aa96",
+      "gallery": true,
+      "canonical": "8104",
+      "aliases": [
+        "8614"
+      ]
     },
     {
       "code": "8105",
@@ -2110,7 +2615,10 @@
       "cat": "滑块与旋钮",
       "summary": "基于原生 <input type=\"range\"> 渐进增强的 5 档离散滑块（XS–XL），保留完整原生表单与读屏能力。",
       "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
-      "commit": "a82d4693aa96"
+      "commit": "a82d4693aa96",
+      "gallery": false,
+      "canonical": "8105",
+      "aliases": []
     },
     {
       "code": "8106",
@@ -2127,7 +2635,10 @@
       "cat": "下拉与菜单",
       "summary": "浮动主按钮沿上方圆弧错峰展开 4 个快捷动作，并用原生 inert 隔离收起态子项。",
       "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
-      "commit": "a82d4693aa96"
+      "commit": "a82d4693aa96",
+      "gallery": true,
+      "canonical": "8106",
+      "aliases": []
     },
     {
       "code": "8611",
@@ -2145,7 +2656,12 @@
       "gif": "ui-moments/8611.gif",
       "summary": "knob_translate:520ms / knob_squash:520ms / fill_on:640ms",
       "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
-      "commit": "a82d4693aa96"
+      "commit": "a82d4693aa96",
+      "gallery": false,
+      "canonical": "8101",
+      "aliases": [
+        "8101"
+      ]
     },
     {
       "code": "8612",
@@ -2163,7 +2679,12 @@
       "gif": "ui-moments/8612.gif",
       "summary": "spring_cutoff:480ms / value_flip:260ms / tick_pop:300ms · Spring(model=closed-form damped harmonic oscillator, decay_rate=15, damped_freq_rad_s=13)",
       "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
-      "commit": "a82d4693aa96"
+      "commit": "a82d4693aa96",
+      "gallery": false,
+      "canonical": "8102",
+      "aliases": [
+        "8102"
+      ]
     },
     {
       "code": "8613",
@@ -2181,7 +2702,12 @@
       "gif": "ui-moments/8613.gif",
       "summary": "hold_fill:1100ms / tremble_cycle:110ms / width_morph:550ms · Spring(rewind)",
       "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
-      "commit": "a82d4693aa96"
+      "commit": "a82d4693aa96",
+      "gallery": false,
+      "canonical": "8103",
+      "aliases": [
+        "8103"
+      ]
     },
     {
       "code": "8614",
@@ -2199,7 +2725,12 @@
       "gif": "ui-moments/8614.gif",
       "summary": "digit_roll:420ms / boundary_nudge:300ms / button_press:120ms",
       "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
-      "commit": "a82d4693aa96"
+      "commit": "a82d4693aa96",
+      "gallery": false,
+      "canonical": "8104",
+      "aliases": [
+        "8104"
+      ]
     },
     {
       "code": "8615",
@@ -2217,7 +2748,10 @@
       "gif": "ui-moments/8615.gif",
       "summary": "spring_cutoff:480ms / press_scale:45ms / reduced_motion_nudge_reset:150ms · Spring(model=closed-form damped harmonic oscillator, decay_rate=15, damped_freq_rad_s=13)",
       "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
-      "commit": "a82d4693aa96"
+      "commit": "a82d4693aa96",
+      "gallery": true,
+      "canonical": "8615",
+      "aliases": []
     },
     {
       "code": "8616",
@@ -2235,7 +2769,10 @@
       "gif": "ui-moments/8616.gif",
       "summary": "completion_bounce:260ms / hint_wave:1600ms / knob_press:45ms · Spring(model=closed-form damped harmonic oscillator, decay_rate=15, damped_freq_rad_s=13)",
       "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
-      "commit": "a82d4693aa96"
+      "commit": "a82d4693aa96",
+      "gallery": true,
+      "canonical": "8616",
+      "aliases": []
     },
     {
       "code": "8617",
@@ -2253,7 +2790,10 @@
       "gif": "ui-moments/8617.gif",
       "summary": "heart_like:520ms / heart_unlike:240ms / ring:520ms",
       "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
-      "commit": "a82d4693aa96"
+      "commit": "a82d4693aa96",
+      "gallery": true,
+      "canonical": "8617",
+      "aliases": []
     },
     {
       "code": "8618",
@@ -2271,7 +2811,10 @@
       "gif": "ui-moments/8618.gif",
       "summary": "2400 ms",
       "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
-      "commit": "a82d4693aa96"
+      "commit": "a82d4693aa96",
+      "gallery": true,
+      "canonical": "8618",
+      "aliases": []
     },
     {
       "code": "8619",
@@ -2289,7 +2832,10 @@
       "gif": "ui-moments/8619.gif",
       "summary": "动态物理时长",
       "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
-      "commit": "a82d4693aa96"
+      "commit": "a82d4693aa96",
+      "gallery": true,
+      "canonical": "8619",
+      "aliases": []
     },
     {
       "code": "8620",
@@ -2307,7 +2853,10 @@
       "gif": "ui-moments/8620.gif",
       "summary": "动态物理时长",
       "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
-      "commit": "a82d4693aa96"
+      "commit": "a82d4693aa96",
+      "gallery": true,
+      "canonical": "8620",
+      "aliases": []
     },
     {
       "code": "8621",
@@ -2325,7 +2874,10 @@
       "gif": "ui-moments/8621.gif",
       "summary": "动态物理时长",
       "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
-      "commit": "a82d4693aa96"
+      "commit": "a82d4693aa96",
+      "gallery": true,
+      "canonical": "8621",
+      "aliases": []
     },
     {
       "code": "8622",
@@ -2343,7 +2895,10 @@
       "gif": "ui-moments/8622.gif",
       "summary": "动态物理时长",
       "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
-      "commit": "a82d4693aa96"
+      "commit": "a82d4693aa96",
+      "gallery": true,
+      "canonical": "8622",
+      "aliases": []
     },
     {
       "code": "8623",
@@ -2361,7 +2916,10 @@
       "gif": "ui-moments/8623.gif",
       "summary": "动态物理时长",
       "license": "MIT (original controls, loaders, site & tooling; third-party vendor packages & Geist OFL-1.1 fonts excluded)",
-      "commit": "a82d4693aa96"
+      "commit": "a82d4693aa96",
+      "gallery": true,
+      "canonical": "8623",
+      "aliases": []
     },
     {
       "code": "9101",
@@ -2386,7 +2944,10 @@
         "doc": "projects/ghost-downloader-3/native-demos/README.md",
         "cmd": "python projects/ghost-downloader-3/native-demos/qt_motion_studio.py --tab segmented-progress-easing",
         "tab": "segmented-progress-easing"
-      }
+      },
+      "gallery": true,
+      "canonical": "9101",
+      "aliases": []
     },
     {
       "code": "9102",
@@ -2410,7 +2971,12 @@
         "doc": "projects/ghost-downloader-3/native-demos/README.md",
         "cmd": "python projects/ghost-downloader-3/native-demos/qt_motion_studio.py --tab segmented-progress-easing",
         "tab": "segmented-progress-easing"
-      }
+      },
+      "gallery": true,
+      "canonical": "9102",
+      "aliases": [
+        "9312"
+      ]
     },
     {
       "code": "9103",
@@ -2435,7 +3001,12 @@
         "doc": "projects/ghost-downloader-3/native-demos/README.md",
         "cmd": "python projects/ghost-downloader-3/native-demos/qt_motion_studio.py --tab popup-slide-stack",
         "tab": "popup-slide-stack"
-      }
+      },
+      "gallery": true,
+      "canonical": "9103",
+      "aliases": [
+        "9311"
+      ]
     },
     {
       "code": "9104",
@@ -2459,7 +3030,10 @@
         "doc": "projects/ghost-downloader-3/native-demos/README.md",
         "cmd": "python projects/ghost-downloader-3/native-demos/qt_motion_studio.py --tab editable-label-underline",
         "tab": "editable-label-underline"
-      }
+      },
+      "gallery": true,
+      "canonical": "9104",
+      "aliases": []
     },
     {
       "code": "9105",
@@ -2484,7 +3058,12 @@
         "doc": "projects/ghost-downloader-3/native-demos/README.md",
         "cmd": "python projects/ghost-downloader-3/native-demos/qt_motion_studio.py --tab setting-group-collapse",
         "tab": "setting-group-collapse"
-      }
+      },
+      "gallery": true,
+      "canonical": "9105",
+      "aliases": [
+        "9314"
+      ]
     },
     {
       "code": "9106",
@@ -2508,7 +3087,10 @@
         "doc": "projects/ghost-downloader-3/native-demos/README.md",
         "cmd": "python projects/ghost-downloader-3/native-demos/qt_motion_studio.py --tab segmented-progress-easing",
         "tab": "segmented-progress-easing"
-      }
+      },
+      "gallery": true,
+      "canonical": "9106",
+      "aliases": []
     },
     {
       "code": "9311",
@@ -2523,7 +3105,6 @@
       "engine": "web-native",
       "stage": "dark",
       "cat": "提示与通知",
-      "card_size": "tall",
       "gif": "ghost-downloader-3/9311.gif",
       "summary": "enter:333ms / exit:167ms / move:250ms",
       "license": "GPL-3.0",
@@ -2534,7 +3115,12 @@
         "doc": "projects/ghost-downloader-3/native-demos/README.md",
         "cmd": "python projects/ghost-downloader-3/native-demos/qt_motion_studio.py --tab popup-slide-stack",
         "tab": "popup-slide-stack"
-      }
+      },
+      "gallery": false,
+      "canonical": "9103",
+      "aliases": [
+        "9103"
+      ]
     },
     {
       "code": "9312",
@@ -2559,7 +3145,12 @@
         "doc": "projects/ghost-downloader-3/native-demos/README.md",
         "cmd": "python projects/ghost-downloader-3/native-demos/qt_motion_studio.py --tab segmented-progress-easing",
         "tab": "segmented-progress-easing"
-      }
+      },
+      "gallery": false,
+      "canonical": "9102",
+      "aliases": [
+        "9102"
+      ]
     },
     {
       "code": "9313",
@@ -2584,7 +3175,10 @@
         "doc": "projects/ghost-downloader-3/native-demos/README.md",
         "cmd": "python projects/ghost-downloader-3/native-demos/qt_motion_studio.py --tab install-button-spinner",
         "tab": "install-button-spinner"
-      }
+      },
+      "gallery": true,
+      "canonical": "9313",
+      "aliases": []
     },
     {
       "code": "9314",
@@ -2599,7 +3193,6 @@
       "engine": "web-native",
       "stage": "dark",
       "cat": "卡片",
-      "card_size": "tall",
       "gif": "ghost-downloader-3/9314.gif",
       "summary": "height:200ms · qt-out-cubic",
       "license": "GPL-3.0",
@@ -2610,7 +3203,12 @@
         "doc": "projects/ghost-downloader-3/native-demos/README.md",
         "cmd": "python projects/ghost-downloader-3/native-demos/qt_motion_studio.py --tab setting-group-collapse",
         "tab": "setting-group-collapse"
-      }
+      },
+      "gallery": false,
+      "canonical": "9105",
+      "aliases": [
+        "9105"
+      ]
     },
     {
       "code": "9315",
@@ -2635,7 +3233,10 @@
         "doc": "projects/ghost-downloader-3/native-demos/README.md",
         "cmd": "python projects/ghost-downloader-3/native-demos/qt_motion_studio.py --tab editable-label-underline",
         "tab": "editable-label-underline"
-      }
+      },
+      "gallery": false,
+      "canonical": "9315",
+      "aliases": []
     },
     {
       "code": "9316",
@@ -2660,7 +3261,10 @@
         "doc": "projects/ghost-downloader-3/native-demos/README.md",
         "cmd": "python projects/ghost-downloader-3/native-demos/qt_motion_studio.py --tab progress-toast-fill",
         "tab": "progress-toast-fill"
-      }
+      },
+      "gallery": false,
+      "canonical": "9316",
+      "aliases": []
     },
     {
       "code": "9501",
@@ -2678,7 +3282,12 @@
       "card_size": "tall",
       "summary": "统一托管固定、悬浮、分体三种键盘形态，覆盖单手侧栏、折叠屏对称避让、四角缩放、任意角旋转、贴底回归与锁定。",
       "license": "GPL-3.0",
-      "commit": "d989f28c0360"
+      "commit": "d989f28c0360",
+      "gallery": true,
+      "canonical": "9501",
+      "aliases": [
+        "9815"
+      ]
     },
     {
       "code": "9502",
@@ -2695,7 +3304,12 @@
       "cat": "输入框与键盘",
       "summary": "在不重组键盘行、不被卡片裁切的前提下提供零延迟单键按压浮标与 Gboard 三层视觉长按胶囊选择器。",
       "license": "GPL-3.0",
-      "commit": "d989f28c0360"
+      "commit": "d989f28c0360",
+      "gallery": true,
+      "canonical": "9502",
+      "aliases": [
+        "9813"
+      ]
     },
     {
       "code": "9503",
@@ -2713,7 +3327,12 @@
       "card_size": "tall",
       "summary": "键盘顶栏统一承接空闲快捷工具栏/剪贴板预览，以及输入态候选词列表、拉动展开与长按拖选改局部。",
       "license": "GPL-3.0",
-      "commit": "d989f28c0360"
+      "commit": "d989f28c0360",
+      "gallery": true,
+      "canonical": "9503",
+      "aliases": [
+        "9817"
+      ]
     },
     {
       "code": "9504",
@@ -2730,7 +3349,10 @@
       "cat": "输入框与键盘",
       "summary": "为键盘按键与面板提供原有/霓光/折面/磨砂玻璃/三档 AGSL 液态透镜表面，在复杂壁纸与透明底上恒保 4.5:1 可读。",
       "license": "GPL-3.0",
-      "commit": "d989f28c0360"
+      "commit": "d989f28c0360",
+      "gallery": true,
+      "canonical": "9504",
+      "aliases": []
     },
     {
       "code": "9505",
@@ -2747,7 +3369,10 @@
       "cat": "输入框与键盘",
       "summary": "支持中/英/日连写、叠写、LaTeX 公式手写与 S Pen 压感书写/橡皮擦，支持半屏与全屏透明书写层平滑切换。",
       "license": "GPL-3.0",
-      "commit": "d989f28c0360"
+      "commit": "d989f28c0360",
+      "gallery": true,
+      "canonical": "9505",
+      "aliases": []
     },
     {
       "code": "9506",
@@ -2764,7 +3389,10 @@
       "cat": "提示与通知",
       "summary": "面向听障与老年人群，将周围人声、手机媒体与免提通话离线转为低抖动实时字幕，并辅以说话人色点与频谱声带。",
       "license": "GPL-3.0",
-      "commit": "d989f28c0360"
+      "commit": "d989f28c0360",
+      "gallery": true,
+      "canonical": "9506",
+      "aliases": []
     },
     {
       "code": "9601",
@@ -2781,7 +3409,12 @@
       "cat": "导航与布局",
       "summary": "常驻屏幕左/右边缘的非激活监控停靠轨，默认缩为拉手或贴边常驻，悬停/点击提供商配额环或统计格时在内侧弹出带尖尾详情气泡卡，全程不抢夺当前 IDE",
       "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
-      "commit": "3b2f86ce0143"
+      "commit": "3b2f86ce0143",
+      "gallery": true,
+      "canonical": "9601",
+      "aliases": [
+        "9913"
+      ]
     },
     {
       "code": "9602",
@@ -2799,7 +3432,12 @@
       "card_size": "tall",
       "summary": "附着于 macOS 硬件刘海（或无刘海屏幕顶部居中胶囊）的单壳多页实时监控面板，静默态双耳展示活跃声波/配额摘要，展开后在同一轮廓内切换 Hom",
       "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
-      "commit": "3b2f86ce0143"
+      "commit": "3b2f86ce0143",
+      "gallery": true,
+      "canonical": "9602",
+      "aliases": [
+        "9912"
+      ]
     },
     {
       "code": "9603",
@@ -2817,7 +3455,10 @@
       "card_size": "tall",
       "summary": "替换样式割裂的原生 `<select>`，同时严格保留原生 `<select>` 作为表单值、禁用态与 `input`/`change` 事件唯",
       "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
-      "commit": "3b2f86ce0143"
+      "commit": "3b2f86ce0143",
+      "gallery": true,
+      "canonical": "9603",
+      "aliases": []
     },
     {
       "code": "9604",
@@ -2834,7 +3475,12 @@
       "cat": "卡片",
       "summary": "通过主小组件页脚实时速率按钮（或 Edge Dock 统计格）呼出，集中展示实时输出速率（`tok/s`）与燃速（`TPM`）、最近 1–5 分",
       "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
-      "commit": "3b2f86ce0143"
+      "commit": "3b2f86ce0143",
+      "gallery": true,
+      "canonical": "9604",
+      "aliases": [
+        "9916"
+      ]
     },
     {
       "code": "9605",
@@ -2851,7 +3497,10 @@
       "cat": "列表与滚动",
       "summary": "在窄桌面窗与 Top-Layer `popover`/`dialog` 环境中替代挤占宽度的原生滚动条，提供不占布局空间、自动隐退、悬停加粗与指",
       "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
-      "commit": "3b2f86ce0143"
+      "commit": "3b2f86ce0143",
+      "gallery": false,
+      "canonical": "9605",
+      "aliases": []
     },
     {
       "code": "9606",
@@ -2869,7 +3518,10 @@
       "card_size": "tall",
       "summary": "在启用原生透明玻璃的 Electron 桌面窗中，按活跃 Top-Layer 浮层（下拉菜单、抽屉、帮助气泡等）矩形并集动态生成 SVG 滤镜，",
       "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
-      "commit": "3b2f86ce0143"
+      "commit": "3b2f86ce0143",
+      "gallery": true,
+      "canonical": "9606",
+      "aliases": []
     },
     {
       "code": "9811",
@@ -2887,7 +3539,10 @@
       "gif": "cyime/9811.gif",
       "summary": "cap:235ms / glow:500ms / release_fade:180ms",
       "license": "GPL-3.0",
-      "commit": "d989f28c0360"
+      "commit": "d989f28c0360",
+      "gallery": true,
+      "canonical": "9811",
+      "aliases": []
     },
     {
       "code": "9812",
@@ -2905,7 +3560,10 @@
       "gif": "cyime/9812.gif",
       "summary": "press:200ms / space_rise:190ms / enter_sweep:260ms",
       "license": "GPL-3.0",
-      "commit": "d989f28c0360"
+      "commit": "d989f28c0360",
+      "gallery": true,
+      "canonical": "9812",
+      "aliases": []
     },
     {
       "code": "9813",
@@ -2923,7 +3581,12 @@
       "gif": "cyime/9813.gif",
       "summary": "press_hold:60ms / fade_in:120ms / fade_out:90ms · Spring(pop, move)",
       "license": "GPL-3.0",
-      "commit": "d989f28c0360"
+      "commit": "d989f28c0360",
+      "gallery": false,
+      "canonical": "9502",
+      "aliases": [
+        "9502"
+      ]
     },
     {
       "code": "9814",
@@ -2941,7 +3604,10 @@
       "gif": "cyime/9814.gif",
       "summary": "动态物理时长 · Spring(damping_ratio=0.64, stiffness=480.0, visibility_threshold=0.001)",
       "license": "GPL-3.0",
-      "commit": "d989f28c0360"
+      "commit": "d989f28c0360",
+      "gallery": true,
+      "canonical": "9814",
+      "aliases": []
     },
     {
       "code": "9815",
@@ -2959,7 +3625,12 @@
       "gif": "cyime/9815.gif",
       "summary": "lock_hold:1000ms / unlock_hold:500ms / quiet:120ms",
       "license": "GPL-3.0",
-      "commit": "d989f28c0360"
+      "commit": "d989f28c0360",
+      "gallery": false,
+      "canonical": "9501",
+      "aliases": [
+        "9501"
+      ]
     },
     {
       "code": "9816",
@@ -2977,7 +3648,10 @@
       "gif": "cyime/9816.gif",
       "summary": "space_fill:280ms / lock_close:140ms / flash_in:110ms · Spring(lock_pop, lock_ready)",
       "license": "GPL-3.0",
-      "commit": "d989f28c0360"
+      "commit": "d989f28c0360",
+      "gallery": true,
+      "canonical": "9816",
+      "aliases": []
     },
     {
       "code": "9817",
@@ -2995,7 +3669,12 @@
       "gif": "cyime/9817.gif",
       "summary": "rubber_release:150ms / panel_open:240ms / panel_close:180ms · Spring(candidate_snap)",
       "license": "GPL-3.0",
-      "commit": "d989f28c0360"
+      "commit": "d989f28c0360",
+      "gallery": false,
+      "canonical": "9503",
+      "aliases": [
+        "9503"
+      ]
     },
     {
       "code": "9818",
@@ -3014,7 +3693,10 @@
       "gif": "cyime/9818.gif",
       "summary": "frame_min:50ms / frame_max:400ms / return_fade:800ms · ease-in-out",
       "license": "GPL-3.0",
-      "commit": "d989f28c0360"
+      "commit": "d989f28c0360",
+      "gallery": true,
+      "canonical": "9818",
+      "aliases": []
     },
     {
       "code": "9819",
@@ -3032,7 +3714,10 @@
       "gif": "cyime/9819.gif",
       "summary": "动态物理时长",
       "license": "GPL-3.0",
-      "commit": "d989f28c0360"
+      "commit": "d989f28c0360",
+      "gallery": true,
+      "canonical": "9819",
+      "aliases": []
     },
     {
       "code": "9911",
@@ -3050,7 +3735,10 @@
       "gif": "token-monitor/9911.gif",
       "summary": "glyph:650ms / layout:250ms / live_wave:150ms · Spring(position_damping=0.55, position_period_s=0.353, body_damping=1)",
       "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
-      "commit": "3b2f86ce0143"
+      "commit": "3b2f86ce0143",
+      "gallery": true,
+      "canonical": "9911",
+      "aliases": []
     },
     {
       "code": "9912",
@@ -3065,11 +3753,15 @@
       "engine": "web-native",
       "stage": "dark",
       "cat": "弹窗与面板",
-      "card_size": "tall",
       "gif": "token-monitor/9912.gif",
       "summary": "动态物理时长 · Spring(open, close)",
       "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
-      "commit": "3b2f86ce0143"
+      "commit": "3b2f86ce0143",
+      "gallery": false,
+      "canonical": "9602",
+      "aliases": [
+        "9602"
+      ]
     },
     {
       "code": "9913",
@@ -3087,7 +3779,12 @@
       "gif": "token-monitor/9913.gif",
       "summary": "move:650ms / crossfade:160ms / fade_in:150ms · Spring(response=0.5, damping=0.86)",
       "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
-      "commit": "3b2f86ce0143"
+      "commit": "3b2f86ce0143",
+      "gallery": false,
+      "canonical": "9601",
+      "aliases": [
+        "9601"
+      ]
     },
     {
       "code": "9914",
@@ -3105,7 +3802,10 @@
       "gif": "token-monitor/9914.gif",
       "summary": "reorder:280ms / enter:240ms / bar_and_count:420ms · cubic-bezier(0.22, 1, 0.36, 1)",
       "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
-      "commit": "3b2f86ce0143"
+      "commit": "3b2f86ce0143",
+      "gallery": true,
+      "canonical": "9914",
+      "aliases": []
     },
     {
       "code": "9915",
@@ -3123,7 +3823,10 @@
       "gif": "token-monitor/9915.gif",
       "summary": "2900 ms",
       "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
-      "commit": "3b2f86ce0143"
+      "commit": "3b2f86ce0143",
+      "gallery": true,
+      "canonical": "9915",
+      "aliases": []
     },
     {
       "code": "9916",
@@ -3141,7 +3844,12 @@
       "gif": "token-monitor/9916.gif",
       "summary": "path_morph:500ms / dot_pulse:480ms / dot_idle_fade:450ms",
       "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
-      "commit": "3b2f86ce0143"
+      "commit": "3b2f86ce0143",
+      "gallery": false,
+      "canonical": "9604",
+      "aliases": [
+        "9604"
+      ]
     },
     {
       "code": "9917",
@@ -3159,7 +3867,10 @@
       "gif": "token-monitor/9917.gif",
       "summary": "min:240ms / dynamic_formula:max(240, |distance - from| * 10) (100 px/s)ms · linear",
       "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
-      "commit": "3b2f86ce0143"
+      "commit": "3b2f86ce0143",
+      "gallery": false,
+      "canonical": "9917",
+      "aliases": []
     },
     {
       "code": "9918",
@@ -3178,7 +3889,10 @@
       "gif": "token-monitor/9918.gif",
       "summary": "动态物理时长",
       "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
-      "commit": "3b2f86ce0143"
+      "commit": "3b2f86ce0143",
+      "gallery": true,
+      "canonical": "9918",
+      "aliases": []
     },
     {
       "code": "9919",
@@ -3197,7 +3911,10 @@
       "gif": "token-monitor/9919.gif",
       "summary": "动态物理时长",
       "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
-      "commit": "3b2f86ce0143"
+      "commit": "3b2f86ce0143",
+      "gallery": true,
+      "canonical": "9919",
+      "aliases": []
     },
     {
       "code": "9920",
@@ -3215,7 +3932,10 @@
       "gif": "token-monitor/9920.gif",
       "summary": "1800 ms",
       "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
-      "commit": "3b2f86ce0143"
+      "commit": "3b2f86ce0143",
+      "gallery": true,
+      "canonical": "9920",
+      "aliases": []
     },
     {
       "code": "9921",
@@ -3233,7 +3953,10 @@
       "gif": "token-monitor/9921.gif",
       "summary": "glow:700ms / glow_lead:252ms",
       "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
-      "commit": "3b2f86ce0143"
+      "commit": "3b2f86ce0143",
+      "gallery": true,
+      "canonical": "9921",
+      "aliases": []
     },
     {
       "code": "9922",
@@ -3252,7 +3975,10 @@
       "gif": "token-monitor/9922.gif",
       "summary": "动态物理时长",
       "license": "MIT (desktop app & core modules; excludes third-party vendor logos, Basil CC-BY-4.0 icon, and site/ Commons Clause hero assets)",
-      "commit": "3b2f86ce0143"
+      "commit": "3b2f86ce0143",
+      "gallery": true,
+      "canonical": "9922",
+      "aliases": []
     }
   ]
 }

@@ -5,121 +5,121 @@
   "components": {
     "cherry-studio-app.component.bottom-sheet": {
       "path": "projects/cherry-studio-app/components/bottom-sheet/examples/demo.html",
-      "sha256": "ab223742e7b21ee4464a45fcbbeab12bb661d81a19ca7ed19f9e9fb96ebbaf95",
+      "sha256": "e57c1edffbc628c83c8c87cc3b5adc73bb6a6b0455c091327f4d5dfbf48266dc",
       "scope": "档位、把手拖动、禁止隐式关闭、关闭次数",
       "passed": true
     },
     "cherry-studio-app.component.button": {
       "path": "projects/cherry-studio-app/components/button/examples/demo.html",
-      "sha256": "31f3f315610a9c7f786a9b201452131a4b7e9877a0053c8c78580c296ab644b0",
+      "sha256": "313f22b3b8baa363d74668007bee5b6bde9fffeb838c210b7ef2062f99272844",
       "scope": "按钮样式、忙碌状态防重入、完成和禁用",
       "passed": true
     },
     "cherry-studio-app.component.menu": {
       "path": "projects/cherry-studio-app/components/menu/examples/demo.html",
-      "sha256": "19b2f5a932c2b24915c291fa6109dd8e1267094bba5b41488414c7807ff24ed8",
+      "sha256": "21f77f181ff32415c80f8a8a67bc51681672d19d1e720db2f8321969adf47b12",
       "scope": "实测展开宽度、菜单方向键、置顶、退出中重开和 Esc",
       "passed": true
     },
     "cherry-studio-app.component.sidebar-column": {
       "path": "projects/cherry-studio-app/components/sidebar-column/examples/demo.html",
-      "sha256": "611a4dc2351eaec43dc2b53c40378076403f1c85312c0af87886d52a01189aaa",
+      "sha256": "d6570381e0accb9fde785f6d6d138f28e7c34ed50acb87e9b1777954cc8b40be",
       "scope": "收起偏好、铰链、文件占列与窄窗覆盖优先级",
       "passed": true
     },
     "cherry-studio-app.component.switch": {
       "path": "projects/cherry-studio-app/components/switch/examples/demo.html",
-      "sha256": "11fbc2e10c53f493b8602884ce464f1d63b8b23e5a5bdd44f8ddc6e6e45d3eda",
+      "sha256": "129b4114cf03e6a3a0a3bc6b3b60306de1c1934d7067c9985fe8c50b3e85eecb",
       "scope": "三档尺寸、空格切换与批量禁用",
       "passed": true
     },
     "mihon.component.adaptive-sheet": {
       "path": "projects/mihon/components/adaptive-sheet/examples/demo.html",
-      "sha256": "e25e8b341e90ce4cebf50cc24ecc2747e6096985b541da4c7a46c82ddce4a640",
+      "sha256": "aa317f237b8bce4b289fb32c2dfd25f6e4d6ee81742f2ad96dad4cc1a0e80689",
       "scope": "拖动阈值两侧、手机关闭、平板立即回调和内容选择",
       "passed": true
     },
     "mihon.component.collapsible-box": {
       "path": "projects/mihon/components/collapsible-box/examples/demo.html",
-      "sha256": "5ff6154ff29b123e09d88a381c50559b865bb8953381d2435a5f05b93daffec0",
+      "sha256": "f98949c406eafaef4adcb5b888e2363c868b5d6aef9e2668ff7085024d25d202",
       "scope": "键盘展开、点击折叠、隐藏高度与不可交互",
       "passed": true
     },
     "mihon.component.combined-progress": {
       "path": "projects/mihon/components/combined-progress/examples/demo.html",
-      "sha256": "7ab6b8985be2a95f91dde64204622269516960ce2af4359b3e598acdcecc9631",
+      "sha256": "c9624378ef3f30a38204feaaa69bb2ebe6434dff05e759625efefa21eb4034b1",
       "scope": "未知分支、进度满值和持续旋转周期",
       "passed": true
     },
     "mihon.component.two-panel": {
       "path": "projects/mihon/components/two-panel/examples/demo.html",
-      "sha256": "5c2938820cc09a0f0421c2aeeeeec9935f3821116fe6d12783cc42830dd2adfd",
+      "sha256": "4aa94baf9dfdf14f86aa32187c9e9a3ce7c3ee7657b85f1426fd3df091bbb152",
       "scope": "首列上限、等分与 RTL 镜像",
       "passed": true
     },
     "cherry-studio.component.button": {
       "path": "projects/cherry-studio/components/button/examples/demo.html",
-      "sha256": "2a73884728e85c68c9d473faabd9bceecde3f6691644b35246f94d1c436d403a",
+      "sha256": "db56ba5867f6865d730881db937a8bb0eecc86b9d2bba4a06259fb95e555fa85",
       "scope": "按钮样式、忙碌状态防重入、完成和禁用",
       "passed": true
     },
     "cherry-studio.component.dialog": {
       "path": "projects/cherry-studio/components/dialog/examples/demo.html",
-      "sha256": "2757da5fc45c67956e98ce120d472432e31d179244205d2ec43a42bfdaab8325",
+      "sha256": "04109e2eaf7172bdc7ba532c49b9968a33c069390753a713fac3cfd271533d6f",
       "scope": "焦点恢复、Esc、遮罩开关、确认和退出保留",
       "passed": true
     },
     "cherry-studio.component.resource-pane": {
       "path": "projects/cherry-studio/components/resource-pane/examples/demo.html",
-      "sha256": "1c5337b93a2f0e1392a22e46851d35deef92d67a99c118dda02f0cec8a545b9c",
+      "sha256": "ab9f91f8c651fbd2d26cf826cfc9d9af097156e664bb1d9767360a7f86de9362",
       "scope": "分隔条键盘和拖动、收起 inert、保留筛选内容与窄窗",
       "passed": true
     },
     "cherry-studio.component.sidebar-width-policy": {
       "path": "projects/cherry-studio/components/sidebar-width-policy/examples/demo.html",
-      "sha256": "669d44fc4edfc7cee6da6027844447501f132c6f8b919a92c9ea0866823c2cec",
+      "sha256": "fc20e12f58d6d66143f19db4adbd0ec1a2a8e4b1cbf2cea6da7aff3cc53a855b",
       "scope": "20 与 120 宽度边界、连续预览与提交归一",
       "passed": true
     },
     "droiddeck.component.card-detail-host": {
       "path": "projects/droiddeck/components/card-detail-host/examples/demo.html",
-      "sha256": "6f4b92ba6235d53a3f11e5e1250750708eb08463b2b9b3f8f3fed931d69e3f16",
+      "sha256": "d49f87e2b3735bce266d8cbe4a0662d24c5d0d9aba5bcb32093a98bbf96182a9",
       "scope": "弧形扩张、覆盖后内容显现、快速重开取消旧清理和焦点恢复",
       "passed": true
     },
     "droiddeck.component.color-picker": {
       "path": "projects/droiddeck/components/color-picker/examples/demo.html",
-      "sha256": "303cd7f8f92f626001defa991d3cc7426525456500a0382afe5ba9db77fd9c7f",
+      "sha256": "8eb29f413d7f53ba7d836306086664f871f8bf22d96cfbee4caca4f61dbda350",
       "scope": "色轮、非法输入禁用、短 HEX 展开、确认和取消",
       "passed": true
     },
     "droiddeck.component.focus-host": {
       "path": "projects/droiddeck/components/focus-host/examples/demo.html",
-      "sha256": "e7d85d2270e0b44709463851ffb4ad11148afa7b698e7ee562c72acc184479b8",
+      "sha256": "014e0eb366f8dc05b0b3668eda5db51bdad5771d69c486df03b51fbb2dc53f6d",
       "scope": "方向移动、选中独立、焦点环收敛与即时定位",
       "passed": true
     },
     "droiddeck.component.launcher-layout": {
       "path": "projects/droiddeck/components/launcher-layout/examples/demo.html",
-      "sha256": "32af964ea489e3b7b2a1b4aaa2f90fb6d330120c4df72fc180a4ff777c8536d6",
+      "sha256": "9f04f32df9cc0f4cdf3e0ce04ade0e8c339cbec3a9a2a226f661ae23cc40c782",
       "scope": "底部导航、双屏覆盖与缩放后排版",
       "passed": true
     },
     "droiddeck.component.lift-hero": {
       "path": "projects/droiddeck/components/lift-hero/examples/demo.html",
-      "sha256": "46e4254cc951a11e98091e3e81d90daacdb1cb15e622be67280ea568a69a54e3",
+      "sha256": "b89e9ed51fe9dc8321232160e69e95329a96dd6a7beae59d69d0922b55dd89b0",
       "scope": "12 个内容项、Esc、拖动打开与释放后错峰",
       "passed": true
     },
     "droiddeck.component.primary-button": {
       "path": "projects/droiddeck/components/primary-button/examples/demo.html",
-      "sha256": "614b1ad837e8aba372c02c4224eab3eba8b63b353f412ea805d9c3c57e9c79f0",
+      "sha256": "360cba7dc15bb63b634474345101cc91556acc9815b2981a93d9ecda1ba998aa",
       "scope": "紧凑高度、启动位置记录、恢复和禁用",
       "passed": true
     },
     "droiddeck.component.tab-strip": {
       "path": "projects/droiddeck/components/tab-strip/examples/demo.html",
-      "sha256": "00b8023c42cf200e01390194d6c2ea10344bec14b0f2853c32862f5cf1d431a3",
+      "sha256": "294bfd043c455f9db92a213a8b5e7174eeff2c6237426017562707e95a9c97de",
       "scope": "肩键环绕、方向键和紧凑模式",
       "passed": true
     },
@@ -137,277 +137,277 @@
     },
     "lilt.component.button": {
       "path": "projects/lilt/components/button/examples/demo.html",
-      "sha256": "9e789df034d777add98859916953c29b236af3f0355c00ce1fcbb7e98711f207",
+      "sha256": "6ebd2d10a8b9659f7a920d42774f53ca959733ef14b5b790bd501a2abc0fe129",
       "scope": "按住空格提前释放取消、达到长按门槛、延迟等待与成功提示",
       "passed": true
     },
     "lilt.component.checkbox": {
       "path": "projects/lilt/components/checkbox/examples/demo.html",
-      "sha256": "5420825ddc976a8e42bd78250ce7da8ed623f69e80c06439af7ff29ff8e2178d",
+      "sha256": "3b16db0b9dda0820496d65191aa0c3ec3188650db90828267c0fa795387082f1",
       "scope": "复选切换、异步确认与失败回滚",
       "passed": true
     },
     "lilt.component.chip": {
       "path": "projects/lilt/components/chip/examples/demo.html",
-      "sha256": "9d7492aa96f643d121eba145e82f8ff304b2aaec45957c92bd10e3baf9de3215",
+      "sha256": "792ec68f30e5aea9487652ed02dffb31bd1be3e8ea4de953340c6688075d1518",
       "scope": "点击保持原值、显式 SetOn 与横线出现",
       "passed": true
     },
     "lilt.component.choice": {
       "path": "projects/lilt/components/choice/examples/demo.html",
-      "sha256": "e9e4fd9c108bcc0369596377daabc6b0a96d741d35b35e3dbe644b96113a89c7",
+      "sha256": "1d6caa1cd2f9766012a14ed971c647bb3bd1162db8ca5d4c84e9c7b23e560a4f",
       "scope": "键盘焦点与选中分开、互斥切换与反向选择",
       "passed": true
     },
     "lilt.component.dialog": {
       "path": "projects/lilt/components/dialog/examples/demo.html",
-      "sha256": "0f3b80d6ff83e492f947b9dc86b9a0007d330e0209621e991e6df238b2e4cd4c",
+      "sha256": "71a8369db09405018525f8b85663de255690a84c27b8572098e4cc78aa1bc877",
       "scope": "失败保留、取消恢复焦点与成功关闭",
       "passed": true
     },
     "lilt.component.drawer": {
       "path": "projects/lilt/components/drawer/examples/demo.html",
-      "sha256": "bc642b881043f2967b2ab04868c0131295500ea9fd99b8bba404a7f55ab6fa40",
+      "sha256": "db1d02344f79217674afc780d0fe3e70e4ebc798ca9075d6e1297ad9ebb4bd94",
       "scope": "四个打开方向、首焦点、Esc 关闭和触发者焦点恢复",
       "passed": true
     },
     "lilt.component.input": {
       "path": "projects/lilt/components/input/examples/demo.html",
-      "sha256": "15af812613db943c44c559a9bb3e45a08d5c2009a3ba689904ef03c3f022ce82",
+      "sha256": "1924cc4d0966768797ba2140f86ee7e87d95c346a406e84e57bc04b879e891ae",
       "scope": "连续编辑、完成后追报、异常时恢复上轮值",
       "passed": true
     },
     "lilt.component.keyboard": {
       "path": "projects/lilt/components/keyboard/examples/demo.html",
-      "sha256": "4e05ba7c022ac7de553d41b346ce0d51f78fa3a0fda1c7c0bb0e491bac2ae39a",
+      "sha256": "c0a60022705ab0f2a52e18c944ad7143aa689453c8ceb90f10565209e6533663",
       "scope": "单次 Shift、数字层、退格、提交、返回丢弃未提交编辑",
       "passed": true
     },
     "lilt.component.label": {
       "path": "projects/lilt/components/label/examples/demo.html",
-      "sha256": "3443a24fcee17c9b5926e34baf29a9f529d0d27972bb7e1204c23fd771bc20a5",
+      "sha256": "7ff1c6020d93f7301047468eda58613f7b3269537d55c456807c21d336bdd2c9",
       "scope": "长标题聚焦后停留与位移、切换短标题后停止",
       "passed": true
     },
     "lilt.component.list": {
       "path": "projects/lilt/components/list/examples/demo.html",
-      "sha256": "edbafabbc6eac484366134fa94171c0740060fb631606176ac539e4a9a1f7323",
+      "sha256": "5bbfa87abc6fdfd0587080f93247b9ee6e82cc4755c47f43bb30f4838b0fa765",
       "scope": "焦点快速反向、第五行显露与光标落位、打开详情和返回恢复焦点",
       "passed": true
     },
     "lilt.component.list-item": {
       "path": "projects/lilt/components/list-item/examples/demo.html",
-      "sha256": "1bf6bd7edc5eac4514acdc69ef8ddf9561957a7e93624e7d787aec78cf1567ba",
+      "sha256": "dd8e32c6f239926dc04d89ad02266d517be183ca9ca6297f5f6d637edfb876ae",
       "scope": "尾值等待、忙时防重入、快速失败保留旧值",
       "passed": true
     },
     "lilt.component.radio": {
       "path": "projects/lilt/components/radio/examples/demo.html",
-      "sha256": "469b4684cf6a90c4037448b8cc89a486fbc8a2a6a020de5da5f2ddf9c94fa83f",
+      "sha256": "e7ef79608cb6be1d58fbe17170b0209699e687e1e60ff1015bac80aeaf7974b4",
       "scope": "互斥选择、异步确认与失败回滚",
       "passed": true
     },
     "lilt.component.scroll": {
       "path": "projects/lilt/components/scroll/examples/demo.html",
-      "sha256": "2fe3580fa359b9c9a1b74aadb7ef67f702a1cbbbe4a18d1d294724e6369a1926",
+      "sha256": "02d275c6bf5c142967af5bafb6ee00eb117897b612546d20f4bc614e5aae331c",
       "scope": "拖动释放外推、拉过上界回零、方向键步进",
       "passed": true
     },
     "lilt.component.select": {
       "path": "projects/lilt/components/select/examples/demo.html",
-      "sha256": "7d1b5447eecd548b4dbbeef1966f70a1f6176042157e9caec2f89cf33563b033",
+      "sha256": "951ecd7af7b56cb3270d10645e7f114cc69de8cefe3a2bce1fcfbe7fdf9074e3",
       "scope": "选中后收起、再次打开定位当前值、退出保留选择",
       "passed": true
     },
     "lilt.component.toast": {
       "path": "projects/lilt/components/toast/examples/demo.html",
-      "sha256": "d47db563a454fe2047b6879da08d4a5bfffe1b460f5429acdb3bbf7460b77157",
+      "sha256": "3266a6eaa4d95bbe8ca6c2b53ea931e0892e7e5ed9add5c5a825becba4412174",
       "scope": "连续替换提示、底层保焦、旧层移除和自动关闭",
       "passed": true
     },
     "lilt.component.toggles": {
       "path": "projects/lilt/components/toggles/examples/demo.html",
-      "sha256": "167c2c22a48fb35dd5b3b6e24df3d8a8a7ba56645bb5c4dbac42232de44ee146",
+      "sha256": "7893ca636124b837b317ccfc598fecb65eb86cbe7d73328b5b49354e8ee99ba5",
       "scope": "多选置位、清位与掩码显示",
       "passed": true
     },
     "uiverse-galaxy.component.bubble-icon-toggle": {
       "path": "projects/uiverse-galaxy/components/bubble-icon-toggle/examples/demo.html",
-      "sha256": "2c02d88a1ec6739b023f296b87f0f2f8c28ab71ad82f9e1ccfefd5eeb2bcc1a7",
+      "sha256": "a350c00ec3d6be581eea2102648170db0670ef9b6c7c42c5f13a23736cfbac0d",
       "scope": "点击与空格切换、2 倍放大与禁用态",
       "passed": true
     },
     "uiverse-galaxy.component.elastic-popup-tooltip": {
       "path": "projects/uiverse-galaxy/components/elastic-popup-tooltip/examples/demo.html",
-      "sha256": "8fafa45e2200a3fb3f9ee6ddd33237150f4b675d2c16a5ca0d12d89f8881c6b7",
+      "sha256": "9d2d653bcbe862039ed852e3d834136fb2374c059b2ad1731cc65c2dc4b74069",
       "scope": "点击弹出、Esc 关闭与状态同步",
       "passed": true
     },
     "uiverse-galaxy.component.flip-3d-card": {
       "path": "projects/uiverse-galaxy/components/flip-3d-card/examples/demo.html",
-      "sha256": "acb2ae5d3c267add4229602b153a52a1d43c6ca5a8abc610dba5ca5b4c23534a",
+      "sha256": "f284acc08519f35e82c0eaac8da35a8c95b64a915f8ab20a7a22b521e205fffc",
       "scope": "正反翻转、隐藏面 inert 隔离与焦点切换",
       "passed": true
     },
     "uiverse-galaxy.component.pushable-3d-button": {
       "path": "projects/uiverse-galaxy/components/pushable-3d-button/examples/demo.html",
-      "sha256": "f4df8c0836463052fbcb92315b2a0a39d297f6eadc1ba7eb48cdfea0f5bc09ef",
+      "sha256": "dbd49dbedbb5f3c4df341f9aafad66ea03f427086bfd8702272130f55d9b41c0",
       "scope": "按压计数、悬停-按压-回弹模拟、色相切换与禁用压平",
       "passed": true
     },
     "uiverse-galaxy.component.svg-ripple-checkbox": {
       "path": "projects/uiverse-galaxy/components/svg-ripple-checkbox/examples/demo.html",
-      "sha256": "12125897a60d763d08e195a7388372781f3089a6d7cf735dd64f8d71fb3e84fd",
+      "sha256": "165641639beb9742deabe2b31b414f789acbad65d335730c60e43b1e9562332a",
       "scope": "点击与空格勾选、波纹模式切换与禁用",
       "passed": true
     },
     "uiverse-galaxy.component.wave-label-input": {
       "path": "projects/uiverse-galaxy/components/wave-label-input/examples/demo.html",
-      "sha256": "ecceeb96b740779db1d9454b58f2a695b5c663bcaf4a1ff3efe1018e986bce79",
+      "sha256": "22db4a21dea397d4c3ae35b6a9af7ba4e14a76602e081541649b9c93991ebb0a",
       "scope": "聚焦填充保持高位、清空回落与禁用",
       "passed": true
     },
     "ui-moments.component.detent-dial": {
       "path": "projects/ui-moments/components/detent-dial/examples/demo.html",
-      "sha256": "3b454ac5bf6d07d2a3f5499cce67ae1395f13b0d30e4c0d29f96ad86cb480b1f",
+      "sha256": "730ea858e7cc412b36ce34ea714480810aabe3d3087cfcbafc986384646ea7cd",
       "scope": "键盘步进、极值跳转与刻度同步",
       "passed": true
     },
     "ui-moments.component.hold-confirm": {
       "path": "projects/ui-moments/components/hold-confirm/examples/demo.html",
-      "sha256": "49abe2058010f721c48641c62ffb65c58632b7fc6b82f8a3a77f0c4a351f52eb",
+      "sha256": "ca904c43ec32b75706564378d304259fb92990acaab09d46254da554ef06e8ba",
       "scope": "短按提示取消、1100 ms 长按完成描勾与恢复",
       "passed": true
     },
     "ui-moments.component.ink-switch": {
       "path": "projects/ui-moments/components/ink-switch/examples/demo.html",
-      "sha256": "90c5d3d3a391571198b6f00ca88d953fb93fe98962d2062b25b78e72ca4c5d9b",
+      "sha256": "e3d2ab7cc48110db1b040a75655386a5210911dad92dd6277c89be160a93dce3",
       "scope": "点击/空格切换、深色画布与禁用态",
       "passed": true
     },
     "ui-moments.component.notch-slider": {
       "path": "projects/ui-moments/components/notch-slider/examples/demo.html",
-      "sha256": "1d99646cfeeb17908bf272d6210b2ce1db15d400731fda5bce95a5f92dd611ad",
+      "sha256": "b3603d0d38237af1bb47850a8a67e0a0fff57da3f362a87eb8ea35ba98ec0d8a",
       "scope": "按钮切档与键盘方向键步进",
       "passed": true
     },
     "ui-moments.component.odometer-stepper": {
       "path": "projects/ui-moments/components/odometer-stepper/examples/demo.html",
-      "sha256": "c6db579d80f8af9665ad3cb86066b1aed22772451c0f7241e6e856b8abebfc15",
+      "sha256": "372db50727ee7f3cb777ef1ab4e582e9cea3a1df1fd25e4cf09eda1cbdcb18c6",
       "scope": "9→10 跨位滚动与 0 边界轻晃反馈",
       "passed": true
     },
     "ui-moments.component.radial-menu": {
       "path": "projects/ui-moments/components/radial-menu/examples/demo.html",
-      "sha256": "a7389ef1fd5403eebfc60859ce17ffe26b09d7b30fd912b0f21aade101c48df7",
+      "sha256": "9cd2e2c3e2086acd6c28b75a79454fd854b0e4125cbd3fd27ee975aa28e450cf",
       "scope": "扇形展开、收起 inert 隔离、Esc 归还焦点与子项触发",
       "passed": true
     },
     "ghost-downloader-3.component.acrylic-popup-stack": {
       "path": "projects/ghost-downloader-3/components/acrylic-popup-stack/examples/demo.html",
-      "sha256": "4383bc6ebb14d9597d67eb6371a7dc808c696c73e0779c808bd1ad1a61503773",
+      "sha256": "ed5698d4940c4c00f289368bf2b4338aa0abe451c615fb223489fdb23a443cde",
       "scope": "通知推送堆叠、顶项关闭与队列重排",
       "passed": true
     },
     "ghost-downloader-3.component.collapsible-setting-group-nav": {
       "path": "projects/ghost-downloader-3/components/collapsible-setting-group-nav/examples/demo.html",
-      "sha256": "fde76580c8c1eac54f06c00554ec9ad00e09432c509c071376ebd5031040a715",
+      "sha256": "d4e35b79c4f77b5d9b5effdec1f34bc9e80e7a42ea98baa3522f30c43b766e6d",
       "scope": "分组折叠、关键词过滤展开与顺序调整",
       "passed": true
     },
     "ghost-downloader-3.component.dual-mode-task-draft-dialog": {
       "path": "projects/ghost-downloader-3/components/dual-mode-task-draft-dialog/examples/demo.html",
-      "sha256": "9a04e31c5dcb5a6bbf0929e56f65030b93c69612d71ecbc07e6fa9fdb25eae39",
+      "sha256": "1727f827e78b376edcfb354d102640eef25f4a9445dd15056322204f58484757",
       "scope": "双模态切换保状态、窗口置顶与原位文件名编辑",
       "passed": true
     },
     "ghost-downloader-3.component.range-trim-slider": {
       "path": "projects/ghost-downloader-3/components/range-trim-slider/examples/demo.html",
-      "sha256": "47d8b7b5ce400df4fc93c1f5f14729ae77e9bc9484059b4d41026a3eac1b5d60",
+      "sha256": "cdccf049438d388e94547b17da21729186010bae3265b67dc05e4f994e5cb4f0",
       "scope": "气泡防碰撞外推、点击原位输入秒数与区间复位",
       "passed": true
     },
     "ghost-downloader-3.component.segmented-progress-bar": {
       "path": "projects/ghost-downloader-3/components/segmented-progress-bar/examples/demo.html",
-      "sha256": "cfe5acd4882b5eb3cec61e25a6efb45c2e612c93808e1676dc06ccd63403d4ce",
+      "sha256": "15d1d9594fea7fa0e8add5402e41de3dc8495a975f3fc97ff0971bc384d5c53e",
       "scope": "分块推进补间、线程窃取拆分与状态色切换",
       "passed": true
     },
     "ghost-downloader-3.component.task-card": {
       "path": "projects/ghost-downloader-3/components/task-card/examples/demo.html",
-      "sha256": "2d358584144ee04e10411b6217914c6c2e286ddb1c874e16a3177bb2104bc0a1",
+      "sha256": "a3e7d7eea9ee0b9c251cb13d0cfd5a1d28ddbcaf76c34026c40c99c477f098bf",
       "scope": "多选命令栏、热区分流、状态切换与 16 px 校验环",
       "passed": true
     },
     "cyime.component.adaptive-candidate-bar": {
       "path": "projects/cyime/components/adaptive-candidate-bar/examples/demo.html",
-      "sha256": "967fb6f468f3f60e08d00d2e718fdd0e45b777f0edd81798c42b257165ac2137",
+      "sha256": "15d2563c22c1c758d829d382466fd14109787777c7a44ccd61b2ff479d2ebda0",
       "scope": "揭幕展开、收起即时放行触摸与字号自适应",
       "passed": true
     },
     "cyime.component.dual-ink-handwriting-canvas": {
       "path": "projects/cyime/components/dual-ink-handwriting-canvas/examples/demo.html",
-      "sha256": "f685e7668170546cc76cf990cd6d8f66440e67c6230ad6beed3da1fb8d45f1b2",
+      "sha256": "3f75d65e95e4a8cd011c018340ba35daf6166f78315fa7af709295c1618c21c0",
       "scope": "清空、S Pen 压感切换、透明反色护底与展开高度",
       "passed": true
     },
     "cyime.component.key-choice-bubble-overlay": {
       "path": "projects/cyime/components/key-choice-bubble-overlay/examples/demo.html",
-      "sha256": "33b6089d30359bb479e9b5f3c2d10670d6bc86a301044d201f54a065488db8c7",
+      "sha256": "a866031bfb4f3a6a04bfcae1ade54fea954727a275b9e6a93538e54610617dd4",
       "scope": "长按胶囊展开、圆盘弹簧切换与松手提交",
       "passed": true
     },
     "cyime.component.liquid-glass-material-keycap": {
       "path": "projects/cyime/components/liquid-glass-material-keycap/examples/demo.html",
-      "sha256": "beba6976c1fe02ef42c3c891ea8bee8a0d5aebf2b127fcceede84da03309c063",
+      "sha256": "f7ee1e2bf8d0ed1c907cbfb6f7020e5f6a55efef427db82955a678e7eb6f2008",
       "scope": "三档液态玻璃、最坏黑底 4.5:1 对比度护栏与按压高光",
       "passed": true
     },
     "cyime.component.realtime-caption-bar-and-ribbon": {
       "path": "projects/cyime/components/realtime-caption-bar-and-ribbon/examples/demo.html",
-      "sha256": "d1331a3563015dccdd96af9eb7e9254b9e89010397efb8aba07506a3bd69b881",
+      "sha256": "b5942a9bc65f976191dd9477c2c2f5e8427b16fd5e2aa0d6f8be3619e855bd11",
       "scope": "流式出字与二遍纠错、静音胶囊折叠与适老化字号",
       "passed": true
     },
     "cyime.component.tri-state-floating-keyboard-container": {
       "path": "projects/cyime/components/tri-state-floating-keyboard-container/examples/demo.html",
-      "sha256": "35f3c29c4417ee26a37674925cc1ab429a4530648a0f855e33ca24eb993606a8",
+      "sha256": "794ed84659450e3737e340af64842b8a9a096d642423c1ef6bbfe421a2aa1d52",
       "scope": "三态切换、锁边扫掠、锁定拒拖横抖与 4° 旋转吸附",
       "passed": true
     },
     "token-monitor.component.accessible-searchable-select": {
       "path": "projects/token-monitor/components/accessible-searchable-select/examples/demo.html",
-      "sha256": "13d535e57504b9fa520e4f293be5882c853ffef6f3aaada603da0653d3367e13",
+      "sha256": "49745ac25328be7a35883062609ced551c3ecffad542750be22f33e0a9729b01",
       "scope": "12 项自动搜索过滤、回车同步原生 select 与无效/禁用态",
       "passed": true
     },
     "token-monitor.component.edge-dock-rail-and-card": {
       "path": "projects/token-monitor/components/edge-dock-rail-and-card/examples/demo.html",
-      "sha256": "5df2e29de02dac278ed2d1df807b79cf665da74439e0f6101e63606679797a24",
+      "sha256": "405c0eb4ff1c1e2d0087dd20befc83b5fd3b9072da8186a5c89601cffc6cc6a7",
       "scope": "轨道切换与 0.5 s / 0.86 弹簧、悬浮胶囊变形与边缘拉手收放",
       "passed": true
     },
     "token-monitor.component.live-token-rate-card": {
       "path": "projects/token-monitor/components/live-token-rate-card/examples/demo.html",
-      "sha256": "56561438bfde0fd8743a5afdb936d900f3e18824c02a24e404a4dc3a5f5e02f2",
+      "sha256": "07af6637a8800dd9ae6cabac34834bf05350f13eaca80cedfbd3d99095ef8292",
       "scope": "保形路径推进与点脉冲、tok/s 与 TPM 切换及空闲淡退",
       "passed": true
     },
     "token-monitor.component.macos-notch-panel": {
       "path": "projects/token-monitor/components/macos-notch-panel/examples/demo.html",
-      "sha256": "0005b58958a51818378d3c064db568dfacd2258d2ac723f9858ade4e287cdd17",
+      "sha256": "3ab1bcb52a8828075ba86b788b114294cbc8cbbfedae45dabc9c2740a30361e6",
       "scope": "静默/微探头/展开四态弹簧、三页切换与静默 inert 保护",
       "passed": true
     },
     "token-monitor.component.scoped-svg-content-blur": {
       "path": "projects/token-monitor/components/scoped-svg-content-blur/examples/demo.html",
-      "sha256": "f4d2d9440e7ca0fddedd0ae582459670ff5125c3457940d88db2af8e448a7d53",
+      "sha256": "88a99560c7580141e2ff7d15f78c53ca2f6c8f11dc7fcbfca35d3aa23227d49b",
       "scope": "SVG 局部模糊启用、降透明自动卸载滤镜与关闭回收",
       "passed": true
     },
     "token-monitor.component.top-layer-overlay-scrollbar": {
       "path": "projects/token-monitor/components/top-layer-overlay-scrollbar/examples/demo.html",
-      "sha256": "b3e147068a31a1f83a31d970387278da71e11387dda53755d403d98692094d36",
+      "sha256": "9722698969593c43b2651d8e9a75f8933fa41da37678e17b84fb95ae6b26af3d",
       "scope": "不占宽叠层滚动条显现、滚页与归顶",
       "passed": true
     }

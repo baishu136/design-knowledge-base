@@ -81,16 +81,44 @@ CANVAS_HW_IDS = {
     'ghost-downloader-3.component.range-trim-slider',
 }
 
-# 允许部分需要展开或作为旗舰画布的卡片占用更大体积（tall: 396px 高; wide: 跨 2 列宽 + 352px 高）
+# 允许部分需要展开或作为旗舰画布的卡片占用更大体积（tall: 420px 最小高; wide: 跨 2 列宽 + 356px 最小高）
 CARD_SIZES = {
-    '9603': 'tall', '1103': 'tall', '1614': 'tall', '3615': 'tall', '4620': 'tall',
-    '4101': 'tall', '4618': 'tall', '4105': 'tall', '4616': 'tall', '9101': 'tall',
-    '9103': 'tall', '9311': 'tall', '9105': 'tall', '9314': 'tall', '9501': 'tall',
-    '9503': 'tall', '9602': 'tall', '9912': 'tall', '9606': 'tall', '1104': 'tall',
-    '3103': 'tall', '3614': 'tall', '4623': 'tall', '1613': 'tall', '2615': 'tall',
+    '9603': 'tall', '1103': 'tall', '3615': 'tall', '4620': 'tall',
+    '4101': 'tall', '4105': 'tall', '9101': 'tall', '9103': 'tall',
+    '9105': 'tall', '9501': 'tall', '9503': 'tall', '9602': 'tall',
+    '9606': 'tall', '3103': 'tall', '4623': 'tall', '2615': 'tall',
     '2617': 'tall',
     '9918': 'wide', '9919': 'wide', '9922': 'wide', '4621': 'wide', '4622': 'wide',
     '9818': 'wide',
+}
+
+# 多项共享同一 HTML 演示时的画廊主代表代号（其余同源代号仍保留在 codes.json / index.json，作为 aliases 可搜可直达）
+CANONICAL_PICKS = {
+    'projects/smooth-option-switcher/animations/primary-glide/examples/switcher.html': '5102',
+    'projects/lilt/components/button/examples/demo.html': '6101',
+    'projects/lilt/components/list/examples/demo.html': '6110',
+}
+
+# 从画廊默认网格中精简剔除的简单/静态/低复杂度独立演示（保留永久代号与文档，仅不占交互画廊席位）
+SIMPLE_EXCLUDED_CODES = {
+    # Cherry Studio Mobile (6)
+    '1102', '1104', '1105', '1611', '1616', '1617',
+    # Mihon (4)
+    '2102', '2104', '2612', '2618',
+    # Cherry Studio Desktop (6)
+    '3101', '3104', '3611', '3616', '3617', '3618',
+    # DroidDeck (3)
+    '4102', '4104', '4107',
+    # Lilt (11 项基础静态/单值 OLED 控件，保留 6 组核心弹簧物理演示)
+    '6102', '6103', '6104', '6107', '6108', '6109', '6111', '6112', '6114', '6115', '6116',
+    # Uiverse Galaxy (4 项简单纯 CSS 开关/输入/复选/气泡，保留 3D/融球/翻转 5 项)
+    '7102', '7103', '7105', '7106',
+    # UI Moments (1 项基础 range 滑块)
+    '8105',
+    # Ghost Downloader 3 (2 项简单悬停下划线/单线进度条)
+    '9315', '9316',
+    # Token Monitor (2 项简单悬浮滚动条/恒速跑马灯)
+    '9605', '9917',
 }
 DARK_STAGE_IDS = {
     'cherry-studio-app.animation.foil-loader',
@@ -558,13 +586,32 @@ def publish_previews(order, resources, add, dump, write, date):
     entries.sort(key=lambda e:e['code'])
     if {e['id'] for e in entries} != set(CODES):
         raise ValueError('Preview registry and resource catalog disagree')
+    # Deduplicate shared-HTML groups for the interactive gallery while preserving every permanent code & alias.
+    by_path={}
+    for e in entries:
+        by_path.setdefault(e['path'],[]).append(e)
+    for p,grp in by_path.items():
+        if p in CANONICAL_PICKS:
+            canon_code=CANONICAL_PICKS[p]
+        else:
+            comps=[x for x in grp if x['type']=='component']
+            canon_code=(comps[0] if comps else grp[0])['code']
+        siblings=[x['code'] for x in grp if x['code']!=canon_code]
+        show_in_gallery=canon_code not in SIMPLE_EXCLUDED_CODES
+        for x in grp:
+            x['canonical']=canon_code
+            x['aliases']=siblings if x['code']==canon_code else [canon_code]+[c for c in siblings if c!=x['code']]
+            x['gallery']=(x['code']==canon_code) and show_in_gallery
+    gallery_cnt=sum(1 for e in entries if e['gallery'])
+    dup_cnt=sum(len(grp)-1 for grp in by_path.values() if len(grp)>1)
+    simple_cnt=len(SIMPLE_EXCLUDED_CODES)
     # Keep index.json compact and schema-friendly while passing rich studio metadata to previews/index.html.
-    index_rows=[{k:e[k] for k in ('code','id','project','brand','type','name','hint','path','doc','engine','stage','cat','card_size','gif','summary','license','commit','native') if e.get(k) is not None} for e in entries]
+    index_rows=[{k:e[k] for k in ('code','id','project','brand','type','name','hint','path','doc','engine','stage','cat','card_size','gif','summary','license','commit','native','gallery','canonical','aliases') if e.get(k) is not None} for e in entries]
     payload=json.dumps(dict(schema_version='1.0',date=date,entries=index_rows),ensure_ascii=False,indent=2)
     (ROOT/'previews/index.json').write_bytes((payload+'\n').encode('utf8'))
     index=['# 预览引导清单','',
-           f'**[打开 Uiverse 风格交互工作台]({SITE})** · 支持按引擎（WebGL2 着色器 / 硬件与物理画布 / Web 原生 / 原生 PyQt6）、分类、项目与四位代号检索，进入 50/50 实时舞台与规格面板。','',
-           f'[下载仓库 ZIP](https://github.com/baishu136/design-knowledge-base/archive/refs/heads/main.zip) 并解压后，双击 [离线预览](index.html) 即可离线体验全部 {len(entries)} 项；Windows/macOS/Linux 本地还可通过 PyQt6 启动 [Ghost Downloader 3 原生桌面动效程序](../projects/ghost-downloader-3/native-demos/README.md)。','',
+           f'**[打开 Uiverse 风格交互工作台]({SITE})** · 画廊精选展示 **{gallery_cnt}** 组唯一高价值交互演示（已合并去重 {dup_cnt} 项同源条目，并过滤 {simple_cnt} 项简单静态控件；全部 **{len(entries)}** 个永久四位代号仍可通过 `#代号` 或搜索直达）。','',
+           f'[下载仓库 ZIP](https://github.com/baishu136/design-knowledge-base/archive/refs/heads/main.zip) 并解压后，双击 [离线预览](index.html) 即可离线体验全部 {gallery_cnt} 组精选交互演示；Windows/macOS/Linux 本地还可通过 PyQt6 启动 [Ghost Downloader 3 原生桌面动效程序](../projects/ghost-downloader-3/native-demos/README.md)。','',
            '已知代号时可在下表找到对应项目，或在 Skill 中执行 `python scripts/kb.py resolve 4615`。另见[代号映射](codes.json)、[完整清单](index.json)和[仓库首页](../README.md)。','',
            '| 项目 | 在线体验 | 组件代号 | 动画代号 | 演示入口数 |','|---|---|---|---|---:|']
     guide='knowledge-base.preview-guide'

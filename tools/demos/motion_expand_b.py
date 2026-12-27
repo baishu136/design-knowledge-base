@@ -171,7 +171,7 @@ def register(demo):
         '独立复现 KeyboardBackgroundMotion.kt 的 MAX_SCALE=1.12f、FRAME_INTERVAL_MS=50L、MAX_FRAME_INTERVAL_MS=400L 与 RETURN_FADE_MS=800L；壁纸采用本地插画零外链。',
         '<div class="km-wrap"><canvas id="km-cv" width="600" height="240"></canvas><span id="km-hud" class="km-hud">scale 1.000 · interval 50 ms</span></div>',
         '暂停',
-        '.km-wrap{position:relative;width:min(100%,560px);border-radius:18px;overflow:hidden;border:1px solid #2e364c;box-shadow:0 18px 46px #0007}#km-cv{display:block;width:100%;height:auto}.km-hud{position:absolute;left:12px;bottom:10px;padding:3px 9px;border-radius:999px;background:#090b12cc;color:#93c5fd;font:600 11px/1.3 Consolas,monospace;border:1px solid #60a5fa44}',
+        '.km-wrap{position:relative;width:min(100%,560px);border-radius:18px;overflow:hidden;border:1px solid #2e364c;box-shadow:0 18px 46px #0007}html.is-card .km-wrap{width:100%;height:100%;max-width:none;border-radius:0;border:0;box-shadow:none}#km-cv{display:block;width:100%;height:auto}html.is-card #km-cv{height:100%;object-fit:cover}.km-hud{position:absolute;left:12px;bottom:10px;padding:3px 9px;border-radius:999px;background:#090b12cc;color:#93c5fd;font:600 11px/1.3 Consolas,monospace;border:1px solid #60a5fa44}',
         """
         const cv=$('#km-cv'),ctx=cv.getContext('2d'),hud=$('#km-hud'),mode=$('#km-mode');
         const srcs=['../../../../../assets/demo-images/dusk-valley.jpg','../../../../../assets/demo-images/ocean-arch.jpg','../../../../../assets/demo-images/ember-canyon.jpg'];
@@ -251,7 +251,7 @@ def register(demo):
         '独立 WebGL2 着色器重写 dashboard/recap/engine.js（FLIGHT_SECONDS=1.9、BLOOM_LEVELS=6、RUN_ON=8）；无 GPU 时自动回退 Canvas 2D。',
         '<div class="rp-wrap"><canvas id="rp-gl" width="840" height="360"></canvas><span id="rp-tag" class="rp-tag">SPHERE · WebGL2</span></div>',
         '切换下一阵型',
-        '.rp-wrap{position:relative;width:min(100%,580px);border-radius:18px;overflow:hidden;border:1px solid #b7ead433;background:#07090e;box-shadow:0 24px 60px #0009}#rp-gl{display:block;width:100%;height:auto;cursor:grab}.rp-tag{position:absolute;left:12px;top:12px;padding:3px 9px;border-radius:999px;background:#090d16cc;color:#b7ead4;border:1px solid #b7ead444;font:600 11px/1.3 Consolas,monospace}',
+        '.rp-wrap{position:relative;width:min(100%,580px);border-radius:18px;overflow:hidden;border:1px solid #b7ead433;background:#07090e;box-shadow:0 24px 60px #0009}html.is-card .rp-wrap{width:100%;height:100%;max-width:none;border-radius:0;border:0;box-shadow:none}#rp-gl{display:block;width:100%;height:auto;cursor:grab}html.is-card #rp-gl{height:100%;object-fit:cover}.rp-tag{position:absolute;left:12px;top:12px;padding:3px 9px;border-radius:999px;background:#090d16cc;color:#b7ead4;border:1px solid #b7ead444;font:600 11px/1.3 Consolas,monospace}',
         """
         const cv=$('#rp-gl'),tag=$('#rp-tag'),COUNT=1600;
         const names=['SPHERE','RING','SPIRAL','TUNNEL'];
@@ -362,7 +362,7 @@ def register(demo):
         '独立复现 dashboard/activitySkyline3d.js 的 MIN_PITCH=0.22、MAX_PITCH=1.34、MAX_H=3.55 与四档水晶通透高光。',
         '<div class="sk-wrap"><canvas id="sk-cv" width="660" height="300" aria-label="3D 熏黑水晶活跃天际线"></canvas></div>',
         '切换机位预设',
-        '.sk-wrap{width:min(100%,580px);border-radius:18px;overflow:hidden;border:1px solid #2b3544;background:radial-gradient(circle at 50% 40%,#171e29,#0a0d12);box-shadow:0 22px 54px #0008}#sk-cv{display:block;width:100%;height:auto;cursor:grab}',
+        '.sk-wrap{width:min(100%,580px);border-radius:18px;overflow:hidden;border:1px solid #2b3544;background:radial-gradient(circle at 50% 40%,#171e29,#0a0d12);box-shadow:0 22px 54px #0008}html.is-card .sk-wrap{width:100%;height:100%;max-width:none;border-radius:0;border:0;box-shadow:none}#sk-cv{display:block;width:100%;height:auto;cursor:grab}html.is-card #sk-cv{height:100%;object-fit:cover}',
         """
         const cv=$('#sk-cv'),ctx=cv.getContext('2d'),W=660,H=300;
         const COLS=24,ROWS=7;
@@ -411,7 +411,7 @@ def register(demo):
         '独立复现 recapInvite.js 的 GATHER_MS=1800 与 4× 离屏字符点阵采样。',
         '<canvas id="ig-cv" width="420" height="170" aria-label="字形粒子聚拢"></canvas>',
         '重播粒子聚拢',
-        '#ig-cv{width:min(100%,390px);height:auto;border-radius:16px;background:#090c12;border:1px solid #2b3544;display:block;cursor:crosshair}',
+        '#ig-cv{width:min(100%,390px);height:auto;border-radius:16px;background:#090c12;border:1px solid #2b3544;display:block;cursor:crosshair}html.is-card #ig-cv{width:100%;height:100%;max-width:none;border-radius:0;border:0;object-fit:cover}',
         """
         const cv=$('#ig-cv'),ctx=cv.getContext('2d'),words=['2026','RECAP','TOKEN'];
         let wi=0,pts=[],t0=performance.now(),mx=-999,my=-999,raf=0;

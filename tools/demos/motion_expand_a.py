@@ -372,9 +372,10 @@ def register(demo):
         '冻结会话',
         """
         .fr-wrap{position:relative;width:min(100%,560px);aspect-ratio:600/290;border-radius:18px;overflow:hidden;border:1px solid #38bdf844;background:#090e16;box-shadow:0 20px 50px #0007}
+        html.is-card .fr-wrap{width:100%;height:100%;max-width:none;aspect-ratio:auto;border-radius:0;border:0;box-shadow:none}
         #fr-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 480ms cubic-bezier(.22,1,.36,1),filter 480ms}
         .fr-wrap.frozen #fr-img{transform:scale(.82);filter:saturate(.35) brightness(.82) hue-rotate(15deg);border-radius:14px}
-        #fr-cv{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+        #fr-cv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
         .fr-badge{position:absolute;left:14px;top:14px;padding:4px 10px;border-radius:999px;background:#0b111cd4;color:#7dd3fc;border:1px solid #38bdf844;font:700 11px/1.2 Consolas,monospace}""",
         """
         const wrap=$('.fr-wrap'),cv=$('#fr-cv'),ctx=cv.getContext('2d'),badge=$('#fr-badge');
@@ -440,7 +441,7 @@ def register(demo):
         '独立复现 EmptyLibrary.kt 的 RIPPLE_MS=1250f、-13° 斜向漂移网格与硬币弹跳冲击；封面采用本地游戏插画零外链。',
         '<div class="el-wall"><canvas id="ew-cv" width="620" height="290" role="button" tabindex="0" aria-label="点击封面墙激起波纹与硬币"></canvas></div>',
         '投掷硬币波纹',
-        '.el-wall{position:relative;width:min(100%,560px);border-radius:18px;overflow:hidden;border:1px solid #303a4f;background:#0a0e17;box-shadow:0 20px 50px #0007}#ew-cv{display:block;width:100%;height:auto;cursor:pointer}',
+        '.el-wall{position:relative;width:min(100%,560px);border-radius:18px;overflow:hidden;border:1px solid #303a4f;background:#0a0e17;box-shadow:0 20px 50px #0007}html.is-card .el-wall{width:100%;height:100%;max-width:none;border-radius:0;border:0;box-shadow:none}#ew-cv{display:block;width:100%;height:auto;cursor:pointer}html.is-card #ew-cv{height:100%;object-fit:cover}',
         """
         const cv=$('#ew-cv'),ctx=cv.getContext('2d'),W=620,H=290;
         const srcs=['../../../../../assets/demo-images/dusk-valley.jpg','../../../../../assets/demo-images/ocean-arch.jpg','../../../../../assets/demo-images/ember-canyon.jpg','../../../../../assets/demo-images/mountain-sunset.jpg'];

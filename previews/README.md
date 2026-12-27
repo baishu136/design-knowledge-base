@@ -1,8 +1,8 @@
 # 预览引导清单
 
-**[打开 Uiverse 风格交互工作台](https://baishu136.github.io/design-knowledge-base/)** · 支持按引擎（WebGL2 着色器 / 硬件与物理画布 / Web 原生 / 原生 PyQt6）、分类、项目与四位代号检索，进入 50/50 实时舞台与规格面板。
+**[打开 Uiverse 风格交互工作台](https://baishu136.github.io/design-knowledge-base/)** · 画廊精选展示 **93** 组唯一高价值交互演示（已合并去重 46 项同源条目，并过滤 39 项简单静态控件；全部 **178** 个永久四位代号仍可通过 `#代号` 或搜索直达）。
 
-[下载仓库 ZIP](https://github.com/baishu136/design-knowledge-base/archive/refs/heads/main.zip) 并解压后，双击 [离线预览](index.html) 即可离线体验全部 178 项；Windows/macOS/Linux 本地还可通过 PyQt6 启动 [Ghost Downloader 3 原生桌面动效程序](../projects/ghost-downloader-3/native-demos/README.md)。
+[下载仓库 ZIP](https://github.com/baishu136/design-knowledge-base/archive/refs/heads/main.zip) 并解压后，双击 [离线预览](index.html) 即可离线体验全部 93 组精选交互演示；Windows/macOS/Linux 本地还可通过 PyQt6 启动 [Ghost Downloader 3 原生桌面动效程序](../projects/ghost-downloader-3/native-demos/README.md)。
 
 已知代号时可在下表找到对应项目，或在 Skill 中执行 `python scripts/kb.py resolve 4615`。另见[代号映射](codes.json)、[完整清单](index.json)和[仓库首页](../README.md)。
 

@@ -188,28 +188,38 @@ async function exercise(page,id){
     await switchInner.locator('#sw').click();
     assert.equal(await switchInner.locator('#sw').getAttribute('aria-checked'),'true');
     assert.equal(await switchInner.locator('#status').evaluate(n=>getComputedStyle(n).opacity),'0','card status toast must be hidden');
-    // Verify control-type category sidebar filtering (按键, 开关, 下拉与菜单, 卡片)
+    // Verify control-type category sidebar filtering (按键, 开关, 下拉与菜单, 卡片) on curated gallery
+    const galleryData=data.filter(e=>e.gallery!==false);
+    assert.equal(new Set(galleryData.map(e=>e.path)).size,galleryData.length,'Gallery must contain zero duplicate HTML demos');
     for(const cat of ['按键','开关','下拉与菜单','卡片']){
+      const expected=galleryData.filter(e=>e.cat===cat).length;
+      if(expected===0){assert.equal(await page.locator('#sb-cats [data-cat="'+cat+'"]').count(),0);continue}
       await page.click('#sb-cats [data-cat="'+cat+'"]');
-      const expected=data.filter(e=>e.cat===cat).length;
       await page.waitForFunction(n=>document.querySelectorAll('.demo').length===n,expected);
     }
     await page.click('#sb-cats [data-cat="全部"]');
-    await page.waitForFunction(n=>document.querySelectorAll('.demo').length===n,data.length);
+    await page.waitForFunction(n=>document.querySelectorAll('.demo').length===n,galleryData.length);
     await demo.bringToFront();
     for(const pid of projects){
+      await page.bringToFront();
       await page.locator('.project[href="#'+pid+'"]').click();
       const group=data.filter(e=>e.project===pid);
-      await page.waitForFunction(([h,n])=>location.hash==='#'+h&&document.querySelectorAll('.demo').length===n,[pid,group.length]);
-      assert.equal(await page.locator('.demo').count(),group.length);
+      const galGroup=group.filter(e=>e.gallery!==false);
+      await page.waitForFunction(([h,n])=>location.hash==='#'+h&&document.querySelectorAll('.demo').length===n,[pid,galGroup.length]);
+      assert.equal(await page.locator('.demo').count(),galGroup.length);
+      await demo.bringToFront();
       for(const e of group){
         try{
-          const link=page.locator('[data-code="'+e.code+'"]');
-          assert.equal(e.code,codes[e.id]);assert(e.name.endsWith('（'+e.code+'）'));
-          assert.equal(await link.locator('b').textContent(),e.name.replace(/（\d{4}）$/,''));
-          assert.equal(await link.locator('..').locator('..').locator('.stage-code-badge').textContent(),e.code);
-          assert.equal(await link.getAttribute('href'),'#'+e.code);
-          assert.equal(await link.locator('..').locator('.doc').getAttribute('href'),'../'+e.doc);
+          if(e.gallery!==false){
+            const link=page.locator('[data-code="'+e.code+'"]');
+            assert.equal(e.code,codes[e.id]);assert(e.name.endsWith('（'+e.code+'）'));
+            assert.equal(await link.locator('b').textContent(),e.name.replace(/（\d{4}）$/,''));
+            assert.equal(await link.locator('..').locator('..').locator('.stage-code-badge').textContent(),e.code);
+            assert.equal(await link.getAttribute('href'),'#'+e.code);
+            assert.equal(await link.locator('..').locator('.doc').getAttribute('href'),'../'+e.doc);
+          }else{
+            assert.equal(e.code,codes[e.id]);assert(e.name.endsWith('（'+e.code+'）'));
+          }
           await demo.goto(url(e.path));
           let scope='核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。';
           if(e.path.endsWith('/preview/demo.html')){
