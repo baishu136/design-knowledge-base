@@ -8,7 +8,7 @@ def load(p): return json.loads((ROOT/p).read_text(encoding='utf-8'))
 projects={p.name:load(f'projects/{p.name}/manifest.json') for p in (ROOT/'projects').iterdir() if p.is_dir()}
 RELEASE_DATE='2026-12-29'
 REVIEW_20261214=['cherry-studio-app','mihon','cherry-studio','droiddeck','smooth-option-switcher','lilt']
-project_order=[k for k in [*REVIEW_20261214,'uiverse-galaxy','ui-moments','ghost-downloader-3','cyime','token-monitor','sonner','number-flow','auto-animate','embla-carousel','panzoom','fluid-slider-android','paper-onboarding','flutter-slidable','driver-js','rough-notation'] if k in projects]
+project_order=[k for k in [*REVIEW_20261214,'uiverse-galaxy','ui-moments','ghost-downloader-3','cyime','token-monitor','sonner','number-flow','auto-animate','embla-carousel','panzoom','fluid-slider-android','paper-onboarding','flutter-slidable','driver-js','rough-notation','fs-pager-view'] if k in projects]
 project_order.extend(k for k in projects if k not in project_order)
 demo_entries=publish_demos(projects,project_order,dump)
 demo_count=len({e['path'] for e in demo_entries})
@@ -23,6 +23,8 @@ write('README.md',f'''# 多项目设计知识库
 **[在线体验全部组件和动画]({SITE})** · [按项目看动图](previews/README.md) · [下载 ZIP](https://github.com/baishu136/design-knowledge-base/archive/refs/heads/main.zip) · [离线交互预览](previews/index.html) · [数字代号表](previews/codes.json)
 
 **[本轮动画复核与新增演示](shared/comparisons/motion-review-20261214.md)** · [预测返回（2617）]({ONLINE}2617) · [阶梯菜单（4620）]({ONLINE}4620) · [焦点跳跃（6624）]({ONLINE}6624)
+
+**2026-12-29 iOS 位置驱动分页**　[封面透视（3801）]({ONLINE}3801) · [摩天轮（3803）]({ONLINE}3803) · [指示器（3302）]({ONLINE}3302) · [分页选型](shared/comparisons/pager-transforms.md)
 
 **2026-12-29 页面聚焦与文字标注**　[聚焦移位（1801）]({ONLINE}1801) · [受阻提示（1802）]({ONLINE}1802) · [手绘接力（2803）]({ONLINE}2803) · [动效选型](shared/comparisons/guided-attention.md)
 
@@ -410,6 +412,7 @@ backlogs={
 'token-monitor':[('P1','高阶可视化与引导流程','二期建档 Dashboard 3D 透视活跃度天际线（activitySkyline3d.js）、WebGL 年度粒子回顾（recap/engine.js）与 Onboarding 首次引导 8 组关键帧'),('P1','跨平台材质与帧率实测','在 macOS 26+ Liquid Glass / macOS 15 Vibrancy 与 Windows 11 高 DPI 下实测 Notch 10px 模糊展开、DockBackdrop 1 帧同步及 numeric-glyph-roll blur 合成层成本'),('P2','补充交互与伴生子工程','继续建档热力图 0.32 径向聚光灯、helpPopover、垂直拖拽排序与 trayComposer；分域评估 native/macos WidgetKit、内置插件与 Ink TUI'),('P2','依赖与许可边界复核','独立核查外部下载 tokscale 与 koffi 许可；严禁将官网 site/ 的 React Bits Side Rays（MIT + Commons Clause v1.0）混入桌面 MIT 资产')],
 }
 backlogs.update({
+'fs-pager-view':[('P1','UIKit 对帧','实机比对立方共边、透视层级、竖向吸附和单页隐藏'),('P2','长列表滚动','实测无限轮播回绕、快速反拖、后台定时器恢复和高刷解码预算')],
 'driver-js':[('P1','跨容器定位','对照库运行时检查遮挡、滚动、焦点归还与节点替换'),('P2','刷新率','实测多种帧率下以当前矩形为起点的轨迹和临时图层开销')],
 'rough-notation':[('P1','多语言混排','复核双向文本、同一行分段、字体加载和零宽目标'),('P2','随机几何','比较 Rough.js 固定种子、不同迭代次数、圆圈与括号的实际路径')],
 'flutter-slidable':[('P1','原生手势仲裁','实测 Flutter 横滑与纵向滚动的竞争、RTL、非等权操作和读屏焦点'),('P2','滑动删除','单独复核 DismissiblePane、异步确认、删除后的高度收缩与回滚')],
@@ -514,6 +517,10 @@ validate.py执行这些Schema所使用关键词的标准库子集校验（type/r
 ''')
 
 write('CHANGELOG.md','''# 变更记录
+
+## 2026-12-29 — FSPagerView
+
+新增 iOS 分页器和指示器（3301、3302），九种变换按公式归为七组（3801–3807）。加入横向拖动、半程定格、逐组 GIF 和 [分页选型](shared/comparisons/pager-transforms.md)。源码版本 0.8.3，f90ab7d。浏览器改编不验证 UIKit 运行效果。
 
 ## 2026-12-29 — 页面聚焦与文字标注
 
@@ -748,7 +755,15 @@ write('shared/comparisons/motion-review-20261214.md',f"""# 六个项目的动画
 [交互检查](../../preview-validation.json)和[动图记录](../../previews/recordings.json)只覆盖本库演示。录制有抽帧和停留，不能从 GIF 反推原作时长。原生设备、读屏、GPU 与高刷新率表现待验证。优先补测真实多指与系统返回、阶梯菜单自动翻边、卡片目标分支和整屏离屏合成。
 """)
 for f in sorted((ROOT/'shared').rglob('*.md')):
-    rel=f.relative_to(ROOT).as_posix();add(rel[:-3].replace('/','.'),'shared','shared-pattern',f.stem,'跨项目分析；参数仍归原项目',rel)
+    rel=f.relative_to(ROOT).as_posix()
+    if rel=='shared/comparisons/pager-transforms.md':
+        add('shared.comparisons.pager-transforms','shared','shared-pattern','分页吸附、卡片变换与页点',
+            '对照 Embla、FSPagerView 与 Paper Onboarding，按拖动半程和停稳行为选择实现。',rel,
+            related=['embla-carousel.animation.snap-seek','paper-onboarding.animation.page-focus']+
+                [r['id'] for r in resources if r['project']=='fs-pager-view' and r['resource_type'] in ('component','animation')],
+            keywords=['pager','carousel','transforms','分页','吸附','滚动','指示器','半程','轮播'])
+    else:
+        add(rel[:-3].replace('/','.'),'shared','shared-pattern',f.stem,'跨项目分析；参数仍归原项目',rel)
 for name in ['README.md','AGENTS.md','MAINTENANCE.md','EXECUTION-REPORT.md','VALIDATION.md','CHANGELOG.md','schemas/README.md']:
     add('knowledge-base.'+name[:-3].replace('/','.'),'shared','guide',name,'知识库使用、维护与验证范围',name,verification=['inferred'])
 add('knowledge-base.skill.design-knowledge-base','shared','guide','design-knowledge-base Skill','按需定位、检索、解析资源和设计Token，按来源规格迁移实现','skills/design-knowledge-base/SKILL.md',examples=['skills/design-knowledge-base/scripts/kb.py','skills/design-knowledge-base/agents/openai.yaml'],verification=['original-reimplementation'],keywords=['skill','技能','检索','动画','design','knowledge','tokens'])

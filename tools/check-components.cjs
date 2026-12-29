@@ -23,6 +23,44 @@ async function exercise(page,key){
   };
   const focused=s=>el(s).evaluate(n=>document.activeElement===n);
   switch(key){
+    case 'fs-pager-view.component.transform-pager': {
+      const mode=m=>el('#viewType').selectOption(m);
+      const state=()=>el('#land article').evaluateAll(ns=>ns.slice(3,5).map(n=>{
+        const s=getComputedStyle(n),v=new DOMMatrix(s.transform);
+        return {scale:v.a,x:v.e,y:v.f,z:v.m43,alpha:Number(s.opacity),w:n.offsetWidth};
+      }));
+      await click('#halfPage');assert.equal(await attr('#land','data-page'),'3.500');
+      let [l,r]=await state();assert(l.z<0&&r.z<0&&l.x<0&&r.x>0);
+      await mode('cube');[l,r]=await state();assert(Math.abs(l.scale-Math.SQRT1_2)<.001&&r.z<0);
+      await mode('wheel');[l,r]=await state();
+      assert.equal(l.alpha,.6);assert.equal(r.alpha,.6);assert(l.y>0&&r.y>0);
+      assert.equal(await el('#land').evaluate(n=>getComputedStyle(n).isolation),'isolate');
+      await mode('reverse');assert((await state())[0].y<0);
+      await mode('overlap');[l,r]=await state();assert.equal(l.scale,.825);
+      await mode('linear');assert((await state())[1].x>r.x);
+      await mode('zoom');assert.equal((await state())[0].scale,.85);
+      await set('#scrub','3.1');assert.equal((await state())[0].scale,.9);
+      await click('#halfPage');await mode('depth');[l,r]=await state();
+      assert.equal(l.scale,1);assert.equal(r.scale,.75);assert.equal(r.x,0);
+      await mode('fade');[l,r]=await state();assert.equal(l.x,0);assert.equal(r.x,0);assert.equal(l.alpha,.5);
+      await mode('cover');await set('#scrub','3');await move('#land',-80,0);await wait(820);
+      assert.equal(await attr('#land','data-page'),'4.000');
+      await el('#land').focus();await press('ArrowLeft');await wait(810);
+      assert.equal(await attr('#land','data-page'),'3.000');
+      await click('#nextPage');await wait(180);await click('#prevPage');await wait(810);
+      assert.equal(await attr('#land','data-page'),'3.000');
+      return '九模式半程矩阵、轮盘透明度与层级、缩放阈值、拖动释放、键盘与中途反向';
+    }
+    case 'fs-pager-view.component.page-indicator': {
+      assert.equal(await el('#bullets i').count(),5);
+      await click('#advance');await contains('#status','第 2 页');
+      await set('#dotSize','16');await contains('#status','中心偏移 8 px');
+      await click('#parity');await contains('#status','中心偏移 3 px');
+      await el('#alignDots').selectOption('right');
+      const inset=await el('#bullets').evaluate(n=>n.getBoundingClientRect().right-n.lastChild.getBoundingClientRect().right);
+      assert(Math.abs(inset)<.1);assert.equal(await el('#bullets i.on').count(),1);
+      return '外部写入页码、奇偶点阵居中偏差、点径变化与右对齐';
+    }
     case 'driver-js.component.guided-spotlight': {
       const first=Number(await attr('#veil','data-x'));
       await click('#stepTour');await wait(510);

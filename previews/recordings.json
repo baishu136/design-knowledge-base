@@ -1210,6 +1210,209 @@
       "browser": "156.0.8078.4",
       "recorder_sha256": "7cbee700f7768d8006a777024d66bffdaed91e00f3171643d15a7aa5797b4320"
     },
+    "3801": {
+      "id": "fs-pager-view.animation.cover-flow",
+      "code": "3801",
+      "path": "previews/fs-pager-view/3801.gif",
+      "demo": "projects/fs-pager-view/components/transform-pager/examples/demo.html",
+      "source_sha256": "fe8a9df729757a68a28178c1f7ef9c52f04675eecf68638aef3de7bf98588fce",
+      "sha256": "2073685bfd10c6d443aa9c4d1fbf38803147bbf340d6fdea4e841ad7b5ae5546",
+      "width": 340,
+      "height": 245,
+      "frames": 24,
+      "actions": [
+        "#nextPage",
+        960,
+        "#prevPage",
+        940
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 183,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "b6e11fc9b8c0bba07643fc658ed8ddc4b3ce59686ca945eb4ee1c00453b61d80"
+    },
+    "3802": {
+      "id": "fs-pager-view.animation.cube-turn",
+      "code": "3802",
+      "path": "previews/fs-pager-view/3802.gif",
+      "demo": "projects/fs-pager-view/components/transform-pager/examples/demo.html",
+      "source_sha256": "fe8a9df729757a68a28178c1f7ef9c52f04675eecf68638aef3de7bf98588fce",
+      "sha256": "18c50ba25e6842e2b9f3af59bc1d71c33f60f40de7500be73883e5fe81506890",
+      "width": 340,
+      "height": 245,
+      "frames": 24,
+      "actions": [
+        "#nextPage",
+        960,
+        "#prevPage",
+        940
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 183,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "b6e11fc9b8c0bba07643fc658ed8ddc4b3ce59686ca945eb4ee1c00453b61d80"
+    },
+    "3803": {
+      "id": "fs-pager-view.animation.wheel-orbit",
+      "code": "3803",
+      "path": "previews/fs-pager-view/3803.gif",
+      "demo": "projects/fs-pager-view/components/transform-pager/examples/demo.html",
+      "source_sha256": "fe8a9df729757a68a28178c1f7ef9c52f04675eecf68638aef3de7bf98588fce",
+      "sha256": "53cdf9e31416298b5e72003a7ffaa28596cb9b43602f8b59d736942ad52e715b",
+      "width": 340,
+      "height": 245,
+      "frames": 25,
+      "actions": [
+        "#nextPage",
+        960,
+        "#prevPage",
+        940
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 183,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "b6e11fc9b8c0bba07643fc658ed8ddc4b3ce59686ca945eb4ee1c00453b61d80"
+    },
+    "3804": {
+      "id": "fs-pager-view.animation.stack-spacing",
+      "code": "3804",
+      "path": "previews/fs-pager-view/3804.gif",
+      "demo": "projects/fs-pager-view/components/transform-pager/examples/demo.html",
+      "source_sha256": "fe8a9df729757a68a28178c1f7ef9c52f04675eecf68638aef3de7bf98588fce",
+      "sha256": "7ae171c39a31e80c0831c38b01b261b087ec726bb7dc4c2103be9c42e43fe3a8",
+      "width": 340,
+      "height": 245,
+      "frames": 24,
+      "actions": [
+        "#nextPage",
+        960,
+        "#prevPage",
+        940
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 183,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "b6e11fc9b8c0bba07643fc658ed8ddc4b3ce59686ca945eb4ee1c00453b61d80"
+    },
+    "3805": {
+      "id": "fs-pager-view.animation.zoom-out",
+      "code": "3805",
+      "path": "previews/fs-pager-view/3805.gif",
+      "demo": "projects/fs-pager-view/components/transform-pager/examples/demo.html",
+      "source_sha256": "fe8a9df729757a68a28178c1f7ef9c52f04675eecf68638aef3de7bf98588fce",
+      "sha256": "aface196244b6c88e4f967fe651e166c97b1bfad5f7edbddf6ec1a8cf892093e",
+      "width": 340,
+      "height": 245,
+      "frames": 25,
+      "actions": [
+        "#nextPage",
+        960,
+        "#prevPage",
+        940
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 183,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "b6e11fc9b8c0bba07643fc658ed8ddc4b3ce59686ca945eb4ee1c00453b61d80"
+    },
+    "3806": {
+      "id": "fs-pager-view.animation.depth-reveal",
+      "code": "3806",
+      "path": "previews/fs-pager-view/3806.gif",
+      "demo": "projects/fs-pager-view/components/transform-pager/examples/demo.html",
+      "source_sha256": "fe8a9df729757a68a28178c1f7ef9c52f04675eecf68638aef3de7bf98588fce",
+      "sha256": "4daa1c2b628445544e47710592b98fe458d159a9b98a7012413de4979b46ef82",
+      "width": 340,
+      "height": 245,
+      "frames": 25,
+      "actions": [
+        "#nextPage",
+        960,
+        "#prevPage",
+        940
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 183,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "b6e11fc9b8c0bba07643fc658ed8ddc4b3ce59686ca945eb4ee1c00453b61d80"
+    },
+    "3807": {
+      "id": "fs-pager-view.animation.cross-fade",
+      "code": "3807",
+      "path": "previews/fs-pager-view/3807.gif",
+      "demo": "projects/fs-pager-view/components/transform-pager/examples/demo.html",
+      "source_sha256": "fe8a9df729757a68a28178c1f7ef9c52f04675eecf68638aef3de7bf98588fce",
+      "sha256": "6f87308b0f8b439201debd903714f6d1a9346385deb95382e8054ad4eb76c09b",
+      "width": 340,
+      "height": 245,
+      "frames": 23,
+      "actions": [
+        "#nextPage",
+        960,
+        "#prevPage",
+        940
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 183,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "b6e11fc9b8c0bba07643fc658ed8ddc4b3ce59686ca945eb4ee1c00453b61d80"
+    },
     "4611": {
       "id": "droiddeck.animation.button-press",
       "code": "4611",

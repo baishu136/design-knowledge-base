@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "id": "fs-pager-view.animation.zoom-out",
+  "name": "缩出让位",
+  "project": "fs-pager-view",
+  "category": "navigation",
+  "effect": "卡片在离开中心的前 15% 迅速缩小，余程维持下限。",
+  "applicable": "整页图片切换",
+  "not_applicable": "需要全程线性缩放",
+  "trigger": "横向或纵向滚动或程序翻页改变可见项位置 p=(卡片中心−视口中心)/S，S 为主轴尺寸加建议间距。",
+  "start_state": {
+    "p": 1,
+    "scale": 0.85,
+    "alpha": 0.6
+  },
+  "end_state": {
+    "p": 0,
+    "scale": 1,
+    "alpha": 1
+  },
+  "timing": {
+    "driver": "UICollectionView contentOffset，位置采样，无独立时间曲线",
+    "duration_ms": null,
+    "delay_ms": null,
+    "easing": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "axis": "横向或纵向",
+    "scale_floor": 0.85,
+    "minimum_alpha": 0.6,
+    "cross_margin_multiplier": 2
+  },
+  "transform_origin": "卡片中心",
+  "keyframes_or_sequence": [
+    {
+      "p": 1,
+      "scale": 0.85,
+      "alpha": 0.6
+    },
+    {
+      "p": 0.15,
+      "scale": 0.85,
+      "alpha": 0.6
+    },
+    {
+      "p": 0,
+      "scale": 1,
+      "alpha": 1
+    }
+  ],
+  "synchronization": "仅 |p|≤1 显示，s=max(0.85,1−|p|)。α=0.6+0.4(s−0.85)/0.15。令 A=S(1−s)/2，B=跨轴长度(1−s)/2，主轴附加位移 sign(p)(2B−A)。缩放和透明度同步封顶，跨轴补偿随宽高比变化。 变换随布局位置同步重算。以下关键帧描述向前翻页的一张入场卡，p 从 1 减到 0，退出卡同时取 p−1。反向滚动直接倒读。",
+  "interruption": "拖动反向时由新 p 直接求值，无单独的动画队列。复用时清除上一样式的矩阵和层级，避免切换残留。系统减速中断细节未实测。",
+  "gesture": "布局负责吸附，变换器不处理速度。示例的固定时长按钮补间和释放舍入为 Web 改编。",
+  "accessibility": "未见该分支显式判断减少动态。建议保留页码和键盘翻页，关闭自动播放并直接显示目标页。",
+  "dependencies": [
+    "Swift",
+    "UIKit",
+    "UICollectionView",
+    "Core Animation"
+  ],
+  "sources": [
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "symbol": "zoomOut",
+      "line": 36,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "edeb258f06bb6f2f035ab39140328db82598198e0c6d3e269165f982a8c4e706",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPageViewTransformer.swift#L36"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "symbol": "applyTransform",
+      "line": 285,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "e7e06e07cbbc60925aaca07ad3f3bf9f5a4a07a4c375775c5c0cf47339ace959",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPageViewLayout.swift#L285"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "symbol": "proposedInteritemSpacing",
+      "line": 238,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "edeb258f06bb6f2f035ab39140328db82598198e0c6d3e269165f982a8c4e706",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPageViewTransformer.swift#L238"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "symbol": "targetContentOffset",
+      "line": 160,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "e7e06e07cbbc60925aaca07ad3f3bf9f5a4a07a4c375775c5c0cf47339ace959",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPageViewLayout.swift#L160"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/TransformerExampleViewController.swift",
+      "symbol": "transformer sizes",
+      "line": 29,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "fe70f3ad94343b407a8289d75dfa99e3330b1ef0fdcf7ebf32421c11b99e8374",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/FSPageViewExample-Swift/FSPagerViewExample/TransformerExampleViewController.swift#L29"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "symbol": "zoomOut floor",
+      "line": 37,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "edeb258f06bb6f2f035ab39140328db82598198e0c6d3e269165f982a8c4e706",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPageViewTransformer.swift#L37"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "symbol": "minimumAlpha",
+      "line": 30,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "edeb258f06bb6f2f035ab39140328db82598198e0c6d3e269165f982a8c4e706",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPageViewTransformer.swift#L30"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "滚动触发布局失效和可见属性更新。旋转屏幕后重算边距，避免缓存旧尺寸造成跳变。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "3805",
+  "display_name": "缩出让位（3805）",
+  "example_paths": [
+    "projects/fs-pager-view/components/transform-pager/examples/demo.html"
+  ],
+  "related_resources": [
+    "fs-pager-view.component.transform-pager",
+    "fs-pager-view.example.component-transform-pager"
+  ],
+  "preview_path": "projects/fs-pager-view/components/transform-pager/examples/demo.html"
+}

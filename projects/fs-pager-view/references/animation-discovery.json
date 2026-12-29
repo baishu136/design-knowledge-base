@@ -1,0 +1,3093 @@
+{
+  "scope": "full snapshot supported text extensions; lexical hits are candidates, not confirmed animations",
+  "patterns": {
+    "timing-spring": "withTiming|withSpring|tween\\(|spring\\(|TweenSpec|animateTo\\(|withDecay",
+    "presence-layout": "AnimatedVisibility|AnimatedContent|Crossfade|animateContentSize|AnimatePresence|motion\\.|layoutId|LayoutAnimation|FadeIn|FadeOut",
+    "gesture-scroll": "Gesture\\.|anchoredDraggable|pointerInput|requestAnimationFrame|scrollTo\\(|useAnimatedScrollHandler|useMotionValue|withFrameNanos",
+    "css-rendering": "@keyframes|transition:|animation:|animate-|RuntimeShader|Shader|Canvas|Skia|BlurView|backdrop-filter|graphicsLayer|ValueAnimator|ObjectAnimator|TransitionManager",
+    "accessibility-motion": "useReducedMotion|ReduceMotion|prefers-reduced-motion|MotionDurationScale|ANIMATOR_DURATION_SCALE",
+    "collection-motion": "CATransform|CATransaction|[Tt]ransform|[Dd]ragging|[Ss]croll|[Vv]elocity|[Tt]imer|[Aa]nimate|[Rr]otate|[Ii]nvalidateLayout"
+  },
+  "hits": [
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/AppDelegate.m",
+      "line": 26,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/AppDelegate.m",
+      "line": 31,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/Base.lproj/Main.storyboard",
+      "line": 68,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/Base.lproj/Main.storyboard",
+      "line": 118,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/BasicExampleViewController.m",
+      "line": 159,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/BasicExampleViewController.m",
+      "line": 225,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/BasicExampleViewController.m",
+      "line": 226,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/BasicExampleViewController.m",
+      "line": 229,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/BasicExampleViewController.m",
+      "line": 234,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/BasicExampleViewController.m",
+      "line": 246,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/PageControlExampleViewController.m",
+      "line": 128,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/PageControlExampleViewController.m",
+      "line": 163,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.h",
+      "line": 11,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 2,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 9,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 13,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 16,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 24,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 32,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 53,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 59,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 66,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 73,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 96,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 97,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 105,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 108,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 112,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 116,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 120,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 124,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 128,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 132,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 136,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 140,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 144,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 147,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 149,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 150,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 151,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 156,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 157,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 158,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 159,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 163,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 164,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 169,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 174,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 175,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPagerViewExample-Objc/FSPagerViewExample-Objc/TransformerExampleViewController.m",
+      "line": 176,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/AppDelegate.swift",
+      "line": 24,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/AppDelegate.swift",
+      "line": 28,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/Base.lproj/Main.storyboard",
+      "line": 68,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/Base.lproj/Main.storyboard",
+      "line": 231,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/BasicExampleViewController.swift",
+      "line": 126,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/BasicExampleViewController.swift",
+      "line": 178,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/BasicExampleViewController.swift",
+      "line": 179,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/BasicExampleViewController.swift",
+      "line": 182,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/BasicExampleViewController.swift",
+      "line": 186,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/BasicExampleViewController.swift",
+      "line": 194,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/PageControlExampleViewController.swift",
+      "line": 199,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/PageControlExampleViewController.swift",
+      "line": 226,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/PageControlExampleViewController.swift",
+      "line": 231,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/TransformerExampleViewController.swift",
+      "line": 2,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/TransformerExampleViewController.swift",
+      "line": 11,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/TransformerExampleViewController.swift",
+      "line": 14,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/TransformerExampleViewController.swift",
+      "line": 15,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/TransformerExampleViewController.swift",
+      "line": 26,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/TransformerExampleViewController.swift",
+      "line": 27,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/TransformerExampleViewController.swift",
+      "line": 33,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/TransformerExampleViewController.swift",
+      "line": 34,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/TransformerExampleViewController.swift",
+      "line": 43,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/TransformerExampleViewController.swift",
+      "line": 44,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/TransformerExampleViewController.swift",
+      "line": 72,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/TransformerExampleViewController.swift",
+      "line": 77,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/TransformerExampleViewController.swift",
+      "line": 85,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/TransformerExampleViewController.swift",
+      "line": 93,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/TransformerExampleViewController.swift",
+      "line": 111,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/TransformerExampleViewController.swift",
+      "line": 112,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README-OBJECTIVE-C.md",
+      "line": 15,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README-OBJECTIVE-C.md",
+      "line": 20,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README-OBJECTIVE-C.md",
+      "line": 50,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README-OBJECTIVE-C.md",
+      "line": 77,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README-OBJECTIVE-C.md",
+      "line": 84,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README-OBJECTIVE-C.md",
+      "line": 95,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README-OBJECTIVE-C.md",
+      "line": 105,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README-OBJECTIVE-C.md",
+      "line": 115,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README-OBJECTIVE-C.md",
+      "line": 125,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README-OBJECTIVE-C.md",
+      "line": 135,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README-OBJECTIVE-C.md",
+      "line": 145,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README-OBJECTIVE-C.md",
+      "line": 154,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README-OBJECTIVE-C.md",
+      "line": 162,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README-OBJECTIVE-C.md",
+      "line": 167,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README-OBJECTIVE-C.md",
+      "line": 362,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README-OBJECTIVE-C.md",
+      "line": 364,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README-OBJECTIVE-C.md",
+      "line": 369,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README-OBJECTIVE-C.md",
+      "line": 371,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README-OBJECTIVE-C.md",
+      "line": 376,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README-OBJECTIVE-C.md",
+      "line": 378,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README-OBJECTIVE-C.md",
+      "line": 383,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README-OBJECTIVE-C.md",
+      "line": 385,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README-OBJECTIVE-C.md",
+      "line": 392,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 15,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 20,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 26,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 55,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 81,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 88,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 99,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 109,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 119,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 129,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 139,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 149,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 158,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 166,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 172,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 365,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 367,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 372,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 374,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 379,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 381,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 386,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 388,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 395,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageControl.swift",
+      "line": 74,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageControl.swift",
+      "line": 265,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageControl.swift",
+      "line": 266,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageControl.swift",
+      "line": 283,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageControl.swift",
+      "line": 284,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageControl.swift",
+      "line": 300,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerCollectionView.swift",
+      "line": 8,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerCollectionView.swift",
+      "line": 16,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerCollectionView.swift",
+      "line": 18,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerCollectionView.swift",
+      "line": 51,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerCollectionView.swift",
+      "line": 52,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerCollectionView.swift",
+      "line": 53,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerCollectionView.swift",
+      "line": 61,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 55,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 56,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 57,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 59,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 60,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 61,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 63,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 64,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 65,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 67,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 68,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 69,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 71,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 88,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 90,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 100,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 102,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 132,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 136,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 138,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 139,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 140,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 150,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 157,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 186,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 188,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 190,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 197,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 205,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 207,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 208,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 224,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 237,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 286,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 288,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 393,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 396,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 401,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 407,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 408,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 412,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 416,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 417,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 418,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 423,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 427,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 433,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 434,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 484,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 488,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 489,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 490,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 492,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 493,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 500,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 501,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 502,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 504,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 507,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 510,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 511,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 512,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 513,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 527,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 574,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 575,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 578,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 579,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 583,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 593,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 596,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 597,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 600,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 601,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 621,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 623,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 624,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "line": 626,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "line": 17,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "line": 72,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "line": 73,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "line": 77,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "line": 78,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "line": 79,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "line": 84,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "line": 106,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "line": 120,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "line": 127,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "line": 132,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "line": 151,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "line": 160,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "line": 161,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "line": 168,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "line": 182,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "line": 189,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "line": 203,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "line": 212,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "line": 219,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "line": 232,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "line": 238,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "line": 275,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "line": 279,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "line": 282,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "line": 291,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 2,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 12,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 24,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 27,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 33,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 45,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 46,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 51,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 52,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 57,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 58,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 60,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 62,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 74,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 78,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 86,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 87,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 88,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 92,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 96,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 107,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 109,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 120,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 121,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 122,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 128,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 130,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 132,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 137,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 138,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 148,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 151,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 156,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 157,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 163,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 170,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 171,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 172,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 173,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 175,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 177,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 181,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 183,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 193,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 194,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 195,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 201,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 211,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 212,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 213,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 214,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 215,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 217,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 219,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 220,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 222,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 224,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 225,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 227,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 237,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 242,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 245,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 250,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 255,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "line": 260,
+      "categories": [
+        "collection-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    }
+  ]
+}

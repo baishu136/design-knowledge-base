@@ -10,6 +10,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 STUDIES = {}
 BRANDS = {
+    'fs-pager-view':'FSPagerView',
     'driver-js':'Driver.js','rough-notation':'Rough Notation',
     'flutter-slidable':'Flutter Slidable',
     'fluid-slider-android':'Fluid Slider','paper-onboarding':'Paper Onboarding',
@@ -58,6 +59,8 @@ from .slidable import install as install_slidable
 install_slidable(STUDIES)
 from .focus import install as install_focus
 install_focus(STUDIES)
+from .pager import install as install_pager
+install_pager(STUDIES)
 
 
 def render(template, data):

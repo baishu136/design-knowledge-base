@@ -321,10 +321,16 @@ async function exercise(page,id){
       await web.goto(site+'previews/#'+(8701+i));
       await frame.locator('#mail[data-mode="'+mode+'"]').waitFor();
     }
+    for(const [i,mode] of ['cover','cube','wheel','overlap','zoom','depth','fade'].entries()){
+      await web.goto(site+'previews/#'+(3801+i));
+      await frame.locator('#land[data-mode="'+mode+'"]').waitFor();
+      await frame.locator('#halfPage').click();
+      await frame.locator('#land[data-page="3.500"]').waitFor();
+    }
     await web.goto(site+'previews/#6613');await frame.locator('#down').click();
     await frame.locator('#status').filter({hasText:'Display'}).waitFor();
     await web.click('#previous');await frame.locator('#chips').waitFor();
-    report.pages_routes={mode:'Offline Playwright route fixture for GitHub Pages project subpath',codes:data.length,interactions:['4615','6613','6612'],mode_routes:['8701','8702','8703','8704']};
+    report.pages_routes={mode:'Offline Playwright route fixture for GitHub Pages project subpath',codes:data.length,interactions:['4615','6613','6612'],mode_routes:['8701','8702','8703','8704','3801','3802','3803','3804','3805','3806','3807']};
     assert.deepEqual(errors,[]);
     if(process.argv.includes('--record'))fs.writeFileSync(file('preview-validation.json'),JSON.stringify(report,null,2)+'\n');
     console.log('Verified',data.length,'codes,',projects.length,'projects and',new Set(data.map(e=>e.path)).size,'HTML demos.');

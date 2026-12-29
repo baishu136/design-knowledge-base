@@ -1,5 +1,9 @@
 # 变更记录
 
+## 2026-12-29 — FSPagerView
+
+新增 iOS 分页器和指示器（3301、3302），九种变换按公式归为七组（3801–3807）。加入横向拖动、半程定格、逐组 GIF 和 [分页选型](shared/comparisons/pager-transforms.md)。源码版本 0.8.3，f90ab7d。浏览器改编不验证 UIKit 运行效果。
+
 ## 2026-12-29 — 页面聚焦与文字标注
 
 - 收录 Driver.js 1.14.0 和 Rough Notation 0.5.1，新增 2 个组件、5 组动画、24 条 Token。保留全部既有编号。

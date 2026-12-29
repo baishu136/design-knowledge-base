@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "id": "fs-pager-view.component.transform-pager",
+  "name": "可拖动变换分页器",
+  "project": "fs-pager-view",
+  "purpose": "图片画廊、内容推荐",
+  "structure": "FSPagerView → UICollectionView → FSPagerViewCell，布局注入归一化页位置。",
+  "parameters": "默认横向，自动填满，间距 0，默认减速距离 1。标题内缩 8 pt，黑影半径 5 pt，未强制圆角。",
+  "states": "普通、按下高亮及选中，后两者使用覆盖层。未单列 hover、焦点或禁用配色。拖动/减速时持续更新变换。",
+  "api": "数据源提供数量与复用 cell，设置 itemSize、transformer、decelerationDistance，委托读取目标索引，scrollToItem 可程序定位。",
+  "behavior": "开始拖动停止定时器，结束再恢复。把可见卡中心到视口中心的有符号距离除以 S 后交给七组规格。",
+  "migration": "保持间距计算与位置分母一致。横向限定模式切竖屏时检查主轴，切模式先清旧矩阵。",
+  "minimal_usage": "已有数据源及已注册 cell 的 pager 上设置 pager.itemSize = CGSize(width: 220, height: 170)，再设置 pager.transformer = FSPagerViewTransformer(type: .coverFlow)。",
+  "not_applicable": "依赖纵向负间距或零步长的列表",
+  "sources": [
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "symbol": "prepare",
+      "line": 49,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "e7e06e07cbbc60925aaca07ad3f3bf9f5a4a07a4c375775c5c0cf47339ace959",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPageViewLayout.swift#L49"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "symbol": "applyTransform",
+      "line": 285,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "e7e06e07cbbc60925aaca07ad3f3bf9f5a4a07a4c375775c5c0cf47339ace959",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPageViewLayout.swift#L285"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/TransformerExampleViewController.swift",
+      "symbol": "transformer sizes",
+      "line": 29,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "fe70f3ad94343b407a8289d75dfa99e3330b1ef0fdcf7ebf32421c11b99e8374",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/FSPageViewExample-Swift/FSPagerViewExample/TransformerExampleViewController.swift#L29"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "symbol": "automaticSlidingInterval",
+      "line": 98,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "69cf37f4ad9711253e11e079d6e7183e4da2a13640a49b681f9a704a9c38b14a",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPagerView.swift#L98"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "symbol": "scrollViewWillBeginDragging",
+      "line": 407,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "69cf37f4ad9711253e11e079d6e7183e4da2a13640a49b681f9a704a9c38b14a",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPagerView.swift#L407"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "symbol": "proposedInteritemSpacing",
+      "line": 238,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "edeb258f06bb6f2f035ab39140328db82598198e0c6d3e269165f982a8c4e706",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPageViewTransformer.swift#L238"
+    },
+    {
+      "path": "Sources/FSPagerViewCell.swift",
+      "symbol": "layoutSubviews",
+      "line": 124,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "c78b5002937574d13f1e03ff4314d56f16df04dd7988b02532a2c49a9bb9490d",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPagerViewCell.swift#L124"
+    },
+    {
+      "path": "Sources/FSPagerViewCell.swift",
+      "symbol": "contentView.layer.shadow",
+      "line": 104,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "c78b5002937574d13f1e03ff4314d56f16df04dd7988b02532a2c49a9bb9490d",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPagerViewCell.swift#L104"
+    },
+    {
+      "path": "Sources/FSPagerViewCell.swift",
+      "symbol": "selectionColor",
+      "line": 51,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "c78b5002937574d13f1e03ff4314d56f16df04dd7988b02532a2c49a9bb9490d",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPagerViewCell.swift#L51"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "symbol": "targetContentOffset",
+      "line": 160,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "e7e06e07cbbc60925aaca07ad3f3bf9f5a4a07a4c375775c5c0cf47339ace959",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPageViewLayout.swift#L160"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "symbol": "decelerationDistance",
+      "line": 134,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "69cf37f4ad9711253e11e079d6e7183e4da2a13640a49b681f9a704a9c38b14a",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPagerView.swift#L134"
+    }
+  ],
+  "related_resources": [
+    "fs-pager-view.animation.cover-flow",
+    "fs-pager-view.animation.cube-turn",
+    "fs-pager-view.animation.wheel-orbit",
+    "fs-pager-view.animation.stack-spacing",
+    "fs-pager-view.animation.zoom-out",
+    "fs-pager-view.animation.depth-reveal",
+    "fs-pager-view.animation.cross-fade",
+    "fs-pager-view.example.component-transform-pager"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Swift",
+    "UIKit",
+    "UICollectionView",
+    "Core Animation"
+  ],
+  "license": "MIT",
+  "code": "3301",
+  "display_name": "可拖动变换分页器（3301）",
+  "example_paths": [
+    "projects/fs-pager-view/components/transform-pager/examples/demo.html"
+  ],
+  "preview_path": "projects/fs-pager-view/components/transform-pager/examples/demo.html"
+}

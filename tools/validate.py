@@ -661,7 +661,17 @@ bind('rough-notation','return-stroke','src/render.ts',[(r'config.strokeWidth \|\
     (r'return \[5, 5, (\d+), 5\]','properties.padding_bottom_px')])
 bind('rough-notation','line-highlight','src/render.ts',[(r'strokeWidth = rect.h \* ([\d.]+)','properties.height_factor'),
     (r"roughness: type === 'highlight' \? (\d+)",'properties.roughness')])
-for pid in ('uiverse-galaxy','ui-moments','ghost-downloader-3','cyime','token-monitor','sonner','number-flow','auto-animate','embla-carousel','panzoom','fluid-slider-android','paper-onboarding','flutter-slidable','driver-js','rough-notation'):
+for mode,rows in {
+    'cover-flow':[(r'transform3D\.m34 = (-[\d.]+)','m34'),(r'translationZ = -itemSpacing \* ([\d.]+)','z_factor',-1)],
+    'cube-turn':[(r'case \.cubic:[\s\S]*?transform3D\.m34 = (-[\d.]+)','m34'),(r'theta = position \* \.pi \* ([\d.]+)','quarter_turn_deg',180)],
+    'wheel-orbit':[(r'count: CGFloat = (\d+)','divisions'),(r'abs\(position\) < ([\d.]+) \? 1','alpha_threshold'),(r'-pagerView.itemSize.width \* ([\d.]+)','gap_factor',-1)],
+    'stack-spacing':[(r'open var minimumScale: CGFloat = ([\d.]+)','scale_floor'),(r'-self.minimumScale \* (0\.6)','overlap_factor'),(r'-self.minimumScale \* (0\.2)','linear_factor')],
+    'zoom-out':[(r'case \.zoomOut:\s+self.minimumScale = ([\d.]+)','scale_floor'),(r'vertMargin\*(\d+)','cross_margin_multiplier')],
+    'depth-reveal':[(r'case \.depth:\s+self.minimumScale = ([\d.]+)','scale_floor')],
+    'cross-fade':[(r'alpha = (1) - abs\(position\)','alpha_peak')]
+}.items():
+    bind('fs-pager-view',mode,'Sources/FSPageViewTransformer.swift',[(r,'properties.'+key,*scale) for r,key,*scale in rows])
+for pid in ('uiverse-galaxy','ui-moments','ghost-downloader-3','cyime','token-monitor','sonner','number-flow','auto-animate','embla-carousel','panzoom','fluid-slider-android','paper-onboarding','flutter-slidable','driver-js','rough-notation','fs-pager-view'):
     check(load(ROOT/f'projects/{pid}/references/acquisition.json')['commit']==manifests[pid]['commit'],f'{pid} acquisition differs')
     for f in ROOT.glob(f'projects/{pid}/animations/*/spec.json'):
         check(any(b[:2]==(pid,f.parent.name) for b in bindings),f'Unbound {pid} animation '+f.parent.name)
@@ -789,6 +799,7 @@ for row in preview:
         version=recorder.read_bytes()
         excluded=set()
         for digest,pattern,owners in (
+            ('154320c1c104bbf873c50dc61dfcfaf590f4fa45f9d251356ebe7507555c5d32',rb"(?m)^(?:  380[1-7]:|    if\(e\.project==='fs-pager-view'\)).*\n",{'fs-pager-view'}),
             ('7b86779302478a63cf090f847dd6dde91bd66e467296b79c3f6dac30256a18ff',rb'(?m)^  (?:1801|2801):.*\n',{'driver-js','rough-notation'}),
             ('3d242742839fef21261a9e88095bcfd074528e16df5d7315ef5be3855488a391',rb'(?m)^  870[1-4]:.*\n',{'flutter-slidable'}),
             ('c63df1aeafe96a939bc2e358dd15a93b5e063e3928590cd3f47c56bd4be3f96a',rb'(?m)^  (?:6701|7701):.*\n',{'fluid-slider-android','paper-onboarding'}),

@@ -294,6 +294,8 @@ from author_slidable import build_slidable
 build_slidable()
 from author_focus import build_focus
 build_focus()
+from author_pager import build_pager
+build_pager()
 from author_review import enrich
 enrich(PROJECTS)
 manifests=[finish_project(p) for p in PROJECTS.values()]

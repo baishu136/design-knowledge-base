@@ -656,6 +656,7 @@ function play(item){
     pushStageState(true);
   };
   frame.onload=()=>{
+    if(item.project==='fs-pager-view')frame.contentWindow?.postMessage({type:'pager-mode',code:item.code},'*');
     if(item.project==='flutter-slidable')frame.contentWindow?.postMessage({type:'slidable-mode',code:item.code},'*');
     setTimeout(()=>pushStageState(false),40);
   };

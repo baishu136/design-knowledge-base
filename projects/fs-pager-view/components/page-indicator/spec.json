@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "id": "fs-pager-view.component.page-indicator",
+  "name": "只读分页指示器",
+  "project": "fs-pager-view",
+  "purpose": "把宿主索引投射到点阵",
+  "structure": "FSPageControl → contentView → 每页一个 CAShapeLayer。",
+  "parameters": "D=itemSpacing 为直径 6，G=interitemSpacing 为净距 6 pt。内容内缩默认零。图像优先，普通灰、选中白。",
+  "states": "默认页 0，可选单页隐藏。交互关闭，未定义悬停、按下、禁用或键盘焦点反馈。",
+  "api": "由宿主写 numberOfPages、currentPage、contentHorizontalAlignment 和状态外观，无点击翻页输出。",
+  "behavior": "创建指示层禁用隐式动作。左起点 0，右为 W−ND−(N−1)G，居中及 fill 为 W/2−floor(N/2)D−floor((N−1)/2)G。示例在拖动将结束时写目标页。",
+  "migration": "保留整数除法以对照偏差。若要几何居中，可改用总宽的一半并标注改编。给宿主暴露当前页语义。",
+  "minimal_usage": "dots.numberOfPages = 5 后在 pagerViewWillEndDragging 中设置 dots.currentPage = targetIndex。",
+  "not_applicable": "可点击导航或超长页码",
+  "sources": [
+    {
+      "path": "Sources/FSPageControl.swift",
+      "symbol": "itemSpacing",
+      "line": 32,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "c87cf239a21fb7cac645cafa5a8135e0581b09ac4eb39376c22f26a4fa3e7ac1",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPageControl.swift#L32"
+    },
+    {
+      "path": "Sources/FSPageControl.swift",
+      "symbol": "interitemSpacing",
+      "line": 40,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "c87cf239a21fb7cac645cafa5a8135e0581b09ac4eb39376c22f26a4fa3e7ac1",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPageControl.swift#L40"
+    },
+    {
+      "path": "Sources/FSPageControl.swift",
+      "symbol": "interaction",
+      "line": 215,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "c87cf239a21fb7cac645cafa5a8135e0581b09ac4eb39376c22f26a4fa3e7ac1",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPageControl.swift#L215"
+    },
+    {
+      "path": "Sources/FSPageControl.swift",
+      "symbol": "layoutSublayers",
+      "line": 104,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "c87cf239a21fb7cac645cafa5a8135e0581b09ac4eb39376c22f26a4fa3e7ac1",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPageControl.swift#L104"
+    },
+    {
+      "path": "Sources/FSPageControl.swift",
+      "symbol": "updateIndicatorAttributes",
+      "line": 257,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "c87cf239a21fb7cac645cafa5a8135e0581b09ac4eb39376c22f26a4fa3e7ac1",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPageControl.swift#L257"
+    },
+    {
+      "path": "Sources/FSPageControl.swift",
+      "symbol": "createIndicatorsIfNecessary",
+      "line": 278,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "c87cf239a21fb7cac645cafa5a8135e0581b09ac4eb39376c22f26a4fa3e7ac1",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPageControl.swift#L278"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/PageControlExampleViewController.swift",
+      "symbol": "pagerViewWillEndDragging",
+      "line": 232,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "e33a2d3daf04dcff9dade48fad6777449cd7d9d66c7b33e59e308d308b16aa70",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/FSPageViewExample-Swift/FSPagerViewExample/PageControlExampleViewController.swift#L232"
+    }
+  ],
+  "related_resources": [
+    "fs-pager-view.component.transform-pager",
+    "fs-pager-view.example.component-page-indicator"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "Swift",
+    "UIKit",
+    "UICollectionView",
+    "Core Animation"
+  ],
+  "license": "MIT",
+  "code": "3302",
+  "display_name": "只读分页指示器（3302）",
+  "example_paths": [
+    "projects/fs-pager-view/components/page-indicator/examples/demo.html"
+  ],
+  "preview_path": "projects/fs-pager-view/components/page-indicator/examples/demo.html"
+}

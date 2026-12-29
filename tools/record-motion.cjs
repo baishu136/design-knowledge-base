@@ -11,6 +11,13 @@ const selected=process.argv.slice(2);
 const all=selected.length===0;
 const prior=!all&&fs.existsSync(file(manifest))?JSON.parse(fs.readFileSync(file(manifest))).clips:{};
 const timeline={
+  3801:['#nextPage',960,'#prevPage',940],
+  3802:['#nextPage',960,'#prevPage',940],
+  3803:['#nextPage',960,'#prevPage',940],
+  3804:['#nextPage',960,'#prevPage',940],
+  3805:['#nextPage',960,'#prevPage',940],
+  3806:['#nextPage',960,'#prevPage',940],
+  3807:['#nextPage',960,'#prevPage',940],
   1801:[360,'#stepTour',940,'#stepTour',940],1802:[460,'#warnTour',810,'#warnTour',690],
   2801:['#eraseInk',220,'#writeLine',1090],2802:['#eraseInk',220,'#writeWash',1080],2803:['#eraseInk',240,'#writeBoth',1900],
   8701:['#behind','#halfRow',700,'#openRow',640,'#closeRow',470],
@@ -103,6 +110,7 @@ async function capture(context,e){
     const viewport={width:code===3614?670:500,height:bottom?530:720};
     await p.setViewportSize(viewport);
     await p.goto(pathToFileURL(file(e.path)).href);
+    if(e.project==='fs-pager-view')await p.selectOption('#viewType',['cover','cube','wheel','overlap','zoom','depth','fade'][code-3801]);
     if(code===5611){await p.click('.plus');await p.waitForTimeout(520)}
     if(code===2615)await p.selectOption('#axis','right');
     if(code===4614)await p.locator('#speed').evaluate(n=>{n.value=10;n.dispatchEvent(new Event('input'))});

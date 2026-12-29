@@ -1,8 +1,8 @@
 {
   "browser": "156.0.8078.4",
-  "probe_sha256": "8638f6c5fc525ae51e50b97806766cc71a4ef76b9592069f9d90ceaebbda99db",
-  "guide_sha256": "df29da918de1f2e1f8f38c2390b7d833180b1dbed4ea3fa17eb6e03bc2dd4c34",
-  "index_sha256": "697123b1818d831ada026782c92a42f7f357a1da7b443606e2a81e5ff27267c7",
+  "probe_sha256": "b3b110185f51eb0f85f1c660b6962d081331063f11deddc281c565e7a1051e45",
+  "guide_sha256": "68a09b8af2c2fa9070c34b268de091bfe954ca1a3da413eb0c5175aa2254a4cc",
+  "index_sha256": "08f26b0f1bcb675ab69f02e6d2ab2612c0f1840da6bf59ca28d5d4a6eb148088",
   "scope": "Project and resource links, code lookup, offline page loading. Dedicated motion cases on desktop and 320px reduced initial layout. Shared component interactions recorded separately.",
   "checks": {
     "cherry-studio-app.component.bottom-sheet": {
@@ -422,6 +422,69 @@
       "code": "3703",
       "path": "projects/auto-animate/components/animated-list/examples/demo.html",
       "sha256": "bc2cf36ad5a6a361b173af28a2280ade29a58482bedb53262ea870ff94718db6",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "fs-pager-view.component.transform-pager": {
+      "code": "3301",
+      "path": "projects/fs-pager-view/components/transform-pager/examples/demo.html",
+      "sha256": "fe8a9df729757a68a28178c1f7ef9c52f04675eecf68638aef3de7bf98588fce",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "fs-pager-view.component.page-indicator": {
+      "code": "3302",
+      "path": "projects/fs-pager-view/components/page-indicator/examples/demo.html",
+      "sha256": "68ee9fd5841f03a912396a578e7b61d8d41fc93091a40986b12512f055a1f59d",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "fs-pager-view.animation.cover-flow": {
+      "code": "3801",
+      "path": "projects/fs-pager-view/components/transform-pager/examples/demo.html",
+      "sha256": "fe8a9df729757a68a28178c1f7ef9c52f04675eecf68638aef3de7bf98588fce",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "fs-pager-view.animation.cube-turn": {
+      "code": "3802",
+      "path": "projects/fs-pager-view/components/transform-pager/examples/demo.html",
+      "sha256": "fe8a9df729757a68a28178c1f7ef9c52f04675eecf68638aef3de7bf98588fce",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "fs-pager-view.animation.wheel-orbit": {
+      "code": "3803",
+      "path": "projects/fs-pager-view/components/transform-pager/examples/demo.html",
+      "sha256": "fe8a9df729757a68a28178c1f7ef9c52f04675eecf68638aef3de7bf98588fce",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "fs-pager-view.animation.stack-spacing": {
+      "code": "3804",
+      "path": "projects/fs-pager-view/components/transform-pager/examples/demo.html",
+      "sha256": "fe8a9df729757a68a28178c1f7ef9c52f04675eecf68638aef3de7bf98588fce",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "fs-pager-view.animation.zoom-out": {
+      "code": "3805",
+      "path": "projects/fs-pager-view/components/transform-pager/examples/demo.html",
+      "sha256": "fe8a9df729757a68a28178c1f7ef9c52f04675eecf68638aef3de7bf98588fce",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "fs-pager-view.animation.depth-reveal": {
+      "code": "3806",
+      "path": "projects/fs-pager-view/components/transform-pager/examples/demo.html",
+      "sha256": "fe8a9df729757a68a28178c1f7ef9c52f04675eecf68638aef3de7bf98588fce",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "fs-pager-view.animation.cross-fade": {
+      "code": "3807",
+      "path": "projects/fs-pager-view/components/transform-pager/examples/demo.html",
+      "sha256": "fe8a9df729757a68a28178c1f7ef9c52f04675eecf68638aef3de7bf98588fce",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
@@ -1597,7 +1660,7 @@
   },
   "pages_routes": {
     "mode": "Offline Playwright route fixture for GitHub Pages project subpath",
-    "codes": 227,
+    "codes": 236,
     "interactions": [
       "4615",
       "6613",
@@ -1607,7 +1670,14 @@
       "8701",
       "8702",
       "8703",
-      "8704"
+      "8704",
+      "3801",
+      "3802",
+      "3803",
+      "3804",
+      "3805",
+      "3806",
+      "3807"
     ]
   }
 }

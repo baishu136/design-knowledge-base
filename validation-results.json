@@ -2,8 +2,8 @@
   "date": "2026-12-29",
   "status": "passed",
   "checks": {
-    "json_files_parsed": 563,
-    "indexed_resources": 831,
+    "json_files_parsed": 581,
+    "indexed_resources": 862,
     "shouzhuo_skill_files": 35,
     "auto-animate_reviewed_animations": 3,
     "auto-animate_text_snapshot_files_checked": 168,
@@ -23,6 +23,8 @@
     "fluid-slider-android_text_snapshot_files_checked": 30,
     "flutter-slidable_reviewed_animations": 4,
     "flutter-slidable_text_snapshot_files_checked": 60,
+    "fs-pager-view_reviewed_animations": 7,
+    "fs-pager-view_text_snapshot_files_checked": 39,
     "ghost-downloader-3_reviewed_animations": 6,
     "ghost-downloader-3_text_snapshot_files_checked": 759,
     "lilt_reviewed_animations": 14,
@@ -47,9 +49,9 @@
     "ui-moments_text_snapshot_files_checked": 122,
     "uiverse-galaxy_reviewed_animations": 23,
     "uiverse-galaxy_text_snapshot_files_checked": 3803,
-    "source_records_checked": 2076,
-    "unique_cited_source_files": 427,
-    "parameter_evidence_bindings": 490,
+    "source_records_checked": 2113,
+    "unique_cited_source_files": 436,
+    "parameter_evidence_bindings": 504,
     "example_harness": {
       "result": "passed",
       "scope": "scroll controller cancellation, replacement, disposal, missing DOM, moving target and one-frame boundary; loader clock cap, reset, wrap and phase",
@@ -72,11 +74,11 @@
       "example_round_trips": 10
     },
     "numbered_previews": {
-      "projects": 21,
-      "animated_gifs": 149,
+      "projects": 22,
+      "animated_gifs": 156,
       "pages_routes": {
         "mode": "Offline Playwright route fixture for GitHub Pages project subpath",
-        "codes": 227,
+        "codes": 236,
         "interactions": [
           "4615",
           "6613",
@@ -86,17 +88,24 @@
           "8701",
           "8702",
           "8703",
-          "8704"
+          "8704",
+          "3801",
+          "3802",
+          "3803",
+          "3804",
+          "3805",
+          "3806",
+          "3807"
         ]
       },
-      "codes": 227,
-      "unique_html_files": 156,
+      "codes": 236,
+      "unique_html_files": 158,
       "dedicated_animation_pages": 79,
       "scope": "local index, paths, aliases, SHA-256 and recorded Chromium interaction checks"
     },
     "html_demos": {
-      "components": 78,
-      "unique_files": 77,
+      "components": 80,
+      "unique_files": 79,
       "browser": "156.0.8078.4",
       "evidence": "verified saved scenario and file hashes"
     }
@@ -4995,6 +5004,146 @@
       "pattern": "roughness: type === 'highlight' \\? (\\d+)",
       "spec_pointer": "properties.roughness",
       "value": 3
+    },
+    {
+      "project": "fs-pager-view",
+      "animation": "cover-flow",
+      "source_commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "source_path": "Sources/FSPageViewTransformer.swift",
+      "line": 171,
+      "pattern": "transform3D\\.m34 = (-[\\d.]+)",
+      "spec_pointer": "properties.m34",
+      "value": -0.002
+    },
+    {
+      "project": "fs-pager-view",
+      "animation": "cover-flow",
+      "source_commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "source_path": "Sources/FSPageViewTransformer.swift",
+      "line": 169,
+      "pattern": "translationZ = -itemSpacing \\* ([\\d.]+)",
+      "spec_pointer": "properties.z_factor",
+      "value": -0.5
+    },
+    {
+      "project": "fs-pager-view",
+      "animation": "cube-turn",
+      "source_commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "source_path": "Sources/FSPageViewTransformer.swift",
+      "line": 214,
+      "pattern": "case \\.cubic:[\\s\\S]*?transform3D\\.m34 = (-[\\d.]+)",
+      "spec_pointer": "properties.m34",
+      "value": -0.002
+    },
+    {
+      "project": "fs-pager-view",
+      "animation": "cube-turn",
+      "source_commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "source_path": "Sources/FSPageViewTransformer.swift",
+      "line": 211,
+      "pattern": "theta = position \\* \\.pi \\* ([\\d.]+)",
+      "spec_pointer": "properties.quarter_turn_deg",
+      "value": 90
+    },
+    {
+      "project": "fs-pager-view",
+      "animation": "wheel-orbit",
+      "source_commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "source_path": "Sources/FSPageViewTransformer.swift",
+      "line": 187,
+      "pattern": "count: CGFloat = (\\d+)",
+      "spec_pointer": "properties.divisions",
+      "value": 14
+    },
+    {
+      "project": "fs-pager-view",
+      "animation": "wheel-orbit",
+      "source_commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "source_path": "Sources/FSPageViewTransformer.swift",
+      "line": 200,
+      "pattern": "abs\\(position\\) < ([\\d.]+) \\? 1",
+      "spec_pointer": "properties.alpha_threshold",
+      "value": 0.5
+    },
+    {
+      "project": "fs-pager-view",
+      "animation": "wheel-orbit",
+      "source_commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "source_path": "Sources/FSPageViewTransformer.swift",
+      "line": 263,
+      "pattern": "-pagerView.itemSize.width \\* ([\\d.]+)",
+      "spec_pointer": "properties.gap_factor",
+      "value": -0.15
+    },
+    {
+      "project": "fs-pager-view",
+      "animation": "stack-spacing",
+      "source_commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "source_path": "Sources/FSPageViewTransformer.swift",
+      "line": 29,
+      "pattern": "open var minimumScale: CGFloat = ([\\d.]+)",
+      "spec_pointer": "properties.scale_floor",
+      "value": 0.65
+    },
+    {
+      "project": "fs-pager-view",
+      "animation": "stack-spacing",
+      "source_commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "source_path": "Sources/FSPageViewTransformer.swift",
+      "line": 248,
+      "pattern": "-self.minimumScale \\* (0\\.6)",
+      "spec_pointer": "properties.overlap_factor",
+      "value": 0.6
+    },
+    {
+      "project": "fs-pager-view",
+      "animation": "stack-spacing",
+      "source_commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "source_path": "Sources/FSPageViewTransformer.swift",
+      "line": 253,
+      "pattern": "-self.minimumScale \\* (0\\.2)",
+      "spec_pointer": "properties.linear_factor",
+      "value": 0.2
+    },
+    {
+      "project": "fs-pager-view",
+      "animation": "zoom-out",
+      "source_commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "source_path": "Sources/FSPageViewTransformer.swift",
+      "line": 37,
+      "pattern": "case \\.zoomOut:\\s+self.minimumScale = ([\\d.]+)",
+      "spec_pointer": "properties.scale_floor",
+      "value": 0.85
+    },
+    {
+      "project": "fs-pager-view",
+      "animation": "zoom-out",
+      "source_commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "source_path": "Sources/FSPageViewTransformer.swift",
+      "line": 92,
+      "pattern": "vertMargin\\*(\\d+)",
+      "spec_pointer": "properties.cross_margin_multiplier",
+      "value": 2
+    },
+    {
+      "project": "fs-pager-view",
+      "animation": "depth-reveal",
+      "source_commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "source_path": "Sources/FSPageViewTransformer.swift",
+      "line": 39,
+      "pattern": "case \\.depth:\\s+self.minimumScale = ([\\d.]+)",
+      "spec_pointer": "properties.scale_floor",
+      "value": 0.5
+    },
+    {
+      "project": "fs-pager-view",
+      "animation": "cross-fade",
+      "source_commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "source_path": "Sources/FSPageViewTransformer.swift",
+      "line": 66,
+      "pattern": "alpha = (1) - abs\\(position\\)",
+      "spec_pointer": "properties.alpha_peak",
+      "value": 1
     },
     {
       "project": "mihon",

@@ -16,6 +16,7 @@ if len(set(CODES.values())) != len(CODES) or any(not re.fullmatch(r'[1-9]\d{3}',
 
 # Only reuse a component when the animation can be triggered there.
 SHARED = {
+    'fs-pager-view':dict.fromkeys(['cover-flow', 'cube-turn', 'wheel-orbit', 'stack-spacing', 'zoom-out', 'depth-reveal', 'cross-fade'],'transform-pager'),
     'driver-js':dict.fromkeys(['stage-transfer','blocked-nudge'],'guided-spotlight'),
     'rough-notation':dict.fromkeys(['return-stroke','line-highlight','group-sequence'],'inline-markup'),
     'flutter-slidable':dict.fromkeys(['behind-reveal','stretch-reveal','scroll-reveal','drawer-reveal'],'action-row'),
@@ -182,6 +183,15 @@ CONTROL_CATEGORIES = [
 ]
 
 CATEGORY_MAP = {
+    'fs-pager-view.component.transform-pager':'导航与布局',
+    'fs-pager-view.component.page-indicator':'导航与布局',
+    'fs-pager-view.animation.cover-flow':'导航与布局',
+    'fs-pager-view.animation.cube-turn':'导航与布局',
+    'fs-pager-view.animation.wheel-orbit':'导航与布局',
+    'fs-pager-view.animation.stack-spacing':'导航与布局',
+    'fs-pager-view.animation.zoom-out':'导航与布局',
+    'fs-pager-view.animation.depth-reveal':'导航与布局',
+    'fs-pager-view.animation.cross-fade':'导航与布局',
     'driver-js.component.guided-spotlight':'提示与通知',
     'driver-js.animation.stage-transfer':'提示与通知',
     'driver-js.animation.blocked-nudge':'提示与通知',
@@ -486,7 +496,7 @@ def summarize_timing(spec, kind):
         if items:
             parts.append(' / '.join(items))
     elif dur is None:
-        parts.append('动态物理时长')
+        parts.append('滚动位置驱动，无固定时长' if spec.get('project')=='fs-pager-view' else '动态物理时长')
     sp = timing.get('spring')
     if isinstance(sp, dict) and sp:
         flat = [f'{k}={v}' for k, v in list(sp.items())[:3] if not isinstance(v, (dict, list)) and v is not None]
@@ -505,6 +515,14 @@ def summarize_timing(spec, kind):
 
 
 HINTS = {
+    'cover-flow':'拖动检查封面旋转与局部退深。',
+    'cube-turn':'停在半程，观察共用棱边。',
+    'wheel-orbit':'比较正反轮盘和半程亮度。',
+    'stack-spacing':'切换重叠与线性，观察页距。',
+    'zoom-out':'拨动进度尺 0.15 页，查看缩放下限。',
+    'depth-reveal':'检查前景滑出与背页原位放大。',
+    'cross-fade':'观察半程两层透明度叠加。',
+
     'stage-transfer':'点下一步，观察洞口向右移动、提示卡半程切换。',
     'blocked-nudge':'点受阻提示，观察衰减轻摇。开启减少动态时改为闪边。',
     'return-stroke':'点回笔，观察起笔方向。点反向可切换。',

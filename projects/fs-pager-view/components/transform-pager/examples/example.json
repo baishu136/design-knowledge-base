@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "project": "fs-pager-view",
+  "component_id": "fs-pager-view.component.transform-pager",
+  "id": "fs-pager-view.example.component-transform-pager",
+  "name": "山湖图册 · 九种翻页 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+  "upstream_repository": "https://github.com/WenchaoD/FSPagerView",
+  "upstream_license": "MIT",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "symbol": "prepare",
+      "line": 49,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "e7e06e07cbbc60925aaca07ad3f3bf9f5a4a07a4c375775c5c0cf47339ace959",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPageViewLayout.swift#L49"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "symbol": "applyTransform",
+      "line": 285,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "e7e06e07cbbc60925aaca07ad3f3bf9f5a4a07a4c375775c5c0cf47339ace959",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPageViewLayout.swift#L285"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/TransformerExampleViewController.swift",
+      "symbol": "transformer sizes",
+      "line": 29,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "fe70f3ad94343b407a8289d75dfa99e3330b1ef0fdcf7ebf32421c11b99e8374",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/FSPageViewExample-Swift/FSPagerViewExample/TransformerExampleViewController.swift#L29"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "symbol": "automaticSlidingInterval",
+      "line": 98,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "69cf37f4ad9711253e11e079d6e7183e4da2a13640a49b681f9a704a9c38b14a",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPagerView.swift#L98"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "symbol": "scrollViewWillBeginDragging",
+      "line": 407,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "69cf37f4ad9711253e11e079d6e7183e4da2a13640a49b681f9a704a9c38b14a",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPagerView.swift#L407"
+    },
+    {
+      "path": "Sources/FSPageViewTransformer.swift",
+      "symbol": "proposedInteritemSpacing",
+      "line": 238,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "edeb258f06bb6f2f035ab39140328db82598198e0c6d3e269165f982a8c4e706",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPageViewTransformer.swift#L238"
+    },
+    {
+      "path": "Sources/FSPagerViewCell.swift",
+      "symbol": "layoutSubviews",
+      "line": 124,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "c78b5002937574d13f1e03ff4314d56f16df04dd7988b02532a2c49a9bb9490d",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPagerViewCell.swift#L124"
+    },
+    {
+      "path": "Sources/FSPagerViewCell.swift",
+      "symbol": "contentView.layer.shadow",
+      "line": 104,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "c78b5002937574d13f1e03ff4314d56f16df04dd7988b02532a2c49a9bb9490d",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPagerViewCell.swift#L104"
+    },
+    {
+      "path": "Sources/FSPagerViewCell.swift",
+      "symbol": "selectionColor",
+      "line": 51,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "c78b5002937574d13f1e03ff4314d56f16df04dd7988b02532a2c49a9bb9490d",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPagerViewCell.swift#L51"
+    },
+    {
+      "path": "Sources/FSPageViewLayout.swift",
+      "symbol": "targetContentOffset",
+      "line": 160,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "e7e06e07cbbc60925aaca07ad3f3bf9f5a4a07a4c375775c5c0cf47339ace959",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPageViewLayout.swift#L160"
+    },
+    {
+      "path": "Sources/FSPagerView.swift",
+      "symbol": "decelerationDistance",
+      "line": 134,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "69cf37f4ad9711253e11e079d6e7183e4da2a13640a49b681f9a704a9c38b14a",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPagerView.swift#L134"
+    }
+  ],
+  "scope": "左右拖动，或用方向键翻页。停在半程再切换模式，比较旋转边、页距与重叠顺序。",
+  "differences": "按 Swift 位置公式独立重写横向七页，固定 pt 近似映射到 CSS px。使用自绘风景和 CSS 阴影。按钮用 660 ms 平滑步进，释放按最近页吸附，保留七张卡并由视口裁切，未模拟 UIKit 惯性、无限循环、自动翻页、原生复用与命中测试。减少动态时按钮直达。GIF 录制每组首种模式。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。九模式半程矩阵、轮盘透明度与层级、缩放阈值、拖动释放、键盘与中途反向",
+  "runtime_evidence": "component-validation.json"
+}

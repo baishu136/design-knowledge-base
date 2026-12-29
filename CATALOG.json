@@ -85,6 +85,10 @@
     {
       "id": "rough-notation",
       "manifest_path": "projects/rough-notation/manifest.json"
+    },
+    {
+      "id": "fs-pager-view",
+      "manifest_path": "projects/fs-pager-view/manifest.json"
     }
   ],
   "resources": [
@@ -12258,6 +12262,1237 @@
       ],
       "documents": [
         "projects/flutter-slidable/references/UPSTREAM-LICENSE.txt"
+      ]
+    },
+    {
+      "id": "fs-pager-view.project",
+      "project": "fs-pager-view",
+      "resource_type": "project",
+      "name": "fs-pager-view",
+      "description": "iOS 图片分页与只读页码。以可见项中心相对视口的位置驱动九种变换，拖动时可回退到任意中间姿态。",
+      "keywords": [
+        "fs",
+        "pager",
+        "view",
+        "project",
+        "project",
+        "fs-pager-view"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/README.md",
+      "spec_path": "projects/fs-pager-view/manifest.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/README.md",
+        "projects/fs-pager-view/manifest.json"
+      ]
+    },
+    {
+      "id": "fs-pager-view.animation.cover-flow",
+      "project": "fs-pager-view",
+      "resource_type": "animation",
+      "name": "封面透视扇列（3801）",
+      "description": "邻卡在两侧转向并后退，中心卡展平。",
+      "keywords": [
+        "封面透视扇列",
+        "navigation",
+        "fs",
+        "pager",
+        "view",
+        "animation",
+        "cover",
+        "flow",
+        "3801"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/animations/cover-flow/README.md",
+      "spec_path": "projects/fs-pager-view/animations/cover-flow/spec.json",
+      "example_paths": [
+        "projects/fs-pager-view/components/transform-pager/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "fs-pager-view.component.transform-pager",
+        "fs-pager-view.example.component-transform-pager",
+        "fs-pager-view.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/animations/cover-flow/implementation.md",
+        "projects/fs-pager-view/animations/cover-flow/README.md",
+        "projects/fs-pager-view/animations/cover-flow/source-reference.md",
+        "projects/fs-pager-view/animations/cover-flow/spec.json",
+        "previews/fs-pager-view/3801.gif"
+      ],
+      "code": "3801",
+      "preview_path": "projects/fs-pager-view/components/transform-pager/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#3801",
+      "source_commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "recording_path": "previews/fs-pager-view/3801.gif"
+    },
+    {
+      "id": "fs-pager-view.animation.cross-fade",
+      "project": "fs-pager-view",
+      "resource_type": "animation",
+      "name": "原位交叠淡换（3807）",
+      "description": "两张卡抵消滚动后按距离改变透明度。",
+      "keywords": [
+        "原位交叠淡换",
+        "navigation",
+        "fs",
+        "pager",
+        "view",
+        "animation",
+        "cross",
+        "fade",
+        "3807"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/animations/cross-fade/README.md",
+      "spec_path": "projects/fs-pager-view/animations/cross-fade/spec.json",
+      "example_paths": [
+        "projects/fs-pager-view/components/transform-pager/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "fs-pager-view.component.transform-pager",
+        "fs-pager-view.example.component-transform-pager",
+        "fs-pager-view.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/animations/cross-fade/implementation.md",
+        "projects/fs-pager-view/animations/cross-fade/README.md",
+        "projects/fs-pager-view/animations/cross-fade/source-reference.md",
+        "projects/fs-pager-view/animations/cross-fade/spec.json",
+        "previews/fs-pager-view/3807.gif"
+      ],
+      "code": "3807",
+      "preview_path": "projects/fs-pager-view/components/transform-pager/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#3807",
+      "source_commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "recording_path": "previews/fs-pager-view/3807.gif"
+    },
+    {
+      "id": "fs-pager-view.animation.cube-turn",
+      "project": "fs-pager-view",
+      "resource_type": "animation",
+      "name": "立方共边翻页（3802）",
+      "description": "去页与来页绕相邻边旋转。",
+      "keywords": [
+        "立方共边翻页",
+        "navigation",
+        "fs",
+        "pager",
+        "view",
+        "animation",
+        "cube",
+        "turn",
+        "3802"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/animations/cube-turn/README.md",
+      "spec_path": "projects/fs-pager-view/animations/cube-turn/spec.json",
+      "example_paths": [
+        "projects/fs-pager-view/components/transform-pager/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "fs-pager-view.component.transform-pager",
+        "fs-pager-view.example.component-transform-pager",
+        "fs-pager-view.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/animations/cube-turn/implementation.md",
+        "projects/fs-pager-view/animations/cube-turn/README.md",
+        "projects/fs-pager-view/animations/cube-turn/source-reference.md",
+        "projects/fs-pager-view/animations/cube-turn/spec.json",
+        "previews/fs-pager-view/3802.gif"
+      ],
+      "code": "3802",
+      "preview_path": "projects/fs-pager-view/components/transform-pager/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#3802",
+      "source_commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "recording_path": "previews/fs-pager-view/3802.gif"
+    },
+    {
+      "id": "fs-pager-view.animation.depth-reveal",
+      "project": "fs-pager-view",
+      "resource_type": "animation",
+      "name": "前页滑开与背页显露（3806）",
+      "description": "前页完整滑出，背页原位放大。",
+      "keywords": [
+        "前页滑开与背页显露",
+        "navigation",
+        "fs",
+        "pager",
+        "view",
+        "animation",
+        "depth",
+        "reveal",
+        "3806"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/animations/depth-reveal/README.md",
+      "spec_path": "projects/fs-pager-view/animations/depth-reveal/spec.json",
+      "example_paths": [
+        "projects/fs-pager-view/components/transform-pager/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "fs-pager-view.component.transform-pager",
+        "fs-pager-view.example.component-transform-pager",
+        "fs-pager-view.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/animations/depth-reveal/implementation.md",
+        "projects/fs-pager-view/animations/depth-reveal/README.md",
+        "projects/fs-pager-view/animations/depth-reveal/source-reference.md",
+        "projects/fs-pager-view/animations/depth-reveal/spec.json",
+        "previews/fs-pager-view/3806.gif"
+      ],
+      "code": "3806",
+      "preview_path": "projects/fs-pager-view/components/transform-pager/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#3806",
+      "source_commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "recording_path": "previews/fs-pager-view/3806.gif"
+    },
+    {
+      "id": "fs-pager-view.animation.stack-spacing",
+      "project": "fs-pager-view",
+      "resource_type": "animation",
+      "name": "重叠与线性卡列（3804）",
+      "description": "同一缩放轨道通过不同页距控制邻页露出量。",
+      "keywords": [
+        "重叠与线性卡列",
+        "navigation",
+        "fs",
+        "pager",
+        "view",
+        "animation",
+        "stack",
+        "spacing",
+        "3804"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/animations/stack-spacing/README.md",
+      "spec_path": "projects/fs-pager-view/animations/stack-spacing/spec.json",
+      "example_paths": [
+        "projects/fs-pager-view/components/transform-pager/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "fs-pager-view.component.transform-pager",
+        "fs-pager-view.example.component-transform-pager",
+        "fs-pager-view.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/animations/stack-spacing/implementation.md",
+        "projects/fs-pager-view/animations/stack-spacing/README.md",
+        "projects/fs-pager-view/animations/stack-spacing/source-reference.md",
+        "projects/fs-pager-view/animations/stack-spacing/spec.json",
+        "previews/fs-pager-view/3804.gif"
+      ],
+      "code": "3804",
+      "preview_path": "projects/fs-pager-view/components/transform-pager/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#3804",
+      "source_commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "recording_path": "previews/fs-pager-view/3804.gif"
+    },
+    {
+      "id": "fs-pager-view.animation.wheel-orbit",
+      "project": "fs-pager-view",
+      "resource_type": "animation",
+      "name": "正反摩天轮（3803）",
+      "description": "相邻卡沿圆弧排列，跨过半页时切换亮度。",
+      "keywords": [
+        "正反摩天轮",
+        "navigation",
+        "fs",
+        "pager",
+        "view",
+        "animation",
+        "wheel",
+        "orbit",
+        "3803"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/animations/wheel-orbit/README.md",
+      "spec_path": "projects/fs-pager-view/animations/wheel-orbit/spec.json",
+      "example_paths": [
+        "projects/fs-pager-view/components/transform-pager/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "fs-pager-view.component.transform-pager",
+        "fs-pager-view.example.component-transform-pager",
+        "fs-pager-view.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/animations/wheel-orbit/implementation.md",
+        "projects/fs-pager-view/animations/wheel-orbit/README.md",
+        "projects/fs-pager-view/animations/wheel-orbit/source-reference.md",
+        "projects/fs-pager-view/animations/wheel-orbit/spec.json",
+        "previews/fs-pager-view/3803.gif"
+      ],
+      "code": "3803",
+      "preview_path": "projects/fs-pager-view/components/transform-pager/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#3803",
+      "source_commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "recording_path": "previews/fs-pager-view/3803.gif"
+    },
+    {
+      "id": "fs-pager-view.animation.zoom-out",
+      "project": "fs-pager-view",
+      "resource_type": "animation",
+      "name": "缩出让位（3805）",
+      "description": "卡片在离开中心的前 15% 迅速缩小，余程维持下限。",
+      "keywords": [
+        "缩出让位",
+        "navigation",
+        "fs",
+        "pager",
+        "view",
+        "animation",
+        "zoom",
+        "out",
+        "3805"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/animations/zoom-out/README.md",
+      "spec_path": "projects/fs-pager-view/animations/zoom-out/spec.json",
+      "example_paths": [
+        "projects/fs-pager-view/components/transform-pager/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "fs-pager-view.component.transform-pager",
+        "fs-pager-view.example.component-transform-pager",
+        "fs-pager-view.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/animations/zoom-out/implementation.md",
+        "projects/fs-pager-view/animations/zoom-out/README.md",
+        "projects/fs-pager-view/animations/zoom-out/source-reference.md",
+        "projects/fs-pager-view/animations/zoom-out/spec.json",
+        "previews/fs-pager-view/3805.gif"
+      ],
+      "code": "3805",
+      "preview_path": "projects/fs-pager-view/components/transform-pager/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#3805",
+      "source_commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "recording_path": "previews/fs-pager-view/3805.gif"
+    },
+    {
+      "id": "fs-pager-view.component.page-indicator",
+      "project": "fs-pager-view",
+      "resource_type": "component",
+      "name": "只读分页指示器（3302）",
+      "description": "把宿主索引投射到点阵",
+      "keywords": [
+        "只读分页指示器",
+        "component",
+        "fs",
+        "pager",
+        "view",
+        "component",
+        "page",
+        "indicator",
+        "3302"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/components/page-indicator/README.md",
+      "spec_path": "projects/fs-pager-view/components/page-indicator/spec.json",
+      "example_paths": [
+        "projects/fs-pager-view/components/page-indicator/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "fs-pager-view.component.transform-pager",
+        "fs-pager-view.example.component-page-indicator"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/components/page-indicator/README.md",
+        "projects/fs-pager-view/components/page-indicator/spec.json"
+      ],
+      "code": "3302",
+      "preview_path": "projects/fs-pager-view/components/page-indicator/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#3302"
+    },
+    {
+      "id": "fs-pager-view.component.transform-pager",
+      "project": "fs-pager-view",
+      "resource_type": "component",
+      "name": "可拖动变换分页器（3301）",
+      "description": "图片画廊、内容推荐",
+      "keywords": [
+        "可拖动变换分页器",
+        "component",
+        "fs",
+        "pager",
+        "view",
+        "component",
+        "transform",
+        "pager",
+        "3301"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/components/transform-pager/README.md",
+      "spec_path": "projects/fs-pager-view/components/transform-pager/spec.json",
+      "example_paths": [
+        "projects/fs-pager-view/components/transform-pager/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "fs-pager-view.animation.cover-flow",
+        "fs-pager-view.animation.cube-turn",
+        "fs-pager-view.animation.wheel-orbit",
+        "fs-pager-view.animation.stack-spacing",
+        "fs-pager-view.animation.zoom-out",
+        "fs-pager-view.animation.depth-reveal",
+        "fs-pager-view.animation.cross-fade",
+        "fs-pager-view.example.component-transform-pager"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/components/transform-pager/README.md",
+        "projects/fs-pager-view/components/transform-pager/spec.json"
+      ],
+      "code": "3301",
+      "preview_path": "projects/fs-pager-view/components/transform-pager/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#3301"
+    },
+    {
+      "id": "fs-pager-view.example.component-page-indicator",
+      "project": "fs-pager-view",
+      "resource_type": "example",
+      "name": "只读分页指示器 · HTML 演示",
+      "description": "通过外部控件切换当前页，调整点径与对齐。比较奇偶页数下的点阵中心。",
+      "keywords": [
+        "只读分页指示器 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "fs-pager-view.component.page-indicator"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/components/page-indicator/README.md",
+      "spec_path": "projects/fs-pager-view/components/page-indicator/examples/example.json",
+      "example_paths": [
+        "projects/fs-pager-view/components/page-indicator/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "fs-pager-view.component.page-indicator",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/components/page-indicator/README.md",
+        "projects/fs-pager-view/components/page-indicator/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。外部写入页码、奇偶点阵居中偏差、点径变化与右对齐"
+    },
+    {
+      "id": "fs-pager-view.example.component-transform-pager",
+      "project": "fs-pager-view",
+      "resource_type": "example",
+      "name": "山湖图册 · 九种翻页 · HTML 演示",
+      "description": "左右拖动，或用方向键翻页。停在半程再切换模式，比较旋转边、页距与重叠顺序。",
+      "keywords": [
+        "山湖图册 · 九种翻页 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "fs-pager-view.component.transform-pager"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/components/transform-pager/README.md",
+      "spec_path": "projects/fs-pager-view/components/transform-pager/examples/example.json",
+      "example_paths": [
+        "projects/fs-pager-view/components/transform-pager/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "fs-pager-view.component.transform-pager",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/components/transform-pager/README.md",
+        "projects/fs-pager-view/components/transform-pager/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。九模式半程矩阵、轮盘透明度与层级、缩放阈值、拖动释放、键盘与中途反向"
+    },
+    {
+      "id": "fs-pager-view.design-language.colors",
+      "project": "fs-pager-view",
+      "resource_type": "design-language",
+      "name": "colors",
+      "description": "fs-pager-view / design-language / colors",
+      "keywords": [
+        "fs",
+        "pager",
+        "view",
+        "design",
+        "language",
+        "colors",
+        "design-language",
+        "colors"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/design-language/colors.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/design-language/colors.md"
+      ]
+    },
+    {
+      "id": "fs-pager-view.design-language.icons",
+      "project": "fs-pager-view",
+      "resource_type": "design-language",
+      "name": "icons",
+      "description": "fs-pager-view / design-language / icons",
+      "keywords": [
+        "fs",
+        "pager",
+        "view",
+        "design",
+        "language",
+        "icons",
+        "design-language",
+        "icons"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/design-language/icons.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/design-language/icons.md"
+      ]
+    },
+    {
+      "id": "fs-pager-view.design-language.layout",
+      "project": "fs-pager-view",
+      "resource_type": "design-language",
+      "name": "layout",
+      "description": "fs-pager-view / design-language / layout",
+      "keywords": [
+        "fs",
+        "pager",
+        "view",
+        "design",
+        "language",
+        "layout",
+        "design-language",
+        "layout"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/design-language/layout.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/design-language/layout.md"
+      ]
+    },
+    {
+      "id": "fs-pager-view.design-language.materials",
+      "project": "fs-pager-view",
+      "resource_type": "design-language",
+      "name": "materials",
+      "description": "fs-pager-view / design-language / materials",
+      "keywords": [
+        "fs",
+        "pager",
+        "view",
+        "design",
+        "language",
+        "materials",
+        "design-language",
+        "materials"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/design-language/materials.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/design-language/materials.md"
+      ]
+    },
+    {
+      "id": "fs-pager-view.design-language.overview",
+      "project": "fs-pager-view",
+      "resource_type": "design-language",
+      "name": "overview",
+      "description": "fs-pager-view / design-language / overview",
+      "keywords": [
+        "fs",
+        "pager",
+        "view",
+        "design",
+        "language",
+        "overview",
+        "design-language",
+        "overview"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/design-language/overview.md",
+      "spec_path": "projects/fs-pager-view/design-language/tokens.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/design-language/overview.md"
+      ]
+    },
+    {
+      "id": "fs-pager-view.design-language.spacing",
+      "project": "fs-pager-view",
+      "resource_type": "design-language",
+      "name": "spacing",
+      "description": "fs-pager-view / design-language / spacing",
+      "keywords": [
+        "fs",
+        "pager",
+        "view",
+        "design",
+        "language",
+        "spacing",
+        "design-language",
+        "spacing"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/design-language/spacing.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/design-language/spacing.md"
+      ]
+    },
+    {
+      "id": "fs-pager-view.design-language.typography",
+      "project": "fs-pager-view",
+      "resource_type": "design-language",
+      "name": "typography",
+      "description": "fs-pager-view / design-language / typography",
+      "keywords": [
+        "fs",
+        "pager",
+        "view",
+        "design",
+        "language",
+        "typography",
+        "design-language",
+        "typography"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/design-language/typography.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/design-language/typography.md"
+      ]
+    },
+    {
+      "id": "fs-pager-view.architecture.overview",
+      "project": "fs-pager-view",
+      "resource_type": "architecture",
+      "name": "overview",
+      "description": "fs-pager-view / architecture / overview",
+      "keywords": [
+        "fs",
+        "pager",
+        "view",
+        "architecture",
+        "overview",
+        "architecture",
+        "overview"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/architecture/overview.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/architecture/overview.md"
+      ]
+    },
+    {
+      "id": "fs-pager-view.interactions.overview",
+      "project": "fs-pager-view",
+      "resource_type": "interaction",
+      "name": "overview",
+      "description": "fs-pager-view / interactions / overview",
+      "keywords": [
+        "fs",
+        "pager",
+        "view",
+        "interactions",
+        "overview",
+        "interaction",
+        "overview"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/interactions/overview.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/interactions/overview.md"
+      ]
+    },
+    {
+      "id": "fs-pager-view.reference.license-notes",
+      "project": "fs-pager-view",
+      "resource_type": "reference",
+      "name": "LICENSE-NOTES.md",
+      "description": "fs-pager-view LICENSE-NOTES.md",
+      "keywords": [
+        "fs",
+        "pager",
+        "view",
+        "reference",
+        "license",
+        "notes",
+        "reference",
+        "LICENSE-NOTES.md"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/LICENSE-NOTES.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/LICENSE-NOTES.md"
+      ]
+    },
+    {
+      "id": "fs-pager-view.reference.backlog",
+      "project": "fs-pager-view",
+      "resource_type": "reference",
+      "name": "BACKLOG.md",
+      "description": "fs-pager-view BACKLOG.md",
+      "keywords": [
+        "fs",
+        "pager",
+        "view",
+        "reference",
+        "backlog",
+        "reference",
+        "BACKLOG.md"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/BACKLOG.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/BACKLOG.md"
+      ]
+    },
+    {
+      "id": "fs-pager-view.reference.motion-review",
+      "project": "fs-pager-view",
+      "resource_type": "reference",
+      "name": "动画版本复核与演示边界",
+      "description": "fs-pager-view 对照基线与复核提交，含逐项差异和候选路径",
+      "keywords": [
+        "fs",
+        "pager",
+        "view",
+        "reference",
+        "motion",
+        "review",
+        "reference",
+        "动画版本复核与演示边界"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/references/motion-review.md",
+      "spec_path": "projects/fs-pager-view/references/motion-review.json",
+      "example_paths": [],
+      "related_resource_ids": [
+        "fs-pager-view.animation.cover-flow",
+        "fs-pager-view.animation.cube-turn",
+        "fs-pager-view.animation.wheel-orbit",
+        "fs-pager-view.animation.stack-spacing",
+        "fs-pager-view.animation.zoom-out",
+        "fs-pager-view.animation.depth-reveal",
+        "fs-pager-view.animation.cross-fade"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified",
+        "inferred"
+      ],
+      "documents": [
+        "projects/fs-pager-view/references/motion-review.md"
+      ]
+    },
+    {
+      "id": "fs-pager-view.reference.source-map",
+      "project": "fs-pager-view",
+      "resource_type": "reference",
+      "name": "source-map.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "fs",
+        "pager",
+        "view",
+        "reference",
+        "source",
+        "map",
+        "reference",
+        "source-map.json"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/references/source-map.json",
+      "spec_path": "projects/fs-pager-view/references/source-map.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/references/source-map.json"
+      ]
+    },
+    {
+      "id": "fs-pager-view.reference.animation-discovery",
+      "project": "fs-pager-view",
+      "resource_type": "reference",
+      "name": "animation-discovery.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "fs",
+        "pager",
+        "view",
+        "reference",
+        "animation",
+        "discovery",
+        "reference",
+        "animation-discovery.json"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/references/animation-discovery.json",
+      "spec_path": "projects/fs-pager-view/references/animation-discovery.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "unverified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/references/animation-discovery.json"
+      ]
+    },
+    {
+      "id": "fs-pager-view.reference.file-inventory",
+      "project": "fs-pager-view",
+      "resource_type": "reference",
+      "name": "file-inventory.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "fs",
+        "pager",
+        "view",
+        "reference",
+        "file",
+        "inventory",
+        "reference",
+        "file-inventory.json"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/references/file-inventory.json",
+      "spec_path": "projects/fs-pager-view/references/file-inventory.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/references/file-inventory.json"
+      ]
+    },
+    {
+      "id": "fs-pager-view.reference.acquisition",
+      "project": "fs-pager-view",
+      "resource_type": "reference",
+      "name": "acquisition.json",
+      "description": "来源获取与许可原文",
+      "keywords": [
+        "fs",
+        "pager",
+        "view",
+        "reference",
+        "acquisition",
+        "reference",
+        "acquisition.json"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/references/acquisition.json",
+      "spec_path": "projects/fs-pager-view/references/acquisition.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/references/acquisition.json"
+      ]
+    },
+    {
+      "id": "fs-pager-view.reference.UPSTREAM-LICENSE",
+      "project": "fs-pager-view",
+      "resource_type": "reference",
+      "name": "UPSTREAM-LICENSE.txt",
+      "description": "来源获取与许可原文",
+      "keywords": [
+        "fs",
+        "pager",
+        "view",
+        "reference",
+        "UPSTREAM",
+        "LICENSE",
+        "reference",
+        "UPSTREAM-LICENSE.txt"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "projects/fs-pager-view/references/UPSTREAM-LICENSE.txt",
+      "spec_path": "projects/fs-pager-view/references/UPSTREAM-LICENSE.txt",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/fs-pager-view/references/UPSTREAM-LICENSE.txt"
       ]
     },
     {
@@ -35578,6 +36813,52 @@
       ]
     },
     {
+      "id": "fs-pager-view.reference.previews",
+      "project": "fs-pager-view",
+      "resource_type": "guide",
+      "name": "FSPagerView 预览清单",
+      "description": "按代号定位 HTML 演示和规格",
+      "keywords": [
+        "fs",
+        "pager",
+        "view",
+        "reference",
+        "previews",
+        "guide",
+        "FSPagerView 预览清单"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "original_stack": [
+        "Swift",
+        "UIKit",
+        "UICollectionView",
+        "Core Animation"
+      ],
+      "doc_path": "previews/fs-pager-view/README.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [
+        "fs-pager-view.component.transform-pager",
+        "fs-pager-view.component.page-indicator",
+        "fs-pager-view.animation.cover-flow",
+        "fs-pager-view.animation.cube-turn",
+        "fs-pager-view.animation.wheel-orbit",
+        "fs-pager-view.animation.stack-spacing",
+        "fs-pager-view.animation.zoom-out",
+        "fs-pager-view.animation.depth-reveal",
+        "fs-pager-view.animation.cross-fade"
+      ],
+      "license": "MIT",
+      "verification": [
+        "original-reimplementation"
+      ],
+      "documents": [
+        "previews/fs-pager-view/README.md"
+      ]
+    },
+    {
       "id": "knowledge-base.preview-guide",
       "project": "shared",
       "resource_type": "guide",
@@ -35621,7 +36902,8 @@
         "paper-onboarding.reference.previews",
         "flutter-slidable.reference.previews",
         "driver-js.reference.previews",
-        "rough-notation.reference.previews"
+        "rough-notation.reference.previews",
+        "fs-pager-view.reference.previews"
       ],
       "license": "analysis; see linked upstream licenses",
       "verification": [
@@ -35852,6 +37134,51 @@
       ],
       "documents": [
         "shared/comparisons/native-mobile-motion.md"
+      ]
+    },
+    {
+      "id": "shared.comparisons.pager-transforms",
+      "project": "shared",
+      "resource_type": "shared-pattern",
+      "name": "分页吸附、卡片变换与页点",
+      "description": "对照 Embla、FSPagerView 与 Paper Onboarding，按拖动半程和停稳行为选择实现。",
+      "keywords": [
+        "pager",
+        "carousel",
+        "transforms",
+        "分页",
+        "吸附",
+        "滚动",
+        "指示器",
+        "半程",
+        "轮播"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "original_stack": [],
+      "doc_path": "shared/comparisons/pager-transforms.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [
+        "embla-carousel.animation.snap-seek",
+        "paper-onboarding.animation.page-focus",
+        "fs-pager-view.animation.cover-flow",
+        "fs-pager-view.animation.cross-fade",
+        "fs-pager-view.animation.cube-turn",
+        "fs-pager-view.animation.depth-reveal",
+        "fs-pager-view.animation.stack-spacing",
+        "fs-pager-view.animation.wheel-orbit",
+        "fs-pager-view.animation.zoom-out",
+        "fs-pager-view.component.page-indicator",
+        "fs-pager-view.component.transform-pager"
+      ],
+      "license": "analysis; see linked upstream licenses",
+      "verification": [
+        "inferred"
+      ],
+      "documents": [
+        "shared/comparisons/pager-transforms.md"
       ]
     },
     {
@@ -36465,7 +37792,9 @@
         "paper-onboarding.example.component-intro-pages",
         "flutter-slidable.example.component-action-row",
         "driver-js.example.component-guided-spotlight",
-        "rough-notation.example.component-inline-markup"
+        "rough-notation.example.component-inline-markup",
+        "fs-pager-view.example.component-page-indicator",
+        "fs-pager-view.example.component-transform-pager"
       ],
       "license": "analysis; see linked upstream licenses",
       "verification": [

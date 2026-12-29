@@ -1,7 +1,7 @@
 {
   "browser": "156.0.8078.4",
-  "probe_sha256": "fe67ccbfc7a753c43ee44d9d47cde9a695ccd9746b52bc1efa0a3b94dce0ac02",
-  "gallery_sha256": "75ffe7c31ed1170038492db94bbf11fa2d8b18d549e86519356dc0db1b879815",
+  "probe_sha256": "d37d3f368ecc84f10c5f2ac101840374d9139b54d83178c21935904c8541acfa",
+  "gallery_sha256": "298f7292691a24ee32b0d3d07a71370c6ac5d9e498378a5b607fbd0fb03fd839",
   "components": {
     "cherry-studio-app.component.bottom-sheet": {
       "path": "projects/cherry-studio-app/components/bottom-sheet/examples/demo.html",
@@ -469,6 +469,18 @@
       "path": "projects/rough-notation/components/inline-markup/examples/demo.html",
       "sha256": "c737d0887c0b1cde3cc9aa109b59fa30e0da7c37537482e50f3545d581be586d",
       "scope": "双向回笔、多行两级分时、800ms 接力、1600ms 总长、清除与减少动态",
+      "passed": true
+    },
+    "fs-pager-view.component.page-indicator": {
+      "path": "projects/fs-pager-view/components/page-indicator/examples/demo.html",
+      "sha256": "68ee9fd5841f03a912396a578e7b61d8d41fc93091a40986b12512f055a1f59d",
+      "scope": "外部写入页码、奇偶点阵居中偏差、点径变化与右对齐",
+      "passed": true
+    },
+    "fs-pager-view.component.transform-pager": {
+      "path": "projects/fs-pager-view/components/transform-pager/examples/demo.html",
+      "sha256": "fe8a9df729757a68a28178c1f7ef9c52f04675eecf68638aef3de7bf98588fce",
+      "scope": "九模式半程矩阵、轮盘透明度与层级、缩放阈值、拖动释放、键盘与中途反向",
       "passed": true
     }
   },

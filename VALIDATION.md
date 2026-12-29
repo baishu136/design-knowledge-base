@@ -2,8 +2,8 @@
 
 状态：passed。
 
-- json_files_parsed：`563`
-- indexed_resources：`831`
+- json_files_parsed：`581`
+- indexed_resources：`862`
 - shouzhuo_skill_files：`35`
 - auto-animate_reviewed_animations：`3`
 - auto-animate_text_snapshot_files_checked：`168`
@@ -23,6 +23,8 @@
 - fluid-slider-android_text_snapshot_files_checked：`30`
 - flutter-slidable_reviewed_animations：`4`
 - flutter-slidable_text_snapshot_files_checked：`60`
+- fs-pager-view_reviewed_animations：`7`
+- fs-pager-view_text_snapshot_files_checked：`39`
 - ghost-downloader-3_reviewed_animations：`6`
 - ghost-downloader-3_text_snapshot_files_checked：`759`
 - lilt_reviewed_animations：`14`
@@ -47,15 +49,15 @@
 - ui-moments_text_snapshot_files_checked：`122`
 - uiverse-galaxy_reviewed_animations：`23`
 - uiverse-galaxy_text_snapshot_files_checked：`3803`
-- source_records_checked：`2076`
-- unique_cited_source_files：`427`
-- parameter_evidence_bindings：`490`
+- source_records_checked：`2113`
+- unique_cited_source_files：`436`
+- parameter_evidence_bindings：`504`
 - example_harness：`{"result": "passed", "scope": "scroll controller cancellation, replacement, disposal, missing DOM, moving target and one-frame boundary; loader clock cap, reset, wrap and phase", "visual_runtime": false}`
 - droiddeck_example_harness：`{"result": "passed", "scope": "DroidDeck adapted single-edge spring: convergence at multiple simulated timesteps, velocity retention, latest target, disabled motion, dt cap and scale, critical damping reference", "visual_runtime": false}`
 - skill_behavior：`{"result": "passed", "tests_run": 14, "scope": "read-only discovery, filters, bounded output, provenance, inherited dark tokens, path precedence, portable config, path boundary, Web runtime limits, Lilt sources, numeric aliases, HTML entry paths and reconstruction labels"}`
 - web_recorded_evidence：`{"browser": "156.0.8078.4", "mode": "saved capture, hashes verified; no browser rerun", "known_issue": "rapid switch hit testing", "example_round_trips": 10}`
-- numbered_previews：`{"projects": 21, "animated_gifs": 149, "pages_routes": {"mode": "Offline Playwright route fixture for GitHub Pages project subpath", "codes": 227, "interactions": ["4615", "6613", "6612"], "mode_routes": ["8701", "8702", "8703", "8704"]}, "codes": 227, "unique_html_files": 156, "dedicated_animation_pages": 79, "scope": "local index, paths, aliases, SHA-256 and recorded Chromium interaction checks"}`
-- html_demos：`{"components": 78, "unique_files": 77, "browser": "156.0.8078.4", "evidence": "verified saved scenario and file hashes"}`
+- numbered_previews：`{"projects": 22, "animated_gifs": 156, "pages_routes": {"mode": "Offline Playwright route fixture for GitHub Pages project subpath", "codes": 236, "interactions": ["4615", "6613", "6612"], "mode_routes": ["8701", "8702", "8703", "8704", "3801", "3802", "3803", "3804", "3805", "3806", "3807"]}, "codes": 236, "unique_html_files": 158, "dedicated_animation_pages": 79, "scope": "local index, paths, aliases, SHA-256 and recorded Chromium interaction checks"}`
+- html_demos：`{"components": 80, "unique_files": 79, "browser": "156.0.8078.4", "evidence": "verified saved scenario and file hashes"}`
 
 ## 审计边界
 

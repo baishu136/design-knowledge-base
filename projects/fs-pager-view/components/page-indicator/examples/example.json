@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "project": "fs-pager-view",
+  "component_id": "fs-pager-view.component.page-indicator",
+  "id": "fs-pager-view.example.component-page-indicator",
+  "name": "只读分页指示器 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+  "upstream_repository": "https://github.com/WenchaoD/FSPagerView",
+  "upstream_license": "MIT",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "Sources/FSPageControl.swift",
+      "symbol": "itemSpacing",
+      "line": 32,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "c87cf239a21fb7cac645cafa5a8135e0581b09ac4eb39376c22f26a4fa3e7ac1",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPageControl.swift#L32"
+    },
+    {
+      "path": "Sources/FSPageControl.swift",
+      "symbol": "interitemSpacing",
+      "line": 40,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "c87cf239a21fb7cac645cafa5a8135e0581b09ac4eb39376c22f26a4fa3e7ac1",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPageControl.swift#L40"
+    },
+    {
+      "path": "Sources/FSPageControl.swift",
+      "symbol": "interaction",
+      "line": 215,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "c87cf239a21fb7cac645cafa5a8135e0581b09ac4eb39376c22f26a4fa3e7ac1",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPageControl.swift#L215"
+    },
+    {
+      "path": "Sources/FSPageControl.swift",
+      "symbol": "layoutSublayers",
+      "line": 104,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "c87cf239a21fb7cac645cafa5a8135e0581b09ac4eb39376c22f26a4fa3e7ac1",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPageControl.swift#L104"
+    },
+    {
+      "path": "Sources/FSPageControl.swift",
+      "symbol": "updateIndicatorAttributes",
+      "line": 257,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "c87cf239a21fb7cac645cafa5a8135e0581b09ac4eb39376c22f26a4fa3e7ac1",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPageControl.swift#L257"
+    },
+    {
+      "path": "Sources/FSPageControl.swift",
+      "symbol": "createIndicatorsIfNecessary",
+      "line": 278,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "c87cf239a21fb7cac645cafa5a8135e0581b09ac4eb39376c22f26a4fa3e7ac1",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/Sources/FSPageControl.swift#L278"
+    },
+    {
+      "path": "FSPageViewExample-Swift/FSPagerViewExample/PageControlExampleViewController.swift",
+      "symbol": "pagerViewWillEndDragging",
+      "line": 232,
+      "commit": "f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48",
+      "sha256": "e33a2d3daf04dcff9dade48fad6777449cd7d9d66c7b33e59e308d308b16aa70",
+      "url": "https://github.com/WenchaoD/FSPagerView/blob/f90ab7d2ee6847823708a0a4e11e87c3ee4e6e48/FSPageViewExample-Swift/FSPagerViewExample/PageControlExampleViewController.swift#L232"
+    }
+  ],
+  "scope": "通过外部控件切换当前页，调整点径与对齐。比较奇偶页数下的点阵中心。",
+  "differences": "以 CSS 圆点复现默认填充和整数定位公式。采用示例左右各 20 pt 内缩，网页增加中心辅助线和外部输入，不模拟图片、路径覆盖及 Core Animation 隐式动作。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。外部写入页码、奇偶点阵居中偏差、点径变化与右对齐",
+  "runtime_evidence": "component-validation.json"
+}
