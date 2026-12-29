@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "id": "rough-notation.animation.group-sequence",
+  "name": "多目标标注顺序接力",
+  "project": "rough-notation",
+  "category": "sequence",
+  "effect": "首个标注完成后，下一处才开始绘制。示例先画下划线，再扫过多行重点。",
+  "applicable": "有限步骤的阅读节奏",
+  "not_applicable": "依赖上一步异步数据成功才允许开始的流程",
+  "trigger": "annotationGroup([...]).show()",
+  "start_state": {
+    "delay_ms": 0
+  },
+  "end_state": {
+    "duration": "各项时长之和，正常非零配置"
+  },
+  "timing": {
+    "duration_ms": null,
+    "default_item_ms": 800,
+    "easing": "各路径 ease-out",
+    "delay_ms": "前序项目配置时长之和",
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "default_pair_ms": 1600,
+    "group_delay": "prefix sum"
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": [
+    "建组时写入累计偏移",
+    "调用所有 show",
+    "各自 CSS 延迟控制开笔"
+  ],
+  "synchronization": "组方法同步启动全部子项，并未逐个等待完成事件。两项都按默认时长时，第二项偏移 800ms。注意 animationDuration=0 在组计算中贡献零，而单项 render 使用 || 回退到默认时长，可能出现重叠。禁用动画宜用 animate:false。",
+  "interruption": "成员对象保存组偏移，重新分组会重写。组 hide 清除各自路径。宿主负责 remove 与解绑。",
+  "gesture": null,
+  "accessibility": "原配置支持 animate:false，未见跟随系统减少动态的判断。示例在该偏好下直接显示最终路径。",
+  "dependencies": [
+    "TypeScript",
+    "SVG",
+    "Rough.js",
+    "CSS Animations"
+  ],
+  "sources": [
+    {
+      "path": "src/rough-notation.ts",
+      "symbol": "annotationGroup",
+      "line": 258,
+      "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "sha256": "b2ad434cb71063c3316dedce0778570e7f182d9f56a73966c45b9da7231c8f9c",
+      "url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/rough-notation.ts#L258"
+    },
+    {
+      "path": "src/model.ts",
+      "symbol": "DEFAULT_ANIMATION_DURATION",
+      "line": 3,
+      "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "sha256": "1eeb3becd88daadb26531640e9f9ee1afc63e70583247b4602f05a1d5966cc67",
+      "url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/model.ts#L3"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "symbol": "render",
+      "line": 215,
+      "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "sha256": "b2ad434cb71063c3316dedce0778570e7f182d9f56a73966c45b9da7231c8f9c",
+      "url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/rough-notation.ts#L215"
+    },
+    {
+      "path": "src/render.ts",
+      "symbol": "durationOffset",
+      "line": 223,
+      "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "sha256": "e88d72f96f556a9adf580b9ccb38d856f22afe1d16124477ccc1151c395c380d",
+      "url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/render.ts#L223"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "symbol": "show",
+      "line": 169,
+      "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "sha256": "b2ad434cb71063c3316dedce0778570e7f182d9f56a73966c45b9da7231c8f9c",
+      "url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/rough-notation.ts#L169"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "symbol": "hide",
+      "line": 188,
+      "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "sha256": "b2ad434cb71063c3316dedce0778570e7f182d9f56a73966c45b9da7231c8f9c",
+      "url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/rough-notation.ts#L188"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "symbol": "remove",
+      "line": 197,
+      "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "sha256": "b2ad434cb71063c3316dedce0778570e7f182d9f56a73966c45b9da7231c8f9c",
+      "url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/rough-notation.ts#L197"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "组启动时就会生成全部路径，延后显示不等于延后分配。超长文档按可见段落分组。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "2803",
+  "display_name": "多目标标注顺序接力（2803）",
+  "example_paths": [
+    "projects/rough-notation/components/inline-markup/examples/demo.html"
+  ],
+  "related_resources": [
+    "rough-notation.component.inline-markup",
+    "rough-notation.example.component-inline-markup"
+  ],
+  "preview_path": "projects/rough-notation/components/inline-markup/examples/demo.html"
+}

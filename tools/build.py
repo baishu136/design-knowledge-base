@@ -91,7 +91,7 @@ def scan(p):
     manifest=ROOT/f"projects/{p['id']}/manifest.json"
     if manifest.exists() and (cache/'file-inventory.json').exists() and (cache/'animation-discovery.json').exists():
         old=json.loads(manifest.read_text(encoding='utf-8'))
-        if old['commit']==p['commit']:
+        if old['commit']==p['commit'] and not p.get('refresh_inventory'):
             return old['coverage']['scanned_text_files'], old['coverage']['discovery_hits']
     results=[]; files=[]
     patterns={**SEARCH, **p.get('extra_patterns',{})}

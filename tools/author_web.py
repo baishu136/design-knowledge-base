@@ -3,9 +3,9 @@ import json, re
 from build import project, animation, component, doc, token, source, dump, text_file
 
 DATE='2026-12-27'
-def create(repo,sha,date,count,title,version,owner,stack,description,paths,branch='main',*,license_file='LICENSE.md',version_file='package.json',analysis_date=DATE):
-    pid=repo.split('/')[1]
-    root='source-repositories/'+pid
+def create(repo,sha,date,count,title,version,owner,stack,description,paths,branch='main',*,license_file='LICENSE.md',version_file='package.json',analysis_date=DATE,project_id=None):
+    pid=project_id or repo.split('/')[1]
+    root='source-repositories/'+repo.split('/')[1]
     url='https://github.com/'+repo
     p=project(pid,root,url,sha,version,['Web'],stack,description,paths)
     if pid=='auto-animate':license_file='LICENSE'

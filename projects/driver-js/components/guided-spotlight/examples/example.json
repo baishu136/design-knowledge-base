@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0",
+  "project": "driver-js",
+  "component_id": "driver-js.component.guided-spotlight",
+  "id": "driver-js.example.component-guided-spotlight",
+  "name": "分步聚焦提示 · HTML 演示",
+  "entry_file": "demo.html",
+  "files": [
+    "demo.html"
+  ],
+  "classification": "original-reimplementation",
+  "upstream_commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+  "upstream_repository": "https://github.com/nilbuild/driver.js",
+  "upstream_license": "MIT",
+  "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+  "sources": [
+    {
+      "path": "packages/driver/src/core/context.ts",
+      "symbol": "defaults",
+      "line": 90,
+      "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "sha256": "4bc72ace0d4d63022d25cc7985c8740761773ecffec4731433ab4876df776939",
+      "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/core/context.ts#L90"
+    },
+    {
+      "path": "packages/driver/src/tour/highlight.ts",
+      "symbol": "transferHighlight",
+      "line": 117,
+      "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "sha256": "1de73f2c7f6419b402de95289034019f91ad615e9e5e12254e4e7337bcef03dd",
+      "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/tour/highlight.ts#L117"
+    },
+    {
+      "path": "packages/driver/src/tour/highlight.ts",
+      "symbol": "isHalfwayThrough",
+      "line": 142,
+      "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "sha256": "1de73f2c7f6419b402de95289034019f91ad615e9e5e12254e4e7337bcef03dd",
+      "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/tour/highlight.ts#L142"
+    },
+    {
+      "path": "packages/driver/src/overlay/overlay.ts",
+      "symbol": "transitionStage",
+      "line": 23,
+      "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "sha256": "40890e2e288891c9c5ab92614298d51c7d6c5b90dec89fba189927b061175be8",
+      "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/overlay/overlay.ts#L23"
+    },
+    {
+      "path": "packages/driver/src/overlay/stage.ts",
+      "symbol": "stageCutout",
+      "line": 38,
+      "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "sha256": "e06e478ef8f3091f5d3de1030ed12501dae2f766de862e507fbcb5caaaf82370",
+      "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/overlay/stage.ts#L38"
+    },
+    {
+      "path": "packages/driver/src/core/utils.ts",
+      "symbol": "easeInOutQuad",
+      "line": 36,
+      "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "sha256": "7fa5a97df330329b9ef69c8a8b555bf29c488a285b59303088f131e9d5506cbd",
+      "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/core/utils.ts#L36"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "symbol": "animate-fade-in",
+      "line": 47,
+      "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "sha256": "e8cc6ed8f6e358533ae540c071867b8586505c6087d6996e12c7427cb548be6a",
+      "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/styles/driver.css#L47"
+    },
+    {
+      "path": "packages/driver/src/styles/popover.css",
+      "symbol": ".driver-popover",
+      "line": 24,
+      "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "sha256": "0c47ce3c0700fa7955d2f46704c6befe43de4ca1e4b19a06609ea783a8f71871",
+      "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/styles/popover.css#L24"
+    },
+    {
+      "path": "packages/driver/src/styles/popover.css",
+      "symbol": "title",
+      "line": 57,
+      "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "sha256": "0c47ce3c0700fa7955d2f46704c6befe43de4ca1e4b19a06609ea783a8f71871",
+      "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/styles/popover.css#L57"
+    },
+    {
+      "path": "packages/driver/src/styles/popover.css",
+      "symbol": "description",
+      "line": 94,
+      "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "sha256": "0c47ce3c0700fa7955d2f46704c6befe43de4ca1e4b19a06609ea783a8f71871",
+      "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/styles/popover.css#L94"
+    },
+    {
+      "path": "packages/driver/src/renderer/controls.ts",
+      "symbol": "nudgeIfGated",
+      "line": 15,
+      "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "sha256": "abb60be55e0d59b063804e9cf06817fcf2026fd45b365639e5a51155c587ceec",
+      "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/renderer/controls.ts#L15"
+    },
+    {
+      "path": "packages/driver/src/tour/nudge.ts",
+      "symbol": "nudge",
+      "line": 45,
+      "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "sha256": "34e290f9cfd3e87f0a2882fd57d39f9e3a55a7f9953d846661c052eba4d67a82",
+      "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/tour/nudge.ts#L45"
+    },
+    {
+      "path": "packages/driver/src/tour/nudge.ts",
+      "symbol": "untilAnimationEnds",
+      "line": 16,
+      "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "sha256": "34e290f9cfd3e87f0a2882fd57d39f9e3a55a7f9953d846661c052eba4d67a82",
+      "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/tour/nudge.ts#L16"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "symbol": "driver-nudge-shake",
+      "line": 81,
+      "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "sha256": "e8cc6ed8f6e358533ae540c071867b8586505c6087d6996e12c7427cb548be6a",
+      "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/styles/driver.css#L81"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "symbol": "driver-nudge-flash",
+      "line": 104,
+      "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "sha256": "e8cc6ed8f6e358533ae540c071867b8586505c6087d6996e12c7427cb548be6a",
+      "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/styles/driver.css#L104"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "symbol": "reduced shake",
+      "line": 124,
+      "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "sha256": "e8cc6ed8f6e358533ae540c071867b8586505c6087d6996e12c7427cb548be6a",
+      "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/styles/driver.css#L124"
+    },
+    {
+      "path": "packages/driver/src/core/engine.ts",
+      "symbol": "driver.nudge",
+      "line": 381,
+      "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "sha256": "9b5b440d1828f73dd15fd9e49fc1ffb0ff556140145166041363e4af78cf37e6",
+      "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/core/engine.ts#L381"
+    },
+    {
+      "path": "packages/driver/src/tour/highlight.ts",
+      "symbol": "destroyHighlight",
+      "line": 266,
+      "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "sha256": "1de73f2c7f6419b402de95289034019f91ad615e9e5e12254e4e7337bcef03dd",
+      "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/tour/highlight.ts#L266"
+    }
+  ],
+  "scope": "切换步骤，观察遮罩和说明卡的节奏。点击「受阻提示」查看轻摇，Esc 可退出。",
+  "differences": "独立实现，仅在固定小面板中演示两步引导。保留逐帧更新与半程换卡，省略跨窗口滚动、DOM 遮挡处理和宿主焦点陷阱。受阻由按钮模拟，减少动态时保留原位外圈反馈。",
+  "requirements": "现代浏览器本地打开 demo.html，无需联网或安装依赖。支持键盘焦点与减少动态偏好。",
+  "verification": [
+    "original-reimplementation",
+    "runtime-verified"
+  ],
+  "visual_runtime_verified": true,
+  "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。遮罩位移、换步与快速往返、提示切换、减少动态闪边、退出归焦及重启",
+  "runtime_evidence": "component-validation.json"
+}

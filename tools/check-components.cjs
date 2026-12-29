@@ -23,6 +23,36 @@ async function exercise(page,key){
   };
   const focused=s=>el(s).evaluate(n=>document.activeElement===n);
   switch(key){
+    case 'driver-js.component.guided-spotlight': {
+      const first=Number(await attr('#veil','data-x'));
+      await click('#stepTour');await wait(510);
+      assert(Number(await attr('#veil','data-x'))>first+70);
+      assert.equal(await attr('#coach','data-step'),'1');await contains('#coach','分享周报');
+      await click('#stepTour');await click('#stepTour');await wait(480);
+      assert.equal(await attr('#coach','data-step'),'1');
+      await click('#warnTour');assert.equal(await attr('#coach','data-feedback'),'shake');
+      await page.emulateMedia({reducedMotion:'reduce'});
+      await click('#warnTour');assert.equal(await attr('#coach','data-feedback'),'ring');
+      await press('Escape');assert(await el('#coach').isHidden());assert(await el('#veil').isHidden());
+      assert(await focused('#stepTour'));await click('#stepTour');
+      assert.equal(await attr('#coach','data-step'),'0');
+      return '遮罩位移、换步与快速往返、提示切换、减少动态闪边、退出归焦及重启';
+    }
+    case 'rough-notation.component.inline-markup': {
+      const schedule=()=>el('#paperInk path').evaluateAll(list=>list.map(n=>[n.dataset.kind,+n.dataset.delay,+n.dataset.duration,n.dataset.back]));
+      await click('#writeLine');let rows=await schedule();assert.equal(rows.length,2);
+      assert.deepEqual(rows.map(r=>r[3]),['false','true']);await click('#writeReverse');
+      assert.deepEqual((await schedule()).map(r=>r[3]),['true','false']);
+      await click('#writeBoth');rows=await schedule();assert(rows.length>=6);
+      assert(Math.abs(rows[2][1]-800)<.01);
+      for(let i=1;i<rows.length;i++)assert(Math.abs(rows[i][1]-rows[i-1][1]-rows[i-1][2])<.01);
+      assert(Math.abs(rows.at(-1)[1]+rows.at(-1)[2]-1600)<.01);
+      await click('#eraseInk');assert.equal((await schedule()).length,0);
+      await page.emulateMedia({reducedMotion:'reduce'});await click('#writeWash');
+      assert(await el('#paperInk').evaluate(n=>n.getAnimations({subtree:true}).length===0));
+      assert((await schedule()).every(r=>r[0]==='wash'));
+      return '双向回笔、多行两级分时、800ms 接力、1600ms 总长、清除与减少动态';
+    }
     case 'flutter-slidable.component.action-row': {
       await click('#halfRow');await wait(285);
       assert.equal(await attr('#mail','data-progress'),'0.5000');

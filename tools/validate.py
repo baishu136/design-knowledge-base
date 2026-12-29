@@ -642,7 +642,26 @@ for variant in ('behind','stretch','scroll','drawer'):
     bind('flutter-slidable',variant+'-reveal','lib/src/action_pane.dart',[
         (r'openThreshold = widget.openThreshold \?\? widget.extentRatio / (\d+)','properties.open_divisor'),
         (r'closeThreshold = widget.closeThreshold \?\? widget.extentRatio / (\d+)','properties.close_divisor')])
-for pid in ('uiverse-galaxy','ui-moments','ghost-downloader-3','cyime','token-monitor','sonner','number-flow','auto-animate','embla-carousel','panzoom','fluid-slider-android','paper-onboarding','flutter-slidable'):
+driver_root='packages/driver/src/'
+bind('driver-js','stage-transfer',driver_root+'core/context.ts',[
+    (r'duration: (\d+),','timing.duration_ms'),(r'overlayOpacity: ([\d.]+),','properties.opacity'),
+    (r'stagePadding: (\d+),','properties.padding_px'),(r'stageRadius: (\d+),','properties.radius_px')])
+bind('driver-js','stage-transfer',driver_root+'tour/highlight.ts',[(r'timeRemaining <= duration / (2)',None)])
+bind('driver-js','blocked-nudge',driver_root+'styles/driver.css',[
+    (r'--driver-nudge-distance, (\d+)px','properties.distance_px'),
+    (r'--driver-nudge-duration, (\d+)ms','timing.duration_ms'),
+    (r'box-shadow: 0 0 0 (\d+)px var\(--driver-nudge-color','properties.ring_px')])
+bind('driver-js','blocked-nudge',driver_root+'tour/nudge.ts',[(r'nudgeDuration\(\) \+ (\d+)','properties.cleanup_extra_ms')])
+for mark in ['return-stroke','line-highlight','group-sequence']:
+    bind('rough-notation',mark,'src/model.ts',[(r'DEFAULT_ANIMATION_DURATION = (\d+)',
+        'timing.default_item_ms' if mark=='group-sequence' else 'timing.duration_ms')])
+    if mark!='group-sequence':
+        bind('rough-notation',mark,'src/render.ts',[(r'iterations = config.iterations \|\| (\d+)','properties.passes')])
+bind('rough-notation','return-stroke','src/render.ts',[(r'config.strokeWidth \|\| (\d+)','properties.stroke_px'),
+    (r'return \[5, 5, (\d+), 5\]','properties.padding_bottom_px')])
+bind('rough-notation','line-highlight','src/render.ts',[(r'strokeWidth = rect.h \* ([\d.]+)','properties.height_factor'),
+    (r"roughness: type === 'highlight' \? (\d+)",'properties.roughness')])
+for pid in ('uiverse-galaxy','ui-moments','ghost-downloader-3','cyime','token-monitor','sonner','number-flow','auto-animate','embla-carousel','panzoom','fluid-slider-android','paper-onboarding','flutter-slidable','driver-js','rough-notation'):
     check(load(ROOT/f'projects/{pid}/references/acquisition.json')['commit']==manifests[pid]['commit'],f'{pid} acquisition differs')
     for f in ROOT.glob(f'projects/{pid}/animations/*/spec.json'):
         check(any(b[:2]==(pid,f.parent.name) for b in bindings),f'Unbound {pid} animation '+f.parent.name)
@@ -770,6 +789,7 @@ for row in preview:
         version=recorder.read_bytes()
         excluded=set()
         for digest,pattern,owners in (
+            ('7b86779302478a63cf090f847dd6dde91bd66e467296b79c3f6dac30256a18ff',rb'(?m)^  (?:1801|2801):.*\n',{'driver-js','rough-notation'}),
             ('3d242742839fef21261a9e88095bcfd074528e16df5d7315ef5be3855488a391',rb'(?m)^  870[1-4]:.*\n',{'flutter-slidable'}),
             ('c63df1aeafe96a939bc2e358dd15a93b5e063e3928590cd3f47c56bd4be3f96a',rb'(?m)^  (?:6701|7701):.*\n',{'fluid-slider-android','paper-onboarding'}),
             ('7cbee700f7768d8006a777024d66bffdaed91e00f3171643d15a7aa5797b4320',rb'(?m)^  (?:4701|5701):.*\n',{'embla-carousel','panzoom'}),

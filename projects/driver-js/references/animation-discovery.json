@@ -1,0 +1,4297 @@
+{
+  "scope": "full snapshot supported text extensions; lexical hits are candidates, not confirmed animations",
+  "patterns": {
+    "timing-spring": "withTiming|withSpring|tween\\(|spring\\(|TweenSpec|animateTo\\(|withDecay",
+    "presence-layout": "AnimatedVisibility|AnimatedContent|Crossfade|animateContentSize|AnimatePresence|motion\\.|layoutId|LayoutAnimation|FadeIn|FadeOut",
+    "gesture-scroll": "Gesture\\.|anchoredDraggable|pointerInput|requestAnimationFrame|scrollTo\\(|useAnimatedScrollHandler|useMotionValue|withFrameNanos",
+    "css-rendering": "@keyframes|transition:|animation:|animate-|RuntimeShader|Shader|Canvas|Skia|BlurView|backdrop-filter|graphicsLayer|ValueAnimator|ObjectAnimator|TransitionManager",
+    "accessibility-motion": "useReducedMotion|ReduceMotion|prefers-reduced-motion|MotionDurationScale|ANIMATOR_DURATION_SCALE",
+    "web-motion": "\\.animate\\(|KeyframeEffect|MutationObserver|requestAnimationFrame|transform:|[sS]wipe|[tT]iming|[pP]resence|[sS]pin|[tT]rend|opacity:|getBoundingClientRect",
+    "tour-focus": "[tT]ransitionStage|[sS]tageCutout|[nN]udge|[tT]ransferHighlight|[oO]wnsTransition|[eE]aseInOutQuad|[fF]ocusStep|[vV]isibleRect|[oO]verlayOpacity|driver-animation-duration"
+  },
+  "hits": [
+    {
+      "path": "apps/docs/src/components/ActionDrivenSample.tsx",
+      "line": 87,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/components/ActionDrivenSample.tsx",
+      "line": 107,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/components/ActionDrivenSample.tsx",
+      "line": 422,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/components/ActionDrivenSample.tsx",
+      "line": 538,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/components/ActionDrivenSample.tsx",
+      "line": 654,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/components/ActionDrivenSample.tsx",
+      "line": 762,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/components/CodeSample.tsx",
+      "line": 56,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/action-driven-tours.mdx",
+      "line": 36,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/action-driven-tours.mdx",
+      "line": 54,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/action-driven-tours.mdx",
+      "line": 93,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/action-driven-tours.mdx",
+      "line": 277,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/action-driven-tours.mdx",
+      "line": 307,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/action-driven-tours.mdx",
+      "line": 315,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/action-driven-tours.mdx",
+      "line": 346,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/action-driven-tours.mdx",
+      "line": 386,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/action-driven-tours.mdx",
+      "line": 436,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/api.mdx",
+      "line": 107,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/api.mdx",
+      "line": 110,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/api.mdx",
+      "line": 111,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/api.mdx",
+      "line": 114,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/build-your-own-tour-ui.mdx",
+      "line": 86,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/changelog.mdx",
+      "line": 68,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/changelog.mdx",
+      "line": 108,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/configuration.mdx",
+      "line": 16,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/configuration.mdx",
+      "line": 54,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/configuration.mdx",
+      "line": 425,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/configuration.mdx",
+      "line": 426,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/configuration.mdx",
+      "line": 541,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/configuration.mdx",
+      "line": 604,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/headless-tours.mdx",
+      "line": 60,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/hints.mdx",
+      "line": 24,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/hints.mdx",
+      "line": 51,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/hints.mdx",
+      "line": 113,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/migrating-from-0x.mdx",
+      "line": 35,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/migrating-from-0x.mdx",
+      "line": 36,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/teach-a-form.mdx",
+      "line": 105,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/theming.mdx",
+      "line": 146,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/theming.mdx",
+      "line": 150,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/theming.mdx",
+      "line": 155,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/theming.mdx",
+      "line": 181,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/theming.mdx",
+      "line": 184,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/theming.mdx",
+      "line": 185,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/theming.mdx",
+      "line": 186,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/theming.mdx",
+      "line": 187,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/theming.mdx",
+      "line": 191,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/theming.mdx",
+      "line": 214,
+      "categories": [
+        "accessibility-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/theming.mdx",
+      "line": 286,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/theming.mdx",
+      "line": 304,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/theming.mdx",
+      "line": 309,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/theming.mdx",
+      "line": 322,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/theming.mdx",
+      "line": 338,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/content/guides/theming.mdx",
+      "line": 354,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/examples/headless/assistant.css",
+      "line": 20,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/examples/headless/assistant.css",
+      "line": 28,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/examples/headless/assistant.css",
+      "line": 30,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/examples/headless/assistant.css",
+      "line": 31,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/examples/headless/inline.css",
+      "line": 12,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/examples/headless/inline.css",
+      "line": 15,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/examples/headless/inline.css",
+      "line": 17,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/examples/headless/panel.css",
+      "line": 4,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/examples/headless/panel.css",
+      "line": 20,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/examples/headless/spotlight.css",
+      "line": 7,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/examples/headless/spotlight.css",
+      "line": 17,
+      "categories": [
+        "css-rendering",
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/examples/headless/spotlight.css",
+      "line": 48,
+      "categories": [
+        "css-rendering",
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/examples/headless/spotlight.js",
+      "line": 6,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/examples/headless/spotlight.js",
+      "line": 48,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/styles/checklist-themes/brutalist.css",
+      "line": 20,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/styles/checklist-themes/cards.css",
+      "line": 32,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/styles/checklist-themes/celebration.css",
+      "line": 21,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/styles/checklist-themes/celebration.css",
+      "line": 24,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/styles/checklist-themes/celebration.css",
+      "line": 26,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/styles/checklist-themes/celebration.css",
+      "line": 27,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/styles/tailwind.css",
+      "line": 42,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/docs/src/styles/tailwind.css",
+      "line": 203,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/action-driven.spec.ts",
+      "line": 7,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/action-driven.spec.ts",
+      "line": 17,
+      "categories": [
+        "gesture-scroll",
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/action-driven.spec.ts",
+      "line": 19,
+      "categories": [
+        "gesture-scroll",
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/action-driven.spec.ts",
+      "line": 23,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/action-driven.spec.ts",
+      "line": 24,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/action-driven.spec.ts",
+      "line": 25,
+      "categories": [
+        "gesture-scroll",
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/action-driven.spec.ts",
+      "line": 70,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/action-driven.spec.ts",
+      "line": 75,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/allowed-elements.spec.ts",
+      "line": 111,
+      "categories": [
+        "gesture-scroll",
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/animation.spec.ts",
+      "line": 5,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/animation.spec.ts",
+      "line": 29,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/animation.spec.ts",
+      "line": 63,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/dialog.spec.ts",
+      "line": 113,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/dialog.spec.ts",
+      "line": 119,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/dialog.spec.ts",
+      "line": 147,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/harness.ts",
+      "line": 29,
+      "categories": [
+        "gesture-scroll",
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/hints.spec.ts",
+      "line": 58,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/hints.spec.ts",
+      "line": 59,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/hints.spec.ts",
+      "line": 93,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/hints.spec.ts",
+      "line": 334,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/instruction.spec.ts",
+      "line": 18,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/instruction.spec.ts",
+      "line": 22,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/instruction.spec.ts",
+      "line": 33,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/instruction.spec.ts",
+      "line": 53,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/instruction.spec.ts",
+      "line": 54,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/instruction.spec.ts",
+      "line": 192,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/instruction.spec.ts",
+      "line": 209,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/instruction.spec.ts",
+      "line": 210,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/instruction.spec.ts",
+      "line": 211,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/instruction.spec.ts",
+      "line": 267,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/instruction.spec.ts",
+      "line": 269,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/instruction.spec.ts",
+      "line": 270,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/instruction.spec.ts",
+      "line": 273,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/instruction.spec.ts",
+      "line": 274,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/instruction.spec.ts",
+      "line": 278,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/instruction.spec.ts",
+      "line": 279,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/instruction.spec.ts",
+      "line": 280,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/instruction.spec.ts",
+      "line": 354,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/instruction.spec.ts",
+      "line": 362,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/instruction.spec.ts",
+      "line": 399,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/instruction.spec.ts",
+      "line": 449,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/instruction.spec.ts",
+      "line": 453,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/instruction.spec.ts",
+      "line": 454,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/instruction.spec.ts",
+      "line": 458,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/instruction.spec.ts",
+      "line": 460,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/lifecycle.spec.ts",
+      "line": 276,
+      "categories": [
+        "gesture-scroll",
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/overlay-clicks.spec.ts",
+      "line": 4,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/overlay-clicks.spec.ts",
+      "line": 124,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/overlay-clicks.spec.ts",
+      "line": 146,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/overlay.spec.ts",
+      "line": 6,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/overlay.spec.ts",
+      "line": 33,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/overlay.spec.ts",
+      "line": 63,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/overlay.spec.ts",
+      "line": 65,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/overlay.spec.ts",
+      "line": 69,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/overlay.spec.ts",
+      "line": 70,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/popover-position.spec.ts",
+      "line": 280,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/popover-position.spec.ts",
+      "line": 291,
+      "categories": [
+        "gesture-scroll"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/scroll.spec.ts",
+      "line": 33,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/scroll.spec.ts",
+      "line": 34,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/update-popover.spec.ts",
+      "line": 5,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/update-popover.spec.ts",
+      "line": 27,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/update-popover.spec.ts",
+      "line": 30,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/update-popover.spec.ts",
+      "line": 34,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/update-popover.spec.ts",
+      "line": 36,
+      "categories": [
+        "gesture-scroll",
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/update-popover.spec.ts",
+      "line": 38,
+      "categories": [
+        "gesture-scroll",
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/update-popover.spec.ts",
+      "line": 117,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/update-popover.spec.ts",
+      "line": 118,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/update-popover.spec.ts",
+      "line": 123,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/update-popover.spec.ts",
+      "line": 125,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/update-popover.spec.ts",
+      "line": 126,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/update-popover.spec.ts",
+      "line": 143,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/update-popover.spec.ts",
+      "line": 145,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/update-popover.spec.ts",
+      "line": 146,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/update-popover.spec.ts",
+      "line": 151,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/update-popover.spec.ts",
+      "line": 152,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/update-popover.spec.ts",
+      "line": 170,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/update-popover.spec.ts",
+      "line": 173,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/update-popover.spec.ts",
+      "line": 181,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/update-popover.spec.ts",
+      "line": 185,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/e2e/update-popover.spec.ts",
+      "line": 188,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/src/examples/action-driven.ts",
+      "line": 107,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/src/examples/action-driven.ts",
+      "line": 128,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/src/examples/action-driven.ts",
+      "line": 207,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/src/examples/action-driven.ts",
+      "line": 217,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/src/examples/action-driven.ts",
+      "line": 236,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/src/examples/action-driven.ts",
+      "line": 284,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/src/examples/arrow.ts",
+      "line": 155,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/src/examples/highlight.ts",
+      "line": 118,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/src/examples/highlight.ts",
+      "line": 126,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/src/examples/highlight.ts",
+      "line": 134,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/src/examples/hints.ts",
+      "line": 105,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/src/examples/tour.ts",
+      "line": 28,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/src/examples/tour.ts",
+      "line": 41,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "apps/playground/src/examples/tour.ts",
+      "line": 134,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/core/context.ts",
+      "line": 40,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/core/context.ts",
+      "line": 94,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/core/engine.ts",
+      "line": 381,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/core/engine.ts",
+      "line": 387,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/core/renderer.ts",
+      "line": 24,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/core/utils.ts",
+      "line": 36,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/core/utils.ts",
+      "line": 92,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/core/utils.ts",
+      "line": 147,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/core/utils.ts",
+      "line": 148,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/core/utils.ts",
+      "line": 167,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/core/utils.ts",
+      "line": 194,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/core/utils.ts",
+      "line": 273,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/hints.ts",
+      "line": 73,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/hints.ts",
+      "line": 173,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/hints.ts",
+      "line": 278,
+      "categories": [
+        "gesture-scroll",
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/hints.ts",
+      "line": 317,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/hints.ts",
+      "line": 322,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/hints.ts",
+      "line": 353,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/hints.ts",
+      "line": 365,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/hints.ts",
+      "line": 382,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/interaction/events.ts",
+      "line": 22,
+      "categories": [
+        "gesture-scroll",
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/interaction/events.ts",
+      "line": 26,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/interaction/events.ts",
+      "line": 145,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/interaction/gate.ts",
+      "line": 123,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/interaction/gate.ts",
+      "line": 136,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/overlay/overlay.ts",
+      "line": 2,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/overlay/overlay.ts",
+      "line": 9,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/overlay/overlay.ts",
+      "line": 17,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/overlay/overlay.ts",
+      "line": 18,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/overlay/overlay.ts",
+      "line": 23,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/overlay/overlay.ts",
+      "line": 26,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/overlay/overlay.ts",
+      "line": 27,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/overlay/overlay.ts",
+      "line": 29,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/overlay/overlay.ts",
+      "line": 30,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/overlay/overlay.ts",
+      "line": 31,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/overlay/overlay.ts",
+      "line": 32,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/overlay/overlay.ts",
+      "line": 50,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/overlay/overlay.ts",
+      "line": 93,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/overlay/overlay.ts",
+      "line": 100,
+      "categories": [
+        "presence-layout"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/overlay/overlay.ts",
+      "line": 104,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/overlay/overlay.ts",
+      "line": 111,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/overlay/overlay.ts",
+      "line": 129,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/overlay/overlay.ts",
+      "line": 161,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/overlay/stage.ts",
+      "line": 19,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/overlay/stage.ts",
+      "line": 36,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/overlay/stage.ts",
+      "line": 38,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/overlay/stage.ts",
+      "line": 56,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/overlay/stage.ts",
+      "line": 74,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/popover/position.ts",
+      "line": 2,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/popover/position.ts",
+      "line": 44,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/popover/position.ts",
+      "line": 47,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/popover/position.ts",
+      "line": 48,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/popover/position.ts",
+      "line": 248,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/popover/position.ts",
+      "line": 249,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/renderer/controls.ts",
+      "line": 15,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/renderer/controls.ts",
+      "line": 22,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/renderer/controls.ts",
+      "line": 59,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/renderer/controls.ts",
+      "line": 80,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/renderer/controls.ts",
+      "line": 121,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/renderer/dom.ts",
+      "line": 18,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/renderer/dom.ts",
+      "line": 34,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/renderer/dom.ts",
+      "line": 48,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/renderer/dom.ts",
+      "line": 121,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/renderer/headless.ts",
+      "line": 12,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/renderer/headless.ts",
+      "line": 30,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/renderer/headless.ts",
+      "line": 35,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/renderer/headless.ts",
+      "line": 90,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/checklist.css",
+      "line": 120,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/checklist.css",
+      "line": 134,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/checklist.css",
+      "line": 136,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/checklist.css",
+      "line": 137,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/checklist.css",
+      "line": 146,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/checklist.css",
+      "line": 148,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/checklist.css",
+      "line": 149,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/checklist.css",
+      "line": 153,
+      "categories": [
+        "accessibility-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/checklist.css",
+      "line": 155,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/checklist.css",
+      "line": 189,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/checklist.css",
+      "line": 216,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 47,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 49,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 53,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 58,
+      "categories": [
+        "css-rendering",
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 62,
+      "categories": [
+        "css-rendering",
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 77,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 78,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 81,
+      "categories": [
+        "css-rendering",
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 84,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 88,
+      "categories": [
+        "web-motion",
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 92,
+      "categories": [
+        "web-motion",
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 96,
+      "categories": [
+        "web-motion",
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 100,
+      "categories": [
+        "web-motion",
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 104,
+      "categories": [
+        "css-rendering",
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 106,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 114,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 115,
+      "categories": [
+        "css-rendering",
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 118,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 119,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 120,
+      "categories": [
+        "css-rendering",
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 121,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 124,
+      "categories": [
+        "accessibility-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 125,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 126,
+      "categories": [
+        "css-rendering",
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 129,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 130,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 131,
+      "categories": [
+        "css-rendering",
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 132,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 164,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 171,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 173,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 174,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 191,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 192,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 198,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 209,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 213,
+      "categories": [
+        "accessibility-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "line": 215,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/hints.css",
+      "line": 12,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/hints.css",
+      "line": 40,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/hints.css",
+      "line": 42,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/hints.css",
+      "line": 45,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/hints.css",
+      "line": 47,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/hints.css",
+      "line": 48,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/hints.css",
+      "line": 52,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/hints.css",
+      "line": 53,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/hints.css",
+      "line": 57,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/hints.css",
+      "line": 58,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/hints.css",
+      "line": 63,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/hints.css",
+      "line": 66,
+      "categories": [
+        "accessibility-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/hints.css",
+      "line": 68,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/hints.css",
+      "line": 88,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/hints.css",
+      "line": 91,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/hints.css",
+      "line": 93,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/hints.css",
+      "line": 97,
+      "categories": [
+        "accessibility-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/hints.css",
+      "line": 99,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/popover.css",
+      "line": 79,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/styles/popover.css",
+      "line": 134,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/allowed.ts",
+      "line": 75,
+      "categories": [
+        "gesture-scroll",
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/allowed.ts",
+      "line": 82,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/highlight.ts",
+      "line": 3,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/highlight.ts",
+      "line": 4,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/highlight.ts",
+      "line": 8,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/highlight.ts",
+      "line": 64,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/highlight.ts",
+      "line": 78,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/highlight.ts",
+      "line": 117,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/highlight.ts",
+      "line": 136,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/highlight.ts",
+      "line": 151,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/highlight.ts",
+      "line": 157,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/highlight.ts",
+      "line": 161,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/highlight.ts",
+      "line": 172,
+      "categories": [
+        "gesture-scroll",
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/highlight.ts",
+      "line": 177,
+      "categories": [
+        "gesture-scroll",
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/highlight.ts",
+      "line": 193,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/highlight.ts",
+      "line": 198,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/lifecycle.ts",
+      "line": 50,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/nudge.ts",
+      "line": 3,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/nudge.ts",
+      "line": 6,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/nudge.ts",
+      "line": 7,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/nudge.ts",
+      "line": 28,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/nudge.ts",
+      "line": 36,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/nudge.ts",
+      "line": 45,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/removal.ts",
+      "line": 131,
+      "categories": [
+        "gesture-scroll",
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/removal.ts",
+      "line": 135,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/step.ts",
+      "line": 267,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/wait.ts",
+      "line": 85,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/tour/wait.ts",
+      "line": 86,
+      "categories": [
+        "gesture-scroll",
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/types.ts",
+      "line": 98,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/src/types.ts",
+      "line": 234,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/fixtures/usage-1.10.ts",
+      "line": 121,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/fixtures/usage-1.10.ts",
+      "line": 269,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/fixtures/usage-1.11.ts",
+      "line": 117,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/fixtures/usage-1.11.ts",
+      "line": 118,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/fixtures/usage-1.11.ts",
+      "line": 119,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/public-surface.test.ts",
+      "line": 40,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/public-surface.test.ts",
+      "line": 48,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/public-surface.test.ts",
+      "line": 107,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/public-surface.test.ts",
+      "line": 109,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/public-surface.test.ts",
+      "line": 122,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/public-surface.test.ts",
+      "line": 123,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/public-surface.test.ts",
+      "line": 157,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/public-surface.test.ts",
+      "line": 158,
+      "categories": [
+        "css-rendering"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/public-surface.test.ts",
+      "line": 413,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/visible-rect.test.ts",
+      "line": 2,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/visible-rect.test.ts",
+      "line": 20,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/visible-rect.test.ts",
+      "line": 38,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/visible-rect.test.ts",
+      "line": 41,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/visible-rect.test.ts",
+      "line": 45,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/visible-rect.test.ts",
+      "line": 46,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/visible-rect.test.ts",
+      "line": 47,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/visible-rect.test.ts",
+      "line": 52,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/visible-rect.test.ts",
+      "line": 57,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/visible-rect.test.ts",
+      "line": 61,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/visible-rect.test.ts",
+      "line": 64,
+      "categories": [
+        "web-motion",
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/visible-rect.test.ts",
+      "line": 72,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/core/visible-rect.test.ts",
+      "line": 83,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/headless/headless.test.ts",
+      "line": 55,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/headless/headless.test.ts",
+      "line": 128,
+      "categories": [
+        "gesture-scroll",
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/headless/headless.test.ts",
+      "line": 215,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/headless/headless.test.ts",
+      "line": 222,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/hints/hints.test.ts",
+      "line": 164,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/instruction.test.ts",
+      "line": 15,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/instruction.test.ts",
+      "line": 168,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/instruction.test.ts",
+      "line": 175,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/instruction.test.ts",
+      "line": 211,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/instruction.test.ts",
+      "line": 214,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/instruction.test.ts",
+      "line": 217,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/lifecycle-matrix.test.ts",
+      "line": 16,
+      "categories": [
+        "gesture-scroll",
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/lifecycle-matrix.test.ts",
+      "line": 39,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/lifecycle-matrix.test.ts",
+      "line": 40,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/lifecycle-matrix.test.ts",
+      "line": 47,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/lifecycle-matrix.test.ts",
+      "line": 91,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/lifecycle-matrix.test.ts",
+      "line": 310,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/lifecycle-matrix.test.ts",
+      "line": 691,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/lifecycle-matrix.test.ts",
+      "line": 692,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/lifecycle-matrix.test.ts",
+      "line": 693,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/lifecycle.test.ts",
+      "line": 384,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/lifecycle.test.ts",
+      "line": 386,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/lifecycle.test.ts",
+      "line": 404,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 7,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 16,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 18,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 24,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 26,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 32,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 35,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 42,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 52,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 59,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 62,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 65,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 71,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 72,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 74,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 82,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 84,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 89,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 108,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 112,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 120,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 133,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 138,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 141,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 142,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 145,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 150,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 153,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 154,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 160,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 163,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 166,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 169,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 177,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 189,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 190,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 200,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 208,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "line": 209,
+      "categories": [
+        "tour-focus"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/tour/scroll-into-view.test.ts",
+      "line": 16,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "packages/driver/tests/utils.ts",
+      "line": 39,
+      "categories": [
+        "gesture-scroll",
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": true,
+      "status": "discovered-not-individually-reviewed"
+    }
+  ]
+}

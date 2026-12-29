@@ -1,5 +1,10 @@
 # 变更记录
 
+## 2026-12-29 — 页面聚焦与文字标注
+
+- 收录 Driver.js 1.14.0 和 Rough Notation 0.5.1，新增 2 个组件、5 组动画、24 条 Token。保留全部既有编号。
+- 新增[引导选型](shared/comparisons/guided-attention.md)，记录逐帧几何、半程换卡、阻塞反馈、路径分时与组延迟。
+
 ## 2026-12-28 — Flutter 侧滑操作
 
 - 收录 flutter_slidable 5.3.0 的 1 个组件、4 组操作面板轨道与 10 条 Token。[半程对照](shared/comparisons/slide-actions.md)提供可核算的布局样例。

@@ -347,6 +347,66 @@
       "browser": "156.0.8078.4",
       "recorder_sha256": "7cbee700f7768d8006a777024d66bffdaed91e00f3171643d15a7aa5797b4320"
     },
+    "1801": {
+      "id": "driver-js.animation.stage-transfer",
+      "code": "1801",
+      "path": "previews/driver-js/1801.gif",
+      "demo": "projects/driver-js/components/guided-spotlight/examples/demo.html",
+      "source_sha256": "46c08174ce8451f484d120f344f3a020137c51557f744aa3b8f8ba79dac5cef3",
+      "sha256": "d083abbbd81604d0235bee850d3598a487840762acf53c83b74d03a74ac10b65",
+      "width": 340,
+      "height": 245,
+      "frames": 30,
+      "actions": [
+        360,
+        "#stepTour",
+        940,
+        "#stepTour",
+        940
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 185,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "154320c1c104bbf873c50dc61dfcfaf590f4fa45f9d251356ebe7507555c5d32"
+    },
+    "1802": {
+      "id": "driver-js.animation.blocked-nudge",
+      "code": "1802",
+      "path": "previews/driver-js/1802.gif",
+      "demo": "projects/driver-js/components/guided-spotlight/examples/demo.html",
+      "source_sha256": "46c08174ce8451f484d120f344f3a020137c51557f744aa3b8f8ba79dac5cef3",
+      "sha256": "8beb7fc29f53822f71d7d59edf12d6147d5696ef02b9bda52087536001111caf",
+      "width": 340,
+      "height": 245,
+      "frames": 29,
+      "actions": [
+        460,
+        "#warnTour",
+        810,
+        "#warnTour",
+        690
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 185,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "154320c1c104bbf873c50dc61dfcfaf590f4fa45f9d251356ebe7507555c5d32"
+    },
     "2611": {
       "id": "mihon.animation.adaptive-sheet",
       "code": "2611",
@@ -694,6 +754,93 @@
       },
       "browser": "156.0.8078.4",
       "recorder_sha256": "7cbee700f7768d8006a777024d66bffdaed91e00f3171643d15a7aa5797b4320"
+    },
+    "2801": {
+      "id": "rough-notation.animation.return-stroke",
+      "code": "2801",
+      "path": "previews/rough-notation/2801.gif",
+      "demo": "projects/rough-notation/components/inline-markup/examples/demo.html",
+      "source_sha256": "c737d0887c0b1cde3cc9aa109b59fa30e0da7c37537482e50f3545d581be586d",
+      "sha256": "aa9ebef8764be9bb1f50ad24c326fc4776bebce3c3a81abb7946014c1bfc0046",
+      "width": 340,
+      "height": 245,
+      "frames": 16,
+      "actions": [
+        "#eraseInk",
+        220,
+        "#writeLine",
+        1090
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 185,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "154320c1c104bbf873c50dc61dfcfaf590f4fa45f9d251356ebe7507555c5d32"
+    },
+    "2802": {
+      "id": "rough-notation.animation.line-highlight",
+      "code": "2802",
+      "path": "previews/rough-notation/2802.gif",
+      "demo": "projects/rough-notation/components/inline-markup/examples/demo.html",
+      "source_sha256": "c737d0887c0b1cde3cc9aa109b59fa30e0da7c37537482e50f3545d581be586d",
+      "sha256": "a0aa6dd6be636fa564d41fc7b40a0983401dccfcbbc34d83add2735eb8d03aed",
+      "width": 340,
+      "height": 245,
+      "frames": 16,
+      "actions": [
+        "#eraseInk",
+        220,
+        "#writeWash",
+        1080
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 185,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "154320c1c104bbf873c50dc61dfcfaf590f4fa45f9d251356ebe7507555c5d32"
+    },
+    "2803": {
+      "id": "rough-notation.animation.group-sequence",
+      "code": "2803",
+      "path": "previews/rough-notation/2803.gif",
+      "demo": "projects/rough-notation/components/inline-markup/examples/demo.html",
+      "source_sha256": "c737d0887c0b1cde3cc9aa109b59fa30e0da7c37537482e50f3545d581be586d",
+      "sha256": "b6c66446c5fb7d9757f952006466f4edb15356466b90c9dccb2f549fb081631c",
+      "width": 340,
+      "height": 245,
+      "frames": 20,
+      "actions": [
+        "#eraseInk",
+        240,
+        "#writeBoth",
+        1900
+      ],
+      "viewport": {
+        "width": 500,
+        "height": 720
+      },
+      "clip": {
+        "x": 10,
+        "y": 185,
+        "width": 480,
+        "height": 346
+      },
+      "browser": "156.0.8078.4",
+      "recorder_sha256": "154320c1c104bbf873c50dc61dfcfaf590f4fa45f9d251356ebe7507555c5d32"
     },
     "3611": {
       "id": "cherry-studio.animation.composer-dock",

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_on": "2026-12-28",
+  "generated_on": "2026-12-29",
   "projects": [
     {
       "id": "cherry-studio-app",
@@ -77,6 +77,14 @@
     {
       "id": "flutter-slidable",
       "manifest_path": "projects/flutter-slidable/manifest.json"
+    },
+    {
+      "id": "driver-js",
+      "manifest_path": "projects/driver-js/manifest.json"
+    },
+    {
+      "id": "rough-notation",
+      "manifest_path": "projects/rough-notation/manifest.json"
     }
   ],
   "resources": [
@@ -6506,6 +6514,871 @@
       ],
       "documents": [
         "projects/cyime/references/UPSTREAM-LICENSE.txt"
+      ]
+    },
+    {
+      "id": "driver-js.project",
+      "project": "driver-js",
+      "resource_type": "project",
+      "name": "driver-js",
+      "description": "在现有页面上移动聚焦区域，并用提示卡说明下一步。重点是目标几何、提示时机和受阻反馈。",
+      "keywords": [
+        "driver",
+        "js",
+        "project",
+        "project",
+        "driver-js"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "CSS",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/driver-js/README.md",
+      "spec_path": "projects/driver-js/manifest.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/driver-js/README.md",
+        "projects/driver-js/manifest.json"
+      ]
+    },
+    {
+      "id": "driver-js.animation.blocked-nudge",
+      "project": "driver-js",
+      "resource_type": "animation",
+      "name": "受阻轻摇与静态位置闪边（1802）",
+      "description": "提示卡左右振幅逐次减半，减少动态时保持位置，仅外圈褪色。",
+      "keywords": [
+        "受阻轻摇与静态位置闪边",
+        "feedback",
+        "driver",
+        "js",
+        "animation",
+        "blocked",
+        "nudge",
+        "1802"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "CSS",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/driver-js/animations/blocked-nudge/README.md",
+      "spec_path": "projects/driver-js/animations/blocked-nudge/spec.json",
+      "example_paths": [
+        "projects/driver-js/components/guided-spotlight/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "driver-js.component.guided-spotlight",
+        "driver-js.example.component-guided-spotlight",
+        "driver-js.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/driver-js/animations/blocked-nudge/implementation.md",
+        "projects/driver-js/animations/blocked-nudge/README.md",
+        "projects/driver-js/animations/blocked-nudge/source-reference.md",
+        "projects/driver-js/animations/blocked-nudge/spec.json",
+        "previews/driver-js/1802.gif"
+      ],
+      "code": "1802",
+      "preview_path": "projects/driver-js/components/guided-spotlight/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#1802",
+      "source_commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "recording_path": "previews/driver-js/1802.gif"
+    },
+    {
+      "id": "driver-js.animation.stage-transfer",
+      "project": "driver-js",
+      "resource_type": "animation",
+      "name": "聚焦洞口移动与中途换卡（1801）",
+      "description": "开口从旧矩形靠向新目标，位置和宽高一起变化，后续步骤中途出现提示卡。",
+      "keywords": [
+        "聚焦洞口移动与中途换卡",
+        "navigation",
+        "driver",
+        "js",
+        "animation",
+        "stage",
+        "transfer",
+        "1801"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "CSS",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/driver-js/animations/stage-transfer/README.md",
+      "spec_path": "projects/driver-js/animations/stage-transfer/spec.json",
+      "example_paths": [
+        "projects/driver-js/components/guided-spotlight/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "driver-js.component.guided-spotlight",
+        "driver-js.example.component-guided-spotlight",
+        "driver-js.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/driver-js/animations/stage-transfer/implementation.md",
+        "projects/driver-js/animations/stage-transfer/README.md",
+        "projects/driver-js/animations/stage-transfer/source-reference.md",
+        "projects/driver-js/animations/stage-transfer/spec.json",
+        "previews/driver-js/1801.gif"
+      ],
+      "code": "1801",
+      "preview_path": "projects/driver-js/components/guided-spotlight/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#1801",
+      "source_commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "recording_path": "previews/driver-js/1801.gif"
+    },
+    {
+      "id": "driver-js.component.guided-spotlight",
+      "project": "driver-js",
+      "resource_type": "component",
+      "name": "分步聚焦提示（1301）",
+      "description": "在真实界面中解释可操作目标",
+      "keywords": [
+        "分步聚焦提示",
+        "component",
+        "driver",
+        "js",
+        "component",
+        "guided",
+        "spotlight",
+        "1301"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "CSS",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/driver-js/components/guided-spotlight/README.md",
+      "spec_path": "projects/driver-js/components/guided-spotlight/spec.json",
+      "example_paths": [
+        "projects/driver-js/components/guided-spotlight/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "driver-js.animation.stage-transfer",
+        "driver-js.animation.blocked-nudge",
+        "driver-js.example.component-guided-spotlight"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/driver-js/components/guided-spotlight/README.md",
+        "projects/driver-js/components/guided-spotlight/spec.json"
+      ],
+      "code": "1301",
+      "preview_path": "projects/driver-js/components/guided-spotlight/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#1301"
+    },
+    {
+      "id": "driver-js.example.component-guided-spotlight",
+      "project": "driver-js",
+      "resource_type": "example",
+      "name": "分步聚焦提示 · HTML 演示",
+      "description": "切换步骤，观察遮罩和说明卡的节奏。点击「受阻提示」查看轻摇，Esc 可退出。",
+      "keywords": [
+        "分步聚焦提示 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "driver-js.component.guided-spotlight"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "CSS",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/driver-js/components/guided-spotlight/README.md",
+      "spec_path": "projects/driver-js/components/guided-spotlight/examples/example.json",
+      "example_paths": [
+        "projects/driver-js/components/guided-spotlight/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "driver-js.component.guided-spotlight",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/driver-js/components/guided-spotlight/README.md",
+        "projects/driver-js/components/guided-spotlight/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。遮罩位移、换步与快速往返、提示切换、减少动态闪边、退出归焦及重启"
+    },
+    {
+      "id": "driver-js.design-language.colors",
+      "project": "driver-js",
+      "resource_type": "design-language",
+      "name": "colors",
+      "description": "driver-js / design-language / colors",
+      "keywords": [
+        "driver",
+        "js",
+        "design",
+        "language",
+        "colors",
+        "design-language",
+        "colors"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "CSS",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/driver-js/design-language/colors.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/driver-js/design-language/colors.md"
+      ]
+    },
+    {
+      "id": "driver-js.design-language.icons",
+      "project": "driver-js",
+      "resource_type": "design-language",
+      "name": "icons",
+      "description": "driver-js / design-language / icons",
+      "keywords": [
+        "driver",
+        "js",
+        "design",
+        "language",
+        "icons",
+        "design-language",
+        "icons"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "CSS",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/driver-js/design-language/icons.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/driver-js/design-language/icons.md"
+      ]
+    },
+    {
+      "id": "driver-js.design-language.layout",
+      "project": "driver-js",
+      "resource_type": "design-language",
+      "name": "layout",
+      "description": "driver-js / design-language / layout",
+      "keywords": [
+        "driver",
+        "js",
+        "design",
+        "language",
+        "layout",
+        "design-language",
+        "layout"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "CSS",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/driver-js/design-language/layout.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/driver-js/design-language/layout.md"
+      ]
+    },
+    {
+      "id": "driver-js.design-language.materials",
+      "project": "driver-js",
+      "resource_type": "design-language",
+      "name": "materials",
+      "description": "driver-js / design-language / materials",
+      "keywords": [
+        "driver",
+        "js",
+        "design",
+        "language",
+        "materials",
+        "design-language",
+        "materials"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "CSS",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/driver-js/design-language/materials.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/driver-js/design-language/materials.md"
+      ]
+    },
+    {
+      "id": "driver-js.design-language.overview",
+      "project": "driver-js",
+      "resource_type": "design-language",
+      "name": "overview",
+      "description": "driver-js / design-language / overview",
+      "keywords": [
+        "driver",
+        "js",
+        "design",
+        "language",
+        "overview",
+        "design-language",
+        "overview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "CSS",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/driver-js/design-language/overview.md",
+      "spec_path": "projects/driver-js/design-language/tokens.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/driver-js/design-language/overview.md"
+      ]
+    },
+    {
+      "id": "driver-js.design-language.spacing",
+      "project": "driver-js",
+      "resource_type": "design-language",
+      "name": "spacing",
+      "description": "driver-js / design-language / spacing",
+      "keywords": [
+        "driver",
+        "js",
+        "design",
+        "language",
+        "spacing",
+        "design-language",
+        "spacing"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "CSS",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/driver-js/design-language/spacing.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/driver-js/design-language/spacing.md"
+      ]
+    },
+    {
+      "id": "driver-js.design-language.typography",
+      "project": "driver-js",
+      "resource_type": "design-language",
+      "name": "typography",
+      "description": "driver-js / design-language / typography",
+      "keywords": [
+        "driver",
+        "js",
+        "design",
+        "language",
+        "typography",
+        "design-language",
+        "typography"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "CSS",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/driver-js/design-language/typography.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/driver-js/design-language/typography.md"
+      ]
+    },
+    {
+      "id": "driver-js.architecture.overview",
+      "project": "driver-js",
+      "resource_type": "architecture",
+      "name": "overview",
+      "description": "driver-js / architecture / overview",
+      "keywords": [
+        "driver",
+        "js",
+        "architecture",
+        "overview",
+        "architecture",
+        "overview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "CSS",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/driver-js/architecture/overview.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/driver-js/architecture/overview.md"
+      ]
+    },
+    {
+      "id": "driver-js.interactions.overview",
+      "project": "driver-js",
+      "resource_type": "interaction",
+      "name": "overview",
+      "description": "driver-js / interactions / overview",
+      "keywords": [
+        "driver",
+        "js",
+        "interactions",
+        "overview",
+        "interaction",
+        "overview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "CSS",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/driver-js/interactions/overview.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/driver-js/interactions/overview.md"
+      ]
+    },
+    {
+      "id": "driver-js.reference.license-notes",
+      "project": "driver-js",
+      "resource_type": "reference",
+      "name": "LICENSE-NOTES.md",
+      "description": "driver-js LICENSE-NOTES.md",
+      "keywords": [
+        "driver",
+        "js",
+        "reference",
+        "license",
+        "notes",
+        "reference",
+        "LICENSE-NOTES.md"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "CSS",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/driver-js/LICENSE-NOTES.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/driver-js/LICENSE-NOTES.md"
+      ]
+    },
+    {
+      "id": "driver-js.reference.backlog",
+      "project": "driver-js",
+      "resource_type": "reference",
+      "name": "BACKLOG.md",
+      "description": "driver-js BACKLOG.md",
+      "keywords": [
+        "driver",
+        "js",
+        "reference",
+        "backlog",
+        "reference",
+        "BACKLOG.md"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "CSS",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/driver-js/BACKLOG.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/driver-js/BACKLOG.md"
+      ]
+    },
+    {
+      "id": "driver-js.reference.motion-review",
+      "project": "driver-js",
+      "resource_type": "reference",
+      "name": "动画版本复核与演示边界",
+      "description": "driver-js 对照基线与复核提交，含逐项差异和候选路径",
+      "keywords": [
+        "driver",
+        "js",
+        "reference",
+        "motion",
+        "review",
+        "reference",
+        "动画版本复核与演示边界"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "CSS",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/driver-js/references/motion-review.md",
+      "spec_path": "projects/driver-js/references/motion-review.json",
+      "example_paths": [],
+      "related_resource_ids": [
+        "driver-js.animation.stage-transfer",
+        "driver-js.animation.blocked-nudge"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified",
+        "inferred"
+      ],
+      "documents": [
+        "projects/driver-js/references/motion-review.md"
+      ]
+    },
+    {
+      "id": "driver-js.reference.source-map",
+      "project": "driver-js",
+      "resource_type": "reference",
+      "name": "source-map.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "driver",
+        "js",
+        "reference",
+        "source",
+        "map",
+        "reference",
+        "source-map.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "CSS",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/driver-js/references/source-map.json",
+      "spec_path": "projects/driver-js/references/source-map.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/driver-js/references/source-map.json"
+      ]
+    },
+    {
+      "id": "driver-js.reference.animation-discovery",
+      "project": "driver-js",
+      "resource_type": "reference",
+      "name": "animation-discovery.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "driver",
+        "js",
+        "reference",
+        "animation",
+        "discovery",
+        "reference",
+        "animation-discovery.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "CSS",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/driver-js/references/animation-discovery.json",
+      "spec_path": "projects/driver-js/references/animation-discovery.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "unverified"
+      ],
+      "documents": [
+        "projects/driver-js/references/animation-discovery.json"
+      ]
+    },
+    {
+      "id": "driver-js.reference.file-inventory",
+      "project": "driver-js",
+      "resource_type": "reference",
+      "name": "file-inventory.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "driver",
+        "js",
+        "reference",
+        "file",
+        "inventory",
+        "reference",
+        "file-inventory.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "CSS",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/driver-js/references/file-inventory.json",
+      "spec_path": "projects/driver-js/references/file-inventory.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/driver-js/references/file-inventory.json"
+      ]
+    },
+    {
+      "id": "driver-js.reference.acquisition",
+      "project": "driver-js",
+      "resource_type": "reference",
+      "name": "acquisition.json",
+      "description": "来源获取与许可原文",
+      "keywords": [
+        "driver",
+        "js",
+        "reference",
+        "acquisition",
+        "reference",
+        "acquisition.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "CSS",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/driver-js/references/acquisition.json",
+      "spec_path": "projects/driver-js/references/acquisition.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/driver-js/references/acquisition.json"
+      ]
+    },
+    {
+      "id": "driver-js.reference.UPSTREAM-LICENSE",
+      "project": "driver-js",
+      "resource_type": "reference",
+      "name": "UPSTREAM-LICENSE.txt",
+      "description": "来源获取与许可原文",
+      "keywords": [
+        "driver",
+        "js",
+        "reference",
+        "UPSTREAM",
+        "LICENSE",
+        "reference",
+        "UPSTREAM-LICENSE.txt"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "CSS",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "projects/driver-js/references/UPSTREAM-LICENSE.txt",
+      "spec_path": "projects/driver-js/references/UPSTREAM-LICENSE.txt",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/driver-js/references/UPSTREAM-LICENSE.txt"
       ]
     },
     {
@@ -20620,6 +21493,903 @@
       ]
     },
     {
+      "id": "rough-notation.project",
+      "project": "rough-notation",
+      "resource_type": "project",
+      "name": "rough-notation",
+      "description": "用手绘笔迹强调网页中的内容。按真实文本行宽和笔画长度分配时间，支持多目标顺序标注。",
+      "keywords": [
+        "rough",
+        "notation",
+        "project",
+        "project",
+        "rough-notation"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "Rough.js",
+        "CSS Animations"
+      ],
+      "doc_path": "projects/rough-notation/README.md",
+      "spec_path": "projects/rough-notation/manifest.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/rough-notation/README.md",
+        "projects/rough-notation/manifest.json"
+      ]
+    },
+    {
+      "id": "rough-notation.animation.group-sequence",
+      "project": "rough-notation",
+      "resource_type": "animation",
+      "name": "多目标标注顺序接力（2803）",
+      "description": "首个标注完成后，下一处才开始绘制。示例先画下划线，再扫过多行重点。",
+      "keywords": [
+        "多目标标注顺序接力",
+        "sequence",
+        "rough",
+        "notation",
+        "animation",
+        "group",
+        "sequence",
+        "2803"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "Rough.js",
+        "CSS Animations"
+      ],
+      "doc_path": "projects/rough-notation/animations/group-sequence/README.md",
+      "spec_path": "projects/rough-notation/animations/group-sequence/spec.json",
+      "example_paths": [
+        "projects/rough-notation/components/inline-markup/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "rough-notation.component.inline-markup",
+        "rough-notation.example.component-inline-markup",
+        "rough-notation.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/rough-notation/animations/group-sequence/implementation.md",
+        "projects/rough-notation/animations/group-sequence/README.md",
+        "projects/rough-notation/animations/group-sequence/source-reference.md",
+        "projects/rough-notation/animations/group-sequence/spec.json",
+        "previews/rough-notation/2803.gif"
+      ],
+      "code": "2803",
+      "preview_path": "projects/rough-notation/components/inline-markup/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#2803",
+      "source_commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "recording_path": "previews/rough-notation/2803.gif"
+    },
+    {
+      "id": "rough-notation.animation.line-highlight",
+      "project": "rough-notation",
+      "resource_type": "animation",
+      "name": "多行荧光笔分段扫过（2802）",
+      "description": "色带在原文下方沿每行中线依次扫过，折行后短行用时更短。",
+      "keywords": [
+        "多行荧光笔分段扫过",
+        "emphasis",
+        "rough",
+        "notation",
+        "animation",
+        "line",
+        "highlight",
+        "2802"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "Rough.js",
+        "CSS Animations"
+      ],
+      "doc_path": "projects/rough-notation/animations/line-highlight/README.md",
+      "spec_path": "projects/rough-notation/animations/line-highlight/spec.json",
+      "example_paths": [
+        "projects/rough-notation/components/inline-markup/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "rough-notation.component.inline-markup",
+        "rough-notation.example.component-inline-markup",
+        "rough-notation.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/rough-notation/animations/line-highlight/implementation.md",
+        "projects/rough-notation/animations/line-highlight/README.md",
+        "projects/rough-notation/animations/line-highlight/source-reference.md",
+        "projects/rough-notation/animations/line-highlight/spec.json",
+        "previews/rough-notation/2802.gif"
+      ],
+      "code": "2802",
+      "preview_path": "projects/rough-notation/components/inline-markup/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#2802",
+      "source_commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "recording_path": "previews/rough-notation/2802.gif"
+    },
+    {
+      "id": "rough-notation.animation.return-stroke",
+      "project": "rough-notation",
+      "resource_type": "animation",
+      "name": "双向回笔下划线（2801）",
+      "description": "沿文字底边画出一笔，第二笔从另一端折返，形成轻微的不重合。",
+      "keywords": [
+        "双向回笔下划线",
+        "emphasis",
+        "rough",
+        "notation",
+        "animation",
+        "return",
+        "stroke",
+        "2801"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "Rough.js",
+        "CSS Animations"
+      ],
+      "doc_path": "projects/rough-notation/animations/return-stroke/README.md",
+      "spec_path": "projects/rough-notation/animations/return-stroke/spec.json",
+      "example_paths": [
+        "projects/rough-notation/components/inline-markup/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "rough-notation.component.inline-markup",
+        "rough-notation.example.component-inline-markup",
+        "rough-notation.reference.motion-review"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/rough-notation/animations/return-stroke/implementation.md",
+        "projects/rough-notation/animations/return-stroke/README.md",
+        "projects/rough-notation/animations/return-stroke/source-reference.md",
+        "projects/rough-notation/animations/return-stroke/spec.json",
+        "previews/rough-notation/2801.gif"
+      ],
+      "code": "2801",
+      "preview_path": "projects/rough-notation/components/inline-markup/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#2801",
+      "source_commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "recording_path": "previews/rough-notation/2801.gif"
+    },
+    {
+      "id": "rough-notation.component.inline-markup",
+      "project": "rough-notation",
+      "resource_type": "component",
+      "name": "行内手绘标注（2301）",
+      "description": "多行阅读、教程和重点提示",
+      "keywords": [
+        "行内手绘标注",
+        "component",
+        "rough",
+        "notation",
+        "component",
+        "inline",
+        "markup",
+        "2301"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "Rough.js",
+        "CSS Animations"
+      ],
+      "doc_path": "projects/rough-notation/components/inline-markup/README.md",
+      "spec_path": "projects/rough-notation/components/inline-markup/spec.json",
+      "example_paths": [
+        "projects/rough-notation/components/inline-markup/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "rough-notation.animation.return-stroke",
+        "rough-notation.animation.line-highlight",
+        "rough-notation.animation.group-sequence",
+        "rough-notation.example.component-inline-markup"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/rough-notation/components/inline-markup/README.md",
+        "projects/rough-notation/components/inline-markup/spec.json"
+      ],
+      "code": "2301",
+      "preview_path": "projects/rough-notation/components/inline-markup/examples/demo.html",
+      "preview_url": "https://baishu136.github.io/design-knowledge-base/previews/#2301"
+    },
+    {
+      "id": "rough-notation.example.component-inline-markup",
+      "project": "rough-notation",
+      "resource_type": "example",
+      "name": "行内手绘标注 · HTML 演示",
+      "description": "选择回笔、高亮或接力。切换反向查看每行首笔的变化，缩放窗口观察重新折行。",
+      "keywords": [
+        "行内手绘标注 · HTML 演示",
+        "HTML",
+        "Web",
+        "demo",
+        "演示",
+        "交互",
+        "rough-notation.component.inline-markup"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "Rough.js",
+        "CSS Animations"
+      ],
+      "doc_path": "projects/rough-notation/components/inline-markup/README.md",
+      "spec_path": "projects/rough-notation/components/inline-markup/examples/example.json",
+      "example_paths": [
+        "projects/rough-notation/components/inline-markup/examples/demo.html"
+      ],
+      "related_resource_ids": [
+        "rough-notation.component.inline-markup",
+        "knowledge-base.component-gallery"
+      ],
+      "license": "Independent illustrative code. See project LICENSE-NOTES.md for upstream terms.",
+      "verification": [
+        "original-reimplementation",
+        "runtime-verified"
+      ],
+      "documents": [
+        "projects/rough-notation/components/inline-markup/README.md",
+        "projects/rough-notation/components/inline-markup/examples/example.json"
+      ],
+      "upstream_license": "MIT",
+      "runtime_scope": "Chromium 156.0.8078.4 · 仅测试 Web 演示。双向回笔、多行两级分时、800ms 接力、1600ms 总长、清除与减少动态"
+    },
+    {
+      "id": "rough-notation.design-language.colors",
+      "project": "rough-notation",
+      "resource_type": "design-language",
+      "name": "colors",
+      "description": "rough-notation / design-language / colors",
+      "keywords": [
+        "rough",
+        "notation",
+        "design",
+        "language",
+        "colors",
+        "design-language",
+        "colors"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "Rough.js",
+        "CSS Animations"
+      ],
+      "doc_path": "projects/rough-notation/design-language/colors.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/rough-notation/design-language/colors.md"
+      ]
+    },
+    {
+      "id": "rough-notation.design-language.icons",
+      "project": "rough-notation",
+      "resource_type": "design-language",
+      "name": "icons",
+      "description": "rough-notation / design-language / icons",
+      "keywords": [
+        "rough",
+        "notation",
+        "design",
+        "language",
+        "icons",
+        "design-language",
+        "icons"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "Rough.js",
+        "CSS Animations"
+      ],
+      "doc_path": "projects/rough-notation/design-language/icons.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/rough-notation/design-language/icons.md"
+      ]
+    },
+    {
+      "id": "rough-notation.design-language.layout",
+      "project": "rough-notation",
+      "resource_type": "design-language",
+      "name": "layout",
+      "description": "rough-notation / design-language / layout",
+      "keywords": [
+        "rough",
+        "notation",
+        "design",
+        "language",
+        "layout",
+        "design-language",
+        "layout"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "Rough.js",
+        "CSS Animations"
+      ],
+      "doc_path": "projects/rough-notation/design-language/layout.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/rough-notation/design-language/layout.md"
+      ]
+    },
+    {
+      "id": "rough-notation.design-language.materials",
+      "project": "rough-notation",
+      "resource_type": "design-language",
+      "name": "materials",
+      "description": "rough-notation / design-language / materials",
+      "keywords": [
+        "rough",
+        "notation",
+        "design",
+        "language",
+        "materials",
+        "design-language",
+        "materials"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "Rough.js",
+        "CSS Animations"
+      ],
+      "doc_path": "projects/rough-notation/design-language/materials.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/rough-notation/design-language/materials.md"
+      ]
+    },
+    {
+      "id": "rough-notation.design-language.overview",
+      "project": "rough-notation",
+      "resource_type": "design-language",
+      "name": "overview",
+      "description": "rough-notation / design-language / overview",
+      "keywords": [
+        "rough",
+        "notation",
+        "design",
+        "language",
+        "overview",
+        "design-language",
+        "overview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "Rough.js",
+        "CSS Animations"
+      ],
+      "doc_path": "projects/rough-notation/design-language/overview.md",
+      "spec_path": "projects/rough-notation/design-language/tokens.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/rough-notation/design-language/overview.md"
+      ]
+    },
+    {
+      "id": "rough-notation.design-language.spacing",
+      "project": "rough-notation",
+      "resource_type": "design-language",
+      "name": "spacing",
+      "description": "rough-notation / design-language / spacing",
+      "keywords": [
+        "rough",
+        "notation",
+        "design",
+        "language",
+        "spacing",
+        "design-language",
+        "spacing"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "Rough.js",
+        "CSS Animations"
+      ],
+      "doc_path": "projects/rough-notation/design-language/spacing.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/rough-notation/design-language/spacing.md"
+      ]
+    },
+    {
+      "id": "rough-notation.design-language.typography",
+      "project": "rough-notation",
+      "resource_type": "design-language",
+      "name": "typography",
+      "description": "rough-notation / design-language / typography",
+      "keywords": [
+        "rough",
+        "notation",
+        "design",
+        "language",
+        "typography",
+        "design-language",
+        "typography"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "Rough.js",
+        "CSS Animations"
+      ],
+      "doc_path": "projects/rough-notation/design-language/typography.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/rough-notation/design-language/typography.md"
+      ]
+    },
+    {
+      "id": "rough-notation.architecture.overview",
+      "project": "rough-notation",
+      "resource_type": "architecture",
+      "name": "overview",
+      "description": "rough-notation / architecture / overview",
+      "keywords": [
+        "rough",
+        "notation",
+        "architecture",
+        "overview",
+        "architecture",
+        "overview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "Rough.js",
+        "CSS Animations"
+      ],
+      "doc_path": "projects/rough-notation/architecture/overview.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/rough-notation/architecture/overview.md"
+      ]
+    },
+    {
+      "id": "rough-notation.interactions.overview",
+      "project": "rough-notation",
+      "resource_type": "interaction",
+      "name": "overview",
+      "description": "rough-notation / interactions / overview",
+      "keywords": [
+        "rough",
+        "notation",
+        "interactions",
+        "overview",
+        "interaction",
+        "overview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "Rough.js",
+        "CSS Animations"
+      ],
+      "doc_path": "projects/rough-notation/interactions/overview.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/rough-notation/interactions/overview.md"
+      ]
+    },
+    {
+      "id": "rough-notation.reference.license-notes",
+      "project": "rough-notation",
+      "resource_type": "reference",
+      "name": "LICENSE-NOTES.md",
+      "description": "rough-notation LICENSE-NOTES.md",
+      "keywords": [
+        "rough",
+        "notation",
+        "reference",
+        "license",
+        "notes",
+        "reference",
+        "LICENSE-NOTES.md"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "Rough.js",
+        "CSS Animations"
+      ],
+      "doc_path": "projects/rough-notation/LICENSE-NOTES.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/rough-notation/LICENSE-NOTES.md"
+      ]
+    },
+    {
+      "id": "rough-notation.reference.backlog",
+      "project": "rough-notation",
+      "resource_type": "reference",
+      "name": "BACKLOG.md",
+      "description": "rough-notation BACKLOG.md",
+      "keywords": [
+        "rough",
+        "notation",
+        "reference",
+        "backlog",
+        "reference",
+        "BACKLOG.md"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "Rough.js",
+        "CSS Animations"
+      ],
+      "doc_path": "projects/rough-notation/BACKLOG.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/rough-notation/BACKLOG.md"
+      ]
+    },
+    {
+      "id": "rough-notation.reference.motion-review",
+      "project": "rough-notation",
+      "resource_type": "reference",
+      "name": "动画版本复核与演示边界",
+      "description": "rough-notation 对照基线与复核提交，含逐项差异和候选路径",
+      "keywords": [
+        "rough",
+        "notation",
+        "reference",
+        "motion",
+        "review",
+        "reference",
+        "动画版本复核与演示边界"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "Rough.js",
+        "CSS Animations"
+      ],
+      "doc_path": "projects/rough-notation/references/motion-review.md",
+      "spec_path": "projects/rough-notation/references/motion-review.json",
+      "example_paths": [],
+      "related_resource_ids": [
+        "rough-notation.animation.return-stroke",
+        "rough-notation.animation.line-highlight",
+        "rough-notation.animation.group-sequence"
+      ],
+      "license": "MIT",
+      "verification": [
+        "source-verified",
+        "inferred"
+      ],
+      "documents": [
+        "projects/rough-notation/references/motion-review.md"
+      ]
+    },
+    {
+      "id": "rough-notation.reference.source-map",
+      "project": "rough-notation",
+      "resource_type": "reference",
+      "name": "source-map.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "rough",
+        "notation",
+        "reference",
+        "source",
+        "map",
+        "reference",
+        "source-map.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "Rough.js",
+        "CSS Animations"
+      ],
+      "doc_path": "projects/rough-notation/references/source-map.json",
+      "spec_path": "projects/rough-notation/references/source-map.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/rough-notation/references/source-map.json"
+      ]
+    },
+    {
+      "id": "rough-notation.reference.animation-discovery",
+      "project": "rough-notation",
+      "resource_type": "reference",
+      "name": "animation-discovery.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "rough",
+        "notation",
+        "reference",
+        "animation",
+        "discovery",
+        "reference",
+        "animation-discovery.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "Rough.js",
+        "CSS Animations"
+      ],
+      "doc_path": "projects/rough-notation/references/animation-discovery.json",
+      "spec_path": "projects/rough-notation/references/animation-discovery.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "unverified"
+      ],
+      "documents": [
+        "projects/rough-notation/references/animation-discovery.json"
+      ]
+    },
+    {
+      "id": "rough-notation.reference.file-inventory",
+      "project": "rough-notation",
+      "resource_type": "reference",
+      "name": "file-inventory.json",
+      "description": "固定来源或未逐项复核的候选清单",
+      "keywords": [
+        "rough",
+        "notation",
+        "reference",
+        "file",
+        "inventory",
+        "reference",
+        "file-inventory.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "Rough.js",
+        "CSS Animations"
+      ],
+      "doc_path": "projects/rough-notation/references/file-inventory.json",
+      "spec_path": "projects/rough-notation/references/file-inventory.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/rough-notation/references/file-inventory.json"
+      ]
+    },
+    {
+      "id": "rough-notation.reference.acquisition",
+      "project": "rough-notation",
+      "resource_type": "reference",
+      "name": "acquisition.json",
+      "description": "来源获取与许可原文",
+      "keywords": [
+        "rough",
+        "notation",
+        "reference",
+        "acquisition",
+        "reference",
+        "acquisition.json"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "Rough.js",
+        "CSS Animations"
+      ],
+      "doc_path": "projects/rough-notation/references/acquisition.json",
+      "spec_path": "projects/rough-notation/references/acquisition.json",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/rough-notation/references/acquisition.json"
+      ]
+    },
+    {
+      "id": "rough-notation.reference.UPSTREAM-LICENSE",
+      "project": "rough-notation",
+      "resource_type": "reference",
+      "name": "UPSTREAM-LICENSE.txt",
+      "description": "来源获取与许可原文",
+      "keywords": [
+        "rough",
+        "notation",
+        "reference",
+        "UPSTREAM",
+        "LICENSE",
+        "reference",
+        "UPSTREAM-LICENSE.txt"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "Rough.js",
+        "CSS Animations"
+      ],
+      "doc_path": "projects/rough-notation/references/UPSTREAM-LICENSE.txt",
+      "spec_path": "projects/rough-notation/references/UPSTREAM-LICENSE.txt",
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "MIT",
+      "verification": [
+        "source-verified"
+      ],
+      "documents": [
+        "projects/rough-notation/references/UPSTREAM-LICENSE.txt"
+      ]
+    },
+    {
       "id": "smooth-option-switcher.project",
       "project": "smooth-option-switcher",
       "resource_type": "project",
@@ -33728,6 +35498,86 @@
       ]
     },
     {
+      "id": "driver-js.reference.previews",
+      "project": "driver-js",
+      "resource_type": "guide",
+      "name": "Driver.js 预览清单",
+      "description": "按代号定位 HTML 演示和规格",
+      "keywords": [
+        "driver",
+        "js",
+        "reference",
+        "previews",
+        "guide",
+        "Driver.js 预览清单"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "CSS",
+        "DOM",
+        "requestAnimationFrame"
+      ],
+      "doc_path": "previews/driver-js/README.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [
+        "driver-js.component.guided-spotlight",
+        "driver-js.animation.stage-transfer",
+        "driver-js.animation.blocked-nudge"
+      ],
+      "license": "MIT",
+      "verification": [
+        "original-reimplementation"
+      ],
+      "documents": [
+        "previews/driver-js/README.md"
+      ]
+    },
+    {
+      "id": "rough-notation.reference.previews",
+      "project": "rough-notation",
+      "resource_type": "guide",
+      "name": "Rough Notation 预览清单",
+      "description": "按代号定位 HTML 演示和规格",
+      "keywords": [
+        "rough",
+        "notation",
+        "reference",
+        "previews",
+        "guide",
+        "Rough Notation 预览清单"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "original_stack": [
+        "TypeScript",
+        "SVG",
+        "Rough.js",
+        "CSS Animations"
+      ],
+      "doc_path": "previews/rough-notation/README.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [
+        "rough-notation.component.inline-markup",
+        "rough-notation.animation.return-stroke",
+        "rough-notation.animation.line-highlight",
+        "rough-notation.animation.group-sequence"
+      ],
+      "license": "MIT",
+      "verification": [
+        "original-reimplementation"
+      ],
+      "documents": [
+        "previews/rough-notation/README.md"
+      ]
+    },
+    {
       "id": "knowledge-base.preview-guide",
       "project": "shared",
       "resource_type": "guide",
@@ -33769,7 +35619,9 @@
         "panzoom.reference.previews",
         "fluid-slider-android.reference.previews",
         "paper-onboarding.reference.previews",
-        "flutter-slidable.reference.previews"
+        "flutter-slidable.reference.previews",
+        "driver-js.reference.previews",
+        "rough-notation.reference.previews"
       ],
       "license": "analysis; see linked upstream licenses",
       "verification": [
@@ -33908,6 +35760,36 @@
       ],
       "documents": [
         "shared/comparisons/gesture-navigation.md"
+      ]
+    },
+    {
+      "id": "shared.comparisons.guided-attention",
+      "project": "shared",
+      "resource_type": "shared-pattern",
+      "name": "guided-attention",
+      "description": "跨项目分析；参数仍归原项目",
+      "keywords": [
+        "shared",
+        "comparisons",
+        "guided",
+        "attention",
+        "shared-pattern",
+        "guided-attention"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "original_stack": [],
+      "doc_path": "shared/comparisons/guided-attention.md",
+      "spec_path": null,
+      "example_paths": [],
+      "related_resource_ids": [],
+      "license": "analysis; see linked upstream licenses",
+      "verification": [
+        "inferred"
+      ],
+      "documents": [
+        "shared/comparisons/guided-attention.md"
       ]
     },
     {
@@ -34581,7 +36463,9 @@
         "panzoom.example.component-zoom-viewport",
         "fluid-slider-android.example.component-fluid-slider",
         "paper-onboarding.example.component-intro-pages",
-        "flutter-slidable.example.component-action-row"
+        "flutter-slidable.example.component-action-row",
+        "driver-js.example.component-guided-spotlight",
+        "rough-notation.example.component-inline-markup"
       ],
       "license": "analysis; see linked upstream licenses",
       "verification": [

@@ -1,0 +1,812 @@
+{
+  "files": [
+    {
+      "path": "apps/docs/astro.config.mjs",
+      "sha256": "a326ffcaf6cf11686934e7d71f9c1114ce41ee6cd4dcd526e8a7879b9d7c34a6"
+    },
+    {
+      "path": "apps/docs/src/components/ActionDrivenSample.tsx",
+      "sha256": "844d776c89af030c5ecfe874153c83bbf1f9f2db9538d549338863832d1bc17a"
+    },
+    {
+      "path": "apps/docs/src/components/Analytics/analytics.ts",
+      "sha256": "49f1ea8734782e868fdcbdf5b3d3588e16328fd810230282bf83d7f9b3cb748e"
+    },
+    {
+      "path": "apps/docs/src/components/ChecklistSample.tsx",
+      "sha256": "9a8c2ab0a18b8120f5251ad69d8c56e0e1f5d06a784e5c44701a80aa17e63a56"
+    },
+    {
+      "path": "apps/docs/src/components/CodeSample.tsx",
+      "sha256": "94dee6f331026ed7bec12f0b60714c19b58163868f932198cf2f23bdb3b379a8"
+    },
+    {
+      "path": "apps/docs/src/components/DocsHeader.tsx",
+      "sha256": "c6c666d20a04863228480cbb342065a1b0fdc2a828d31b3487b36660b63be91a"
+    },
+    {
+      "path": "apps/docs/src/components/ExampleButton.tsx",
+      "sha256": "7fce1bb1b8f6131aa57ccbc6d08232b234f0d7e28c1d5c37ef5a6e8c84b2768b"
+    },
+    {
+      "path": "apps/docs/src/components/FormHelp.tsx",
+      "sha256": "c2f594145a7c8725c1459fefbb9859dbbe7382135797ff48851a932b17965a3f"
+    },
+    {
+      "path": "apps/docs/src/components/HeadlessDemos.tsx",
+      "sha256": "91a8baec7f2dec70963cf037a7a306cebb2e8325d5e0a12e8de99f5cc2b5823f"
+    },
+    {
+      "path": "apps/docs/src/components/HintsSample.tsx",
+      "sha256": "c288ca78dc0437ca055fdb84326bef3e9a1f63dafb46dd25d3d8af442ab22840"
+    },
+    {
+      "path": "apps/docs/src/components/InteractiveSample.tsx",
+      "sha256": "9d70360c245b71123fecdf236329e820e5950b6b36dd293795b500cc7fede4da"
+    },
+    {
+      "path": "apps/docs/src/components/RecipeDemos.tsx",
+      "sha256": "98d61695f8898f0b7e5e52383c3b50b24f197bc538cf571c2d773a02ea3f44bf"
+    },
+    {
+      "path": "apps/docs/src/components/RecipeSample.tsx",
+      "sha256": "239232875811cc75104ef46e76af6820dd24694eec68b2b87fd9ea546c252468"
+    },
+    {
+      "path": "apps/docs/src/content/guides/action-driven-tours.mdx",
+      "sha256": "b630d1a767843ef5056d86baba7f86fdcc23d442b7ae8d5dc32990dac386de80"
+    },
+    {
+      "path": "apps/docs/src/content/guides/announce-a-feature.mdx",
+      "sha256": "07333e793599315f9adb7980f01fce90b579fc0aa3dd9e4ee607857b19790fb3"
+    },
+    {
+      "path": "apps/docs/src/content/guides/api.mdx",
+      "sha256": "c0271e3c337ac37427d39f8af6c13fa4124cf4d8030c211718ce0abcb8a910f3"
+    },
+    {
+      "path": "apps/docs/src/content/guides/basic-usage.mdx",
+      "sha256": "25b333ce02429594d0ff08fba312db281ab4ddc2732b78ce9409efc917f98ac9"
+    },
+    {
+      "path": "apps/docs/src/content/guides/build-your-own-tour-ui.mdx",
+      "sha256": "5f99f3dede6ff19227033cc243b3b4765b51fda23aa3efcaf59923fe3458e526"
+    },
+    {
+      "path": "apps/docs/src/content/guides/changelog.mdx",
+      "sha256": "636b8960d331d9ab1798be59790195dd01dcae383c3dde13dac9f14a8c1dfd6d"
+    },
+    {
+      "path": "apps/docs/src/content/guides/checklist-themes.mdx",
+      "sha256": "c0d02df8fe0347fa046f5fa2eac37cb6fb8e089bf91c54d19039aadea5602a5b"
+    },
+    {
+      "path": "apps/docs/src/content/guides/checklists.mdx",
+      "sha256": "be2d46907b1e17a77917b15bd7b9dfe8f1394ed2e125a128e43cdaf17a8c530b"
+    },
+    {
+      "path": "apps/docs/src/content/guides/configuration.mdx",
+      "sha256": "dfcaa8319de4478f6ef77f493c439f52150fdd5d4e70f8108d00bac7c29a969a"
+    },
+    {
+      "path": "apps/docs/src/content/guides/confirm-before-closing.mdx",
+      "sha256": "3a594e548347d66bc7b26c4f0429d25df4d957bd89d17320cff5f6c99d1f4e11"
+    },
+    {
+      "path": "apps/docs/src/content/guides/custom-buttons.mdx",
+      "sha256": "2abe6704e1ead74a6d74eb32e85f362ec82b335d7b436f2fd6ec5193a3355f62"
+    },
+    {
+      "path": "apps/docs/src/content/guides/first-run-onboarding.mdx",
+      "sha256": "67925526f5f606ab079e855216d7aa59ada431fb9fcb972c407097c191a27e51"
+    },
+    {
+      "path": "apps/docs/src/content/guides/getting-started-checklist.mdx",
+      "sha256": "d26a18198726a995b111e23e00316490baaff7e71a299e1e25d4df64bd6a758c"
+    },
+    {
+      "path": "apps/docs/src/content/guides/headless-tours.mdx",
+      "sha256": "1ad034d8a01801815fb76f07a0f80209fd9d8438d8c76c74c3d43e63f2a877e3"
+    },
+    {
+      "path": "apps/docs/src/content/guides/hints.mdx",
+      "sha256": "e3faa1bb8aceb54a895149d150eda881201af192d687f9d73ad77ef91c2cebe7"
+    },
+    {
+      "path": "apps/docs/src/content/guides/installation.mdx",
+      "sha256": "00897e407605d3b82b7f98fee0088c99dee47d2787630d642f16cc72d20c9961"
+    },
+    {
+      "path": "apps/docs/src/content/guides/interactive-tours.mdx",
+      "sha256": "dde26e68bdecfcd44e17a6bab62d55ae94bd182e1666ad1eca21ead2827279ba"
+    },
+    {
+      "path": "apps/docs/src/content/guides/match-your-brand.mdx",
+      "sha256": "1a1e4cd52cb683660b9fe860c8d0a33392ebc63d7c198741a8a5f5aec62c8787"
+    },
+    {
+      "path": "apps/docs/src/content/guides/migrating-from-0x.mdx",
+      "sha256": "47f0f0080d4ce86317fd26c26c36d28c764399300dd39b26db64ecf340e07693"
+    },
+    {
+      "path": "apps/docs/src/content/guides/multi-page-tours.mdx",
+      "sha256": "280d732eb76e0768bda4ce2dd840c1b1f6bde57afee9a187b9c0814efd7624df"
+    },
+    {
+      "path": "apps/docs/src/content/guides/popover.mdx",
+      "sha256": "538c0833f6e742e4b561dd031022f79c5c07b026d4ca827716a33cf4269c4afe"
+    },
+    {
+      "path": "apps/docs/src/content/guides/react-and-vue.mdx",
+      "sha256": "ae9efda9cd38d312d512b6f0dbcbe829af0bec5856785d77e80bc7750f145c8e"
+    },
+    {
+      "path": "apps/docs/src/content/guides/recipes.mdx",
+      "sha256": "435d60e9ebc032d15a88751ad9ab5fd55a7ab0b332d4e08cfebb2fdfd1ed734b"
+    },
+    {
+      "path": "apps/docs/src/content/guides/resume-a-tour.mdx",
+      "sha256": "53d40024807b5ca7e40cb913e040096d06757f33d60ed4f831a1e6632b76df49"
+    },
+    {
+      "path": "apps/docs/src/content/guides/right-click-and-double-click.mdx",
+      "sha256": "dd7a63655530ebb35f83a9f6ae922ff3c559b142fef5c8435c862abc3f93bc82"
+    },
+    {
+      "path": "apps/docs/src/content/guides/simple-highlight.mdx",
+      "sha256": "9f4020923e35a43946ee506e072510a4b0eca6dfa47baa453066c5f2e0cfe63f"
+    },
+    {
+      "path": "apps/docs/src/content/guides/start-from-a-help-menu.mdx",
+      "sha256": "10b3e6bc34c8e825ebb3aaf105ac9c6ec06209d94c5a7d5afb094d9e57c3b0a2"
+    },
+    {
+      "path": "apps/docs/src/content/guides/steps-inside-a-dialog.mdx",
+      "sha256": "9bff211fd36081ce732351b0ef9070cfc60ded94e5ce76b845d786e4bb887582"
+    },
+    {
+      "path": "apps/docs/src/content/guides/teach-a-form.mdx",
+      "sha256": "3ebca340407146308167ebf534909c729495b87aa78754f0605e63efd5baa0c5"
+    },
+    {
+      "path": "apps/docs/src/content/guides/theming.mdx",
+      "sha256": "051b1ee0d24c95353bf5929322cd00d86ae05164e233b69f5ad8e9e3727d2777"
+    },
+    {
+      "path": "apps/docs/src/content/guides/tour-basics.mdx",
+      "sha256": "92ae06bcb29c8ba4552bbdd6d54c6d1ba2818c0933f703c1dfa7f7b1c0e5f84a"
+    },
+    {
+      "path": "apps/docs/src/content/guides/track-tour-analytics.mdx",
+      "sha256": "3bdbffad5513fff5c57cc12ea1e9a614427ff1669d2f8059535fddef76e2ebd7"
+    },
+    {
+      "path": "apps/docs/src/content/guides/wait-for-a-save.mdx",
+      "sha256": "a4969517274bfb9e1f0d7942254c4996dc005ce72b2b2a90845e9a618a2d7744"
+    },
+    {
+      "path": "apps/docs/src/content/guides/walk-through-a-menu.mdx",
+      "sha256": "18f567bcc162bb5d4a3a1375530c2ac35d3e93eb5c968cae8797dbacb530bdbe"
+    },
+    {
+      "path": "apps/docs/src/content.config.ts",
+      "sha256": "c1cce00866d68a2320d62a5d18b90a860208922a445eb8577d0730eebbe0bebe"
+    },
+    {
+      "path": "apps/docs/src/env.d.ts",
+      "sha256": "c1e57812e0d065ff0e12922d1a085186bd0e14d1b6069029ce17f2a3139b7cb2"
+    },
+    {
+      "path": "apps/docs/src/examples/headless/assistant.css",
+      "sha256": "7db16d18bb6458c54abad7b03cada06634941ee9cdf613237db2b15ba9814178"
+    },
+    {
+      "path": "apps/docs/src/examples/headless/assistant.js",
+      "sha256": "3091dba2bc7d84aa90fdc25a1d45fac36ec2562bfd0c42b15fde58b00103064e"
+    },
+    {
+      "path": "apps/docs/src/examples/headless/inline.css",
+      "sha256": "65ebadd4ca518f44b65a9ae46f7c15283f4a15ac6ef7faec7b0d25a5aef60d7d"
+    },
+    {
+      "path": "apps/docs/src/examples/headless/inline.js",
+      "sha256": "7a3364b45a11018d2b2ae552f54048eeb28c951cc17f50147b08b9265089cdb1"
+    },
+    {
+      "path": "apps/docs/src/examples/headless/panel.css",
+      "sha256": "7cc8eb52a7783743d774039ff2288f309f26493b5a1f3a706a99d0b658420ebc"
+    },
+    {
+      "path": "apps/docs/src/examples/headless/panel.js",
+      "sha256": "d77d81e78a9cab7e164c6ed21a126b7209c004685a8d778f2070b244e06e4a62"
+    },
+    {
+      "path": "apps/docs/src/examples/headless/spotlight.css",
+      "sha256": "a5c1012b4122b0570fba3d8de56ad378ccef67fbc0aa7ac63afa797939478e4b"
+    },
+    {
+      "path": "apps/docs/src/examples/headless/spotlight.js",
+      "sha256": "05065699006c1971ce0e516a8bbbf0ca12742667563741592e1860cc1ad60af9"
+    },
+    {
+      "path": "apps/docs/src/lib/agent-markdown.ts",
+      "sha256": "b07d153c344e9e977723f28274e89c7ae02e80ca3fb88c319b0beaee9435f0d3"
+    },
+    {
+      "path": "apps/docs/src/lib/agent-skill.ts",
+      "sha256": "2ae731889e9e79d6caeb643bba7ee273d3ad862666133a3f2642eaf17ded519c"
+    },
+    {
+      "path": "apps/docs/src/lib/dummyElement.ts",
+      "sha256": "59e838a0008a9e46b87b3c4a449c5a82f7abb7e718c5e0bd36e9928d26a9fb8a"
+    },
+    {
+      "path": "apps/docs/src/lib/github.ts",
+      "sha256": "a74ec719e41ac8945cfe103e708c30fdff83980ad5f563610c233adceb8bc5d6"
+    },
+    {
+      "path": "apps/docs/src/lib/guide.ts",
+      "sha256": "25abe6eb51df313792c4ceab9e28d6f2e2186bf68607280c2f61576094496e80"
+    },
+    {
+      "path": "apps/docs/src/pages/.well-known/agent-skills/driver-js/SKILL.md.ts",
+      "sha256": "b30cece8d88a0a999a837d57010a30e77013c59b6b3f62be56e563a14747a676"
+    },
+    {
+      "path": "apps/docs/src/pages/.well-known/agent-skills/index.json.ts",
+      "sha256": "b8c473c9d6c8674f6443071df996f47909e1174e60eb784b7c84c1fc74f765e8"
+    },
+    {
+      "path": "apps/docs/src/pages/docs/[guideId].md.ts",
+      "sha256": "bddc3e63d1cd01ffb23eb7e596d821818dc80e85fdfce476c14a19b6cd0590a9"
+    },
+    {
+      "path": "apps/docs/src/pages/llms-full.txt.ts",
+      "sha256": "e4a69d707f8d89f038ebf7719fc39452769609abf37510fe4a3bbb488960c263"
+    },
+    {
+      "path": "apps/docs/src/pages/llms.txt.ts",
+      "sha256": "9f528fc650097ca4ba9ba2a3c6162867fcda849e643663359b837d9dc385f09c"
+    },
+    {
+      "path": "apps/docs/src/styles/checklist-themes/brutalist.css",
+      "sha256": "188ac8fc24fe325c26cd8b851aa91c791e8449dbf32e8337db58223a646ce43e"
+    },
+    {
+      "path": "apps/docs/src/styles/checklist-themes/cards.css",
+      "sha256": "69d7428311b61a44ecd555f73cdabd1dd86c39f9f4e6a5c26bcd40a5ef4a1690"
+    },
+    {
+      "path": "apps/docs/src/styles/checklist-themes/celebration.css",
+      "sha256": "c11a1364c3641ec52f970483549c27519d7c76547a1c28c2fe09d6898166faf6"
+    },
+    {
+      "path": "apps/docs/src/styles/checklist-themes/compact.css",
+      "sha256": "3a9c92a5208f74a8663f4bc97af74d440e1eed986e5550486d13833e903424e1"
+    },
+    {
+      "path": "apps/docs/src/styles/checklist-themes/gradient.css",
+      "sha256": "b6370eb6bf858937e1a7743216f2e282a3dd975d390e519ef30fe9cd88f5b9fb"
+    },
+    {
+      "path": "apps/docs/src/styles/checklist-themes/media.css",
+      "sha256": "c01e47d181d96da3971f042819dddbda843c0542686cf5a36da0457e607ccf1f"
+    },
+    {
+      "path": "apps/docs/src/styles/checklist-themes/midnight.css",
+      "sha256": "22f990c890bd42976a2a646873ee7d5df959d417585e244c02e9638d8f770bd1"
+    },
+    {
+      "path": "apps/docs/src/styles/checklist-themes/numbered.css",
+      "sha256": "3c2cf27dfe2ad5235468be8d6e2130b2ddd19164231918773182c5840cdf4fae"
+    },
+    {
+      "path": "apps/docs/src/styles/checklist-themes/ring.css",
+      "sha256": "f4587b70f47963f1c3706b28113a91bc62be2ab06934cd04fa049925c02100bb"
+    },
+    {
+      "path": "apps/docs/src/styles/tailwind.css",
+      "sha256": "68a673d67a525925524120e8e09f283233e396a8093f294a11ec7d2d16378369"
+    },
+    {
+      "path": "apps/playground/astro.config.mjs",
+      "sha256": "1c6f7d35960ef5ce51ad9a8747924632bdef5f45e051540a2ddb10f1aa859bf1"
+    },
+    {
+      "path": "apps/playground/e2e/action-driven.spec.ts",
+      "sha256": "7c83904a33edb433c6edfc0558b596de7f16494f77d9765d7f8baffb034364d6"
+    },
+    {
+      "path": "apps/playground/e2e/advance-on-timing.spec.ts",
+      "sha256": "7c9090cf15002892bfe56559fd7761d3790fb47e1288c99d590054553497da98"
+    },
+    {
+      "path": "apps/playground/e2e/advance-on.spec.ts",
+      "sha256": "461342a90b7079151e12aeea29441b8408d3d02b4f23a5d1051d18cff2eb15db"
+    },
+    {
+      "path": "apps/playground/e2e/allowed-elements.spec.ts",
+      "sha256": "00c157d1f00b242d4e73e76392ba1150b0b3caa5c86ebbfdda6d517d8fbb7bb5"
+    },
+    {
+      "path": "apps/playground/e2e/animation.spec.ts",
+      "sha256": "0973a7a0093b353e6f7c5a5c4f4108a86d87c9bd51d97934c631316ca2e126a9"
+    },
+    {
+      "path": "apps/playground/e2e/app-events.spec.ts",
+      "sha256": "9326434fa2bf88bfbdbda9ac3eef57f5bdad65d11f325e85bc5653147dabbd7d"
+    },
+    {
+      "path": "apps/playground/e2e/checklist.spec.ts",
+      "sha256": "85cc7f4ab344985b98dbba92597b58999983b67e4b61821dac8123f2d455a13a"
+    },
+    {
+      "path": "apps/playground/e2e/dialog.spec.ts",
+      "sha256": "066a34001d386640b68a7a3a8c87afe8f42b06dc7a71e58affdb4d08980e8526"
+    },
+    {
+      "path": "apps/playground/e2e/disable-interaction.spec.ts",
+      "sha256": "dad78faeaf8243de29e45d0d76edf933f6a69471f82469c2ff117c1cc36de6bc"
+    },
+    {
+      "path": "apps/playground/e2e/focus.spec.ts",
+      "sha256": "c7f0ada17a39883a38f15cb633ebfb18c0d519873e8d5f2966066792f2bae15a"
+    },
+    {
+      "path": "apps/playground/e2e/harness.ts",
+      "sha256": "45cd1b74346890889bff647fb1dd81de2fdccfbe2be7e171c415ed46b945025a"
+    },
+    {
+      "path": "apps/playground/e2e/headless.spec.ts",
+      "sha256": "8a33b55974c8e92b3693d843e6376e8d21c7d7a669a4e8d97abc7c030e4392db"
+    },
+    {
+      "path": "apps/playground/e2e/highlight.spec.ts",
+      "sha256": "aee11adc61dbfe2ab13ff0558dd32fed00b7671bd7056e3242f89923af164fd3"
+    },
+    {
+      "path": "apps/playground/e2e/hints.spec.ts",
+      "sha256": "4876f1df419bf012508a771f93631d9a8add857ef95269397f070451d8418694"
+    },
+    {
+      "path": "apps/playground/e2e/instruction.spec.ts",
+      "sha256": "01d3457bb23bd462c6bf7e1d4cacf9dae14d40863524a1e0b7a3272ef3a8f508"
+    },
+    {
+      "path": "apps/playground/e2e/keyboard.spec.ts",
+      "sha256": "02e99fc34e01d8f247d51b6f50935f7d2fddc132cb3efa6bebb4e13a79bf4494"
+    },
+    {
+      "path": "apps/playground/e2e/lifecycle.spec.ts",
+      "sha256": "bdc5447574dc72564cbd122631b1d77ae91e12bd61cf9b5a07c2ac741cf3a6e6"
+    },
+    {
+      "path": "apps/playground/e2e/missing-elements.spec.ts",
+      "sha256": "5247a69be29417ffca5a5468d194f0eb2c5ebef668bc3a0512184483b671cfb7"
+    },
+    {
+      "path": "apps/playground/e2e/on-interaction.spec.ts",
+      "sha256": "89651b3dc4ab229a1b046f2930ccca76bce81ec2d4ce41f9987a5eb6ec5d790e"
+    },
+    {
+      "path": "apps/playground/e2e/overlay-clicks.spec.ts",
+      "sha256": "e94442a5773e815f7f484db27439148f0efc75d3e67be03ba89a90d7a4030b19"
+    },
+    {
+      "path": "apps/playground/e2e/overlay.spec.ts",
+      "sha256": "511db37512431818bec9dffdc5f9bb763e4f4827da159d55ab5815a6139a9555"
+    },
+    {
+      "path": "apps/playground/e2e/pointer-gate.spec.ts",
+      "sha256": "5b55c917edd7ef2cbc1cde00d22ec86188217c44c5f1a07c534eb3e887798ca6"
+    },
+    {
+      "path": "apps/playground/e2e/popover-position.spec.ts",
+      "sha256": "a432d3684a3f336da09a50638535e04b338be04cd6eb3109055ee3de30b9e149"
+    },
+    {
+      "path": "apps/playground/e2e/scroll.spec.ts",
+      "sha256": "86bcf842a05189cbc66d2da36ec2ed9850f2c4950be05f381f2de12d612f511a"
+    },
+    {
+      "path": "apps/playground/e2e/tour.spec.ts",
+      "sha256": "0f26dfbe6155a743597812103734b1d000c7d8444da4d34af1b0c5a7dac361f2"
+    },
+    {
+      "path": "apps/playground/e2e/update-popover.spec.ts",
+      "sha256": "e016078a1aba5eaf9167fff97ef716f10203296ec31a2846fe0d46b952b630f6"
+    },
+    {
+      "path": "apps/playground/playwright.config.ts",
+      "sha256": "17607cf07a285dd474ff9faf55a94e978dca095d142e8ae4049c1a004c8fc7ee"
+    },
+    {
+      "path": "apps/playground/src/env.d.ts",
+      "sha256": "24058823c997fc40809f66858d4eca394b363db9069b80b543d92d4afaa013e2"
+    },
+    {
+      "path": "apps/playground/src/examples/action-driven.ts",
+      "sha256": "f8f19ddf4a255be61ad67b7843dd75606b630996a768e86fa35f560788b51c39"
+    },
+    {
+      "path": "apps/playground/src/examples/advance-wait.ts",
+      "sha256": "06bf067bb98e30561cd81647772d9f95e5ec094097f7c05f214a860ba711bdd0"
+    },
+    {
+      "path": "apps/playground/src/examples/api.ts",
+      "sha256": "976343a82a67d2751fd83f3cf1b918e8d871b5868ade1da1a136ecb29a62c3cc"
+    },
+    {
+      "path": "apps/playground/src/examples/arrow.ts",
+      "sha256": "9667151b6bdfa1e05b28718828ef898ae4f37ed7d8667a96baa82cb3c04a7d1a"
+    },
+    {
+      "path": "apps/playground/src/examples/checklist.ts",
+      "sha256": "a151041c9823595c256ec15f5c89bcbe5442fdfb00d0ae8f7281b628f49f6ca1"
+    },
+    {
+      "path": "apps/playground/src/examples/destroy-reason.ts",
+      "sha256": "2e5fc12b9631408e7779f8f02109539ab4379fff6e556c458cbda91983a5def6"
+    },
+    {
+      "path": "apps/playground/src/examples/duration.ts",
+      "sha256": "4cdc4bdb89701482ecb420926aa70cb5bf7a5fa0f5e5116dffc57aee75c997d4"
+    },
+    {
+      "path": "apps/playground/src/examples/highlight.ts",
+      "sha256": "98377340475593f111e583a3fbf04fb860f7e891f75194bc3bdc6505aefe4eb3"
+    },
+    {
+      "path": "apps/playground/src/examples/hints.ts",
+      "sha256": "76cf0492f3db41eccaee638780b241e51c2c3a9f8dc3d856236b80a6d50b080c"
+    },
+    {
+      "path": "apps/playground/src/examples/index.ts",
+      "sha256": "c5b8536070c784af5b279e2a67e1a78f08a2dd893ee6c2d6522310e0e9930aa7"
+    },
+    {
+      "path": "apps/playground/src/examples/instances.ts",
+      "sha256": "75bf9de44467d65b29461884603ea5b23bf8bdd249b84f442479ddac7444eb74"
+    },
+    {
+      "path": "apps/playground/src/examples/popover.ts",
+      "sha256": "c4a3dcfecb03c22e95eecd5ededc33575fd7689471cbe59002dded6816022ac8"
+    },
+    {
+      "path": "apps/playground/src/examples/scroll.ts",
+      "sha256": "ac04ba4c8938bb7ef811bfeb6018d70e98da5aa9c4a6e7742035263ba83f1b25"
+    },
+    {
+      "path": "apps/playground/src/examples/shared.ts",
+      "sha256": "9b1b8c1b3e5a78899c3fe211e7de765c6a096ef30ae7776b7bc470210014bb2e"
+    },
+    {
+      "path": "apps/playground/src/examples/skip-missing.ts",
+      "sha256": "81d2b181d700cd91137a07eb3d7250badc76ca52878013328cd47f88027aa501"
+    },
+    {
+      "path": "apps/playground/src/examples/tour.ts",
+      "sha256": "aecf7f6d8c7fa6d23d5a4bf2a442de5d9abadd8985c2488ce52ad81626b593e7"
+    },
+    {
+      "path": "apps/playground/src/examples/types.ts",
+      "sha256": "96b7ad9f0973de9e352570caed5bbee1fbeee38a6420c09806cc2c2375cc3961"
+    },
+    {
+      "path": "apps/playground/src/styles/global.css",
+      "sha256": "8b14e356ba2853d21fb41124a56249a195f1d2cd4744b22e8fb5f983b8f5c1bc"
+    },
+    {
+      "path": "packages/driver/readme.md",
+      "sha256": "3067c1eb465c5764bbd616c32d3228014c3fb50210eb7c627ef84b0408ba9168"
+    },
+    {
+      "path": "packages/driver/scripts/changelog-notes.mjs",
+      "sha256": "e1d7c44525b2f75df9adfc6afd192a3e103ca010168609e0d25a22e8ce1723bf"
+    },
+    {
+      "path": "packages/driver/scripts/changelog-release.mjs",
+      "sha256": "6c19f91a4a7894051a2bf57032970d51e3b86f8ab04a68a8cbdd0bf04c1d3337"
+    },
+    {
+      "path": "packages/driver/scripts/postbuild.mjs",
+      "sha256": "4c13db90f5890f7f047293eabd78173d401e7496c2b3dd003af874b4bac9c678"
+    },
+    {
+      "path": "packages/driver/src/checklist.ts",
+      "sha256": "69adf02e20c43477c17cd94960fea93c2526457cc2ca2ffa59089b7a27ce4966"
+    },
+    {
+      "path": "packages/driver/src/core/click.ts",
+      "sha256": "d415055ec5af1dcec3344239ad83c22b88f726378f8bf35be4907899767a0295"
+    },
+    {
+      "path": "packages/driver/src/core/context.ts",
+      "sha256": "4bc72ace0d4d63022d25cc7985c8740761773ecffec4731433ab4876df776939"
+    },
+    {
+      "path": "packages/driver/src/core/engine.ts",
+      "sha256": "9b5b440d1828f73dd15fd9e49fc1ffb0ff556140145166041363e4af78cf37e6"
+    },
+    {
+      "path": "packages/driver/src/core/options.ts",
+      "sha256": "2efa5b021d8566510c565f9595b3292333f874e9a53dcc919bc7f8dfb30eba01"
+    },
+    {
+      "path": "packages/driver/src/core/renderer.ts",
+      "sha256": "192b5687b81b96985fbe9ab2333aa8762b72175930f1581c425f673de4852e87"
+    },
+    {
+      "path": "packages/driver/src/core/utils.ts",
+      "sha256": "7fa5a97df330329b9ef69c8a8b555bf29c488a285b59303088f131e9d5506cbd"
+    },
+    {
+      "path": "packages/driver/src/css.d.ts",
+      "sha256": "63a8b1c44b0ea5e15bf07698190d48422f6703d558331ae673ca5e16b003bde4"
+    },
+    {
+      "path": "packages/driver/src/driver.ts",
+      "sha256": "826a2608c99b7ef3060c28a4fbf0481c7c754b4972b709511ad840f98724fa79"
+    },
+    {
+      "path": "packages/driver/src/headless.ts",
+      "sha256": "cbfdf942aead94e83257d2a0f75c9f333d167ef1c2418c5132cbd353583508c6"
+    },
+    {
+      "path": "packages/driver/src/hints.ts",
+      "sha256": "717efa6ac1a5e1503731fe93cc7a9c656fc7c4da0d481933df8cb964226599e5"
+    },
+    {
+      "path": "packages/driver/src/interaction/events.ts",
+      "sha256": "fbee76f08bad1cf6df7c3b998cbee37e3be01813f11ee92683bc022d8f8ad019"
+    },
+    {
+      "path": "packages/driver/src/interaction/gate.ts",
+      "sha256": "15ac8273b05d00bdd7ab94a7401049d3b495a4d13e94c8c115e73072316c606e"
+    },
+    {
+      "path": "packages/driver/src/interaction/gesture.ts",
+      "sha256": "6c62825664915f38338d59a8294eaed77b99e0effddc9241896131a1542580d5"
+    },
+    {
+      "path": "packages/driver/src/interaction/keys.ts",
+      "sha256": "b1626f02e3e969d4f33eec882022e29fd844b4e85bab69f5d65d53f22587b7df"
+    },
+    {
+      "path": "packages/driver/src/interaction/region.ts",
+      "sha256": "0dc071c6193e2ba13cf371e6ac63c342bc4f6b55c0d40238c74b04ea757b6db0"
+    },
+    {
+      "path": "packages/driver/src/interaction/trust.ts",
+      "sha256": "217509c4da5e6dca20b33794f4108703f030802d6935726d754bb10fc9b7c0a1"
+    },
+    {
+      "path": "packages/driver/src/overlay/overlay.ts",
+      "sha256": "40890e2e288891c9c5ab92614298d51c7d6c5b90dec89fba189927b061175be8"
+    },
+    {
+      "path": "packages/driver/src/overlay/stage.ts",
+      "sha256": "e06e478ef8f3091f5d3de1030ed12501dae2f766de862e507fbcb5caaaf82370"
+    },
+    {
+      "path": "packages/driver/src/popover/live-region.ts",
+      "sha256": "c8af704d936446bd60a658f1852ccb7d6d0efe3d524664eea31096c5c1053684"
+    },
+    {
+      "path": "packages/driver/src/popover/popover.ts",
+      "sha256": "a9853e6360d2d734f59a08395cf27fafe9c0aaf448e57970fa404d2f89f5a3fe"
+    },
+    {
+      "path": "packages/driver/src/popover/position.ts",
+      "sha256": "3e9f646e4a0920beca8963872e4130719513c1a77ed1116b54b9d50d651e280c"
+    },
+    {
+      "path": "packages/driver/src/renderer/controls.ts",
+      "sha256": "abb60be55e0d59b063804e9cf06817fcf2026fd45b365639e5a51155c587ceec"
+    },
+    {
+      "path": "packages/driver/src/renderer/dom.ts",
+      "sha256": "f55ab9b30c1dc254376849d72037e3dda248bee617020dae4791a55e8d325910"
+    },
+    {
+      "path": "packages/driver/src/renderer/headless.ts",
+      "sha256": "1ca0ef96f4d4526ca68bcfff2abaa6df3146ea2b1425c6b02b69595fe36cc0de"
+    },
+    {
+      "path": "packages/driver/src/styles/checklist.css",
+      "sha256": "18094d0eb1283a91b5a2607e8e74b0ebf70f903df75ac5b32401c0a6423a28bf"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "sha256": "e8cc6ed8f6e358533ae540c071867b8586505c6087d6996e12c7427cb548be6a"
+    },
+    {
+      "path": "packages/driver/src/styles/hints.css",
+      "sha256": "0f6c9849583dd8f75c9c6991326a4612c6454edd878341a6a3cf30dfe97b8145"
+    },
+    {
+      "path": "packages/driver/src/styles/popover.css",
+      "sha256": "0c47ce3c0700fa7955d2f46704c6befe43de4ca1e4b19a06609ea783a8f71871"
+    },
+    {
+      "path": "packages/driver/src/tour/advance.ts",
+      "sha256": "74c5f59612bd5c8684ef972bd2c9c002e02f8b0e153f5972b4319ccebcc86091"
+    },
+    {
+      "path": "packages/driver/src/tour/allowed.ts",
+      "sha256": "0b20badb1113b059ac119b8a3ec58beca4b0bf9f5a7e8a4df30945bc097b560a"
+    },
+    {
+      "path": "packages/driver/src/tour/completion.ts",
+      "sha256": "876b97ef16d7dd800002ce1d2837860d2b78387dde2bd81407fec93729c14408"
+    },
+    {
+      "path": "packages/driver/src/tour/highlight.ts",
+      "sha256": "1de73f2c7f6419b402de95289034019f91ad615e9e5e12254e4e7337bcef03dd"
+    },
+    {
+      "path": "packages/driver/src/tour/lifecycle.ts",
+      "sha256": "ab025991fe1b0c6685d68c14e17f2bb73024647d9dc9e9530a8a99994bf3fd14"
+    },
+    {
+      "path": "packages/driver/src/tour/nudge.ts",
+      "sha256": "34e290f9cfd3e87f0a2882fd57d39f9e3a55a7f9953d846661c052eba4d67a82"
+    },
+    {
+      "path": "packages/driver/src/tour/removal.ts",
+      "sha256": "5a960a47b1636cd1110438bf1a51877b90b225a688d64ca7d4adaca6c407d6ed"
+    },
+    {
+      "path": "packages/driver/src/tour/step.ts",
+      "sha256": "69503a7c79f4d2e4883823785430008035d5e0a941a3056f9ac35a0163eaaca8"
+    },
+    {
+      "path": "packages/driver/src/tour/transfer.ts",
+      "sha256": "f73292a4a94429f7335269d5146dbeba76170284ca69be2743b013dd1469dccf"
+    },
+    {
+      "path": "packages/driver/src/tour/wait.ts",
+      "sha256": "34c8d4d74c4be8d3ddbbe1c0787d79c85fd028089ecca3441a583e31c437d7ea"
+    },
+    {
+      "path": "packages/driver/src/types.ts",
+      "sha256": "d8e5b99936cd16ae8754bc55d9195f36597e1bc66bad19f360bdb45961f130c2"
+    },
+    {
+      "path": "packages/driver/tests/checklist/checklist.test.ts",
+      "sha256": "4aa2ced06f4e4686cab8ddaa85c5d6ab8bc5bb28954e6eb11ae912e06cb64ffc"
+    },
+    {
+      "path": "packages/driver/tests/core/config.test.ts",
+      "sha256": "cf0d33d0fac66cd1eef2d5bddb122b43fcdfecfb7a72efa6ba7206491fb90f23"
+    },
+    {
+      "path": "packages/driver/tests/core/fixtures/usage-1.10.ts",
+      "sha256": "e83975147dba12ef3f1da3c077f63b43c280e185e013f68f707e04ba60ebb73f"
+    },
+    {
+      "path": "packages/driver/tests/core/fixtures/usage-1.11.ts",
+      "sha256": "6af3616d8a62e71a8ef107e109734d5aecb49a46250fe7f77499d1570456f28a"
+    },
+    {
+      "path": "packages/driver/tests/core/fixtures/usage-1.13.ts",
+      "sha256": "c800254429e57f55fd0a971c46f2e9b167039bcf2e094440e4415f1cdd7ceb77"
+    },
+    {
+      "path": "packages/driver/tests/core/public-surface.test.ts",
+      "sha256": "43db78b46bb578d4d923c1999eee09148e585e309f6e4d4b9908b56d178b3dc1"
+    },
+    {
+      "path": "packages/driver/tests/core/ssr.test.ts",
+      "sha256": "a0162a15cc5dc587f63ca7cdc2f4ae3a0e34c15034df7421dde58e4dbde17011"
+    },
+    {
+      "path": "packages/driver/tests/core/visible-rect.test.ts",
+      "sha256": "9448f8423336f00070aaecca38fd0df676bc0bf3209a3d805b61e5e0d8d6271c"
+    },
+    {
+      "path": "packages/driver/tests/headless/headless.test.ts",
+      "sha256": "da2a397fb02dfed03ade73491996ea32862518810c56d08e9765b586914c1ef4"
+    },
+    {
+      "path": "packages/driver/tests/hints/hints.test.ts",
+      "sha256": "bddbad2a66651974824fbd48e7004ad8e9f8a972509b12cf0518899bc2f6b41d"
+    },
+    {
+      "path": "packages/driver/tests/popover/custom-buttons.test.ts",
+      "sha256": "5ec09fc8b892125340a1fe2dfd3f1abb7f6bcdb6da90b27646ec2959f23b91a6"
+    },
+    {
+      "path": "packages/driver/tests/popover/popover.test.ts",
+      "sha256": "c1e2239817d0ad8ea5047254ce40eaa1ae30651d6b1f3ce1a6ef8f31b39e1287"
+    },
+    {
+      "path": "packages/driver/tests/tour/action-steps.test.ts",
+      "sha256": "4f0f9cb4b3e68c219ef4e18c248215870daef755dfcab22e1e3655f9a555f5a0"
+    },
+    {
+      "path": "packages/driver/tests/tour/allowed-elements.test.ts",
+      "sha256": "5cfce3f7f2fcdb6859628178bcc2c2d7e98b7c30b2dfe6e537f4daae934f0f65"
+    },
+    {
+      "path": "packages/driver/tests/tour/destroy-reason.test.ts",
+      "sha256": "8d5eafe742c73495d7edfa54c72ceef66a3d764c03bd3f6faaf2ac6a65a10958"
+    },
+    {
+      "path": "packages/driver/tests/tour/element-missing.test.ts",
+      "sha256": "d73016c671796aad0df41c69dbb3ee9446fcacfbeb37667754239f095a5cde62"
+    },
+    {
+      "path": "packages/driver/tests/tour/focus.test.ts",
+      "sha256": "1e32d4bdbe41c5696cb45f7da71dd181f49caadcfd6cfdd5795de5fd9827bad0"
+    },
+    {
+      "path": "packages/driver/tests/tour/highlight.test.ts",
+      "sha256": "b924f170ed4714c17c18e8b1d1e09d9a1640f10e552bcc07ba8466fb849e878a"
+    },
+    {
+      "path": "packages/driver/tests/tour/hooks.test.ts",
+      "sha256": "e34284069364e2122e14326fd534f5971b202435e1d85c1699dc130f1500de41"
+    },
+    {
+      "path": "packages/driver/tests/tour/instruction.test.ts",
+      "sha256": "d0d82718a652e8ecbed957101ae0cf67949f8c50ad25d08df2a05a2d8c151864"
+    },
+    {
+      "path": "packages/driver/tests/tour/lifecycle-matrix.test.ts",
+      "sha256": "699dbb182dba0a6f0c989016990c06b7e711d8cf419bd7899d6350865231198d"
+    },
+    {
+      "path": "packages/driver/tests/tour/lifecycle.test.ts",
+      "sha256": "36416e11de59341af08852e2621f4bfad7ad076d994a4f4b457d17b2cdf3fa8c"
+    },
+    {
+      "path": "packages/driver/tests/tour/navigation.test.ts",
+      "sha256": "9e6b303c48aee768ae7141f7b13d13fcd8094868a30de942b431d83506d74c3d"
+    },
+    {
+      "path": "packages/driver/tests/tour/nudge.test.ts",
+      "sha256": "752079a2e1a347e041c6cac418b8cce3773e9595744d76988dca1ba5d866d1f1"
+    },
+    {
+      "path": "packages/driver/tests/tour/page-interaction.test.ts",
+      "sha256": "add9e3dc93b0b0eb9f91a06f47fc9093f314a6b7d2c592fef2332da2134fbcfb"
+    },
+    {
+      "path": "packages/driver/tests/tour/precedence.test.ts",
+      "sha256": "d4f474aacfff34d58b02a4baa401350c44d8d804c2a7caf2ccbacd3d3d3af6b9"
+    },
+    {
+      "path": "packages/driver/tests/tour/scroll-into-view.test.ts",
+      "sha256": "f32e8b192403c095ef7b67bbcdcf4f79902bf53c8dffa66f7a4630f3ad185eb8"
+    },
+    {
+      "path": "packages/driver/tests/tour/skip-missing.test.ts",
+      "sha256": "50d856d3752f30f0a7a49c22b1886fa679fa05790f7217045f44278d4b38593c"
+    },
+    {
+      "path": "packages/driver/tests/tour/update-popover.test.ts",
+      "sha256": "c787a4dcccc71d42d39cb0ee98bd0b82815040efe166c61e4446482951396b87"
+    },
+    {
+      "path": "packages/driver/tests/tour/wait-for-element.test.ts",
+      "sha256": "6b8a5b0b4429d0090f94653a6e6119e2e54daba5b80b5d478406ee97d0a8e6ae"
+    },
+    {
+      "path": "packages/driver/tests/utils.ts",
+      "sha256": "5260f009738209043e00ed90ed1510f01c59f51b728a462185032e959c319b11"
+    },
+    {
+      "path": "packages/driver/tsdown.config.ts",
+      "sha256": "60eea5248092e62c1ef2bb3a3014530012c9f449efa32926432dd454b046d8fc"
+    },
+    {
+      "path": "packages/driver/vitest.config.ts",
+      "sha256": "99a828db136f4ba8ad14fd8b00b1331f6c434a0c33f9109013670acff13b25a0"
+    },
+    {
+      "path": "readme.md",
+      "sha256": "3067c1eb465c5764bbd616c32d3228014c3fb50210eb7c627ef84b0408ba9168"
+    }
+  ]
+}

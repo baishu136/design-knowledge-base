@@ -1438,5 +1438,142 @@
       "verified_blobs": 115,
       "archive_sha256": null
     }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "driver-js",
+    "name": "Driver.js",
+    "description": "在现有页面上移动聚焦区域，并用提示卡说明下一步。重点是目标几何、提示时机和受阻反馈。",
+    "repository": "https://github.com/nilbuild/driver.js",
+    "branch": "master",
+    "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+    "version": "1.14.0",
+    "analysis_date": "2026-12-29",
+    "platforms": [
+      "Web"
+    ],
+    "stack": [
+      "TypeScript",
+      "SVG",
+      "CSS",
+      "DOM",
+      "requestAnimationFrame"
+    ],
+    "source_directories": {
+      "ui": [
+        "packages/driver/src/popover",
+        "packages/driver/src/renderer"
+      ],
+      "motion": [
+        "packages/driver/src/overlay",
+        "packages/driver/src/tour"
+      ],
+      "theme": [
+        "packages/driver/src/styles",
+        "packages/driver/src/core/context.ts"
+      ]
+    },
+    "source_snapshot": "source-repositories/driver.js",
+    "license": "MIT",
+    "coverage": {
+      "status": "core-system-and-selected-high-value-resources",
+      "scanned_text_files": 202,
+      "discovery_hits": 425,
+      "components": 1,
+      "animations": 2,
+      "original_app_runtime": false
+    },
+    "design_features": "在现有页面上移动聚焦区域，并用提示卡说明下一步。重点是目标几何、提示时机和受阻反馈。",
+    "verification": [
+      "source-verified"
+    ],
+    "runtime_verified": false,
+    "not_portable": [
+      "业务状态容器、私有模块路径与平台导航不能整体复制",
+      "第三方组件的未追溯默认动效不能当作项目 Token"
+    ],
+    "backlog": "BACKLOG.md",
+    "version_source": "packages/driver/package.json",
+    "priority_modules": [
+      "packages/driver/src/popover",
+      "packages/driver/src/renderer"
+    ],
+    "motion_review": {
+      "date": "2026-12-29",
+      "branch": "master",
+      "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "commit_date": "2026-11-14T15:25:18Z",
+      "baseline": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "source_snapshot": null,
+      "verified_blobs": 307,
+      "archive_sha256": null
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "rough-notation",
+    "name": "Rough Notation",
+    "description": "用手绘笔迹强调网页中的内容。按真实文本行宽和笔画长度分配时间，支持多目标顺序标注。",
+    "repository": "https://github.com/rough-stuff/rough-notation",
+    "branch": "master",
+    "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+    "version": "0.5.1",
+    "analysis_date": "2026-12-29",
+    "platforms": [
+      "Web"
+    ],
+    "stack": [
+      "TypeScript",
+      "SVG",
+      "Rough.js",
+      "CSS Animations"
+    ],
+    "source_directories": {
+      "ui": [
+        "src/rough-notation.ts"
+      ],
+      "motion": [
+        "src/render.ts",
+        "src/keyframes.ts"
+      ],
+      "theme": [
+        "src/model.ts",
+        "src/render.ts"
+      ]
+    },
+    "source_snapshot": "source-repositories/rough-notation",
+    "license": "MIT",
+    "coverage": {
+      "status": "core-system-and-selected-high-value-resources",
+      "scanned_text_files": 6,
+      "discovery_hits": 62,
+      "components": 1,
+      "animations": 3,
+      "original_app_runtime": false
+    },
+    "design_features": "用手绘笔迹强调网页中的内容。按真实文本行宽和笔画长度分配时间，支持多目标顺序标注。",
+    "verification": [
+      "source-verified"
+    ],
+    "runtime_verified": false,
+    "not_portable": [
+      "业务状态容器、私有模块路径与平台导航不能整体复制",
+      "第三方组件的未追溯默认动效不能当作项目 Token"
+    ],
+    "backlog": "BACKLOG.md",
+    "version_source": "package.json",
+    "priority_modules": [
+      "src/rough-notation.ts"
+    ],
+    "motion_review": {
+      "date": "2026-12-29",
+      "branch": "master",
+      "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "commit_date": "2020-10-29T18:30:31-07:00",
+      "baseline": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "source_snapshot": null,
+      "verified_blobs": 14,
+      "archive_sha256": null
+    }
   }
 ]

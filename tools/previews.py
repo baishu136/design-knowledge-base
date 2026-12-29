@@ -16,6 +16,8 @@ if len(set(CODES.values())) != len(CODES) or any(not re.fullmatch(r'[1-9]\d{3}',
 
 # Only reuse a component when the animation can be triggered there.
 SHARED = {
+    'driver-js':dict.fromkeys(['stage-transfer','blocked-nudge'],'guided-spotlight'),
+    'rough-notation':dict.fromkeys(['return-stroke','line-highlight','group-sequence'],'inline-markup'),
     'flutter-slidable':dict.fromkeys(['behind-reveal','stretch-reveal','scroll-reveal','drawer-reveal'],'action-row'),
     'fluid-slider-android':dict.fromkeys(['bubble-lift','metaball-bridge'],'fluid-slider'),
     'paper-onboarding':dict.fromkeys(['point-flood','page-focus','content-exchange'],'intro-pages'),
@@ -180,6 +182,13 @@ CONTROL_CATEGORIES = [
 ]
 
 CATEGORY_MAP = {
+    'driver-js.component.guided-spotlight':'提示与通知',
+    'driver-js.animation.stage-transfer':'提示与通知',
+    'driver-js.animation.blocked-nudge':'提示与通知',
+    'rough-notation.component.inline-markup':'文本与视觉',
+    'rough-notation.animation.return-stroke':'文本与视觉',
+    'rough-notation.animation.line-highlight':'文本与视觉',
+    'rough-notation.animation.group-sequence':'文本与视觉',
     'flutter-slidable.component.action-row':'列表与滚动',
     'flutter-slidable.animation.behind-reveal':'列表与滚动',
     'flutter-slidable.animation.stretch-reveal':'列表与滚动',
@@ -496,6 +505,11 @@ def summarize_timing(spec, kind):
 
 
 HINTS = {
+    'stage-transfer':'点下一步，观察洞口向右移动、提示卡半程切换。',
+    'blocked-nudge':'点受阻提示，观察衰减轻摇。开启减少动态时改为闪边。',
+    'return-stroke':'点回笔，观察起笔方向。点反向可切换。',
+    'line-highlight':'点高亮，观察不同长度的两行文字如何分配时间。',
+    'group-sequence':'点接力，先画标题下划线，再标注正文。',
     'behind-reveal':'选固定后点半程，后层位置保持不变。',
     'stretch-reveal':'选伸展后点半程，三项同步分配露出宽度。',
     'scroll-reveal':'选整组后点半程，按钮等宽且同步平移。',

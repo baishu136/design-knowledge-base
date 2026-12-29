@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "status": "passed",
   "checks": {
-    "json_files_parsed": 540,
-    "indexed_resources": 783,
+    "json_files_parsed": 563,
+    "indexed_resources": 831,
     "shouzhuo_skill_files": 35,
     "auto-animate_reviewed_animations": 3,
     "auto-animate_text_snapshot_files_checked": 168,
@@ -13,6 +13,8 @@
     "cherry-studio-app_text_snapshot_files_checked": 3703,
     "cyime_reviewed_animations": 9,
     "cyime_text_snapshot_files_checked": 2808,
+    "driver-js_reviewed_animations": 2,
+    "driver-js_text_snapshot_files_checked": 202,
     "droiddeck_reviewed_animations": 14,
     "droiddeck_text_snapshot_files_checked": 2112,
     "embla-carousel_reviewed_animations": 2,
@@ -33,6 +35,8 @@
     "panzoom_text_snapshot_files_checked": 44,
     "paper-onboarding_reviewed_animations": 3,
     "paper-onboarding_text_snapshot_files_checked": 26,
+    "rough-notation_reviewed_animations": 3,
+    "rough-notation_text_snapshot_files_checked": 6,
     "smooth-option-switcher_reviewed_animations": 3,
     "smooth-option-switcher_text_snapshot_files_checked": 15,
     "sonner_reviewed_animations": 2,
@@ -43,9 +47,9 @@
     "ui-moments_text_snapshot_files_checked": 122,
     "uiverse-galaxy_reviewed_animations": 23,
     "uiverse-galaxy_text_snapshot_files_checked": 3803,
-    "source_records_checked": 2040,
-    "unique_cited_source_files": 413,
-    "parameter_evidence_bindings": 472,
+    "source_records_checked": 2076,
+    "unique_cited_source_files": 427,
+    "parameter_evidence_bindings": 490,
     "example_harness": {
       "result": "passed",
       "scope": "scroll controller cancellation, replacement, disposal, missing DOM, moving target and one-frame boundary; loader clock cap, reset, wrap and phase",
@@ -68,11 +72,11 @@
       "example_round_trips": 10
     },
     "numbered_previews": {
-      "projects": 19,
-      "animated_gifs": 144,
+      "projects": 21,
+      "animated_gifs": 149,
       "pages_routes": {
         "mode": "Offline Playwright route fixture for GitHub Pages project subpath",
-        "codes": 220,
+        "codes": 227,
         "interactions": [
           "4615",
           "6613",
@@ -85,14 +89,14 @@
           "8704"
         ]
       },
-      "codes": 220,
-      "unique_html_files": 154,
+      "codes": 227,
+      "unique_html_files": 156,
       "dedicated_animation_pages": 79,
       "scope": "local index, paths, aliases, SHA-256 and recorded Chromium interaction checks"
     },
     "html_demos": {
-      "components": 76,
-      "unique_files": 75,
+      "components": 78,
+      "unique_files": 77,
       "browser": "156.0.8078.4",
       "evidence": "verified saved scenario and file hashes"
     }
@@ -4811,6 +4815,186 @@
       "pattern": "closeThreshold = widget.closeThreshold \\?\\? widget.extentRatio / (\\d+)",
       "spec_pointer": "properties.close_divisor",
       "value": 2
+    },
+    {
+      "project": "driver-js",
+      "animation": "stage-transfer",
+      "source_commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "source_path": "packages/driver/src/core/context.ts",
+      "line": 90,
+      "pattern": "duration: (\\d+),",
+      "spec_pointer": "timing.duration_ms",
+      "value": 400
+    },
+    {
+      "project": "driver-js",
+      "animation": "stage-transfer",
+      "source_commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "source_path": "packages/driver/src/core/context.ts",
+      "line": 94,
+      "pattern": "overlayOpacity: ([\\d.]+),",
+      "spec_pointer": "properties.opacity",
+      "value": 0.7
+    },
+    {
+      "project": "driver-js",
+      "animation": "stage-transfer",
+      "source_commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "source_path": "packages/driver/src/core/context.ts",
+      "line": 101,
+      "pattern": "stagePadding: (\\d+),",
+      "spec_pointer": "properties.padding_px",
+      "value": 10
+    },
+    {
+      "project": "driver-js",
+      "animation": "stage-transfer",
+      "source_commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "source_path": "packages/driver/src/core/context.ts",
+      "line": 102,
+      "pattern": "stageRadius: (\\d+),",
+      "spec_pointer": "properties.radius_px",
+      "value": 5
+    },
+    {
+      "project": "driver-js",
+      "animation": "stage-transfer",
+      "source_commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "source_path": "packages/driver/src/tour/highlight.ts",
+      "line": 142,
+      "pattern": "timeRemaining <= duration / (2)",
+      "spec_pointer": null,
+      "value": "2"
+    },
+    {
+      "project": "driver-js",
+      "animation": "blocked-nudge",
+      "source_commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "source_path": "packages/driver/src/styles/driver.css",
+      "line": 88,
+      "pattern": "--driver-nudge-distance, (\\d+)px",
+      "spec_pointer": "properties.distance_px",
+      "value": 6
+    },
+    {
+      "project": "driver-js",
+      "animation": "blocked-nudge",
+      "source_commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "source_path": "packages/driver/src/styles/driver.css",
+      "line": 115,
+      "pattern": "--driver-nudge-duration, (\\d+)ms",
+      "spec_pointer": "timing.duration_ms",
+      "value": 500
+    },
+    {
+      "project": "driver-js",
+      "animation": "blocked-nudge",
+      "source_commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "source_path": "packages/driver/src/styles/driver.css",
+      "line": 106,
+      "pattern": "box-shadow: 0 0 0 (\\d+)px var\\(--driver-nudge-color",
+      "spec_pointer": "properties.ring_px",
+      "value": 3
+    },
+    {
+      "project": "driver-js",
+      "animation": "blocked-nudge",
+      "source_commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "source_path": "packages/driver/src/tour/nudge.ts",
+      "line": 36,
+      "pattern": "nudgeDuration\\(\\) \\+ (\\d+)",
+      "spec_pointer": "properties.cleanup_extra_ms",
+      "value": 150
+    },
+    {
+      "project": "rough-notation",
+      "animation": "return-stroke",
+      "source_commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "source_path": "src/model.ts",
+      "line": 3,
+      "pattern": "DEFAULT_ANIMATION_DURATION = (\\d+)",
+      "spec_pointer": "timing.duration_ms",
+      "value": 800
+    },
+    {
+      "project": "rough-notation",
+      "animation": "return-stroke",
+      "source_commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "source_path": "src/render.ts",
+      "line": 63,
+      "pattern": "iterations = config.iterations \\|\\| (\\d+)",
+      "spec_pointer": "properties.passes",
+      "value": 2
+    },
+    {
+      "project": "rough-notation",
+      "animation": "line-highlight",
+      "source_commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "source_path": "src/model.ts",
+      "line": 3,
+      "pattern": "DEFAULT_ANIMATION_DURATION = (\\d+)",
+      "spec_pointer": "timing.duration_ms",
+      "value": 800
+    },
+    {
+      "project": "rough-notation",
+      "animation": "line-highlight",
+      "source_commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "source_path": "src/render.ts",
+      "line": 63,
+      "pattern": "iterations = config.iterations \\|\\| (\\d+)",
+      "spec_pointer": "properties.passes",
+      "value": 2
+    },
+    {
+      "project": "rough-notation",
+      "animation": "group-sequence",
+      "source_commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "source_path": "src/model.ts",
+      "line": 3,
+      "pattern": "DEFAULT_ANIMATION_DURATION = (\\d+)",
+      "spec_pointer": "timing.default_item_ms",
+      "value": 800
+    },
+    {
+      "project": "rough-notation",
+      "animation": "return-stroke",
+      "source_commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "source_path": "src/render.ts",
+      "line": 60,
+      "pattern": "config.strokeWidth \\|\\| (\\d+)",
+      "spec_pointer": "properties.stroke_px",
+      "value": 2
+    },
+    {
+      "project": "rough-notation",
+      "animation": "return-stroke",
+      "source_commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "source_path": "src/render.ts",
+      "line": 55,
+      "pattern": "return \\[5, 5, (\\d+), 5\\]",
+      "spec_pointer": "properties.padding_bottom_px",
+      "value": 5
+    },
+    {
+      "project": "rough-notation",
+      "animation": "line-highlight",
+      "source_commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "source_path": "src/render.ts",
+      "line": 187,
+      "pattern": "strokeWidth = rect.h \\* ([\\d.]+)",
+      "spec_pointer": "properties.height_factor",
+      "value": 0.95
+    },
+    {
+      "project": "rough-notation",
+      "animation": "line-highlight",
+      "source_commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "source_path": "src/render.ts",
+      "line": 11,
+      "pattern": "roughness: type === 'highlight' \\? (\\d+)",
+      "spec_pointer": "properties.roughness",
+      "value": 3
     },
     {
       "project": "mihon",

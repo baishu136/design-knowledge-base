@@ -1,0 +1,121 @@
+{
+  "project": "rough-notation",
+  "version": {
+    "date": "2026-12-29",
+    "branch": "master",
+    "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+    "commit_date": "2020-10-29T18:30:31-07:00",
+    "baseline": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+    "source_snapshot": null,
+    "verified_blobs": 14,
+    "archive_sha256": null
+  },
+  "method": "按默认分支取浅克隆并运行 git fsck --full，固定 14 个 Git blob。未安装依赖或执行上游项目。",
+  "animations": [
+    {
+      "code": "2801",
+      "id": "rough-notation.animation.return-stroke",
+      "source_commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "added": false,
+      "files": [
+        {
+          "path": "src/render.ts",
+          "source_sha256": "e88d72f96f556a9adf580b9ccb38d856f22afe1d16124477ccc1151c395c380d",
+          "review_sha256": "e88d72f96f556a9adf580b9ccb38d856f22afe1d16124477ccc1151c395c380d",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/render.ts"
+        },
+        {
+          "path": "src/model.ts",
+          "source_sha256": "1eeb3becd88daadb26531640e9f9ee1afc63e70583247b4602f05a1d5966cc67",
+          "review_sha256": "1eeb3becd88daadb26531640e9f9ee1afc63e70583247b4602f05a1d5966cc67",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/model.ts"
+        },
+        {
+          "path": "src/rough-notation.ts",
+          "source_sha256": "b2ad434cb71063c3316dedce0778570e7f182d9f56a73966c45b9da7231c8f9c",
+          "review_sha256": "b2ad434cb71063c3316dedce0778570e7f182d9f56a73966c45b9da7231c8f9c",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/rough-notation.ts"
+        },
+        {
+          "path": "src/keyframes.ts",
+          "source_sha256": "efe996a6a97c2cfcc12021d5ba5ec1d7164cc685a13f8976289758fbf294cdb4",
+          "review_sha256": "efe996a6a97c2cfcc12021d5ba5ec1d7164cc685a13f8976289758fbf294cdb4",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/keyframes.ts"
+        }
+      ],
+      "review": "沿文字底边画出一笔，第二笔从另一端折返，形成轻微的不重合。"
+    },
+    {
+      "code": "2802",
+      "id": "rough-notation.animation.line-highlight",
+      "source_commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "added": false,
+      "files": [
+        {
+          "path": "src/render.ts",
+          "source_sha256": "e88d72f96f556a9adf580b9ccb38d856f22afe1d16124477ccc1151c395c380d",
+          "review_sha256": "e88d72f96f556a9adf580b9ccb38d856f22afe1d16124477ccc1151c395c380d",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/render.ts"
+        },
+        {
+          "path": "src/model.ts",
+          "source_sha256": "1eeb3becd88daadb26531640e9f9ee1afc63e70583247b4602f05a1d5966cc67",
+          "review_sha256": "1eeb3becd88daadb26531640e9f9ee1afc63e70583247b4602f05a1d5966cc67",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/model.ts"
+        },
+        {
+          "path": "src/rough-notation.ts",
+          "source_sha256": "b2ad434cb71063c3316dedce0778570e7f182d9f56a73966c45b9da7231c8f9c",
+          "review_sha256": "b2ad434cb71063c3316dedce0778570e7f182d9f56a73966c45b9da7231c8f9c",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/rough-notation.ts"
+        },
+        {
+          "path": "src/keyframes.ts",
+          "source_sha256": "efe996a6a97c2cfcc12021d5ba5ec1d7164cc685a13f8976289758fbf294cdb4",
+          "review_sha256": "efe996a6a97c2cfcc12021d5ba5ec1d7164cc685a13f8976289758fbf294cdb4",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/keyframes.ts"
+        }
+      ],
+      "review": "色带在原文下方沿每行中线依次扫过，折行后短行用时更短。"
+    },
+    {
+      "code": "2803",
+      "id": "rough-notation.animation.group-sequence",
+      "source_commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "added": false,
+      "files": [
+        {
+          "path": "src/rough-notation.ts",
+          "source_sha256": "b2ad434cb71063c3316dedce0778570e7f182d9f56a73966c45b9da7231c8f9c",
+          "review_sha256": "b2ad434cb71063c3316dedce0778570e7f182d9f56a73966c45b9da7231c8f9c",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/rough-notation.ts"
+        },
+        {
+          "path": "src/model.ts",
+          "source_sha256": "1eeb3becd88daadb26531640e9f9ee1afc63e70583247b4602f05a1d5966cc67",
+          "review_sha256": "1eeb3becd88daadb26531640e9f9ee1afc63e70583247b4602f05a1d5966cc67",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/model.ts"
+        },
+        {
+          "path": "src/render.ts",
+          "source_sha256": "e88d72f96f556a9adf580b9ccb38d856f22afe1d16124477ccc1151c395c380d",
+          "review_sha256": "e88d72f96f556a9adf580b9ccb38d856f22afe1d16124477ccc1151c395c380d",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/render.ts"
+        }
+      ],
+      "review": "首个标注完成后，下一处才开始绘制。示例先画下划线，再扫过多行重点。"
+    }
+  ],
+  "candidates": []
+}

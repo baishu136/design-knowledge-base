@@ -1,0 +1,146 @@
+[
+  {
+    "path": "packages/driver/src/core/context.ts",
+    "symbol": "defaults",
+    "line": 90,
+    "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+    "sha256": "4bc72ace0d4d63022d25cc7985c8740761773ecffec4731433ab4876df776939",
+    "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/core/context.ts#L90"
+  },
+  {
+    "path": "packages/driver/src/tour/highlight.ts",
+    "symbol": "transferHighlight",
+    "line": 117,
+    "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+    "sha256": "1de73f2c7f6419b402de95289034019f91ad615e9e5e12254e4e7337bcef03dd",
+    "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/tour/highlight.ts#L117"
+  },
+  {
+    "path": "packages/driver/src/tour/highlight.ts",
+    "symbol": "isHalfwayThrough",
+    "line": 142,
+    "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+    "sha256": "1de73f2c7f6419b402de95289034019f91ad615e9e5e12254e4e7337bcef03dd",
+    "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/tour/highlight.ts#L142"
+  },
+  {
+    "path": "packages/driver/src/overlay/overlay.ts",
+    "symbol": "transitionStage",
+    "line": 23,
+    "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+    "sha256": "40890e2e288891c9c5ab92614298d51c7d6c5b90dec89fba189927b061175be8",
+    "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/overlay/overlay.ts#L23"
+  },
+  {
+    "path": "packages/driver/src/overlay/stage.ts",
+    "symbol": "stageCutout",
+    "line": 38,
+    "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+    "sha256": "e06e478ef8f3091f5d3de1030ed12501dae2f766de862e507fbcb5caaaf82370",
+    "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/overlay/stage.ts#L38"
+  },
+  {
+    "path": "packages/driver/src/core/utils.ts",
+    "symbol": "easeInOutQuad",
+    "line": 36,
+    "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+    "sha256": "7fa5a97df330329b9ef69c8a8b555bf29c488a285b59303088f131e9d5506cbd",
+    "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/core/utils.ts#L36"
+  },
+  {
+    "path": "packages/driver/src/styles/driver.css",
+    "symbol": "animate-fade-in",
+    "line": 47,
+    "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+    "sha256": "e8cc6ed8f6e358533ae540c071867b8586505c6087d6996e12c7427cb548be6a",
+    "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/styles/driver.css#L47"
+  },
+  {
+    "path": "packages/driver/src/styles/popover.css",
+    "symbol": ".driver-popover",
+    "line": 24,
+    "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+    "sha256": "0c47ce3c0700fa7955d2f46704c6befe43de4ca1e4b19a06609ea783a8f71871",
+    "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/styles/popover.css#L24"
+  },
+  {
+    "path": "packages/driver/src/styles/popover.css",
+    "symbol": "title",
+    "line": 57,
+    "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+    "sha256": "0c47ce3c0700fa7955d2f46704c6befe43de4ca1e4b19a06609ea783a8f71871",
+    "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/styles/popover.css#L57"
+  },
+  {
+    "path": "packages/driver/src/styles/popover.css",
+    "symbol": "description",
+    "line": 94,
+    "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+    "sha256": "0c47ce3c0700fa7955d2f46704c6befe43de4ca1e4b19a06609ea783a8f71871",
+    "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/styles/popover.css#L94"
+  },
+  {
+    "path": "packages/driver/src/styles/driver.css",
+    "symbol": "driver-nudge-shake",
+    "line": 81,
+    "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+    "sha256": "e8cc6ed8f6e358533ae540c071867b8586505c6087d6996e12c7427cb548be6a",
+    "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/styles/driver.css#L81"
+  },
+  {
+    "path": "packages/driver/src/styles/driver.css",
+    "symbol": "driver-nudge-flash",
+    "line": 104,
+    "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+    "sha256": "e8cc6ed8f6e358533ae540c071867b8586505c6087d6996e12c7427cb548be6a",
+    "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/styles/driver.css#L104"
+  },
+  {
+    "path": "packages/driver/src/renderer/controls.ts",
+    "symbol": "nudgeIfGated",
+    "line": 15,
+    "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+    "sha256": "abb60be55e0d59b063804e9cf06817fcf2026fd45b365639e5a51155c587ceec",
+    "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/renderer/controls.ts#L15"
+  },
+  {
+    "path": "packages/driver/src/tour/nudge.ts",
+    "symbol": "nudge",
+    "line": 45,
+    "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+    "sha256": "34e290f9cfd3e87f0a2882fd57d39f9e3a55a7f9953d846661c052eba4d67a82",
+    "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/tour/nudge.ts#L45"
+  },
+  {
+    "path": "packages/driver/src/tour/nudge.ts",
+    "symbol": "untilAnimationEnds",
+    "line": 16,
+    "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+    "sha256": "34e290f9cfd3e87f0a2882fd57d39f9e3a55a7f9953d846661c052eba4d67a82",
+    "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/tour/nudge.ts#L16"
+  },
+  {
+    "path": "packages/driver/src/styles/driver.css",
+    "symbol": "reduced shake",
+    "line": 124,
+    "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+    "sha256": "e8cc6ed8f6e358533ae540c071867b8586505c6087d6996e12c7427cb548be6a",
+    "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/styles/driver.css#L124"
+  },
+  {
+    "path": "packages/driver/src/core/engine.ts",
+    "symbol": "driver.nudge",
+    "line": 381,
+    "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+    "sha256": "9b5b440d1828f73dd15fd9e49fc1ffb0ff556140145166041363e4af78cf37e6",
+    "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/core/engine.ts#L381"
+  },
+  {
+    "path": "packages/driver/src/tour/highlight.ts",
+    "symbol": "destroyHighlight",
+    "line": 266,
+    "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+    "sha256": "1de73f2c7f6419b402de95289034019f91ad615e9e5e12254e4e7337bcef03dd",
+    "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/tour/highlight.ts#L266"
+  }
+]

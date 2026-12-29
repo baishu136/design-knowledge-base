@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "entries": [
     {
       "code": "1101",
@@ -128,6 +128,29 @@
       "aliases": [
         "1701",
         "1702"
+      ]
+    },
+    {
+      "code": "1301",
+      "id": "driver-js.component.guided-spotlight",
+      "project": "driver-js",
+      "brand": "Driver.js",
+      "type": "component",
+      "name": "分步聚焦提示（1301）",
+      "hint": "切换步骤，观察遮罩和说明卡的节奏。点击「受阻提示」查看轻摇，Esc 可退出。",
+      "path": "projects/driver-js/components/guided-spotlight/examples/demo.html",
+      "doc": "projects/driver-js/components/guided-spotlight/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "提示与通知",
+      "summary": "在真实界面中解释可操作目标",
+      "license": "MIT",
+      "commit": "7c442ae7e272",
+      "gallery": true,
+      "canonical": "1301",
+      "aliases": [
+        "1801",
+        "1802"
       ]
     },
     {
@@ -393,6 +416,54 @@
       ]
     },
     {
+      "code": "1801",
+      "id": "driver-js.animation.stage-transfer",
+      "project": "driver-js",
+      "brand": "Driver.js",
+      "type": "animation",
+      "name": "聚焦洞口移动与中途换卡（1801）",
+      "hint": "点下一步，观察洞口向右移动、提示卡半程切换。",
+      "path": "projects/driver-js/components/guided-spotlight/examples/demo.html",
+      "doc": "projects/driver-js/animations/stage-transfer/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "提示与通知",
+      "gif": "driver-js/1801.gif",
+      "summary": "400 ms · easeInOutQuad",
+      "license": "MIT",
+      "commit": "7c442ae7e272",
+      "gallery": false,
+      "canonical": "1301",
+      "aliases": [
+        "1301",
+        "1802"
+      ]
+    },
+    {
+      "code": "1802",
+      "id": "driver-js.animation.blocked-nudge",
+      "project": "driver-js",
+      "brand": "Driver.js",
+      "type": "animation",
+      "name": "受阻轻摇与静态位置闪边（1802）",
+      "hint": "点受阻提示，观察衰减轻摇。开启减少动态时改为闪边。",
+      "path": "projects/driver-js/components/guided-spotlight/examples/demo.html",
+      "doc": "projects/driver-js/animations/blocked-nudge/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "提示与通知",
+      "gif": "driver-js/1802.gif",
+      "summary": "500 ms · ease-in-out",
+      "license": "MIT",
+      "commit": "7c442ae7e272",
+      "gallery": false,
+      "canonical": "1301",
+      "aliases": [
+        "1301",
+        "1801"
+      ]
+    },
+    {
       "code": "2101",
       "id": "mihon.component.adaptive-sheet",
       "project": "mihon",
@@ -497,6 +568,30 @@
       "aliases": [
         "2701",
         "2702"
+      ]
+    },
+    {
+      "code": "2301",
+      "id": "rough-notation.component.inline-markup",
+      "project": "rough-notation",
+      "brand": "Rough Notation",
+      "type": "component",
+      "name": "行内手绘标注（2301）",
+      "hint": "选择回笔、高亮或接力。切换反向查看每行首笔的变化，缩放窗口观察重新折行。",
+      "path": "projects/rough-notation/components/inline-markup/examples/demo.html",
+      "doc": "projects/rough-notation/components/inline-markup/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "文本与视觉",
+      "summary": "多行阅读、教程和重点提示",
+      "license": "MIT",
+      "commit": "668ba82ac89c",
+      "gallery": true,
+      "canonical": "2301",
+      "aliases": [
+        "2801",
+        "2802",
+        "2803"
       ]
     },
     {
@@ -761,6 +856,81 @@
       "aliases": [
         "2201",
         "2701"
+      ]
+    },
+    {
+      "code": "2801",
+      "id": "rough-notation.animation.return-stroke",
+      "project": "rough-notation",
+      "brand": "Rough Notation",
+      "type": "animation",
+      "name": "双向回笔下划线（2801）",
+      "hint": "点回笔，观察起笔方向。点反向可切换。",
+      "path": "projects/rough-notation/components/inline-markup/examples/demo.html",
+      "doc": "projects/rough-notation/animations/return-stroke/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "文本与视觉",
+      "gif": "rough-notation/2801.gif",
+      "summary": "800 ms · ease-out",
+      "license": "MIT",
+      "commit": "668ba82ac89c",
+      "gallery": false,
+      "canonical": "2301",
+      "aliases": [
+        "2301",
+        "2802",
+        "2803"
+      ]
+    },
+    {
+      "code": "2802",
+      "id": "rough-notation.animation.line-highlight",
+      "project": "rough-notation",
+      "brand": "Rough Notation",
+      "type": "animation",
+      "name": "多行荧光笔分段扫过（2802）",
+      "hint": "点高亮，观察不同长度的两行文字如何分配时间。",
+      "path": "projects/rough-notation/components/inline-markup/examples/demo.html",
+      "doc": "projects/rough-notation/animations/line-highlight/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "文本与视觉",
+      "gif": "rough-notation/2802.gif",
+      "summary": "800 ms · ease-out",
+      "license": "MIT",
+      "commit": "668ba82ac89c",
+      "gallery": false,
+      "canonical": "2301",
+      "aliases": [
+        "2301",
+        "2801",
+        "2803"
+      ]
+    },
+    {
+      "code": "2803",
+      "id": "rough-notation.animation.group-sequence",
+      "project": "rough-notation",
+      "brand": "Rough Notation",
+      "type": "animation",
+      "name": "多目标标注顺序接力（2803）",
+      "hint": "点接力，先画标题下划线，再标注正文。",
+      "path": "projects/rough-notation/components/inline-markup/examples/demo.html",
+      "doc": "projects/rough-notation/animations/group-sequence/README.md",
+      "engine": "web-native",
+      "stage": "dark",
+      "cat": "文本与视觉",
+      "gif": "rough-notation/2803.gif",
+      "summary": "动态物理时长 · 各路径 ease-out",
+      "license": "MIT",
+      "commit": "668ba82ac89c",
+      "gallery": false,
+      "canonical": "2301",
+      "aliases": [
+        "2301",
+        "2801",
+        "2802"
       ]
     },
     {

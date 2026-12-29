@@ -292,6 +292,8 @@ from author_native_mobile import build_native_mobile
 build_native_mobile()
 from author_slidable import build_slidable
 build_slidable()
+from author_focus import build_focus
+build_focus()
 from author_review import enrich
 enrich(PROJECTS)
 manifests=[finish_project(p) for p in PROJECTS.values()]

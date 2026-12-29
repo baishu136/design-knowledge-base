@@ -1,0 +1,98 @@
+{
+  "project": "driver-js",
+  "version": {
+    "date": "2026-12-29",
+    "branch": "master",
+    "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+    "commit_date": "2026-11-14T15:25:18Z",
+    "baseline": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+    "source_snapshot": null,
+    "verified_blobs": 307,
+    "archive_sha256": null
+  },
+  "method": "按默认分支取浅克隆并运行 git fsck --full，固定 307 个 Git blob。未安装依赖或执行上游项目。",
+  "animations": [
+    {
+      "code": "1801",
+      "id": "driver-js.animation.stage-transfer",
+      "source_commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "added": false,
+      "files": [
+        {
+          "path": "packages/driver/src/tour/highlight.ts",
+          "source_sha256": "1de73f2c7f6419b402de95289034019f91ad615e9e5e12254e4e7337bcef03dd",
+          "review_sha256": "1de73f2c7f6419b402de95289034019f91ad615e9e5e12254e4e7337bcef03dd",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/tour/highlight.ts"
+        },
+        {
+          "path": "packages/driver/src/overlay/overlay.ts",
+          "source_sha256": "40890e2e288891c9c5ab92614298d51c7d6c5b90dec89fba189927b061175be8",
+          "review_sha256": "40890e2e288891c9c5ab92614298d51c7d6c5b90dec89fba189927b061175be8",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/overlay/overlay.ts"
+        },
+        {
+          "path": "packages/driver/src/overlay/stage.ts",
+          "source_sha256": "e06e478ef8f3091f5d3de1030ed12501dae2f766de862e507fbcb5caaaf82370",
+          "review_sha256": "e06e478ef8f3091f5d3de1030ed12501dae2f766de862e507fbcb5caaaf82370",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/overlay/stage.ts"
+        },
+        {
+          "path": "packages/driver/src/core/utils.ts",
+          "source_sha256": "7fa5a97df330329b9ef69c8a8b555bf29c488a285b59303088f131e9d5506cbd",
+          "review_sha256": "7fa5a97df330329b9ef69c8a8b555bf29c488a285b59303088f131e9d5506cbd",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/core/utils.ts"
+        },
+        {
+          "path": "packages/driver/src/core/context.ts",
+          "source_sha256": "4bc72ace0d4d63022d25cc7985c8740761773ecffec4731433ab4876df776939",
+          "review_sha256": "4bc72ace0d4d63022d25cc7985c8740761773ecffec4731433ab4876df776939",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/core/context.ts"
+        },
+        {
+          "path": "packages/driver/src/styles/driver.css",
+          "source_sha256": "e8cc6ed8f6e358533ae540c071867b8586505c6087d6996e12c7427cb548be6a",
+          "review_sha256": "e8cc6ed8f6e358533ae540c071867b8586505c6087d6996e12c7427cb548be6a",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/styles/driver.css"
+        }
+      ],
+      "review": "开口从旧矩形靠向新目标，位置和宽高一起变化，后续步骤中途出现提示卡。"
+    },
+    {
+      "code": "1802",
+      "id": "driver-js.animation.blocked-nudge",
+      "source_commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "added": false,
+      "files": [
+        {
+          "path": "packages/driver/src/renderer/controls.ts",
+          "source_sha256": "abb60be55e0d59b063804e9cf06817fcf2026fd45b365639e5a51155c587ceec",
+          "review_sha256": "abb60be55e0d59b063804e9cf06817fcf2026fd45b365639e5a51155c587ceec",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/renderer/controls.ts"
+        },
+        {
+          "path": "packages/driver/src/tour/nudge.ts",
+          "source_sha256": "34e290f9cfd3e87f0a2882fd57d39f9e3a55a7f9953d846661c052eba4d67a82",
+          "review_sha256": "34e290f9cfd3e87f0a2882fd57d39f9e3a55a7f9953d846661c052eba4d67a82",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/tour/nudge.ts"
+        },
+        {
+          "path": "packages/driver/src/styles/driver.css",
+          "source_sha256": "e8cc6ed8f6e358533ae540c071867b8586505c6087d6996e12c7427cb548be6a",
+          "review_sha256": "e8cc6ed8f6e358533ae540c071867b8586505c6087d6996e12c7427cb548be6a",
+          "status": "unchanged",
+          "reviewed_url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/styles/driver.css"
+        }
+      ],
+      "review": "提示卡左右振幅逐次减半，减少动态时保持位置，仅外圈褪色。"
+    }
+  ],
+  "candidates": []
+}

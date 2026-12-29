@@ -1,0 +1,635 @@
+{
+  "scope": "full snapshot supported text extensions; lexical hits are candidates, not confirmed animations",
+  "patterns": {
+    "timing-spring": "withTiming|withSpring|tween\\(|spring\\(|TweenSpec|animateTo\\(|withDecay",
+    "presence-layout": "AnimatedVisibility|AnimatedContent|Crossfade|animateContentSize|AnimatePresence|motion\\.|layoutId|LayoutAnimation|FadeIn|FadeOut",
+    "gesture-scroll": "Gesture\\.|anchoredDraggable|pointerInput|requestAnimationFrame|scrollTo\\(|useAnimatedScrollHandler|useMotionValue|withFrameNanos",
+    "css-rendering": "@keyframes|transition:|animation:|animate-|RuntimeShader|Shader|Canvas|Skia|BlurView|backdrop-filter|graphicsLayer|ValueAnimator|ObjectAnimator|TransitionManager",
+    "accessibility-motion": "useReducedMotion|ReduceMotion|prefers-reduced-motion|MotionDurationScale|ANIMATOR_DURATION_SCALE",
+    "web-motion": "\\.animate\\(|KeyframeEffect|MutationObserver|requestAnimationFrame|transform:|[sS]wipe|[tT]iming|[pP]resence|[sS]pin|[tT]rend|opacity:|getBoundingClientRect",
+    "svg-stroke": "getClientRects|getTotalLength|[sS]troke[Dd]ash|stroke-dash|animationD|_animationDelay|durationOffset|[rR]enderAnnotation|[iI]terations|[aA]nnotationGroup|[aA]nimate\\b|[aA]nimation\\b|[rR]oughness"
+  },
+  "hits": [
+    {
+      "path": "README.md",
+      "line": 5,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 7,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 52,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 55,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 61,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 87,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 88,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 90,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 91,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 106,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 107,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 123,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 125,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 147,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "README.md",
+      "line": 150,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/keyframes.ts",
+      "line": 4,
+      "categories": [
+        "css-rendering",
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/model.ts",
+      "line": 24,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/model.ts",
+      "line": 25,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/model.ts",
+      "line": 29,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/model.ts",
+      "line": 40,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/render.ts",
+      "line": 11,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/render.ts",
+      "line": 58,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/render.ts",
+      "line": 62,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/render.ts",
+      "line": 63,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/render.ts",
+      "line": 70,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/render.ts",
+      "line": 81,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/render.ts",
+      "line": 95,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/render.ts",
+      "line": 153,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/render.ts",
+      "line": 160,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/render.ts",
+      "line": 175,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/render.ts",
+      "line": 176,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/render.ts",
+      "line": 189,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/render.ts",
+      "line": 213,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/render.ts",
+      "line": 214,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/render.ts",
+      "line": 222,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/render.ts",
+      "line": 223,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/render.ts",
+      "line": 227,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/render.ts",
+      "line": 228,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/render.ts",
+      "line": 230,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/render.ts",
+      "line": 231,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/render.ts",
+      "line": 232,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/render.ts",
+      "line": 233,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "line": 1,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "line": 2,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "line": 19,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "line": 27,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "line": 28,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "line": 30,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "line": 31,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "line": 33,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "line": 34,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "line": 206,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "line": 208,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "line": 210,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "line": 215,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "line": 220,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "line": 231,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "line": 236,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "line": 243,
+      "categories": [
+        "web-motion"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "line": 258,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "line": 262,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "line": 263,
+      "categories": [
+        "svg-stroke"
+      ],
+      "text": null,
+      "test_or_fixture": false,
+      "status": "discovered-not-individually-reviewed"
+    }
+  ]
+}

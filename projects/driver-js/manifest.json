@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "id": "driver-js",
+  "name": "Driver.js",
+  "description": "在现有页面上移动聚焦区域，并用提示卡说明下一步。重点是目标几何、提示时机和受阻反馈。",
+  "repository": "https://github.com/nilbuild/driver.js",
+  "branch": "master",
+  "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+  "version": "1.14.0",
+  "analysis_date": "2026-12-29",
+  "platforms": [
+    "Web"
+  ],
+  "stack": [
+    "TypeScript",
+    "SVG",
+    "CSS",
+    "DOM",
+    "requestAnimationFrame"
+  ],
+  "source_directories": {
+    "ui": [
+      "packages/driver/src/popover",
+      "packages/driver/src/renderer"
+    ],
+    "motion": [
+      "packages/driver/src/overlay",
+      "packages/driver/src/tour"
+    ],
+    "theme": [
+      "packages/driver/src/styles",
+      "packages/driver/src/core/context.ts"
+    ]
+  },
+  "source_snapshot": "source-repositories/driver.js",
+  "license": "MIT",
+  "coverage": {
+    "status": "core-system-and-selected-high-value-resources",
+    "scanned_text_files": 202,
+    "discovery_hits": 425,
+    "components": 1,
+    "animations": 2,
+    "original_app_runtime": false
+  },
+  "design_features": "在现有页面上移动聚焦区域，并用提示卡说明下一步。重点是目标几何、提示时机和受阻反馈。",
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "not_portable": [
+    "业务状态容器、私有模块路径与平台导航不能整体复制",
+    "第三方组件的未追溯默认动效不能当作项目 Token"
+  ],
+  "backlog": "BACKLOG.md",
+  "version_source": "packages/driver/package.json",
+  "priority_modules": [
+    "packages/driver/src/popover",
+    "packages/driver/src/renderer"
+  ],
+  "motion_review": {
+    "date": "2026-12-29",
+    "branch": "master",
+    "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+    "commit_date": "2026-11-14T15:25:18Z",
+    "baseline": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+    "source_snapshot": null,
+    "verified_blobs": 307,
+    "archive_sha256": null
+  }
+}

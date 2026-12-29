@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0",
+  "id": "rough-notation.component.inline-markup",
+  "name": "行内手绘标注",
+  "project": "rough-notation",
+  "purpose": "多行阅读、教程和重点提示",
+  "structure": "原始文本 + 相邻 SVG → 每行多条 path。组合调用持有多个标注对象。",
+  "parameters": "每目标默认 800ms，普通线宽 2px、底部留量 5px、默认两笔。",
+  "states": "未挂载、隐藏、显示。SVG 透传指针，未提供悬停、按下、禁用或焦点样式。重播需先 hide。",
+  "api": "annotate(element, config) 返回 show、hide、remove 等方法。annotationGroup 接收有序对象数组。",
+  "behavior": "按 DOM 行框拆分总时间，再按每个路径长度比例分配局部时间。",
+  "migration": "在稳定布局后测量，用单一坐标空间保存行框。把视觉标记和语义强调分开。",
+  "minimal_usage": "const a = annotate(el, { type: 'underline', multiline: true })，调用 a.show()，卸载时调用 a.remove()。",
+  "not_applicable": "高频编辑文本、无限增长列表和依靠颜色传达唯一信息的界面。",
+  "sources": [
+    {
+      "path": "src/model.ts",
+      "symbol": "DEFAULT_ANIMATION_DURATION",
+      "line": 3,
+      "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "sha256": "1eeb3becd88daadb26531640e9f9ee1afc63e70583247b4602f05a1d5966cc67",
+      "url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/model.ts#L3"
+    },
+    {
+      "path": "src/render.ts",
+      "symbol": "getOptions",
+      "line": 8,
+      "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "sha256": "e88d72f96f556a9adf580b9ccb38d856f22afe1d16124477ccc1151c395c380d",
+      "url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/render.ts#L8"
+    },
+    {
+      "path": "src/render.ts",
+      "symbol": "renderAnnotation",
+      "line": 58,
+      "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "sha256": "e88d72f96f556a9adf580b9ccb38d856f22afe1d16124477ccc1151c395c380d",
+      "url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/render.ts#L58"
+    },
+    {
+      "path": "src/render.ts",
+      "symbol": "parsePadding",
+      "line": 55,
+      "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "sha256": "e88d72f96f556a9adf580b9ccb38d856f22afe1d16124477ccc1151c395c380d",
+      "url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/render.ts#L55"
+    },
+    {
+      "path": "src/render.ts",
+      "symbol": "underline",
+      "line": 68,
+      "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "sha256": "e88d72f96f556a9adf580b9ccb38d856f22afe1d16124477ccc1151c395c380d",
+      "url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/render.ts#L68"
+    },
+    {
+      "path": "src/render.ts",
+      "symbol": "highlight",
+      "line": 185,
+      "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "sha256": "e88d72f96f556a9adf580b9ccb38d856f22afe1d16124477ccc1151c395c380d",
+      "url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/render.ts#L185"
+    },
+    {
+      "path": "src/render.ts",
+      "symbol": "path measurement",
+      "line": 214,
+      "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "sha256": "e88d72f96f556a9adf580b9ccb38d856f22afe1d16124477ccc1151c395c380d",
+      "url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/render.ts#L214"
+    },
+    {
+      "path": "src/render.ts",
+      "symbol": "stroke",
+      "line": 211,
+      "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "sha256": "e88d72f96f556a9adf580b9ccb38d856f22afe1d16124477ccc1151c395c380d",
+      "url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/render.ts#L211"
+    },
+    {
+      "path": "src/render.ts",
+      "symbol": "durationOffset",
+      "line": 223,
+      "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "sha256": "e88d72f96f556a9adf580b9ccb38d856f22afe1d16124477ccc1151c395c380d",
+      "url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/render.ts#L223"
+    },
+    {
+      "path": "src/keyframes.ts",
+      "symbol": "ensureKeyframes",
+      "line": 1,
+      "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "sha256": "efe996a6a97c2cfcc12021d5ba5ec1d7164cc685a13f8976289758fbf294cdb4",
+      "url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/keyframes.ts#L1"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "symbol": "attach",
+      "line": 87,
+      "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "sha256": "b2ad434cb71063c3316dedce0778570e7f182d9f56a73966c45b9da7231c8f9c",
+      "url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/rough-notation.ts#L87"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "symbol": "attachListeners",
+      "line": 110,
+      "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "sha256": "b2ad434cb71063c3316dedce0778570e7f182d9f56a73966c45b9da7231c8f9c",
+      "url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/rough-notation.ts#L110"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "symbol": "show",
+      "line": 169,
+      "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "sha256": "b2ad434cb71063c3316dedce0778570e7f182d9f56a73966c45b9da7231c8f9c",
+      "url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/rough-notation.ts#L169"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "symbol": "hide",
+      "line": 188,
+      "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "sha256": "b2ad434cb71063c3316dedce0778570e7f182d9f56a73966c45b9da7231c8f9c",
+      "url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/rough-notation.ts#L188"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "symbol": "remove",
+      "line": 197,
+      "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "sha256": "b2ad434cb71063c3316dedce0778570e7f182d9f56a73966c45b9da7231c8f9c",
+      "url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/rough-notation.ts#L197"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "symbol": "render",
+      "line": 215,
+      "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "sha256": "b2ad434cb71063c3316dedce0778570e7f182d9f56a73966c45b9da7231c8f9c",
+      "url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/rough-notation.ts#L215"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "symbol": "rects",
+      "line": 227,
+      "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "sha256": "b2ad434cb71063c3316dedce0778570e7f182d9f56a73966c45b9da7231c8f9c",
+      "url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/rough-notation.ts#L227"
+    },
+    {
+      "path": "src/rough-notation.ts",
+      "symbol": "annotationGroup",
+      "line": 258,
+      "commit": "668ba82ac89c903d6f59c9351b9b85855da9882c",
+      "sha256": "b2ad434cb71063c3316dedce0778570e7f182d9f56a73966c45b9da7231c8f9c",
+      "url": "https://github.com/rough-stuff/rough-notation/blob/668ba82ac89c903d6f59c9351b9b85855da9882c/src/rough-notation.ts#L258"
+    }
+  ],
+  "related_resources": [
+    "rough-notation.animation.return-stroke",
+    "rough-notation.animation.line-highlight",
+    "rough-notation.animation.group-sequence",
+    "rough-notation.example.component-inline-markup"
+  ],
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "dependencies": [
+    "TypeScript",
+    "SVG",
+    "Rough.js",
+    "CSS Animations"
+  ],
+  "license": "MIT",
+  "code": "2301",
+  "display_name": "行内手绘标注（2301）",
+  "example_paths": [
+    "projects/rough-notation/components/inline-markup/examples/demo.html"
+  ],
+  "preview_path": "projects/rough-notation/components/inline-markup/examples/demo.html"
+}

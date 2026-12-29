@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "id": "driver-js.animation.blocked-nudge",
+  "name": "受阻轻摇与静态位置闪边",
+  "project": "driver-js",
+  "category": "feedback",
+  "effect": "提示卡左右振幅逐次减半，减少动态时保持位置，仅外圈褪色。",
+  "applicable": "引导步骤被拦截",
+  "not_applicable": "正常成功反馈或高频输入校验",
+  "trigger": "动作步骤尚未完成且没有等待，或对可见提示主动 nudge",
+  "start_state": {
+    "x_px": 0
+  },
+  "end_state": {
+    "x_px": 0,
+    "cleanup": "移除提醒类"
+  },
+  "timing": {
+    "duration_ms": 500,
+    "easing": "ease-in-out",
+    "reduced_easing": "ease-out",
+    "delay_ms": null,
+    "spring": null,
+    "repeat": null
+  },
+  "properties": {
+    "distance_px": 6,
+    "ring_px": 3,
+    "ring_color": "#f59e0b",
+    "cleanup_extra_ms": 150
+  },
+  "transform_origin": null,
+  "keyframes_or_sequence": [
+    {
+      "percent": 0,
+      "x_px": 0
+    },
+    {
+      "percent": 20,
+      "x_px": -6
+    },
+    {
+      "percent": 40,
+      "x_px": 6
+    },
+    {
+      "percent": 60,
+      "x_px": -3
+    },
+    {
+      "percent": 80,
+      "x_px": 3
+    },
+    {
+      "percent": 100,
+      "x_px": 0
+    }
+  ],
+  "synchronization": "每段按 CSS ease-in-out 过渡。前后各一次全幅、半幅摆动后归零。减少动态分支用等时长外圈从橙色到透明。分析：保留反馈同时不改变当前步骤。",
+  "interruption": "检查 wrapper 挂载与显示状态。移除类、读 offsetWidth 后重新加类。只接受提醒动画结束事件，并用时长加 150ms 的计时器兜底。示例用 Web Animations 取消后重启。",
+  "gesture": null,
+  "accessibility": "位置不动的闪边仍有变化，另用文字说明未满足的操作条件。示例增加状态读数。",
+  "dependencies": [
+    "TypeScript",
+    "SVG",
+    "CSS",
+    "DOM",
+    "requestAnimationFrame"
+  ],
+  "sources": [
+    {
+      "path": "packages/driver/src/renderer/controls.ts",
+      "symbol": "nudgeIfGated",
+      "line": 15,
+      "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "sha256": "abb60be55e0d59b063804e9cf06817fcf2026fd45b365639e5a51155c587ceec",
+      "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/renderer/controls.ts#L15"
+    },
+    {
+      "path": "packages/driver/src/tour/nudge.ts",
+      "symbol": "nudge",
+      "line": 45,
+      "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "sha256": "34e290f9cfd3e87f0a2882fd57d39f9e3a55a7f9953d846661c052eba4d67a82",
+      "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/tour/nudge.ts#L45"
+    },
+    {
+      "path": "packages/driver/src/tour/nudge.ts",
+      "symbol": "untilAnimationEnds",
+      "line": 16,
+      "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "sha256": "34e290f9cfd3e87f0a2882fd57d39f9e3a55a7f9953d846661c052eba4d67a82",
+      "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/tour/nudge.ts#L16"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "symbol": "driver-nudge-shake",
+      "line": 81,
+      "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "sha256": "e8cc6ed8f6e358533ae540c071867b8586505c6087d6996e12c7427cb548be6a",
+      "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/styles/driver.css#L81"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "symbol": "driver-nudge-flash",
+      "line": 104,
+      "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "sha256": "e8cc6ed8f6e358533ae540c071867b8586505c6087d6996e12c7427cb548be6a",
+      "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/styles/driver.css#L104"
+    },
+    {
+      "path": "packages/driver/src/styles/driver.css",
+      "symbol": "reduced shake",
+      "line": 124,
+      "commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+      "sha256": "e8cc6ed8f6e358533ae540c071867b8586505c6087d6996e12c7427cb548be6a",
+      "url": "https://github.com/nilbuild/driver.js/blob/7c442ae7e2722585de297ffe97b6e3e99e951b45/packages/driver/src/styles/driver.css#L124"
+    }
+  ],
+  "performance": {
+    "kind": "static-analysis",
+    "notes": "原库为重启做一次同步布局读取，连续按键要防止重复抖动。阴影动画有重绘开销，范围限制在卡片。",
+    "measurements": null,
+    "verification": [
+      "inferred"
+    ]
+  },
+  "verification": [
+    "source-verified"
+  ],
+  "runtime_verified": false,
+  "license": "MIT",
+  "confidence": {
+    "implementation_facts": "high: directly read fixed source",
+    "runtime_effect": "unverified",
+    "performance": "inferred; measurements required"
+  },
+  "reuse": "见项目 LICENSE-NOTES.md；此规格为分析总结，示例的改编状态逐文件声明。",
+  "unknown_fields_policy": "null 表示源文件没有显式定义或本轮未追溯依赖默认值；不代表 0 或无需处理。",
+  "evidence_assertions": [],
+  "code": "1802",
+  "display_name": "受阻轻摇与静态位置闪边（1802）",
+  "example_paths": [
+    "projects/driver-js/components/guided-spotlight/examples/demo.html"
+  ],
+  "related_resources": [
+    "driver-js.component.guided-spotlight",
+    "driver-js.example.component-guided-spotlight"
+  ],
+  "preview_path": "projects/driver-js/components/guided-spotlight/examples/demo.html"
+}

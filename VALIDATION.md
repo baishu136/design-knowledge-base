@@ -2,8 +2,8 @@
 
 状态：passed。
 
-- json_files_parsed：`540`
-- indexed_resources：`783`
+- json_files_parsed：`563`
+- indexed_resources：`831`
 - shouzhuo_skill_files：`35`
 - auto-animate_reviewed_animations：`3`
 - auto-animate_text_snapshot_files_checked：`168`
@@ -13,6 +13,8 @@
 - cherry-studio-app_text_snapshot_files_checked：`3703`
 - cyime_reviewed_animations：`9`
 - cyime_text_snapshot_files_checked：`2808`
+- driver-js_reviewed_animations：`2`
+- driver-js_text_snapshot_files_checked：`202`
 - droiddeck_reviewed_animations：`14`
 - droiddeck_text_snapshot_files_checked：`2112`
 - embla-carousel_reviewed_animations：`2`
@@ -33,6 +35,8 @@
 - panzoom_text_snapshot_files_checked：`44`
 - paper-onboarding_reviewed_animations：`3`
 - paper-onboarding_text_snapshot_files_checked：`26`
+- rough-notation_reviewed_animations：`3`
+- rough-notation_text_snapshot_files_checked：`6`
 - smooth-option-switcher_reviewed_animations：`3`
 - smooth-option-switcher_text_snapshot_files_checked：`15`
 - sonner_reviewed_animations：`2`
@@ -43,15 +47,15 @@
 - ui-moments_text_snapshot_files_checked：`122`
 - uiverse-galaxy_reviewed_animations：`23`
 - uiverse-galaxy_text_snapshot_files_checked：`3803`
-- source_records_checked：`2040`
-- unique_cited_source_files：`413`
-- parameter_evidence_bindings：`472`
+- source_records_checked：`2076`
+- unique_cited_source_files：`427`
+- parameter_evidence_bindings：`490`
 - example_harness：`{"result": "passed", "scope": "scroll controller cancellation, replacement, disposal, missing DOM, moving target and one-frame boundary; loader clock cap, reset, wrap and phase", "visual_runtime": false}`
 - droiddeck_example_harness：`{"result": "passed", "scope": "DroidDeck adapted single-edge spring: convergence at multiple simulated timesteps, velocity retention, latest target, disabled motion, dt cap and scale, critical damping reference", "visual_runtime": false}`
 - skill_behavior：`{"result": "passed", "tests_run": 14, "scope": "read-only discovery, filters, bounded output, provenance, inherited dark tokens, path precedence, portable config, path boundary, Web runtime limits, Lilt sources, numeric aliases, HTML entry paths and reconstruction labels"}`
 - web_recorded_evidence：`{"browser": "156.0.8078.4", "mode": "saved capture, hashes verified; no browser rerun", "known_issue": "rapid switch hit testing", "example_round_trips": 10}`
-- numbered_previews：`{"projects": 19, "animated_gifs": 144, "pages_routes": {"mode": "Offline Playwright route fixture for GitHub Pages project subpath", "codes": 220, "interactions": ["4615", "6613", "6612"], "mode_routes": ["8701", "8702", "8703", "8704"]}, "codes": 220, "unique_html_files": 154, "dedicated_animation_pages": 79, "scope": "local index, paths, aliases, SHA-256 and recorded Chromium interaction checks"}`
-- html_demos：`{"components": 76, "unique_files": 75, "browser": "156.0.8078.4", "evidence": "verified saved scenario and file hashes"}`
+- numbered_previews：`{"projects": 21, "animated_gifs": 149, "pages_routes": {"mode": "Offline Playwright route fixture for GitHub Pages project subpath", "codes": 227, "interactions": ["4615", "6613", "6612"], "mode_routes": ["8701", "8702", "8703", "8704"]}, "codes": 227, "unique_html_files": 156, "dedicated_animation_pages": 79, "scope": "local index, paths, aliases, SHA-256 and recorded Chromium interaction checks"}`
+- html_demos：`{"components": 78, "unique_files": 77, "browser": "156.0.8078.4", "evidence": "verified saved scenario and file hashes"}`
 
 ## 审计边界
 

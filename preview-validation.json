@@ -1,8 +1,8 @@
 {
   "browser": "156.0.8078.4",
   "probe_sha256": "8638f6c5fc525ae51e50b97806766cc71a4ef76b9592069f9d90ceaebbda99db",
-  "guide_sha256": "b591e5714c6d5cb6bf9d4b6ca963c56123423cc08c2fd2f35ff7dd6a77904a4d",
-  "index_sha256": "c1ecc87c79cff298a9c144fdadb5e2038065ec069d81c1e86fb09f14101e6b18",
+  "guide_sha256": "df29da918de1f2e1f8f38c2390b7d833180b1dbed4ea3fa17eb6e03bc2dd4c34",
+  "index_sha256": "697123b1818d831ada026782c92a42f7f357a1da7b443606e2a81e5ff27267c7",
   "scope": "Project and resource links, code lookup, offline page loading. Dedicated motion cases on desktop and 320px reduced initial layout. Shared component interactions recorded separately.",
   "checks": {
     "cherry-studio-app.component.bottom-sheet": {
@@ -131,6 +131,27 @@
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
+    "driver-js.component.guided-spotlight": {
+      "code": "1301",
+      "path": "projects/driver-js/components/guided-spotlight/examples/demo.html",
+      "sha256": "46c08174ce8451f484d120f344f3a020137c51557f744aa3b8f8ba79dac5cef3",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "driver-js.animation.stage-transfer": {
+      "code": "1801",
+      "path": "projects/driver-js/components/guided-spotlight/examples/demo.html",
+      "sha256": "46c08174ce8451f484d120f344f3a020137c51557f744aa3b8f8ba79dac5cef3",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "driver-js.animation.blocked-nudge": {
+      "code": "1802",
+      "path": "projects/driver-js/components/guided-spotlight/examples/demo.html",
+      "sha256": "46c08174ce8451f484d120f344f3a020137c51557f744aa3b8f8ba79dac5cef3",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
     "mihon.component.adaptive-sheet": {
       "code": "2101",
       "path": "projects/mihon/components/adaptive-sheet/examples/demo.html",
@@ -247,6 +268,34 @@
       "code": "2702",
       "path": "projects/number-flow/components/number-display/examples/demo.html",
       "sha256": "e7306c12cead21ba569f7dbbfc7ec9370d3624b4b792527940f95f3707db1c98",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "rough-notation.component.inline-markup": {
+      "code": "2301",
+      "path": "projects/rough-notation/components/inline-markup/examples/demo.html",
+      "sha256": "c737d0887c0b1cde3cc9aa109b59fa30e0da7c37537482e50f3545d581be586d",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "rough-notation.animation.return-stroke": {
+      "code": "2801",
+      "path": "projects/rough-notation/components/inline-markup/examples/demo.html",
+      "sha256": "c737d0887c0b1cde3cc9aa109b59fa30e0da7c37537482e50f3545d581be586d",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "rough-notation.animation.line-highlight": {
+      "code": "2802",
+      "path": "projects/rough-notation/components/inline-markup/examples/demo.html",
+      "sha256": "c737d0887c0b1cde3cc9aa109b59fa30e0da7c37537482e50f3545d581be586d",
+      "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
+      "passed": true
+    },
+    "rough-notation.animation.group-sequence": {
+      "code": "2803",
+      "path": "projects/rough-notation/components/inline-markup/examples/demo.html",
+      "sha256": "c737d0887c0b1cde3cc9aa109b59fa30e0da7c37537482e50f3545d581be586d",
       "scope": "核对项目、代号、入口、说明与页面加载。控件操作见 component-validation.json。",
       "passed": true
     },
@@ -1548,7 +1597,7 @@
   },
   "pages_routes": {
     "mode": "Offline Playwright route fixture for GitHub Pages project subpath",
-    "codes": 220,
+    "codes": 227,
     "interactions": [
       "4615",
       "6613",
